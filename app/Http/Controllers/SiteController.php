@@ -67,9 +67,19 @@ class SiteController extends Controller
     }
 
     /**
-     * XML sitemap listing every public page in every locale, with hreflang alternates.
+     * Sitemap index pointing to one sitemap per locale.
      */
     public function sitemap(): Response
+    {
+        return response()
+            ->view('site.sitemap-index', ['sitemaps' => LocalizedUrls::for('sitemap.locale')])
+            ->header('Content-Type', 'application/xml');
+    }
+
+    /**
+     * Sitemap of every public page in one locale, with hreflang alternates for the other locales.
+     */
+    public function localeSitemap(string $locale): Response
     {
         $pages = collect([LocalizedUrls::for('site.home')])
             ->merge($this->registry->categories()->keys()->map(
@@ -80,7 +90,7 @@ class SiteController extends Controller
             ));
 
         return response()
-            ->view('site.sitemap', ['pages' => $pages])
+            ->view('site.sitemap', ['locale' => $locale, 'pages' => $pages])
             ->header('Content-Type', 'application/xml');
     }
 }

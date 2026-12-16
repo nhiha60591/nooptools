@@ -9,6 +9,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/', [SiteController::class, 'redirectToLocale'])->name('home');
 Route::get('sitemap.xml', [SiteController::class, 'sitemap'])->name('sitemap');
+Route::get('sitemaps/{locale}.xml', [SiteController::class, 'localeSitemap'])
+    ->whereIn('locale', Locales::codes())
+    ->name('sitemap.locale');
 Route::get('robots.txt', [SiteController::class, 'robots'])->name('robots');
 
 Route::prefix('{locale}')

@@ -250,7 +250,7 @@ server {
     gzip_types text/plain text/css application/javascript application/json application/xml
                application/manifest+json image/svg+xml;
 
-    # robots.txt and sitemap.xml are served by Laravel, so they must fall through to index.php.
+    # robots.txt and the sitemaps are served by Laravel, so they must fall through to index.php.
     location / {
         try_files $uri $uri/ /index.php?$query_string;
     }
@@ -293,11 +293,25 @@ rm -f /etc/nginx/sites-enabled/default
 nginx -t && systemctl reload nginx
 ```
 
-Let `deploy` reload PHP-FPM without a password: `/etc/sudoers.d/deploy`:
+Let `deploy` reload PHP-FPM without a password. `deploy.sh` runs non-interactively over SSH, so without this rule the deploy stops at *Switching traffic* with `sudo: a password is required`. Install the rule with `visudo`, which refuses a file with a syntax error:
 
+```bash
+echo 'deploy ALL=(root) NOPASSWD: /usr/bin/systemctl reload php8.4-fpm' > /tmp/deploy.sudoers
+visudo -cf /tmp/deploy.sudoers
+install -m 0440 -o root -g root /tmp/deploy.sudoers /etc/sudoers.d/deploy
+rm /tmp/deploy.sudoers
 ```
-deploy ALL=(root) NOPASSWD: /usr/bin/systemctl reload php8.4-fpm
+
+Check it as `deploy`. It must print the command, not ask for a password:
+
+```bash
+sudo -u deploy sudo -n -l /usr/bin/systemctl reload php8.4-fpm
 ```
+
+If it still asks for a password:
+
+- `command -v systemctl` must print `/usr/bin/systemctl`, and the PHP-FPM service must be named `php8.4-fpm` (`systemctl list-units 'php*-fpm*'`). The rule only allows that exact command.
+- `/etc/sudoers` must still contain `@includedir /etc/sudoers.d` (or `#includedir`), and the file name must not contain a `.` or end in `~`, or sudo ignores it.
 
 ## Deploying a release
 
@@ -314,6 +328,12 @@ RELEASE=$APP/releases/$(date +%Y%m%d%H%M%S)
 
 if ! [[ "$REF" =~ ^[A-Za-z0-9._/-]+$ ]]; then
     echo "Invalid ref: $REF" >&2
+    exit 1
+fi
+
+# Fail before building if the passwordless PHP-FPM reload is not set up (see /etc/sudoers.d/deploy).
+if ! sudo -n -l /usr/bin/systemctl reload php8.4-fpm >/dev/null 2>&1; then
+    echo "deploy cannot run 'sudo systemctl reload php8.4-fpm' without a password. Add /etc/sudoers.d/deploy." >&2
     exit 1
 fi
 
@@ -349,7 +369,7 @@ php artisan migrate --force
 echo "→ Switching traffic"
 ln -sfn "$RELEASE" "$APP/current.tmp"
 mv -Tf "$APP/current.tmp" "$APP/current"
-sudo /usr/bin/systemctl reload php8.4-fpm
+sudo -n /usr/bin/systemctl reload php8.4-fpm
 php artisan queue:restart || true
 
 echo "→ Cleaning old releases"
@@ -510,7 +530,7 @@ Wired up in `resources/views/layouts/site.blade.php`, `resources/views/partials/
 - Per page: `<title>`, meta description, canonical, `hreflang` alternates and `x-default`.
 - Open Graph (`og:title`, `og:description`, `og:url`, `og:image` with its size, `og:locale` and `og:locale:alternate`) and a Twitter `summary_large_image` card.
 - JSON-LD: `WebSite` and `Organization` on the home page; `SoftwareApplication`, `BreadcrumbList` and `FAQPage` on tool pages.
-- `/sitemap.xml`: every page in every locale, with hreflang alternates.
+- `/sitemap.xml`: a sitemap index pointing to one sitemap per locale (`/sitemaps/en.xml`, `/sitemaps/vi.xml`, …). Each lists every page in that locale, with hreflang alternates.
 - `/robots.txt`: in production it allows crawling, blocks `/dashboard` and `/settings`, and links the sitemap. In every other environment it blocks everything.
 - Account and auth pages (login, register, dashboard, settings) send `noindex, nofollow`.
 
@@ -522,7 +542,7 @@ Run through this after the first deploy and after any change to layouts, routing
 - [ ] `http://nooptools.com` and `https://www.nooptools.com` redirect with a 301 to `https://nooptools.com/`.
 - [ ] `https://nooptools.com/` redirects to a locale (for example `/en`), and every locale home page loads.
 - [ ] `https://nooptools.com/robots.txt` shows `Sitemap: https://nooptools.com/sitemap.xml` and **not** `Disallow: /`. If it shows `Disallow: /`, `APP_ENV` is not `production`.
-- [ ] `https://nooptools.com/sitemap.xml` lists `https://nooptools.com/...` URLs.
+- [ ] `https://nooptools.com/sitemap.xml` lists `https://nooptools.com/sitemaps/{locale}.xml` for every locale, and each of those lists `https://nooptools.com/...` URLs.
 - [ ] Page source of a tool page: canonical, hreflang, `og:image` and JSON-LD all use absolute `https://nooptools.com/...` URLs.
 - [ ] The favicon shows in the browser tab, in light and dark mode.
 - [ ] [SSL Labs](https://www.ssllabs.com/ssltest/) grades the certificate A or better.
@@ -541,6 +561,7 @@ Run through this after the first deploy and after any change to layouts, routing
 | Symptom | Likely cause and fix |
 | --- | --- |
 | `robots.txt` blocks everything in production | `APP_ENV` is not `production` in `shared/.env`. Fix it, then redeploy (or `php artisan config:cache` + reload FPM). |
+| Deploy fails at *Switching traffic* with `sudo: a password is required` | The passwordless PHP-FPM reload rule is missing or does not match. Install `/etc/sudoers.d/deploy` as shown in [Site config](#2-site-config), then check it with `sudo -u deploy sudo -n -l /usr/bin/systemctl reload php8.4-fpm`. |
 | Changes to `.env` have no effect | Config is cached. Run `php artisan config:cache` in `current/` and `sudo systemctl reload php8.4-fpm`. |
 | New code deployed but the old version still shows | OPcache with `validate_timestamps=0`. FPM was not reloaded: `sudo systemctl reload php8.4-fpm`. |
 | Sitemap or canonical URLs use `http://` | A proxy or CDN (for example Cloudflare) terminates TLS in front of Nginx. Trust it in `bootstrap/app.php` with `$middleware->trustProxies(at: [...proxy IPs...])`, and use Cloudflare SSL mode *Full (strict)*. |

@@ -47,16 +47,32 @@ describe('category', function () {
 });
 
 describe('sitemap', function () {
-    it('lists every tool in every locale as xml', function () {
+    it('serves a sitemap index pointing to one sitemap per locale', function () {
         $response = $this->get('/sitemap.xml');
+
+        $response->assertOk()
+            ->assertHeader('Content-Type', 'application/xml')
+            ->assertSee('<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">', escape: false);
+
+        foreach (array_keys(config('app.supported_locales')) as $locale) {
+            $response->assertSee('<loc>'.url("/sitemaps/{$locale}.xml").'</loc>', escape: false);
+        }
+    });
+
+    it('lists every tool of one locale in its sitemap, with alternates for the others', function () {
+        $response = $this->get('/sitemaps/vi.xml');
 
         $response->assertOk()->assertHeader('Content-Type', 'application/xml');
 
         foreach (array_keys(config('tools.tools')) as $slug) {
-            foreach (array_keys(config('app.supported_locales')) as $locale) {
-                $response->assertSee('<loc>'.url("/{$locale}/{$slug}").'</loc>', escape: false);
-            }
+            $response->assertSee('<loc>'.url("/vi/{$slug}").'</loc>', escape: false)
+                ->assertDontSee('<loc>'.url("/en/{$slug}").'</loc>', escape: false)
+                ->assertSee('hreflang="en" href="'.url("/en/{$slug}").'"', escape: false);
         }
+    });
+
+    it('returns not found for an unsupported locale sitemap', function () {
+        $this->get('/sitemaps/de.xml')->assertNotFound();
     });
 });
 
