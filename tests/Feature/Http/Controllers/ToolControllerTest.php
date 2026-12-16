@@ -71,3 +71,16 @@ it('renders the localized page content and worked example of a tool', function (
 it('omits the content block for a tool without page content', function () {
     $this->get('/en/json-formatter')->assertOk()->assertDontSee('id="example-heading"', escape: false);
 });
+
+it('shows a tree preview tool in a tree pane instead of an output text area', function () {
+    $this->get('/en/json-viewer')
+        ->assertOk()
+        ->assertSee('data-tool-preview', escape: false)
+        ->assertSee('Click a node to see its path')
+        ->assertDontSee('x-model="output"', escape: false);
+
+    $this->get('/en/json-formatter')
+        ->assertOk()
+        ->assertSee('x-model="output"', escape: false)
+        ->assertDontSee('data-tool-preview', escape: false);
+});

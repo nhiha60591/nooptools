@@ -185,6 +185,80 @@ select:focus[data-flux-control] {
     tab-size: 4;
 }
 
+/* JSON Viewer tree (resources/js/tools/json-viewer.js): nested <details> rows. */
+.json-tree {
+    @apply font-mono text-[13px] leading-6 text-zinc-800 dark:text-zinc-200;
+
+    & ul ul {
+        @apply ms-[0.45rem] border-s border-zinc-200 ps-4 dark:border-zinc-800;
+    }
+
+    & summary {
+        @apply list-none;
+
+        &::-webkit-details-marker {
+            display: none;
+        }
+
+        &::before {
+            content: '';
+            @apply -ms-4 me-1 inline-block size-3 bg-zinc-400 transition-transform rtl:-scale-x-100;
+            mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M6 4l4 4-4 4' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+        }
+    }
+
+    & > ul > li > details > summary {
+        @apply ms-4;
+    }
+
+    & details[open] > summary::before {
+        @apply rotate-90;
+    }
+
+    & .json-tree-row {
+        @apply flex cursor-pointer items-baseline gap-1.5 rounded-md px-1.5 break-all hover:bg-zinc-100 focus-visible:outline-2 focus-visible:outline-accent dark:hover:bg-zinc-800/70;
+
+        &.is-selected {
+            @apply bg-indigo-50 dark:bg-indigo-500/15;
+        }
+
+        &.is-match {
+            @apply bg-amber-100 ring-1 ring-amber-300 dark:bg-amber-400/15 dark:ring-amber-400/40;
+        }
+    }
+
+    & .json-tree-key {
+        @apply font-medium text-violet-700 dark:text-violet-300;
+    }
+
+    & .json-tree-index,
+    & .json-tree-type,
+    & .json-tree-colon,
+    & .json-tree-size {
+        @apply text-zinc-400 dark:text-zinc-500;
+    }
+
+    & .json-tree-string {
+        @apply text-emerald-700 dark:text-emerald-400;
+    }
+
+    & a.json-tree-string {
+        @apply underline decoration-emerald-300 underline-offset-2 hover:decoration-emerald-600 dark:decoration-emerald-500/40;
+    }
+
+    & .json-tree-number {
+        @apply text-sky-700 dark:text-sky-400;
+    }
+
+    & .json-tree-boolean {
+        @apply text-amber-700 dark:text-amber-400;
+    }
+
+    & .json-tree-null {
+        @apply text-zinc-400 italic dark:text-zinc-500;
+    }
+}
+
 /* Long-form tool page content (resources/views/tools/content): plain HTML, no classes needed. */
 .tool-prose {
     @apply leading-relaxed text-zinc-600 dark:text-zinc-400;

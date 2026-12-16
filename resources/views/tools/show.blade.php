@@ -211,14 +211,72 @@
                             </flux:button>
                         </div>
                     </div>
-                    <textarea
-                        id="tool-output"
-                        x-model="output"
-                        readonly
-                        class="tool-pane flex-1"
-                        spellcheck="false"
-                        aria-describedby="tool-status"
-                    ></textarea>
+                    @if ($tool->preview === 'tree')
+                        {{-- Interactive tree drawn by the tool module's renderPreview(); the formatted text stays in "output" for Copy and Download. --}}
+                        <div
+                            class="flex min-h-80 flex-1 flex-col lg:min-h-[28rem]"
+                            x-data="{ query: '', path: '', matches: null, pathCopied: false }"
+                            x-on:tree-select="path = $event.detail.path"
+                            x-on:tree-render="path = ''; matches = query ? module.search($refs.tree, query) : null"
+                        >
+                            <div class="flex flex-wrap items-center gap-2 border-b border-zinc-200/80 px-3 py-2 dark:border-zinc-800">
+                                <flux:tooltip :content="__('tools.json-viewer.labels.expand_all')">
+                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-out" x-on:click="module?.expandAll($refs.tree)" :aria-label="__('tools.json-viewer.labels.expand_all')" />
+                                </flux:tooltip>
+                                <flux:tooltip :content="__('tools.json-viewer.labels.collapse_all')">
+                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-in" x-on:click="module?.collapseAll($refs.tree)" :aria-label="__('tools.json-viewer.labels.collapse_all')" />
+                                </flux:tooltip>
+                                <div class="relative min-w-40 flex-1">
+                                    <flux:icon.magnifying-glass variant="micro" class="pointer-events-none absolute start-2.5 top-1/2 -translate-y-1/2 text-zinc-400" />
+                                    <input
+                                        type="search"
+                                        x-model="query"
+                                        x-on:input.debounce.200ms="matches = module?.search($refs.tree, query) ?? null"
+                                        placeholder="{{ __('tools.json-viewer.labels.search') }}"
+                                        aria-label="{{ __('tools.json-viewer.labels.search') }}"
+                                        class="w-full rounded-lg border border-zinc-200 bg-white py-1 ps-8 pe-2.5 text-sm text-zinc-800 shadow-xs focus:outline-2 focus:outline-offset-1 focus:outline-accent dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100"
+                                    />
+                                </div>
+                                <span
+                                    x-show="matches !== null"
+                                    x-cloak
+                                    class="text-xs text-zinc-500 tabular-nums dark:text-zinc-400"
+                                    x-text="matches === 0 ? {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.no_matches')) }} : {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.matches')) }}.replace(':count', matches)"
+                                ></span>
+                            </div>
+                            <div
+                                id="tool-output"
+                                x-ref="tree"
+                                data-tool-preview
+                                class="json-tree max-h-[40rem] flex-1 overflow-auto p-3"
+                                aria-describedby="tool-status"
+                            ></div>
+                            <p x-show="! output && ! error" class="px-4 pb-4 text-sm text-zinc-400 dark:text-zinc-500">{{ __('tools.json-viewer.labels.empty') }}</p>
+                            <div class="flex h-9 items-center gap-2 border-t border-zinc-200/80 px-4 text-xs dark:border-zinc-800">
+                                <code class="min-w-0 flex-1 truncate font-mono text-zinc-600 dark:text-zinc-300" x-show="path" x-text="path" x-bind:title="path"></code>
+                                <span class="flex-1 text-zinc-400 dark:text-zinc-500" x-show="! path">{{ __('tools.json-viewer.labels.select_node') }}</span>
+                                <flux:button
+                                    size="xs"
+                                    variant="ghost"
+                                    icon="clipboard-document"
+                                    x-show="path"
+                                    x-cloak
+                                    x-on:click="navigator.clipboard.writeText(path); pathCopied = true; setTimeout(() => (pathCopied = false), 1500)"
+                                >
+                                    <span x-text="pathCopied ? {{ \Illuminate\Support\Js::from(__('Copied!')) }} : {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.copy_path')) }}"></span>
+                                </flux:button>
+                            </div>
+                        </div>
+                    @else
+                        <textarea
+                            id="tool-output"
+                            x-model="output"
+                            readonly
+                            class="tool-pane flex-1"
+                            spellcheck="false"
+                            aria-describedby="tool-status"
+                        ></textarea>
+                    @endif
                     <div id="tool-status" aria-live="polite" class="border-t border-zinc-200/80 text-xs dark:border-zinc-800">
                         <p x-show="error" x-cloak class="flex items-start gap-2 motion-safe:animate-fade-down bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:bg-red-500/10 dark:text-red-300">
                             <flux:icon.exclamation-triangle variant="micro" class="mt-0.5 shrink-0" />

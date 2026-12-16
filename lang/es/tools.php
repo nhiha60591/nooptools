@@ -16,6 +16,29 @@ return [
         ],
     ],
 
+    'json-viewer' => [
+        'name' => 'Visor JSON',
+        'title' => 'Visor JSON en línea: explora JSON como árbol',
+        'description' => 'Visualiza JSON como un árbol plegable. Busca claves y valores y copia la ruta de cualquier nodo.',
+        'faq' => [
+            ['question' => '¿Se envía mi JSON a un servidor?', 'answer' => 'No. El JSON se analiza y se dibuja como árbol por completo en tu navegador.'],
+            ['question' => '¿Cómo obtengo la ruta de un valor?', 'answer' => 'Haz clic en cualquier fila del árbol. Su ruta, como $.users[0].name, aparece debajo del árbol con un botón para copiarla.'],
+            ['question' => '¿Puede abrir archivos grandes?', 'answer' => 'Sí. Al principio solo se dibujan los primeros niveles y los más profundos se dibujan al abrirlos, así que los documentos grandes siguen siendo rápidos.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON no válido',
+            'location' => 'línea :line, columna :column',
+            'expand_all' => 'Expandir todo',
+            'collapse_all' => 'Contraer todo',
+            'search' => 'Buscar claves y valores',
+            'matches' => ':count coincidencias',
+            'no_matches' => 'Sin coincidencias',
+            'select_node' => 'Haz clic en un nodo para ver su ruta',
+            'copy_path' => 'Copiar ruta',
+            'empty' => 'Pega JSON a la izquierda para verlo como árbol.',
+        ],
+    ],
+
     'xml-formatter' => [
         'name' => 'Formateador XML',
         'title' => 'Formateador y embellecedor de XML en línea',

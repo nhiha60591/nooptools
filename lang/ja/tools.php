@@ -16,6 +16,29 @@ return [
         ],
     ],
 
+    'json-viewer' => [
+        'name' => 'JSONビューアー',
+        'title' => 'JSONビューアー（オンライン）- JSONをツリーで表示',
+        'description' => 'JSONを折りたたみ可能なツリーで表示します。キーと値を検索し、任意のノードのパスをコピーできます。',
+        'faq' => [
+            ['question' => 'JSONはサーバーに送信されますか？', 'answer' => 'いいえ。JSONの解析とツリー表示はすべてブラウザー内で行われます。'],
+            ['question' => '値へのパスを取得するには？', 'answer' => 'ツリーの行をクリックします。$.users[0].name のようなパスがツリーの下に表示され、ボタンでコピーできます。'],
+            ['question' => '大きなファイルも開けますか？', 'answer' => 'はい。最初は上位の階層だけを表示し、深い階層は開いたときに表示するため、大きなドキュメントでも高速です。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なJSON',
+            'location' => ':line行目、:column列目',
+            'expand_all' => 'すべて展開',
+            'collapse_all' => 'すべて折りたたむ',
+            'search' => 'キーと値を検索',
+            'matches' => ':count件一致',
+            'no_matches' => '一致なし',
+            'select_node' => 'ノードをクリックするとパスを表示します',
+            'copy_path' => 'パスをコピー',
+            'empty' => '左側にJSONを貼り付けるとツリーで表示されます。',
+        ],
+    ],
+
     'xml-formatter' => [
         'name' => 'XML整形',
         'title' => 'XML整形ツール（オンライン）',

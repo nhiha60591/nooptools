@@ -49,6 +49,20 @@ return [
             ],
         ],
 
+        'json-viewer' => [
+            'category' => 'formatters',
+            'preview' => 'tree',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+                'sort_keys' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => '{"employees":{"employee":[{"id":"1","firstName":"Tom","lastName":"Cruise","photo":"https://example.com/photos/tom.jpg"},{"id":"2","firstName":"Maria","lastName":"Sharapova","photo":"https://example.com/photos/maria.jpg"},{"id":"3","firstName":"James","lastName":"Bond","photo":"https://example.com/photos/james.jpg"}]}}',
+            'example' => [
+                'input' => '{"user":{"id":7,"name":"Ada","roles":["admin","editor"]}}',
+                'output' => "▾ object {1}\n  ▾ user {3}\n      id: 7\n      name: \"Ada\"\n    ▾ roles [2]\n        0: \"admin\"\n        1: \"editor\"",
+            ],
+        ],
+
         'xml-formatter' => [
             'category' => 'formatters',
             'options' => [

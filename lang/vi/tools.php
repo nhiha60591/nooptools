@@ -16,6 +16,29 @@ return [
         ],
     ],
 
+    'json-viewer' => [
+        'name' => 'Xem JSON',
+        'title' => 'Trình xem JSON trực tuyến - Duyệt JSON dạng cây',
+        'description' => 'Xem JSON dưới dạng cây thu gọn được. Tìm khóa và giá trị, sao chép đường dẫn của bất kỳ nút nào.',
+        'faq' => [
+            ['question' => 'JSON của tôi có được gửi lên máy chủ không?', 'answer' => 'Không. JSON được phân tích và hiển thị dạng cây hoàn toàn trong trình duyệt của bạn.'],
+            ['question' => 'Làm sao lấy đường dẫn tới một giá trị?', 'answer' => 'Bấm vào một dòng bất kỳ trong cây. Đường dẫn, ví dụ $.users[0].name, hiện bên dưới cây kèm nút sao chép.'],
+            ['question' => 'Có mở được tệp lớn không?', 'answer' => 'Có. Ban đầu chỉ các cấp đầu được hiển thị, các cấp sâu hơn chỉ được dựng khi bạn mở, nên tài liệu lớn vẫn nhanh.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+            'expand_all' => 'Mở rộng tất cả',
+            'collapse_all' => 'Thu gọn tất cả',
+            'search' => 'Tìm khóa và giá trị',
+            'matches' => ':count kết quả',
+            'no_matches' => 'Không có kết quả',
+            'select_node' => 'Bấm vào một nút để xem đường dẫn',
+            'copy_path' => 'Sao chép đường dẫn',
+            'empty' => 'Dán JSON vào bên trái để xem dạng cây.',
+        ],
+    ],
+
     'xml-formatter' => [
         'name' => 'Định dạng XML',
         'title' => 'Công cụ định dạng & làm đẹp XML trực tuyến',

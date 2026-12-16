@@ -21,6 +21,29 @@ return [
         ],
     ],
 
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - Explore JSON as a Tree',
+        'description' => 'View JSON as a collapsible tree. Search keys and values and copy the path of any node.',
+        'faq' => [
+            ['question' => 'Is my JSON sent to a server?', 'answer' => 'No. The JSON is parsed and drawn as a tree entirely in your browser.'],
+            ['question' => 'How do I get the path to a value?', 'answer' => 'Click any row in the tree. Its path, such as $.users[0].name, appears under the tree with a button to copy it.'],
+            ['question' => 'Can it open large files?', 'answer' => 'Yes. Only the first levels are drawn at first, and deeper levels are drawn when you open them, so big documents stay fast.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid JSON',
+            'location' => 'line :line, column :column',
+            'expand_all' => 'Expand all',
+            'collapse_all' => 'Collapse all',
+            'search' => 'Search keys and values',
+            'matches' => ':count matches',
+            'no_matches' => 'No matches',
+            'select_node' => 'Click a node to see its path',
+            'copy_path' => 'Copy path',
+            'empty' => 'Paste JSON on the left to see it as a tree.',
+        ],
+    ],
+
     'xml-formatter' => [
         'name' => 'XML Formatter',
         'title' => 'XML Formatter & Beautifier Online',

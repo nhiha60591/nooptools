@@ -6,6 +6,7 @@
  *
  *   transform(input, options, context) -> string | { output, preview } | Promise of either
  *   extension(options) -> file extension for downloads (optional)
+ *   renderPreview(element, preview) -> draws the preview into [data-tool-preview] (optional)
  */
 const toolModules = import.meta.glob('./tools/*.js');
 
@@ -77,6 +78,7 @@ function toolWorkspace(config) {
                 this.output = '';
                 this.error = '';
                 this.preview = null;
+                this.renderPreview();
 
                 return;
             }
@@ -92,6 +94,7 @@ function toolWorkspace(config) {
                 this.output = typeof result === 'string' ? result : result.output;
                 this.preview = typeof result === 'string' ? null : (result.preview ?? null);
                 this.error = '';
+                this.renderPreview();
             } catch (exception) {
                 if (runId !== this.runId) {
                     return;
@@ -100,6 +103,16 @@ function toolWorkspace(config) {
                 this.output = '';
                 this.preview = null;
                 this.error = exception instanceof Error ? exception.message : String(exception);
+                this.renderPreview();
+            }
+        },
+
+        /** Let a tool module draw its own preview, e.g. the JSON tree, outside Alpine's reactivity. */
+        renderPreview() {
+            const element = this.$el.querySelector('[data-tool-preview]');
+
+            if (element && this.module?.renderPreview) {
+                this.module.renderPreview(element, window.Alpine.raw(this.preview));
             }
         },
 
