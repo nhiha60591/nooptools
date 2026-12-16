@@ -1,7 +1,7 @@
 {
     "name": "NoopTools",
     "short_name": "NoopTools",
-    "description": "Free online developer tools. Format, convert, encode and generate data in your browser.",
+    "description": "Free online tools for everyone. Count words, convert colors and dates, tidy up text and more, right in your browser.",
     "start_url": "/",
     "display": "standalone",
     "background_color": "#ffffff",

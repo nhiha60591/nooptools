@@ -8,7 +8,7 @@
             'name' => $tool->name(),
             'description' => $tool->description(),
             'url' => $alternates[$locale],
-            'applicationCategory' => 'DeveloperApplication',
+            'applicationCategory' => 'UtilitiesApplication',
             'operatingSystem' => 'Any',
             'inLanguage' => $locale,
             'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],

@@ -18,8 +18,8 @@
 @endphp
 
 <x-layouts::site
-    :title="__('Free online developer tools') . ' - ' . config('app.name')"
-    :description="__('Format, convert, encode and generate data in your browser. Fast, free and private.')"
+    :title="__('Free online tools for everyone') . ' - ' . config('app.name')"
+    :description="__('Count words, convert colors and dates, tidy up text and more, right in your browser. Fast, free and private.')"
     :alternates="$alternates"
     :json-ld="$jsonLd"
 >
@@ -37,11 +37,11 @@
                 </span>
 
                 <h1 class="mt-6 text-4xl font-semibold tracking-tight text-balance text-zinc-900 sm:text-6xl dark:text-white">
-                    {{ __('Free online developer tools') }}
+                    {{ __('Free online tools for everyone') }}
                 </h1>
 
                 <p class="mx-auto mt-5 max-w-xl text-base leading-relaxed text-pretty text-zinc-600 sm:text-lg dark:text-zinc-400">
-                    {{ __('Format, convert, encode and generate data in your browser. Fast, free and private.') }}
+                    {{ __('Count words, convert colors and dates, tidy up text and more, right in your browser. Fast, free and private.') }}
                 </p>
 
                 <div class="relative mx-auto mt-9 max-w-xl motion-safe:animate-fade-up" style="--stagger: 2">

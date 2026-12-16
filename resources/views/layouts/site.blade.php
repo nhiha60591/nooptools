@@ -157,7 +157,7 @@
                         <span class="text-[15px] font-semibold tracking-tight">{{ config('app.name') }}</span>
                     </a>
                     <p class="mt-4 max-w-sm text-sm leading-relaxed text-zinc-500 dark:text-zinc-400">
-                        {{ __('Format, convert, encode and generate data in your browser. Fast, free and private.') }}
+                        {{ __('Count words, convert colors and dates, tidy up text and more, right in your browser. Fast, free and private.') }}
                     </p>
                     <div class="mt-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-xs font-medium text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10 dark:text-emerald-300">
                         <flux:icon.shield-check variant="micro" />
