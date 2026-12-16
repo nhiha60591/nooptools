@@ -72,10 +72,10 @@
             {{ __('Skip to content') }}
         </a>
 
-        <header class="sticky top-0 z-40 border-b border-zinc-200/70 bg-white/80 backdrop-blur-xl supports-[backdrop-filter]:bg-white/70 dark:border-zinc-800/80 dark:bg-zinc-950/70">
+        <header class="site-header sticky top-0 z-40 border-b border-zinc-200/70 bg-white/80 backdrop-blur-xl supports-[backdrop-filter]:bg-white/70 dark:border-zinc-800/80 dark:bg-zinc-950/70">
             <div class="mx-auto flex h-16 max-w-7xl items-center gap-3 px-4 sm:px-6 lg:px-8">
-                <a href="{{ route('site.home') }}" class="flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
-                    <span class="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 via-violet-500 to-fuchsia-500 text-white shadow-md shadow-indigo-500/25">
+                <a href="{{ route('site.home') }}" class="group flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
+                    <span class="flex size-8 items-center justify-center rounded-lg bg-gradient-to-br from-indigo-500 via-violet-500 to-fuchsia-500 text-white shadow-md shadow-indigo-500/25 transition duration-300 ease-out-expo group-hover:scale-105 group-hover:-rotate-6 group-hover:shadow-indigo-500/40">
                         <flux:icon.wrench-screwdriver variant="mini" class="size-4.5" />
                     </span>
                     <span class="text-[15px] font-semibold tracking-tight max-sm:hidden">{{ config('app.name') }}</span>

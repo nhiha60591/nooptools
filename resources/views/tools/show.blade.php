@@ -80,15 +80,15 @@
                 </div>
 
                 <div class="flex flex-wrap gap-2 text-xs font-medium">
-                    <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10 dark:text-emerald-300">
+                    <span style="--stagger: 1" class="inline-flex items-center gap-1.5 rounded-full border motion-safe:animate-fade-down border-emerald-200 bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:border-emerald-500/20 dark:bg-emerald-500/10 dark:text-emerald-300">
                         <flux:icon.shield-check variant="micro" />
                         {{ __('Private') }}
                     </span>
-                    <span class="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
+                    <span style="--stagger: 2" class="inline-flex items-center gap-1.5 rounded-full border motion-safe:animate-fade-down border-zinc-200 bg-white px-2.5 py-1 text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
                         <flux:icon.bolt variant="micro" />
                         {{ __('Instant') }}
                     </span>
-                    <span class="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-2.5 py-1 text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
+                    <span style="--stagger: 3" class="inline-flex items-center gap-1.5 rounded-full border motion-safe:animate-fade-down border-zinc-200 bg-white px-2.5 py-1 text-zinc-600 dark:border-zinc-800 dark:bg-zinc-900 dark:text-zinc-300">
                         <flux:icon.gift variant="micro" />
                         {{ __('Free') }}
                     </span>
@@ -99,7 +99,8 @@
 
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div
-            class="overflow-hidden rounded-2xl border border-zinc-200/80 bg-white shadow-xl shadow-zinc-900/[0.04] dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/20"
+            style="--stagger: 2"
+            class="overflow-hidden rounded-2xl border border-zinc-200/80 bg-white shadow-xl motion-safe:animate-fade-up shadow-zinc-900/[0.04] dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/20"
             x-data="toolWorkspace({{ \Illuminate\Support\Js::from($workspace) }})"
             x-on:keydown.ctrl.enter="run()"
             x-on:keydown.meta.enter="run()"
@@ -181,7 +182,7 @@
                         <label for="tool-output" class="flex items-center gap-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">
                             <span
                                 class="size-2 rounded-full transition"
-                                x-bind:class="error ? 'bg-red-500' : (output ? 'bg-emerald-500' : 'bg-zinc-300 dark:bg-zinc-600')"
+                                x-bind:class="error ? 'bg-red-500 motion-safe:animate-pop' : (output ? 'bg-emerald-500 motion-safe:animate-pop' : 'bg-zinc-300 dark:bg-zinc-600')"
                                 aria-hidden="true"
                             ></span>
                             {{ __('Output') }}
@@ -203,7 +204,7 @@
                                     <flux:icon.clipboard-document variant="micro" />
                                     {{ __('Copy') }}
                                 </span>
-                                <span class="flex items-center gap-1" x-show="copied" x-cloak>
+                                <span class="flex items-center gap-1 motion-safe:animate-pop" x-show="copied" x-cloak>
                                     <flux:icon.check variant="micro" />
                                     {{ __('Copied!') }}
                                 </span>
@@ -219,12 +220,12 @@
                         aria-describedby="tool-status"
                     ></textarea>
                     <div id="tool-status" aria-live="polite" class="border-t border-zinc-200/80 text-xs dark:border-zinc-800">
-                        <p x-show="error" x-cloak class="flex items-start gap-2 bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:bg-red-500/10 dark:text-red-300">
+                        <p x-show="error" x-cloak class="flex items-start gap-2 motion-safe:animate-fade-down bg-red-50 px-4 py-2.5 text-sm text-red-700 dark:bg-red-500/10 dark:text-red-300">
                             <flux:icon.exclamation-triangle variant="micro" class="mt-0.5 shrink-0" />
                             <span x-text="error"></span>
                         </p>
                         <div x-show="! error" class="flex h-9 items-center gap-3 px-4 text-zinc-400 tabular-nums dark:text-zinc-500">
-                            <span x-show="loading">{{ __('Loading…') }}</span>
+                            <span x-show="loading" class="motion-safe:animate-pulse">{{ __('Loading…') }}</span>
                             <span x-show="! loading">{{ __('Characters') }}: <span x-text="$stats(output).characters.toLocaleString()">0</span></span>
                             <span x-show="! loading">{{ __('Lines') }}: <span x-text="$stats(output).lines.toLocaleString()">0</span></span>
                             <span x-show="! loading" x-text="$bytes($stats(output).bytes)">0 B</span>
@@ -234,7 +235,7 @@
             </div>
 
             @if ($tool->preview === 'html')
-                <div class="border-t border-zinc-200/80 dark:border-zinc-800" x-show="preview" x-cloak>
+                <div class="border-t border-zinc-200/80 motion-safe:animate-fade-up dark:border-zinc-800" x-show="preview" x-cloak>
                     <div class="{{ $paneHeaderClasses }}">
                         <h2 class="flex items-center gap-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">
                             <flux:icon.eye variant="mini" class="size-4 text-zinc-400" />
@@ -250,8 +251,8 @@
                     ></iframe>
                 </div>
             @elseif ($tool->preview === 'color')
-                <div class="flex items-center gap-4 border-t border-zinc-200/80 px-4 py-4 dark:border-zinc-800" x-show="preview" x-cloak>
-                    <span class="size-16 rounded-2xl shadow-inner ring-1 ring-black/10 ring-inset dark:ring-white/10" x-bind:style="{ backgroundColor: preview?.color }" role="img" aria-label="{{ __('Preview') }}"></span>
+                <div class="flex items-center gap-4 border-t border-zinc-200/80 px-4 py-4 motion-safe:animate-fade-up dark:border-zinc-800" x-show="preview" x-cloak>
+                    <span class="size-16 rounded-2xl transition-colors duration-300 shadow-inner ring-1 ring-black/10 ring-inset dark:ring-white/10" x-bind:style="{ backgroundColor: preview?.color }" role="img" aria-label="{{ __('Preview') }}"></span>
                     <div>
                         <p class="text-sm font-semibold text-zinc-800 dark:text-zinc-100">{{ __('Preview') }}</p>
                         <p class="font-mono text-xs text-zinc-500" x-text="preview?.color"></p>
@@ -288,14 +289,14 @@
                     <h2 id="faq-heading" class="text-xl font-semibold tracking-tight text-zinc-900 dark:text-white">{{ __('Frequently asked questions') }}</h2>
                     <div class="mt-5 space-y-3">
                         @foreach ($tool->faq() as $item)
-                            <details class="group rounded-2xl border border-zinc-200/80 bg-white px-5 py-4 transition open:shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
+                            <details class="reveal group rounded-2xl border border-zinc-200/80 bg-white px-5 py-4 transition open:shadow-sm dark:border-zinc-800 dark:bg-zinc-900">
                                 <summary class="flex cursor-pointer list-none items-center justify-between gap-4 font-medium text-zinc-900 marker:hidden dark:text-white [&::-webkit-details-marker]:hidden">
                                     {{ $item['question'] }}
                                     <span class="flex size-7 shrink-0 items-center justify-center rounded-full bg-zinc-100 text-zinc-500 transition group-open:rotate-45 group-open:bg-indigo-50 group-open:text-indigo-600 dark:bg-zinc-800 dark:text-zinc-400 dark:group-open:bg-indigo-500/15 dark:group-open:text-indigo-300">
                                         <flux:icon.plus variant="micro" />
                                     </span>
                                 </summary>
-                                <p class="mt-3 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">{{ $item['answer'] }}</p>
+                                <p class="mt-3 text-sm leading-relaxed text-zinc-600 motion-safe:group-open:animate-fade-down dark:text-zinc-400">{{ $item['answer'] }}</p>
                             </details>
                         @endforeach
                     </div>
@@ -308,7 +309,7 @@
 
             <section @class(['min-w-0', 'lg:col-span-5' => $hasArticle, 'lg:col-span-12' => ! $hasArticle]) aria-labelledby="related-heading">
                 <h2 id="related-heading" class="text-xl font-semibold tracking-tight text-zinc-900 dark:text-white">{{ __('Related tools') }}</h2>
-                <ul class="mt-5 divide-y divide-zinc-200/80 overflow-hidden rounded-2xl border border-zinc-200/80 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
+                <ul class="reveal mt-5 divide-y divide-zinc-200/80 overflow-hidden rounded-2xl border border-zinc-200/80 bg-white dark:divide-zinc-800 dark:border-zinc-800 dark:bg-zinc-900">
                     @foreach ($related as $relatedTool)
                         @php($relatedCategory = app(\App\Tools\ToolRegistry::class)->findCategory($relatedTool->category))
 

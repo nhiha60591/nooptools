@@ -28,6 +28,55 @@
     --color-accent: var(--color-indigo-600);
     --color-accent-content: var(--color-indigo-600);
     --color-accent-foreground: var(--color-white);
+
+    --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+
+    --animate-fade-up: fade-up 0.6s var(--ease-out-expo) both;
+    --animate-fade-down: fade-down 0.5s var(--ease-out-expo) both;
+    --animate-pop: pop 0.3s var(--ease-out-expo) both;
+    --animate-drift: drift 18s ease-in-out infinite alternate;
+}
+
+/*
+ * Keyframes use `transform`, not `translate`/`scale`: Tailwind v4's translate and
+ * scale utilities set those individual properties, so hover effects such as
+ * hover:-translate-y-0.5 keep working on elements that have finished animating.
+ */
+@keyframes fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(14px);
+    }
+}
+
+@keyframes fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+}
+
+@keyframes drift {
+    from {
+        transform: translate3d(-6%, 0, 0) rotate(-4deg);
+    }
+
+    to {
+        transform: translate3d(6%, 6%, 0) rotate(4deg);
+    }
+}
+
+@keyframes header-raise {
+    to {
+        box-shadow: 0 8px 24px -16px rgb(0 0 0 / 0.25);
+    }
 }
 
 @layer theme {
@@ -75,6 +124,48 @@ select:focus[data-flux-control] {
         linear-gradient(to bottom, color-mix(in oklab, currentColor 8%, transparent) 1px, transparent 1px);
     background-size: 40px 40px;
     mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+}
+
+/* Motion: everything below is skipped when the visitor prefers reduced motion. */
+
+@media (prefers-reduced-motion: no-preference) {
+    /* Cross-page fade between pages; the public header stays put. */
+    @view-transition {
+        navigation: auto;
+    }
+
+    ::view-transition-old(root),
+    ::view-transition-new(root) {
+        animation-duration: 0.2s;
+    }
+
+    .site-header {
+        view-transition-name: site-header;
+    }
+
+    /* Stagger siblings: put style="--stagger: n" next to an animate-* class. */
+    [style*='--stagger'] {
+        animation-delay: calc(min(var(--stagger), 12) * 45ms);
+    }
+
+    /* Fade sections and cards in as they scroll into view, without JavaScript. */
+    @supports (animation-timeline: view()) {
+        .reveal,
+        .tool-prose > h2 {
+            animation: fade-up linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 70%;
+        }
+    }
+}
+
+/* The sticky header gains a soft shadow once the page scrolls. */
+@supports (animation-timeline: scroll()) {
+    .site-header {
+        animation: header-raise linear both;
+        animation-timeline: scroll();
+        animation-range: 0 120px;
+    }
 }
 
 .tool-select {

@@ -26,10 +26,10 @@
     <div x-data="toolSearch">
         <section class="relative isolate overflow-hidden border-b border-zinc-200/70 dark:border-zinc-800/80">
             <div class="bg-grid absolute inset-0 -z-10 text-zinc-900 dark:text-white" aria-hidden="true"></div>
-            <div class="absolute -top-48 left-1/2 -z-10 h-[32rem] w-[64rem] max-w-[200vw] -translate-x-1/2 rounded-full bg-gradient-to-tr from-indigo-400/30 via-violet-400/25 to-fuchsia-300/20 blur-3xl dark:from-indigo-600/25 dark:via-violet-600/20 dark:to-fuchsia-500/10" aria-hidden="true"></div>
+            <div class="absolute -top-48 left-1/2 -z-10 h-[32rem] w-[64rem] max-w-[200vw] -translate-x-1/2 rounded-full bg-gradient-to-tr motion-safe:animate-drift from-indigo-400/30 via-violet-400/25 to-fuchsia-300/20 blur-3xl dark:from-indigo-600/25 dark:via-violet-600/20 dark:to-fuchsia-500/10" aria-hidden="true"></div>
 
             <div class="mx-auto max-w-3xl px-4 pt-16 pb-14 text-center sm:px-6 sm:pt-24 sm:pb-20">
-                <span class="inline-flex items-center gap-2 rounded-full border border-indigo-200/80 bg-white/70 px-3 py-1 text-xs font-medium text-indigo-700 shadow-xs backdrop-blur dark:border-indigo-500/30 dark:bg-indigo-500/10 dark:text-indigo-300">
+                <span class="inline-flex items-center gap-2 rounded-full border motion-safe:animate-fade-down border-indigo-200/80 bg-white/70 px-3 py-1 text-xs font-medium text-indigo-700 shadow-xs backdrop-blur dark:border-indigo-500/30 dark:bg-indigo-500/10 dark:text-indigo-300">
                     <flux:icon.shield-check variant="micro" />
                     {{ __('Runs 100% in your browser') }}
                     <span class="text-indigo-300 dark:text-indigo-500/60" aria-hidden="true">•</span>
@@ -44,7 +44,7 @@
                     {{ __('Format, convert, encode and generate data in your browser. Fast, free and private.') }}
                 </p>
 
-                <div class="relative mx-auto mt-9 max-w-xl">
+                <div class="relative mx-auto mt-9 max-w-xl motion-safe:animate-fade-up" style="--stagger: 2">
                     <flux:icon.magnifying-glass class="pointer-events-none absolute start-4 top-1/2 size-5 -translate-y-1/2 text-zinc-400" />
                     <input
                         type="search"
@@ -59,7 +59,8 @@
                     @foreach ($categories as $category)
                         <a
                             href="#category-{{ $category->slug }}"
-                            class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white/80 py-1 ps-1 pe-3 text-sm font-medium text-zinc-700 shadow-xs backdrop-blur transition hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900/80 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-white"
+                            style="--stagger: {{ $loop->index + 4 }}"
+                            class="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white/80 py-1 ps-1 pe-3 text-sm font-medium text-zinc-700 shadow-xs backdrop-blur transition hover:-translate-y-0.5 motion-safe:animate-fade-up hover:border-zinc-300 hover:text-zinc-900 dark:border-zinc-800 dark:bg-zinc-900/80 dark:text-zinc-300 dark:hover:border-zinc-700 dark:hover:text-white"
                         >
                             <x-category-icon :category="$category" size="sm" class="!size-6 !rounded-full" />
                             {{ $category->name() }}
@@ -80,7 +81,7 @@
                     aria-labelledby="category-{{ $category->slug }}-heading"
                     x-show="{{ \Illuminate\Support\Js::from($tools->map(fn ($tool) => $tool->name().' '.$tool->description())->values()) }}.some((text) => matches(text))"
                 >
-                    <div class="flex flex-wrap items-end justify-between gap-4">
+                    <div class="reveal flex flex-wrap items-end justify-between gap-4">
                         <div class="flex items-center gap-4">
                             <x-category-icon :category="$category" />
                             <div>
@@ -99,6 +100,7 @@
                             <x-tool-card
                                 :tool="$tool"
                                 :category="$category"
+                                class="reveal"
                                 x-show="matches({{ \Illuminate\Support\Js::from($tool->name().' '.$tool->description()) }})"
                             />
                         @endforeach
@@ -109,7 +111,7 @@
             <div
                 x-show="{{ \Illuminate\Support\Js::from($registry->tools()->map(fn ($tool) => $tool->name().' '.$tool->description())->values()) }}.every((text) => ! matches(text))"
                 x-cloak
-                class="mt-16 rounded-2xl border border-dashed border-zinc-300 px-6 py-16 text-center dark:border-zinc-700"
+                class="mt-16 rounded-2xl border border-dashed motion-safe:animate-fade-up border-zinc-300 px-6 py-16 text-center dark:border-zinc-700"
             >
                 <flux:icon.magnifying-glass class="mx-auto size-8 text-zinc-300 dark:text-zinc-600" />
                 <p class="mt-3 text-sm text-zinc-500 dark:text-zinc-400">{{ __('No tools match your search.') }}</p>

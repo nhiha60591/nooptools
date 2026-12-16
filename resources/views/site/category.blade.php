@@ -25,7 +25,7 @@
 
     <div class="mx-auto mt-10 grid max-w-7xl gap-4 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3 lg:px-8">
         @foreach ($tools as $tool)
-            <x-tool-card :tool="$tool" :category="$category" />
+            <x-tool-card :tool="$tool" :category="$category" class="motion-safe:animate-fade-up" style="--stagger: {{ $loop->index }}" />
         @endforeach
     </div>
 </x-layouts::site>
