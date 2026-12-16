@@ -1,0 +1,222 @@
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| Tool Registry
+|--------------------------------------------------------------------------
+|
+| Technical definition of every public tool. Localized names, descriptions
+| and FAQs live in lang/{locale}/tools.php under the same slug. Each tool's
+| browser code lives in resources/js/tools/{slug}.js and exports
+| transform(input, options, context).
+|
+| Category colors are Tailwind palette names used for icons and accents
+| (see resources/views/components/category-icon.blade.php).
+|
+| Option types: "select" (choices), "toggle" (boolean), "number" (min/max).
+| Option and choice labels live in lang/{locale}/tool-options.php.
+|
+| Long-form page content (what the tool does, how to use it) is a Blade view
+| per locale: resources/views/tools/content/{slug}/{locale}.blade.php.
+| "example" is an optional worked example (input and expected output) that
+| those views place with <x-tool-example :tool="$tool" />.
+|
+*/
+
+return [
+
+    'categories' => [
+        'formatters' => ['icon' => 'code-bracket', 'color' => 'violet'],
+        'converters' => ['icon' => 'arrows-right-left', 'color' => 'sky'],
+        'encoders' => ['icon' => 'lock-closed', 'color' => 'amber'],
+        'generators' => ['icon' => 'sparkles', 'color' => 'emerald'],
+        'text' => ['icon' => 'document-text', 'color' => 'rose'],
+    ],
+
+    'tools' => [
+
+        'json-formatter' => [
+            'category' => 'formatters',
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['format', 'minify'], 'default' => 'format'],
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+                'sort_keys' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => '{"name":"Tools","version":1,"tags":["json","formatter"],"active":true,"owner":{"id":42,"email":null}}',
+            'example' => [
+                'input' => '{"id":7,"name":"Ada","skills":["math","code"],"active":true}',
+                'output' => "{\n  \"id\": 7,\n  \"name\": \"Ada\",\n  \"skills\": [\n    \"math\",\n    \"code\"\n  ],\n  \"active\": true\n}",
+            ],
+        ],
+
+        'xml-formatter' => [
+            'category' => 'formatters',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => '<?xml version="1.0"?><catalog><book id="1"><title>Clean Code</title><price currency="USD">29.99</price></book><book id="2"><title>Refactoring</title><!-- second edition --><price currency="USD">39.99</price></book></catalog>',
+            'example' => [
+                'input' => '<note><to>Ada</to><from id="7">Bob</from><body>See you at 5!</body></note>',
+                'output' => "<note>\n  <to>Ada</to>\n  <from id=\"7\">Bob</from>\n  <body>See you at 5!</body>\n</note>",
+            ],
+        ],
+
+        'sql-formatter' => [
+            'category' => 'formatters',
+            'options' => [
+                'dialect' => ['type' => 'select', 'choices' => ['sql', 'mysql', 'postgresql', 'sqlite', 'transactsql', 'plsql'], 'default' => 'sql'],
+                'keyword_case' => ['type' => 'select', 'choices' => ['upper', 'lower', 'preserve'], 'default' => 'upper'],
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => "select u.id, u.name, count(o.id) as orders from users u left join orders o on o.user_id = u.id where u.active = 1 and o.created_at > '2026-01-01' group by u.id, u.name order by orders desc limit 10;",
+            'example' => [
+                'input' => "select id, name, email from users where active = 1 and created_at > '2026-01-01' order by name;",
+                'output' => "SELECT\n  id,\n  name,\n  email\nFROM\n  users\nWHERE\n  active = 1\n  AND created_at > '2026-01-01'\nORDER BY\n  name;",
+            ],
+        ],
+
+        'code-beautifier' => [
+            'category' => 'formatters',
+            'options' => [
+                'language' => ['type' => 'select', 'choices' => ['html', 'css', 'javascript'], 'default' => 'html'],
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => '<!doctype html><html><head><title>Demo</title><style>body{margin:0;font-family:sans-serif}</style></head><body><main><h1>Hello</h1><p>Beautify <b>me</b>.</p></main><script>function hi(n){return "Hi "+n}</script></body></html>',
+            'example' => [
+                'input' => '<nav><ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li></ul></nav>',
+                'output' => "<nav>\n  <ul>\n    <li><a href=\"/\">Home</a></li>\n    <li><a href=\"/about\">About</a></li>\n  </ul>\n</nav>",
+            ],
+        ],
+
+        'data-converter' => [
+            'category' => 'converters',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv'], 'default' => 'json'],
+                'to' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv'], 'default' => 'yaml'],
+            ],
+            'sample' => '[{"id":1,"name":"Alice","role":"admin"},{"id":2,"name":"Bob","role":"editor"}]',
+            'example' => [
+                'input' => '[{"id":1,"name":"Alice","role":"admin"},{"id":2,"name":"Bob","role":"editor"}]',
+                'output' => "- id: 1\n  name: Alice\n  role: admin\n- id: 2\n  name: Bob\n  role: editor",
+            ],
+        ],
+
+        'markdown-to-html' => [
+            'category' => 'converters',
+            'preview' => 'html',
+            'options' => [],
+            'sample' => "# Release notes\n\n**Version 1.2** adds:\n\n- Dark mode\n- [Keyboard shortcuts](https://example.com)\n\n```js\nconsole.log('hello');\n```",
+            'example' => [
+                'input' => "## Hello\n\nThis is **bold** and a [link](https://example.com).\n\n- One\n- Two",
+                'output' => "<h2>Hello</h2>\n<p>This is <strong>bold</strong> and a <a href=\"https://example.com\">link</a>.</p>\n<ul>\n<li>One</li>\n<li>Two</li>\n</ul>",
+            ],
+        ],
+
+        'html-to-markdown' => [
+            'category' => 'converters',
+            'options' => [
+                'flavor' => ['type' => 'select', 'choices' => ['gfm', 'commonmark'], 'default' => 'gfm'],
+            ],
+            'sample' => '<h1>Release notes</h1><p>Version <strong>1.2</strong> adds <em>dark mode</em> and <a href="https://example.com/docs">new docs</a>.</p><ul><li>Faster search</li><li>Keyboard shortcuts<ul><li><code>Ctrl + K</code> opens the palette</li></ul></li><li><del>Legacy export</del></li></ul><pre><code class="language-js">console.log(\'hello\');</code></pre><table><thead><tr><th>Plan</th><th align="right">Price</th></tr></thead><tbody><tr><td>Free</td><td align="right">$0</td></tr><tr><td>Pro</td><td align="right">$9</td></tr></tbody></table>',
+            'example' => [
+                'input' => "<h2>Getting started</h2>\n<p>Install the <strong>CLI</strong>, then read the <a href=\"https://example.com/docs\">docs</a>.</p>\n<ol>\n  <li>Download</li>\n  <li>Run <code>setup</code></li>\n</ol>\n<table>\n  <tr><th>Command</th><th>Action</th></tr>\n  <tr><td>build</td><td>Compile</td></tr>\n</table>",
+                'output' => "## Getting started\n\nInstall the **CLI**, then read the [docs](https://example.com/docs).\n\n1. Download\n2. Run `setup`\n\n| Command | Action |\n| --- | --- |\n| build | Compile |",
+            ],
+        ],
+
+        'timestamp-converter' => [
+            'category' => 'converters',
+            'options' => [],
+            'sample' => '1767225600',
+        ],
+
+        'color-converter' => [
+            'category' => 'converters',
+            'preview' => 'color',
+            'options' => [],
+            'sample' => '#3b82f6',
+            'example' => [
+                'input' => '#3b82f6',
+                'output' => "HEX: #3b82f6\nRGB: rgb(59 130 246)\nHSL: hsl(217.2 91.2% 59.8%)\nOKLCH: oklch(62.31% 0.188 259.81)",
+            ],
+        ],
+
+        'case-converter' => [
+            'category' => 'converters',
+            'options' => [
+                'case' => ['type' => 'select', 'choices' => ['camel', 'pascal', 'snake', 'kebab', 'constant', 'title', 'sentence', 'lower', 'upper'], 'default' => 'camel'],
+            ],
+            'sample' => "user profile settings\nHTTP response code\nget_user_by_id",
+            'example' => [
+                'input' => "user profile settings\nHTTP response code\nget_user_by_id",
+                'output' => "userProfileSettings\nhttpResponseCode\ngetUserById",
+            ],
+        ],
+
+        'base64' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['encode', 'decode'], 'default' => 'encode'],
+                'url_safe' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => 'Hello, world! Xin chào! こんにちは',
+            'example' => [
+                'input' => 'Hello, world!',
+                'output' => 'SGVsbG8sIHdvcmxkIQ==',
+            ],
+        ],
+
+        'url-encoder' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['encode', 'decode'], 'default' => 'encode'],
+                'scope' => ['type' => 'select', 'choices' => ['component', 'full'], 'default' => 'component'],
+            ],
+            'sample' => 'https://example.com/search?q=café & crème&page=1',
+            'example' => [
+                'input' => 'café & crème = 100%',
+                'output' => 'caf%C3%A9%20%26%20cr%C3%A8me%20%3D%20100%25',
+            ],
+        ],
+
+        'jwt-decoder' => [
+            'category' => 'encoders',
+            'options' => [],
+            'sample' => 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2MjM5MDIyfQ.SflKxwRJSMeKKF2QT4fwpMeJf36POk6yJV_adQssw5c',
+        ],
+
+        'uuid-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'version' => ['type' => 'select', 'choices' => ['v4', 'v7', 'ulid'], 'default' => 'v4'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 500, 'default' => 5],
+                'uppercase' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'hash-generator' => [
+            'category' => 'generators',
+            'options' => [
+                'uppercase' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => 'The quick brown fox jumps over the lazy dog',
+            'example' => [
+                'input' => 'hello',
+                'output' => "MD5: 5d41402abc4b2a76b9719d911017c592\nSHA-1: aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\nSHA-256: 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824\nSHA-384: 59e1748777448c69de6b800d7a33bbfb9ff1b463e44354c3553bcdb9c666fa90125a3c79f90397bdf5f6a13de828684f\nSHA-512: 9b71d224bd62f3785d96d46ad3ea3d73319bfbc2890caadae2dff72519673ca72323c3d99ba5c11d7c7acc6e14b8c5da0c4663475c2e5c3adef46f73bcdec043",
+            ],
+        ],
+
+        'word-counter' => [
+            'category' => 'text',
+            'options' => [],
+            'sample' => "Online tools save time. They format, convert and check text in seconds.\n\nThis counter works in every language.",
+        ],
+
+    ],
+
+];

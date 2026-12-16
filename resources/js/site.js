@@ -1,0 +1,280 @@
+/**
+ * Public site entry: Alpine components for the tool workspace, home page search and the Cmd/Ctrl + K tool palette.
+ *
+ * Each tool lives in ./tools/{slug}.js and is loaded on demand, so every tool
+ * page only downloads its own code. A tool module exports:
+ *
+ *   transform(input, options, context) -> string | { output, preview } | Promise of either
+ *   extension(options) -> file extension for downloads (optional)
+ */
+const toolModules = import.meta.glob('./tools/*.js');
+
+const DEBOUNCE_MS = 150;
+
+/**
+ * @param {Record<string, string>} labels
+ * @returns {(key: string, replacements?: Record<string, string|number>) => string}
+ */
+function translator(labels) {
+    return (key, replacements = {}) => {
+        let text = labels[key] ?? key;
+
+        for (const [name, value] of Object.entries(replacements)) {
+            text = text.replaceAll(`:${name}`, String(value));
+        }
+
+        return text;
+    };
+}
+
+function toolWorkspace(config) {
+    return {
+        input: '',
+        output: '',
+        error: '',
+        preview: null,
+        copied: false,
+        loading: true,
+        options: { ...config.options },
+        module: null,
+        runId: 0,
+        timer: null,
+
+        async init() {
+            const load = toolModules[`./tools/${config.slug}.js`];
+
+            if (!load) {
+                this.error = `Missing tool module: ${config.slug}`;
+                this.loading = false;
+
+                return;
+            }
+
+            this.module = await load();
+            this.loading = false;
+
+            this.$watch('input', () => this.schedule());
+            this.$watch('options', () => this.schedule());
+
+            if (!config.hasInput) {
+                this.run();
+            }
+        },
+
+        schedule() {
+            clearTimeout(this.timer);
+            this.timer = setTimeout(() => this.run(), DEBOUNCE_MS);
+        },
+
+        async run() {
+            if (!this.module) {
+                return;
+            }
+
+            const runId = ++this.runId;
+
+            if (config.hasInput && this.input.trim() === '') {
+                this.output = '';
+                this.error = '';
+                this.preview = null;
+
+                return;
+            }
+
+            try {
+                const context = { locale: config.locale, t: translator(config.labels) };
+                const result = await this.module.transform(this.input, { ...this.options }, context);
+
+                if (runId !== this.runId) {
+                    return;
+                }
+
+                this.output = typeof result === 'string' ? result : result.output;
+                this.preview = typeof result === 'string' ? null : (result.preview ?? null);
+                this.error = '';
+            } catch (exception) {
+                if (runId !== this.runId) {
+                    return;
+                }
+
+                this.output = '';
+                this.preview = null;
+                this.error = exception instanceof Error ? exception.message : String(exception);
+            }
+        },
+
+        loadSample() {
+            this.input = config.sample ?? '';
+        },
+
+        /** Read a local file into the input. The file never leaves the browser. */
+        async openFile(event) {
+            const file = event.target.files?.[0];
+
+            if (!file) {
+                return;
+            }
+
+            this.input = await file.text();
+            event.target.value = '';
+        },
+
+        clear() {
+            this.input = '';
+            this.$refs.input?.focus();
+        },
+
+        swap() {
+            const previousOutput = this.output;
+
+            if ('from' in this.options && 'to' in this.options) {
+                [this.options.from, this.options.to] = [this.options.to, this.options.from];
+            }
+
+            if (this.options.mode === 'encode' || this.options.mode === 'decode') {
+                this.options.mode = this.options.mode === 'encode' ? 'decode' : 'encode';
+            }
+
+            this.input = previousOutput;
+        },
+
+        async copy() {
+            if (this.output === '') {
+                return;
+            }
+
+            await navigator.clipboard.writeText(this.output);
+            this.copied = true;
+            setTimeout(() => (this.copied = false), 1500);
+        },
+
+        download() {
+            if (this.output === '') {
+                return;
+            }
+
+            const extension = this.module?.extension?.(this.options) ?? 'txt';
+            const url = URL.createObjectURL(new Blob([this.output], { type: 'text/plain;charset=utf-8' }));
+            const link = Object.assign(document.createElement('a'), {
+                href: url,
+                download: `${config.slug}.${extension}`,
+            });
+
+            link.click();
+            URL.revokeObjectURL(url);
+        },
+    };
+}
+
+function toolSearch() {
+    return {
+        query: '',
+
+        matches(name) {
+            return name.toLocaleLowerCase().includes(this.query.trim().toLocaleLowerCase());
+        },
+    };
+}
+
+/**
+ * Site-wide quick search over every tool (Cmd/Ctrl + K). Items are rendered
+ * server-side with a lowercase data-search string; this only filters them.
+ */
+function toolPalette() {
+    return {
+        open: false,
+        query: '',
+        active: 0,
+
+        init() {
+            window.addEventListener('keydown', (event) => {
+                if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k') {
+                    event.preventDefault();
+                    this.open ? this.hide() : this.show();
+                }
+            });
+        },
+
+        show() {
+            this.query = '';
+            this.active = 0;
+            this.open = true;
+            this.$nextTick(() => this.$refs.search.focus());
+        },
+
+        hide() {
+            this.open = false;
+        },
+
+        matches(item) {
+            const terms = this.query.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
+
+            return terms.every((term) => item.dataset.search.includes(term));
+        },
+
+        results() {
+            return [...this.$refs.list.querySelectorAll('[data-palette-item]')].filter((item) => this.matches(item));
+        },
+
+        isActive(item) {
+            return this.results()[this.active] === item;
+        },
+
+        activate(item) {
+            this.active = Math.max(0, this.results().indexOf(item));
+        },
+
+        move(step) {
+            const count = this.results().length;
+
+            if (count === 0) {
+                return;
+            }
+
+            this.active = (this.active + step + count) % count;
+            this.$nextTick(() => this.results()[this.active]?.scrollIntoView({ block: 'nearest' }));
+        },
+
+        go() {
+            const link = this.results()[this.active]?.querySelector('a');
+
+            if (link) {
+                window.location.assign(link.href);
+            }
+        },
+    };
+}
+
+/**
+ * Character, line and byte counts shown under each workspace pane.
+ *
+ * @param {string} text
+ * @returns {{ characters: number, lines: number, bytes: number }}
+ */
+function textStats(text) {
+    return {
+        characters: [...text].length,
+        lines: text === '' ? 0 : text.split('\n').length,
+        bytes: new TextEncoder().encode(text).length,
+    };
+}
+
+/**
+ * @param {number} bytes
+ * @returns {string}
+ */
+function formatBytes(bytes) {
+    if (bytes < 1024) {
+        return `${bytes} B`;
+    }
+
+    return bytes < 1024 * 1024 ? `${(bytes / 1024).toFixed(1)} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}
+
+document.addEventListener('alpine:init', () => {
+    window.Alpine.data('toolWorkspace', toolWorkspace);
+    window.Alpine.data('toolSearch', toolSearch);
+    window.Alpine.data('toolPalette', toolPalette);
+    window.Alpine.magic('stats', () => textStats);
+    window.Alpine.magic('bytes', () => formatBytes);
+});

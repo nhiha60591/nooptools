@@ -1,0 +1,103 @@
+<?php
+
+use Illuminate\Support\Collection;
+
+describe('redirectToLocale', function () {
+    it('redirects to the browser preferred locale', function () {
+        $this->get('/', ['Accept-Language' => 'vi-VN,vi;q=0.9,en;q=0.8'])
+            ->assertRedirect('/vi');
+    });
+
+    it('prefers the remembered locale over the browser preference', function () {
+        $this->withCookie('locale', 'es')
+            ->get('/', ['Accept-Language' => 'ja'])
+            ->assertRedirect('/es');
+    });
+
+    it('falls back to the first supported locale when nothing matches', function () {
+        $this->get('/', ['Accept-Language' => 'de-DE'])
+            ->assertRedirect('/en');
+    });
+});
+
+describe('index', function () {
+    it('lists every tool on the home page', function () {
+        $response = $this->get('/en');
+
+        $response->assertOk();
+
+        foreach (array_keys(config('tools.tools')) as $slug) {
+            $response->assertSee(url("/en/{$slug}"));
+        }
+    });
+});
+
+describe('category', function () {
+    it('lists only the tools in that category', function () {
+        /* Every page links to every tool through the search palette, so check the listed tools, not the HTML. */
+        $this->get('/en/encoders')
+            ->assertOk()
+            ->assertSee(url('/en/base64'))
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'url-encoder', 'jwt-decoder']);
+    });
+
+    it('returns 404 for an unknown category', function () {
+        $this->get('/en/not-a-category')->assertNotFound();
+    });
+});
+
+describe('sitemap', function () {
+    it('lists every tool in every locale as xml', function () {
+        $response = $this->get('/sitemap.xml');
+
+        $response->assertOk()->assertHeader('Content-Type', 'application/xml');
+
+        foreach (array_keys(config('tools.tools')) as $slug) {
+            foreach (array_keys(config('app.supported_locales')) as $locale) {
+                $response->assertSee('<loc>'.url("/{$locale}/{$slug}").'</loc>', escape: false);
+            }
+        }
+    });
+});
+
+describe('robots', function () {
+    it('allows crawling and points to the sitemap in production', function () {
+        app()->detectEnvironment(fn (): string => 'production');
+
+        $response = $this->get('/robots.txt');
+
+        $response->assertOk()
+            ->assertHeader('Content-Type', 'text/plain; charset=UTF-8')
+            ->assertSee('Disallow: /dashboard')
+            ->assertSee('Sitemap: '.url('/sitemap.xml'))
+            ->assertDontSee("Disallow: /\n", escape: false);
+    });
+
+    it('blocks all crawling outside production', function () {
+        $response = $this->get('/robots.txt');
+
+        $response->assertOk()
+            ->assertSee("Disallow: /\n", escape: false)
+            ->assertDontSee('Sitemap:');
+    });
+});
+
+describe('meta tags', function () {
+    it('shares a social preview image and the locale on public pages', function () {
+        $response = $this->get('/ja');
+
+        $response->assertOk()
+            ->assertSee('<meta property="og:image" content="'.asset('og-image.png').'" />', escape: false)
+            ->assertSee('<meta name="twitter:card" content="summary_large_image" />', escape: false)
+            ->assertSee('<meta property="og:locale" content="ja_JP" />', escape: false)
+            ->assertSee('<meta property="og:locale:alternate" content="en_US" />', escape: false)
+            ->assertSee('<link rel="manifest" href="/site.webmanifest">', escape: false)
+            ->assertDontSee('noindex');
+    });
+
+    it('keeps auth pages out of search results', function () {
+        $this->get('/login')
+            ->assertOk()
+            ->assertSee('<meta name="robots" content="noindex, nofollow" />', escape: false);
+    });
+});

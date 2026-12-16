@@ -1,0 +1,35 @@
+<?php
+
+use App\Http\Controllers\SiteController;
+use App\Http\Controllers\ToolController;
+use App\Http\Middleware\SetLocale;
+use App\Support\Locales;
+use App\Tools\ToolRegistry;
+use Illuminate\Support\Facades\Route;
+
+Route::get('/', [SiteController::class, 'redirectToLocale'])->name('home');
+Route::get('sitemap.xml', [SiteController::class, 'sitemap'])->name('sitemap');
+Route::get('robots.txt', [SiteController::class, 'robots'])->name('robots');
+
+Route::prefix('{locale}')
+    ->whereIn('locale', Locales::codes())
+    ->middleware(SetLocale::class)
+    ->group(function (): void {
+        $registry = app(ToolRegistry::class);
+
+        Route::get('/', [SiteController::class, 'index'])->name('site.home');
+
+        Route::get('{category}', [SiteController::class, 'category'])
+            ->whereIn('category', $registry->categories()->keys()->all())
+            ->name('site.category');
+
+        Route::get('{tool}', [ToolController::class, 'show'])
+            ->whereIn('tool', $registry->tools()->keys()->all())
+            ->name('tools.show');
+    });
+
+Route::middleware(['auth', 'verified'])->group(function () {
+    Route::view('dashboard', 'dashboard')->name('dashboard');
+});
+
+require __DIR__.'/settings.php';

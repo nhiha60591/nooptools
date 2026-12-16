@@ -1,0 +1,86 @@
+<?php
+
+namespace App\Http\Controllers;
+
+use App\Http\Middleware\SetLocale;
+use App\Support\Locales;
+use App\Support\LocalizedUrls;
+use App\Tools\ToolRegistry;
+use Illuminate\Http\RedirectResponse;
+use Illuminate\Http\Request;
+use Illuminate\Http\Response;
+use Illuminate\View\View;
+
+class SiteController extends Controller
+{
+    public function __construct(private ToolRegistry $registry) {}
+
+    /**
+     * Send visitors of "/" to their remembered or preferred locale.
+     */
+    public function redirectToLocale(Request $request): RedirectResponse
+    {
+        $supported = Locales::codes();
+        $remembered = $request->cookie(SetLocale::COOKIE);
+
+        $locale = is_string($remembered) && Locales::isSupported($remembered)
+            ? $remembered
+            : $request->getPreferredLanguage($supported);
+
+        return redirect()->route('site.home', ['locale' => $locale ?? $supported[0]]);
+    }
+
+    public function index(): View
+    {
+        return view('site.home', [
+            'categories' => $this->registry->categories(),
+            'registry' => $this->registry,
+            'alternates' => LocalizedUrls::for('site.home'),
+        ]);
+    }
+
+    public function category(string $category): View
+    {
+        $toolCategory = $this->registry->findCategory($category);
+
+        abort_if($toolCategory === null, 404);
+
+        return view('site.category', [
+            'category' => $toolCategory,
+            'tools' => $this->registry->inCategory($category),
+            'alternates' => LocalizedUrls::for('site.category', ['category' => $category]),
+        ]);
+    }
+
+    /**
+     * Crawler rules: open in production with a sitemap link, closed everywhere else
+     * so staging and preview environments never get indexed.
+     */
+    public function robots(): Response
+    {
+        $lines = app()->isProduction()
+            ? ['User-agent: *', 'Disallow: /dashboard', 'Disallow: /settings', '', 'Sitemap: '.route('sitemap')]
+            : ['User-agent: *', 'Disallow: /'];
+
+        return response(implode("\n", $lines)."\n")
+            ->header('Content-Type', 'text/plain; charset=UTF-8');
+    }
+
+    /**
+     * XML sitemap listing every public page in every locale, with hreflang alternates.
+     */
+    public function sitemap(): Response
+    {
+        $pages = collect([LocalizedUrls::for('site.home')])
+            ->merge($this->registry->categories()->keys()->map(
+                fn (string $slug): array => LocalizedUrls::for('site.category', ['category' => $slug]),
+            ))
+            ->merge($this->registry->tools()->keys()->map(
+                fn (string $slug): array => LocalizedUrls::for('tools.show', ['tool' => $slug]),
+            ));
+
+        return response()
+            ->view('site.sitemap', ['pages' => $pages])
+            ->header('Content-Type', 'application/xml');
+    }
+}

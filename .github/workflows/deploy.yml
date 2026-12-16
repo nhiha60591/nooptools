@@ -1,0 +1,99 @@
+name: deploy
+
+on:
+  workflow_run:
+    workflows: [tests]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: Branch, tag or commit SHA to deploy
+        required: true
+        default: main
+
+permissions:
+  contents: read
+
+# deploy.sh has no lock: never run two deploys at once, and never cancel one halfway.
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    # Only deploy commits pushed to main whose tests passed (or a manual run).
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    environment:
+      name: production
+      url: ${{ vars.SITE_URL }}
+
+    env:
+      DEPLOY_REF: ${{ github.event_name == 'workflow_dispatch' && inputs.ref || github.event.workflow_run.head_sha }}
+      DEPLOY_HOST: ${{ vars.DEPLOY_HOST }}
+      DEPLOY_USER: ${{ vars.DEPLOY_USER || 'deploy' }}
+      DEPLOY_PORT: ${{ vars.DEPLOY_PORT || '22' }}
+      DEPLOY_PATH: ${{ vars.DEPLOY_PATH || '/var/www/nooptools' }}
+      SITE_URL: ${{ vars.SITE_URL }}
+
+    steps:
+      - name: Check configuration
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          missing=0
+          for name in DEPLOY_HOST SITE_URL DEPLOY_SSH_KEY DEPLOY_KNOWN_HOSTS; do
+            if [ -z "${!name}" ]; then echo "::error::$name is not set in the production environment"; missing=1; fi
+          done
+          if ! [[ "$DEPLOY_REF" =~ ^[A-Za-z0-9._/-]+$ ]]; then echo "::error::Invalid ref: $DEPLOY_REF"; missing=1; fi
+          exit $missing
+
+      - name: Set up SSH
+        env:
+          SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN_HOSTS" > ~/.ssh/known_hosts
+          cat > ~/.ssh/config <<EOF
+          Host production
+            HostName $DEPLOY_HOST
+            User $DEPLOY_USER
+            Port $DEPLOY_PORT
+            IdentityFile ~/.ssh/deploy_key
+            IdentitiesOnly yes
+            StrictHostKeyChecking yes
+            ServerAliveInterval 30
+          EOF
+
+      - name: Deploy ${{ env.DEPLOY_REF }}
+        run: ssh production "$DEPLOY_PATH/deploy.sh '$DEPLOY_REF'"
+
+      - name: Smoke test
+        run: |
+          set -euo pipefail
+          curl -fsS --retry 3 --retry-delay 5 -o /dev/null "$SITE_URL/up"
+          echo "✓ /up is healthy"
+
+          robots=$(curl -fsS "$SITE_URL/robots.txt")
+          echo "$robots"
+          if ! grep -q '^Sitemap: ' <<< "$robots" || grep -qx 'Disallow: /' <<< "$robots"; then
+            echo "::error::robots.txt blocks crawlers or has no sitemap. Is APP_ENV=production on the server?"
+            exit 1
+          fi
+
+          curl -fsS -o /dev/null "$SITE_URL/sitemap.xml"
+          echo "✓ robots.txt and sitemap.xml are OK"
+
+      - name: Clean up SSH key
+        if: always()
+        run: rm -f ~/.ssh/deploy_key
