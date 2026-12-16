@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\View;
 /**
  * A single public tool, defined in config/tools.php.
  *
- * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number', default: string|int|bool, choices?: list<string>, min?: int, max?: int}
+ * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text', default: string|int|bool, choices?: list<string>, min?: int, max?: int, secret?: bool}
  * @phpstan-type ToolExample array{input: string, output: string}
  */
 final readonly class Tool
@@ -23,6 +23,7 @@ final readonly class Tool
         public array $options = [],
         public ?string $sample = null,
         public bool $hasInput = true,
+        public string $inputType = 'text',
         public bool $isSwappable = false,
         public ?string $preview = null,
         public ?array $example = null,
@@ -31,7 +32,9 @@ final readonly class Tool
     /**
      * Build a tool from its config/tools.php entry.
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool, swappable?: bool, preview?: string|null, example?: ToolExample|null}  $definition
+     * "input" is true (text), false (no input, e.g. generators) or "image" (an image file read as a data URL).
+     *
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image', swappable?: bool, preview?: string|null, example?: ToolExample|null}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -40,7 +43,8 @@ final readonly class Tool
             category: $definition['category'],
             options: $definition['options'] ?? [],
             sample: $definition['sample'] ?? null,
-            hasInput: $definition['input'] ?? true,
+            hasInput: ($definition['input'] ?? true) !== false,
+            inputType: ($definition['input'] ?? true) === 'image' ? 'image' : 'text',
             isSwappable: $definition['swappable'] ?? false,
             preview: $definition['preview'] ?? null,
             example: $definition['example'] ?? null,

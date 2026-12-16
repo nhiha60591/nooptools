@@ -84,3 +84,18 @@ it('shows a tree preview tool in a tree pane instead of an output text area', fu
         ->assertSee('x-model="output"', escape: false)
         ->assertDontSee('data-tool-preview', escape: false);
 });
+
+it('shows an image drop zone instead of a text area for an image input tool', function () {
+    $this->get('/en/image-to-base64')
+        ->assertOk()
+        ->assertSee('accept="image/*"', escape: false)
+        ->assertSee('Drop an image here or click to choose one')
+        ->assertDontSee('x-model="input"', escape: false);
+});
+
+it('masks a secret text option as a password field', function () {
+    $this->get('/en/encrypt-decrypt')
+        ->assertOk()
+        ->assertSee('type="password"', escape: false)
+        ->assertSee('x-model="options.password"', escape: false);
+});

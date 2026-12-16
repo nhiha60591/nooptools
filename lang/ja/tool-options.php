@@ -18,6 +18,12 @@ return [
 
     'flavor' => '形式',
 
+    'header' => '1行目を見出しにする',
+    'base' => '基準フォントサイズ (px)',
+    'password' => 'パスワード',
+    'category' => 'カテゴリ',
+    'format' => '形式',
+
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
@@ -33,5 +39,23 @@ return [
         'decode' => 'デコード',
         'component' => 'URLコンポーネント',
         'full' => 'URL全体',
+        'auto' => '自動判定',
+        'decimal' => '10進数',
+        'hex' => '16進数',
+        'binary' => '2進数',
+        'octal' => '8進数',
+        'base64' => 'Base64のみ',
+        'encrypt' => '暗号化',
+        'decrypt' => '復号',
+        'all' => 'すべて',
+        'smileys' => '顔',
+        'people' => '人と手',
+        'animals' => '動物と自然',
+        'food' => '食べ物と飲み物',
+        'travel' => '旅行と場所',
+        'activities' => 'アクティビティ',
+        'objects' => '物',
+        'symbols' => '記号',
+        'flags' => '国旗',
     ],
 ];

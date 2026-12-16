@@ -28,14 +28,6 @@ return [
         'labels' => [
             'invalid' => 'JSON no válido',
             'location' => 'línea :line, columna :column',
-            'expand_all' => 'Expandir todo',
-            'collapse_all' => 'Contraer todo',
-            'search' => 'Buscar claves y valores',
-            'matches' => ':count coincidencias',
-            'no_matches' => 'Sin coincidencias',
-            'select_node' => 'Haz clic en un nodo para ver su ruta',
-            'copy_path' => 'Copiar ruta',
-            'empty' => 'Pega JSON a la izquierda para verlo como árbol.',
         ],
     ],
 
@@ -248,6 +240,198 @@ return [
             'lines' => 'Líneas',
             'reading_time' => 'Tiempo de lectura',
             'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Visor XML',
+        'title' => 'Visor XML en línea: explora XML como árbol',
+        'description' => 'Visualiza XML como un árbol plegable con atributos, búsqueda y rutas. También lo formatea y valida.',
+        'faq' => [
+            ['question' => '¿Se envía mi XML a un servidor?', 'answer' => 'No. El XML se analiza y se dibuja como árbol en tu navegador.'],
+            ['question' => '¿Cómo se muestran los atributos?', 'answer' => 'Los atributos aparecen como claves que empiezan por @, como @id. El texto mezclado con elementos aparece como #text.'],
+        ],
+        'labels' => [
+            'invalid' => 'XML no válido',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Visor HTML',
+        'title' => 'Visor HTML en línea: previsualiza y embellece HTML',
+        'description' => 'Pega HTML para verlo renderizado y bien indentado. Los scripts se bloquean, así que la vista previa es segura.',
+        'faq' => [
+            ['question' => '¿Se ejecuta el JavaScript de mi HTML?', 'answer' => 'No. La vista previa es un marco aislado sin scripts, así que el código pegado no puede ejecutarse ni acceder a esta página.'],
+            ['question' => '¿Se sube mi HTML?', 'answer' => 'No. El formato y la vista previa se hacen en tu navegador.'],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Validador CSS',
+        'title' => 'Validador CSS en línea: busca errores en CSS',
+        'description' => 'Encuentra propiedades desconocidas, valores no válidos, selectores incorrectos y llaves sin cerrar, con número de línea.',
+        'faq' => [
+            ['question' => '¿Cómo decide el validador qué es válido?', 'answer' => 'Consulta el motor CSS de tu navegador. Se informa de cualquier propiedad o valor que tu navegador no admita, así que los resultados siguen a los navegadores modernos.'],
+            ['question' => '¿Por qué se marca una propiedad con prefijo?', 'answer' => 'Prefijos como -moz- solo funcionan en un navegador. Si tu navegador no la conoce, aparece en la lista para que compruebes si aún hace falta.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Tu navegador no puede comprobar CSS.',
+            'missing_colon' => 'Se esperaba "propiedad: valor" y se encontró ":text"',
+            'empty_value' => '":property" no tiene valor',
+            'unknown_property' => 'Propiedad desconocida ":property"',
+            'unknown_vendor_property' => 'Este navegador no admite la propiedad con prefijo ":property"',
+            'invalid_value' => 'Valor no válido para ":property": :value',
+            'unknown_at_rule' => 'Regla @ desconocida :name',
+            'missing_selector' => 'A una regla le falta el selector',
+            'invalid_selector' => 'Selector no válido ":selector"',
+            'unexpected_brace' => '"}" inesperada sin bloque abierto',
+            'unexpected_text' => 'Texto inesperado ":text"',
+            'unclosed_block' => 'El bloque abierto aquí nunca se cierra',
+            'valid' => 'No se encontraron errores.',
+            'summary' => 'Se revisaron :rules reglas y :declarations declaraciones.',
+            'found' => 'Se encontraron :count problemas',
+            'line' => 'Línea :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel a tabla HTML',
+        'title' => 'Convertidor de Excel a tabla HTML en línea',
+        'description' => 'Pega celdas de Excel o Google Sheets, o CSV, y obtén una tabla HTML limpia con vista previa.',
+        'faq' => [
+            ['question' => '¿Puedo subir un archivo .xlsx?', 'answer' => 'No directamente. Selecciona las celdas en Excel, cópialas y pégalas aquí. También puedes abrir un archivo CSV.'],
+            ['question' => '¿Se escapa el HTML?', 'answer' => 'Sí. Caracteres como < y & se escapan, así que la tabla muestra exactamente lo que pegaste.'],
+        ],
+        'labels' => [
+            'empty' => 'No se encontraron filas',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Conversor de bases numéricas',
+        'title' => 'Hexadecimal a decimal, decimal a hexadecimal y binario',
+        'description' => 'Convierte números entre decimal, hexadecimal, binario y octal. Admite números muy grandes y negativos.',
+        'faq' => [
+            ['question' => '¿Cómo sabe en qué base escribí?', 'answer' => 'Usa un prefijo: 0x para hexadecimal, 0b para binario, 0o para octal. Sin prefijo, solo dígitos es decimal y letras A-F es hexadecimal. También puedes elegir la base en Desde.'],
+            ['question' => '¿Hay un límite de tamaño?', 'answer' => 'En la práctica no. Los números se tratan como enteros grandes y se conserva cada dígito.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número válido: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binario',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Conversor de REM a PX',
+        'title' => 'Conversor de REM a PX y de PX a REM',
+        'description' => 'Convierte rem a px y px a rem con cualquier tamaño de fuente base. Sirve para valores sueltos y bloques CSS.',
+        'faq' => [
+            ['question' => '¿Qué tamaño base debo usar?', 'answer' => 'Los navegadores usan 16px por defecto, así que 1rem = 16px. Cámbialo si tu sitio define otro tamaño en el elemento html.'],
+            ['question' => '¿Puedo pegar CSS?', 'answer' => 'Sí. Se convierte cada valor rem (o px, en el otro sentido) del texto y el resto se mantiene.'],
+        ],
+        'labels' => [
+            'invalid_base' => 'El tamaño base debe ser mayor que 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Generador de tonos de color',
+        'title' => 'Generador de tintes, sombras y tonos desde HEX',
+        'description' => 'Crea tintes, sombras y tonos de cualquier color HEX, RGB o HSL en pasos del 10%. Haz clic en una muestra para copiarla.',
+        'faq' => [
+            ['question' => '¿Qué diferencia hay entre tintes, sombras y tonos?', 'answer' => 'Un tinte añade blanco, una sombra añade negro y un tono añade gris. Cada fila va de tu color a la mezcla pura en pasos del 10%.'],
+            ['question' => '¿Qué formatos de color puedo usar?', 'answer' => 'HEX (#3b82f6), rgb(), hsl() y oklch().'],
+        ],
+        'labels' => [
+            'invalid' => 'Color no válido. Prueba #3b82f6, rgb(59 130 246) o hsl(217 91% 60%).',
+            'tints' => 'Tintes',
+            'shades' => 'Sombras',
+            'tones' => 'Tonos',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Imagen a Base64',
+        'title' => 'Convertidor de imagen a Base64 en línea',
+        'description' => 'Convierte una imagen en data URL Base64, fondo CSS, etiqueta img de HTML o Markdown. Funciona sin conexión.',
+        'faq' => [
+            ['question' => '¿Se sube mi imagen?', 'answer' => 'No. Tu navegador lee el archivo y nunca sale de tu dispositivo.'],
+            ['question' => '¿Cuándo conviene incrustar una imagen en Base64?', 'answer' => 'Para iconos e imágenes pequeñas, para ahorrar una petición. Base64 ocupa un tercio más que el archivo, así que usa archivos normales para imágenes grandes.'],
+        ],
+        'labels' => [
+            'invalid' => 'No se pudo leer este archivo como imagen',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 a imagen',
+        'title' => 'Decodificador de Base64 a imagen en línea',
+        'description' => 'Pega Base64 o una data URL para ver la imagen, su tamaño y descargarla como archivo.',
+        'faq' => [
+            ['question' => '¿Necesito el prefijo data:image/...?', 'answer' => 'No. También funciona Base64 sin prefijo. El tipo de imagen se detecta por los primeros bytes del archivo.'],
+            ['question' => '¿Qué formatos se admiten?', 'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO y AVIF, siempre que tu navegador pueda mostrarlos.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es Base64 válido',
+            'not_image' => 'Este Base64 no contiene una imagen que tu navegador pueda mostrar',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binario a texto',
+        'title' => 'Convertidor de binario a texto y ASCII en línea',
+        'description' => 'Convierte binario, hexadecimal, octal o códigos ASCII decimales a texto y viceversa. Admite UTF-8 y emoji.',
+        'faq' => [
+            ['question' => '¿Qué hace el formato decimal?', 'answer' => 'Lee y escribe códigos de carácter, como 72 105 para "Hi". Son los códigos ASCII del texto en inglés y los puntos de código Unicode para el resto.'],
+            ['question' => '¿Necesito espacios entre bytes?', 'answer' => 'No. Una secuencia larga como 0100100001101001 se divide en bytes de 8 bits automáticamente.'],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" no es válido para este formato',
+            'byte_range' => '":token" es mayor que un byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Cifrar y descifrar texto',
+        'title' => 'Cifra y descifra texto en línea con AES-256',
+        'description' => 'Cifra texto con una contraseña usando AES-256-GCM y descífralo con la misma contraseña.',
+        'faq' => [
+            ['question' => '¿Qué tan seguro es el cifrado?', 'answer' => 'Usa AES-256-GCM. La clave se obtiene de tu contraseña con PBKDF2-SHA-256, 250.000 rondas y una sal aleatoria, así que lo más importante es una contraseña larga.'],
+            ['question' => '¿Por qué el resultado cambia cada vez?', 'answer' => 'Cada vez se usan una sal y un IV aleatorios nuevos, así que el mismo texto nunca da el mismo resultado. Cualquiera de ellos se puede descifrar.'],
+            ['question' => '¿Puedo descifrar texto de otras herramientas?', 'answer' => 'Solo el texto creado con esta herramienta. Otras usan formatos distintos.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Tu navegador no admite el cifrado aquí. Usa una página segura (https).',
+            'password_required' => 'Introduce una contraseña',
+            'invalid' => 'Este texto no fue cifrado con esta herramienta',
+            'wrong_password' => 'Contraseña incorrecta o el texto se modificó',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Generador de emojis aleatorios',
+        'title' => 'Generador de emojis aleatorios',
+        'description' => 'Obtén emojis aleatorios de todas las categorías o solo caras, animales, comida, banderas y más.',
+        'faq' => [
+            ['question' => '¿Son realmente aleatorios?', 'answer' => 'Sí. Se usa el generador de números aleatorios seguro de tu navegador.'],
+            ['question' => '¿Por qué algunos emojis se ven distintos?', 'answer' => 'Cada sistema dibuja los emojis con su propia fuente, así que se ven algo diferentes en Apple, Android y Windows.'],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Números a letras',
+        'title' => 'Convertidor de números a letras en línea',
+        'description' => 'Escribe números con letras en inglés, español, vietnamita o japonés, incluidos decimales.',
+        'faq' => [
+            ['question' => '¿Qué tan grande puede ser el número?', 'answer' => 'Hasta 30 dígitos, con los decimales que quieras.'],
+            ['question' => '¿Cómo se leen los decimales?', 'answer' => 'Dígito a dígito después de la coma, por ejemplo "tres coma uno cuatro" para 3.14.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'too_large' => 'Los números pueden tener como máximo :digits dígitos',
         ],
     ],
 

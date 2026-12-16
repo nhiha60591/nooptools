@@ -42,6 +42,7 @@
         'options' => $tool->defaultOptions(),
         'sample' => $tool->sample,
         'hasInput' => $tool->hasInput,
+        'inputType' => $tool->inputType,
         'labels' => $tool->labels(),
     ];
 
@@ -128,6 +129,18 @@
                                 {{ $tool->optionLabel($key) }}
                                 <input id="{{ $fieldId }}" type="number" x-model.number="options.{{ $key }}" min="{{ $option['min'] }}" max="{{ $option['max'] }}" class="{{ $numberClasses }}" />
                             </label>
+                        @elseif ($option['type'] === 'text')
+                            <label for="{{ $fieldId }}" class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+                                {{ $tool->optionLabel($key) }}
+                                <input
+                                    id="{{ $fieldId }}"
+                                    type="{{ ($option['secret'] ?? false) ? 'password' : 'text' }}"
+                                    x-model="options.{{ $key }}"
+                                    autocomplete="off"
+                                    spellcheck="false"
+                                    class="{{ $numberClasses }} w-48"
+                                />
+                            </label>
                         @else
                             <label for="{{ $fieldId }}" class="flex cursor-pointer items-center gap-2.5 text-sm text-zinc-600 select-none dark:text-zinc-300">
                                 <span class="relative inline-flex shrink-0">
@@ -151,7 +164,7 @@
                                 {{ __('Input') }}
                             </label>
                             <div class="flex gap-1">
-                                <input type="file" x-ref="file" class="sr-only" tabindex="-1" aria-hidden="true" x-on:change="openFile($event)" />
+                                <input type="file" x-ref="file" class="sr-only" tabindex="-1" aria-hidden="true" x-on:change="openFile($event)" @if ($tool->inputType === 'image') accept="image/*" @endif />
                                 <flux:button size="xs" variant="ghost" icon="folder-open" x-on:click="$refs.file.click()">{{ __('Open file') }}</flux:button>
                                 @if ($tool->sample !== null)
                                     <flux:button size="xs" variant="ghost" icon="light-bulb" x-on:click="loadSample()">{{ __('Sample') }}</flux:button>
@@ -159,21 +172,46 @@
                                 <flux:button size="xs" variant="ghost" icon="x-mark" x-on:click="clear()">{{ __('Clear') }}</flux:button>
                             </div>
                         </div>
-                        <textarea
-                            id="tool-input"
-                            x-ref="input"
-                            x-model="input"
-                            class="tool-pane flex-1"
-                            spellcheck="false"
-                            autocomplete="off"
-                            autocapitalize="off"
-                            placeholder="{{ __('Paste or type here…') }}"
-                        ></textarea>
-                        <div class="flex h-9 items-center gap-3 border-t border-zinc-200/80 px-4 text-xs text-zinc-400 tabular-nums dark:border-zinc-800 dark:text-zinc-500">
-                            <span>{{ __('Characters') }}: <span x-text="$stats(input).characters.toLocaleString()">0</span></span>
-                            <span>{{ __('Lines') }}: <span x-text="$stats(input).lines.toLocaleString()">0</span></span>
-                            <span x-text="$bytes($stats(input).bytes)">0 B</span>
-                        </div>
+                        @if ($tool->inputType === 'image')
+                            {{-- Image tools: drop or pick a file; it is read in the browser as a data URL. --}}
+                            <button
+                                type="button"
+                                id="tool-input"
+                                class="group m-4 flex min-h-72 flex-1 flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-zinc-300 p-6 text-center transition hover:border-indigo-400 hover:bg-indigo-50/40 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-[26rem] dark:border-zinc-700 dark:hover:border-indigo-500/60 dark:hover:bg-indigo-500/5"
+                                x-data="{ dragging: false }"
+                                x-bind:class="dragging && 'border-indigo-500 bg-indigo-50/60 dark:bg-indigo-500/10'"
+                                x-on:click="$refs.file.click()"
+                                x-on:dragover.prevent="dragging = true"
+                                x-on:dragleave="dragging = false"
+                                x-on:drop.prevent="dragging = false; openFile($event)"
+                            >
+                                <template x-if="input">
+                                    <img x-bind:src="input" alt="" class="max-h-64 max-w-full rounded-lg object-contain shadow-sm ring-1 ring-black/5" />
+                                </template>
+                                <flux:icon.photo x-show="! input" class="size-10 text-zinc-300 transition group-hover:text-indigo-400 dark:text-zinc-600" />
+                                <span class="text-sm font-medium text-zinc-700 dark:text-zinc-200" x-text="fileName || {{ \Illuminate\Support\Js::from(__('Drop an image here or click to choose one')) }}"></span>
+                                <span class="text-xs text-zinc-400 dark:text-zinc-500">PNG, JPG, GIF, WebP, SVG</span>
+                            </button>
+                            <div class="flex h-9 items-center gap-3 border-t border-zinc-200/80 px-4 text-xs text-zinc-400 tabular-nums dark:border-zinc-800 dark:text-zinc-500">
+                                <span x-show="input" x-text="$bytes(Math.floor((input.length - input.indexOf(',') - 1) * 3 / 4))"></span>
+                            </div>
+                        @else
+                            <textarea
+                                id="tool-input"
+                                x-ref="input"
+                                x-model="input"
+                                class="tool-pane flex-1"
+                                spellcheck="false"
+                                autocomplete="off"
+                                autocapitalize="off"
+                                placeholder="{{ __('Paste or type here…') }}"
+                            ></textarea>
+                            <div class="flex h-9 items-center gap-3 border-t border-zinc-200/80 px-4 text-xs text-zinc-400 tabular-nums dark:border-zinc-800 dark:text-zinc-500">
+                                <span>{{ __('Characters') }}: <span x-text="$stats(input).characters.toLocaleString()">0</span></span>
+                                <span>{{ __('Lines') }}: <span x-text="$stats(input).lines.toLocaleString()">0</span></span>
+                                <span x-text="$bytes($stats(input).bytes)">0 B</span>
+                            </div>
+                        @endif
                     </div>
                 @endif
 
@@ -220,11 +258,11 @@
                             x-on:tree-render="path = ''; matches = query ? module.search($refs.tree, query) : null"
                         >
                             <div class="flex flex-wrap items-center gap-2 border-b border-zinc-200/80 px-3 py-2 dark:border-zinc-800">
-                                <flux:tooltip :content="__('tools.json-viewer.labels.expand_all')">
-                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-out" x-on:click="module?.expandAll($refs.tree)" :aria-label="__('tools.json-viewer.labels.expand_all')" />
+                                <flux:tooltip :content="__('Expand all')">
+                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-out" x-on:click="module?.expandAll($refs.tree)" :aria-label="__('Expand all')" />
                                 </flux:tooltip>
-                                <flux:tooltip :content="__('tools.json-viewer.labels.collapse_all')">
-                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-in" x-on:click="module?.collapseAll($refs.tree)" :aria-label="__('tools.json-viewer.labels.collapse_all')" />
+                                <flux:tooltip :content="__('Collapse all')">
+                                    <flux:button size="xs" variant="ghost" icon="arrows-pointing-in" x-on:click="module?.collapseAll($refs.tree)" :aria-label="__('Collapse all')" />
                                 </flux:tooltip>
                                 <div class="relative min-w-40 flex-1">
                                     <flux:icon.magnifying-glass variant="micro" class="pointer-events-none absolute start-2.5 top-1/2 -translate-y-1/2 text-zinc-400" />
@@ -232,8 +270,8 @@
                                         type="search"
                                         x-model="query"
                                         x-on:input.debounce.200ms="matches = module?.search($refs.tree, query) ?? null"
-                                        placeholder="{{ __('tools.json-viewer.labels.search') }}"
-                                        aria-label="{{ __('tools.json-viewer.labels.search') }}"
+                                        placeholder="{{ __('Search keys and values') }}"
+                                        aria-label="{{ __('Search keys and values') }}"
                                         class="w-full rounded-lg border border-zinc-200 bg-white py-1 ps-8 pe-2.5 text-sm text-zinc-800 shadow-xs focus:outline-2 focus:outline-offset-1 focus:outline-accent dark:border-zinc-700 dark:bg-zinc-800 dark:text-zinc-100"
                                     />
                                 </div>
@@ -241,7 +279,7 @@
                                     x-show="matches !== null"
                                     x-cloak
                                     class="text-xs text-zinc-500 tabular-nums dark:text-zinc-400"
-                                    x-text="matches === 0 ? {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.no_matches')) }} : {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.matches')) }}.replace(':count', matches)"
+                                    x-text="matches === 0 ? {{ \Illuminate\Support\Js::from(__('No matches')) }} : {{ \Illuminate\Support\Js::from(__(':count matches')) }}.replace(':count', matches)"
                                 ></span>
                             </div>
                             <div
@@ -251,10 +289,10 @@
                                 class="json-tree max-h-[40rem] flex-1 overflow-auto p-3"
                                 aria-describedby="tool-status"
                             ></div>
-                            <p x-show="! output && ! error" class="px-4 pb-4 text-sm text-zinc-400 dark:text-zinc-500">{{ __('tools.json-viewer.labels.empty') }}</p>
+                            <p x-show="! output && ! error" class="px-4 pb-4 text-sm text-zinc-400 dark:text-zinc-500">{{ __('Paste data on the left to see it as a tree.') }}</p>
                             <div class="flex h-9 items-center gap-2 border-t border-zinc-200/80 px-4 text-xs dark:border-zinc-800">
                                 <code class="min-w-0 flex-1 truncate font-mono text-zinc-600 dark:text-zinc-300" x-show="path" x-text="path" x-bind:title="path"></code>
-                                <span class="flex-1 text-zinc-400 dark:text-zinc-500" x-show="! path">{{ __('tools.json-viewer.labels.select_node') }}</span>
+                                <span class="flex-1 text-zinc-400 dark:text-zinc-500" x-show="! path">{{ __('Click a node to see its path') }}</span>
                                 <flux:button
                                     size="xs"
                                     variant="ghost"
@@ -263,7 +301,7 @@
                                     x-cloak
                                     x-on:click="navigator.clipboard.writeText(path); pathCopied = true; setTimeout(() => (pathCopied = false), 1500)"
                                 >
-                                    <span x-text="pathCopied ? {{ \Illuminate\Support\Js::from(__('Copied!')) }} : {{ \Illuminate\Support\Js::from(__('tools.json-viewer.labels.copy_path')) }}"></span>
+                                    <span x-text="pathCopied ? {{ \Illuminate\Support\Js::from(__('Copied!')) }} : {{ \Illuminate\Support\Js::from(__('Copy path')) }}"></span>
                                 </flux:button>
                             </div>
                         </div>
@@ -307,6 +345,48 @@
                         x-bind:srcdoc="preview?.html ?? ''"
                         class="h-96 w-full bg-white"
                     ></iframe>
+                </div>
+            @elseif ($tool->preview === 'image')
+                <div class="border-t border-zinc-200/80 motion-safe:animate-fade-up dark:border-zinc-800" x-show="preview" x-cloak>
+                    <div class="{{ $paneHeaderClasses }}">
+                        <h2 class="flex items-center gap-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">
+                            <flux:icon.eye variant="mini" class="size-4 text-zinc-400" />
+                            {{ __('Preview') }}
+                        </h2>
+                        <span class="font-mono text-xs text-zinc-500 dark:text-zinc-400" x-text="preview?.details"></span>
+                    </div>
+                    <div class="bg-checkerboard flex justify-center p-6">
+                        <img x-bind:src="preview?.src ?? ''" alt="{{ __('Preview') }}" class="max-h-[28rem] max-w-full object-contain" />
+                    </div>
+                </div>
+            @elseif ($tool->preview === 'swatches')
+                <div class="border-t border-zinc-200/80 motion-safe:animate-fade-up dark:border-zinc-800" x-show="preview" x-cloak>
+                    <div class="{{ $paneHeaderClasses }}">
+                        <h2 class="flex items-center gap-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">
+                            <flux:icon.swatch variant="mini" class="size-4 text-zinc-400" />
+                            {{ __('Preview') }}
+                        </h2>
+                    </div>
+                    <div class="space-y-4 p-4">
+                        <template x-for="group in preview?.groups ?? []" x-bind:key="group.label">
+                            <div>
+                                <p class="mb-2 text-xs font-semibold text-zinc-500 dark:text-zinc-400" x-text="group.label"></p>
+                                <div class="grid grid-cols-5 gap-2 sm:grid-cols-11">
+                                    <template x-for="color in group.colors" x-bind:key="color">
+                                        <button
+                                            type="button"
+                                            class="group/swatch flex flex-col items-center gap-1 rounded-lg focus-visible:outline-2 focus-visible:outline-accent"
+                                            x-on:click="navigator.clipboard.writeText(color)"
+                                            x-bind:title="color"
+                                        >
+                                            <span class="h-12 w-full rounded-lg ring-1 ring-black/10 transition group-hover/swatch:scale-105 ring-inset dark:ring-white/10" x-bind:style="{ backgroundColor: color }"></span>
+                                            <span class="font-mono text-[11px] text-zinc-500 dark:text-zinc-400" x-text="color"></span>
+                                        </button>
+                                    </template>
+                                </div>
+                            </div>
+                        </template>
+                    </div>
                 </div>
             @elseif ($tool->preview === 'color')
                 <div class="flex items-center gap-4 border-t border-zinc-200/80 px-4 py-4 motion-safe:animate-fade-up dark:border-zinc-800" x-show="preview" x-cloak>

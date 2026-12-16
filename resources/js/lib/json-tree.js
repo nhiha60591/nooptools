@@ -1,25 +1,13 @@
-import { parseJson, sortKeys } from '../lib/json.js';
-import { indentString } from '../lib/text.js';
+/**
+ * Collapsible tree for structured data, used by the JSON and XML viewers.
+ * Tool modules re-export renderPreview, expandAll, collapseAll and search.
+ */
 
 /** Levels opened when a document is first shown. Deeper levels render when opened. */
 const OPEN_DEPTH = 3;
 
 /** Search stops after this many matches so huge documents stay responsive. */
 const MAX_MATCHES = 500;
-
-export function transform(input, { indent, sort_keys: sortKeysOption }, { t }) {
-    let data = parseJson(input, t);
-
-    if (sortKeysOption) {
-        data = sortKeys(data);
-    }
-
-    return { output: JSON.stringify(data, null, indentString(indent)), preview: { data } };
-}
-
-export function extension() {
-    return 'json';
-}
 
 /**
  * Draw the parsed document as a collapsible tree into the container, or empty it when preview is null.

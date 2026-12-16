@@ -7,10 +7,21 @@
  *   transform(input, options, context) -> string | { output, preview } | Promise of either
  *   extension(options) -> file extension for downloads (optional)
  *   renderPreview(element, preview) -> draws the preview into [data-tool-preview] (optional)
+ *   downloadBlob(output, options) -> { blob, extension } to download instead of the output text (optional)
  */
 const toolModules = import.meta.glob('./tools/*.js');
 
 const DEBOUNCE_MS = 150;
+
+/** Mode pairs that Swap flips between. */
+const OPPOSITE_MODES = {
+    encode: 'decode',
+    decode: 'encode',
+    encrypt: 'decrypt',
+    decrypt: 'encrypt',
+    rem_to_px: 'px_to_rem',
+    px_to_rem: 'rem_to_px',
+};
 
 /**
  * @param {Record<string, string>} labels
@@ -31,6 +42,7 @@ function translator(labels) {
 function toolWorkspace(config) {
     return {
         input: '',
+        fileName: '',
         output: '',
         error: '',
         preview: null,
@@ -122,18 +134,27 @@ function toolWorkspace(config) {
 
         /** Read a local file into the input. The file never leaves the browser. */
         async openFile(event) {
-            const file = event.target.files?.[0];
+            const file = event.target.files?.[0] ?? event.dataTransfer?.files?.[0];
 
             if (!file) {
                 return;
             }
 
-            this.input = await file.text();
-            event.target.value = '';
+            if (config.inputType === 'image') {
+                this.fileName = file.name;
+                this.input = await readAsDataUrl(file);
+            } else {
+                this.input = await file.text();
+            }
+
+            if (event.target.value !== undefined) {
+                event.target.value = '';
+            }
         },
 
         clear() {
             this.input = '';
+            this.fileName = '';
             this.$refs.input?.focus();
         },
 
@@ -144,8 +165,8 @@ function toolWorkspace(config) {
                 [this.options.from, this.options.to] = [this.options.to, this.options.from];
             }
 
-            if (this.options.mode === 'encode' || this.options.mode === 'decode') {
-                this.options.mode = this.options.mode === 'encode' ? 'decode' : 'encode';
+            if (this.options.mode in OPPOSITE_MODES) {
+                this.options.mode = OPPOSITE_MODES[this.options.mode];
             }
 
             this.input = previousOutput;
@@ -166,8 +187,9 @@ function toolWorkspace(config) {
                 return;
             }
 
-            const extension = this.module?.extension?.(this.options) ?? 'txt';
-            const url = URL.createObjectURL(new Blob([this.output], { type: 'text/plain;charset=utf-8' }));
+            const custom = this.module?.downloadBlob?.(this.output, { ...this.options });
+            const extension = custom?.extension ?? this.module?.extension?.(this.options) ?? 'txt';
+            const url = URL.createObjectURL(custom?.blob ?? new Blob([this.output], { type: 'text/plain;charset=utf-8' }));
             const link = Object.assign(document.createElement('a'), {
                 href: url,
                 download: `${config.slug}.${extension}`,
@@ -177,6 +199,20 @@ function toolWorkspace(config) {
             URL.revokeObjectURL(url);
         },
     };
+}
+
+/**
+ * @param {File} file
+ * @returns {Promise<string>}
+ */
+function readAsDataUrl(file) {
+    return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+
+        reader.onload = () => resolve(String(reader.result));
+        reader.onerror = () => reject(reader.error);
+        reader.readAsDataURL(file);
+    });
 }
 
 function toolSearch() {

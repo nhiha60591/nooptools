@@ -43,5 +43,14 @@
     "Characters": "Caracteres",
     "Lines": "Líneas",
     "Open file": "Abrir archivo",
-    "Try the sample": "Probar el ejemplo"
+    "Try the sample": "Probar el ejemplo",
+    "Expand all": "Expandir todo",
+    "Collapse all": "Contraer todo",
+    "Search keys and values": "Buscar claves y valores",
+    "No matches": "Sin coincidencias",
+    ":count matches": ":count coincidencias",
+    "Paste data on the left to see it as a tree.": "Pega los datos a la izquierda para verlos como árbol.",
+    "Click a node to see its path": "Haz clic en un nodo para ver su ruta",
+    "Copy path": "Copiar ruta",
+    "Drop an image here or click to choose one": "Suelta una imagen aquí o haz clic para elegirla"
 }

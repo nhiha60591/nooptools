@@ -38,7 +38,7 @@ describe('category', function () {
         $this->get('/en/encoders')
             ->assertOk()
             ->assertSee(url('/en/base64'))
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'url-encoder', 'jwt-decoder']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'image-to-base64', 'base64-to-image', 'binary-to-text', 'encrypt-decrypt', 'url-encoder', 'jwt-decoder']);
     });
 
     it('returns 404 for an unknown category', function () {

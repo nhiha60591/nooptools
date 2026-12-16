@@ -33,14 +33,6 @@ return [
         'labels' => [
             'invalid' => 'Invalid JSON',
             'location' => 'line :line, column :column',
-            'expand_all' => 'Expand all',
-            'collapse_all' => 'Collapse all',
-            'search' => 'Search keys and values',
-            'matches' => ':count matches',
-            'no_matches' => 'No matches',
-            'select_node' => 'Click a node to see its path',
-            'copy_path' => 'Copy path',
-            'empty' => 'Paste JSON on the left to see it as a tree.',
         ],
     ],
 
@@ -253,6 +245,198 @@ return [
             'lines' => 'Lines',
             'reading_time' => 'Reading time',
             'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'XML Viewer Online - Explore XML as a Tree',
+        'description' => 'View XML as a collapsible tree with attributes, search and node paths. Also formats and validates.',
+        'faq' => [
+            ['question' => 'Is my XML sent to a server?', 'answer' => 'No. The XML is parsed and drawn as a tree in your browser.'],
+            ['question' => 'How are attributes shown?', 'answer' => 'Attributes appear as keys that start with @, such as @id. Text mixed with child elements appears as #text.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'HTML Viewer Online - Preview & Beautify HTML',
+        'description' => 'Paste HTML to see it rendered and get it neatly indented. Scripts are blocked, so the preview is safe.',
+        'faq' => [
+            ['question' => 'Does JavaScript in my HTML run?', 'answer' => 'No. The preview is a sandboxed frame with scripts turned off, so pasted code cannot run or reach this page.'],
+            ['question' => 'Is my HTML uploaded?', 'answer' => 'No. Formatting and the preview both happen in your browser.'],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'CSS Validator Online - Check CSS for Errors',
+        'description' => 'Find unknown properties, invalid values, bad selectors and unclosed braces, with line numbers.',
+        'faq' => [
+            ['question' => 'How does the validator decide what is valid?', 'answer' => 'It asks your browser\'s CSS engine. A property or value your browser does not support is reported, so results follow modern browsers.'],
+            ['question' => 'Why is a vendor-prefixed property flagged?', 'answer' => 'Prefixes such as -moz- only work in one browser. If your current browser does not know it, it is listed so you can check it is still needed.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot check CSS.',
+            'missing_colon' => 'Expected "property: value" but found ":text"',
+            'empty_value' => '":property" has no value',
+            'unknown_property' => 'Unknown property ":property"',
+            'unknown_vendor_property' => 'Vendor-prefixed property ":property" is not supported by this browser',
+            'invalid_value' => 'Invalid value for ":property": :value',
+            'unknown_at_rule' => 'Unknown at-rule :name',
+            'missing_selector' => 'A rule is missing its selector',
+            'invalid_selector' => 'Invalid selector ":selector"',
+            'unexpected_brace' => 'Unexpected "}" with no open block',
+            'unexpected_text' => 'Unexpected text ":text"',
+            'unclosed_block' => 'Block opened here is never closed',
+            'valid' => 'No errors found.',
+            'summary' => ':rules rules and :declarations declarations checked.',
+            'found' => 'Found :count problems',
+            'line' => 'Line :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel to HTML Table',
+        'title' => 'Excel to HTML Table Converter Online',
+        'description' => 'Paste cells from Excel or Google Sheets, or CSV, and get a clean HTML table with a live preview.',
+        'faq' => [
+            ['question' => 'Can I upload an .xlsx file?', 'answer' => 'Not directly. Select the cells in Excel, copy them and paste here. You can also open a CSV file.'],
+            ['question' => 'Is the HTML escaped?', 'answer' => 'Yes. Characters like < and & in your cells are escaped, so the table shows exactly what you pasted.'],
+        ],
+        'labels' => [
+            'empty' => 'No rows found',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Number Base Converter',
+        'title' => 'Hex to Decimal, Decimal to Hex & Binary Converter',
+        'description' => 'Convert numbers between decimal, hexadecimal, binary and octal. Handles very large and negative numbers.',
+        'faq' => [
+            ['question' => 'How does it know which base I typed?', 'answer' => 'Use a prefix: 0x for hex, 0b for binary, 0o for octal. Without one, digits only means decimal and letters A-F mean hex. You can also choose the base in From.'],
+            ['question' => 'Is there a size limit?', 'answer' => 'No practical limit. Numbers are handled as big integers, so every digit is kept.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a valid number: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binary',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM to PX Converter',
+        'title' => 'REM to PX & PX to REM Converter',
+        'description' => 'Convert rem to px and px to rem with any base font size. Works on single values and whole CSS blocks.',
+        'faq' => [
+            ['question' => 'What base font size should I use?', 'answer' => 'Browsers use 16px by default, so 1rem = 16px. Change it if your site sets a different font size on the html element.'],
+            ['question' => 'Can I paste CSS?', 'answer' => 'Yes. Every rem value (or px value, when converting the other way) in the text is converted and the rest is kept.'],
+        ],
+        'labels' => [
+            'invalid_base' => 'Base font size must be greater than 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Color Shades Generator',
+        'title' => 'Color Shades, Tints & Tones Generator from HEX',
+        'description' => 'Make tints, shades and tones of any HEX, RGB or HSL color in 10% steps. Click a swatch to copy it.',
+        'faq' => [
+            ['question' => 'What is the difference between tints, shades and tones?', 'answer' => 'A tint adds white, a shade adds black and a tone adds gray. Each row goes from your color to the pure mix in 10% steps.'],
+            ['question' => 'Which color formats can I enter?', 'answer' => 'HEX (#3b82f6), rgb(), hsl() and oklch().'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a valid color. Try #3b82f6, rgb(59 130 246) or hsl(217 91% 60%).',
+            'tints' => 'Tints',
+            'shades' => 'Shades',
+            'tones' => 'Tones',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Image to Base64',
+        'title' => 'Image to Base64 Converter Online',
+        'description' => 'Turn an image into a Base64 data URL, CSS background, HTML img tag or Markdown. Works offline.',
+        'faq' => [
+            ['question' => 'Is my image uploaded?', 'answer' => 'No. The file is read by your browser and never leaves your device.'],
+            ['question' => 'When should I inline an image as Base64?', 'answer' => 'For small icons and images, to save a request. Base64 is about a third larger than the file, so keep using normal files for big images.'],
+        ],
+        'labels' => [
+            'invalid' => 'Could not read this file as an image',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 to Image',
+        'title' => 'Base64 to Image Decoder Online',
+        'description' => 'Paste Base64 or a data URL to preview the image, see its size and download it as a file.',
+        'faq' => [
+            ['question' => 'Do I need the data:image/... prefix?', 'answer' => 'No. Plain Base64 works too. The image type is detected from the file\'s first bytes.'],
+            ['question' => 'Which formats are supported?', 'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO and AVIF, as long as your browser can display them.'],
+        ],
+        'labels' => [
+            'invalid' => 'This is not valid Base64',
+            'not_image' => 'This Base64 does not contain an image your browser can show',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binary to Text',
+        'title' => 'Binary to Text & ASCII Converter Online',
+        'description' => 'Convert binary, hex, octal or decimal ASCII codes to text and back. Supports UTF-8 and emoji.',
+        'faq' => [
+            ['question' => 'What does the Decimal format do?', 'answer' => 'It reads and writes character codes, such as 72 105 for "Hi". These are the ASCII codes for English text and Unicode code points for everything else.'],
+            ['question' => 'Do I need spaces between bytes?', 'answer' => 'No. A long run like 0100100001101001 is split into 8-bit bytes automatically.'],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" is not valid for this format',
+            'byte_range' => '":token" is larger than one byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Encrypt & Decrypt Text',
+        'title' => 'Encrypt and Decrypt Text Online with AES-256',
+        'description' => 'Encrypt text with a password using AES-256-GCM, then decrypt it with the same password.',
+        'faq' => [
+            ['question' => 'How strong is the encryption?', 'answer' => 'It uses AES-256-GCM. The key is made from your password with PBKDF2-SHA-256 and 250,000 rounds and a random salt, so a long password matters most.'],
+            ['question' => 'Why is the output different each time?', 'answer' => 'A new random salt and IV are used every time, so the same text never encrypts to the same result. Any of the results decrypts.'],
+            ['question' => 'Can I decrypt text made by other tools?', 'answer' => 'Only text made by this tool. Other tools use different formats.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser does not support encryption here. Use a secure (https) page.',
+            'password_required' => 'Enter a password',
+            'invalid' => 'This is not text encrypted by this tool',
+            'wrong_password' => 'Wrong password, or the text was changed',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Random Emoji Generator',
+        'title' => 'Random Emoji Generator - Pick Random Emojis',
+        'description' => 'Get random emojis from all categories or just smileys, animals, food, flags and more.',
+        'faq' => [
+            ['question' => 'Are the picks really random?', 'answer' => 'Yes. They use your browser\'s secure random number generator.'],
+            ['question' => 'Why do some emojis look different?', 'answer' => 'Each system draws emojis with its own font, so they look slightly different on Apple, Android and Windows.'],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Number to Words',
+        'title' => 'Number to Words Converter Online',
+        'description' => 'Spell out numbers in words in English, Spanish, Vietnamese or Japanese, including decimals.',
+        'faq' => [
+            ['question' => 'How large a number can it spell?', 'answer' => 'Up to 30 digits, with any number of decimals.'],
+            ['question' => 'How are decimals read?', 'answer' => 'Digit by digit after the decimal point, such as "three point one four" for 3.14.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'too_large' => 'Numbers can have at most :digits digits',
         ],
     ],
 

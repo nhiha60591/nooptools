@@ -43,5 +43,14 @@
     "Characters": "Ký tự",
     "Lines": "Dòng",
     "Open file": "Mở tệp",
-    "Try the sample": "Thử với dữ liệu mẫu"
+    "Try the sample": "Thử với dữ liệu mẫu",
+    "Expand all": "Mở rộng tất cả",
+    "Collapse all": "Thu gọn tất cả",
+    "Search keys and values": "Tìm khóa và giá trị",
+    "No matches": "Không có kết quả",
+    ":count matches": ":count kết quả",
+    "Paste data on the left to see it as a tree.": "Dán dữ liệu vào bên trái để xem dạng cây.",
+    "Click a node to see its path": "Bấm vào một nút để xem đường dẫn",
+    "Copy path": "Sao chép đường dẫn",
+    "Drop an image here or click to choose one": "Thả ảnh vào đây hoặc bấm để chọn"
 }

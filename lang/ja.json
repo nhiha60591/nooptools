@@ -43,5 +43,14 @@
     "Characters": "文字数",
     "Lines": "行数",
     "Open file": "ファイルを開く",
-    "Try the sample": "サンプルで試す"
+    "Try the sample": "サンプルで試す",
+    "Expand all": "すべて展開",
+    "Collapse all": "すべて折りたたむ",
+    "Search keys and values": "キーと値を検索",
+    "No matches": "一致なし",
+    ":count matches": ":count件一致",
+    "Paste data on the left to see it as a tree.": "左側にデータを貼り付けるとツリーで表示されます。",
+    "Click a node to see its path": "ノードをクリックするとパスを表示します",
+    "Copy path": "パスをコピー",
+    "Drop an image here or click to choose one": "画像をここにドロップするか、クリックして選択"
 }

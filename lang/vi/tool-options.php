@@ -18,6 +18,12 @@ return [
 
     'flavor' => 'Kiểu',
 
+    'header' => 'Dòng đầu là tiêu đề',
+    'base' => 'Cỡ chữ gốc (px)',
+    'password' => 'Mật khẩu',
+    'category' => 'Danh mục',
+    'format' => 'Định dạng',
+
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
@@ -34,5 +40,23 @@ return [
         'decode' => 'Giải mã',
         'component' => 'Thành phần URL',
         'full' => 'URL đầy đủ',
+        'auto' => 'Tự nhận diện',
+        'decimal' => 'Thập phân',
+        'hex' => 'Thập lục phân',
+        'binary' => 'Nhị phân',
+        'octal' => 'Bát phân',
+        'base64' => 'Chỉ Base64',
+        'encrypt' => 'Mã hóa',
+        'decrypt' => 'Giải mã',
+        'all' => 'Tất cả',
+        'smileys' => 'Mặt cười',
+        'people' => 'Người & bàn tay',
+        'animals' => 'Động vật & thiên nhiên',
+        'food' => 'Đồ ăn & thức uống',
+        'travel' => 'Du lịch & địa điểm',
+        'activities' => 'Hoạt động',
+        'objects' => 'Đồ vật',
+        'symbols' => 'Ký hiệu',
+        'flags' => 'Cờ',
     ],
 ];

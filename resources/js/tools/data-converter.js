@@ -1,6 +1,6 @@
 import { dump, load } from 'js-yaml';
 import Papa from 'papaparse';
-import { parseXmlDocument } from '../lib/xml.js';
+import { parseXmlDocument, xmlElementToValue } from '../lib/xml.js';
 
 const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
 
@@ -13,52 +13,6 @@ const xmlName = (name) => {
     return /^[\p{L}_]/u.test(cleaned) ? cleaned : `_${cleaned}`;
 };
 
-function typedScalar(text) {
-    if (/^-?\d+(\.\d+)?$/.test(text) && !/^-?0\d/.test(text)) {
-        return Number(text);
-    }
-
-    if (text === 'true' || text === 'false') {
-        return text === 'true';
-    }
-
-    return text;
-}
-
-function xmlNodeToValue(element) {
-    const result = {};
-
-    for (const attribute of element.attributes) {
-        result[`@${attribute.name}`] = typedScalar(attribute.value);
-    }
-
-    const text = Array.from(element.childNodes)
-        .filter((node) => node.nodeType === 3 || node.nodeType === 4)
-        .map((node) => node.nodeValue)
-        .join('')
-        .trim();
-
-    for (const child of element.children) {
-        const value = xmlNodeToValue(child);
-
-        if (child.nodeName in result) {
-            result[child.nodeName] = [].concat(result[child.nodeName], [value]);
-        } else {
-            result[child.nodeName] = value;
-        }
-    }
-
-    if (Object.keys(result).length === 0) {
-        return typedScalar(text);
-    }
-
-    if (text !== '') {
-        result['#text'] = typedScalar(text);
-    }
-
-    return result;
-}
-
 function parseXml(input, t) {
     if (typeof DOMParser === 'undefined') {
         throw new Error(t('xml_unsupported'));
@@ -66,7 +20,7 @@ function parseXml(input, t) {
 
     const root = parseXmlDocument(input).documentElement;
 
-    return { [root.nodeName]: xmlNodeToValue(root) };
+    return { [root.nodeName]: xmlElementToValue(root) };
 }
 
 function toXml(value, name, depth) {

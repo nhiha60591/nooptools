@@ -185,6 +185,18 @@ select:focus[data-flux-control] {
     tab-size: 4;
 }
 
+/* Transparent areas of previewed images show as a checkerboard. */
+.bg-checkerboard {
+    background-color: #fff;
+    background-image: conic-gradient(#e4e4e7 25%, transparent 0 50%, #e4e4e7 0 75%, transparent 0);
+    background-size: 16px 16px;
+}
+
+.dark .bg-checkerboard {
+    background-color: #27272a;
+    background-image: conic-gradient(#3f3f46 25%, transparent 0 50%, #3f3f46 0 75%, transparent 0);
+}
+
 /* JSON Viewer tree (resources/js/tools/json-viewer.js): nested <details> rows. */
 .json-tree {
     @apply font-mono text-[13px] leading-6 text-zinc-800 dark:text-zinc-200;

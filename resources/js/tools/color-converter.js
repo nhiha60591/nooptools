@@ -84,7 +84,7 @@ function rgbToOklch(red, green, blue) {
     return [lightness, chroma, hue];
 }
 
-function parseColor(input) {
+export function parseColor(input) {
     const text = input.trim().toLowerCase();
     const hex = /^#?([0-9a-f]{3,4}|[0-9a-f]{6}|[0-9a-f]{8})$/.exec(text);
 

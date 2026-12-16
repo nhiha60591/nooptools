@@ -71,3 +71,31 @@ export function bytesToBase64(bytes) {
 export function decodeUtf8(bytes) {
     return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
 }
+
+/**
+ * Load an image source to read its natural size. Rejects when the browser cannot decode it.
+ *
+ * @param {string} src
+ * @returns {Promise<{ width: number, height: number }>}
+ */
+export function imageSize(src) {
+    return new Promise((resolve, reject) => {
+        const image = new Image();
+
+        image.onload = () => resolve({ width: image.naturalWidth, height: image.naturalHeight });
+        image.onerror = () => reject(new Error('Image could not be decoded'));
+        image.src = src;
+    });
+}
+
+/**
+ * @param {number} bytes
+ * @returns {string}
+ */
+export function formatBytes(bytes) {
+    if (bytes < 1024) {
+        return `${bytes} B`;
+    }
+
+    return bytes < 1024 * 1024 ? `${(bytes / 1024).toFixed(1)} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
+}

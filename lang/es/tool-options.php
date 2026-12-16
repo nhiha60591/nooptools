@@ -18,6 +18,12 @@ return [
 
     'flavor' => 'Variante',
 
+    'header' => 'Primera fila como encabezado',
+    'base' => 'Tamaño base (px)',
+    'password' => 'Contraseña',
+    'category' => 'Categoría',
+    'format' => 'Formato',
+
     'choices' => [
         'format' => 'Formatear',
         'minify' => 'Minificar',
@@ -34,5 +40,23 @@ return [
         'decode' => 'Decodificar',
         'component' => 'Componente de URL',
         'full' => 'URL completa',
+        'auto' => 'Detectar',
+        'decimal' => 'Decimal',
+        'hex' => 'Hexadecimal',
+        'binary' => 'Binario',
+        'octal' => 'Octal',
+        'base64' => 'Solo Base64',
+        'encrypt' => 'Cifrar',
+        'decrypt' => 'Descifrar',
+        'all' => 'Todos',
+        'smileys' => 'Caras',
+        'people' => 'Personas y manos',
+        'animals' => 'Animales y naturaleza',
+        'food' => 'Comida y bebida',
+        'travel' => 'Viajes y lugares',
+        'activities' => 'Actividades',
+        'objects' => 'Objetos',
+        'symbols' => 'Símbolos',
+        'flags' => 'Banderas',
     ],
 ];

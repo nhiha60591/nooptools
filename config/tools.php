@@ -75,6 +75,42 @@ return [
             ],
         ],
 
+        'xml-viewer' => [
+            'category' => 'formatters',
+            'preview' => 'tree',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => '<?xml version="1.0" encoding="UTF-8"?><catalog><book id="bk101" lang="en"><author>Gambardella, Matthew</author><title>XML Developer\'s Guide</title><price currency="USD">44.95</price></book><book id="bk102" lang="en"><author>Ralls, Kim</author><title>Midnight Rain</title><price currency="USD">5.95</price></book></catalog>',
+            'example' => [
+                'input' => '<note priority="high"><to>Ada</to><body>Ship it</body></note>',
+                'output' => "▾ note {3}\n    @priority: \"high\"\n    to: \"Ada\"\n    body: \"Ship it\"",
+            ],
+        ],
+
+        'html-viewer' => [
+            'category' => 'formatters',
+            'preview' => 'html',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => '<!doctype html><html><head><style>body{font-family:system-ui;padding:24px;color:#18181b}.card{max-width:320px;border:1px solid #e4e4e7;border-radius:12px;padding:16px}h1{font-size:20px;margin:0 0 8px}a{color:#4f46e5}</style></head><body><div class="card"><h1>Hello, HTML Viewer</h1><p>Edit the code on the left and see the page here.</p><a href="https://example.com">A link</a></div></body></html>',
+            'example' => [
+                'input' => '<div><h1>Hello</h1><p>World</p></div>',
+                'output' => "<div>\n  <h1>Hello</h1>\n  <p>World</p>\n</div>",
+            ],
+        ],
+
+        'css-validator' => [
+            'category' => 'formatters',
+            'options' => [],
+            'sample' => ".card {\n  display: flex;\n  colr: red;\n  padding: 12px 16px;\n  margin: auto auto auto auto auto;\n}\n\n.card:hover {\n  box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);\n}\n\n@media (min-width: 640px) {\n  .card { width: 50%; }\n}",
+            'example' => [
+                'input' => ".box {\n  colr: red;\n  width: 10 px;\n}",
+                'output' => "Found 2 problems\n\nLine 2: Unknown property \"colr\"\nLine 3: Invalid value for \"width\": 10 px",
+            ],
+        ],
+
         'sql-formatter' => [
             'category' => 'formatters',
             'options' => [
@@ -113,6 +149,46 @@ return [
             'example' => [
                 'input' => '[{"id":1,"name":"Alice","role":"admin"},{"id":2,"name":"Bob","role":"editor"}]',
                 'output' => "- id: 1\n  name: Alice\n  role: admin\n- id: 2\n  name: Bob\n  role: editor",
+            ],
+        ],
+
+        'excel-to-html' => [
+            'category' => 'converters',
+            'preview' => 'html',
+            'options' => [
+                'header' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "Product\tPrice\tStock\nKeyboard\t49.99\t120\nMouse\t19.99\t340\nMonitor\t229.00\t45",
+            'example' => [
+                'input' => "Name\tRole\nAda\tAdmin",
+                'output' => "<table>\n  <thead>\n    <tr>\n      <th>Name</th>\n      <th>Role</th>\n    </tr>\n  </thead>\n  <tbody>\n    <tr>\n      <td>Ada</td>\n      <td>Admin</td>\n    </tr>\n  </tbody>\n</table>",
+            ],
+        ],
+
+        'number-base-converter' => [
+            'category' => 'converters',
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['auto', 'decimal', 'hex', 'binary', 'octal'], 'default' => 'auto'],
+                'uppercase' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "255\n0x1F4\n0b101010",
+            'example' => [
+                'input' => '255',
+                'output' => "Decimal: 255\nHexadecimal: FF\nBinary: 1111 1111\nOctal: 377",
+            ],
+        ],
+
+        'rem-to-px' => [
+            'category' => 'converters',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['rem_to_px', 'px_to_rem'], 'default' => 'rem_to_px'],
+                'base' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 16],
+            ],
+            'sample' => "1\n1.5\n.button {\n  padding: 0.5rem 1.25rem;\n  font-size: 0.875rem;\n}",
+            'example' => [
+                'input' => '.title { font-size: 2rem; margin: 0.75rem 0; }',
+                'output' => '.title { font-size: 32px; margin: 12px 0; }',
             ],
         ],
 
@@ -156,6 +232,17 @@ return [
             ],
         ],
 
+        'color-shades' => [
+            'category' => 'converters',
+            'preview' => 'swatches',
+            'options' => [],
+            'sample' => '#3b82f6',
+            'example' => [
+                'input' => '#3b82f6',
+                'output' => "Tints:\n0%  #3b82f6\n10%  #4f8ff7\n20%  #629bf8\n…",
+            ],
+        ],
+
         'case-converter' => [
             'category' => 'converters',
             'options' => [
@@ -180,6 +267,47 @@ return [
                 'input' => 'Hello, world!',
                 'output' => 'SGVsbG8sIHdvcmxkIQ==',
             ],
+        ],
+
+        'image-to-base64' => [
+            'category' => 'encoders',
+            'input' => 'image',
+            'preview' => 'image',
+            'options' => [
+                'format' => ['type' => 'select', 'choices' => ['data_url', 'base64', 'css', 'html', 'markdown'], 'default' => 'data_url'],
+            ],
+            'sample' => null,
+        ],
+
+        'base64-to-image' => [
+            'category' => 'encoders',
+            'preview' => 'image',
+            'options' => [],
+            'sample' => 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiB2aWV3Qm94PSIwIDAgMTIwIDEyMCI+PHJlY3Qgd2lkdGg9IjEyMCIgaGVpZ2h0PSIxMjAiIHJ4PSIyNCIgZmlsbD0iIzRmNDZlNSIvPjxjaXJjbGUgY3g9IjYwIiBjeT0iNjAiIHI9IjI4IiBmaWxsPSIjZmZmIi8+PC9zdmc+',
+        ],
+
+        'binary-to-text' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['decode', 'encode'], 'default' => 'decode'],
+                'format' => ['type' => 'select', 'choices' => ['binary', 'hex', 'decimal', 'octal'], 'default' => 'binary'],
+            ],
+            'sample' => '01001000 01100101 01101100 01101100 01101111 00100001',
+            'example' => [
+                'input' => '01001000 01101001',
+                'output' => 'Hi',
+            ],
+        ],
+
+        'encrypt-decrypt' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['encrypt', 'decrypt'], 'default' => 'encrypt'],
+                'password' => ['type' => 'text', 'secret' => true, 'default' => ''],
+            ],
+            'sample' => 'Meet me at the usual place at 7pm.',
         ],
 
         'url-encoder' => [
@@ -213,6 +341,16 @@ return [
             'sample' => null,
         ],
 
+        'random-emoji-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'category' => ['type' => 'select', 'choices' => ['all', 'smileys', 'people', 'animals', 'food', 'travel', 'activities', 'objects', 'symbols', 'flags'], 'default' => 'all'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
         'hash-generator' => [
             'category' => 'generators',
             'options' => [
@@ -222,6 +360,18 @@ return [
             'example' => [
                 'input' => 'hello',
                 'output' => "MD5: 5d41402abc4b2a76b9719d911017c592\nSHA-1: aaf4c61ddcc5e8a2dabede0f3b482cd9aea9434d\nSHA-256: 2cf24dba5fb0a30e26e83b2ac5b9e29e1b161e5c1fa7425e73043362938b9824\nSHA-384: 59e1748777448c69de6b800d7a33bbfb9ff1b463e44354c3553bcdb9c666fa90125a3c79f90397bdf5f6a13de828684f\nSHA-512: 9b71d224bd62f3785d96d46ad3ea3d73319bfbc2890caadae2dff72519673ca72323c3d99ba5c11d7c7acc6e14b8c5da0c4663475c2e5c3adef46f73bcdec043",
+            ],
+        ],
+
+        'number-to-words' => [
+            'category' => 'text',
+            'options' => [
+                'language' => ['type' => 'select', 'choices' => ['auto', 'en', 'es', 'vi', 'ja'], 'default' => 'auto'],
+            ],
+            'sample' => "42\n1999\n1000000\n-3.14",
+            'example' => [
+                'input' => "42\n1999",
+                'output' => "forty-two\none thousand nine hundred ninety-nine",
             ],
         ],
 
