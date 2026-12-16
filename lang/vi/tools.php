@@ -70,8 +70,8 @@ return [
 
     'data-converter' => [
         'name' => 'Chuyển đổi JSON, YAML, XML & CSV',
-        'title' => 'Chuyển JSON sang YAML, XML hoặc CSV trực tuyến',
-        'description' => 'Chuyển đổi dữ liệu qua lại giữa JSON, YAML, XML và CSV.',
+        'title' => 'Chuyển JSON sang YAML, XML, CSV hoặc TOML trực tuyến',
+        'description' => 'Chuyển đổi dữ liệu qua lại giữa JSON, YAML, XML, CSV và TOML.',
         'faq' => [
             ['question' => 'Đối tượng lồng nhau được ghi ra CSV thế nào?', 'answer' => 'Mỗi dòng phải là một đối tượng. Giá trị lồng nhau được ghi dưới dạng văn bản JSON trong ô.'],
             ['question' => 'XML được ánh xạ sang JSON thế nào?', 'answer' => 'Thuộc tính thành khóa bắt đầu bằng @, phần tử lặp lại thành mảng, văn bản hỗn hợp nằm trong #text.'],
@@ -81,6 +81,7 @@ return [
             'xml_unsupported' => 'Đầu vào XML cần trình duyệt hỗ trợ DOMParser.',
             'csv_needs_rows' => 'Đầu ra CSV cần một danh sách đối tượng, ví dụ [{"id": 1}].',
             'row' => 'dòng :row',
+            'toml_needs_table' => 'Xuất TOML cần đối tượng JSON ở cấp cao nhất, ví dụ {"name": "app"}.',
         ],
     ],
 
@@ -432,6 +433,431 @@ return [
         'labels' => [
             'invalid' => 'Không phải số: :value',
             'too_large' => 'Số chỉ được tối đa :digits chữ số',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Kiểm tra TOML',
+        'title' => 'Công cụ kiểm tra cú pháp TOML trực tuyến',
+        'description' => 'Kiểm tra tệp TOML như Cargo.toml hay pyproject.toml và tìm lỗi cú pháp kèm dòng và cột.',
+        'faq' => [
+            ['question' => 'Hỗ trợ phiên bản TOML nào?', 'answer' => 'TOML 1.0, phiên bản hiện tại mà Cargo, Poetry, uv và hầu hết công cụ dùng.'],
+            ['question' => 'Tệp của tôi có bị tải lên không?', 'answer' => 'Không. Tệp được phân tích trong trình duyệt.'],
+        ],
+        'labels' => [
+            'invalid' => 'TOML không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+            'valid' => 'TOML hợp lệ.',
+            'summary' => ':tables bảng và :keys khóa.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Kiểm tra JavaScript',
+        'title' => 'Công cụ kiểm tra cú pháp JavaScript trực tuyến',
+        'description' => 'Tìm lỗi cú pháp JavaScript kèm dòng và cột. Mã chỉ được phân tích, không bao giờ được chạy.',
+        'faq' => [
+            ['question' => 'Mã của tôi có bị chạy không?', 'answer' => 'Không. Mã chỉ được phân tích bằng bộ phân tích acorn, không có gì được thực thi.'],
+            ['question' => 'Có kiểm tra lỗi logic hay phong cách không?', 'answer' => 'Không. Chỉ kiểm tra cú pháp: ngoặc, dấu phẩy, từ khóa… Dùng linter như ESLint để tìm lỗi logic và phong cách.'],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+            'valid' => 'Không tìm thấy lỗi cú pháp.',
+            'summary' => 'Đã phân tích dưới dạng :type với :statements câu lệnh cấp cao nhất.',
+            'module' => 'module',
+            'script' => 'script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Làm đẹp mã Lua',
+        'title' => 'Công cụ định dạng & làm đẹp mã Lua trực tuyến',
+        'description' => 'Định dạng mã Lua với thụt lề và khoảng cách nhất quán. Dùng StyLua, công cụ định dạng Lua phổ biến.',
+        'faq' => [
+            ['question' => 'Hỗ trợ những phiên bản Lua nào?', 'answer' => 'Lua 5.1 đến 5.4 và Luau (Roblox).'],
+            ['question' => 'Mã của tôi có bị tải lên không?', 'answer' => 'Không. StyLua chạy trong trình duyệt dưới dạng WebAssembly nên mã không rời khỏi thiết bị.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không định dạng được mã Lua',
+            'location' => 'dòng :line, cột :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Chuyển JSON sang JSONL',
+        'title' => 'Chuyển JSON sang JSONL (JSON Lines) trực tuyến',
+        'description' => 'Chuyển mảng JSON thành JSON Lines, mỗi đối tượng một dòng, hoặc chuyển JSONL ngược lại thành mảng JSON.',
+        'faq' => [
+            ['question' => 'JSONL là gì?', 'answer' => 'JSON Lines là định dạng văn bản với mỗi dòng một giá trị JSON. Nó được dùng cho log, xuất dữ liệu và bộ dữ liệu học máy vì có thể đọc từng dòng.'],
+            ['question' => 'Nếu JSON không phải mảng thì sao?', 'answer' => 'Một đối tượng đơn sẽ thành một dòng.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+            'invalid_line' => 'JSON không hợp lệ ở dòng :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Chuyển TOML sang JSON',
+        'title' => 'Chuyển TOML sang JSON trực tuyến',
+        'description' => 'Chuyển tệp cấu hình TOML sang JSON. Hỗ trợ bảng, mảng bảng và ngày tháng.',
+        'faq' => [
+            ['question' => 'Ngày tháng TOML được chuyển thế nào?', 'answer' => 'Ngày giờ thành chuỗi ISO 8601, vì JSON không có kiểu ngày.'],
+            ['question' => 'Tệp của tôi có bị tải lên không?', 'answer' => 'Không. Việc chuyển đổi chạy trong trình duyệt.'],
+        ],
+        'labels' => [
+            'invalid' => 'TOML không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Chuyển JSON sang TOML',
+        'title' => 'Chuyển JSON sang TOML trực tuyến',
+        'description' => 'Chuyển JSON sang TOML cho tệp cấu hình. Đối tượng lồng nhau thành bảng.',
+        'faq' => [
+            ['question' => 'Giá trị null thì sao?', 'answer' => 'TOML không có null nên các khóa có giá trị null sẽ bị bỏ qua.'],
+            ['question' => 'Vì sao JSON phải là đối tượng?', 'answer' => 'Tài liệu TOML luôn là một bảng khóa, nên cấp cao nhất của JSON phải là đối tượng, không phải mảng hay giá trị đơn.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON không hợp lệ',
+            'location' => 'dòng :line, cột :column',
+            'needs_object' => 'Cấp cao nhất phải là đối tượng JSON, ví dụ {"name": "app"}.',
+            'cannot_convert' => 'Không chuyển được sang TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Chuyển HTML sang JSX',
+        'title' => 'Chuyển HTML sang JSX cho React',
+        'description' => 'Chuyển HTML sang JSX cho React: className, htmlFor, đối tượng style, thuộc tính camelCase và thẻ tự đóng.',
+        'faq' => [
+            ['question' => 'Công cụ thay đổi những gì?', 'answer' => 'class thành className, for thành htmlFor, style nội tuyến thành đối tượng, thuộc tính như tabindex thành camelCase, thẻ rỗng tự đóng và chú thích thành chú thích JSX.'],
+            ['question' => 'HTML có bị chạy không?', 'answer' => 'Không. HTML được phân tích trong template không hoạt động, nên script và trình xử lý sự kiện không bao giờ chạy.'],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Tạo bảng Markdown',
+        'title' => 'Tạo bảng Markdown từ Excel hoặc CSV',
+        'description' => 'Dán ô từ Excel, Google Sheets hoặc CSV để nhận bảng Markdown căn chỉnh gọn gàng.',
+        'faq' => [
+            ['question' => 'Bảng dùng được ở đâu?', 'answer' => 'Trên GitHub, GitLab, Notion, Obsidian và mọi nơi hỗ trợ bảng GitHub Flavored Markdown.'],
+            ['question' => 'Ký tự | trong ô thì sao?', 'answer' => 'Nó được escape thành \\| để không làm vỡ bảng.'],
+        ],
+        'labels' => [
+            'empty' => 'Không tìm thấy dòng nào',
+            'column' => 'Cột :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Tạo bảng LaTeX',
+        'title' => 'Tạo bảng LaTeX từ Excel hoặc CSV',
+        'description' => 'Dán ô từ bảng tính hoặc CSV để nhận bảng tabular LaTeX, ký tự đặc biệt đã được escape.',
+        'faq' => [
+            ['question' => 'Ký tự đặc biệt có được xử lý không?', 'answer' => 'Có. Các ký tự như &, %, $, # và _ được escape để bảng biên dịch được.'],
+            ['question' => 'Tôi có bỏ viền được không?', 'answer' => 'Có. Tắt Viền để có bảng gọn với một đường kẻ dưới tiêu đề.'],
+        ],
+        'labels' => [
+            'empty' => 'Không tìm thấy dòng nào',
+            'caption' => 'Chú thích bảng',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Chuyển inch sang pixel',
+        'title' => 'Chuyển đổi inch sang pixel (và pixel sang inch)',
+        'description' => 'Chuyển inch sang pixel và ngược lại theo DPI bất kỳ, cho màn hình, in ấn và kích thước ảnh.',
+        'faq' => [
+            ['question' => 'Nên dùng DPI bao nhiêu?', 'answer' => '96 cho CSS và hầu hết màn hình, 72 cho Mac đời cũ và một số công cụ thiết kế, 300 cho in ấn.'],
+            ['question' => 'Tôi có chuyển nhiều giá trị được không?', 'answer' => 'Có. Nhập mỗi giá trị một dòng.'],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI phải lớn hơn 0',
+            'invalid' => 'Không phải số: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Chuyển đổi số La Mã',
+        'title' => 'Chuyển đổi số La Mã & ngày tháng để xăm',
+        'description' => 'Chuyển số sang số La Mã và ngược lại, và đổi ngày tháng sang số La Mã để xăm hoặc khắc.',
+        'faq' => [
+            ['question' => 'Viết ngày tháng bằng số La Mã thế nào?', 'answer' => 'Nhập với dấu chấm, gạch chéo hoặc gạch ngang, ví dụ 25.12.2020. Mỗi phần được chuyển và giữ nguyên dấu phân cách: XXV.XII.MMXX.'],
+            ['question' => 'Số lớn nhất là bao nhiêu?', 'answer' => '3999 (MMMCMXCIX), số lớn nhất trong số La Mã chuẩn.'],
+        ],
+        'labels' => [
+            'range' => ':value nằm ngoài phạm vi. Số La Mã từ 1 đến 3999.',
+            'invalid' => 'Không phải số hay số La Mã: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Tính tốc độ phát',
+        'title' => 'Tính thời lượng theo tốc độ phát video & podcast',
+        'description' => 'Tính thời gian xem video, khóa học hay nghe podcast ở tốc độ 1.25×, 1.5×, 2× hoặc bất kỳ.',
+        'faq' => [
+            ['question' => 'Nhập thời gian theo định dạng nào?', 'answer' => '1:23:45, 23:45, số giây, hoặc 1h 20m 30s.'],
+            ['question' => 'Tôi có tính cả danh sách phát được không?', 'answer' => 'Nhập mỗi thời lượng một dòng để xem từng mục ở tốc độ mới.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải thời lượng: :value',
+            'saves' => 'tiết kiệm :time',
+            'adds' => 'thêm :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Chuỗi JSON nhiều dòng',
+        'title' => 'Chuyển văn bản nhiều dòng thành chuỗi JSON',
+        'description' => 'Biến văn bản nhiều dòng thành chuỗi JSON với \\n và dấu nháy đã escape, hoặc chuyển chuỗi JSON về văn bản.',
+        'faq' => [
+            ['question' => 'Vì sao chuỗi JSON không thể nhiều dòng?', 'answer' => 'JSON không cho phép xuống dòng trực tiếp trong chuỗi. Phải viết thành \\n, còn dấu nháy thành \\".'],
+            ['question' => 'Tôi có chuyển ngược lại được không?', 'answer' => 'Có. Chọn Giải mã, hoặc bấm Đảo chiều, để chuyển chuỗi JSON về văn bản thường.'],
+        ],
+        'labels' => [
+            'invalid' => 'Đây không phải chuỗi JSON hợp lệ',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Nhiều dòng thành một dòng',
+        'title' => 'Chuyển nhiều dòng thành một dòng trực tuyến',
+        'description' => 'Nối nhiều dòng thành một dòng bằng dấu cách, dấu phẩy hoặc dấu phân cách bất kỳ.',
+        'faq' => [
+            ['question' => 'Tôi có tạo danh sách phân cách bằng dấu phẩy được không?', 'answer' => 'Có. Chọn Dấu phẩy hoặc Phẩy + cách làm dấu phân cách.'],
+            ['question' => 'Cắt khoảng trắng làm gì?', 'answer' => 'Xóa khoảng trắng ở đầu và cuối mỗi dòng và bỏ dòng trống.'],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Tạo chữ nhỏ',
+        'title' => 'Tạo chữ nhỏ - ᴄʜữ ɴʜỏ, chỉ số trên & chỉ số dưới',
+        'description' => 'Tạo chữ nhỏ dạng small caps, chỉ số trên và chỉ số dưới để dán vào bất cứ đâu.',
+        'faq' => [
+            ['question' => 'Vì sao một số chữ không đổi?', 'answer' => 'Unicode không có phiên bản nhỏ cho mọi chữ, nhất là chỉ số dưới. Những chữ đó được giữ nguyên.'],
+            ['question' => 'Tôi dùng được ở đâu?', 'answer' => 'Trong tiểu sử mạng xã hội, tên người dùng, tin nhắn và tài liệu. Đây là văn bản Unicode, không phải phông chữ.'],
+        ],
+        'labels' => [
+            'small_caps' => 'Small caps',
+            'superscript' => 'Chỉ số trên',
+            'subscript' => 'Chỉ số dưới',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Tạo chữ dọc',
+        'title' => 'Tạo chữ dọc - Viết văn bản từ trên xuống',
+        'description' => 'Viết văn bản theo chiều dọc, từ trên xuống. Mỗi dòng thành một cột, từ trái sang phải hoặc phải sang trái.',
+        'faq' => [
+            ['question' => 'Làm sao để có nhiều cột?', 'answer' => 'Viết mỗi cột trên một dòng riêng trong ô nhập.'],
+            ['question' => 'Có dùng được với tiếng Nhật, tiếng Trung không?', 'answer' => 'Có. Chọn Phải sang trái để có cách viết dọc truyền thống.'],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Tạo chữ glitch',
+        'title' => 'Tạo chữ glitch - Chữ Zalgo rùng rợn',
+        'description' => 'Biến văn bản thành chữ glitch (Zalgo) rùng rợn với các dấu Unicode chồng lên nhau. Sao chép và dán ở bất cứ đâu.',
+        'faq' => [
+            ['question' => 'Chữ glitch hoạt động thế nào?', 'answer' => 'Các dấu kết hợp Unicode được thêm phía trên, xuyên qua và phía dưới mỗi chữ. Chúng chồng lên nhau và tràn sang các dòng bên cạnh.'],
+            ['question' => 'Có hiển thị ở mọi nơi không?', 'answer' => 'Hầu hết ứng dụng đều hiển thị, nhưng một số trang giới hạn hoặc xóa các dấu này. Dùng mức Nhẹ để hiển thị tốt nhất.'],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Điểm dễ đọc',
+        'title' => 'Tính điểm dễ đọc Flesch-Kincaid',
+        'description' => 'Tính điểm Flesch Reading Ease và cấp lớp Flesch-Kincaid của văn bản tiếng Anh.',
+        'faq' => [
+            ['question' => 'Điểm thế nào là tốt?', 'answer' => 'Với độc giả phổ thông, nên đạt Reading Ease từ 60 trở lên, hoặc cấp lớp từ 8 trở xuống.'],
+            ['question' => 'Có dùng cho ngôn ngữ khác được không?', 'answer' => 'Các công thức được làm cho tiếng Anh. Kết quả với ngôn ngữ khác không đáng tin cậy.'],
+        ],
+        'labels' => [
+            'no_words' => 'Hãy nhập văn bản tiếng Anh',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Cấp lớp Flesch-Kincaid',
+            'sentences' => 'Số câu',
+            'words' => 'Số từ',
+            'syllables' => 'Số âm tiết',
+            'words_per_sentence' => 'Từ mỗi câu',
+            'syllables_per_word' => 'Âm tiết mỗi từ',
+            'very_easy' => 'Rất dễ',
+            'easy' => 'Dễ',
+            'fairly_easy' => 'Khá dễ',
+            'standard' => 'Bình thường',
+            'fairly_difficult' => 'Khá khó',
+            'difficult' => 'Khó',
+            'very_difficult' => 'Rất khó',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Tạo màu ngẫu nhiên',
+        'title' => 'Tạo màu ngẫu nhiên - HEX, RGB & HSL',
+        'description' => 'Tạo màu ngẫu nhiên dạng HEX, RGB hoặc HSL, từ mọi màu hoặc chỉ tông pastel, rực rỡ hay tối.',
+        'faq' => [
+            ['question' => 'Màu được chọn thế nào?', 'answer' => 'Sắc độ, độ bão hòa và độ sáng được chọn ngẫu nhiên trong phạm vi của tông màu bạn chọn.'],
+            ['question' => 'Tôi có sao chép một màu được không?', 'answer' => 'Có. Bấm vào ô màu để sao chép giá trị.'],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Tạo mật khẩu dễ nhớ',
+        'title' => 'Tạo mật khẩu dễ nhớ - Cụm từ ngẫu nhiên',
+        'description' => 'Tạo mật khẩu mạnh từ các từ tiếng Anh ngẫu nhiên, dễ nhớ và dễ gõ.',
+        'faq' => [
+            ['question' => 'Mật khẩu này có an toàn không?', 'answer' => 'Có, nếu đủ dài. Mỗi từ thêm khoảng 8,8 bit ngẫu nhiên; 5 từ kèm một số cho khoảng 51 bit. Hãy dùng từ 6 từ trở lên cho tài khoản quan trọng.'],
+            ['question' => 'Mật khẩu có bị gửi đi đâu không?', 'answer' => 'Không. Chúng được tạo trong trình duyệt bằng bộ sinh số ngẫu nhiên an toàn.'],
+        ],
+        'labels' => [
+            'strength' => 'Mỗi mật khẩu có khoảng :bits bit ngẫu nhiên.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Tạo tên người dùng',
+        'title' => 'Tạo tên người dùng ngẫu nhiên cho game & Twitch',
+        'description' => 'Tạo tên người dùng độc đáo cho game, Twitch, mạng xã hội hoặc tài khoản thử nghiệm.',
+        'faq' => [
+            ['question' => 'Tên được tạo thế nào?', 'answer' => 'Ghép một tính từ và một danh từ tiếng Anh ngẫu nhiên, có thể thêm số để độc đáo hơn.'],
+            ['question' => 'Những tên này còn trống không?', 'answer' => 'Chúng là ngẫu nhiên, hãy kiểm tra trên trang bạn muốn dùng.'],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Có hay Không',
+        'title' => 'Trình chọn Có hay Không ngẫu nhiên',
+        'description' => 'Không quyết được? Nhận câu trả lời Có hoặc Không ngẫu nhiên, có thể thêm "Có thể".',
+        'faq' => [
+            ['question' => 'Câu trả lời có thật sự ngẫu nhiên không?', 'answer' => 'Có. Mỗi câu trả lời có khả năng như nhau, được chọn bằng bộ sinh số ngẫu nhiên an toàn của trình duyệt.'],
+            ['question' => 'Có trả lời "Có thể" được không?', 'answer' => 'Có. Bật Thêm "Có thể".'],
+        ],
+        'labels' => [
+            'yes' => 'Có',
+            'no' => 'Không',
+            'maybe' => 'Có thể',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Sự thật hay Thử thách',
+        'title' => 'Trình tạo Sự thật hay Thử thách ngẫu nhiên',
+        'description' => 'Nhận câu hỏi sự thật và thử thách ngẫu nhiên cho tiệc tùng và buổi chơi game. Phù hợp cả gia đình.',
+        'faq' => [
+            ['question' => 'Có phù hợp với gia đình không?', 'answer' => 'Có. Mọi câu hỏi và thử thách đều phù hợp với bạn bè và gia đình.'],
+            ['question' => 'Câu hỏi bằng ngôn ngữ nào?', 'answer' => 'Câu hỏi và thử thách bằng tiếng Anh.'],
+        ],
+        'labels' => [
+            'truth' => 'Sự thật',
+            'dare' => 'Thử thách',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Câu nói lẹo lưỡi ngẫu nhiên',
+        'title' => 'Câu nói lẹo lưỡi tiếng Anh ngẫu nhiên',
+        'description' => 'Nhận một câu nói lẹo lưỡi tiếng Anh kinh điển để luyện phát âm hoặc thách đố bạn bè.',
+        'faq' => [
+            ['question' => 'Nên dùng thế nào?', 'answer' => 'Nói mỗi câu ba lần, mỗi lần nhanh hơn. Rất hợp để luyện phát âm và khởi động trước khi thuyết trình.'],
+            ['question' => 'Bằng ngôn ngữ nào?', 'answer' => 'Đây là các câu nói lẹo lưỡi tiếng Anh kinh điển.'],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Tục ngữ ngẫu nhiên',
+        'title' => 'Tục ngữ tiếng Anh ngẫu nhiên',
+        'description' => 'Nhận một câu tục ngữ tiếng Anh truyền thống ngẫu nhiên để lấy cảm hứng, dạy học hay gợi ý viết.',
+        'faq' => [
+            ['question' => 'Tục ngữ lấy từ đâu?', 'answer' => 'Đây là những câu tục ngữ tiếng Anh truyền thống quen thuộc.'],
+            ['question' => 'Tôi có lấy câu khác được không?', 'answer' => 'Có. Bấm Tạo để có câu mới.'],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Câu đố kiến thức ngẫu nhiên',
+        'title' => 'Câu hỏi kiến thức chung ngẫu nhiên kèm đáp án',
+        'description' => 'Nhận câu hỏi kiến thức chung ngẫu nhiên kèm đáp án cho các buổi đố vui và chơi game.',
+        'faq' => [
+            ['question' => 'Có những chủ đề nào?', 'answer' => 'Khoa học, địa lý, thiên nhiên, cơ thể người, con số và hơn nữa.'],
+            ['question' => 'Câu hỏi bằng ngôn ngữ nào?', 'answer' => 'Câu hỏi bằng tiếng Anh.'],
+        ],
+        'labels' => [
+            'question' => 'Câu hỏi',
+            'answer' => 'Đáp án',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Tạo từ ngẫu nhiên',
+        'title' => 'Tạo từ ngẫu nhiên - Tiếng Anh, Pháp & Tây Ban Nha',
+        'description' => 'Lấy danh từ, tính từ, động từ tiếng Anh ngẫu nhiên, hoặc từ tiếng Pháp và Tây Ban Nha kèm nghĩa.',
+        'faq' => [
+            ['question' => 'Từ ngẫu nhiên dùng để làm gì?', 'answer' => 'Gợi ý vẽ, ý tưởng viết, trò chơi chữ, đặt tên và luyện ngoại ngữ.'],
+            ['question' => 'Từ tiếng Pháp và Tây Ban Nha có nghĩa không?', 'answer' => 'Có. Mỗi từ kèm nghĩa tiếng Anh trong ngoặc.'],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Tạo tên tiếng Nhật ngẫu nhiên',
+        'title' => 'Tạo tên tiếng Nhật ngẫu nhiên kèm kanji',
+        'description' => 'Tạo tên Nhật ngẫu nhiên bằng kanji kèm cách đọc romaji, từ họ và tên phổ biến.',
+        'faq' => [
+            ['question' => 'Đây có phải tên Nhật thật không?', 'answer' => 'Có. Chúng ghép họ Nhật phổ biến và tên được ưa chuộng.'],
+            ['question' => 'Vì sao họ đứng trước?', 'answer' => 'Trong tiếng Nhật họ đứng trước. Phần romaji trong ngoặc dùng thứ tự tên trước họ sau như tiếng Anh.'],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Tạo tên kỳ ảo',
+        'title' => 'Tạo tên kỳ ảo - Người lùn, phù thủy, ma cà rồng & D&D',
+        'description' => 'Tạo tên cho nhân vật kỳ ảo: tiên tộc, người lùn, phù thủy, ma cà rồng, long nhân, tiefling, thần và hơn nữa.',
+        'faq' => [
+            ['question' => 'Tên có độc đáo không?', 'answer' => 'Tên được ghép từ âm tiết và danh hiệu nên có rất nhiều tổ hợp mới.'],
+            ['question' => 'Tôi có dùng trong game hay truyện được không?', 'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.'],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Tạo tên địa danh',
+        'title' => 'Tạo tên thị trấn, vương quốc & trường học kỳ ảo',
+        'description' => 'Tạo tên thị trấn, vương quốc, địa danh, trường phép thuật, trường học và ý tưởng bối cảnh truyện.',
+        'faq' => [
+            ['question' => 'Bối cảnh truyện là gì?', 'answer' => 'Một ý tưởng một dòng về nơi câu chuyện diễn ra, như một thành phố bay nơi trăm năm chưa có mưa.'],
+            ['question' => 'Tôi có dùng tên trong game hay truyện được không?', 'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.'],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Tạo tên sách',
+        'title' => 'Tạo tên sách - Kỳ ảo, trinh thám, lãng mạn & khoa học viễn tưởng',
+        'description' => 'Gợi ý tên sách cho truyện kỳ ảo, trinh thám, lãng mạn, khoa học viễn tưởng và giật gân.',
+        'faq' => [
+            ['question' => 'Đây có phải tên sách thật không?', 'answer' => 'Không. Chúng được tạo từ mẫu, dù tên ngắn có thể trùng với sách đã có.'],
+            ['question' => 'Tôi có chọn thể loại được không?', 'answer' => 'Có, hoặc chọn Bất kỳ để trộn lẫn.'],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Ý tưởng hóa trang Halloween',
+        'title' => 'Tạo ý tưởng hóa trang Halloween ngẫu nhiên',
+        'description' => 'Nhận ý tưởng hóa trang Halloween ngẫu nhiên cho một người hoặc cả nhóm.',
+        'faq' => [
+            ['question' => 'Công cụ gợi ý kiểu gì?', 'answer' => 'Một nhân vật kinh điển kèm chút biến tấu, như ma cà rồng disco hay xác ướp buồn ngủ.'],
+            ['question' => 'Có hóa trang nhóm không?', 'answer' => 'Có. Bật Hóa trang nhóm để có ý tưởng cho bạn bè và gia đình.'],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Môn thể thao ngẫu nhiên',
+        'title' => 'Chọn môn thể thao ngẫu nhiên',
+        'description' => 'Chọn môn thể thao ngẫu nhiên cho trò chơi, giờ thể dục, đề tài vẽ hoặc thử điều mới.',
+        'faq' => [
+            ['question' => 'Có bao nhiêu môn thể thao?', 'answer' => 'Hơn 60 môn, từ bắn cung đến yoga.'],
+            ['question' => 'Có chọn không trùng lặp được không?', 'answer' => 'Có. Mỗi danh sách không bao giờ lặp lại một môn.'],
         ],
     ],
 

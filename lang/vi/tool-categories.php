@@ -2,23 +2,27 @@
 
 return [
     'formatters' => [
-        'name' => 'Định dạng & làm đẹp',
-        'description' => 'Định dạng, kiểm tra và làm đẹp JSON, XML, SQL, HTML, CSS và JavaScript.',
+        'name' => 'Định dạng & kiểm tra',
+        'description' => 'Định dạng, xem và kiểm tra JSON, XML, HTML, CSS, SQL, TOML, JavaScript và Lua.',
     ],
     'converters' => [
         'name' => 'Chuyển đổi',
-        'description' => 'Chuyển đổi định dạng dữ liệu, Markdown sang HTML, timestamp, màu sắc và kiểu chữ.',
+        'description' => 'Chuyển đổi định dạng dữ liệu, bảng, đơn vị, màu, số, mốc thời gian và kiểu chữ.',
     ],
     'encoders' => [
         'name' => 'Mã hóa & giải mã',
-        'description' => 'Mã hóa và giải mã Base64, URL và JSON Web Token.',
+        'description' => 'Mã hóa, giải mã: Base64, ảnh, URL, nhị phân, JWT và chuỗi JSON.',
     ],
     'generators' => [
-        'name' => 'Công cụ tạo',
-        'description' => 'Tạo UUID, ULID và mã băm.',
+        'name' => 'Trình tạo',
+        'description' => 'Tạo UUID, mã băm, mật khẩu, tên người dùng và màu sắc.',
     ],
     'text' => [
         'name' => 'Công cụ văn bản',
-        'description' => 'Đếm từ, ký tự, câu và thời gian đọc.',
+        'description' => 'Đếm từ, đo độ dễ đọc, đọc số thành chữ và tạo kiểu chữ.',
+    ],
+    'fun' => [
+        'name' => 'Trình tạo vui',
+        'description' => 'Tên, từ, câu đố, tục ngữ, thử thách ngẫu nhiên và ý tưởng cho trò chơi, truyện.',
     ],
 ];

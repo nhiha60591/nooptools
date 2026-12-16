@@ -1,4 +1,4 @@
-import Papa from 'papaparse';
+import { parseTable } from '../lib/table.js';
 
 /**
  * Cells copied from Excel, Google Sheets or Numbers arrive as tab-separated
@@ -11,16 +11,13 @@ const PREVIEW_STYLE =
     '<style>body{font:14px system-ui,sans-serif;margin:16px;color:#18181b}table{border-collapse:collapse}th,td{border:1px solid #d4d4d8;padding:6px 10px;text-align:left}th{background:#f4f4f5}</style>';
 
 export function transform(input, { header }, { t }) {
-    const result = Papa.parse(input.replace(/\s+$/, ''), { skipEmptyLines: 'greedy', delimitersToGuess: ['\t', ',', ';', '|'] });
-    const rows = result.data;
+    const rows = parseTable(input);
 
     if (rows.length === 0) {
         throw new Error(t('empty'));
     }
 
-    const width = Math.max(...rows.map((row) => row.length));
-    const cells = (row, tag) =>
-        Array.from({ length: width }, (_, index) => `      <${tag}>${escapeHtml(row[index]).replace(/\n/g, '<br>')}</${tag}>`).join('\n');
+    const cells = (row, tag) => row.map((cell) => `      <${tag}>${escapeHtml(cell).replace(/\n/g, '<br>')}</${tag}>`).join('\n');
     const bodyRows = header ? rows.slice(1) : rows;
     const lines = ['<table>'];
 

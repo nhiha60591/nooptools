@@ -70,8 +70,8 @@ return [
 
     'data-converter' => [
         'name' => 'Conversor JSON, YAML, XML y CSV',
-        'title' => 'Convertir JSON a YAML, XML o CSV en línea',
-        'description' => 'Convierte datos entre JSON, YAML, XML y CSV en cualquier dirección.',
+        'title' => 'Convertir JSON a YAML, XML, CSV o TOML en línea',
+        'description' => 'Convierte datos entre JSON, YAML, XML, CSV y TOML en cualquier dirección.',
         'faq' => [
             ['question' => '¿Cómo se escriben los objetos anidados en CSV?', 'answer' => 'Cada fila debe ser un objeto. Los valores anidados se escriben como texto JSON en su celda.'],
             ['question' => '¿Cómo se asigna XML a JSON?', 'answer' => 'Los atributos son claves que empiezan por @, los elementos repetidos son arrays y el texto mixto va en #text.'],
@@ -81,6 +81,7 @@ return [
             'xml_unsupported' => 'La entrada XML necesita un navegador con DOMParser.',
             'csv_needs_rows' => 'La salida CSV necesita una lista de objetos, por ejemplo [{"id": 1}].',
             'row' => 'fila :row',
+            'toml_needs_table' => 'La salida TOML necesita un objeto JSON en el nivel superior, por ejemplo {"name": "app"}.',
         ],
     ],
 
@@ -432,6 +433,431 @@ return [
         'labels' => [
             'invalid' => 'No es un número: :value',
             'too_large' => 'Los números pueden tener como máximo :digits dígitos',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Validador TOML',
+        'title' => 'Validador TOML en línea: comprueba la sintaxis',
+        'description' => 'Comprueba archivos TOML como Cargo.toml o pyproject.toml y encuentra errores con línea y columna exactas.',
+        'faq' => [
+            ['question' => '¿Qué versión de TOML se admite?', 'answer' => 'TOML 1.0, la versión actual que usan Cargo, Poetry, uv y la mayoría de herramientas.'],
+            ['question' => '¿Se sube mi archivo?', 'answer' => 'No. El archivo se analiza en tu navegador.'],
+        ],
+        'labels' => [
+            'invalid' => 'TOML no válido',
+            'location' => 'línea :line, columna :column',
+            'valid' => 'TOML válido.',
+            'summary' => ':tables tablas y :keys claves.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Validador JavaScript',
+        'title' => 'Validador JavaScript en línea: comprueba la sintaxis JS',
+        'description' => 'Encuentra errores de sintaxis de JavaScript con línea y columna exactas. El código solo se analiza, nunca se ejecuta.',
+        'faq' => [
+            ['question' => '¿Se ejecuta mi código?', 'answer' => 'No. Solo se analiza con el parser acorn, así que nada se ejecuta.'],
+            ['question' => '¿Detecta fallos o problemas de estilo?', 'answer' => 'No. Solo comprueba la sintaxis: paréntesis, comas, palabras clave, etc. Un linter como ESLint encuentra fallos y problemas de estilo.'],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript no válido',
+            'location' => 'línea :line, columna :column',
+            'valid' => 'No se encontraron errores de sintaxis.',
+            'summary' => 'Analizado como :type con :statements instrucciones de nivel superior.',
+            'module' => 'módulo',
+            'script' => 'script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Embellecedor Lua',
+        'title' => 'Embellecedor y formateador de Lua en línea',
+        'description' => 'Formatea código Lua con sangría y espacios coherentes. Usa StyLua, el formateador de Lua más popular.',
+        'faq' => [
+            ['question' => '¿Qué versiones de Lua se admiten?', 'answer' => 'Lua 5.1 a 5.4 y Luau (Roblox).'],
+            ['question' => '¿Se sube mi código?', 'answer' => 'No. StyLua se ejecuta en tu navegador como WebAssembly y el código no sale de tu dispositivo.'],
+        ],
+        'labels' => [
+            'invalid' => 'No se pudo formatear el Lua',
+            'location' => 'línea :line, columna :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Conversor de JSON a JSONL',
+        'title' => 'Conversor de JSON a JSONL (JSON Lines) en línea',
+        'description' => 'Convierte un array JSON en JSON Lines, un objeto por línea, o JSONL de nuevo en un array JSON.',
+        'faq' => [
+            ['question' => '¿Qué es JSONL?', 'answer' => 'JSON Lines es un formato de texto con un valor JSON por línea. Se usa en logs, exportaciones de datos y conjuntos de datos de aprendizaje automático porque se puede leer línea a línea.'],
+            ['question' => '¿Y si mi JSON no es un array?', 'answer' => 'Un objeto único se convierte en una sola línea.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON no válido',
+            'location' => 'línea :line, columna :column',
+            'invalid_line' => 'JSON no válido en la línea :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Conversor de TOML a JSON',
+        'title' => 'Conversor de TOML a JSON en línea',
+        'description' => 'Convierte archivos de configuración TOML a JSON. Admite tablas, arrays de tablas y fechas.',
+        'faq' => [
+            ['question' => '¿Cómo se convierten las fechas de TOML?', 'answer' => 'Las fechas y horas pasan a cadenas ISO 8601, porque JSON no tiene tipo fecha.'],
+            ['question' => '¿Se sube mi archivo?', 'answer' => 'No. La conversión se hace en tu navegador.'],
+        ],
+        'labels' => [
+            'invalid' => 'TOML no válido',
+            'location' => 'línea :line, columna :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Conversor de JSON a TOML',
+        'title' => 'Conversor de JSON a TOML en línea',
+        'description' => 'Convierte JSON a TOML para archivos de configuración. Los objetos anidados se convierten en tablas.',
+        'faq' => [
+            ['question' => '¿Qué pasa con los valores null?', 'answer' => 'TOML no tiene null, así que las claves con valor null se omiten.'],
+            ['question' => '¿Por qué el JSON debe ser un objeto?', 'answer' => 'Un documento TOML siempre es una tabla de claves, así que el nivel superior del JSON debe ser un objeto, no un array ni un valor suelto.'],
+        ],
+        'labels' => [
+            'invalid' => 'JSON no válido',
+            'location' => 'línea :line, columna :column',
+            'needs_object' => 'El nivel superior debe ser un objeto JSON, por ejemplo {"name": "app"}.',
+            'cannot_convert' => 'No se puede convertir a TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Conversor de HTML a JSX',
+        'title' => 'Conversor de HTML a JSX para React',
+        'description' => 'Convierte HTML a JSX para React: className, htmlFor, objetos de estilo, atributos en camelCase y etiquetas autocerradas.',
+        'faq' => [
+            ['question' => '¿Qué cambia?', 'answer' => 'class pasa a className, for a htmlFor, los estilos en línea a objetos, atributos como tabindex a camelCase, las etiquetas vacías se autocierran y los comentarios pasan a comentarios JSX.'],
+            ['question' => '¿Se ejecuta el HTML?', 'answer' => 'No. Se analiza en una plantilla inerte, así que los scripts y manejadores de eventos nunca se ejecutan.'],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Generador de tablas Markdown',
+        'title' => 'Generador de tablas Markdown desde Excel o CSV',
+        'description' => 'Pega celdas de Excel, Google Sheets o CSV y obtén una tabla Markdown bien alineada.',
+        'faq' => [
+            ['question' => '¿Dónde funciona la tabla?', 'answer' => 'En GitHub, GitLab, Notion, Obsidian y cualquier sitio que admita tablas de GitHub Flavored Markdown.'],
+            ['question' => '¿Qué pasa con el carácter | en mis celdas?', 'answer' => 'Se escapa como \\| para no romper la tabla.'],
+        ],
+        'labels' => [
+            'empty' => 'No se encontraron filas',
+            'column' => 'Columna :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Generador de tablas LaTeX',
+        'title' => 'Generador de tablas LaTeX desde Excel o CSV',
+        'description' => 'Pega celdas de una hoja de cálculo o CSV y obtén un tabular de LaTeX con los caracteres especiales escapados.',
+        'faq' => [
+            ['question' => '¿Se tratan los caracteres especiales?', 'answer' => 'Sí. Caracteres como &, %, $, # y _ se escapan para que la tabla compile.'],
+            ['question' => '¿Puedo quitar los bordes?', 'answer' => 'Sí. Desactiva Bordes para una tabla limpia con una línea bajo el encabezado.'],
+        ],
+        'labels' => [
+            'empty' => 'No se encontraron filas',
+            'caption' => 'Título de la tabla',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Conversor de pulgadas a píxeles',
+        'title' => 'Conversor de pulgadas a píxeles (y de píxeles a pulgadas)',
+        'description' => 'Convierte pulgadas a píxeles y viceversa con cualquier PPP, para pantallas, impresión y tamaños de imagen.',
+        'faq' => [
+            ['question' => '¿Qué PPP debo usar?', 'answer' => '96 para CSS y la mayoría de pantallas, 72 para Mac antiguos y algunas herramientas de diseño, y 300 para impresión.'],
+            ['question' => '¿Puedo convertir varios valores?', 'answer' => 'Sí. Escribe un valor por línea.'],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'Los PPP deben ser mayores que 0',
+            'invalid' => 'No es un número: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Conversor de números romanos',
+        'title' => 'Conversor de números romanos y fechas para tatuajes',
+        'description' => 'Convierte números a números romanos y al revés, y pasa fechas a números romanos para tatuajes y grabados.',
+        'faq' => [
+            ['question' => '¿Cómo escribo una fecha en números romanos?', 'answer' => 'Escríbela con puntos, barras o guiones, como 25.12.2020. Cada parte se convierte y se mantienen los separadores: XXV.XII.MMXX.'],
+            ['question' => '¿Cuál es el número más grande?', 'answer' => '3999 (MMMCMXCIX), el mayor número en números romanos estándar.'],
+        ],
+        'labels' => [
+            'range' => ':value está fuera de rango. Los números romanos van de 1 a 3999.',
+            'invalid' => 'No es un número ni un número romano: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Calculadora de velocidad de reproducción',
+        'title' => 'Calculadora de velocidad de reproducción para vídeos y podcasts',
+        'description' => 'Descubre cuánto dura un vídeo, curso o podcast a 1,25×, 1,5×, 2× o cualquier otra velocidad.',
+        'faq' => [
+            ['question' => '¿Qué formatos de tiempo puedo usar?', 'answer' => '1:23:45, 23:45, un número de segundos o 1h 20m 30s.'],
+            ['question' => '¿Puedo calcular una lista de reproducción?', 'answer' => 'Escribe una duración por línea para ver cada una a la nueva velocidad.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es una duración: :value',
+            'saves' => 'ahorras :time',
+            'adds' => 'añade :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Cadena JSON multilínea',
+        'title' => 'Conversor de cadenas JSON multilínea: escapa texto para JSON',
+        'description' => 'Convierte texto de varias líneas en una cadena JSON con \\n y comillas escapadas, o una cadena JSON de nuevo en texto.',
+        'faq' => [
+            ['question' => '¿Por qué una cadena JSON no puede tener varias líneas?', 'answer' => 'JSON no permite saltos de línea en las cadenas. Deben escribirse como \\n, y las comillas como \\".'],
+            ['question' => '¿Puedo convertir al revés?', 'answer' => 'Sí. Elige Decodificar, o pulsa Intercambiar, para volver a texto normal.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es una cadena JSON válida',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Varias líneas a una línea',
+        'title' => 'Convierte varias líneas en una sola en línea',
+        'description' => 'Une varias líneas en una sola con un espacio, una coma o cualquier separador.',
+        'faq' => [
+            ['question' => '¿Puedo crear una lista separada por comas?', 'answer' => 'Sí. Elige Coma o Coma + espacio como separador.'],
+            ['question' => '¿Qué hace Recortar líneas?', 'answer' => 'Quita los espacios al principio y al final de cada línea y elimina las líneas vacías.'],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Generador de letra pequeña',
+        'title' => 'Generador de letra pequeña: ᴛᴇxᴛᴏ, superíndice y subíndice',
+        'description' => 'Crea texto pequeño con versalitas, superíndices y subíndices que puedes pegar en cualquier sitio.',
+        'faq' => [
+            ['question' => '¿Por qué algunas letras no cambian?', 'answer' => 'Unicode no tiene una versión pequeña de cada letra, sobre todo en subíndice. Esas letras se mantienen igual.'],
+            ['question' => '¿Dónde puedo usarlo?', 'answer' => 'En biografías de redes sociales, nombres de usuario, chats y documentos. Es texto Unicode, no una fuente.'],
+        ],
+        'labels' => [
+            'small_caps' => 'Versalitas',
+            'superscript' => 'Superíndice',
+            'subscript' => 'Subíndice',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Generador de texto vertical',
+        'title' => 'Generador de texto vertical: escribe de arriba abajo',
+        'description' => 'Escribe texto en vertical, de arriba abajo. Cada línea es una columna, de izquierda a derecha o al revés.',
+        'faq' => [
+            ['question' => '¿Cómo hago varias columnas?', 'answer' => 'Escribe cada columna en una línea distinta.'],
+            ['question' => '¿Funciona con japonés y chino?', 'answer' => 'Sí. Elige De derecha a izquierda para la disposición vertical tradicional.'],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Generador de texto glitch',
+        'title' => 'Generador de texto glitch: texto Zalgo terrorífico',
+        'description' => 'Convierte texto en texto glitch (Zalgo) con marcas Unicode apiladas. Cópialo y pégalo donde quieras.',
+        'faq' => [
+            ['question' => '¿Cómo funciona el texto glitch?', 'answer' => 'Se añaden marcas combinables de Unicode encima, a través y debajo de cada letra. Se apilan y se salen de la línea.'],
+            ['question' => '¿Se verá en todas partes?', 'answer' => 'La mayoría de apps lo muestran, pero algunos sitios limitan o eliminan estas marcas. Usa la intensidad Baja para mejores resultados.'],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Puntuación de legibilidad',
+        'title' => 'Calculadora de legibilidad Flesch-Kincaid',
+        'description' => 'Obtén la puntuación Flesch Reading Ease y el nivel Flesch-Kincaid de un texto en inglés.',
+        'faq' => [
+            ['question' => '¿Qué es una buena puntuación?', 'answer' => 'Para el público general, apunta a una facilidad de lectura de 60 o más, o un nivel de 8 o menos.'],
+            ['question' => '¿Funciona en otros idiomas?', 'answer' => 'Las fórmulas se crearon para el inglés. Los resultados en otros idiomas no son fiables.'],
+        ],
+        'labels' => [
+            'no_words' => 'Escribe un texto en inglés',
+            'reading_ease' => 'Facilidad de lectura de Flesch',
+            'grade_level' => 'Nivel escolar Flesch-Kincaid',
+            'sentences' => 'Oraciones',
+            'words' => 'Palabras',
+            'syllables' => 'Sílabas',
+            'words_per_sentence' => 'Palabras por oración',
+            'syllables_per_word' => 'Sílabas por palabra',
+            'very_easy' => 'Muy fácil',
+            'easy' => 'Fácil',
+            'fairly_easy' => 'Bastante fácil',
+            'standard' => 'Normal',
+            'fairly_difficult' => 'Bastante difícil',
+            'difficult' => 'Difícil',
+            'very_difficult' => 'Muy difícil',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Generador de colores aleatorios',
+        'title' => 'Generador de colores aleatorios: HEX, RGB y HSL',
+        'description' => 'Genera colores aleatorios en HEX, RGB o HSL, de cualquier tipo o solo pastel, vivos u oscuros.',
+        'faq' => [
+            ['question' => '¿Cómo se eligen los colores?', 'answer' => 'El tono, la saturación y la luminosidad se eligen al azar dentro del rango del tono elegido.'],
+            ['question' => '¿Puedo copiar un color?', 'answer' => 'Sí. Haz clic en una muestra para copiar su valor.'],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generador de contraseñas fáciles de recordar',
+        'title' => 'Generador de contraseñas memorables: frases de paso aleatorias',
+        'description' => 'Crea contraseñas seguras con palabras aleatorias, fáciles de recordar y de escribir.',
+        'faq' => [
+            ['question' => '¿Son seguras estas contraseñas?', 'answer' => 'Sí, si son lo bastante largas. Cada palabra añade unos 8,8 bits de aleatoriedad; 5 palabras con un número dan unos 51 bits. Usa 6 o más palabras para cuentas importantes.'],
+            ['question' => '¿Se envían las contraseñas a algún sitio?', 'answer' => 'No. Se crean en tu navegador con su generador seguro de números aleatorios.'],
+        ],
+        'labels' => [
+            'strength' => 'Cada contraseña tiene unos :bits bits de aleatoriedad.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Generador de nombres de usuario',
+        'title' => 'Generador de nombres de usuario para juegos y Twitch',
+        'description' => 'Genera nombres de usuario únicos para juegos, Twitch, redes sociales o cuentas de prueba.',
+        'faq' => [
+            ['question' => '¿Cómo se crean los nombres?', 'answer' => 'Se combinan un adjetivo y un sustantivo aleatorios en inglés, con un número opcional para hacerlos más únicos.'],
+            ['question' => '¿Están disponibles estos nombres?', 'answer' => 'Son aleatorios, así que compruébalo en el sitio donde quieras usarlos.'],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Generador de sí o no',
+        'title' => 'Generador de sí o no: decide al azar',
+        'description' => '¿No te decides? Obtén un sí o un no al azar, con "quizás" como opción.',
+        'faq' => [
+            ['question' => '¿La respuesta es realmente aleatoria?', 'answer' => 'Sí. Cada respuesta es igual de probable y se elige con el generador seguro de tu navegador.'],
+            ['question' => '¿Puede decir quizás?', 'answer' => 'Sí. Activa Incluir "Quizás".'],
+        ],
+        'labels' => [
+            'yes' => 'Sí',
+            'no' => 'No',
+            'maybe' => 'Quizás',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Generador de verdad o reto',
+        'title' => 'Generador de verdad o reto: preguntas y retos al azar',
+        'description' => 'Obtén preguntas de verdad y retos al azar para fiestas y noches de juegos. Aptos para toda la familia.',
+        'faq' => [
+            ['question' => '¿Son aptos para toda la familia?', 'answer' => 'Sí. Todas las preguntas y retos son adecuados para amigos y familia.'],
+            ['question' => '¿En qué idioma están?', 'answer' => 'Las preguntas y los retos están en inglés.'],
+        ],
+        'labels' => [
+            'truth' => 'Verdad',
+            'dare' => 'Reto',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Trabalenguas aleatorio',
+        'title' => 'Generador de trabalenguas aleatorios en inglés',
+        'description' => 'Obtén un trabalenguas clásico en inglés para practicar la pronunciación o retar a tus amigos.',
+        'faq' => [
+            ['question' => '¿Cómo debo usarlos?', 'answer' => 'Di cada uno tres veces, cada vez más rápido. Son ideales para practicar la dicción.'],
+            ['question' => '¿En qué idioma están?', 'answer' => 'Son trabalenguas clásicos en inglés.'],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Generador de proverbios',
+        'title' => 'Generador de proverbios ingleses aleatorios',
+        'description' => 'Obtén un proverbio tradicional inglés al azar como inspiración, lección o idea para escribir.',
+        'faq' => [
+            ['question' => '¿De dónde salen los proverbios?', 'answer' => 'Son refranes tradicionales ingleses muy conocidos.'],
+            ['question' => '¿Puedo obtener otro?', 'answer' => 'Sí. Haz clic en Generar.'],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Generador de preguntas de cultura general',
+        'title' => 'Preguntas de cultura general aleatorias con respuestas',
+        'description' => 'Obtén preguntas de cultura general con respuestas para concursos y noches de juegos.',
+        'faq' => [
+            ['question' => '¿Qué temas incluye?', 'answer' => 'Ciencia, geografía, naturaleza, el cuerpo humano, números y más.'],
+            ['question' => '¿En qué idioma están?', 'answer' => 'Las preguntas están en inglés.'],
+        ],
+        'labels' => [
+            'question' => 'Pregunta',
+            'answer' => 'Respuesta',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Generador de palabras aleatorias',
+        'title' => 'Generador de palabras aleatorias: inglés, francés y español',
+        'description' => 'Obtén sustantivos, adjetivos o verbos en inglés, o palabras en francés y español con su significado.',
+        'faq' => [
+            ['question' => '¿Para qué sirven las palabras aleatorias?', 'answer' => 'Ideas para dibujar o escribir, juegos de palabras, nombres y práctica de idiomas.'],
+            ['question' => '¿Las palabras en francés y español tienen traducción?', 'answer' => 'Sí. Cada una muestra su significado en inglés entre paréntesis.'],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Generador de nombres japoneses',
+        'title' => 'Generador de nombres japoneses con kanji',
+        'description' => 'Obtén nombres japoneses al azar en kanji con su lectura en romaji, con apellidos y nombres comunes.',
+        'faq' => [
+            ['question' => '¿Son nombres japoneses reales?', 'answer' => 'Sí. Combinan apellidos japoneses comunes y nombres populares.'],
+            ['question' => '¿Por qué va primero el apellido?', 'answer' => 'En japonés el apellido va primero. El romaji entre paréntesis usa el orden nombre-apellido habitual en occidente.'],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Generador de nombres de fantasía',
+        'title' => 'Generador de nombres de fantasía: enanos, magos, vampiros y D&D',
+        'description' => 'Crea nombres para personajes de fantasía: elfos, enanos, magos, vampiros, dracónidos, tiflin, dioses y más.',
+        'faq' => [
+            ['question' => '¿Los nombres son únicos?', 'answer' => 'Se forman a partir de sílabas y títulos, así que obtienes muchas combinaciones nuevas.'],
+            ['question' => '¿Puedo usarlos en mi juego o libro?', 'answer' => 'Sí. Son generados, úsalos como quieras.'],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Generador de nombres de lugares',
+        'title' => 'Generador de nombres de pueblos, reinos y escuelas de fantasía',
+        'description' => 'Genera nombres de pueblos, reinos, parajes, escuelas de magia y escuelas, además de ideas de ambientación.',
+        'faq' => [
+            ['question' => '¿Qué es una ambientación?', 'answer' => 'Una idea de una línea sobre dónde ocurre una historia, como una ciudad flotante donde no llueve desde hace cien años.'],
+            ['question' => '¿Puedo usar los nombres en mi juego o libro?', 'answer' => 'Sí. Son generados, úsalos como quieras.'],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Generador de títulos de libros',
+        'title' => 'Generador de títulos de libros: fantasía, misterio, romance y ciencia ficción',
+        'description' => 'Obtén ideas de títulos para historias de fantasía, misterio, romance, ciencia ficción y suspense.',
+        'faq' => [
+            ['question' => '¿Son títulos de libros reales?', 'answer' => 'No. Se crean con plantillas, aunque un título corto puede coincidir con un libro existente.'],
+            ['question' => '¿Puedo elegir el género?', 'answer' => 'Sí, o elige Cualquiera para una mezcla.'],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Generador de disfraces de Halloween',
+        'title' => 'Generador de ideas de disfraces de Halloween',
+        'description' => 'Obtén ideas de disfraces de Halloween al azar para una persona o un grupo.',
+        'faq' => [
+            ['question' => '¿Qué tipo de ideas da?', 'answer' => 'Un giro y un personaje clásico, como un vampiro disco o una momia dormilona.'],
+            ['question' => '¿Tiene disfraces de grupo?', 'answer' => 'Sí. Activa Disfraz de grupo para ideas para amigos y familias.'],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Generador de deportes aleatorios',
+        'title' => 'Generador de deportes aleatorios',
+        'description' => 'Elige deportes al azar para juegos, clases de educación física, dibujos o probar algo nuevo.',
+        'faq' => [
+            ['question' => '¿Cuántos deportes hay?', 'answer' => 'Más de 60, del tiro con arco al yoga.'],
+            ['question' => '¿Puede elegir sin repetir?', 'answer' => 'Sí. Cada lista nunca repite un deporte.'],
         ],
     ],
 

@@ -21,6 +21,10 @@ const OPPOSITE_MODES = {
     decrypt: 'encrypt',
     rem_to_px: 'px_to_rem',
     px_to_rem: 'rem_to_px',
+    to_jsonl: 'to_json',
+    to_json: 'to_jsonl',
+    in_to_px: 'px_to_in',
+    px_to_in: 'in_to_px',
 };
 
 /**

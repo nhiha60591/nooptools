@@ -75,8 +75,8 @@ return [
 
     'data-converter' => [
         'name' => 'JSON, YAML, XML & CSV Converter',
-        'title' => 'Convert JSON to YAML, XML or CSV Online',
-        'description' => 'Convert data between JSON, YAML, XML and CSV in any direction.',
+        'title' => 'Convert JSON to YAML, XML, CSV or TOML Online',
+        'description' => 'Convert data between JSON, YAML, XML, CSV and TOML in any direction.',
         'faq' => [
             ['question' => 'How are nested objects written to CSV?', 'answer' => 'Each row must be an object. Nested values are written as JSON text in their cell.'],
             ['question' => 'How is XML mapped to JSON?', 'answer' => 'Attributes become keys starting with @, repeated elements become arrays, and mixed text goes into #text.'],
@@ -86,6 +86,7 @@ return [
             'xml_unsupported' => 'XML input needs a browser with DOMParser.',
             'csv_needs_rows' => 'CSV output needs a list of objects, for example [{"id": 1}].',
             'row' => 'row :row',
+            'toml_needs_table' => 'TOML output needs a JSON object at the top level, for example {"name": "app"}.',
         ],
     ],
 
@@ -437,6 +438,431 @@ return [
         'labels' => [
             'invalid' => 'Not a number: :value',
             'too_large' => 'Numbers can have at most :digits digits',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML Validator',
+        'title' => 'TOML Validator Online - Check TOML Syntax',
+        'description' => 'Check TOML files such as Cargo.toml or pyproject.toml for syntax errors, with the exact line and column.',
+        'faq' => [
+            ['question' => 'Which TOML version is supported?', 'answer' => 'TOML 1.0, the current version used by Cargo, Poetry, uv and most other tools.'],
+            ['question' => 'Is my file uploaded?', 'answer' => 'No. The file is parsed in your browser.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid TOML',
+            'location' => 'line :line, column :column',
+            'valid' => 'Valid TOML.',
+            'summary' => ':tables tables and :keys keys.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript Validator',
+        'title' => 'JavaScript Validator Online - Check JS Syntax',
+        'description' => 'Find JavaScript syntax errors with the exact line and column. Your code is only parsed, never run.',
+        'faq' => [
+            ['question' => 'Does my code run?', 'answer' => 'No. It is only parsed with the acorn parser, so nothing in it is executed.'],
+            ['question' => 'Does it check for bugs or style?', 'answer' => 'No. It checks syntax only: brackets, commas, keywords and so on. A linter such as ESLint finds bugs and style issues.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid JavaScript',
+            'location' => 'line :line, column :column',
+            'valid' => 'No syntax errors found.',
+            'summary' => 'Parsed as :type with :statements top-level statements.',
+            'module' => 'a module',
+            'script' => 'a script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier & Formatter Online',
+        'description' => 'Format Lua code with consistent indentation and spacing. Uses StyLua, the popular Lua formatter.',
+        'faq' => [
+            ['question' => 'Which Lua versions are supported?', 'answer' => 'Lua 5.1 to 5.4 and Luau (Roblox).'],
+            ['question' => 'Is my code uploaded?', 'answer' => 'No. StyLua runs in your browser as WebAssembly, so the code stays on your device.'],
+        ],
+        'labels' => [
+            'invalid' => 'Could not format Lua',
+            'location' => 'line :line, column :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON to JSONL Converter',
+        'title' => 'JSON to JSONL (JSON Lines) Converter Online',
+        'description' => 'Turn a JSON array into JSON Lines, one object per line, or turn JSONL back into a JSON array.',
+        'faq' => [
+            ['question' => 'What is JSONL?', 'answer' => 'JSON Lines is a text format with one JSON value per line. It is used for logs, data exports and machine-learning datasets because it can be read line by line.'],
+            ['question' => 'What if my JSON is not an array?', 'answer' => 'A single object becomes a single line.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid JSON',
+            'location' => 'line :line, column :column',
+            'invalid_line' => 'Invalid JSON on line :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML to JSON Converter',
+        'title' => 'TOML to JSON Converter Online',
+        'description' => 'Convert TOML config files to JSON. Tables, arrays of tables and dates are all supported.',
+        'faq' => [
+            ['question' => 'How are TOML dates converted?', 'answer' => 'Dates and times become ISO 8601 strings, because JSON has no date type.'],
+            ['question' => 'Is my file uploaded?', 'answer' => 'No. The conversion runs in your browser.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid TOML',
+            'location' => 'line :line, column :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON to TOML Converter',
+        'title' => 'JSON to TOML Converter Online',
+        'description' => 'Convert JSON to TOML for config files. Nested objects become tables.',
+        'faq' => [
+            ['question' => 'What happens to null values?', 'answer' => 'TOML has no null, so keys with null values are left out.'],
+            ['question' => 'Why must the JSON be an object?', 'answer' => 'A TOML document is always a table of keys, so the top level of the JSON must be an object, not an array or a single value.'],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid JSON',
+            'location' => 'line :line, column :column',
+            'needs_object' => 'The top level must be a JSON object, for example {"name": "app"}.',
+            'cannot_convert' => 'Cannot convert to TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML to JSX Converter',
+        'title' => 'HTML to JSX Converter for React',
+        'description' => 'Convert HTML to JSX for React: className, htmlFor, style objects, camelCase attributes and self-closing tags.',
+        'faq' => [
+            ['question' => 'What does it change?', 'answer' => 'class becomes className, for becomes htmlFor, inline styles become objects, attributes like tabindex become camelCase, void tags are self-closed and comments become JSX comments.'],
+            ['question' => 'Does the HTML run?', 'answer' => 'No. It is parsed in an inert template, so scripts and event handlers never run.'],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown Table Generator',
+        'title' => 'Markdown Table Generator from Excel or CSV',
+        'description' => 'Paste cells from Excel, Google Sheets or CSV and get a neatly aligned Markdown table.',
+        'faq' => [
+            ['question' => 'Where does the table work?', 'answer' => 'On GitHub, GitLab, Notion, Obsidian and anywhere that supports GitHub-flavored Markdown tables.'],
+            ['question' => 'What about the | character in my cells?', 'answer' => 'It is escaped as \\| so it does not break the table.'],
+        ],
+        'labels' => [
+            'empty' => 'No rows found',
+            'column' => 'Column :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX Table Generator',
+        'title' => 'LaTeX Table Generator from Excel or CSV',
+        'description' => 'Paste cells from a spreadsheet or CSV and get a LaTeX tabular, with special characters escaped.',
+        'faq' => [
+            ['question' => 'Are special characters handled?', 'answer' => 'Yes. Characters such as &, %, $, # and _ are escaped so the table compiles.'],
+            ['question' => 'Can I remove the borders?', 'answer' => 'Yes. Turn off Borders for a clean table with one line under the header.'],
+        ],
+        'labels' => [
+            'empty' => 'No rows found',
+            'caption' => 'Table caption',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Inches to Pixels Converter',
+        'title' => 'Inches to Pixels (and Pixels to Inches) Converter',
+        'description' => 'Convert inches to pixels and back at any DPI, for screens, print and image sizes.',
+        'faq' => [
+            ['question' => 'What DPI should I use?', 'answer' => '96 for CSS and most screens, 72 for older Mac and some design tools, and 300 for print.'],
+            ['question' => 'Can I convert many values?', 'answer' => 'Yes. Enter one value per line.'],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI must be greater than 0',
+            'invalid' => 'Not a number: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Roman Numeral Converter',
+        'title' => 'Roman Numeral Converter & Date Converter for Tattoos',
+        'description' => 'Convert numbers to Roman numerals and back, and turn dates into Roman numerals for tattoos and engravings.',
+        'faq' => [
+            ['question' => 'How do I write a date in Roman numerals?', 'answer' => 'Enter it with dots, slashes or dashes, such as 12.25.2020. Each part is converted and the separators are kept: XII.XXV.MMXX.'],
+            ['question' => 'What is the largest number?', 'answer' => '3999 (MMMCMXCIX), the largest number in standard Roman numerals.'],
+        ],
+        'labels' => [
+            'range' => ':value is out of range. Roman numerals go from 1 to 3999.',
+            'invalid' => 'Not a number or Roman numeral: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Playback Speed Calculator',
+        'title' => 'Playback Speed Calculator for Videos & Podcasts',
+        'description' => 'Find out how long a video, course or podcast takes at 1.25×, 1.5×, 2× or any other speed.',
+        'faq' => [
+            ['question' => 'Which time formats can I enter?', 'answer' => '1:23:45, 23:45, a number of seconds, or 1h 20m 30s.'],
+            ['question' => 'Can I add up a playlist?', 'answer' => 'Enter one duration per line to see each one at the new speed.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a duration: :value',
+            'saves' => 'saves :time',
+            'adds' => 'adds :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Multiline String',
+        'title' => 'JSON Multiline String Converter - Escape Text for JSON',
+        'description' => 'Turn multi-line text into a JSON string with \\n and escaped quotes, or turn a JSON string back into text.',
+        'faq' => [
+            ['question' => 'Why can\'t JSON strings span lines?', 'answer' => 'JSON does not allow raw line breaks in strings. They must be written as \\n, and quotes as \\".'],
+            ['question' => 'Can I convert back?', 'answer' => 'Yes. Choose Decode, or press Swap, to turn a JSON string back into normal text.'],
+        ],
+        'labels' => [
+            'invalid' => 'This is not a valid JSON string',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Multiline to Single Line',
+        'title' => 'Multiline to Single Line Converter - Join Lines Online',
+        'description' => 'Join multiple lines into one line with a space, comma or any separator.',
+        'faq' => [
+            ['question' => 'Can I make a comma-separated list?', 'answer' => 'Yes. Choose Comma or Comma + space as the separator.'],
+            ['question' => 'What does Trim lines do?', 'answer' => 'It removes spaces at the start and end of each line and drops blank lines.'],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Small Text Generator',
+        'title' => 'Small Text Generator - ᴛɪɴʏ Text, Superscript & Subscript',
+        'description' => 'Make small text with small caps, superscript and subscript letters you can paste anywhere.',
+        'faq' => [
+            ['question' => 'Why do some letters stay normal?', 'answer' => 'Unicode does not have a small version of every letter, especially in subscript. Those letters are kept as they are.'],
+            ['question' => 'Where can I use it?', 'answer' => 'In social media bios, usernames, chats and documents. It is plain Unicode text, not a font.'],
+        ],
+        'labels' => [
+            'small_caps' => 'Small caps',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Vertical Text Generator',
+        'title' => 'Vertical Text Generator - Write Text Top to Bottom',
+        'description' => 'Write text vertically, top to bottom. Each line becomes a column, left to right or right to left.',
+        'faq' => [
+            ['question' => 'How do I make several columns?', 'answer' => 'Write each column on its own input line.'],
+            ['question' => 'Does it work with Japanese and Chinese?', 'answer' => 'Yes. Choose Right to left for the traditional vertical layout.'],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch Text Generator',
+        'title' => 'Glitch Text Generator - Creepy Zalgo Text',
+        'description' => 'Turn text into creepy glitch (Zalgo) text with stacked Unicode marks. Copy and paste it anywhere.',
+        'faq' => [
+            ['question' => 'How does glitch text work?', 'answer' => 'Unicode combining marks are added above, through and below each letter. They stack and spill over the lines nearby.'],
+            ['question' => 'Will it show everywhere?', 'answer' => 'Most apps show it, but some sites limit or remove combining marks. Use Low intensity for the best results.'],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Readability Score',
+        'title' => 'Flesch-Kincaid Grade Level & Readability Calculator',
+        'description' => 'Get the Flesch Reading Ease score and Flesch-Kincaid grade level of English text.',
+        'faq' => [
+            ['question' => 'What is a good score?', 'answer' => 'For general readers, aim for a Reading Ease of 60 or more, or a grade level of 8 or less.'],
+            ['question' => 'Does it work in other languages?', 'answer' => 'The formulas were made for English. Results for other languages are not reliable.'],
+        ],
+        'labels' => [
+            'no_words' => 'Enter some English text',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid Grade Level',
+            'sentences' => 'Sentences',
+            'words' => 'Words',
+            'syllables' => 'Syllables',
+            'words_per_sentence' => 'Words per sentence',
+            'syllables_per_word' => 'Syllables per word',
+            'very_easy' => 'Very easy',
+            'easy' => 'Easy',
+            'fairly_easy' => 'Fairly easy',
+            'standard' => 'Plain English',
+            'fairly_difficult' => 'Fairly difficult',
+            'difficult' => 'Difficult',
+            'very_difficult' => 'Very difficult',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Random Color Generator',
+        'title' => 'Random Color Generator - HEX, RGB & HSL',
+        'description' => 'Generate random colors as HEX, RGB or HSL, from any color or just pastel, vivid or dark tones.',
+        'faq' => [
+            ['question' => 'How are colors picked?', 'answer' => 'Hue, saturation and lightness are chosen at random within the range of the tone you pick.'],
+            ['question' => 'Can I copy one color?', 'answer' => 'Yes. Click a swatch to copy its value.'],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Memorable Password Generator',
+        'title' => 'Memorable Password Generator - Random Passphrases',
+        'description' => 'Create strong passwords made of random words that are easy to remember and type.',
+        'faq' => [
+            ['question' => 'Are these passwords secure?', 'answer' => 'Yes, when long enough. Each word adds about 8.8 bits of randomness; 5 words with a number give about 51 bits. Use 6 or more words for important accounts.'],
+            ['question' => 'Are the passwords sent anywhere?', 'answer' => 'No. They are made in your browser with its secure random number generator.'],
+        ],
+        'labels' => [
+            'strength' => 'Each password has about :bits bits of randomness.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Username Generator',
+        'title' => 'Random Username Generator for Games & Twitch',
+        'description' => 'Generate unique usernames for games, Twitch, social media or test accounts.',
+        'faq' => [
+            ['question' => 'How are names made?', 'answer' => 'A random adjective and noun are combined, with an optional number to make them more unique.'],
+            ['question' => 'Are these names available?', 'answer' => 'They are random, so check on the site you want to use.'],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Yes or No Generator',
+        'title' => 'Yes or No Generator - Random Decision Maker',
+        'description' => 'Can\'t decide? Get a random yes or no answer, with "maybe" as an option.',
+        'faq' => [
+            ['question' => 'Is the answer really random?', 'answer' => 'Yes. Each answer is equally likely, picked with your browser\'s secure random number generator.'],
+            ['question' => 'Can it say maybe?', 'answer' => 'Yes. Turn on Include "Maybe".'],
+        ],
+        'labels' => [
+            'yes' => 'Yes',
+            'no' => 'No',
+            'maybe' => 'Maybe',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Truth or Dare Generator',
+        'title' => 'Truth or Dare Generator - Random Questions & Dares',
+        'description' => 'Get random truth questions and dares for parties and game nights. Family-friendly.',
+        'faq' => [
+            ['question' => 'Are the questions family-friendly?', 'answer' => 'Yes. All questions and dares suit friends and family.'],
+            ['question' => 'Which language are the prompts in?', 'answer' => 'The questions and dares are in English.'],
+        ],
+        'labels' => [
+            'truth' => 'Truth',
+            'dare' => 'Dare',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Random Tongue Twister',
+        'title' => 'Random Tongue Twister Generator',
+        'description' => 'Get a random classic English tongue twister to practise pronunciation or challenge friends.',
+        'faq' => [
+            ['question' => 'How should I use them?', 'answer' => 'Say each one three times, faster each time. They are great for speech practice and warming up before talks.'],
+            ['question' => 'Which language are they in?', 'answer' => 'They are classic English tongue twisters.'],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Random Proverb Generator',
+        'title' => 'Random Proverb Generator - English Proverbs',
+        'description' => 'Get a random traditional English proverb for inspiration, lessons or writing prompts.',
+        'faq' => [
+            ['question' => 'Where do the proverbs come from?', 'answer' => 'They are well-known traditional English sayings.'],
+            ['question' => 'Can I get another one?', 'answer' => 'Yes. Click Generate for a new proverb.'],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Random Trivia Generator',
+        'title' => 'Random Trivia Questions with Answers',
+        'description' => 'Get random general-knowledge trivia questions with answers for quizzes and game nights.',
+        'faq' => [
+            ['question' => 'Which topics are covered?', 'answer' => 'Science, geography, nature, the human body, numbers and more.'],
+            ['question' => 'Which language are the questions in?', 'answer' => 'The questions are in English.'],
+        ],
+        'labels' => [
+            'question' => 'Question',
+            'answer' => 'Answer',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Random Word Generator',
+        'title' => 'Random Word Generator - Nouns, French & Spanish Words',
+        'description' => 'Get random English nouns, adjectives or verbs, or French and Spanish words with their meaning.',
+        'faq' => [
+            ['question' => 'What can I use random words for?', 'answer' => 'Drawing prompts, writing ideas, word games, names and language practice.'],
+            ['question' => 'Do the French and Spanish words have translations?', 'answer' => 'Yes. Each one shows its English meaning in brackets.'],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Random Japanese Name Generator',
+        'title' => 'Random Japanese Name Generator with Kanji',
+        'description' => 'Get random Japanese names in kanji with their romaji reading, using common family and given names.',
+        'faq' => [
+            ['question' => 'Are these real Japanese names?', 'answer' => 'Yes. They combine common Japanese family names and popular given names.'],
+            ['question' => 'Why is the family name first?', 'answer' => 'In Japanese the family name comes first. The romaji in brackets uses the given-name-first order common in English.'],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasy Name Generator',
+        'title' => 'Fantasy Name Generator - Dwarf, Wizard, Vampire & D&D Names',
+        'description' => 'Make names for fantasy characters: elves, dwarves, wizards, vampires, dragonborn, tieflings, gods and more.',
+        'faq' => [
+            ['question' => 'Are the names unique?', 'answer' => 'They are built from syllables and titles, so you get many new combinations.'],
+            ['question' => 'Can I use them in my game or book?', 'answer' => 'Yes. The names are generated, so use them however you like.'],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Place Name Generator',
+        'title' => 'Fantasy Town, Kingdom & School Name Generator',
+        'description' => 'Generate names for towns, kingdoms, landmarks, magic schools and schools, plus story setting ideas.',
+        'faq' => [
+            ['question' => 'What is a story setting?', 'answer' => 'A one-line idea for where a story happens, such as a floating city where it has not rained in a hundred years.'],
+            ['question' => 'Can I use the names in my game or book?', 'answer' => 'Yes. They are generated, so use them however you like.'],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Book Title Generator',
+        'title' => 'Book Title Generator - Fantasy, Mystery, Romance & Sci-Fi',
+        'description' => 'Get book title ideas for fantasy, mystery, romance, science fiction and thriller stories.',
+        'faq' => [
+            ['question' => 'Are these titles of real books?', 'answer' => 'No. They are made from templates, though a short title may happen to match an existing book.'],
+            ['question' => 'Can I choose a genre?', 'answer' => 'Yes, or pick Any for a mix.'],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Halloween Costume Generator',
+        'title' => 'Random Halloween Costume Idea Generator',
+        'description' => 'Get random Halloween costume ideas for one person or a whole group.',
+        'faq' => [
+            ['question' => 'What kind of ideas does it give?', 'answer' => 'A twist plus a classic character, such as a disco vampire or a sleepy mummy.'],
+            ['question' => 'Does it have group costumes?', 'answer' => 'Yes. Turn on Group costume for ideas for friends and families.'],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Random Sports Generator',
+        'title' => 'Random Sport Generator',
+        'description' => 'Pick random sports for games, PE lessons, drawing prompts or trying something new.',
+        'faq' => [
+            ['question' => 'How many sports are there?', 'answer' => 'More than 60, from archery to yoga.'],
+            ['question' => 'Can it pick without repeats?', 'answer' => 'Yes. Each list never repeats a sport.'],
         ],
     ],
 

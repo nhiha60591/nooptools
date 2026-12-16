@@ -70,8 +70,8 @@ return [
 
     'data-converter' => [
         'name' => 'JSON・YAML・XML・CSV変換',
-        'title' => 'JSONをYAML・XML・CSVに変換（オンライン）',
-        'description' => 'JSON、YAML、XML、CSVの間でデータを相互に変換します。',
+        'title' => 'JSONをYAML・XML・CSV・TOMLに変換（オンライン）',
+        'description' => 'JSON、YAML、XML、CSV、TOMLの間でデータを相互に変換します。',
         'faq' => [
             ['question' => 'ネストしたオブジェクトはCSVでどうなりますか？', 'answer' => '各行はオブジェクトである必要があります。ネストした値はJSON文字列としてセルに書き出されます。'],
             ['question' => 'XMLはJSONにどう対応しますか？', 'answer' => '属性は@で始まるキー、繰り返す要素は配列、混在テキストは#textになります。'],
@@ -81,6 +81,7 @@ return [
             'xml_unsupported' => 'XML入力にはDOMParser対応のブラウザーが必要です。',
             'csv_needs_rows' => 'CSV出力にはオブジェクトの配列が必要です。例: [{"id": 1}]',
             'row' => ':row行目',
+            'toml_needs_table' => 'TOMLに出力するには、最上位がJSONオブジェクトである必要があります（例：{"name": "app"}）。',
         ],
     ],
 
@@ -432,6 +433,431 @@ return [
         'labels' => [
             'invalid' => '数値ではありません：:value',
             'too_large' => '数値は最大 :digits 桁までです',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOMLバリデーター',
+        'title' => 'TOMLバリデーター（オンライン）- TOMLの構文チェック',
+        'description' => 'Cargo.tomlやpyproject.tomlなどのTOMLファイルを検証し、構文エラーを行と列で表示します。',
+        'faq' => [
+            ['question' => 'どのTOMLバージョンに対応していますか？', 'answer' => 'Cargo、Poetry、uvなど多くのツールが使う最新のTOML 1.0です。'],
+            ['question' => 'ファイルはアップロードされますか？', 'answer' => 'いいえ。ブラウザー内で解析されます。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なTOML',
+            'location' => ':line行目、:column列目',
+            'valid' => '有効なTOMLです。',
+            'summary' => 'テーブル :tables 個、キー :keys 個。',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScriptバリデーター',
+        'title' => 'JavaScriptバリデーター（オンライン）- JSの構文チェック',
+        'description' => 'JavaScriptの構文エラーを行と列で見つけます。コードは解析するだけで、実行はしません。',
+        'faq' => [
+            ['question' => 'コードは実行されますか？', 'answer' => 'いいえ。acornパーサーで解析するだけなので、何も実行されません。'],
+            ['question' => 'バグやスタイルもチェックしますか？', 'answer' => 'いいえ。括弧、カンマ、キーワードなどの構文のみです。バグやスタイルはESLintなどのリンターで確認してください。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なJavaScript',
+            'location' => ':line行目、:column列目',
+            'valid' => '構文エラーは見つかりませんでした。',
+            'summary' => ':typeとして解析しました（トップレベルの文 :statements 個）。',
+            'module' => 'モジュール',
+            'script' => 'スクリプト',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua整形',
+        'title' => 'Lua整形ツール（オンライン）',
+        'description' => 'Luaコードのインデントとスペースを整えます。人気のLuaフォーマッターStyLuaを使用しています。',
+        'faq' => [
+            ['question' => '対応するLuaのバージョンは？', 'answer' => 'Lua 5.1〜5.4とLuau（Roblox）です。'],
+            ['question' => 'コードはアップロードされますか？', 'answer' => 'いいえ。StyLuaはWebAssemblyとしてブラウザーで動作するため、コードは端末の外に出ません。'],
+        ],
+        'labels' => [
+            'invalid' => 'Luaを整形できませんでした',
+            'location' => ':line行目、:column列目',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON→JSONL変換',
+        'title' => 'JSONからJSONL（JSON Lines）への変換（オンライン）',
+        'description' => 'JSON配列を1行1オブジェクトのJSON Linesに変換します。JSONLからJSON配列への変換もできます。',
+        'faq' => [
+            ['question' => 'JSONLとは？', 'answer' => 'JSON Linesは1行に1つのJSON値を書くテキスト形式です。1行ずつ読めるため、ログ、データのエクスポート、機械学習のデータセットで使われます。'],
+            ['question' => 'JSONが配列でない場合は？', 'answer' => '1つのオブジェクトは1行になります。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なJSON',
+            'location' => ':line行目、:column列目',
+            'invalid_line' => ':line行目のJSONが無効です',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML→JSON変換',
+        'title' => 'TOMLからJSONへの変換（オンライン）',
+        'description' => 'TOMLの設定ファイルをJSONに変換します。テーブル、テーブルの配列、日付に対応しています。',
+        'faq' => [
+            ['question' => 'TOMLの日付はどう変換されますか？', 'answer' => 'JSONには日付型がないため、ISO 8601形式の文字列になります。'],
+            ['question' => 'ファイルはアップロードされますか？', 'answer' => 'いいえ。変換はブラウザー内で行われます。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なTOML',
+            'location' => ':line行目、:column列目',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON→TOML変換',
+        'title' => 'JSONからTOMLへの変換（オンライン）',
+        'description' => 'JSONを設定ファイル用のTOMLに変換します。入れ子のオブジェクトはテーブルになります。',
+        'faq' => [
+            ['question' => 'null値はどうなりますか？', 'answer' => 'TOMLにはnullがないため、値がnullのキーは省かれます。'],
+            ['question' => 'JSONがオブジェクトでないといけないのはなぜ？', 'answer' => 'TOML文書は常にキーのテーブルなので、JSONの最上位は配列や単一の値ではなくオブジェクトである必要があります。'],
+        ],
+        'labels' => [
+            'invalid' => '無効なJSON',
+            'location' => ':line行目、:column列目',
+            'needs_object' => '最上位はJSONオブジェクトにしてください（例：{"name": "app"}）。',
+            'cannot_convert' => 'TOMLに変換できません',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML→JSX変換',
+        'title' => 'ReactのためのHTML→JSX変換ツール',
+        'description' => 'HTMLをReact用のJSXに変換します。className、htmlFor、styleオブジェクト、キャメルケース属性、自己終了タグに対応。',
+        'faq' => [
+            ['question' => '何が変わりますか？', 'answer' => 'classはclassName、forはhtmlForに、インラインスタイルはオブジェクトに、tabindexなどの属性はキャメルケースになります。空要素は自己終了し、コメントはJSXコメントになります。'],
+            ['question' => 'HTMLは実行されますか？', 'answer' => 'いいえ。不活性なテンプレート内で解析するので、スクリプトやイベントハンドラーは実行されません。'],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown表ジェネレーター',
+        'title' => 'ExcelやCSVからMarkdownの表を作成',
+        'description' => 'Excel、Googleスプレッドシート、CSVのセルを貼り付けると、整列したMarkdownの表を作成します。',
+        'faq' => [
+            ['question' => 'どこで使えますか？', 'answer' => 'GitHub、GitLab、Notion、ObsidianなどGitHub Flavored Markdownの表に対応したところで使えます。'],
+            ['question' => 'セル内の | はどうなりますか？', 'answer' => '表が崩れないよう \\| にエスケープされます。'],
+        ],
+        'labels' => [
+            'empty' => '行が見つかりません',
+            'column' => '列 :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX表ジェネレーター',
+        'title' => 'ExcelやCSVからLaTeXの表を作成',
+        'description' => 'スプレッドシートやCSVのセルを貼り付けると、特殊文字をエスケープしたLaTeXのtabularを作成します。',
+        'faq' => [
+            ['question' => '特殊文字は処理されますか？', 'answer' => 'はい。&、%、$、#、_ などはエスケープされるので、そのままコンパイルできます。'],
+            ['question' => '罫線を消せますか？', 'answer' => 'はい。「罫線」をオフにすると、見出しの下だけに線を引いたシンプルな表になります。'],
+        ],
+        'labels' => [
+            'empty' => '行が見つかりません',
+            'caption' => '表のキャプション',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'インチ→ピクセル変換',
+        'title' => 'インチとピクセルの相互変換ツール',
+        'description' => '任意のDPIでインチとピクセルを相互に変換します。画面、印刷、画像サイズの計算に。',
+        'faq' => [
+            ['question' => 'DPIはいくつにすべき？', 'answer' => 'CSSやほとんどの画面は96、古いMacや一部のデザインツールは72、印刷は300です。'],
+            ['question' => '複数の値を変換できますか？', 'answer' => 'はい。1行に1つずつ入力してください。'],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPIは0より大きくしてください',
+            'invalid' => '数値ではありません：:value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'ローマ数字変換',
+        'title' => 'ローマ数字変換・タトゥー用の日付変換',
+        'description' => '数字とローマ数字を相互に変換します。日付をタトゥーや刻印用のローマ数字にすることもできます。',
+        'faq' => [
+            ['question' => '日付をローマ数字で書くには？', 'answer' => '2020.12.25 のようにドット、スラッシュ、ハイフンで区切って入力します。各部分が変換され、区切り文字は残ります：MMXX.XII.XXV。'],
+            ['question' => '最大の数は？', 'answer' => '標準的なローマ数字で書ける最大の数、3999（MMMCMXCIX）です。'],
+        ],
+        'labels' => [
+            'range' => ':value は範囲外です。ローマ数字は1〜3999です。',
+            'invalid' => '数字またはローマ数字ではありません：:value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => '再生速度計算',
+        'title' => '動画・ポッドキャストの再生速度計算ツール',
+        'description' => '動画、講座、ポッドキャストを1.25倍、1.5倍、2倍などで再生したときの時間を計算します。',
+        'faq' => [
+            ['question' => 'どの時間形式を入力できますか？', 'answer' => '1:23:45、23:45、秒数、または 1h 20m 30s です。'],
+            ['question' => 'プレイリスト全体を計算できますか？', 'answer' => '1行に1つずつ時間を入力すると、それぞれの再生時間が表示されます。'],
+        ],
+        'labels' => [
+            'invalid' => '時間として読めません：:value',
+            'saves' => ':time 短縮',
+            'adds' => ':time 延長',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON複数行文字列',
+        'title' => 'JSON複数行文字列変換 - テキストをJSON用にエスケープ',
+        'description' => '複数行のテキストを \\n とエスケープ済みの引用符を含むJSON文字列に変換します。逆変換もできます。',
+        'faq' => [
+            ['question' => 'JSONの文字列が複数行にできないのはなぜ？', 'answer' => 'JSONでは文字列内に改行を直接書けません。改行は \\n、引用符は \\" と書く必要があります。'],
+            ['question' => '元に戻せますか？', 'answer' => 'はい。「デコード」を選ぶか「入れ替え」を押すと、JSON文字列を通常のテキストに戻せます。'],
+        ],
+        'labels' => [
+            'invalid' => '有効なJSON文字列ではありません',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => '複数行を1行に',
+        'title' => '複数行を1行に変換（オンライン）',
+        'description' => '複数の行をスペース、カンマなどの区切り文字で1行につなげます。',
+        'faq' => [
+            ['question' => 'カンマ区切りのリストを作れますか？', 'answer' => 'はい。区切り文字で「カンマ」または「カンマ＋スペース」を選んでください。'],
+            ['question' => '「行の空白を除去」とは？', 'answer' => '各行の前後の空白を取り除き、空行を削除します。'],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => '小さい文字ジェネレーター',
+        'title' => '小さい文字ジェネレーター - スモールキャップ・上付き・下付き',
+        'description' => 'スモールキャップ、上付き文字、下付き文字で小さな文字を作ります。どこにでも貼り付けられます。',
+        'faq' => [
+            ['question' => '変わらない文字があるのはなぜ？', 'answer' => 'Unicodeにはすべての文字の小さい版があるわけではなく、特に下付き文字は限られています。該当がない文字はそのまま残ります。'],
+            ['question' => 'どこで使えますか？', 'answer' => 'SNSのプロフィール、ユーザー名、チャット、文書などで使えます。フォントではなくUnicodeのテキストです。'],
+        ],
+        'labels' => [
+            'small_caps' => 'スモールキャップ',
+            'superscript' => '上付き文字',
+            'subscript' => '下付き文字',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => '縦書きジェネレーター',
+        'title' => '縦書きテキストジェネレーター',
+        'description' => 'テキストを上から下へ縦書きにします。各行が1列になり、左から右、または右から左に並べられます。',
+        'faq' => [
+            ['question' => '複数の列を作るには？', 'answer' => '各列を入力欄の別の行に書いてください。'],
+            ['question' => '日本語や中国語に対応していますか？', 'answer' => 'はい。「右から左」を選ぶと伝統的な縦書きになります。'],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'グリッチ文字ジェネレーター',
+        'title' => 'グリッチ文字ジェネレーター - 不気味なザルゴテキスト',
+        'description' => 'Unicodeの結合文字を重ねて、不気味なグリッチ（ザルゴ）テキストを作ります。コピーしてどこにでも貼り付けられます。',
+        'faq' => [
+            ['question' => 'グリッチ文字の仕組みは？', 'answer' => '各文字の上・中・下にUnicodeの結合文字を追加します。重なった記号が周りの行にはみ出します。'],
+            ['question' => 'どこでも表示されますか？', 'answer' => '多くのアプリで表示されますが、結合文字を制限・削除するサイトもあります。強さを「弱」にすると表示されやすくなります。'],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => '読みやすさスコア',
+        'title' => 'Flesch-Kincaid学年レベル・読みやすさ計算',
+        'description' => '英語の文章のFlesch Reading EaseスコアとFlesch-Kincaid学年レベルを計算します。',
+        'faq' => [
+            ['question' => '良いスコアの目安は？', 'answer' => '一般向けなら、Reading Easeが60以上、または学年レベルが8以下を目指しましょう。'],
+            ['question' => '他の言語でも使えますか？', 'answer' => 'これらの式は英語用です。他の言語では結果を信頼できません。'],
+        ],
+        'labels' => [
+            'no_words' => '英語の文章を入力してください',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid学年レベル',
+            'sentences' => '文の数',
+            'words' => '単語数',
+            'syllables' => '音節数',
+            'words_per_sentence' => '1文あたりの単語数',
+            'syllables_per_word' => '1単語あたりの音節数',
+            'very_easy' => 'とても易しい',
+            'easy' => '易しい',
+            'fairly_easy' => 'やや易しい',
+            'standard' => '標準',
+            'fairly_difficult' => 'やや難しい',
+            'difficult' => '難しい',
+            'very_difficult' => 'とても難しい',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'ランダムカラー生成',
+        'title' => 'ランダムカラージェネレーター - HEX・RGB・HSL',
+        'description' => 'HEX、RGB、HSLでランダムな色を作ります。すべての色、またはパステル・ビビッド・ダークから選べます。',
+        'faq' => [
+            ['question' => '色はどう選ばれますか？', 'answer' => '選んだトーンの範囲内で、色相・彩度・明度をランダムに決めます。'],
+            ['question' => '1色だけコピーできますか？', 'answer' => 'はい。色見本をクリックすると値をコピーできます。'],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => '覚えやすいパスワード生成',
+        'title' => '覚えやすいパスワード生成 - ランダムなパスフレーズ',
+        'description' => 'ランダムな英単語を組み合わせて、覚えやすく入力しやすい強力なパスワードを作ります。',
+        'faq' => [
+            ['question' => 'このパスワードは安全ですか？', 'answer' => '十分な長さがあれば安全です。1単語で約8.8ビットのランダム性があり、5単語と数字で約51ビットになります。重要なアカウントには6単語以上を使いましょう。'],
+            ['question' => 'パスワードはどこかに送信されますか？', 'answer' => 'いいえ。ブラウザーの安全な乱数生成器でその場で作られます。'],
+        ],
+        'labels' => [
+            'strength' => '各パスワードのランダム性は約 :bits ビットです。',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'ユーザー名ジェネレーター',
+        'title' => 'ゲームやTwitch用のランダムなユーザー名ジェネレーター',
+        'description' => 'ゲーム、Twitch、SNS、テスト用アカウントのためのユニークなユーザー名を作ります。',
+        'faq' => [
+            ['question' => '名前はどう作られますか？', 'answer' => 'ランダムな英語の形容詞と名詞を組み合わせ、必要なら数字を加えてよりユニークにします。'],
+            ['question' => 'その名前は使えますか？', 'answer' => 'ランダムに作っているので、使いたいサイトで空いているか確認してください。'],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Yes/No ジェネレーター',
+        'title' => 'Yes or No ジェネレーター - ランダムに決める',
+        'description' => '決められないときに、ランダムに「はい」か「いいえ」を答えます。「たぶん」も選べます。',
+        'faq' => [
+            ['question' => '本当にランダムですか？', 'answer' => 'はい。どの答えも同じ確率で、ブラウザーの安全な乱数生成器で選ばれます。'],
+            ['question' => '「たぶん」と答えることはできますか？', 'answer' => 'はい。「「たぶん」を含める」をオンにしてください。'],
+        ],
+        'labels' => [
+            'yes' => 'はい',
+            'no' => 'いいえ',
+            'maybe' => 'たぶん',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => '真実か挑戦かジェネレーター',
+        'title' => '真実か挑戦か（Truth or Dare）ジェネレーター',
+        'description' => 'パーティーやゲームの夜に使える、ランダムな質問と挑戦を出します。家族でも楽しめる内容です。',
+        'faq' => [
+            ['question' => '家族でも遊べますか？', 'answer' => 'はい。友達や家族で楽しめる質問と挑戦だけです。'],
+            ['question' => '何語で表示されますか？', 'answer' => '質問と挑戦は英語です。'],
+        ],
+        'labels' => [
+            'truth' => '真実',
+            'dare' => '挑戦',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'ランダム早口言葉',
+        'title' => '英語の早口言葉ジェネレーター',
+        'description' => '英語の定番の早口言葉をランダムに表示します。発音の練習や友達との勝負に。',
+        'faq' => [
+            ['question' => 'どう使えばいいですか？', 'answer' => 'それぞれを3回、だんだん速く言ってみましょう。発音練習やスピーチ前のウォーミングアップに最適です。'],
+            ['question' => '何語ですか？', 'answer' => '定番の英語の早口言葉です。'],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'ランダムことわざ',
+        'title' => '英語のことわざジェネレーター',
+        'description' => '英語の伝統的なことわざをランダムに表示します。ひらめき、学習、文章のヒントに。',
+        'faq' => [
+            ['question' => 'ことわざの出典は？', 'answer' => 'よく知られた英語の伝統的なことわざです。'],
+            ['question' => '別のことわざを出せますか？', 'answer' => 'はい。「生成」をクリックしてください。'],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'ランダム雑学クイズ',
+        'title' => '答え付きランダム雑学クイズ',
+        'description' => 'クイズ大会やゲームの夜に使える、答え付きの一般教養クイズをランダムに出します。',
+        'faq' => [
+            ['question' => 'どんな分野がありますか？', 'answer' => '科学、地理、自然、人体、数字などです。'],
+            ['question' => '何語ですか？', 'answer' => '問題は英語です。'],
+        ],
+        'labels' => [
+            'question' => '問題',
+            'answer' => '答え',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'ランダム単語ジェネレーター',
+        'title' => 'ランダム単語ジェネレーター - 英語・フランス語・スペイン語',
+        'description' => '英語の名詞・形容詞・動詞、または意味付きのフランス語・スペイン語の単語をランダムに表示します。',
+        'faq' => [
+            ['question' => 'ランダムな単語は何に使えますか？', 'answer' => 'お絵描きや文章のお題、言葉遊び、名前、語学学習などに使えます。'],
+            ['question' => 'フランス語とスペイン語には訳がありますか？', 'answer' => 'はい。各単語の後ろに英語の意味を括弧で表示します。'],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'ランダム日本人名ジェネレーター',
+        'title' => '漢字付きランダム日本人名ジェネレーター',
+        'description' => 'よくある名字と名前から、漢字とローマ字の読みでランダムな日本人の名前を作ります。',
+        'faq' => [
+            ['question' => '実在する日本の名前ですか？', 'answer' => 'はい。よくある名字と人気の名前を組み合わせています。'],
+            ['question' => 'なぜ名字が先なのですか？', 'answer' => '日本語では名字が先です。括弧内のローマ字は英語圏で一般的な名前→名字の順にしています。'],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'ファンタジー名ジェネレーター',
+        'title' => 'ファンタジー名ジェネレーター - ドワーフ・魔法使い・吸血鬼・D&D',
+        'description' => 'エルフ、ドワーフ、魔法使い、吸血鬼、ドラゴンボーン、ティーフリング、神などファンタジーキャラクターの名前を作ります。',
+        'faq' => [
+            ['question' => '名前はユニークですか？', 'answer' => '音節と称号を組み合わせているので、たくさんの新しい組み合わせが出ます。'],
+            ['question' => 'ゲームや本に使えますか？', 'answer' => 'はい。生成された名前なので自由に使えます。'],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => '地名ジェネレーター',
+        'title' => 'ファンタジーの町・王国・学校名ジェネレーター',
+        'description' => '町、王国、名所、魔法学校、学校の名前と、物語の舞台のアイデアを作ります。',
+        'faq' => [
+            ['question' => '物語の舞台とは？', 'answer' => '「百年雨が降っていない空中都市」のような、物語の舞台を1行で表したアイデアです。'],
+            ['question' => 'ゲームや本に使えますか？', 'answer' => 'はい。生成された名前なので自由に使えます。'],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => '本のタイトルジェネレーター',
+        'title' => '本のタイトルジェネレーター - ファンタジー・ミステリー・恋愛・SF',
+        'description' => 'ファンタジー、ミステリー、恋愛、SF、スリラーの物語のタイトル案を作ります。',
+        'faq' => [
+            ['question' => '実在する本のタイトルですか？', 'answer' => 'いいえ。テンプレートから作っていますが、短いタイトルは既存の本と重なることがあります。'],
+            ['question' => 'ジャンルを選べますか？', 'answer' => 'はい。「すべて」を選ぶといろいろなジャンルが混ざります。'],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'ハロウィン仮装ジェネレーター',
+        'title' => 'ハロウィン仮装アイデアジェネレーター',
+        'description' => '1人用やグループ用のハロウィン仮装のアイデアをランダムに出します。',
+        'faq' => [
+            ['question' => 'どんなアイデアが出ますか？', 'answer' => '「ディスコ風の吸血鬼」や「眠そうなミイラ」のように、定番キャラクターにひねりを加えたアイデアです。'],
+            ['question' => 'グループ仮装もありますか？', 'answer' => 'はい。「グループ仮装」をオンにすると、友達や家族向けのアイデアが出ます。'],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'ランダムスポーツ',
+        'title' => 'ランダムスポーツジェネレーター',
+        'description' => 'ゲーム、体育の授業、お絵描きのお題、新しい挑戦のためにスポーツをランダムに選びます。',
+        'faq' => [
+            ['question' => 'スポーツはいくつありますか？', 'answer' => 'アーチェリーからヨガまで60種類以上です。'],
+            ['question' => '重複なしで選べますか？', 'answer' => 'はい。1回のリストで同じスポーツは出ません。'],
         ],
     ],
 

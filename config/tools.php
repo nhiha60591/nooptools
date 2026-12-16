@@ -31,6 +31,7 @@ return [
         'encoders' => ['icon' => 'lock-closed', 'color' => 'amber'],
         'generators' => ['icon' => 'sparkles', 'color' => 'emerald'],
         'text' => ['icon' => 'document-text', 'color' => 'rose'],
+        'fun' => ['icon' => 'face-smile', 'color' => 'pink'],
     ],
 
     'tools' => [
@@ -142,8 +143,8 @@ return [
             'category' => 'converters',
             'swappable' => true,
             'options' => [
-                'from' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv'], 'default' => 'json'],
-                'to' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv'], 'default' => 'yaml'],
+                'from' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv', 'toml'], 'default' => 'json'],
+                'to' => ['type' => 'select', 'choices' => ['json', 'yaml', 'xml', 'csv', 'toml'], 'default' => 'yaml'],
             ],
             'sample' => '[{"id":1,"name":"Alice","role":"admin"},{"id":2,"name":"Bob","role":"editor"}]',
             'example' => [
@@ -381,6 +382,363 @@ return [
             'sample' => "Online tools save time. They format, convert and check text in seconds.\n\nThis counter works in every language.",
         ],
 
+        'toml-validator' => [
+            'category' => 'formatters',
+            'options' => [],
+            'sample' => "title = \"Example\"\n\n[database]\nhost = \"localhost\"\nports = [8000, 8001]\nenabled = true\n\n[owner]\nname = \"Ada\"\nborn = 1815-12-10",
+            'example' => [
+                'input' => "[server]\nport = 8080\nhost = localhost",
+                'output' => 'Invalid TOML: invalid value (line 3, column 8)',
+            ],
+        ],
+
+        'javascript-validator' => [
+            'category' => 'formatters',
+            'options' => [
+                'source_type' => ['type' => 'select', 'choices' => ['auto', 'module', 'script'], 'default' => 'auto'],
+            ],
+            'sample' => "import { format } from './utils.js';\n\nexport function greet(name) {\n  const message = `Hello, \${name}!`;\n  return format(message;\n}",
+            'example' => [
+                'input' => 'const total = items.reduce((sum, item) => sum + item.price, 0;',
+                'output' => 'Invalid JavaScript: Unexpected token (line 1, column 63)',
+            ],
+        ],
+
+        'lua-beautifier' => [
+            'category' => 'formatters',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '4'],
+                'quotes' => ['type' => 'select', 'choices' => ['double', 'single'], 'default' => 'double'],
+            ],
+            'sample' => "local function greet(name) if name==nil then return 'Hello, stranger' end local parts={'Hello',name} return table.concat(parts,', ')..'!' end\nfor i=1,3 do print(greet('player '..i)) end",
+            'example' => [
+                'input' => 'local t={a=1,b=2} for k,v in pairs(t) do print(k,v) end',
+                'output' => "local t = { a = 1, b = 2 }\nfor k, v in pairs(t) do\n    print(k, v)\nend",
+            ],
+        ],
+
+        'json-to-jsonl' => [
+            'category' => 'converters',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['to_jsonl', 'to_json'], 'default' => 'to_jsonl'],
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => '[{"id":1,"name":"Ada","role":"admin"},{"id":2,"name":"Grace","role":"editor"},{"id":3,"name":"Linus","role":"viewer"}]',
+            'example' => [
+                'input' => '[{"id":1,"name":"Ada"},{"id":2,"name":"Grace"}]',
+                'output' => "{\"id\":1,\"name\":\"Ada\"}\n{\"id\":2,\"name\":\"Grace\"}",
+            ],
+        ],
+
+        'toml-to-json' => [
+            'category' => 'converters',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4', 'tab'], 'default' => '2'],
+            ],
+            'sample' => "title = \"Example\"\n\n[database]\nhost = \"localhost\"\nports = [8000, 8001]\nenabled = true\n\n[[users]]\nname = \"Ada\"\n\n[[users]]\nname = \"Grace\"",
+            'example' => [
+                'input' => "name = \"app\"\n[server]\nport = 8080",
+                'output' => "{\n  \"name\": \"app\",\n  \"server\": {\n    \"port\": 8080\n  }\n}",
+            ],
+        ],
+
+        'json-to-toml' => [
+            'category' => 'converters',
+            'options' => [],
+            'sample' => '{"title":"Example","database":{"host":"localhost","ports":[8000,8001],"enabled":true},"users":[{"name":"Ada"},{"name":"Grace"}]}',
+            'example' => [
+                'input' => '{"name":"app","server":{"port":8080}}',
+                'output' => "name = \"app\"\n\n[server]\nport = 8080",
+            ],
+        ],
+
+        'html-to-jsx' => [
+            'category' => 'converters',
+            'options' => [
+                'component' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => "<div class=\"card\" style=\"margin-top: 12px; background-color: #fff\">\n  <label for=\"email\">Email</label>\n  <input id=\"email\" type=\"email\" tabindex=\"1\" value=\"ada@example.com\" required>\n  <button onclick=\"save()\">Save</button>\n  <!-- footer -->\n  <img src=\"logo.png\" alt=\"Logo\">\n</div>",
+            'example' => [
+                'input' => "<label for=\"name\" class=\"label\">Name</label>\n<input id=\"name\" style=\"font-size: 14px\">",
+                'output' => "<>\n  <label htmlFor=\"name\" className=\"label\">Name</label>\n  <input id=\"name\" style={{ fontSize: '14px' }} />\n</>",
+            ],
+        ],
+
+        'markdown-table-generator' => [
+            'category' => 'converters',
+            'options' => [
+                'header' => ['type' => 'toggle', 'default' => true],
+                'align' => ['type' => 'select', 'choices' => ['left', 'center', 'right'], 'default' => 'left'],
+            ],
+            'sample' => "Feature\tFree\tPro\nUsers\t1\tUnlimited\nStorage\t1 GB\t100 GB\nSupport\tCommunity\tPriority",
+            'example' => [
+                'input' => "Name\tRole\nAda\tAdmin\nGrace\tEditor",
+                'output' => "| Name  | Role   |\n| :---- | :----- |\n| Ada   | Admin  |\n| Grace | Editor |",
+            ],
+        ],
+
+        'latex-table-generator' => [
+            'category' => 'converters',
+            'options' => [
+                'header' => ['type' => 'toggle', 'default' => true],
+                'align' => ['type' => 'select', 'choices' => ['left', 'center', 'right'], 'default' => 'center'],
+                'borders' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "Method\tAccuracy\tTime (s)\nBaseline\t81.2%\t12\nOurs\t89.7%\t9",
+            'example' => [
+                'input' => "Name\tScore\nAda\t95",
+                'output' => "\\begin{table}[h]\n  \\centering\n  \\begin{tabular}{|c|c|}\n    \\hline\n    \\textbf{Name} & \\textbf{Score} \\\\ \\hline\n    Ada & 95 \\\\ \\hline\n  \\end{tabular}\n  \\caption{Table caption}\n\\end{table}",
+            ],
+        ],
+
+        'inches-to-pixels' => [
+            'category' => 'converters',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['in_to_px', 'px_to_in'], 'default' => 'in_to_px'],
+                'dpi' => ['type' => 'number', 'min' => 1, 'max' => 2400, 'default' => 96],
+            ],
+            'sample' => "1\n2.5\n8.5\n11",
+            'example' => [
+                'input' => "1\n8.5",
+                'output' => "1 in = 96 px\n8.5 in = 816 px",
+            ],
+        ],
+
+        'roman-numeral-converter' => [
+            'category' => 'converters',
+            'options' => [],
+            'sample' => "2026\nMCMXC\n12.25.2020",
+            'example' => [
+                'input' => "1990\nMMXXVI\n07/04/1776",
+                'output' => "MCMXC\n2026\nVII/IV/MDCCLXXVI",
+            ],
+        ],
+
+        'playback-speed-calculator' => [
+            'category' => 'converters',
+            'options' => [
+                'speed' => ['type' => 'select', 'choices' => ['0.5x', '0.75x', '1.25x', '1.5x', '1.75x', '2x', '2.5x', '3x'], 'default' => '1.5x'],
+            ],
+            'sample' => "1:45:00\n42:30\n1h 20m",
+            'example' => [
+                'input' => '1:30:00',
+                'output' => '1:30:00 @ 1.5× = 1:00:00 (saves 30:00)',
+            ],
+        ],
+
+        'json-multiline-string' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['encode', 'decode'], 'default' => 'encode'],
+                'wrap_quotes' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "Dear Ada,\n\nThanks for the \"quick\" review.\n\tSee you soon!",
+            'example' => [
+                'input' => "Hello\n\"World\"",
+                'output' => '"Hello\\n\\"World\\""',
+            ],
+        ],
+
+        'multiline-to-single-line' => [
+            'category' => 'text',
+            'options' => [
+                'separator' => ['type' => 'select', 'choices' => ['space', 'comma', 'comma_space', 'semicolon', 'none'], 'default' => 'space'],
+                'trim_lines' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "apples\nbananas\n  cherries  \n\ndates",
+            'example' => [
+                'input' => "apples\nbananas\ncherries",
+                'output' => 'apples bananas cherries',
+            ],
+        ],
+
+        'small-text-generator' => [
+            'category' => 'text',
+            'options' => [],
+            'sample' => 'Hello World 2026',
+            'example' => [
+                'input' => 'tiny text',
+                'output' => "Small caps:\nᴛɪɴʏ ᴛᴇxᴛ\n\nSuperscript:\nᵗⁱⁿʸ ᵗᵉˣᵗ\n\nSubscript:\nₜᵢₙy ₜₑₓₜ",
+            ],
+        ],
+
+        'vertical-text-generator' => [
+            'category' => 'text',
+            'options' => [
+                'direction' => ['type' => 'select', 'choices' => ['ltr', 'rtl'], 'default' => 'ltr'],
+            ],
+            'sample' => "HELLO\nWORLD",
+            'example' => [
+                'input' => "HI\nYO",
+                'output' => "H Y\nI O",
+            ],
+        ],
+
+        'glitch-text-generator' => [
+            'category' => 'text',
+            'options' => [
+                'intensity' => ['type' => 'select', 'choices' => ['low', 'medium', 'high'], 'default' => 'medium'],
+            ],
+            'sample' => 'Something is not right',
+        ],
+
+        'readability-score' => [
+            'category' => 'text',
+            'options' => [],
+            'sample' => 'Readability formulas estimate how easy a text is to read. They look at the length of sentences and the length of words. Short sentences with short words are easier to read. Long sentences full of complicated vocabulary are harder.',
+            'example' => [
+                'input' => 'The cat sat on the mat. It was a sunny day.',
+                'output' => "Flesch Reading Ease: 116.1 (Very easy)\nFlesch-Kincaid Grade Level: 0.0\n…",
+            ],
+        ],
+
+        'random-color-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'preview' => 'swatches',
+            'options' => [
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 12],
+                'format' => ['type' => 'select', 'choices' => ['hex_color', 'rgb', 'hsl'], 'default' => 'hex_color'],
+                'tone' => ['type' => 'select', 'choices' => ['any', 'pastel', 'vivid', 'dark'], 'default' => 'any'],
+            ],
+            'sample' => null,
+        ],
+
+        'memorable-password-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'words' => ['type' => 'number', 'min' => 3, 'max' => 10, 'default' => 5],
+                'separator' => ['type' => 'select', 'choices' => ['hyphen', 'space', 'dot', 'underscore', 'none'], 'default' => 'hyphen'],
+                'capitalize' => ['type' => 'toggle', 'default' => true],
+                'add_number' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => null,
+        ],
+
+        'username-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+                'case' => ['type' => 'select', 'choices' => ['pascal', 'camel', 'snake', 'kebab', 'lower'], 'default' => 'pascal'],
+                'add_number' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'yes-or-no-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'include_maybe' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'truth-or-dare-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'type' => ['type' => 'select', 'choices' => ['random', 'truth', 'dare'], 'default' => 'random'],
+            ],
+            'sample' => null,
+        ],
+
+        'random-tongue-twister' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [],
+            'sample' => null,
+        ],
+
+        'random-proverb-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [],
+            'sample' => null,
+        ],
+
+        'random-trivia-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 20, 'default' => 1],
+            ],
+            'sample' => null,
+        ],
+
+        'random-word-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'word_type' => ['type' => 'select', 'choices' => ['noun', 'adjective', 'verb', 'french', 'spanish'], 'default' => 'noun'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
+        'random-japanese-name-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'gender' => ['type' => 'select', 'choices' => ['any', 'female', 'male'], 'default' => 'any'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
+        'fantasy-name-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'style' => ['type' => 'select', 'choices' => ['fantasy', 'elf', 'dwarf', 'wizard', 'vampire', 'dragonborn', 'tiefling', 'cultist', 'god', 'villager', 'goth', 'victorian'], 'default' => 'fantasy'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
+        'place-name-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'place' => ['type' => 'select', 'choices' => ['town', 'kingdom', 'location', 'magic_school', 'school', 'setting'], 'default' => 'town'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
+        'book-title-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'genre' => ['type' => 'select', 'choices' => ['any', 'fantasy', 'mystery', 'romance', 'scifi', 'thriller'], 'default' => 'any'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 10],
+            ],
+            'sample' => null,
+        ],
+
+        'halloween-costume-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'group' => ['type' => 'toggle', 'default' => false],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 50, 'default' => 5],
+            ],
+            'sample' => null,
+        ],
+
+        'random-sports-generator' => [
+            'category' => 'fun',
+            'input' => false,
+            'options' => [
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 60, 'default' => 5],
+            ],
+            'sample' => null,
+        ],
     ],
 
 ];

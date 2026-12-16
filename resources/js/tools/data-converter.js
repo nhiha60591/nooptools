@@ -1,5 +1,6 @@
 import { dump, load } from 'js-yaml';
 import Papa from 'papaparse';
+import { parse as parseToml, stringify as stringifyToml } from 'smol-toml';
 import { parseXmlDocument, xmlElementToValue } from '../lib/xml.js';
 
 const isPlainObject = (value) => value !== null && typeof value === 'object' && !Array.isArray(value);
@@ -104,6 +105,8 @@ function parse(input, format, t) {
                 return parseXml(input, t);
             case 'csv':
                 return parseCsv(input, t);
+            case 'toml':
+                return parseToml(input);
             default:
                 return JSON.parse(input);
         }
@@ -120,6 +123,12 @@ function serialize(data, format, t) {
             return serializeXml(data);
         case 'csv':
             return serializeCsv(data, t);
+        case 'toml':
+            if (!isPlainObject(data)) {
+                throw new Error(t('toml_needs_table'));
+            }
+
+            return stringifyToml(data);
         default:
             return JSON.stringify(data, null, 2);
     }
