@@ -330,6 +330,9 @@ rm -rf "$RELEASE/storage/app" "$RELEASE/storage/logs"
 ln -s "$APP/shared/storage/app"  "$RELEASE/storage/app"
 ln -s "$APP/shared/storage/logs" "$RELEASE/storage/logs"
 mkdir -p "$RELEASE"/storage/framework/{cache/data,sessions,views}
+# PHP-FPM must be able to write compiled views and caches, whichever user it runs as.
+chgrp -R www-data "$RELEASE/storage/framework" "$RELEASE/bootstrap/cache"
+chmod -R ug+rwX "$RELEASE/storage/framework" "$RELEASE/bootstrap/cache"
 
 cd "$RELEASE"
 
