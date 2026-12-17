@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Validator Online',
+        'description' => 'Tsara, tabbatar, rage sarari da tsara JSON. Kurakurai suna nuna lambar layi da ginshiƙi daidai.',
+        'faq' => [
+            [
+                'question' => 'Shin ana aika JSON dina zuwa sabar?',
+                'answer' => 'A\'a. Tsarawa da tabbatarwa suna gudana gaba ɗaya a cikin burauzarka.',
+            ],
+            [
+                'question' => 'Zan iya rage girman JSON ma?',
+                'answer' => 'Eh. Saita Mode zuwa Minify don cire duk wurare marasa rubutu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON ba daidai ba ne',
+            'location' => 'layi :line, ginshiƙi :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - Duba JSON a matsayin Bishiya',
+        'description' => 'Duba JSON a matsayin bishiyar da za a iya naɗewa. Nemo maɓalli da ƙima kuma kwafi hanyar kowane sashe.',
+        'faq' => [
+            [
+                'question' => 'Shin ana aika JSON dina zuwa sabar?',
+                'answer' => 'A\'a. Ana karanta JSON kuma ana zana shi a matsayin bishiya gaba ɗaya a cikin burauzarka.',
+            ],
+            [
+                'question' => 'Ta yaya zan samu hanyar zuwa wata ƙima?',
+                'answer' => 'Danna kowane layi a cikin bishiyar. Hanyarsa, kamar $.users[0].name, za ta bayyana ƙasan bishiyar tare da maɓallin kwafi.',
+            ],
+            [
+                'question' => 'Zai iya buɗe manyan fayiloli?',
+                'answer' => 'Eh. Ana zana matakai na farko ne kawai da farko, kuma ana zana matakai masu zurfi idan ka buɗe su, don manyan takardu su kasance cikin sauri.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON ba daidai ba ne',
+            'location' => 'layi :line, ginshiƙi :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier Online',
+        'description' => 'Tsara da tabbatar da XML tare da zaɓin tazarar shiga da kake so.',
+        'faq' => [
+            [
+                'question' => 'Shin yana tabbatar da XML na?',
+                'answer' => 'Eh. Mai karanta XML na burauzarka yana duba takardar kuma yana nuna kuskuren farko.',
+            ],
+            [
+                'question' => 'Ana riƙe sharhi da CDATA?',
+                'answer' => 'Eh. Ana riƙe sharhi, sassan CDATA da umarnin sarrafawa yadda suke.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML ba daidai ba ne',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier Online',
+        'description' => 'Tsara tambayoyin SQL don MySQL, PostgreSQL, SQLite, SQL Server da Oracle.',
+        'faq' => [
+            [
+                'question' => 'Wane nau\'in SQL ake tallafawa?',
+                'answer' => 'SQL na yau da kullum, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) da Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Yana gudanar da tambayata?',
+                'answer' => 'A\'a. Ana sake tsara tambayar a cikin burauzarka kawai, ba a taɓa aiwatar da ita ba.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba a iya tsara SQL ba',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Online',
+        'description' => 'Ka kyautata lambar HTML, CSS da JavaScript da aka matsa ko wadda ba ta da tsari.',
+        'faq' => [
+            [
+                'question' => 'Zai iya buɗe lambar da aka matsa?',
+                'answer' => 'Eh. Liƙa lambar da aka matsa, za a sake tsara ta zuwa layukan da ake iya karantawa.',
+            ],
+            [
+                'question' => 'Shin yana canza yadda lambar ta ke aiki?',
+                'answer' => 'A\'a. Sai dai fili da sabbin layi ne kawai ke canzawa.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Mai Canza JSON, YAML, XML & CSV',
+        'title' => 'Canza JSON zuwa YAML, XML, CSV ko TOML a Intanet',
+        'description' => 'Canza bayanai tsakanin JSON, YAML, XML, CSV da TOML ta kowace hanya.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake rubuta abubuwan da ke cikin wani abu zuwa CSV?',
+                'answer' => 'Kowane layi dole ne ya zama abu. Ana rubuta ƙimomin da ke ciki a matsayin rubutun JSON a cikin tantanin su.',
+            ],
+            [
+                'question' => 'Yaya ake taswirar XML zuwa JSON?',
+                'answer' => 'Sifofi suna zama maɓallai masu farawa da @, abubuwan da ke maimaita kansu suna zama jeri, kuma rubutun da aka haɗa yana shiga #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Shigar da bai dace ba',
+            'xml_unsupported' => 'Shigar XML tana buƙatar burauza mai DOMParser.',
+            'csv_needs_rows' => 'Fitar CSV tana buƙatar jerin abubuwa, misali [{"id": 1}].',
+            'row' => 'layi :row',
+            'toml_needs_table' => 'Fitar TOML tana buƙatar abu na JSON a saman matakin, misali {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown zuwa HTML',
+        'title' => 'Mai Canza Markdown zuwa HTML tare da Samfoti kai tsaye',
+        'description' => 'Canza Markdown na GitHub zuwa HTML kuma duba sakamakon kafin ka yi amfani da shi.',
+        'faq' => [
+            [
+                'question' => 'Wane salon Markdown ake amfani da shi?',
+                'answer' => 'Markdown na GitHub, ciki har da teburi, jerin ayyuka da toshiyoyin lambar da aka rufe.',
+            ],
+            [
+                'question' => 'Shin samfotin yana da aminci?',
+                'answer' => 'Eh. Ana nuna samfotin a cikin akwati inda rubutun ba zai iya gudana ba.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML zuwa Markdown',
+        'title' => 'Mai Canza HTML zuwa Markdown a Intanet',
+        'description' => 'Canza HTML zuwa tsaftataccen CommonMark ko Markdown na GitHub a cikin burauzarka.',
+        'faq' => [
+            [
+                'question' => 'Menene bambanci tsakanin CommonMark da GFM?',
+                'answer' => 'CommonMark ita ce ma\'auni mai tsauri na Markdown. GitHub Flavored Markdown tana ginawa a kanta da teburi, layin ketare rubutu da jerin ayyuka. A yanayin CommonMark, ana ajiye teburi da layin ketare rubutu a matsayin HTML, wanda CommonMark ta yarda da shi.',
+            ],
+            [
+                'question' => 'Ana canza rubutun script da salo?',
+                'answer' => 'A\'a. Ana cire abubuwan script, style da form, domin Markdown ba ta da makamancinsu.',
+            ],
+            [
+                'question' => 'Zan iya mayar da Markdown zuwa HTML?',
+                'answer' => 'Eh. Yi amfani da mai canza Markdown zuwa HTML, wanda kuma yana nuna samfoti kai tsaye.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Mai Canza Lokacin Unix',
+        'title' => 'Mai Canza Lokacin Unix zuwa Kwanan Wata',
+        'description' => 'Canza lokutan Unix zuwa kwanan wata da kwanan wata zuwa lokutan Unix, a UTC da yankin lokacinka.',
+        'faq' => [
+            [
+                'question' => 'Dakiku ko milisakiti?',
+                'answer' => 'Duka biyu. Lambobi masu lambobi 12 ko fiye ana karanta su a matsayin milisakiti.',
+            ],
+            [
+                'question' => 'Wane tsarin kwanan wata zan iya shigarwa?',
+                'answer' => 'ISO 8601 kamar 2026-01-31T09:00:00Z, da yawancin tsarin kwanan wata na yau da kullum.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Shigar da lokacin Unix ko kwanan wata.',
+            'unix_seconds' => 'Dakiku na Unix',
+            'unix_milliseconds' => 'Unix milliseconds',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Na gida (:zone)',
+            'relative' => 'Dangantaka da lokaci',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Mai Canza Launi',
+        'title' => 'Mai Canza Launi: HEX, RGB, HSL & OKLCH',
+        'description' => 'Canza launuka tsakanin HEX, RGB, HSL da OKLCH, tare da bayyana haske.',
+        'faq' => [
+            [
+                'question' => 'Wane tsari na shigarwa ne ke aiki?',
+                'answer' => 'HEX (#rgb, #rrggbb, tare da alpha), rgb(), hsl() da oklch() a salon zamani ko na waƙafi.',
+            ],
+            [
+                'question' => 'Menene OKLCH?',
+                'answer' => 'Wani tsarin launuka ne inda canje-canje daidai suke bayyana daidai a idon ɗan adam. Duk manyan masu binciken zamani suna goyon bayansa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba a gane launin ba. Yi amfani da HEX, rgb(), hsl() ko oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Mai Canza Haruffa',
+        'title' => 'Mai Canza Haruffa: camelCase, snake_case, kebab-case',
+        'description' => 'Canza rubutu zuwa camelCase, PascalCase, snake_case, kebab-case, Title Case da sauransu.',
+        'faq' => [
+            [
+                'question' => 'Zan iya canza layuka da yawa a lokaci ɗaya?',
+                'answer' => 'Eh. Ana canza kowane layi daban.',
+            ],
+            [
+                'question' => 'Ana gane gajarta ne?',
+                'answer' => 'Eh. Ana raba "getUserByID" da "HTTPResponse" zuwa kalmomin da suka dace.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 Encode & Decode',
+        'title' => 'Mai Ɓoye & Buɗe Base64 Ta Intanet',
+        'description' => 'Ɓoye rubutu zuwa Base64 ko buɗe Base64 zuwa rubutu, tare da cikakken goyon bayan UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Menene Base64 mai aminci ga URL?',
+                'answer' => 'Yana amfani da - da _ maimakon + da / kuma yana cire alamar = ɗin cikawa, don haka ya dace da URL.',
+            ],
+            [
+                'question' => 'Yana goyon bayan emoji da alamomin harshe?',
+                'answer' => 'Eh. Ana fara ɓoye rubutu a matsayin UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 ba daidai ba ne, ko sakamakon ba rubutun UTF-8 ba ne.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL Encode & Decode',
+        'title' => 'Mai Ɓoye & Buɗe URL Ta Intanet',
+        'description' => 'Ɓoye ko buɗe URL da ƙimar query string ta amfani da kashi-kashi.',
+        'faq' => [
+            [
+                'question' => 'Ɓangaren URL ko cikakken URL?',
+                'answer' => 'Ɓangaren URL yana ɓoye haruffa kamar / ? & =. Cikakken URL yana barin su don URL ɗin ya ci gaba da aiki.',
+            ],
+            [
+                'question' => 'Ana canza + zuwa sarari?',
+                'answer' => 'Eh, idan ana buɗe ɓangaren URL, kamar yadda ake yi da bayanan fom na HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ɓoye kashi-kashi ba daidai ba ne a layi :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT Decoder',
+        'title' => 'Mai Buɗe JWT: Karanta Bayanan JSON Web Token',
+        'description' => 'Buɗe JSON Web Token don karanta kan sa, bayanan lodi da ranar karewa.',
+        'faq' => [
+            [
+                'question' => 'Yana da lafiya a liƙa token a nan?',
+                'answer' => 'Ana yanke alamar (token) a cikin burauzarka kawai. Duk da haka, ka guji raba alamomin samarwa masu aiki.',
+            ],
+            [
+                'question' => 'Shin yana tabbatar da sa hannu (signature)?',
+                'answer' => 'A\'a. Tabbatarwa tana buƙatar sirri ko maɓallin jama\'a, waɗanda bai kamata su taɓa barin sabar ka ba.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT tana da sassa uku da ake raba su da digo.',
+            'invalid_part' => 'Ba a iya yanke :part ba.',
+            'header' => 'Kai (Header)',
+            'payload' => 'Kaya (Payload)',
+            'claims' => 'Lokacin da aka sanya (Time claims)',
+            'issued_at' => 'An bayar a',
+            'not_before' => 'Ba a fara aiki ba tukuna',
+            'expires_at' => 'Yana ƙarewa a',
+            'expired' => 'ya ƙare',
+            'not_expired' => 'har yanzu yana aiki',
+            'signature_note' => 'Ba a tabbatar da sa hannu ba: tabbatarwa tana buƙatar sirri ko maɓallin jama\'a.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Janareta na UUID & ULID',
+        'title' => 'Janareta na UUID v4, UUID v7 & ULID',
+        'description' => 'Samar da ƙimomin UUID v4 bazuwar, UUID v7 da aka tsara bisa lokaci, da ULID da yawa a lokaci guda.',
+        'faq' => [
+            [
+                'question' => 'Wane sigar ya kamata in yi amfani da ita?',
+                'answer' => 'UUID v7 da ULID suna tsarawa bisa lokacin ƙirƙira, wanda ya dace da maɓallan database. UUID v4 gaba ɗaya bazuwar ce.',
+            ],
+            [
+                'question' => 'Shin sun isa bazuwar?',
+                'answer' => 'Eh. Suna amfani da janareta na bazuwar lambobi mai tsaro na cryptography a burauzarka.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Janareta na Hash',
+        'title' => 'Janareta na MD5, SHA-1, SHA-256 & SHA-512 Hash',
+        'description' => 'Samar da hash na MD5, SHA-1, SHA-256, SHA-384 da SHA-512 na kowane rubutu.',
+        'faq' => [
+            [
+                'question' => 'Zan iya amfani da wannan wajen hash ɗin kalmomin sirri?',
+                'answer' => 'Kada ka adana kalmomin sirri a matsayin hash na yau da kullum. Maimakon haka, yi amfani da bcrypt ko Argon2 a sabar ka.',
+            ],
+            [
+                'question' => 'Shin MD5 har yanzu yana da aminci?',
+                'answer' => 'Sai dai don duba amincin fayil (checksum). MD5 da SHA-1 sun lalace don amfani da tsaro.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hash na SHA yana buƙatar amintaccen haɗin (HTTPS). Buɗe wannan shafi ta HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Mai ƙidaya Kalmomi & Haruffa',
+        'title' => 'Mai Ƙidaya Kalmomi & Haruffa Kan Layi',
+        'description' => 'Ƙidaya kalmomi, haruffa, jimloli, sakin layi da lokacin karatu a kowane harshe.',
+        'faq' => [
+            [
+                'question' => 'Yana ƙidaya kalmomin Jafananci ko Sinanci?',
+                'answer' => 'Eh. Ana gano kalmomi ta hanyar mai raba rubutu mai fahimtar harshe a burauzarka.',
+            ],
+            [
+                'question' => 'Ta yaya ake lissafin lokacin karatu?',
+                'answer' => 'A gudun kalmomi 200 a minti daya, ana zagaye sama.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Kalmomi',
+            'characters' => 'Haruffa',
+            'characters_no_spaces' => 'Haruffa ba tare da wurare ba',
+            'sentences' => 'Jimloli',
+            'paragraphs' => 'Sakin layi',
+            'lines' => 'Layuka',
+            'reading_time' => 'Lokacin karatu',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Mai Duba XML',
+        'title' => 'Mai Duba XML ta Intanet - Duba XML a Matsayin Bishiya',
+        'description' => 'Duba XML a matsayin bishiya mai iya naɗewa tare da sifofi, bincike da hanyoyin nodes. Hakanan yana tsarawa da tabbatar da XML.',
+        'faq' => [
+            [
+                'question' => 'Ana aika XML ɗina zuwa uwar garke?',
+                'answer' => 'A\'a. Ana karanta XML ɗin kuma a zana shi a matsayin bishiya a cikin burauzar ku.',
+            ],
+            [
+                'question' => 'Ta yaya ake nuna sifofi?',
+                'answer' => 'Sifofi suna bayyana a matsayin maɓalli da ke farawa da @, kamar @id. Rubutun da aka haɗa da ƙananan abubuwa yana bayyana a matsayin #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML maras inganci',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Mai Duba HTML',
+        'title' => 'Mai Duba HTML ta Intanet - Duba & Gyara Tsarin HTML',
+        'description' => 'Liƙa HTML don ganin yadda aka zana shi da kuma samun tsarin shigar layuka mai kyau. An toshe scripts, don haka duba shafin yana da aminci.',
+        'faq' => [
+            [
+                'question' => 'Shin JavaScript a cikin HTML ɗina yana aiki?',
+                'answer' => 'A\'a. Duba shafin yana cikin wani keɓaɓɓen firam tare da kashe scripts, don haka lambar da aka liƙa ba za ta iya aiki ko isa wannan shafin ba.',
+            ],
+            [
+                'question' => 'Ana loda HTML ɗina?',
+                'answer' => 'A\'a. Tsarawa da duba shafin duka suna faruwa a cikin burauzar ku.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Mai Tabbatar da CSS',
+        'title' => 'Mai Tabbatar da CSS ta Intanet - Duba CSS don Kurakurai',
+        'description' => 'Nemo kaddarorin da ba a sani ba, ƙimomi marasa inganci, zaɓen selectors marasa kyau da ɓangarorin curly braces da ba a rufe ba, tare da lambobin layi.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya mai tabbatarwa ke yanke hukunci kan abin da yake inganci?',
+                'answer' => 'Yana tambayar injin CSS na burauzar ku. Kayan aiki ko ƙima da burauzar ku ba ta goyon bayan ta ana ba da rahoto, don haka sakamako yana bin burauzoshi na zamani.',
+            ],
+            [
+                'question' => 'Don me ake yiwa kayan aiki mai prefix na mai sayarwa alama?',
+                'answer' => 'Prefixes kamar -moz- suna aiki a burauza ɗaya kawai. Idan burauzar ku ta yanzu ba ta san shi ba, ana lissafa shi don ku duba ko har yanzu ana buƙatarsa.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzar ku ba ta iya duba CSS ba.',
+            'missing_colon' => 'An yi tsammanin "property: value" amma an sami ":text"',
+            'empty_value' => '":property" ba shi da ƙima',
+            'unknown_property' => 'Kayan aiki ":property" ba a sani ba',
+            'unknown_vendor_property' => 'Kayan aiki mai prefix na mai sayarwa ":property" ba a goyon bayansa ta wannan burauza',
+            'invalid_value' => 'Ƙima mara inganci don ":property": :value',
+            'unknown_at_rule' => 'At-rule ":name" ba a sani ba',
+            'missing_selector' => 'Doka ba ta da selector ɗinta',
+            'invalid_selector' => 'Selector ":selector" ba shi da inganci',
+            'unexpected_brace' => 'Ba a tsammanin "}" ba babu toshe da aka buɗe',
+            'unexpected_text' => 'Rubutu ":text" ba a tsammani ba',
+            'unclosed_block' => 'Toshe da aka buɗe a nan ba a taɓa rufe shi ba',
+            'valid' => 'Ba a sami kurakurai ba.',
+            'summary' => ':rules dokoki da :declarations sanarwa an duba.',
+            'found' => 'An sami matsaloli :count',
+            'line' => 'Layi :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Teburin HTML daga Excel',
+        'title' => 'Mai Canza Teburin Excel zuwa HTML a Yanar Gizo',
+        'description' => 'Liƙa sel daga Excel ko Google Sheets, ko CSV, sa\'an nan ka sami teburin HTML mai tsafta tare da ganin sakamako kai tsaye.',
+        'faq' => [
+            [
+                'question' => 'Zan iya loda fayil ɗin .xlsx?',
+                'answer' => 'Ba kai tsaye ba. Zaɓi sel ɗin a Excel, kwafe su, sa\'an nan ka liƙa a nan. Hakanan zaka iya buɗe fayil ɗin CSV.',
+            ],
+            [
+                'question' => 'Ana rufe HTML ɗin?',
+                'answer' => 'Eh. Haruffa kamar < da & da ke cikin sel ɗinka ana rufe su, don haka teburin zai nuna daidai abin da ka liƙa.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Ba a sami layuka ba',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Mai Canza Tsarin Lamba',
+        'title' => 'Canza Hex zuwa Decimal, Decimal zuwa Hex & Mai Canza Binary',
+        'description' => 'Canza lambobi tsakanin decimal, hexadecimal, binary da octal. Yana iya sarrafa lambobi masu girma sosai da marasa kyau.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya yasan wane tsari na lamba na rubuta?',
+                'answer' => 'Yi amfani da alama ta farko: 0x don hex, 0b don binary, 0o don octal. Idan babu ɗaya, lambobi kawai na nufin decimal, haruffa A-F kuma na nufin hex. Hakanan zaka iya zaɓar tsarin a cikin From.',
+            ],
+            [
+                'question' => 'Akwai iyakar girma?',
+                'answer' => 'Babu iyaka ta zahiri. Ana sarrafa lambobi a matsayin manyan integers, don haka ana kiyaye kowane lamba.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ingantacciya ba: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binary',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Mai Canza REM zuwa PX',
+        'title' => 'Mai Canza REM zuwa PX & PX zuwa REM',
+        'description' => 'Canza rem zuwa px da px zuwa rem tare da kowane girman harafi na tushe. Yana aiki a kan ƙima guda ɗaya da kuma cikakkun sassan CSS.',
+        'faq' => [
+            [
+                'question' => 'Wane girman harafi na tushe zan yi amfani da shi?',
+                'answer' => 'Browsers suna amfani da 16px ta tsohuwa, don haka 1rem = 16px. Canza shi idan shafinka yana amfani da wani girman harafi a kan html element.',
+            ],
+            [
+                'question' => 'Zan iya liƙa CSS?',
+                'answer' => 'Eh. Kowace ƙimar rem (ko ƙimar px, idan ana canzawa ta wata hanya) a cikin rubutu ana canza ta, sauran kuma ana kiyaye su.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Girman harafi na tushe dole ne ya fi 0 girma',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Mai Samar da Inuwar Launi',
+        'title' => 'Inuwar Launi, Tints & Tones daga HEX',
+        'description' => 'Samar da tints, shades da tones na kowane launi na HEX, RGB ko HSL a matakai na 10%. Danna samfurin launi don kwafe shi.',
+        'faq' => [
+            [
+                'question' => 'Menene bambanci tsakanin tints, shades da tones?',
+                'answer' => 'Tint yana ƙara fari, shade yana ƙara baki, tone kuma yana ƙara toka. Kowane layi yana tafiya daga launinka zuwa cakuda tsantsa a matakai na 10%.',
+            ],
+            [
+                'question' => 'Waɗanne tsarin launi zan iya shigar?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() da oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba launi ingantacce ba. Gwada #3b82f6, rgb(59 130 246) ko hsl(217 91% 60%).',
+            'tints' => 'Tints',
+            'shades' => 'Shades',
+            'tones' => 'Launuka',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Hoto zuwa Base64',
+        'title' => 'Mai Canza Hoto zuwa Base64 a Intanet',
+        'description' => 'Maida hoto zuwa URL na bayanan Base64, bayanan CSS, alamar HTML img ko Markdown. Yana aiki ba tare da intanet ba.',
+        'faq' => [
+            [
+                'question' => 'Ana loda hotona?',
+                'answer' => 'A\'a. Burauzar ku ce ke karanta fayil ɗin, kuma ba ta barin na\'urarku.',
+            ],
+            [
+                'question' => 'Yaushe ya kamata in saka hoto a matsayin Base64?',
+                'answer' => 'Don ƙananan gumaka da hotuna, don rage buƙatu. Base64 ya fi fayil girma da kusan kashi ɗaya bisa uku, don haka ci gaba da amfani da fayiloli na yau da kullum don manyan hotuna.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba a iya karanta wannan fayil a matsayin hoto ba',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 zuwa Hoto',
+        'title' => 'Mai Dakile Base64 zuwa Hoto a Intanet',
+        'description' => 'Liƙa Base64 ko URL na bayanai don duba hoton, ganin girmansa da sauke shi a matsayin fayil.',
+        'faq' => [
+            [
+                'question' => 'Ina buƙatar farkon data:image/...?',
+                'answer' => 'A\'a. Base64 mai sauƙi shi ma yana aiki. Ana gano nau\'in hoton daga bytes na farko na fayil ɗin.',
+            ],
+            [
+                'question' => 'Waɗanne nau\'uka ake tallafawa?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO da AVIF, muddin burauzar ku za ta iya nuna su.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Wannan ba Base64 ingantacce ba ne',
+            'not_image' => 'Wannan Base64 ba ya ƙunshe da hoton da burauzar ku za ta iya nunawa',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binary zuwa Rubutu',
+        'title' => 'Mai Canza Binary zuwa Rubutu & ASCII a Intanet',
+        'description' => 'Maida lambobin ASCII na binary, hex, octal ko decimal zuwa rubutu, da akasin haka. Yana goyon bayan UTF-8 da emoji.',
+        'faq' => [
+            [
+                'question' => 'Me tsarin Decimal yake yi?',
+                'answer' => 'Yana karantawa da rubuta lambobin haruffa, kamar 72 105 ga "Hi". Waɗannan lambobin ASCII ne na rubutun Turanci, kuma lambobin Unicode ne ga sauran abubuwa.',
+            ],
+            [
+                'question' => 'Ina buƙatar sarari tsakanin bytes?',
+                'answer' => 'A\'a. Dogon jeri kamar 0100100001101001 ana raba shi zuwa bytes na bit 8 ta atomatik.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" ba shi da inganci a wannan tsari',
+            'byte_range' => '":token" ya fi girman byte ɗaya (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Ɓoye & Warware Rubutu',
+        'title' => 'Ɓoye da Warware Rubutu a Intanet tare da AES-256',
+        'description' => 'Ɓoye rubutu da kalmar sirri ta amfani da AES-256-GCM, sannan ku warware shi da kalmar sirri iri ɗaya.',
+        'faq' => [
+            [
+                'question' => 'Ƙarfin ɓoyewar yana da yawa?',
+                'answer' => 'Yana amfani da AES-256-GCM. Ana yin maɓallin daga kalmar sirrinku ta amfani da PBKDF2-SHA-256 tare da zagaye 250,000 da gishiri bazuwa, don haka dogon kalmar sirri shi ne mafi muhimmanci.',
+            ],
+            [
+                'question' => 'Don me sakamakon yake canzawa kowane lokaci?',
+                'answer' => 'Ana amfani da sabon gishiri bazuwa da IV kowane lokaci, don haka rubutu iri ɗaya ba ya ɓoyewa zuwa sakamako iri ɗaya. Kowane sakamako za a iya warwarewa.',
+            ],
+            [
+                'question' => 'Zan iya warware rubutun da wasu kayan aiki suka yi?',
+                'answer' => 'Rubutun wannan kayan aiki kawai. Sauran kayan aiki suna amfani da tsare-tsare daban-daban.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzar ku ba ta goyon bayan ɓoyewa a nan ba. Yi amfani da shafi mai tsaro (https).',
+            'password_required' => 'Shigar da kalmar sirri',
+            'invalid' => 'Wannan ba rubutun da wannan kayan aiki ya ɓoye ba ne',
+            'wrong_password' => 'Kalmar sirri ba daidai ba ce, ko kuma an canza rubutun',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Janareta Emoji Bazaar',
+        'title' => 'Janareta Emoji Bazaar - Zaɓi Emoji Bazaar',
+        'description' => 'Samu emoji bazaar daga dukkan nau\'o\'i ko kawai murmushi, dabbobi, abinci, tutoci da sauransu.',
+        'faq' => [
+            [
+                'question' => 'Shin zaɓin yana da gaske bazaar ne?',
+                'answer' => 'Eh. Suna amfani da janareta na lambobi bazaar mai tsaro na mai binciken ku.',
+            ],
+            [
+                'question' => 'Me yasa wasu emoji ke kama daban?',
+                'answer' => 'Kowane tsari yana zana emoji da nasa rubutun, don haka suna kama da ɗan bambanci a kan Apple, Android da Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Lamba Zuwa Kalmomi',
+        'title' => 'Mai Canza Lamba Zuwa Kalmomi Kyauta Ta Intanet',
+        'description' => 'Rubuta lambobi da kalmomi cikin Turanci, Sifaniyanci, Vietnamanci ko Jafanci, har da ƙididdigar goma.',
+        'faq' => [
+            [
+                'question' => 'Lamba mai girma nawa ce zai iya rubutawa?',
+                'answer' => 'Har lambobi 30, tare da kowane adadin ƙididdigar goma.',
+            ],
+            [
+                'question' => 'Ta yaya ake karanta ƙididdigar goma?',
+                'answer' => 'Lamba-lamba bayan alamar goma, kamar "uku aya ɗaya huɗu" ga 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba: :value',
+            'too_large' => 'Lambobi za su iya ƙunshe har lambobi :digits',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Mai Tabbatar da TOML',
+        'title' => 'Mai Tabbatar da TOML Ta Intanet - Duba Tsarin TOML',
+        'description' => 'Duba fayilolin TOML kamar Cargo.toml ko pyproject.toml don kurakuran tsari, tare da ainihin layi da ginshiƙi.',
+        'faq' => [
+            [
+                'question' => 'Wane sigar TOML ake goyon baya?',
+                'answer' => 'TOML 1.0, sigar yanzu da Cargo, Poetry, uv da yawancin sauran kayan aiki ke amfani da ita.',
+            ],
+            [
+                'question' => 'Shin an loda fayil na?',
+                'answer' => 'A\'a. Ana nazarin fayil ɗin a mai binciken ku.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML maras inganci',
+            'location' => 'layi :line, ginshiƙi :column',
+            'valid' => 'Ingantaccen TOML.',
+            'summary' => ':tables teburi da :keys maɓalli.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Mai Tabbatar da JavaScript',
+        'title' => 'Mai Tabbatar da JavaScript Ta Intanet - Duba Tsarin JS',
+        'description' => 'Nemo kurakuran tsarin JavaScript tare da ainihin layi da ginshiƙi. Ana nazarin lambar ku kawai, ba a taɓa gudanar da ita ba.',
+        'faq' => [
+            [
+                'question' => 'Shin lambata tana gudana?',
+                'answer' => 'A\'a. Ana nazarin ta ne kawai da mai nazarin acorn, don haka babu abin da ake aiwatarwa a cikinta.',
+            ],
+            [
+                'question' => 'Yana duba kwari ko salo?',
+                'answer' => 'A\'a. Yana duba tsari ne kawai: baka, waƙafi, kalmomin shiga da sauransu. Mai duba lambar kamar ESLint ne ke gano kwari da matsalolin salo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript maras inganci',
+            'location' => 'layi :line, ginshiƙi :column',
+            'valid' => 'Ba a sami kurakuran tsari ba.',
+            'summary' => 'An nazarta a matsayin :type tare da bayanai na matakin sama :statements.',
+            'module' => 'tsarin module',
+            'script' => 'rubutun script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Mai Canza Lua',
+        'title' => 'Mai Tsara & Mai Tsara Lambar Lua Kan Layi',
+        'description' => 'Tsara lambar Lua tare da daidaitaccen shiga da tazara. Yana amfani da StyLua, shahararren mai tsara Lua.',
+        'faq' => [
+            [
+                'question' => 'Wadanne nau\'ikan Lua ake goyon baya?',
+                'answer' => 'Lua 5.1 zuwa 5.4 da Luau (Roblox).',
+            ],
+            [
+                'question' => 'Ana loda lambar tawa?',
+                'answer' => 'A\'a. StyLua yana aiki a cikin burauzar ku a matsayin WebAssembly, don haka lambar tana zama a na\'urarku.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba a iya tsara Lua ba',
+            'location' => 'layi :line, kolo :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Mai Canza JSON zuwa JSONL',
+        'title' => 'Mai Canza JSON zuwa JSONL (JSON Lines) Kan Layi',
+        'description' => 'Mayar da jerin JSON zuwa JSON Lines, abu daya a kowane layi, ko mayar da JSONL zuwa jerin JSON.',
+        'faq' => [
+            [
+                'question' => 'Menene JSONL?',
+                'answer' => 'JSON Lines tsari ne na rubutu mai darajar JSON guda daya a kowane layi. Ana amfani da shi wajen rajistan bayanai, fitar da bayanai da saitin bayanan koyon injina saboda ana iya karanta shi layi-layi.',
+            ],
+            [
+                'question' => 'Me zai faru idan JSON dina ba jerin ba ne?',
+                'answer' => 'Abu guda daya zai zama layi guda daya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON mara inganci',
+            'location' => 'layi :line, kolo :column',
+            'invalid_line' => 'JSON mara inganci a layi :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Mai Canza TOML zuwa JSON',
+        'title' => 'Mai Canza TOML zuwa JSON Kan Layi',
+        'description' => 'Canza fayilolin saitin TOML zuwa JSON. Ana goyon bayan teburi, jerin teburi da kwanaki.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya ake canza kwanakin TOML?',
+                'answer' => 'Kwanaki da lokuta suna zama kirtani na ISO 8601, saboda JSON ba shi da nau\'in kwanan wata.',
+            ],
+            [
+                'question' => 'Ana loda fayil na?',
+                'answer' => 'A\'a. Canzawar tana gudana a cikin burauzar ku.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML mara inganci',
+            'location' => 'layi :line, kolo :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Mai Canza JSON zuwa TOML',
+        'title' => 'Mai Canza JSON zuwa TOML Kan Layi',
+        'description' => 'Canza JSON zuwa TOML don fayilolin saiti. Abubuwan da ke cikin wasu abubuwa suna zama teburi.',
+        'faq' => [
+            [
+                'question' => 'Me ke faruwa da darajojin null?',
+                'answer' => 'TOML ba shi da null, don haka ana barin maɓallan da darajar null.',
+            ],
+            [
+                'question' => 'Me yasa JSON dole ne ya zama abu?',
+                'answer' => 'Takardar TOML koyaushe teburin maɓalli ne, don haka matakin farko na JSON dole ne ya zama abu, ba jerin ko daraja guda ɗaya ba.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON mara inganci',
+            'location' => 'layi :line, kolo :column',
+            'needs_object' => 'Matakin farko dole ne ya zama abu na JSON, misali {"name": "app"}.',
+            'cannot_convert' => 'Ba a iya canzawa zuwa TOML ba',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Mai Canza HTML zuwa JSX',
+        'title' => 'HTML zuwa JSX Mai Canza Lamba don React',
+        'description' => 'Canza HTML zuwa JSX don React: className, htmlFor, abubuwan style (objects), sifofi cikin camelCase da tags masu rufe kansu.',
+        'faq' => [
+            [
+                'question' => 'Me yake canzawa?',
+                'answer' => 'class yana zama className, for yana zama htmlFor, salon inline yana zama objects, sifofi kamar tabindex suna zama camelCase, tags marasa rufewa ana rufe su da kansu, kuma comments suna zama JSX comments.',
+            ],
+            [
+                'question' => 'Shin HTML yana aiki?',
+                'answer' => 'A\'a. Ana karanta shi a cikin template maras aiki, don haka scripts da event handlers ba sa gudana.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Mai Samar da Teburin Markdown',
+        'title' => 'Mai Samar da Teburin Markdown daga Excel ko CSV',
+        'description' => 'Liƙa sel daga Excel, Google Sheets ko CSV, ka samu teburin Markdown mai tsari sosai.',
+        'faq' => [
+            [
+                'question' => 'Ina teburin yake aiki?',
+                'answer' => 'A GitHub, GitLab, Notion, Obsidian da duk inda ke goyon bayan teburan GitHub-flavored Markdown.',
+            ],
+            [
+                'question' => 'Me game da alamar | a cikin sel na?',
+                'answer' => 'Ana rubuta ta a matsayin \\| don kada ta karya teburin.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Ba a sami layuka ba',
+            'column' => 'Shafi :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Mai Samar da Teburin LaTeX',
+        'title' => 'Mai Samar da Teburin LaTeX daga Excel ko CSV',
+        'description' => 'Liƙa sel daga maƙunsar bayanai ko CSV, ka samu LaTeX tabular, tare da rubuta haruffa na musamman yadda ya kamata.',
+        'faq' => [
+            [
+                'question' => 'Ana sarrafa haruffa na musamman?',
+                'answer' => 'Eh. Haruffa irin su &, %, $, # da _ ana rubuta su ta hanyar da ta dace don teburin ya yi compile.',
+            ],
+            [
+                'question' => 'Zan iya cire iyakokin?',
+                'answer' => 'Eh. Kashe Borders don samun tebur mai tsabta tare da layi ɗaya a ƙarƙashin kanun.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Ba a sami layuka ba',
+            'caption' => 'Taken teburi',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Mai Canza Inci zuwa Pixels',
+        'title' => 'Mai Canza Inci zuwa Pixels (da Pixels zuwa Inci)',
+        'description' => 'Canza inci zuwa pixels da baya a kowane DPI, don allo, bugu da girman hotuna.',
+        'faq' => [
+            [
+                'question' => 'Wane DPI zan yi amfani da shi?',
+                'answer' => '96 don CSS da yawancin allo, 72 don tsofaffin Mac da wasu kayan aikin zane, sai 300 don bugu.',
+            ],
+            [
+                'question' => 'Zan iya canza dabi\'u da yawa?',
+                'answer' => 'Eh. Shigar da ƙima ɗaya a kowane layi.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI dole ne ya fi 0 girma',
+            'invalid' => 'Ba lamba ba ce: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Mai Canza Lambobin Roman',
+        'title' => 'Mai Canza Lambobin Roman & Mai Canza Kwanan Wata don Tattoo',
+        'description' => 'Canza lambobi zuwa lambobin Roman da baya, kuma ka mayar da kwanan wata zuwa lambobin Roman don tattoo da zanen ƙarfe.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya zan rubuta kwanan wata da lambobin Roman?',
+                'answer' => 'Shigar da shi da digo, slash ko dash, misali 12.25.2020. Kowane ɓangare ana canza shi kuma ana kiyaye alamomin raba: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Menene mafi girman lamba?',
+                'answer' => '3999 (MMMCMXCIX), mafi girman lamba a cikin daidaitattun lambobin Roman.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value ya fita daga iyaka. Lambobin Roman suna daga 1 zuwa 3999.',
+            'invalid' => 'Ba lamba ko lambar Roman ba ce: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Na\'urar Lissafin Saurin Kallo',
+        'title' => 'Na\'urar Lissafin Saurin Kallo don Bidiyo & Podcast',
+        'description' => 'Gano tsawon lokacin bidiyo, darasi ko podcast a 1.25×, 1.5×, 2× ko kowane gudu.',
+        'faq' => [
+            [
+                'question' => 'Wane tsarin lokaci zan iya shigarwa?',
+                'answer' => '1:23:45, 23:45, adadin daƙiƙoƙi, ko 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Zan iya ƙara jerin bidiyo gaba ɗaya?',
+                'answer' => 'Shigar da tsawon lokaci ɗaya a kowane layi don ganin kowanne a sabon gudu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba tsawon lokaci ba ne: :value',
+            'saves' => 'yana adana :time',
+            'adds' => 'yana ƙara :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Multiline String na JSON',
+        'title' => 'Mai Canza Multiline String na JSON - Rufe Rubutu don JSON',
+        'description' => 'Mayar da rubutu mai layuka da yawa zuwa JSON string tare da \\n da alamomin magana da aka rufe, ko mayar da JSON string zuwa rubutu.',
+        'faq' => [
+            [
+                'question' => 'Me yasa JSON strings ba sa iya ratsa layuka?',
+                'answer' => 'JSON ba ya barin karyawar layi kai tsaye a cikin strings. Dole ne a rubuta su a matsayin \\n, da alamomin magana a matsayin \\".',
+            ],
+            [
+                'question' => 'Zan iya mayarwa baya?',
+                'answer' => 'Eh. Zaɓi Decode, ko danna Swap, don mayar da JSON string zuwa rubutu na yau da kullum.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Wannan ba ingantaccen JSON string ba ne',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Layi Da Yawa zuwa Layi Ɗaya',
+        'title' => 'Mai Canza Layi Da Yawa zuwa Layi Ɗaya - Haɗa Layuka a Yanar Gizo',
+        'description' => 'Haɗa layuka da yawa zuwa layi ɗaya tare da sarari, waƙafi ko kowane alamar raba.',
+        'faq' => [
+            [
+                'question' => 'Zan iya yin jerin da waƙafi ke raba?',
+                'answer' => 'Eh. Zaɓi Comma ko Comma + space a matsayin alamar raba.',
+            ],
+            [
+                'question' => 'Me Trim lines ke yi?',
+                'answer' => 'Yana cire sarari a farko da ƙarshen kowane layi, kuma yana share layukan da babu komai.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Mai Samar da Ƙaramin Rubutu',
+        'title' => 'Mai Samar da Ƙaramin Rubutu - ᴛɪɴʏ Text, Superscript & Subscript',
+        'description' => 'Yi ƙaramin rubutu da harrufan small caps, superscript da subscript da za ka iya liƙawa ko\'ina.',
+        'faq' => [
+            [
+                'question' => 'Me yasa wasu harrufa suke zama na al\'ada?',
+                'answer' => 'Unicode ba ta da ƙaramin sigar kowace harafi, musamman a subscript. Ana barin waɗannan harrufa yadda suke.',
+            ],
+            [
+                'question' => 'Ina zan iya amfani da shi?',
+                'answer' => 'A cikin bayanan shafukan sada zumunta, sunayen masu amfani, hira da takardu. Rubutun Unicode ne kawai, ba font ba.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Ƙananan harafi (small caps)',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Mai Samar da Rubutu a Tsaye',
+        'title' => 'Mai Samar da Rubutu a Tsaye - Rubuta Rubutu Daga Sama Zuwa Ƙasa',
+        'description' => 'Rubuta rubutu a tsaye, daga sama zuwa ƙasa. Kowane layi ya zama ginshiƙi, daga hagu zuwa dama ko daga dama zuwa hagu.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya zan yi ginshiƙai da yawa?',
+                'answer' => 'Rubuta kowane ginshiƙi a layinsa na shigarwa.',
+            ],
+            [
+                'question' => 'Yana aiki da Jafananci da Sinanci?',
+                'answer' => 'Eh. Zaɓi Dama zuwa hagu don tsarin tsaye na gargajiya.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Mai Samar da Rubutun Glitch',
+        'title' => 'Mai Samar da Rubutun Glitch - Rubutun Zalgo Mai Ban Tsoro',
+        'description' => 'Mayar da rubutu zuwa rubutun glitch (Zalgo) mai ban tsoro ta amfani da alamomin Unicode da aka tara. Kwafi ka liƙa a duk inda kake so.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya rubutun glitch yake aiki?',
+                'answer' => 'An ƙara alamomin haɗin Unicode sama, ta tsakiya da ƙasa da kowane harafi. Suna tarawa su mamaye layukan da ke kusa.',
+            ],
+            [
+                'question' => 'Shin zai nuna a ko\'ina?',
+                'answer' => 'Yawancin manhajoji suna nuna shi, amma wasu shafuka suna iyakance ko cire alamomin haɗin. Yi amfani da Ƙarancin ƙarfi don samun sakamako mafi kyau.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Ma\'aunin Karanta Rubutu',
+        'title' => 'Ma\'aunin Matakin Karatu na Flesch-Kincaid & Mai Lissafin Karatu',
+        'description' => 'Samo maki na Flesch Reading Ease da matakin karatu na Flesch-Kincaid na rubutun Turanci.',
+        'faq' => [
+            [
+                'question' => 'Menene kyakkyawan maki?',
+                'answer' => 'Ga masu karatu na gabaɗaya, nufi Reading Ease na 60 ko sama, ko matakin karatu na 8 ko ƙasa.',
+            ],
+            [
+                'question' => 'Yana aiki da wasu harsuna?',
+                'answer' => 'An ƙirƙiri dabarun ne don Turanci. Sakamako ga wasu harsuna ba abin dogaro ba ne.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Shigar da wasu rubutun Turanci',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Matakin Karatu na Flesch-Kincaid',
+            'sentences' => 'Jimloli',
+            'words' => 'Kalmomi',
+            'syllables' => 'Sillabi',
+            'words_per_sentence' => 'Kalmomi a kowace jumla',
+            'syllables_per_word' => 'Sillabi a kowace kalma',
+            'very_easy' => 'Mai sauƙi sosai',
+            'easy' => 'Mai sauƙi',
+            'fairly_easy' => 'Ya ɗan yi sauƙi',
+            'standard' => 'Turanci mai sauƙi',
+            'fairly_difficult' => 'Ya ɗan yi wahala',
+            'difficult' => 'Mai wahala',
+            'very_difficult' => 'Mai wahala sosai',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Mai Samar da Launi Bazuwar',
+        'title' => 'Mai Samar da Launi Bazuwar - HEX, RGB & HSL',
+        'description' => 'Samar da launuka bazuwar a matsayin HEX, RGB ko HSL, daga kowane launi ko kawai sautunan pastel, masu haske ko duhu.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya ake zaɓar launuka?',
+                'answer' => 'Ana zaɓar launi (hue), jikewa (saturation) da haske (lightness) bazuwar cikin kewayon sautin da ka zaɓa.',
+            ],
+            [
+                'question' => 'Zan iya kwafin launi ɗaya?',
+                'answer' => 'Eh. Danna samfurin launi don kwafin ƙimarsa.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Mai Samar Kalmar Sirri Mai Sauƙin Tunawa',
+        'title' => 'Mai Samar Kalmar Sirri Mai Sauƙin Tunawa - Jimlolin Sirri Na Bazuwa',
+        'description' => 'Ƙirƙiri kalmomin sirri masu ƙarfi da aka yi da kalmomi na bazuwa, waɗanda suke da sauƙin tunawa da bugawa.',
+        'faq' => [
+            [
+                'question' => 'Shin waɗannan kalmomin sirri suna da tsaro?',
+                'answer' => 'Eh, idan sun yi tsayi isa. Kowace kalma tana ƙara kimanin bits 8.8 na bazuwa; kalmomi 5 tare da lamba suna ba da kimanin bits 51. Yi amfani da kalmomi 6 ko fiye don muhimman asusun ajiya.',
+            ],
+            [
+                'question' => 'Ana aika kalmomin sirri zuwa wani wuri?',
+                'answer' => 'A\'a. Ana yin su a cikin burauzarka ta amfani da mai samar da lambobi na bazuwa mai tsaro.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Kowane kalmar sirri tana da kimanin bits :bits na bazuwa.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Mai Samar Da Sunan Mai Amfani',
+        'title' => 'Mai Samar Da Sunan Mai Amfani Na Bazuwa Don Wasanni da Twitch',
+        'description' => 'Samar da sunayen mai amfani na musamman don wasanni, Twitch, shafukan sada zumunta ko asusun gwaji.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya ake yin sunaye?',
+                'answer' => 'Ana haɗa sifa da suna na bazuwa, tare da lamba ta zaɓi don sa su zama na musamman.',
+            ],
+            [
+                'question' => 'Shin waɗannan sunaye suna samuwa?',
+                'answer' => 'Suna na bazuwa ne, don haka ka duba a shafin da kake son amfani da shi.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Mai Samar Da Eh ko A\'a',
+        'title' => 'Mai Samar Da Eh ko A\'a - Mai Yanke Shawara Na Bazuwa',
+        'description' => 'Ba ka iya yanke shawara ba? Samu amsar eh ko a\'a ta bazuwa, tare da "watakila" a matsayin zaɓi.',
+        'faq' => [
+            [
+                'question' => 'Amsar tana da gaske ta bazuwa ne?',
+                'answer' => 'Eh. Kowace amsa tana da damar faruwa daidai, ana zaɓar ta ta amfani da mai samar da lambobi na bazuwa mai tsaro na burauzarka.',
+            ],
+            [
+                'question' => 'Zai iya cewa watakila?',
+                'answer' => 'Eh. Kunna zaɓin Haɗa "Watakila".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Eh',
+            'no' => 'A\'a',
+            'maybe' => 'Watakila',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Mai Samar Da Gaskiya ko Ƙalubale',
+        'title' => 'Mai Samar Da Gaskiya ko Ƙalubale - Tambayoyi da Ƙalubale Na Bazuwa',
+        'description' => 'Samu tambayoyin gaskiya da ƙalubale na bazuwa don bukukuwa da dare na wasanni. Sun dace da iyali.',
+        'faq' => [
+            [
+                'question' => 'Shin tambayoyin sun dace da iyali?',
+                'answer' => 'Eh. Dukkan tambayoyi da ƙalubale sun dace da abokai da iyali.',
+            ],
+            [
+                'question' => 'A waace harshe ne saƙonnin suke?',
+                'answer' => 'Tambayoyin da ƙalubalen suna cikin Turanci.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Gaskiya',
+            'dare' => 'Ƙalubale',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Kalmar Karyar Harshe Ta Bazuwa',
+        'title' => 'Mai Samar Da Kalmar Karyar Harshe Ta Bazuwa',
+        'description' => 'Samu kalmar karyar harshe ta gargajiya ta Turanci ta bazuwa don motsa furuci ko ƙalubalantar abokai.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya zan yi amfani da su?',
+                'answer' => 'Faɗi kowace sau uku, da sauri a kowane lokaci. Suna da kyau don motsa magana da dumama kafin jawabai.',
+            ],
+            [
+                'question' => 'A waace harshe suke?',
+                'answer' => 'Waɗannan ƙwararrun tatsuniyoyin harshen Turanci ne na gargajiya.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Janareta na Karin Magana na Bazuwar',
+        'title' => 'Janareta na Karin Magana na Bazuwar - Karin Magana na Turanci',
+        'description' => 'Samu karin magana na gargajiya na Turanci da aka zaɓa bazuwar don kwarin gwiwa, darussa ko tsokanar rubutu.',
+        'faq' => [
+            [
+                'question' => 'Daga ina karin maganganun suka fito?',
+                'answer' => 'Su shahararrun maganganu ne na gargajiya na Turanci.',
+            ],
+            [
+                'question' => 'Zan iya samun wani?',
+                'answer' => 'Eh. Danna Ƙirƙira don sabon karin magana.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Janareta na Tambayoyin Ilimi na Bazuwar',
+        'title' => 'Tambayoyin Ilimi na Bazuwar da Amsoshi',
+        'description' => 'Samu tambayoyin ilimin gama-gari na bazuwar da amsoshinsu don tambayoyin gasa da dare na wasanni.',
+        'faq' => [
+            [
+                'question' => 'Waɗanne fannoni ne aka rufe?',
+                'answer' => 'Kimiyya, ƙasa, yanayi, jikin ɗan adam, lambobi da sauransu.',
+            ],
+            [
+                'question' => 'A wane harshe ne tambayoyin suke?',
+                'answer' => 'Tambayoyin suna cikin Turanci.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Tambaya',
+            'answer' => 'Amsa',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Janareta na Kalmomi na Bazuwar',
+        'title' => 'Janareta na Kalmomi na Bazuwar - Sunaye, Kalmomin Faransanci da Sipaniya',
+        'description' => 'Samu sunaye, siffofi ko aikatau na Turanci na bazuwar, ko kalmomin Faransanci da Sipaniya tare da ma\'anarsu.',
+        'faq' => [
+            [
+                'question' => 'Me zan iya amfani da kalmomin bazuwar a kai?',
+                'answer' => 'Zane-zane, ra\'ayoyin rubutu, wasannin kalmomi, sunaye da motsa jiki a harshe.',
+            ],
+            [
+                'question' => 'Shin kalmomin Faransanci da Sipaniya suna da fassara?',
+                'answer' => 'Eh. Kowacce tana nuna ma\'anarta ta Turanci a cikin baka.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Janareta na Sunayen Jafananci na Bazuwar',
+        'title' => 'Janareta na Sunayen Jafananci na Bazuwar tare da Kanji',
+        'description' => 'Samu sunayen Jafananci na bazuwar a rubutun kanji tare da karatunsu na romaji, ta amfani da sunayen iyali da na farko da aka saba.',
+        'faq' => [
+            [
+                'question' => 'Shin waɗannan sunayen Jafananci ne na gaske?',
+                'answer' => 'Eh. Suna haɗa sunayen iyali na Jafananci da aka saba da sunayen farko da suka shahara.',
+            ],
+            [
+                'question' => 'Me yasa sunan iyali yake zuwa da farko?',
+                'answer' => 'A Jafananci sunan iyali yana zuwa da farko. Romaji a cikin baka yana bin tsarin sunan farko da farko wanda aka saba a Turanci.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Janareta na Sunayen Tatsuniya',
+        'title' => 'Janareta na Sunayen Tatsuniya - Dwarf, Mayu, Vampire & Sunayen D&D',
+        'description' => 'Ƙirƙiri sunaye ga haruffan tatsuniya: elves, dwarves, mayu, vampires, dragonborn, tieflings, alloli da sauransu.',
+        'faq' => [
+            [
+                'question' => 'Shin sunayen sun bambanta?',
+                'answer' => 'An gina su daga sassan kalmomi da taken girma, don haka kuna samun sabbin haɗuwa da yawa.',
+            ],
+            [
+                'question' => 'Zan iya amfani da su a wasana ko littafina?',
+                'answer' => 'Eh. Ana samar da sunayen ta atomatik, don haka ku yi amfani da su yadda kuke so.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Janareta na Sunayen Wurare',
+        'title' => 'Janareta na Sunayen Gari, Masarauta da Makaranta na Tatsuniya',
+        'description' => 'Samar da sunaye don garuruwa, masarautu, wuraren tarihi, makarantun sihiri da makarantu, tare da ra\'ayoyin wurin labari.',
+        'faq' => [
+            [
+                'question' => 'Menene wurin labari?',
+                'answer' => 'Ra\'ayi a layi ɗaya game da inda labari ke faruwa, kamar birni mai iyo inda ba a yi ruwan sama ba cikin shekara ɗari.',
+            ],
+            [
+                'question' => 'Zan iya amfani da sunayen a wasana ko littafina?',
+                'answer' => 'Eh. An samar da su ta na\'ura, don haka ka yi amfani da su yadda kake so.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Mai Samar da Taken Littafi',
+        'title' => 'Mai Samar da Taken Littafi - Almara, Asiri, Soyayya & Kimiyyar Gaba',
+        'description' => 'Samu ra\'ayoyin taken littafi don labarun almara, asiri, soyayya, kimiyyar gaba da na tsoro.',
+        'faq' => [
+            [
+                'question' => 'Shin waɗannan taken littattafai ne na gaske?',
+                'answer' => 'A\'a. An yi su ne daga tsari, kuma gajeren take na iya zama daidai da wani littafi da ake da shi.',
+            ],
+            [
+                'question' => 'Zan iya zaɓar nau\'i?',
+                'answer' => 'Eh, ko kuma zaɓi Kowane don gauraya.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Mai Samar da Kayan Sutturar Halloween',
+        'title' => 'Mai Samar da Ra\'ayin Kayan Sutturar Halloween Bazuwar',
+        'description' => 'Samu ra\'ayoyin kayan sutturar Halloween bazuwar don mutum ɗaya ko gungun mutane gaba ɗaya.',
+        'faq' => [
+            [
+                'question' => 'Wane irin ra\'ayoyi yake bayarwa?',
+                'answer' => 'Wani sabon salo tare da hali na gargajiya, kamar vampire mai rawa ko mummy mai barci.',
+            ],
+            [
+                'question' => 'Yana da kayan sutturar gungu?',
+                'answer' => 'Eh. Kunna Kayan sutturar gungu don ra\'ayoyi ga abokai da iyalai.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Mai Samar da Wasanni Bazuwar',
+        'title' => 'Mai Samar da Wasa Bazuwar',
+        'description' => 'Zaɓi wasanni bazuwar don wasanni, darussan motsa jiki, tambayoyin zane ko gwada wani sabon abu.',
+        'faq' => [
+            [
+                'question' => 'Wasanni nawa ne akwai?',
+                'answer' => 'Sama da 60, daga harbin baka zuwa yoga.',
+            ],
+            [
+                'question' => 'Zai iya zaɓa ba tare da maimaitawa ba?',
+                'answer' => 'Eh. Kowane jeri ba ya maimaita wasa.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Mai Canza Tsawo',
+        'title' => 'Mai Canza Tsawo: Mita, Ƙafa, Inci, Mil & Ƙari',
+        'description' => 'Canza tsakanin tsawon awo da na Imperial: milimita, santimita, mita, kilomita, inci, ƙafa, yadi, mil da mil na teku.',
+        'faq' => [
+            [
+                'question' => 'Santimita nawa ne a cikin inci ɗaya?',
+                'answer' => 'Daidai 2.54. An ayyana inci a matsayin 25.4 mm tun 1959.',
+            ],
+            [
+                'question' => 'Zan iya haɗa raka\'o\'i a jeri ɗaya?',
+                'answer' => 'Eh. Ƙara raka\'a bayan lamba, kamar 6 ft ko 12 in, kuma layin zai canza daga wannan raka\'a.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Raka\'a da ba a sani ba: :value',
+            'unknown_unit' => 'Zaɓi raka\'a da za a canza daga gare ta da zuwa gare ta',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Mai Canza Nauyi',
+        'title' => 'Mai Canza Nauyi: Kilogiram, Fam, Oz, Stones & Ƙari',
+        'description' => 'Canza nauyi da yawa tsakanin gram, kilogiram, tan, oz, fam, stones, tan na Amurka da na Birtaniya da carat.',
+        'faq' => [
+            [
+                'question' => 'Fam nawa ne a cikin kilogiram ɗaya?',
+                'answer' => 'Kimanin 2.2046. Fam ɗaya daidai yake da 0.45359237 kg.',
+            ],
+            [
+                'question' => 'Menene bambanci tsakanin tan ɗin Amurka da tan ɗin Birtaniya?',
+                'answer' => 'Tan ɗin Amurka (gajere) yana da lb 2,000, kimanin kg 907. Tan ɗin Birtaniya (dogo) yana da lb 2,240, kimanin kg 1,016. Tan ɗin mita (metric tonne) yana da kg 1,000.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san ma\'aunin ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi da zuwa gare shi',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Mai Canza Girma',
+        'title' => 'Mai Canza Girma: Lita, Galan, Kofi, Oz na Ruwa & Sauransu',
+        'description' => 'Canza girman ruwa da na girki tsakanin milliliter, lita, mita cubic, teaspoon, tablespoon, kofi, pint, quart da galan na Amurka ko Birtaniya.',
+        'faq' => [
+            [
+                'question' => 'Shin galan na Amurka da na Birtaniya iri ɗaya ne?',
+                'answer' => 'A\'a. Galan na Amurka kimanin 3.785 L ne, galan na Birtaniya (imperial) kuma kimanin 4.546 L. Pint da fluid ounce ma sun bambanta, don haka zaɓi wanda ya dace.',
+            ],
+            [
+                'question' => 'Wane kofi ake amfani da shi?',
+                'answer' => 'Kofin Amurka na al\'ada, 1/16 na galan na Amurka, kimanin 236.6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san ma\'aunin ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi da zuwa gare shi',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Mai Canza Fili',
+        'title' => 'Mai Canza Fili: Mita Murabba\'i, Ƙafa Murabba\'i, Eka, Hectare & Sauransu',
+        'description' => 'Canza fili tsakanin milimita murabba\'i, santimita, mita da kilomita murabba\'i, hectare, inci murabba\'i, ƙafa, yadi da mil, da eka.',
+        'faq' => [
+            [
+                'question' => 'Ƙafa murabba\'i nawa ne a cikin mita murabba\'i ɗaya?',
+                'answer' => 'Kimanin 10.764.',
+            ],
+            [
+                'question' => 'Girman eka nawa ne?',
+                'answer' => 'Ƙafa murabba\'i 43,560, kimanin m² 4,047 ko hectare 0.405.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san ma\'aunin ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi da zuwa gare shi',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Mai Canza Lokaci',
+        'title' => 'Mai Canza Lokaci: Daƙiƙa, Minti, Awa, Kwana, Shekaru & Sauransu',
+        'description' => 'Canza tsawon lokaci tsakanin nanosecond, millisecond, daƙiƙa, minti, awa, kwana, mako, wata, shekara, shekaru goma da ƙarni.',
+        'faq' => [
+            [
+                'question' => 'Wata ko shekara tana daɗewa nawa a nan?',
+                'answer' => 'Shekarar Gregorian ta matsakaici kwana 365.2425 ce, wata kuma ɗaya cikin goma sha biyu na haka, kimanin kwana 30.44. Yi amfani da kwanaki don tsawon kalanda daidai.',
+            ],
+            [
+                'question' => 'Zan iya canza timestamp zuwa kwanan wata?',
+                'answer' => 'Yi amfani da Mai Canza Unix Timestamp don haka. Wannan kayan aiki yana canza tsawon lokaci ne kawai.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san ma\'aunin ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi da zuwa gare shi',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Mai Canza Zafin Jiki',
+        'title' => 'Mai Canza Zafin Jiki: Celsius, Fahrenheit, Kelvin & Rankine',
+        'description' => 'Canza zafin jiki tsakanin Celsius, Fahrenheit, Kelvin da Rankine.',
+        'faq' => [
+            [
+                'question' => 'Menene dabarar canza Celsius zuwa Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Misali, 20 °C yana daidai da 68 °F.',
+            ],
+            [
+                'question' => 'Zan iya canza yanayin zafi mara kyau?',
+                'answer' => 'Eh. Shigar da alamar ragi, kamar -40. A -40 ma\'aunin Celsius da na Fahrenheit suna haɗuwa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san wannan ma\'auni ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi zuwa gare shi',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Mai Canza Gudu',
+        'title' => 'Mai Canza Gudu: km/h, mph, m/s, Knots & Mach',
+        'description' => 'Canza gudu tsakanin mita a daƙiƙa, kilomita a awa, mil a awa, knots, ƙafa a daƙiƙa da Mach.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya zan canza km/h zuwa mph?',
+                'answer' => 'Raba da 1.609344. Misali, 100 km/h yana kusan 62.14 mph.',
+            ],
+            [
+                'question' => 'Menene gudun Mach 1 a nan?',
+                'answer' => '343 m/s, gudun sauti a busasshiyar iska a 20 °C. Ainihin ƙimar tana canzawa da zafin jiki da tsayi.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san wannan ma\'auni ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi zuwa gare shi',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Mai Canza Ajiyar Bayanai',
+        'title' => 'Mai Canza Ajiyar Bayanai: Bytes, KB, MB, GB, TB & GiB',
+        'description' => 'Canza girman fayiloli da faifai tsakanin bits, bytes, kilobytes, megabytes, gigabytes da terabytes, da sigoginsu na binary KiB, MiB, GiB da TiB.',
+        'faq' => [
+            [
+                'question' => 'Me yasa faifai na 1 TB ke nuna kusan 931 GB?',
+                'answer' => 'Masu kera faifai suna amfani da ma\'aunin decimal (1 TB = 10¹² bytes) kuma tsarin da yawa suna nuna ma\'aunin binary (1 TiB = 2⁴⁰ bytes). 1 TB kusan 0.909 TiB ne, wanda ake nunawa a matsayin "931 GB".',
+            ],
+            [
+                'question' => 'Menene bambanci tsakanin b da B?',
+                'answer' => 'Karamin b bit ne, babban B kuma byte ne, wato bits 8. Gudun sadarwar yanar gizo yawanci ana auna shi da bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ba lamba ba ce: :value',
+            'invalid_unit' => 'Ba a san wannan ma\'auni ba: :value',
+            'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi zuwa gare shi',
+        ],
+    ],
+];

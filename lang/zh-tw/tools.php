@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON 格式化工具',
+        'title' => 'JSON 格式化與驗證工具線上版',
+        'description' => '格式化、驗證、壓縮及排序 JSON。錯誤會顯示確切的行號與欄號。',
+        'faq' => [
+            [
+                'question' => '我的 JSON 會被傳送到伺服器嗎？',
+                'answer' => '不會。格式化與驗證完全在您的瀏覽器中執行。',
+            ],
+            [
+                'question' => '我也可以壓縮 JSON 嗎？',
+                'answer' => '可以。將模式設為「壓縮」即可移除所有空白字元。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON 格式無效',
+            'location' => '行 :line，欄 :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON 檢視器',
+        'title' => 'JSON 檢視器線上版 - 以樹狀結構瀏覽 JSON',
+        'description' => '以可摺疊的樹狀結構檢視 JSON。可搜尋鍵與值，並複製任一節點的路徑。',
+        'faq' => [
+            [
+                'question' => '我的 JSON 會被傳送到伺服器嗎？',
+                'answer' => '不會。JSON 會完全在您的瀏覽器中解析並繪製成樹狀結構。',
+            ],
+            [
+                'question' => '如何取得某個值的路徑？',
+                'answer' => '點擊樹狀結構中的任一列。其路徑（例如 $.users[0].name）會顯示在樹狀結構下方，並附有複製按鈕。',
+            ],
+            [
+                'question' => '可以開啟大型檔案嗎？',
+                'answer' => '可以。一開始只會繪製前幾層，更深的層級會在您展開時才繪製，因此大型文件仍能保持流暢。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON 格式無效',
+            'location' => '行 :line，欄 :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML 格式化工具',
+        'title' => 'XML 格式化與美化工具線上版',
+        'description' => '以您選擇的縮排方式排版並驗證 XML。',
+        'faq' => [
+            [
+                'question' => '它會驗證我的 XML 嗎？',
+                'answer' => '會。您的瀏覽器 XML 解析器會檢查文件，並回報第一個錯誤。',
+            ],
+            [
+                'question' => '註解和 CDATA 會被保留嗎？',
+                'answer' => '會。註解、CDATA 區段與處理指令都會原樣保留。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML 格式無效',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL 格式化工具',
+        'title' => 'SQL 格式化與美化工具線上版',
+        'description' => '為 MySQL、PostgreSQL、SQLite、SQL Server 和 Oracle 格式化 SQL 查詢。',
+        'faq' => [
+            [
+                'question' => '支援哪些 SQL 方言？',
+                'answer' => '標準 SQL、MySQL、PostgreSQL、SQLite、SQL Server（T-SQL）以及 Oracle PL/SQL。',
+            ],
+            [
+                'question' => '它會執行我的查詢嗎？',
+                'answer' => '不會。查詢只會在您的瀏覽器中重新排版，絕不會被執行。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '無法格式化 SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML、CSS 與 JS 美化工具',
+        'title' => 'HTML、CSS 與 JavaScript 線上美化工具',
+        'description' => '美化壓縮過或排版混亂的 HTML、CSS 和 JavaScript 程式碼。',
+        'faq' => [
+            [
+                'question' => '它能還原被壓縮的程式碼嗎？',
+                'answer' => '是的。貼上壓縮後的程式碼，系統會將它重新排版成易讀的多行格式。',
+            ],
+            [
+                'question' => '這會改變我的程式碼運作方式嗎？',
+                'answer' => '不會。只會改變空白字元和換行。',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON、YAML、XML 與 CSV 轉換器',
+        'title' => '線上將 JSON 轉換為 YAML、XML、CSV 或 TOML',
+        'description' => '在 JSON、YAML、XML、CSV 和 TOML 之間任意互相轉換資料。',
+        'faq' => [
+            [
+                'question' => '巢狀物件如何寫入 CSV？',
+                'answer' => '每一列都必須是一個物件。巢狀的值會以 JSON 文字形式寫入其儲存格。',
+            ],
+            [
+                'question' => 'XML 如何對應到 JSON？',
+                'answer' => '屬性會變成以 @ 開頭的鍵，重複的元素會變成陣列，混合的文字則放入 #text。',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => '輸入無效',
+            'xml_unsupported' => 'XML 輸入需要支援 DOMParser 的瀏覽器。',
+            'csv_needs_rows' => 'CSV 輸出需要物件清單，例如 [{"id": 1}]。',
+            'row' => '第 :row 列',
+            'toml_needs_table' => 'TOML 輸出需要頂層為 JSON 物件，例如 {"name": "app"}。',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown 轉 HTML',
+        'title' => 'Markdown 轉 HTML 轉換器，附即時預覽',
+        'description' => '將 GitHub 風格 Markdown 轉換為 HTML，並預覽結果。',
+        'faq' => [
+            [
+                'question' => '使用的是哪種 Markdown 格式？',
+                'answer' => 'GitHub 風格 Markdown，包括表格、待辦清單和圍欄程式碼區塊。',
+            ],
+            [
+                'question' => '預覽安全嗎？',
+                'answer' => '安全。預覽會在沙箱中顯示，無法執行腳本。',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML 轉 Markdown',
+        'title' => '線上 HTML 轉 Markdown 轉換器',
+        'description' => '在瀏覽器中將 HTML 轉換為乾淨的 CommonMark 或 GitHub 風格 Markdown。',
+        'faq' => [
+            [
+                'question' => 'CommonMark 和 GFM 有什麼差別？',
+                'answer' => 'CommonMark 是嚴格的 Markdown 標準。GitHub 風格 Markdown（GFM）在其基礎上加入表格、刪除線和待辦清單。在 CommonMark 模式下，表格和刪除線會以 HTML 保留，這是 CommonMark 允許的做法。',
+            ],
+            [
+                'question' => '腳本和樣式會被轉換嗎？',
+                'answer' => '不會。腳本、樣式和表單元素會被移除，因為 Markdown 沒有對應的語法。',
+            ],
+            [
+                'question' => '可以將 Markdown 轉回 HTML 嗎？',
+                'answer' => '可以。請使用 Markdown 轉 HTML 轉換器，它還會顯示即時預覽。',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix 時間戳記轉換器',
+        'title' => 'Unix 時間戳記轉日期轉換器',
+        'description' => '在 UTC 與你的時區之間，將 Unix 時間戳記轉換為日期，或將日期轉換為時間戳記。',
+        'faq' => [
+            [
+                'question' => '是秒還是毫秒？',
+                'answer' => '兩者皆可。位數為 12 位或以上的數字會被視為毫秒。',
+            ],
+            [
+                'question' => '可以輸入哪些日期格式？',
+                'answer' => 'ISO 8601 格式（例如 2026-01-31T09:00:00Z）以及大多數常見的日期格式。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '請輸入 Unix 時間戳記或日期。',
+            'unix_seconds' => 'Unix 秒',
+            'unix_milliseconds' => 'Unix 毫秒',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => '本地時間（:zone）',
+            'relative' => '相對時間',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => '顏色轉換器',
+        'title' => '顏色轉換器：HEX、RGB、HSL 與 OKLCH',
+        'description' => '在 HEX、RGB、HSL 和 OKLCH 之間轉換顏色，並支援透明度。',
+        'faq' => [
+            [
+                'question' => '可以輸入哪些格式？',
+                'answer' => 'HEX（#rgb、#rrggbb，可含透明度）、rgb()、hsl() 和 oklch()，支援新式與逗號分隔的語法。',
+            ],
+            [
+                'question' => '什麼是 OKLCH？',
+                'answer' => '一種色彩空間，其中等量的數值變化在人眼看來也有等量的差異。所有現代瀏覽器都支援。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '無法辨識的顏色。請使用 HEX、rgb()、hsl() 或 oklch()。',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => '大小寫轉換器',
+        'title' => '大小寫轉換器：camelCase、snake_case、kebab-case',
+        'description' => '將文字轉換為 camelCase、PascalCase、snake_case、kebab-case、Title Case 等格式。',
+        'faq' => [
+            [
+                'question' => '可以一次轉換多行嗎？',
+                'answer' => '可以。每一行會分別轉換。',
+            ],
+            [
+                'question' => '會處理縮寫嗎？',
+                'answer' => '會。「getUserByID」和「HTTPResponse」會被正確拆分成各個單字。',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 編碼與解碼',
+        'title' => 'Base64 編碼與解碼線上工具',
+        'description' => '將文字編碼為 Base64，或將 Base64 解碼為文字，完整支援 UTF-8。',
+        'faq' => [
+            [
+                'question' => '什麼是 URL 安全的 Base64？',
+                'answer' => '它使用 - 和 _ 取代 + 和 /，並省略 = 補位符號，因此可以放進網址中。',
+            ],
+            [
+                'question' => '支援表情符號和重音符號嗎？',
+                'answer' => '支援。文字會先編碼為 UTF-8。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 格式無效，或結果不是 UTF-8 文字。',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL 編碼與解碼',
+        'title' => 'URL 編碼與解碼線上工具',
+        'description' => '對網址與查詢字串的值進行百分比編碼或解碼。',
+        'faq' => [
+            [
+                'question' => '是網址元件還是完整網址？',
+                'answer' => '網址元件會連同 / ? & = 等字元一起編碼。完整網址則保留這些字元，確保網址仍可正常使用。',
+            ],
+            [
+                'question' => '解碼時 + 會變成空格嗎？',
+                'answer' => '會。解碼網址元件時（例如 HTML 表單資料）會將 + 轉為空格。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '第 :line 行的百分比編碼無效。',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT 解碼器',
+        'title' => 'JWT 解碼器：讀取 JSON Web Token 聲明',
+        'description' => '解碼 JSON Web Token，查看其標頭、內容與到期時間。',
+        'faq' => [
+            [
+                'question' => '貼上權杖到這裡安全嗎？',
+                'answer' => '權杖僅在您的瀏覽器中解碼。不過,仍請避免分享正式環境中有效的權杖。',
+            ],
+            [
+                'question' => '是否會驗證簽章?',
+                'answer' => '不會。驗證需要密鑰或公開金鑰,而這些內容絕不應離開您的伺服器。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT 由以點號分隔的三個部分組成。',
+            'invalid_part' => '無法解碼 :part。',
+            'header' => '標頭',
+            'payload' => '酬載',
+            'claims' => '時間聲明',
+            'issued_at' => '簽發時間',
+            'not_before' => '生效時間',
+            'expires_at' => '到期時間',
+            'expired' => '已過期',
+            'not_expired' => '仍有效',
+            'signature_note' => '未驗證簽章:驗證需要密鑰或公開金鑰。',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID 與 ULID 產生器',
+        'title' => 'UUID v4、UUID v7 與 ULID 產生器',
+        'description' => '批次產生隨機的 UUID v4、依時間排序的 UUID v7 及 ULID 值。',
+        'faq' => [
+            [
+                'question' => '應該使用哪個版本?',
+                'answer' => 'UUID v7 與 ULID 會依建立時間排序,適合用作資料庫鍵值。UUID v4 則完全隨機。',
+            ],
+            [
+                'question' => '隨機性夠強嗎?',
+                'answer' => '夠強。它們使用您瀏覽器內具密碼學安全性的隨機產生器。',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => '雜湊產生器',
+        'title' => 'MD5、SHA-1、SHA-256 與 SHA-512 雜湊產生器',
+        'description' => '產生任何文字的 MD5、SHA-1、SHA-256、SHA-384 及 SHA-512 雜湊值。',
+        'faq' => [
+            [
+                'question' => '可以用這個工具對密碼進行雜湊嗎?',
+                'answer' => '請勿將密碼儲存為單純的雜湊值。請改在您的伺服器上使用 bcrypt 或 Argon2。',
+            ],
+            [
+                'question' => 'MD5 仍然安全嗎?',
+                'answer' => '僅適用於校驗和。MD5 與 SHA-1 在安全用途上已被破解。',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA 雜湊需要安全(HTTPS)連線。請透過 HTTPS 開啟此頁面。',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => '字數與字元計數器',
+        'title' => '線上字數與字元計數器',
+        'description' => '計算任何語言的字數、字元數、句數、段落數及預估閱讀時間。',
+        'faq' => [
+            [
+                'question' => '可以計算日文或中文的字數嗎?',
+                'answer' => '可以。字詞是由您瀏覽器的語言感知文字分段器找出的。',
+            ],
+            [
+                'question' => '閱讀時間如何計算?',
+                'answer' => '以每分鐘 200 字計算,並無條件進位。',
+            ],
+        ],
+        'labels' => [
+            'words' => '字數',
+            'characters' => '字元數',
+            'characters_no_spaces' => '不含空白的字元數',
+            'sentences' => '句數',
+            'paragraphs' => '段落',
+            'lines' => '行數',
+            'reading_time' => '閱讀時間',
+            'minutes' => ':count 分鐘',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML 檢視器',
+        'title' => 'XML 線上檢視器 - 以樹狀結構瀏覽 XML',
+        'description' => '以可摺疊的樹狀結構檢視 XML，並顯示屬性、支援搜尋與節點路徑，也能格式化與驗證。',
+        'faq' => [
+            [
+                'question' => '我的 XML 會被傳送到伺服器嗎？',
+                'answer' => '不會。XML 會在您的瀏覽器中解析，並以樹狀結構呈現。',
+            ],
+            [
+                'question' => '屬性是如何顯示的？',
+                'answer' => '屬性會以開頭為 @ 的鍵顯示，例如 @id。與子元素混排的文字則會顯示為 #text。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML 無效',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML 檢視器',
+        'title' => 'HTML 線上檢視器 - 預覽並美化 HTML',
+        'description' => '貼上 HTML 即可查看渲染結果，並自動整理成清楚的縮排格式。腳本已被封鎖，預覽內容相當安全。',
+        'faq' => [
+            [
+                'question' => '我的 HTML 中的 JavaScript 會執行嗎？',
+                'answer' => '不會。預覽使用已停用腳本的沙箱框架，因此貼上的程式碼無法執行，也無法存取本頁面。',
+            ],
+            [
+                'question' => '我的 HTML 會被上傳嗎？',
+                'answer' => '不會。格式化與預覽都在您的瀏覽器中完成。',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS 驗證器',
+        'title' => 'CSS 線上驗證器 - 檢查 CSS 錯誤',
+        'description' => '找出未知屬性、無效的值、錯誤的選取器以及未閉合的大括號，並標示行號。',
+        'faq' => [
+            [
+                'question' => '驗證器如何判斷內容是否有效？',
+                'answer' => '它會交由您瀏覽器的 CSS 引擎檢查。若您的瀏覽器不支援某個屬性或值，就會被回報，因此結果是以現代瀏覽器為準。',
+            ],
+            [
+                'question' => '為什麼帶有廠商前綴的屬性會被標記？',
+                'answer' => '-moz- 等前綴只在特定瀏覽器中有效。如果您目前的瀏覽器不認得該前綴，它就會被列出，方便您確認是否仍然需要。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器無法檢查 CSS。',
+            'missing_colon' => '預期為「屬性: 值」，但找到的是「:text」',
+            'empty_value' => '「:property」沒有值',
+            'unknown_property' => '未知的屬性「:property」',
+            'unknown_vendor_property' => '此瀏覽器不支援廠商前綴屬性「:property」',
+            'invalid_value' => '「:property」的值無效：:value',
+            'unknown_at_rule' => '未知的 at-rule :name',
+            'missing_selector' => '規則缺少選取器',
+            'invalid_selector' => '無效的選取器「:selector」',
+            'unexpected_brace' => '出現未預期的「}」，前面沒有對應的開啟區塊',
+            'unexpected_text' => '出現未預期的文字「:text」',
+            'unclosed_block' => '此處開啟的區塊從未閉合',
+            'valid' => '未發現錯誤。',
+            'summary' => ':rules 條規則與 :declarations 個宣告已檢查。',
+            'found' => '發現 :count 個問題',
+            'line' => '第 :line 行',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel 轉 HTML 表格',
+        'title' => '線上 Excel 轉 HTML 表格轉換器',
+        'description' => '從 Excel 或 Google 試算表貼上儲存格，或貼上 CSV，即可取得乾淨的 HTML 表格並即時預覽。',
+        'faq' => [
+            [
+                'question' => '可以上傳 .xlsx 檔案嗎？',
+                'answer' => '不能直接上傳。請在 Excel 中選取儲存格、複製後貼到這裡。你也可以開啟 CSV 檔案。',
+            ],
+            [
+                'question' => 'HTML 有經過跳脫處理嗎？',
+                'answer' => '有。儲存格中的 < 和 & 等字元都會被跳脫，因此表格會完整呈現你貼上的內容。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '找不到任何列',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => '進位制轉換器',
+        'title' => '十六進位轉十進位、十進位轉十六進位與二進位轉換器',
+        'description' => '在十進位、十六進位、二進位和八進位之間轉換數字。可處理非常大及負數的數字。',
+        'faq' => [
+            [
+                'question' => '它怎麼知道我輸入的是哪種進位制？',
+                'answer' => '使用前綴：十六進位用 0x、二進位用 0b、八進位用 0o。沒有前綴時，純數字視為十進位，字母 A-F 視為十六進位。你也可以在「來源」中選擇進位制。',
+            ],
+            [
+                'question' => '有大小限制嗎？',
+                'answer' => '實際上沒有限制。數字會以大整數處理，因此每一位數都會保留。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效的數字：:value',
+            'decimal' => '十進位',
+            'hex' => '十六進位',
+            'binary' => '二進位',
+            'octal' => '八進位',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM 轉 PX 轉換器',
+        'title' => 'REM 轉 PX 與 PX 轉 REM 轉換器',
+        'description' => '使用任意基準字型大小，在 rem 與 px 之間轉換。可處理單一數值，也可處理整段 CSS。',
+        'faq' => [
+            [
+                'question' => '應該使用什麼基準字型大小？',
+                'answer' => '瀏覽器預設為 16px，因此 1rem = 16px。如果你的網站在 html 元素上設定了不同的字型大小，請修改此值。',
+            ],
+            [
+                'question' => '可以貼上 CSS 嗎？',
+                'answer' => '可以。文字中的每個 rem 值（若反向轉換則為 px 值）都會被轉換，其餘內容保持不變。',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => '基準字型大小必須大於 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => '色彩色階產生器',
+        'title' => 'HEX 色彩的淺色、深色與灰階色調產生器',
+        'description' => '以 10% 為間隔，製作任何 HEX、RGB 或 HSL 色彩的淺色、深色與灰階色調。點擊色塊即可複製。',
+        'faq' => [
+            [
+                'question' => '淺色、深色與灰階色調有什麼差別？',
+                'answer' => '淺色是加入白色，深色是加入黑色，灰階色調是加入灰色。每一列都會以 10% 為間隔，從你的顏色漸變到純粹的混合色。',
+            ],
+            [
+                'question' => '可以輸入哪些色彩格式？',
+                'answer' => 'HEX（#3b82f6）、rgb()、hsl() 和 oklch()。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效的色彩。請試試 #3b82f6、rgb(59 130 246) 或 hsl(217 91% 60%)。',
+            'tints' => '淺色',
+            'shades' => '深色',
+            'tones' => '色調',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => '圖片轉 Base64',
+        'title' => '線上圖片轉 Base64 轉換器',
+        'description' => '將圖片轉換為 Base64 資料 URL、CSS 背景、HTML img 標籤或 Markdown。可離線使用。',
+        'faq' => [
+            [
+                'question' => '我的圖片會被上傳嗎？',
+                'answer' => '不會。檔案由您的瀏覽器讀取，永遠不會離開您的裝置。',
+            ],
+            [
+                'question' => '什麼時候應該把圖片內嵌為 Base64？',
+                'answer' => '適合用於小型圖示與圖片，以減少一次請求。Base64 約比原檔大三分之一，因此大型圖片仍建議使用一般檔案。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '無法將此檔案讀取為圖片',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 轉圖片',
+        'title' => '線上 Base64 轉圖片解碼器',
+        'description' => '貼上 Base64 或資料 URL，即可預覽圖片、查看其大小，並下載為檔案。',
+        'faq' => [
+            [
+                'question' => '我需要加上 data:image/... 前綴嗎？',
+                'answer' => '不需要。純 Base64 也可以使用。系統會根據檔案開頭的位元組判斷圖片類型。',
+            ],
+            [
+                'question' => '支援哪些格式？',
+                'answer' => 'PNG、JPEG、GIF、WebP、SVG、BMP、ICO 和 AVIF，只要您的瀏覽器能顯示即可。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '這不是有效的 Base64',
+            'not_image' => '此 Base64 不包含瀏覽器能顯示的圖片',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => '二進位轉文字',
+        'title' => '線上二進位轉文字與 ASCII 轉換器',
+        'description' => '將二進位、十六進位、八進位或十進位的 ASCII 編碼轉換為文字，也能反向轉換。支援 UTF-8 與表情符號。',
+        'faq' => [
+            [
+                'question' => '十進位格式的功能是什麼？',
+                'answer' => '它會讀取和寫入字元編碼，例如 72 105 代表「Hi」。英文文字使用 ASCII 編碼，其他字元則使用 Unicode 碼位。',
+            ],
+            [
+                'question' => '位元組之間需要加空格嗎？',
+                'answer' => '不需要。像 0100100001101001 這樣的長串數字會自動分割為 8 位元的位元組。',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" 不適用於此格式',
+            'byte_range' => '":token" 大於一個位元組（255）',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => '加密與解密文字',
+        'title' => '線上使用 AES-256 加密與解密文字',
+        'description' => '使用 AES-256-GCM 以密碼加密文字，再用相同密碼解密。',
+        'faq' => [
+            [
+                'question' => '加密強度如何？',
+                'answer' => '使用 AES-256-GCM。金鑰由您的密碼透過 PBKDF2-SHA-256 產生，並進行 250,000 次迭代與隨機鹽值，因此密碼越長越重要。',
+            ],
+            [
+                'question' => '為什麼每次的輸出結果都不同？',
+                'answer' => '每次都會使用新的隨機鹽值與 IV，因此相同的文字加密結果也不會相同。任一結果都可以解密。',
+            ],
+            [
+                'question' => '可以解密其他工具產生的文字嗎？',
+                'answer' => '只能解密本工具產生的文字。其他工具使用不同的格式。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器在此不支援加密功能。請使用安全的 (https) 頁面。',
+            'password_required' => '請輸入密碼',
+            'invalid' => '這不是由本工具加密的文字',
+            'wrong_password' => '密碼錯誤，或文字已被修改',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => '隨機表情符號產生器',
+        'title' => '隨機表情符號產生器 - 隨機挑選表情符號',
+        'description' => '從所有分類中取得隨機表情符號，或只選擇笑臉、動物、食物、旗幟等分類。',
+        'faq' => [
+            [
+                'question' => '挑選結果真的是隨機的嗎？',
+                'answer' => '是的。它們使用您瀏覽器內建的安全亂數產生器。',
+            ],
+            [
+                'question' => '為什麼有些表情符號看起來不一樣？',
+                'answer' => '每個系統都用自己的字型繪製表情符號，因此在 Apple、Android 和 Windows 上看起來會略有不同。',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => '數字轉文字',
+        'title' => '線上數字轉文字換算器',
+        'description' => '將數字以英文、西班牙文、越南文或日文拼寫出來，包括小數。',
+        'faq' => [
+            [
+                'question' => '最多可以拼出多大的數字？',
+                'answer' => '最多 30 位數，小數位數不限。',
+            ],
+            [
+                'question' => '小數要怎麼唸？',
+                'answer' => '小數點後逐位唸出，例如 3.14 會唸成「三點一四」。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'too_large' => '數字最多只能有 :digits 位數',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML 驗證器',
+        'title' => '線上 TOML 驗證器 - 檢查 TOML 語法',
+        'description' => '檢查 Cargo.toml 或 pyproject.toml 等 TOML 檔案的語法錯誤，並標示確切的行與欄。',
+        'faq' => [
+            [
+                'question' => '支援哪個 TOML 版本？',
+                'answer' => 'TOML 1.0，也就是 Cargo、Poetry、uv 及多數其他工具目前使用的版本。',
+            ],
+            [
+                'question' => '我的檔案會被上傳嗎？',
+                'answer' => '不會。檔案是在您的瀏覽器中解析的。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML 格式無效',
+            'location' => '第 :line 行，第 :column 欄',
+            'valid' => 'TOML 格式有效。',
+            'summary' => '共 :tables 個表格與 :keys 個鍵。',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript 驗證器',
+        'title' => '線上 JavaScript 驗證器 - 檢查 JS 語法',
+        'description' => '找出 JavaScript 語法錯誤，並標示確切的行與欄。您的程式碼只會被解析，絕不會執行。',
+        'faq' => [
+            [
+                'question' => '我的程式碼會執行嗎？',
+                'answer' => '不會。它只會使用 acorn 解析器進行解析，其中的內容不會被執行。',
+            ],
+            [
+                'question' => '它會檢查錯誤或風格問題嗎？',
+                'answer' => '不會。它只檢查語法，例如括號、逗號、關鍵字等。ESLint 等 linter 才能找出錯誤與風格問題。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript 格式無效',
+            'location' => '第 :line 行，第 :column 欄',
+            'valid' => '未發現語法錯誤。',
+            'summary' => '以 :type 解析，頂層共有 :statements 個陳述式。',
+            'module' => '模組',
+            'script' => '腳本',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua 美化工具',
+        'title' => 'Lua 美化與格式化工具線上版',
+        'description' => '使用一致的縮排與間距來格式化 Lua 程式碼。採用熱門的 Lua 格式化工具 StyLua。',
+        'faq' => [
+            [
+                'question' => '支援哪些 Lua 版本？',
+                'answer' => '支援 Lua 5.1 至 5.4，以及 Luau（Roblox）。',
+            ],
+            [
+                'question' => '我的程式碼會被上傳嗎？',
+                'answer' => '不會。StyLua 以 WebAssembly 形式在您的瀏覽器中執行，因此程式碼會留在您的裝置上。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '無法格式化 Lua',
+            'location' => '第 :line 行，第 :column 欄',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON 轉 JSONL 轉換器',
+        'title' => 'JSON 轉 JSONL（JSON Lines）線上轉換器',
+        'description' => '將 JSON 陣列轉換為 JSON Lines，每行一個物件；或將 JSONL 轉回 JSON 陣列。',
+        'faq' => [
+            [
+                'question' => '什麼是 JSONL？',
+                'answer' => 'JSON Lines 是一種文字格式，每行包含一個 JSON 值。由於可以逐行讀取，常用於日誌、資料匯出與機器學習資料集。',
+            ],
+            [
+                'question' => '如果我的 JSON 不是陣列怎麼辦？',
+                'answer' => '單一物件會轉換為單一行。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON 無效',
+            'location' => '第 :line 行，第 :column 欄',
+            'invalid_line' => '第 :line 行的 JSON 無效',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML 轉 JSON 轉換器',
+        'title' => 'TOML 轉 JSON 線上轉換器',
+        'description' => '將 TOML 設定檔轉換為 JSON。支援資料表、資料表陣列與日期。',
+        'faq' => [
+            [
+                'question' => 'TOML 的日期會如何轉換？',
+                'answer' => '日期與時間會轉換為 ISO 8601 字串，因為 JSON 沒有日期型別。',
+            ],
+            [
+                'question' => '我的檔案會被上傳嗎？',
+                'answer' => '不會。轉換過程在您的瀏覽器中執行。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML 無效',
+            'location' => '第 :line 行，第 :column 欄',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON 轉 TOML 轉換器',
+        'title' => 'JSON 轉 TOML 線上轉換器',
+        'description' => '將 JSON 轉換為 TOML 設定檔。巢狀物件會轉換為資料表。',
+        'faq' => [
+            [
+                'question' => 'null 值會怎麼處理？',
+                'answer' => 'TOML 沒有 null，因此值為 null 的鍵會被略過。',
+            ],
+            [
+                'question' => '為什麼 JSON 必須是物件？',
+                'answer' => 'TOML 文件一律是鍵的資料表，因此 JSON 的最外層必須是物件，不能是陣列或單一值。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON 無效',
+            'location' => '第 :line 行，第 :column 欄',
+            'needs_object' => '最外層必須是 JSON 物件，例如 {"name": "app"}。',
+            'cannot_convert' => '無法轉換為 TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML 轉 JSX 轉換器',
+        'title' => 'HTML 轉 React JSX 轉換器',
+        'description' => '將 HTML 轉換為 React 用的 JSX：支援 className、htmlFor、style 物件、camelCase 屬性及自閉合標籤。',
+        'faq' => [
+            [
+                'question' => '會改變什麼？',
+                'answer' => 'class 會變成 className，for 會變成 htmlFor，行內樣式會變成物件，tabindex 之類的屬性會改為 camelCase，無內容的標籤會自動閉合，註解則會轉為 JSX 註解。',
+            ],
+            [
+                'question' => 'HTML 會被執行嗎？',
+                'answer' => '不會。內容會在惰性的 template 中解析，因此腳本和事件處理函式都不會執行。',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown 表格產生器',
+        'title' => '從 Excel 或 CSV 產生 Markdown 表格',
+        'description' => '貼上 Excel、Google 試算表或 CSV 的儲存格，即可取得排列整齊的 Markdown 表格。',
+        'faq' => [
+            [
+                'question' => '這個表格可以在哪裡使用？',
+                'answer' => '可用於 GitHub、GitLab、Notion、Obsidian，以及任何支援 GitHub 風格 Markdown 表格的地方。',
+            ],
+            [
+                'question' => '我的儲存格中有 | 字元怎麼辦？',
+                'answer' => '它會被跳脫為 \\|，因此不會破壞表格。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '找不到任何列',
+            'column' => '第 :number 欄',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX 表格產生器',
+        'title' => '從 Excel 或 CSV 產生 LaTeX 表格',
+        'description' => '貼上試算表或 CSV 的儲存格，即可取得 LaTeX tabular，特殊字元會自動跳脫。',
+        'faq' => [
+            [
+                'question' => '特殊字元會被處理嗎？',
+                'answer' => '會。&、%、$、# 和 _ 等字元都會被跳脫，讓表格可以順利編譯。',
+            ],
+            [
+                'question' => '可以移除框線嗎？',
+                'answer' => '可以。關閉「框線」選項後，表格會變得簡潔，只在標題下方保留一條線。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '找不到任何列',
+            'caption' => '表格標題',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => '英寸轉像素換算器',
+        'title' => '英寸轉像素（及像素轉英寸）換算器',
+        'description' => '依任意 DPI 在英寸與像素之間換算，適用於螢幕、列印與圖片尺寸。',
+        'faq' => [
+            [
+                'question' => '我應該使用多少 DPI？',
+                'answer' => 'CSS 及多數螢幕使用 96，較舊的 Mac 與部分設計工具使用 72，列印則使用 300。',
+            ],
+            [
+                'question' => '可以一次換算很多數值嗎？',
+                'answer' => '可以。每行輸入一個數值即可。',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI 必須大於 0',
+            'invalid' => '不是數字：:value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => '羅馬數字轉換器',
+        'title' => '羅馬數字與日期轉換器，適用於刺青',
+        'description' => '將數字轉換為羅馬數字，也可以反向轉換，並能將日期轉為羅馬數字，適用於刺青和刻字。',
+        'faq' => [
+            [
+                'question' => '如何用羅馬數字寫日期？',
+                'answer' => '請使用點、斜線或連字號輸入，例如 12.25.2020。每個部分都會被轉換，分隔符號會保留：XII.XXV.MMXX。',
+            ],
+            [
+                'question' => '最大可以表示多大的數字？',
+                'answer' => '3999（MMMCMXCIX），這是標準羅馬數字能表示的最大數字。',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value 超出範圍。羅馬數字的範圍是 1 到 3999。',
+            'invalid' => '不是數字或羅馬數字：:value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => '播放速度計算器',
+        'title' => '影片與 Podcast 播放速度計算器',
+        'description' => '找出影片、課程或 Podcast 以 1.25×、1.5×、2× 或其他速度播放時需要多久。',
+        'faq' => [
+            [
+                'question' => '可以輸入哪些時間格式？',
+                'answer' => '1:23:45、23:45、秒數，或 1h 20m 30s。',
+            ],
+            [
+                'question' => '可以加總播放清單嗎？',
+                'answer' => '每行輸入一個時長，即可看到每一項在新速度下的長度。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效的時長：:value',
+            'saves' => '節省 :time',
+            'adds' => '增加 :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON 多行字串',
+        'title' => 'JSON 多行字串轉換器 - 為 JSON 跳脫文字',
+        'description' => '將多行文字轉換為含有 \\n 與跳脫引號的 JSON 字串，或將 JSON 字串還原為文字。',
+        'faq' => [
+            [
+                'question' => '為什麼 JSON 字串不能跨行？',
+                'answer' => 'JSON 不允許字串中直接出現換行。換行必須寫成 \\n，引號則寫成 \\"。',
+            ],
+            [
+                'question' => '可以再轉換回來嗎？',
+                'answer' => '可以。選擇「解碼」，或按下「交換」，即可將 JSON 字串還原為一般文字。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '這不是有效的 JSON 字串',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => '多行轉單行',
+        'title' => '多行轉單行轉換器 - 線上合併多行文字',
+        'description' => '將多行合併為一行，並以空格、逗號或任何分隔符號隔開。',
+        'faq' => [
+            [
+                'question' => '可以製作以逗號分隔的清單嗎？',
+                'answer' => '可以。分隔符號請選擇「逗號」或「逗號 + 空格」。',
+            ],
+            [
+                'question' => '「修剪行」是什麼功能？',
+                'answer' => '它會移除每行開頭與結尾的空格，並刪除空白行。',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => '小型文字產生器',
+        'title' => '小型文字產生器 - ᴛɪɴʏ 文字、上標與下標',
+        'description' => '使用小型大寫、上標與下標字母製作小型文字，可貼到任何地方。',
+        'faq' => [
+            [
+                'question' => '為什麼有些字母保持正常？',
+                'answer' => 'Unicode 並非每個字母都有小型版本，下標尤其如此。這些字母會維持原樣。',
+            ],
+            [
+                'question' => '可以在哪裡使用？',
+                'answer' => '可用於社群媒體簡介、使用者名稱、聊天與文件中。它是一般的 Unicode 文字，而不是字型。',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => '小型大寫',
+            'superscript' => '上標',
+            'subscript' => '下標',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => '直排文字產生器',
+        'title' => '直排文字產生器 - 由上到下書寫文字',
+        'description' => '直書文字，由上到下排列。每一行會成為一欄，可由左至右或由右至左排列。',
+        'faq' => [
+            [
+                'question' => '如何製作多欄？',
+                'answer' => '請將每一欄寫在獨立的一行輸入中。',
+            ],
+            [
+                'question' => '支援日文和中文嗎？',
+                'answer' => '支援。若要使用傳統的直排版面，請選擇「從右到左」。',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => '故障文字產生器',
+        'title' => '故障文字產生器 - 詭異 Zalgo 文字',
+        'description' => '將文字轉換為詭異的故障（Zalgo）文字，使用堆疊的 Unicode 組合符號。可隨意複製貼上到任何地方。',
+        'faq' => [
+            [
+                'question' => '故障文字如何運作？',
+                'answer' => 'Unicode 組合符號會被加在每個字母的上方、中間和下方。這些符號會相互堆疊，並溢出到附近的行。',
+            ],
+            [
+                'question' => '在各處都能顯示嗎？',
+                'answer' => '大多數應用程式都能顯示，但部分網站會限制或移除組合符號。若要獲得最佳效果，請使用「低強度」。',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => '可讀性分數',
+        'title' => 'Flesch-Kincaid 年級程度與可讀性計算器',
+        'description' => '取得英文文字的 Flesch 易讀性分數與 Flesch-Kincaid 年級程度。',
+        'faq' => [
+            [
+                'question' => '什麼樣的分數算好？',
+                'answer' => '對一般讀者而言，易讀性分數建議達到 60 以上，或年級程度在 8 以下。',
+            ],
+            [
+                'question' => '可以用於其他語言嗎？',
+                'answer' => '這些公式是為英文設計的，其他語言的結果並不可靠。',
+            ],
+        ],
+        'labels' => [
+            'no_words' => '請輸入一些英文文字',
+            'reading_ease' => 'Flesch 易讀性',
+            'grade_level' => 'Flesch-Kincaid 年級程度',
+            'sentences' => '句子',
+            'words' => '單字',
+            'syllables' => '音節',
+            'words_per_sentence' => '每句單字數',
+            'syllables_per_word' => '每字音節數',
+            'very_easy' => '非常容易',
+            'easy' => '容易',
+            'fairly_easy' => '相當容易',
+            'standard' => '一般英文',
+            'fairly_difficult' => '相當困難',
+            'difficult' => '困難',
+            'very_difficult' => '非常困難',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => '隨機顏色產生器',
+        'title' => '隨機顏色產生器 - HEX、RGB 與 HSL',
+        'description' => '以 HEX、RGB 或 HSL 格式產生隨機顏色，可以從任何顏色出發，也可以只產生粉彩、鮮豔或深色調。',
+        'faq' => [
+            [
+                'question' => '顏色是如何選出的？',
+                'answer' => '色相、飽和度和亮度會在你所選色調的範圍內隨機選取。',
+            ],
+            [
+                'question' => '可以複製單一顏色嗎？',
+                'answer' => '可以。點擊色票即可複製其數值。',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => '記憶型密碼產生器',
+        'title' => '記憶型密碼產生器 - 隨機密語',
+        'description' => '建立由隨機單字組成、容易記住也容易輸入的高強度密碼。',
+        'faq' => [
+            [
+                'question' => '這些密碼安全嗎？',
+                'answer' => '安全，只要長度足夠。每個單字約增加 8.8 位元的隨機性；5 個單字加上一個數字約有 51 位元。重要帳號請使用 6 個或以上的單字。',
+            ],
+            [
+                'question' => '密碼會被傳送到任何地方嗎？',
+                'answer' => '不會。密碼是在您的瀏覽器中，利用其安全的隨機數產生器產生的。',
+            ],
+        ],
+        'labels' => [
+            'strength' => '每組密碼約有 :bits 位元的隨機性。',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => '使用者名稱產生器',
+        'title' => '遊戲與 Twitch 隨機使用者名稱產生器',
+        'description' => '產生獨一無二的使用者名稱，適用於遊戲、Twitch、社群媒體或測試帳號。',
+        'faq' => [
+            [
+                'question' => '名稱是如何產生的？',
+                'answer' => '系統會隨機組合一個形容詞和一個名詞，並可選擇加上數字，讓名稱更加獨特。',
+            ],
+            [
+                'question' => '這些名稱可以使用嗎？',
+                'answer' => '名稱是隨機產生的，因此請在您想使用的網站上確認是否可用。',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => '是或否產生器',
+        'title' => '是或否產生器 - 隨機決策工具',
+        'description' => '猶豫不決嗎？隨機取得「是」或「否」的答案，也可以選擇「也許」作為選項。',
+        'faq' => [
+            [
+                'question' => '答案真的是隨機的嗎？',
+                'answer' => '是的。每個答案的機率相同，並由您瀏覽器的安全隨機數產生器選出。',
+            ],
+            [
+                'question' => '它會說「也許」嗎？',
+                'answer' => '會的。請開啟「包含『也許』」選項。',
+            ],
+        ],
+        'labels' => [
+            'yes' => '是',
+            'no' => '否',
+            'maybe' => '也許',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => '真心話大冒險產生器',
+        'title' => '真心話大冒險產生器 - 隨機問題與挑戰',
+        'description' => '隨機取得真心話問題和大冒險挑戰，適合派對與遊戲之夜。適合全家人一起玩。',
+        'faq' => [
+            [
+                'question' => '這些問題適合全家人嗎？',
+                'answer' => '適合。所有問題和挑戰都適合朋友與家人一起進行。',
+            ],
+            [
+                'question' => '題目是使用哪種語言？',
+                'answer' => '題目和挑戰皆為英文。',
+            ],
+        ],
+        'labels' => [
+            'truth' => '真心話',
+            'dare' => '大冒險',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => '隨機繞口令',
+        'title' => '隨機繞口令產生器',
+        'description' => '取得一句經典的英文繞口令，用來練習發音或挑戰朋友。',
+        'faq' => [
+            [
+                'question' => '該如何使用它們？',
+                'answer' => '每句各唸三次，每次都要比上一次更快。非常適合練習說話，也適合在演講前熱身。',
+            ],
+            [
+                'question' => '這些繞口令是哪種語言？',
+                'answer' => '這些是經典的英文繞口令。',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => '隨機諺語產生器',
+        'title' => '隨機諺語產生器－英文諺語',
+        'description' => '取得一句隨機的英文傳統諺語，用於獲取靈感、課堂教學或寫作題目。',
+        'faq' => [
+            [
+                'question' => '這些諺語從哪裡來的？',
+                'answer' => '它們是廣為人知的英文傳統諺語。',
+            ],
+            [
+                'question' => '我可以再換一句嗎？',
+                'answer' => '可以。點選「產生」即可取得新的諺語。',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => '隨機問答產生器',
+        'title' => '隨機常識問題與答案',
+        'description' => '取得隨機的一般常識問答題與答案，適合測驗和遊戲之夜使用。',
+        'faq' => [
+            [
+                'question' => '涵蓋哪些主題？',
+                'answer' => '科學、地理、自然、人體、數字等等。',
+            ],
+            [
+                'question' => '題目是用哪種語言？',
+                'answer' => '題目是英文的。',
+            ],
+        ],
+        'labels' => [
+            'question' => '問題',
+            'answer' => '答案',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => '隨機單字產生器',
+        'title' => '隨機單字產生器－名詞、法文與西班牙文單字',
+        'description' => '取得隨機的英文名詞、形容詞或動詞，或附有中文意思的法文與西班牙文單字。',
+        'faq' => [
+            [
+                'question' => '隨機單字可以用來做什麼？',
+                'answer' => '繪畫題目、寫作靈感、文字遊戲、取名和語言練習。',
+            ],
+            [
+                'question' => '法文和西班牙文單字有翻譯嗎？',
+                'answer' => '有。每個單字都會在括號中標示英文意思。',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => '隨機日本人名產生器',
+        'title' => '隨機日本人名（含漢字）產生器',
+        'description' => '取得隨機的日本人名漢字，並附上羅馬拼音讀音，使用常見的姓氏與名字。',
+        'faq' => [
+            [
+                'question' => '這些是真實的日本人名嗎？',
+                'answer' => '是的。它們結合了常見的日本姓氏與熱門的名字。',
+            ],
+            [
+                'question' => '為什麼姓氏放在前面？',
+                'answer' => '日文中姓氏在前。括號內的羅馬拼音採用英文常用的名在前順序。',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => '奇幻名字產生器',
+        'title' => '奇幻名字產生器－矮人、巫師、吸血鬼與 D&D 名字',
+        'description' => '為奇幻角色產生名字：精靈、矮人、巫師、吸血鬼、龍裔、提夫林、神祇等等。',
+        'faq' => [
+            [
+                'question' => '這些名字是獨一無二的嗎？',
+                'answer' => '它們由音節與頭銜組合而成，因此能產生許多新的組合。',
+            ],
+            [
+                'question' => '我可以在遊戲或書籍中使用這些名字嗎？',
+                'answer' => '可以。這些名字是系統產生的，您可以隨意使用。',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => '地名產生器',
+        'title' => '奇幻城鎮、王國與學校名字產生器',
+        'description' => '生成城鎮、王國、地標、魔法學院與學校的名稱，並提供故事場景的構想。',
+        'faq' => [
+            [
+                'question' => '什麼是故事場景？',
+                'answer' => '一句話的構想，描述故事發生的地點，例如一座已經一百年沒下過雨的浮空城市。',
+            ],
+            [
+                'question' => '我可以在遊戲或書籍中使用這些名稱嗎？',
+                'answer' => '可以。這些名稱是系統生成的，你可以自由使用。',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => '書名產生器',
+        'title' => '書名產生器｜奇幻、推理、愛情與科幻小說',
+        'description' => '取得奇幻、推理、愛情、科幻與驚悚故事的書名靈感。',
+        'faq' => [
+            [
+                'question' => '這些是真實書籍的書名嗎？',
+                'answer' => '不是。它們是依照範本生成的，不過較短的書名有可能剛好與現有書籍相同。',
+            ],
+            [
+                'question' => '我可以選擇類型嗎？',
+                'answer' => '可以，也可以選擇「任意」來混合各種類型。',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => '萬聖節服裝產生器',
+        'title' => '隨機萬聖節服裝構想產生器',
+        'description' => '為一個人或整組人取得隨機的萬聖節服裝構想。',
+        'faq' => [
+            [
+                'question' => '它會提供什麼樣的構想？',
+                'answer' => '一個創意變化加上經典角色，例如迪斯可吸血鬼或睡眼惺忪的木乃伊。',
+            ],
+            [
+                'question' => '有團體服裝的構想嗎？',
+                'answer' => '有。開啟「團體服裝」，即可取得適合朋友或家人的構想。',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => '隨機運動產生器',
+        'title' => '隨機運動選擇器',
+        'description' => '隨機挑選運動項目，適用於遊戲、體育課、繪畫題目或嘗試新事物。',
+        'faq' => [
+            [
+                'question' => '總共有多少種運動？',
+                'answer' => '超過 60 種，從射箭到瑜伽都有。',
+            ],
+            [
+                'question' => '可以不重複地挑選嗎？',
+                'answer' => '可以。每份清單都不會重複出現同一項運動。',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => '長度換算器',
+        'title' => '長度換算器：公尺、英尺、英吋、英里等',
+        'description' => '在公制與英制長度之間換算：毫米、公分、公尺、公里、英吋、英尺、碼、英里與海里。',
+        'faq' => [
+            [
+                'question' => '一英吋等於幾公分？',
+                'answer' => '正好是 2.54 公分。自 1959 年起，一英吋即定義為 25.4 毫米。',
+            ],
+            [
+                'question' => '我可以在同一份清單中混用不同單位嗎？',
+                'answer' => '可以。在數字後面加上單位，例如 6 ft 或 12 in，該行就會從該單位進行換算。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知的單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位與目標單位',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => '重量換算器',
+        'title' => '重量換算器：公斤、磅、盎司、英石等',
+        'description' => '在公克、公斤、公噸、盎司、磅、英石、美制與英制噸及克拉之間換算重量與質量。',
+        'faq' => [
+            [
+                'question' => '一公斤等於多少磅？',
+                'answer' => '約 2.2046。1 磅正好等於 0.45359237 公斤。',
+            ],
+            [
+                'question' => '美制噸和英制噸有什麼差別？',
+                'answer' => '美制（短）噸為 2,000 磅，約 907 公斤。英制（長）噸為 2,240 磅，約 1,016 公斤。1 公噸（metric tonne）為 1,000 公斤。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位與目標單位',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => '容量換算器',
+        'title' => '容量換算器：公升、加侖、杯、液體盎司等單位',
+        'description' => '在毫升、公升、立方公尺、茶匙、湯匙、杯、品脫、夸脫以及美制或英制加侖之間換算液體與烹飪容量。',
+        'faq' => [
+            [
+                'question' => '美制加侖和英制加侖一樣嗎？',
+                'answer' => '不一樣。1 美制加侖約為 3.785 公升，1 英制（帝國）加侖約為 4.546 公升。品脫和液體盎司也有差異，請選擇正確的單位。',
+            ],
+            [
+                'question' => '使用的是哪一種杯？',
+                'answer' => '美制標準杯，為 1 美制加侖的 1/16，約 236.6 毫升。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位與目標單位',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => '面積換算器',
+        'title' => '面積換算器：平方公尺、平方英尺、英畝、公頃等單位',
+        'description' => '在平方毫米、平方公分、平方公尺、平方公里、公頃、平方英寸、平方英尺、平方碼、平方英里與英畝之間換算面積。',
+        'faq' => [
+            [
+                'question' => '1 平方公尺等於多少平方英尺？',
+                'answer' => '約 10.764。',
+            ],
+            [
+                'question' => '1 英畝有多大？',
+                'answer' => '43,560 平方英尺，約 4,047 平方公尺或 0.405 公頃。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位與目標單位',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => '時間換算器',
+        'title' => '時間單位換算器：秒、分、時、天、年等單位',
+        'description' => '在奈秒、毫秒、秒、分鐘、小時、天、週、月、年、十年與世紀之間換算時間長度。',
+        'faq' => [
+            [
+                'question' => '這裡的一個月或一年是多長？',
+                'answer' => '採用平均格里曆年 365.2425 天，一個月為其十二分之一，約 30.44 天。若需要精確的曆法期間，請使用「天」為單位。',
+            ],
+            [
+                'question' => '可以把時間戳記轉換成日期嗎？',
+                'answer' => '請使用 Unix 時間戳記轉換器。本工具只換算時間長度。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位與目標單位',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => '溫度換算器',
+        'title' => '溫度換算器：攝氏、華氏、克爾文與蘭金',
+        'description' => '在攝氏、華氏、克爾文與蘭金之間換算溫度。',
+        'faq' => [
+            [
+                'question' => '攝氏轉華氏的公式是什麼？',
+                'answer' => '°F = °C × 9/5 + 32。例如，20 °C 等於 68 °F。',
+            ],
+            [
+                'question' => '可以換算負溫度嗎？',
+                'answer' => '可以。輸入負號即可，例如 -40。在 -40 時，攝氏和華氏刻度會相等。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位和目標單位',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => '速度換算器',
+        'title' => '速度換算器：公里/小時、英里/小時、公尺/秒、節與馬赫',
+        'description' => '在公尺/秒、公里/小時、英里/小時、節、英尺/秒與馬赫之間換算速度。',
+        'faq' => [
+            [
+                'question' => '如何將公里/小時換算成英里/小時？',
+                'answer' => '除以 1.609344。例如，100 公里/小時約等於 62.14 英里/小時。',
+            ],
+            [
+                'question' => '這裡的馬赫 1 是多少速度？',
+                'answer' => '343 公尺/秒，即 20 °C 乾燥空氣中的音速。實際數值會隨溫度和海拔變化。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位和目標單位',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => '資料儲存容量換算器',
+        'title' => '資料儲存容量換算器：Bytes、KB、MB、GB、TB 與 GiB',
+        'description' => '在位元、位元組、千位元組、百萬位元組、十億位元組、兆位元組，以及二進位的 KiB、MiB、GiB 與 TiB 之間，換算檔案和磁碟容量。',
+        'faq' => [
+            [
+                'question' => '為什麼我的 1 TB 硬碟顯示約 931 GB？',
+                'answer' => '硬碟廠商使用十進位單位（1 TB = 10¹² 位元組），許多系統則顯示二進位單位（1 TiB = 2⁴⁰ 位元組）。1 TB 約為 0.909 TiB，因此顯示為「931 GB」。',
+            ],
+            [
+                'question' => '小寫 b 和大寫 B 有什麼差別？',
+                'answer' => '小寫 b 代表位元（bit），大寫 B 代表位元組（byte），1 位元組等於 8 位元。網路速度通常以位元計算。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是數字：:value',
+            'invalid_unit' => '未知單位：:value',
+            'unknown_unit' => '請選擇要換算的來源單位和目標單位',
+        ],
+    ],
+];

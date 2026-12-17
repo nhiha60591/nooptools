@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON ፎርማተር',
+        'title' => 'JSON ፎርማተር እና ማረጋገጫ በመስመር ላይ',
+        'description' => 'JSON ን ቅረጽ፣ አረጋግጥ፣ አሳጥረው እና ደርድር። ስህተቶች ትክክለኛውን መስመር እና አምድ ያሳያሉ።',
+        'faq' => [
+            [
+                'question' => 'የኔ JSON ወደ ሰርቨር ይላካል?',
+                'answer' => 'አይላክም። ቅርጸት መስጠትና ማረጋገጥ ሙሉ በሙሉ በአሳሽዎ ውስጥ ይከናወናሉ።',
+            ],
+            [
+                'question' => 'JSON ን ማሳጠርም እችላለሁ?',
+                'answer' => 'አዎ። ሁሉንም ክፍተቶች ለማስወገድ ሁነታን ወደ Minify ያዋቅሩ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ JSON',
+            'location' => 'መስመር :line, አምድ :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON መመልከቻ',
+        'title' => 'JSON መመልከቻ በመስመር ላይ - JSON ን እንደ ዛፍ ዳስስ',
+        'description' => 'JSON ን እንደ ሊሰበሰብ የሚችል ዛፍ ተመልከት። ቁልፎችንና እሴቶችን ፈልግ እና የማንኛውም ኖድ መንገድ (path) ቅዳ።',
+        'faq' => [
+            [
+                'question' => 'የኔ JSON ወደ ሰርቨር ይላካል?',
+                'answer' => 'አይላክም። JSON ሙሉ በሙሉ በአሳሽዎ ውስጥ ተተንትኖ እንደ ዛፍ ይሳላል።',
+            ],
+            [
+                'question' => 'የአንድን እሴት መንገድ እንዴት አገኛለሁ?',
+                'answer' => 'በዛፉ ውስጥ ማንኛውንም ረድፍ ጠቅ ያድርጉ። እንደ $.users[0].name ያለው መንገዱ ከዛፉ በታች ይታያል፤ ለመቅዳትም ቁልፍ አለው።',
+            ],
+            [
+                'question' => 'ትላልቅ ፋይሎችን መክፈት ይችላል?',
+                'answer' => 'አዎ። መጀመሪያ የላይኞቹ ደረጃዎች ብቻ ይሳላሉ፤ ጥልቅ ደረጃዎች ሲከፍቷቸው ይሳላሉ፤ ስለዚህ ትላልቅ ሰነዶች ፈጣን ሆነው ይቆያሉ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ JSON',
+            'location' => 'መስመር :line, አምድ :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML ፎርማተር',
+        'title' => 'XML ፎርማተር እና ውበት ሰጪ በመስመር ላይ',
+        'description' => 'XML ን በመረጡት ገብ (indentation) አሳምረው ያትሙ እና ያረጋግጡ።',
+        'faq' => [
+            [
+                'question' => 'XML ን ያረጋግጣል?',
+                'answer' => 'አዎ። የአሳሽዎ XML ተንታኝ ሰነዱን ይፈትሻል እና የመጀመሪያውን ስህተት ያሳያል።',
+            ],
+            [
+                'question' => 'አስተያየቶችና CDATA ይቀመጣሉ?',
+                'answer' => 'አዎ። አስተያየቶች፣ CDATA ክፍሎችና የሂደት መመሪያዎች እንዳሉ ይቀመጣሉ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL ፎርማተር',
+        'title' => 'SQL ፎርማተር እና ውበት ሰጪ በመስመር ላይ',
+        'description' => 'ለ MySQL፣ PostgreSQL፣ SQLite፣ SQL Server እና Oracle የSQL ጥያቄዎችን ቅረጽ።',
+        'faq' => [
+            [
+                'question' => 'የትኞቹ የSQL ዘዬዎች ይደገፋሉ?',
+                'answer' => 'መደበኛ SQL፣ MySQL፣ PostgreSQL፣ SQLite፣ SQL Server (T-SQL) እና Oracle PL/SQL።',
+            ],
+            [
+                'question' => 'ጥያቄዬን ያስፈጽማል?',
+                'answer' => 'አይ። ጥያቄው በአሳሽዎ ውስጥ ቅርጸቱ ብቻ ይቀየራል እና በጭራሽ አይፈጸምም።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL ን ቅርጸት መስጠት አልተቻለም',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML፣ CSS እና JS ውበት ሰጪ',
+        'title' => 'HTML፣ CSS እና JavaScript ውበት ሰጪ በመስመር ላይ',
+        'description' => 'የተጨመቀ ወይም የተዘበራረቀ HTML፣ CSS እና JavaScript ኮድን አሳምር።',
+        'faq' => [
+            [
+                'question' => 'ኮድን መዘርጋት (un-minify) ይችላል?',
+                'answer' => 'አዎ። የተጨመቀ ኮድ ለጥፈው ሲያስገቡ ወደ ሊነበቡ መስመሮች በራስ-ሰር ይደረደራል።',
+            ],
+            [
+                'question' => 'ይህ የኮዴን አሰራር ይለውጠዋል?',
+                'answer' => 'አይለውጠውም። የሚለወጡት ክፍተቶች (whitespace) እና የመስመር ሰባሪዎች ብቻ ናቸው።',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML እና CSV መቀየሪያ',
+        'title' => 'JSON ን ወደ YAML, XML, CSV ወይም TOML በመስመር ላይ ይቀይሩ',
+        'description' => 'በJSON, YAML, XML, CSV እና TOML መካከል ውሂብን በየትኛውም አቅጣጫ ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'የተደራረቡ ነገሮች (nested objects) ወደ CSV እንዴት ይጻፋሉ?',
+                'answer' => 'እያንዳንዱ ረድፍ ነገር (object) መሆን አለበት። የተደራረቡ እሴቶች በሴላቸው ውስጥ እንደ JSON ጽሑፍ ይጻፋሉ።',
+            ],
+            [
+                'question' => 'XML ወደ JSON እንዴት ይተረጎማል?',
+                'answer' => 'ባህሪያት (attributes) በ@ የሚጀምሩ ቁልፎች ይሆናሉ፣ የሚደጋገሙ ኤለመንቶች ድርድር (arrays) ይሆናሉ፣ የተቀላቀለ ጽሑፍ ደግሞ #text ውስጥ ይገባል።',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'ልክ ያልሆነ ግብዓት',
+            'xml_unsupported' => 'XML ግብዓት DOMParser ያለው አሳሽ ያስፈልገዋል።',
+            'csv_needs_rows' => 'CSV ውጤት የነገሮች ዝርዝር ያስፈልገዋል፣ ለምሳሌ [{"id": 1}]።',
+            'row' => 'ረድፍ :row',
+            'toml_needs_table' => 'TOML ውጤት በከፍተኛ ደረጃ የJSON ነገር ያስፈልገዋል፣ ለምሳሌ {"name": "app"}።',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown ወደ HTML',
+        'title' => 'Markdown ወደ HTML መቀየሪያ ቀጥታ ቅድመ-እይታ ያለው',
+        'description' => 'GitHub-flavored Markdown ን ወደ HTML ቀይረው ውጤቱን ቅድመ-እይታ ያድርጉ።',
+        'faq' => [
+            [
+                'question' => 'የትኛው የMarkdown ዘይቤ ጥቅም ላይ ይውላል?',
+                'answer' => 'GitHub-flavored Markdown፣ ሰንጠረዦችን፣ የተግባር ዝርዝሮችን እና የታጠሩ የኮድ ብሎኮችን ጨምሮ።',
+            ],
+            [
+                'question' => 'ቅድመ-እይታው ደህንነቱ የተጠበቀ ነው?',
+                'answer' => 'አዎ። ቅድመ-እይታው ስክሪፕቶች መሮጥ በማይችሉበት ሳንድቦክስ ውስጥ ይታያል።',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML ወደ Markdown',
+        'title' => 'HTML ወደ Markdown መቀየሪያ በመስመር ላይ',
+        'description' => 'HTML ን ወደ ንጹህ CommonMark ወይም GitHub-flavored Markdown በአሳሽዎ ውስጥ ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'በCommonMark እና GFM መካከል ያለው ልዩነት ምንድን ነው?',
+                'answer' => 'CommonMark ጥብቅ የMarkdown መስፈርት ነው። GitHub Flavored Markdown በእሱ ላይ ሰንጠረዦችን፣ strikethrough እና የተግባር ዝርዝሮችን ይጨምራል። በCommonMark ሁነታ ሰንጠረዦችና strikethrough እንደ HTML ይቀመጣሉ፣ CommonMark ይህንን ይፈቅዳል።',
+            ],
+            [
+                'question' => 'ስክሪፕቶችና ስታይሎች ይቀየራሉ?',
+                'answer' => 'አይቀየሩም። ስክሪፕት፣ ስታይል እና ፎርም ኤለመንቶች ይወገዳሉ፣ ምክንያቱም Markdown ለእነሱ ተመሳሳይ የለውም።',
+            ],
+            [
+                'question' => 'Markdown ወደ HTML መመለስ እችላለሁን?',
+                'answer' => 'አዎ። ቀጥታ ቅድመ-እይታም የሚያሳየውን Markdown ወደ HTML መቀየሪያ ይጠቀሙ።',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix Timestamp መቀየሪያ',
+        'title' => 'Unix Timestamp ወደ ቀን መቀየሪያ',
+        'description' => 'Unix timestamps ወደ ቀኖች እና ቀኖችን ወደ timestamps በUTC እና በእርስዎ የሰዓት ዞን ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'ሰከንድ ወይስ ሚሊሰከንድ?',
+                'answer' => 'ሁለቱም። 12 ወይም ከዚያ በላይ አሃዝ ያላቸው ቁጥሮች እንደ ሚሊሰከንድ ይነበባሉ።',
+            ],
+            [
+                'question' => 'ምን አይነት የቀን ቅርጸቶች ማስገባት እችላለሁ?',
+                'answer' => 'እንደ 2026-01-31T09:00:00Z ያለው ISO 8601፣ እና አብዛኞቹ የተለመዱ የቀን ቅርጸቶች።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Unix timestamp ወይም ቀን ያስገቡ።',
+            'unix_seconds' => 'Unix ሰከንዶች',
+            'unix_milliseconds' => 'ዩኒክስ ሚሊሰከንዶች',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'አካባቢያዊ (:zone)',
+            'relative' => 'አንጻራዊ',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'የቀለም መለወጫ',
+        'title' => 'የቀለም መለወጫ፡ HEX, RGB, HSL እና OKLCH',
+        'description' => 'በHEX፣ RGB፣ HSL እና OKLCH መካከል ቀለሞችን ይቀይሩ፣ ግልጽነትንም ጨምሮ።',
+        'faq' => [
+            [
+                'question' => 'ምን አይነት የግቤት ቅርጸቶች ይሰራሉ?',
+                'answer' => 'HEX (#rgb, #rrggbb, ከአልፋ ጋር)፣ rgb(), hsl() እና oklch() በዘመናዊ ወይም በነጠላ ሰረዝ አጻጻፍ።',
+            ],
+            [
+                'question' => 'OKLCH ምንድን ነው?',
+                'answer' => 'ቀለሞች እኩል ለውጥ ሲደረግባቸው ለዓይን እኩል የሚለያዩበት የቀለም ስፔስ ነው። ዘመናዊ አሳሾች ሁሉ ይደግፉታል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቀለሙ አልታወቀም። HEX፣ rgb(), hsl() ወይም oklch() ይጠቀሙ።',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'የፊደል ቅያሪ መለወጫ',
+        'title' => 'የፊደል ቅያሪ መለወጫ፡ camelCase, snake_case, kebab-case',
+        'description' => 'ጽሑፍን ወደ camelCase፣ PascalCase፣ snake_case፣ kebab-case፣ Title Case እና ሌሎችም ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'በአንድ ጊዜ ብዙ መስመሮችን መቀየር እችላለሁ?',
+                'answer' => 'አዎ። እያንዳንዱ መስመር ለብቻው ይቀየራል።',
+            ],
+            [
+                'question' => 'ምህጻረ ቃላት ይስተናገዳሉ?',
+                'answer' => 'አዎ። "getUserByID" እና "HTTPResponse" ወደ ትክክለኛ ቃላት ይከፈላሉ።',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 ኢንኮድ እና ዲኮድ',
+        'title' => 'Base64 ኢንኮደር እና ዲኮደር በመስመር ላይ',
+        'description' => 'ጽሑፍን ወደ Base64 ማስቀየር ወይም Base64ን ወደ ጽሑፍ መመለስ ይችላሉ፤ ሙሉ UTF-8 ድጋፍ አለው።',
+        'faq' => [
+            [
+                'question' => 'URL-safe Base64 ምንድን ነው?',
+                'answer' => 'በ+ እና / ፋንታ - እና _ ይጠቀማል እንዲሁም የ= መሙያውን ያስወግዳል፤ ስለዚህ በURL ውስጥ ይመቻል።',
+            ],
+            [
+                'question' => 'ኢሞጂ እና ዘዬ ፊደላትን ይደግፋል?',
+                'answer' => 'አዎ። ጽሑፉ መጀመሪያ ወደ UTF-8 ይቀየራል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ Base64 ነው፣ ወይም ውጤቱ UTF-8 ጽሑፍ አይደለም።',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL ኢንኮድ እና ዲኮድ',
+        'title' => 'URL ኢንኮደር እና ዲኮደር በመስመር ላይ',
+        'description' => 'URLዎችንና የጥያቄ ሕብረቁምፊ እሴቶችን በመቶኛ ኢንኮድ ያድርጉ ወይም ዲኮድ ያድርጉ።',
+        'faq' => [
+            [
+                'question' => 'የURL ክፍል ነው ወይስ ሙሉ URL?',
+                'answer' => 'የURL ክፍል / ? & = የመሳሰሉ ምልክቶችንም ኢንኮድ ያደርጋል። ሙሉ URL ግን URLው እንዲሰራ እነዚህን ያስቀራል።',
+            ],
+            [
+                'question' => '+ እንደ ክፍተት ይዲኮድ?',
+                'answer' => 'አዎ፣ የURL ክፍል ሲዲኮድ፣ ልክ በHTML ቅጽ መረጃ ላይ እንደሚሆነው።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'በመስመር :line ላይ ልክ ያልሆነ የመቶኛ ኢንኮዲንግ።',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT ዲኮደር',
+        'title' => 'JWT ዲኮደር፡ የJSON Web Token ይዘቶችን ያንብቡ',
+        'description' => 'JSON Web Tokenን ራስጌውን፣ ፔይሎዱን እና የማለቂያ ጊዜውን ለማንበብ ዲኮድ ያድርጉ።',
+        'faq' => [
+            [
+                'question' => 'ቶከኑን እዚህ መለጠፍ ደህንነቱ የተጠበቀ ነው?',
+                'answer' => 'ቶከኑ የሚፈታው በአሳሽዎ ውስጥ ብቻ ነው። ቢሆንም፣ የቀጥታ የምርት ቶከኖችን ከማጋራት ይቆጠቡ።',
+            ],
+            [
+                'question' => 'ፊርማውን ያረጋግጣል?',
+                'answer' => 'አይ። ማረጋገጥ ሚስጥራዊ ቁልፉ ወይም የህዝብ ቁልፉ ያስፈልገዋል፣ እነዚህም ከአገልጋይዎ ፈጽሞ መውጣት የለባቸውም።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT በነጥቦች የተለዩ ሦስት ክፍሎች አሉት።',
+            'invalid_part' => 'የ:part ን መፍታት አልተቻለም።',
+            'header' => 'ርዕስ (Header)',
+            'payload' => 'ክፍያ (Payload)',
+            'claims' => 'የጊዜ ይዘቶች',
+            'issued_at' => 'የተሰጠበት ጊዜ',
+            'not_before' => 'ከዚህ ጊዜ በፊት የማይሰራ',
+            'expires_at' => 'የሚያልቅበት ጊዜ',
+            'expired' => 'ጊዜው አልፎበታል',
+            'not_expired' => 'አሁንም የሚሰራ',
+            'signature_note' => 'ፊርማው አልተረጋገጠም፦ ማረጋገጥ ሚስጥራዊ ቁልፉ ወይም የህዝብ ቁልፉ ያስፈልገዋል።',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID እና ULID ጀነሬተር',
+        'title' => 'UUID v4፣ UUID v7 እና ULID ጀነሬተር',
+        'description' => 'በጅምላ በዘፈቀደ የUUID v4፣ በጊዜ የተደረደረ UUID v7 እና ULID እሴቶችን ይፍጠሩ።',
+        'faq' => [
+            [
+                'question' => 'የትኛውን ስሪት መጠቀም አለብኝ?',
+                'answer' => 'UUID v7 እና ULID የሚደረደሩት በተፈጠሩበት ጊዜ ነው፣ ይህም ለዳታቤዝ ቁልፎች ተስማሚ ነው። UUID v4 ሙሉ በሙሉ በዘፈቀደ ነው።',
+            ],
+            [
+                'question' => 'በቂ በዘፈቀደ ናቸው?',
+                'answer' => 'አዎ። የአሳሽዎን በክሪፕቶግራፊ ደህንነቱ የተጠበቀ የዘፈቀደ ቁጥር ጀነሬተር ይጠቀማሉ።',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'ሃሽ ጀነሬተር',
+        'title' => 'MD5፣ SHA-1፣ SHA-256 እና SHA-512 ሃሽ ጀነሬተር',
+        'description' => 'ማንኛውንም ጽሑፍ የMD5፣ SHA-1፣ SHA-256፣ SHA-384 እና SHA-512 ሃሽ ይፍጠሩ።',
+        'faq' => [
+            [
+                'question' => 'ይህን ተጠቅሜ የይለፍ ቃል ማመስጠር እችላለሁ?',
+                'answer' => 'የይለፍ ቃላትን እንደ ቀላል ሃሽ አታስቀምጡ። በምትኩ በአገልጋይዎ ላይ bcrypt ወይም Argon2 ይጠቀሙ።',
+            ],
+            [
+                'question' => 'MD5 አሁንም ደህና ነው?',
+                'answer' => 'ለቼክሰም ብቻ። MD5 እና SHA-1 ለደህንነት አገልግሎት ተሰብረዋል።',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA ሃሽ ደህንነቱ የተጠበቀ (HTTPS) ግንኙነት ያስፈልገዋል። ይህን ገጽ በHTTPS ይክፈቱ።',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'ቃል እና ቁምፊ ቆጣሪ',
+        'title' => 'የቃላት ቆጣሪ እና የቁምፊ ቆጣሪ በመስመር ላይ',
+        'description' => 'በማንኛውም ቋንቋ ቃላትን፣ ቁምፊዎችን፣ ዓረፍተ ነገሮችን፣ አንቀጾችን እና የንባብ ጊዜን ይቁጠሩ።',
+        'faq' => [
+            [
+                'question' => 'ጃፓንኛ ወይም ቻይንኛ ቃላትን ይቆጥራል?',
+                'answer' => 'አዎ። ቃላት የሚለዩት በአሳሽዎ ቋንቋ-ዐዋቂ የጽሑፍ ከፋይ ነው።',
+            ],
+            [
+                'question' => 'የንባብ ጊዜ እንዴት ይሰላል?',
+                'answer' => 'በደቂቃ 200 ቃላት፣ ወደ ላይ ተጠጋግቶ።',
+            ],
+        ],
+        'labels' => [
+            'words' => 'ቃላት',
+            'characters' => 'ቁምፊዎች',
+            'characters_no_spaces' => 'ክፍተቶች ሳይጨምር ቁምፊዎች',
+            'sentences' => 'ዓረፍተ ነገሮች',
+            'paragraphs' => ' paragraphs',
+            'lines' => 'Lines',
+            'reading_time' => 'Reading time',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'XML Viewer Online - Explore XML as a Tree',
+        'description' => 'View XML as a collapsible tree with attributes, search and node paths. Also formats and validates.',
+        'faq' => [
+            [
+                'question' => 'Is my XML sent to a server?',
+                'answer' => 'No. The XML is parsed and drawn as a tree in your browser.',
+            ],
+            [
+                'question' => 'How are attributes shown?',
+                'answer' => 'Attributes appear as keys that start with @, such as @id. Text mixed with child elements appears as #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Invalid XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'HTML Viewer Online - Preview & Beautify HTML',
+        'description' => 'Paste HTML to see it rendered and get it neatly indented. Scripts are blocked, so the preview is safe.',
+        'faq' => [
+            [
+                'question' => 'Does JavaScript in my HTML run?',
+                'answer' => 'No. The preview is a sandboxed frame with scripts turned off, so pasted code cannot run or reach this page.',
+            ],
+            [
+                'question' => 'Is my HTML uploaded?',
+                'answer' => 'No. Formatting and the preview both happen in your browser.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'CSS Validator Online - Check CSS for Errors',
+        'description' => 'Find unknown properties, invalid values, bad selectors and unclosed braces, with line numbers.',
+        'faq' => [
+            [
+                'question' => 'How does the validator decide what is valid?',
+                'answer' => 'It asks your browser\'s CSS engine. A property or value your browser does not support is reported, so results follow modern browsers.',
+            ],
+            [
+                'question' => 'Why is a vendor-prefixed property flagged?',
+                'answer' => 'Prefixes such as -moz- only work in one browser. If your current browser does not know it, it is listed so you can check it is still needed.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot check CSS.',
+            'missing_colon' => 'Expected "property: value" but found ":text"',
+            'empty_value' => '":property" has no value',
+            'unknown_property' => 'Unknown property ":property"',
+            'unknown_vendor_property' => 'Vendor-prefixed property ":property" is not supported by this browser',
+            'invalid_value' => 'Invalid value for ":property": :value',
+            'unknown_at_rule' => 'Unknown at-rule :name',
+            'missing_selector' => 'A rule is missing its selector',
+            'invalid_selector' => 'Invalid selector ":selector"',
+            'unexpected_brace' => 'Unexpected "}" with no open block',
+            'unexpected_text' => 'Unexpected text ":text"',
+            'unclosed_block' => 'Block opened here is never closed',
+            'valid' => 'No errors found.',
+            'summary' => ':rules rules and :declarations declarations checked.',
+            'found' => 'ተገኝተዋል :count ችግሮች',
+            'line' => 'መስመር :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'ኤክሴል ወደ HTML ሰንጠረዥ',
+        'title' => 'ኤክሴል ወደ HTML ሰንጠረዥ መቀየሪያ በመስመር ላይ',
+        'description' => 'ከኤክሴል ወይም ከጎግል ሺትስ፣ ወይም ከCSV ሴሎችን ይለጥፉ፤ ቀጥታ ቅድመ-እይታ ያለው ንጹህ የHTML ሰንጠረዥ ያገኛሉ።',
+        'faq' => [
+            [
+                'question' => 'የ.xlsx ፋይል መጫን እችላለሁ?',
+                'answer' => 'በቀጥታ አይደለም። በኤክሴል ውስጥ ሴሎቹን ይምረጡ፣ ይቅዱና እዚህ ይለጥፉ። የCSV ፋይልንም መክፈት ይችላሉ።',
+            ],
+            [
+                'question' => 'HTML ተሸፋፍኗል?',
+                'answer' => 'አዎ። በሴሎችዎ ውስጥ እንደ < እና & ያሉ ቁምፊዎች ይሸፋፈናሉ፤ ስለዚህ ሰንጠረዡ እርስዎ የለጠፉትን በትክክል ያሳያል።',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'ምንም ረድፍ አልተገኘም',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'የቁጥር መሠረት መቀየሪያ',
+        'title' => 'ሄክስ ወደ ዴሲማል፣ ዴሲማል ወደ ሄክስ እና ቢነሪ መቀየሪያ',
+        'description' => 'ቁጥሮችን በዴሲማል፣ በሄክሳዴሲማል፣ በቢነሪ እና በኦክታል መካከል ይቀይሩ። በጣም ትላልቅ እና አሉታዊ ቁጥሮችንም ያስተናግዳል።',
+        'faq' => [
+            [
+                'question' => 'የገባሁትን መሠረት እንዴት ያውቀዋል?',
+                'answer' => 'ቅድመ-ቅጥያ ይጠቀሙ፦ ሄክስ 0x፣ ቢነሪ 0b፣ ኦክታል 0o። ቅድመ-ቅጥያ ከሌለ ቁጥሮች ብቻ ከሆኑ ዴሲማል ማለት ነው፤ ፊደላት A-F ከሆኑ ደግሞ ሄክስ ማለት ነው። በFrom ውስጥም መሠረቱን መምረጥ ይችላሉ።',
+            ],
+            [
+                'question' => 'የመጠን ገደብ አለ?',
+                'answer' => 'በተግባር ምንም ገደብ የለም። ቁጥሮቹ እንደ ትላልቅ ኢንቲጀሮች ይያዛሉ፤ ስለዚህ እያንዳንዱ አሃዝ ይቀመጣል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ትክክለኛ ቁጥር አይደለም፦ :value',
+            'decimal' => 'ዴሲማል',
+            'hex' => 'ሄክሳዴሲማል',
+            'binary' => 'ቢነሪ',
+            'octal' => 'ኦክታል',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM ወደ PX መቀየሪያ',
+        'title' => 'REM ወደ PX እና PX ወደ REM መቀየሪያ',
+        'description' => 'rem ወደ px እና px ወደ rem በማንኛውም መሠረታዊ የፊደል መጠን ይቀይሩ። ለነጠላ እሴቶችም ሆነ ለሙሉ የCSS ብሎኮች ይሰራል።',
+        'faq' => [
+            [
+                'question' => 'ምን የመሠረት ፊደል መጠን ልጠቀም?',
+                'answer' => 'አሳሾች በነባሪ 16px ይጠቀማሉ፤ ስለዚህ 1rem = 16px ነው። ጣቢያዎ በhtml ኤለመንት ላይ ሌላ የፊደል መጠን ካዘጋጀ ይቀይሩት።',
+            ],
+            [
+                'question' => 'CSS መለጠፍ እችላለሁ?',
+                'answer' => 'አዎ። በጽሑፉ ውስጥ ያለ እያንዳንዱ rem እሴት (ወይም በሌላ አቅጣጫ ሲቀይሩ px እሴት) ይቀየራል፤ የቀረው ይቀመጣል።',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'የመሠረት ፊደል መጠን ከ 0 በላይ መሆን አለበት',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'የቀለም ጥላዎች ማመንጫ',
+        'title' => 'የቀለም ጥላዎች፣ ቀላል ጥላዎች እና ቶኖች ከHEX ማመንጫ',
+        'description' => 'ከማንኛውም HEX፣ RGB ወይም HSL ቀለም በ10% ደረጃዎች ቀላል ጥላዎችን፣ ጥላዎችን እና ቶኖችን ይስሩ። ናሙናውን ጠቅ በማድረግ ይቅዱት።',
+        'faq' => [
+            [
+                'question' => 'በቀላል ጥላ፣ በጥላ እና በቶን መካከል ያለው ልዩነት ምንድን ነው?',
+                'answer' => 'ቲንት ነጭ ይጨምራል፣ ጥላ ጥቁር ይጨምራል፣ ቶን ደግሞ ግራጫ ይጨምራል። እያንዳንዱ ረድፍ ከቀለምዎ ወደ ንጹህ ድብልቁ በ10% ደረጃዎች ይሄዳል።',
+            ],
+            [
+                'question' => 'ምን ዓይነት የቀለም ቅርጸቶችን ማስገባት እችላለሁ?',
+                'answer' => 'HEX (#3b82f6)፣ rgb()፣ hsl() እና oklch()።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ትክክለኛ ቀለም አይደለም። #3b82f6፣ rgb(59 130 246) ወይም hsl(217 91% 60%) ለመሞከር ይሞክሩ።',
+            'tints' => 'ቲንቶች',
+            'shades' => 'ጥላዎች',
+            'tones' => 'ቀለሞች',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'ምስልን ወደ Base64',
+        'title' => 'ምስልን ወደ Base64 መቀየሪያ በመስመር ላይ',
+        'description' => 'ምስልን ወደ Base64 ዳታ URL፣ CSS ዳራ፣ HTML img መለያ ወይም Markdown ይቀይሩ። ያለ ኢንተርኔት ይሰራል።',
+        'faq' => [
+            [
+                'question' => 'ምስሌ ይጫናል?',
+                'answer' => 'አይጫንም። ፋይሉ በአሳሽዎ ብቻ ይነበባል እና ከመሳሪያዎ ፈጽሞ አይወጣም።',
+            ],
+            [
+                'question' => 'ምስልን በ Base64 መልክ መክተት ያለብኝ መቼ ነው?',
+                'answer' => 'ለትናንሽ አዶዎችና ምስሎች ጥቅም ላይ ይውላል፣ ጥያቄን ለመቀነስ ይረዳል። Base64 ከፋይሉ መጠን ሦስት ዩኒት ያህል ይበልጣል፣ ስለዚህ ለትላልቅ ምስሎች መደበኛ ፋይሎችን ይጠቀሙ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ይህ ፋይል እንደ ምስል ሊነበብ አልቻለም',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 ወደ ምስል',
+        'title' => 'Base64 ወደ ምስል ዲኮደር በመስመር ላይ',
+        'description' => 'Base64 ወይም ዳታ URL ይለጥፉ፣ ምስሉን ለማየት፣ መጠኑን ለማወቅ እና እንደ ፋይል ለማውረድ።',
+        'faq' => [
+            [
+                'question' => 'data:image/... ቅድመ-ቅጥያ ያስፈልገኛል?',
+                'answer' => 'አያስፈልግም። ተራ Base64 ደግሞ ይሰራል። የምስሉ አይነት ከፋይሉ የመጀመሪያ ባይቶች ይታወቃል።',
+            ],
+            [
+                'question' => 'የትኞቹ ቅርጸቶች ይደገፋሉ?',
+                'answer' => 'PNG፣ JPEG፣ GIF፣ WebP፣ SVG፣ BMP፣ ICO እና AVIF፣ አሳሽዎ ማሳየት እስከቻለ ድረስ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ይህ ትክክለኛ Base64 አይደለም',
+            'not_image' => 'ይህ Base64 አሳሽዎ ሊያሳይ የሚችል ምስል የለውም',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'ሁለትዮሽ ወደ ጽሑፍ',
+        'title' => 'ሁለትዮሽ ወደ ጽሑፍ እና ASCII መቀየሪያ በመስመር ላይ',
+        'description' => 'ሁለትዮሽ፣ ሄክስ፣ ኦክታል ወይም አስርዮሽ ASCII ኮዶችን ወደ ጽሑፍ እና ወደ ኋላ ይቀይሩ። UTF-8 እና ኢሞጂን ይደግፋል።',
+        'faq' => [
+            [
+                'question' => 'የአስርዮሽ ቅርጸት ምን ያደርጋል?',
+                'answer' => 'የቁምፊ ኮዶችን ያነባል እና ይጽፋል፣ ለምሳሌ "Hi" የሚለው 72 105 ነው። ለእንግሊዝኛ ጽሑፍ የASCII ኮዶች ናቸው፣ ለሌሎቹ ሁሉ ደግሞ የUnicode ኮድ ነጥቦች ናቸው።',
+            ],
+            [
+                'question' => 'በባይቶች መካከል ክፍተት ያስፈልገኛል?',
+                'answer' => 'አያስፈልግም። እንደ 0100100001101001 ያለ ረጅም ቅደም ተከተል በራስ-ሰር በ8-ቢት ባይቶች ይከፈላል።',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" ለዚህ ቅርጸት ትክክል አይደለም',
+            'byte_range' => '":token" ከአንድ ባይት (255) ይበልጣል',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'ጽሑፍን ማመስጠር እና መፍታት',
+        'title' => 'ጽሑፍን በAES-256 በመስመር ላይ ማመስጠር እና መፍታት',
+        'description' => 'ጽሑፍን በይለፍ ቃል በAES-256-GCM ያመስጥሩ፣ ከዚያም በዚያው ይለፍ ቃል ይፍቱ።',
+        'faq' => [
+            [
+                'question' => 'ምስጠራው ምን ያህል ጠንካራ ነው?',
+                'answer' => 'AES-256-GCM ይጠቀማል። ቁልፉ ከይለፍ ቃልዎ የሚሠራው በPBKDF2-SHA-256 እና 250,000 ዙሮች እንዲሁም በዘፈቀደ ጨው ነው፣ ስለዚህ ረጅም ይለፍ ቃል ዋነኛው ነገር ነው።',
+            ],
+            [
+                'question' => 'ውጤቱ በእያንዳንዱ ጊዜ ለምን ይለያያል?',
+                'answer' => 'በእያንዳንዱ ጊዜ አዲስ የዘፈቀደ ጨው እና IV ጥቅም ላይ ይውላል፣ ስለዚህ ተመሳሳይ ጽሑፍ ፈጽሞ ተመሳሳይ ውጤት አይሰጥም። ማንኛውም ውጤት ይፈታል።',
+            ],
+            [
+                'question' => 'በሌሎች መሳሪያዎች የተሠራ ጽሑፍ መፍታት እችላለሁን?',
+                'answer' => 'በዚህ መሳሪያ የተሠራ ጽሑፍ ብቻ። ሌሎች መሳሪያዎች የተለያዩ ቅርጸቶችን ይጠቀማሉ።',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'አሳሽዎ እዚህ ምስጠራን አይደግፍም። ደህንነቱ የተጠበቀ (https) ገጽ ይጠቀሙ።',
+            'password_required' => 'የይለፍ ቃል ያስገቡ',
+            'invalid' => 'ይህ በዚህ መሳሪያ የተመሰጠረ ጽሑፍ አይደለም',
+            'wrong_password' => 'የይለፍ ቃሉ ትክክል አይደለም፣ ወይም ጽሑፉ ተለውጧል',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'ዘፈቀደ የኢሞጂ ጀነሬተር',
+        'title' => 'ዘፈቀደ የኢሞጂ ጀነሬተር - ዘፈቀደ ኢሞጂዎችን ይምረጡ',
+        'description' => 'ከሁሉም ምድቦች ወይም ከፈገግታ ፊቶች፣ እንስሳት፣ ምግብ፣ ባንዲራዎች እና ሌሎችም ብቻ ዘፈቀደ ኢሞጂዎችን ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'ምርጫዎቹ በእውነት ዘፈቀደ ናቸው?',
+                'answer' => 'አዎ። የአሳሽዎን ደህንነቱ የተጠበቀ የዘፈቀደ ቁጥር ጀነሬተር ይጠቀማሉ።',
+            ],
+            [
+                'question' => 'ለምንድን ነው አንዳንድ ኢሞጂዎች የተለያዩ የሚመስሉት?',
+                'answer' => 'እያንዳንዱ ስርዓት ኢሞጂዎችን በራሱ ቅርጸ-ቁምፊ ስለሚስል በApple፣ Android እና Windows ላይ ትንሽ ለየት ብለው ይታያሉ።',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'ቁጥር ወደ ቃላት',
+        'title' => 'ቁጥር ወደ ቃላት መቀየሪያ በመስመር ላይ',
+        'description' => 'ቁጥሮችን በእንግሊዝኛ፣ በስፓኒሽ፣ በቬትናምኛ ወይም በጃፓንኛ በቃላት ይጻፉ፣ አስርዮሽዎችን ጨምሮ።',
+        'faq' => [
+            [
+                'question' => 'እስከ ምን ያህል ትልቅ ቁጥር መጻፍ ይችላል?',
+                'answer' => 'እስከ 30 አሃዞች ድረስ፣ ማንኛውም ቁጥር የአስርዮሽ ክፍልፋዮች ጋር።',
+            ],
+            [
+                'question' => 'አስርዮሽዎች እንዴት ይነበባሉ?',
+                'answer' => 'ከአስርዮሽ ነጥብ በኋላ አሃዝ በአሃዝ፣ ለምሳሌ 3.14 ለ"ሶስት ነጥብ አንድ አራት" ይባላል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፡ :value',
+            'too_large' => 'ቁጥሮች ከፍተኛው :digits አሃዞች ሊኖራቸው ይችላል',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML አረጋጋጭ',
+        'title' => 'TOML አረጋጋጭ በመስመር ላይ - የTOML አገባብ ያረጋግጡ',
+        'description' => 'እንደ Cargo.toml ወይም pyproject.toml ያሉ የTOML ፋይሎችን የአገባብ ስህተቶች ትክክለኛ መስመር እና አምድ ጋር ያረጋግጡ።',
+        'faq' => [
+            [
+                'question' => 'የትኛው የTOML ስሪት ይደገፋል?',
+                'answer' => 'TOML 1.0፣ በCargo፣ Poetry፣ uv እና በአብዛኛዎቹ ሌሎች መሳሪያዎች ጥቅም ላይ የሚውለው የአሁኑ ስሪት።',
+            ],
+            [
+                'question' => 'ፋይሌ ተጭኗል?',
+                'answer' => 'አይደለም። ፋይሉ በአሳሽዎ ውስጥ ይተነተናል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ TOML',
+            'location' => 'መስመር :line፣ አምድ :column',
+            'valid' => 'ትክክለኛ TOML።',
+            'summary' => ':tables ሰንጠረዦች እና :keys ቁልፎች።',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript አረጋጋጭ',
+        'title' => 'JavaScript አረጋጋጭ በመስመር ላይ - የJS አገባብ ያረጋግጡ',
+        'description' => 'የJavaScript አገባብ ስህተቶችን ትክክለኛ መስመር እና አምድ ጋር ያግኙ። ኮድዎ የሚተነተነው ብቻ ነው፤ በፍጹም አይሄድም።',
+        'faq' => [
+            [
+                'question' => 'ኮዴ ይሰራል?',
+                'answer' => 'አይሰራም። በacorn ተንታኝ ብቻ ይተነተናል፣ ስለዚህ ውስጡ ምንም አይሰራም።',
+            ],
+            [
+                'question' => 'ስህተቶችን ወይም የአጻጻፍ ስልትን ያረጋግጣል?',
+                'answer' => 'አያረጋግጥም። አገባብን ብቻ ያረጋግጣል፡ ቅንፎች፣ ኮማዎች፣ ቁልፍ ቃላት እና ሌሎችም። እንደ ESLint ያለ linter ስህተቶችን እና የአጻጻፍ ችግሮችን ያገኛል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ JavaScript',
+            'location' => 'መስመር :line፣ አምድ :column',
+            'valid' => 'ምንም የአገባብ ስህተት አልተገኘም።',
+            'summary' => ':statements ከፍተኛ-ደረጃ መግለጫዎች ያሉት እንደ :type ተተነተነ።',
+            'module' => 'ሞጁል',
+            'script' => 'ስክሪፕት',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua ማስዋቢያ',
+        'title' => 'Lua ማስዋቢያ እና ቅርጸት ሰጪ በመስመር ላይ',
+        'description' => 'የLua ኮድን ወጥ በሆነ ውስጠ-ገባ እና ክፍተት ቅርጸት ያስይዙ። ታዋቂውን የLua ቅርጸት ሰጪ StyLua ይጠቀማል።',
+        'faq' => [
+            [
+                'question' => 'የትኞቹ የLua ስሪቶች ይደገፋሉ?',
+                'answer' => 'Lua 5.1 እስከ 5.4 እና Luau (Roblox)።',
+            ],
+            [
+                'question' => 'ኮዴ ይሰቀላል?',
+                'answer' => 'አይ። StyLua በአሳሽዎ ውስጥ እንደ WebAssembly ይሰራል፣ ስለዚህ ኮዱ በመሣሪያዎ ላይ ይቀራል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua ቅርጸት ማስያዝ አልተቻለም',
+            'location' => 'መስመር :line, አምድ :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON ወደ JSONL ለዋጭ',
+        'title' => 'JSON ወደ JSONL (JSON Lines) ለዋጭ በመስመር ላይ',
+        'description' => 'የJSON ድርድርን ወደ JSON Lines ይቀይሩ፤ እያንዳንዱ ነገር በአንድ መስመር። ወይም JSONL ወደ JSON ድርድር መልሰው ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'JSONL ምንድን ነው?',
+                'answer' => 'JSON Lines በእያንዳንዱ መስመር አንድ JSON እሴት ያለው የጽሑፍ ቅርጸት ነው። መስመር በመስመር ማንበብ ስለሚቻል ለሎጎች፣ ለዳታ ኤክስፖርቶችና ለማሽን ለርኒንግ ዳታሴቶች ያገለግላል።',
+            ],
+            [
+                'question' => 'JSON ድርድር ካልሆነስ?',
+                'answer' => 'ነጠላ ነገር ወደ አንድ መስመር ይቀየራል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ JSON',
+            'location' => 'መስመር :line, አምድ :column',
+            'invalid_line' => 'በመስመር :line ላይ ልክ ያልሆነ JSON',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML ወደ JSON ለዋጭ',
+        'title' => 'TOML ወደ JSON ለዋጭ በመስመር ላይ',
+        'description' => 'TOML የውቅር ፋይሎችን ወደ JSON ይቀይሩ። ሠንጠረዦች፣ የሠንጠረዥ ድርድሮችና ቀኖች ሁሉ ይደገፋሉ።',
+        'faq' => [
+            [
+                'question' => 'የTOML ቀኖች እንዴት ይቀየራሉ?',
+                'answer' => 'ቀኖችና ሰዓቶች ISO 8601 ጽሑፎች ይሆናሉ፣ ምክንያቱም JSON የቀን ዓይነት የለውም።',
+            ],
+            [
+                'question' => 'ፋይሌ ይሰቀላል?',
+                'answer' => 'አይ። ለውጡ በአሳሽዎ ውስጥ ይሰራል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ TOML',
+            'location' => 'መስመር :line, አምድ :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON ወደ TOML ለዋጭ',
+        'title' => 'JSON ወደ TOML ለዋጭ በመስመር ላይ',
+        'description' => 'ለውቅር ፋይሎች JSON ወደ TOML ይቀይሩ። የተከማቹ ነገሮች ወደ ሠንጠረዦች ይሆናሉ።',
+        'faq' => [
+            [
+                'question' => 'null እሴቶች ምን ይሆናሉ?',
+                'answer' => 'TOML null የለውም፣ ስለዚህ null እሴት ያላቸው ቁልፎች ይተዋሉ።',
+            ],
+            [
+                'question' => 'JSON ለምን ነገር መሆን አለበት?',
+                'answer' => 'TOML ሰነድ ሁልጊዜ የቁልፎች ሠንጠረዥ ነው፣ ስለዚህ የJSON ከፍተኛው ደረጃ ድርድር ወይም ነጠላ እሴት ሳይሆን ነገር መሆን አለበት።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ልክ ያልሆነ JSON',
+            'location' => 'መስመር :line, አምድ :column',
+            'needs_object' => 'ከፍተኛው ደረጃ JSON ነገር መሆን አለበት፣ ለምሳሌ {"name": "app"}።',
+            'cannot_convert' => 'ወደ TOML መቀየር አልተቻለም',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML ወደ JSX ለዋጭ',
+        'title' => 'ለReact የHTML ወደ JSX መቀየሪያ',
+        'description' => 'HTML ወደ React JSX ቀይር፦ className፣ htmlFor፣ style ነገሮች፣ camelCase ባህሪያት እና በራሳቸው የሚዘጉ መለያዎች።',
+        'faq' => [
+            [
+                'question' => 'ምን ይቀይራል?',
+                'answer' => 'class ወደ className፣ for ወደ htmlFor ይቀየራል፣ የመስመር ውስጥ styles ወደ ነገሮች ይቀየራሉ፣ እንደ tabindex ያሉ ባህሪያት ወደ camelCase ይቀየራሉ፣ ባዶ መለያዎች በራሳቸው ይዘጋሉ እና አስተያየቶች ወደ JSX አስተያየቶች ይቀየራሉ።',
+            ],
+            [
+                'question' => 'HTML ይሰራል?',
+                'answer' => 'አይሰራም። በማይሰራ template ውስጥ ይተነተናል፤ ስለዚህ ስክሪፕቶችና ክስተት ተቆጣጣሪዎች ፈጽሞ አይሰሩም።',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown ሰንጠረዥ ጀነሬተር',
+        'title' => 'ከExcel ወይም CSV Markdown ሰንጠረዥ ጀነሬተር',
+        'description' => 'ከExcel፣ Google Sheets ወይም CSV ሕዋሳትን ለጥፍ እና በሥርዓት የተሰለፈ Markdown ሰንጠረዥ አግኝ።',
+        'faq' => [
+            [
+                'question' => 'ሰንጠረዡ የት ይሰራል?',
+                'answer' => 'በGitHub፣ GitLab፣ Notion፣ Obsidian እና GitHub-flavored Markdown ሰንጠረዦችን በሚደግፍ ማንኛውም ቦታ።',
+            ],
+            [
+                'question' => 'በሕዋሳቴ ውስጥ ስላለው | ምልክትስ?',
+                'answer' => 'እንዳይበጣጥሰው እንደ \\| ይለወጣል።',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'ምንም ረድፍ አልተገኘም',
+            'column' => 'አምድ :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX ሰንጠረዥ ጀነሬተር',
+        'title' => 'ከExcel ወይም CSV LaTeX ሰንጠረዥ ጀነሬተር',
+        'description' => 'ከስፕሬድሺት ወይም CSV ሕዋሳትን ለጥፍ እና ልዩ ምልክቶች ተለውጠው የLaTeX tabular አግኝ።',
+        'faq' => [
+            [
+                'question' => 'ልዩ ምልክቶች ይስተናገዳሉ?',
+                'answer' => 'አዎ። ሰንጠረዡ እንዲተረጎም እንደ &፣ %፣ $፣ # እና _ ያሉ ምልክቶች ይለወጣሉ።',
+            ],
+            [
+                'question' => 'ድንበሮችን ማስወገድ እችላለሁ?',
+                'answer' => 'አዎ። ለንጹህ ሰንጠረዥ ከራስጌው በታች አንድ መስመር ብቻ እንዲኖር Borders ን አጥፋ።',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'ምንም ረድፍ አልተገኘም',
+            'caption' => 'የሰንጠረዥ ርዕስ',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'ኢንች ወደ ፒክስል መቀየሪያ',
+        'title' => 'ኢንች ወደ ፒክስል (እና ፒክስል ወደ ኢንች) መቀየሪያ',
+        'description' => 'ኢንችን ወደ ፒክስል እና መልሰው በማንኛውም DPI ቀይር፤ ለስክሪን፣ ለህትመትና ለምስል መጠኖች።',
+        'faq' => [
+            [
+                'question' => 'ምን DPI መጠቀም አለብኝ?',
+                'answer' => 'ለCSS እና ለአብዛኛዎቹ ስክሪኖች 96፣ ለአሮጌ Mac እና ለአንዳንድ የዲዛይን መሳሪያዎች 72፣ ለህትመት ደግሞ 300።',
+            ],
+            [
+                'question' => 'ብዙ ዋጋዎችን መቀየር እችላለሁ?',
+                'answer' => 'አዎ። በአንድ መስመር አንድ ዋጋ ያስገቡ።',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI ከ 0 በላይ መሆን አለበት',
+            'invalid' => 'ቁጥር አይደለም፦ :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'ሮማን ቁጥር መቀየሪያ',
+        'title' => 'ሮማን ቁጥር እና ቀን መቀየሪያ ለንቅሳት',
+        'description' => 'ቁጥሮችን ወደ ሮማን ቁጥሮች እና መልሰው ቀይር፤ ቀኖችን ለንቅሳትና ለቅርጻ ቅርጽ ወደ ሮማን ቁጥሮች ቀይር።',
+        'faq' => [
+            [
+                'question' => 'ቀንን በሮማን ቁጥሮች እንዴት እጽፋለሁ?',
+                'answer' => 'በነጥብ፣ በስላሽ ወይም በሰረዝ ያስገቡ፣ ለምሳሌ 12.25.2020። እያንዳንዱ ክፍል ይቀየራል እና መለያያዎቹ ይቀራሉ፦ XII.XXV.MMXX።',
+            ],
+            [
+                'question' => 'ትልቁ ቁጥር ስንት ነው?',
+                'answer' => '3999 (MMMCMXCIX)፣ በመደበኛ ሮማን ቁጥሮች ትልቁ ቁጥር።',
+            ],
+        ],
+        'labels' => [
+            'range' => 'ቁጥሩ :value ከክልል ውጭ ነው። የሮማውያን ቁጥሮች ከ1 እስከ 3999 ናቸው።',
+            'invalid' => 'ቁጥር ወይም የሮማውያን ቁጥር አይደለም፦ :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'የመልሶ ማጫወት ፍጥነት ማስያ',
+        'title' => 'ለቪዲዮ እና ለፖድካስት የመልሶ ማጫወት ፍጥነት ማስያ',
+        'description' => 'ቪዲዮ፣ ኮርስ ወይም ፖድካስት በ1.25×፣ 1.5×፣ 2× ወይም በሌላ ማንኛውም ፍጥነት ምን ያህል ጊዜ እንደሚወስድ ይወቁ።',
+        'faq' => [
+            [
+                'question' => 'የትኞቹን የጊዜ ቅርጸቶች ማስገባት እችላለሁ?',
+                'answer' => '1:23:45፣ 23:45፣ የሰከንዶች ብዛት ወይም 1h 20m 30s።',
+            ],
+            [
+                'question' => 'የአጫዋች ዝርዝርን ማጠቃለል እችላለሁ?',
+                'answer' => 'በአዲሱ ፍጥነት እያንዳንዱን ለማየት በእያንዳንዱ መስመር አንድ ቆይታ ያስገቡ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'የጊዜ ቆይታ አይደለም፦ :value',
+            'saves' => 'ያድናል :time',
+            'adds' => 'ይጨምራል :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Multiline String',
+        'title' => 'JSON Multiline String መቀየሪያ - ጽሑፍን ለ JSON ማስመለጥ',
+        'description' => 'ባለብዙ መስመር ጽሑፍን በ\\n እና በ\\" ያመለጡ ጥቅሶች ወደ JSON ሕብረቁምፊ ይለውጡ፤ ወይም የJSON ሕብረቁምፊን ወደ ጽሑፍ ይመልሱ።',
+        'faq' => [
+            [
+                'question' => 'JSON ሕብረቁምፊዎች ለምን በመስመሮች ላይ መሰራጨት አይችሉም?',
+                'answer' => 'JSON በሕብረቁምፊዎች ውስጥ ጥሬ የመስመር መግቻዎችን አይፈቅድም። በ\\n መጻፍ አለባቸው፤ ጥቅሶችም እንደ \\" መጻፍ አለባቸው።',
+            ],
+            [
+                'question' => 'መመለስ እችላለሁ?',
+                'answer' => 'አዎ። ዲኮድ (Decode) ን ይምረጡ ወይም Swap ን ይጫኑ፤ የJSON ሕብረቁምፊን ወደ ተራ ጽሑፍ ለመመለስ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ይህ ትክክለኛ የJSON ሕብረቁምፊ አይደለም',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'ከብዙ መስመር ወደ አንድ መስመር',
+        'title' => 'ከብዙ መስመር ወደ አንድ መስመር መቀየሪያ - መስመሮችን በመስመር ላይ ያገናኙ',
+        'description' => 'ብዙ መስመሮችን በባዶ ቦታ፣ በኮማ ወይም በሌላ በማንኛውም መለያ ወደ አንድ መስመር ያገናኙ።',
+        'faq' => [
+            [
+                'question' => 'በኮማ የተለዩ ዝርዝር መፍጠር እችላለሁ?',
+                'answer' => 'አዎ። መለያ ሆኖ ኮማ ወይም ኮማ + ባዶ ቦታ ይምረጡ።',
+            ],
+            [
+                'question' => 'መስመሮችን ማስተካከል (Trim) ምን ያደርጋል?',
+                'answer' => 'በእያንዳንዱ መስመር መጀመሪያና መጨረሻ ያሉ ባዶ ቦታዎችን ያስወግዳል እንዲሁም ባዶ መስመሮችን ይሰርዛል።',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'አነስተኛ ጽሑፍ ማመንጫ',
+        'title' => 'አነስተኛ ጽሑፍ ማመንጫ - ᴛɪɴʏ Text, Superscript & Subscript',
+        'description' => 'በትንሽ ካፒታል፣ በላይኛ እና በታችኛ ፊደላት አነስተኛ ጽሑፍ ይስሩ፤ ሁሉም ቦታ መለጠፍ ይችላሉ።',
+        'faq' => [
+            [
+                'question' => 'አንዳንድ ፊደላት ለምን መደበኛ ሆነው ይቀራሉ?',
+                'answer' => 'ዩኒኮድ ለእያንዳንዱ ፊደል አነስተኛ ቅርጽ የለውም፤ በተለይ በታችኛ ፊደላት። እነዚህ ፊደላት እንደነበሩ ይቀራሉ።',
+            ],
+            [
+                'question' => 'የት መጠቀም እችላለሁ?',
+                'answer' => 'በማህበራዊ ሚዲያ መግለጫዎች፣ የተጠቃሚ ስሞች፣ ውይይቶችና ሰነዶች ውስጥ። ይህ ተራ የዩኒኮድ ጽሑፍ ነው እንጂ ፎንት አይደለም።',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'አነስተኛ ካፒታል ፊደላት',
+            'superscript' => 'ከፍ ያለ (Superscript)',
+            'subscript' => 'ታችኛ (Subscript)',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'ቁም ጽሑፍ ማመንጫ',
+        'title' => 'ቁም ጽሑፍ ማመንጫ - ጽሑፍን ከላይ ወደ ታች ጻፍ',
+        'description' => 'ጽሑፍን በአቀባዊ ከላይ ወደ ታች ይጻፉ። እያንዳንዱ መስመር አምድ ይሆናል፤ ከግራ ወደ ቀኝ ወይም ከቀኝ ወደ ግራ።',
+        'faq' => [
+            [
+                'question' => 'ብዙ አምዶችን እንዴት እሠራለሁ?',
+                'answer' => 'እያንዳንዱን አምድ በራሱ የግቤት መስመር ላይ ይጻፉ።',
+            ],
+            [
+                'question' => 'ከጃፓንኛ እና ከቻይንኛ ጋር ይሠራል?',
+                'answer' => 'አዎ። ባህላዊውን ቀጥ ያለ አቀማመጥ ለማግኘት ከቀኝ ወደ ግራ የሚለውን ይምረጡ።',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'የግሊች ጽሑፍ ማመንጫ',
+        'title' => 'የግሊች ጽሑፍ ማመንጫ - አስፈሪ ዛልጎ ጽሑፍ',
+        'description' => 'ጽሑፍን በተደራረቡ የዩኒኮድ ምልክቶች ወደ አስፈሪ የግሊች (ዛልጎ) ጽሑፍ ይቀይሩ። በየትኛውም ቦታ ገልብጠው ይለጥፉ።',
+        'faq' => [
+            [
+                'question' => 'የግሊች ጽሑፍ እንዴት ይሠራል?',
+                'answer' => 'ከእያንዳንዱ ፊደል በላይ፣ በመሃል እና በታች የዩኒኮድ ጥምር ምልክቶች ይጨመራሉ። ይደራረባሉ እና በአጠገባቸው ባሉ መስመሮች ላይ ይፈስሳሉ።',
+            ],
+            [
+                'question' => 'በሁሉም ቦታ ይታያል?',
+                'answer' => 'አብዛኛዎቹ መተግበሪያዎች ያሳያሉ፣ ነገር ግን አንዳንድ ድረ-ገጾች ጥምር ምልክቶችን ይገድባሉ ወይም ያስወግዳሉ። ምርጥ ውጤት ለማግኘት ዝቅተኛ ጥንካሬን ይጠቀሙ።',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'የንባብ ቀላልነት ነጥብ',
+        'title' => 'የፍሌሽ-ኪንካይድ የክፍል ደረጃ እና የንባብ ቀላልነት ካልኩሌተር',
+        'description' => 'የእንግሊዝኛ ጽሑፍ የፍሌሽ የንባብ ቀላልነት ነጥብ እና የፍሌሽ-ኪንካይድ የክፍል ደረጃ ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'ጥሩ ነጥብ ምንድን ነው?',
+                'answer' => 'ለአጠቃላይ አንባቢዎች የንባብ ቀላልነት 60 ወይም ከዚያ በላይ፣ ወይም የክፍል ደረጃ 8 ወይም ከዚያ በታች ለማግኘት ይጣሩ።',
+            ],
+            [
+                'question' => 'ከሌሎች ቋንቋዎች ጋር ይሠራል?',
+                'answer' => 'ቀመሮቹ ለእንግሊዝኛ የተሠሩ ናቸው። ለሌሎች ቋንቋዎች ውጤቶቹ አስተማማኝ አይደሉም።',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'አንዳንድ የእንግሊዝኛ ጽሑፍ ያስገቡ',
+            'reading_ease' => 'የፍሌሽ የንባብ ቀላልነት',
+            'grade_level' => 'የፍሌሽ-ኪንካይድ የክፍል ደረጃ',
+            'sentences' => 'ዓረፍተ ነገሮች',
+            'words' => 'ቃላት',
+            'syllables' => 'ዘይቤዎች',
+            'words_per_sentence' => 'በአንድ ዓረፍተ ነገር ያሉ ቃላት',
+            'syllables_per_word' => 'በአንድ ቃል ያሉ ዘይቤዎች',
+            'very_easy' => 'በጣም ቀላል',
+            'easy' => 'ቀላል',
+            'fairly_easy' => 'በአንጻራዊ ቀላል',
+            'standard' => 'ግልጽ እንግሊዝኛ',
+            'fairly_difficult' => 'በአንጻራዊ አስቸጋሪ',
+            'difficult' => 'አስቸጋሪ',
+            'very_difficult' => 'በጣም አስቸጋሪ',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'የዘፈቀደ የቀለም ማመንጫ',
+        'title' => 'የዘፈቀደ የቀለም ማመንጫ - HEX, RGB እና HSL',
+        'description' => 'ከማንኛውም ቀለም ወይም ከፓስቴል፣ ደማቅ ወይም ጨለማ ቀለሞች ብቻ የዘፈቀደ ቀለሞችን እንደ HEX፣ RGB ወይም HSL ያመንጩ።',
+        'faq' => [
+            [
+                'question' => 'ቀለሞቹ እንዴት ይመረጣሉ?',
+                'answer' => 'የቀለም ጥላ፣ ሙሌትና ብርሃን ከመረጡት ቃና ክልል ውስጥ በዘፈቀደ ይመረጣሉ።',
+            ],
+            [
+                'question' => 'አንድ ቀለም መገልበጥ እችላለሁን?',
+                'answer' => 'አዎ። እሴቱን ለመቅዳት ናሙናውን ጠቅ ያድርጉ።',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'የማስታወስ ቀላል የይለፍ ቃል ጄኔሬተር',
+        'title' => 'የማስታወስ ቀላል የይለፍ ቃል ጄኔሬተር - የዘፈቀደ የይለፍ ሐረጎች',
+        'description' => 'በዘፈቀደ የተመረጡ ቃላት የተሰሩ ጠንካራ የይለፍ ቃላትን ይፍጠሩ፤ ለማስታወስና ለመተየብ ቀላል።',
+        'faq' => [
+            [
+                'question' => 'እነዚህ የይለፍ ቃላት ደህንነታቸው የተጠበቀ ናቸው?',
+                'answer' => 'አዎ፣በቂ ርዝመት ሲኖራቸው። እያንዳንዱ ቃል ወደ 8.8 ቢት የዘፈቀደነት ይጨምራል፤ ከቁጥር ጋር 5 ቃላት ወደ 51 ቢት ያህል ይሰጣሉ። ለአስፈላጊ መለያዎች 6 ወይም ከዚያ በላይ ቃላት ይጠቀሙ።',
+            ],
+            [
+                'question' => 'የይለፍ ቃሎቹ ወደ የትኛውም ቦታ ይላካሉ?',
+                'answer' => 'አይላኩም። የሚፈጠሩት በአሳሽዎ ውስጥ ባለው ደህንነቱ የተጠበቀ የዘፈቀደ ቁጥር ጄኔሬተር ነው።',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'እያንዳንዱ የይለፍ ቃል ወደ :bits ቢት ያህል የዘፈቀደነት አለው።',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'የተጠቃሚ ስም ጄኔሬተር',
+        'title' => 'ለጨዋታዎችና ለTwitch የዘፈቀደ የተጠቃሚ ስም ጄኔሬተር',
+        'description' => 'ለጨዋታዎች፣ ለTwitch፣ ለማኅበራዊ ሚዲያ ወይም ለሙከራ መለያዎች ልዩ የተጠቃሚ ስሞችን ያመንጩ።',
+        'faq' => [
+            [
+                'question' => 'ስሞቹ እንዴት ይፈጠራሉ?',
+                'answer' => 'የዘፈቀደ ቅጽል እና ስም ይጣመራሉ፤ ልዩ እንዲሆኑ አማራጭ ቁጥር ሊጨመር ይችላል።',
+            ],
+            [
+                'question' => 'እነዚህ ስሞች ይገኛሉ?',
+                'answer' => 'የዘፈቀደ ስለሆኑ፣ በሚጠቀሙበት ድረ ገጽ ላይ ያረጋግጡ።',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'አዎ ወይም አይደለም ጄኔሬተር',
+        'title' => 'አዎ ወይም አይደለም ጄኔሬተር - የዘፈቀደ ውሳኔ ሰጪ',
+        'description' => 'መወሰን አቃተዎት? የዘፈቀደ አዎ ወይም አይደለም መልስ ያግኙ፤ "ምናልባት" እንደ አማራጭ ይገኛል።',
+        'faq' => [
+            [
+                'question' => 'መልሱ በእውነት የዘፈቀደ ነው?',
+                'answer' => 'አዎ። እያንዳንዱ መልስ እኩል ዕድል አለው፤ በአሳሽዎ ደህንነቱ የተጠበቀ የዘፈቀደ ቁጥር ጄኔሬተር ይመረጣል።',
+            ],
+            [
+                'question' => 'ምናልባት ማለት ይችላል?',
+                'answer' => 'አዎ። "ምናልባት"ን አካትት የሚለውን ያብሩ።',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'አዎ',
+            'no' => 'አይ',
+            'maybe' => 'ምናልባት',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'እውነት ወይም ድፍረት ጄኔሬተር',
+        'title' => 'እውነት ወይም ድፍረት ጄኔሬተር - የዘፈቀደ ጥያቄዎችና ተግዳሮቶች',
+        'description' => 'ለግብዣዎችና ለጨዋታ ምሽቶች የዘፈቀደ የእውነት ጥያቄዎችና ድፍረት ተግዳሮቶችን ያግኙ። ለቤተሰብ ተስማሚ።',
+        'faq' => [
+            [
+                'question' => 'ጥያቄዎቹ ለቤተሰብ ተስማሚ ናቸው?',
+                'answer' => 'አዎ። ሁሉም ጥያቄዎችና ተግዳሮቶች ለጓደኞችና ለቤተሰብ ተስማሚ ናቸው።',
+            ],
+            [
+                'question' => 'ጥያቄዎቹ በየትኛው ቋንቋ ናቸው?',
+                'answer' => 'ጥያቄዎቹና ተግዳሮቶቹ በእንግሊዝኛ ናቸው።',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'እውነት',
+            'dare' => 'ድፍረት',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'የዘፈቀደ ምላስ ጠማማ',
+        'title' => 'የዘፈቀደ ምላስ ጠማማ ጄኔሬተር',
+        'description' => 'አጠራርን ለመለማመድ ወይም ጓደኞችን ለመፈታተን ከክላሲክ እንግሊዝኛ ምላስ ጠማማዎች መካከል አንዱን በዘፈቀደ ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'እነዚህን እንዴት መጠቀም አለብኝ?',
+                'answer' => 'እያንዳንዱን ሦስት ጊዜ ይበሉ፤ በእያንዳንዱ ጊዜ ፈጠን ብለው። ለንግግር ልምምድና ከንግግር በፊት ለማሞቅ ጥሩ ናቸው።',
+            ],
+            [
+                'question' => 'እነዚህ በየትኛው ቋንቋ ናቸው?',
+                'answer' => 'ይህ ክላሲክ የእንግሊዝኛ የምላስ ጠማማዎች ናቸው።',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'በዘፈቀደ የአባባል ማመንጫ',
+        'title' => 'በዘፈቀደ የአባባል ማመንጫ - የእንግሊዝኛ አባባሎች',
+        'description' => 'ለመነሳሳት፣ ለትምህርት ወይም ለጽሑፍ ሃሳቦች የእንግሊዝኛ ባህላዊ አባባል በዘፈቀደ ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'አባባሎቹ ከየት ይመጣሉ?',
+                'answer' => 'እነዚህ በሰፊው የሚታወቁ ባህላዊ የእንግሊዝኛ አባባሎች ናቸው።',
+            ],
+            [
+                'question' => 'ሌላ አባባል ማግኘት እችላለሁ?',
+                'answer' => 'አዎ። አዲስ አባባል ለማግኘት ፍጠር የሚለውን ይጫኑ።',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'በዘፈቀደ የጥያቄ ማመንጫ',
+        'title' => 'በመልሶች የተያያዙ የዘፈቀደ ጥያቄዎች',
+        'description' => 'ለጥያቄ ውድድሮች እና ለጨዋታ ምሽቶች መልሶች ያሏቸው የዘፈቀደ አጠቃላይ እውቀት ጥያቄዎችን ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'የትኞቹ ርዕሰ ጉዳዮች ተካተዋል?',
+                'answer' => 'ሳይንስ፣ ጂኦግራፊ፣ ተፈጥሮ፣ የሰው አካል፣ ቁጥሮች እና ሌሎችም።',
+            ],
+            [
+                'question' => 'ጥያቄዎቹ በየትኛው ቋንቋ ናቸው?',
+                'answer' => 'ጥያቄዎቹ በእንግሊዝኛ ናቸው።',
+            ],
+        ],
+        'labels' => [
+            'question' => 'ጥያቄ',
+            'answer' => 'መልስ',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'በዘፈቀደ የቃላት ማመንጫ',
+        'title' => 'በዘፈቀደ የቃላት ማመንጫ - ስሞች፣ ፈረንሳይኛ እና ስፓኒሽ ቃላት',
+        'description' => 'ከትርጉማቸው ጋር በዘፈቀደ የእንግሊዝኛ ስሞች፣ ቅፅሎች ወይም ግሶች፣ ወይም የፈረንሳይኛ እና የስፓኒሽ ቃላት ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'የዘፈቀደ ቃላትን ምን ላይ መጠቀም እችላለሁ?',
+                'answer' => 'ለሥዕል ሃሳቦች፣ ለጽሑፍ ሃሳቦች፣ ለቃላት ጨዋታዎች፣ ለስሞች እና ለቋንቋ ልምምድ።',
+            ],
+            [
+                'question' => 'የፈረንሳይኛ እና የስፓኒሽ ቃላት ትርጉም አላቸው?',
+                'answer' => 'አዎ። እያንዳንዱ የእንግሊዝኛ ትርጉሙን በቅንፍ ውስጥ ያሳያል።',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'በዘፈቀደ የጃፓን ስም ማመንጫ',
+        'title' => 'ካንጂ ያላቸው የዘፈቀደ የጃፓን ስሞች',
+        'description' => 'የተለመዱ የቤተሰብ እና የግል ስሞችን በመጠቀም፣ በካንጂ የተጻፉ የዘፈቀደ የጃፓን ስሞችን ከሮማጂ አነባበብ ጋር ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'እነዚህ እውነተኛ የጃፓን ስሞች ናቸው?',
+                'answer' => 'አዎ። የተለመዱ የጃፓን የቤተሰብ ስሞችን እና ታዋቂ የግል ስሞችን ያጣምራሉ።',
+            ],
+            [
+                'question' => 'ለምንድን ነው የቤተሰብ ስም መጀመሪያ የሚመጣው?',
+                'answer' => 'በጃፓንኛ የቤተሰብ ስም መጀመሪያ ይመጣል። በቅንፍ ውስጥ ያለው ሮማጂ በእንግሊዝኛ የተለመደውን የግል ስም-መጀመሪያ ቅደም ተከተል ይጠቀማል።',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'የምናብ ስም ማመንጫ',
+        'title' => 'የምናብ ስም ማመንጫ - ድዋርф፣ ጠንቋይ፣ ቫምፓየር እና D&D ስሞች',
+        'description' => 'ለምናባዊ ገጸ-ባህሪያት ስሞችን ይፍጠሩ: ኤልፎች፣ ድዋርቭስ፣ ጠንቋዮች፣ ቫምፓየሮች፣ ድራጎንቦርን፣ ቲፍሊንግስ፣ አማልክት እና ሌሎችም።',
+        'faq' => [
+            [
+                'question' => 'ስሞቹ ልዩ ናቸው?',
+                'answer' => 'ከቃላት ክፍሎች እና ማዕረጎች የተሠሩ ስለሆኑ ብዙ አዳዲስ ጥምረቶችን ያገኛሉ።',
+            ],
+            [
+                'question' => 'በጨዋታዬ ወይም በመጽሐፌ ውስጥ መጠቀም እችላለሁ?',
+                'answer' => 'አዎ። ስሞቹ የመነጩ ስለሆኑ እንደፈለጉ ይጠቀሙባቸው።',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'የቦታ ስም ማመንጫ',
+        'title' => 'የምናብ ከተማ፣ መንግሥት እና ትምህርት ቤት ስም ማመንጫ',
+        'description' => 'ለከተሞች፣ ለመንግሥታት፣ ለመለያ ምልክቶች፣ ለአስማት ትምህርት ቤቶችና ለትምህርት ቤቶች ስሞች፣ እንዲሁም ለታሪክ መቼት ሐሳቦች ያመነጫል።',
+        'faq' => [
+            [
+                'question' => 'የታሪክ መቼት ምንድን ነው?',
+                'answer' => 'ታሪኩ የሚከናወንበት ቦታ አንድ ዓረፍተ ነገር ያህል ሐሳብ ነው፤ ለምሳሌ ለመቶ ዓመት ዝናብ ያልዘነበበት ተንሳፋፊ ከተማ።',
+            ],
+            [
+                'question' => 'በጨዋታዬ ወይም በመጽሐፌ ውስጥ ስሞቹን መጠቀም እችላለሁን?',
+                'answer' => 'አዎ። ስሞቹ የመነጩ ናቸው፤ ስለዚህ እንደፈለጉ ይጠቀሙባቸው።',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'የመጽሐፍ ርዕስ አመንጪ',
+        'title' => 'የመጽሐፍ ርዕስ አመንጪ - ቅዠት፣ ምስጢር፣ ፍቅር እና ሳይንሳዊ ልብ ወለድ',
+        'description' => 'ለቅዠት፣ ለምስጢር፣ ለፍቅር፣ ለሳይንሳዊ ልብ ወለድ እና ለአስደማሚ ታሪኮች የመጽሐፍ ርዕስ ሐሳቦችን ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'እነዚህ ርዕሶች የእውነተኛ መጽሐፍት ናቸው?',
+                'answer' => 'አይደሉም። የሚፈጠሩት ከአብነቶች ነው፤ ነገር ግን አጭር ርዕስ በአጋጣሚ ካለ መጽሐፍ ጋር ሊመሳሰል ይችላል።',
+            ],
+            [
+                'question' => 'ዘውግ መምረጥ እችላለሁን?',
+                'answer' => 'አዎ፤ ወይም ለድብልቅ ሁሉንም ይምረጡ።',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'የሃሎዊን ልብስ አመንጪ',
+        'title' => 'የዘፈቀደ የሃሎዊን ልብስ ሐሳብ አመንጪ',
+        'description' => 'ለአንድ ሰው ወይም ለመላ ቡድን የዘፈቀደ የሃሎዊን ልብስ ሐሳቦችን ያግኙ።',
+        'faq' => [
+            [
+                'question' => 'ምን ዓይነት ሐሳቦችን ይሰጣል?',
+                'answer' => 'አዲስ ለውጥ ከጥንታዊ ገጸ ባሕርይ ጋር፣ ለምሳሌ ዲስኮ ቫምፓየር ወይም እንቅልፋም ሙሚ።',
+            ],
+            [
+                'question' => 'የቡድን ልብሶች አሉት?',
+                'answer' => 'አዎ። ለጓደኞችና ለቤተሰቦች ሐሳብ ለማግኘት የቡድን ልብስን ያብሩ።',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'የዘፈቀደ ስፖርት አመንጪ',
+        'title' => 'የዘፈቀደ ስፖርት አመንጪ',
+        'description' => 'ለጨዋታዎች፣ ለአካል ብቃት ትምህርቶች፣ ለሥዕል ርዕሰ ጉዳዮች ወይም አዲስ ነገር ለመሞከር የዘፈቀደ ስፖርቶችን ይምረጡ።',
+        'faq' => [
+            [
+                'question' => 'ስንት ስፖርቶች አሉ?',
+                'answer' => 'ከ60 በላይ ነው፤ ከቀስት ውርወራ እስከ ዮጋ።',
+            ],
+            [
+                'question' => 'ያለ ድግግሞሽ መምረጥ ይችላል?',
+                'answer' => 'አዎ። እያንዳንዱ ዝርዝር ስፖርትን እንደገና አይደግምም።',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'የርዝመት መለወጫ',
+        'title' => 'የርዝመት መለወጫ፡ ሜትር፣ ጫማ፣ ኢንች፣ ማይል እና ሌሎችም',
+        'description' => 'በሜትሪክና በኢምፔሪያል የርዝመት መለኪያዎች መካከል ይቀይሩ፡ ሚሊሜትር፣ ሴንቲሜትር፣ ሜትር፣ ኪሎሜትር፣ ኢንች፣ ጫማ፣ ያርድ፣ ማይል እና የባሕር ማይል።',
+        'faq' => [
+            [
+                'question' => 'በአንድ ኢንች ውስጥ ስንት ሴንቲሜትር አለ?',
+                'answer' => 'በትክክል 2.54። ኢንች ከ1959 ጀምሮ 25.4 ሚሊሜትር ተብሎ ተወስኗል።',
+            ],
+            [
+                'question' => 'በአንድ ዝርዝር ውስጥ መለኪያዎችን መቀላቀል እችላለሁን?',
+                'answer' => 'አዎ። ከቁጥር በኋላ መለኪያ ያክሉ፣ ለምሳሌ 6 ft ወይም 12 in፣ እና ያ መስመር ከዚያ መለኪያ ይቀየራል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፡ :value',
+            'invalid_unit' => 'ያልታወቀ መለኪያ፡ :value',
+            'unknown_unit' => 'ለመለወጥ ከየትና ወደየት መለኪያ እንደሚሆን ይምረጡ',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'የክብደት መለወጫ',
+        'title' => 'የክብደት መለወጫ፡ ኪሎግራም፣ ፓውንድ፣ አውንስ፣ ስቶን እና ሌሎችም',
+        'description' => 'በግራም፣ ኪሎግራም፣ ቶን፣ አውንስ፣ ፓውንድ፣ ስቶን፣ የአሜሪካና የብሪታኒያ ቶን እና ካራት መካከል ክብደትንና ብዛትን ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'በአንድ ኪሎግራም ውስጥ ስንት ፓውንድ አለ?',
+                'answer' => 'ወደ 2.2046 ገደማ። አንድ ፓውንድ በትክክል 0.45359237 ኪሎ ግራም ነው።',
+            ],
+            [
+                'question' => 'በአሜሪካ ቶን እና በእንግሊዝ ቶን መካከል ያለው ልዩነት ምንድን ነው?',
+                'answer' => 'የአሜሪካ (አጭር) ቶን 2,000 ፓውንድ ነው፣ ወደ 907 ኪሎ ግራም ገደማ። የእንግሊዝ (ረጅም) ቶን 2,240 ፓውንድ ነው፣ ወደ 1,016 ኪሎ ግራም ገደማ። ሜትሪክ ቶን ደግሞ 1,000 ኪሎ ግራም ነው።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፦ :value',
+            'invalid_unit' => 'অজানা አሃድ፦ :value',
+            'unknown_unit' => 'የሚቀየርበትንና የሚለወጥበትን አሃድ ይምረጡ',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'የድምጽ መቀየሪያ',
+        'title' => 'የድምጽ መቀየሪያ፦ ሊትር፣ ጋሎን፣ ኩባያ፣ ፍሉይድ አውንስ እና ሌሎችም',
+        'description' => 'ፈሳሽና የማብሰያ መጠኖችን በሚሊሊትር፣ ሊትር፣ ኪዩቢክ ሜትር፣ የሻይ ማንኪያ፣ የሾርባ ማንኪያ፣ ኩባያ፣ ፒንት፣ ኳርት እና በአሜሪካ ወይም በእንግሊዝ ጋሎን መካከል ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'የአሜሪካና የእንግሊዝ ጋሎኖች ተመሳሳይ ናቸው?',
+                'answer' => 'አይደሉም። የአሜሪካ ጋሎን ወደ 3.785 ሊትር ሲሆን የእንግሊዝ (ኢምፔሪያል) ጋሎን ደግሞ ወደ 4.546 ሊትር ገደማ ነው። ፒንቶችና ፍሉይድ አውንሶችም ይለያያሉ፤ ስለዚህ ትክክለኛውን ይምረጡ።',
+            ],
+            [
+                'question' => 'የትኛው ኩባያ ጥቅም ላይ ይውላል?',
+                'answer' => 'የአሜሪካ ባህላዊ ኩባያ ነው፣ የአንድ አሜሪካ ጋሎን 1/16 ሲሆን ወደ 236.6 ሚሊሊትር ገደማ ነው።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፦ :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ፦ :value',
+            'unknown_unit' => 'የሚቀየርበትንና የሚለወጥበትን አሃድ ይምረጡ',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'የስፋት መቀየሪያ',
+        'title' => 'የስፋት መቀየሪያ፦ ካሬ ሜትር፣ ካሬ ጫማ፣ ኤከር፣ ሄክታር እና ሌሎችም',
+        'description' => 'ስፋትን በካሬ ሚሊሜትር፣ ሴንቲሜትር፣ ሜትርና ኪሎሜትር፣ ሄክታር፣ ካሬ ኢንች፣ ጫማ፣ ያርድ እና ማይል እንዲሁም በኤከር መካከል ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'አንድ ካሬ ሜትር ስንት ካሬ ጫማ ነው?',
+                'answer' => 'ወደ 10.764 ገደማ።',
+            ],
+            [
+                'question' => 'አንድ ኤከር ምን ያህል ትልቅ ነው?',
+                'answer' => '43,560 ካሬ ጫማ ነው፣ ወደ 4,047 ካሬ ሜትር ወይም 0.405 ሄክታር ገደማ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፦ :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ፦ :value',
+            'unknown_unit' => 'የሚቀየርበትንና የሚለወጥበትን አሃድ ይምረጡ',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'የጊዜ መቀየሪያ',
+        'title' => 'የጊዜ አሃድ መቀየሪያ፦ ሰከንድ፣ ደቂቃ፣ ሰዓት፣ ቀን፣ ዓመት እና ሌሎችም',
+        'description' => 'ቆይታዎችን በናኖ ሰከንድ፣ ሚሊ ሰከንድ፣ ሰከንድ፣ ደቂቃ፣ ሰዓት፣ ቀን፣ ሳምንት፣ ወር፣ ዓመት፣ አስርት ዓመታት እና ምዕተ ዓመታት መካከል ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'እዚህ አንድ ወር ወይም አንድ ዓመት ምን ያህል ነው?',
+                'answer' => 'አማካይ የግሪጎሪያን ዓመት 365.2425 ቀናት ሲሆን የአንድ ወር ደግሞ የዓመቱ አንድ የአሥራ ሁለተኛው ክፍል ነው፤ ይህም ወደ 30.44 ቀናት ገደማ ነው። ትክክለኛ የቀን መቁጠሪያ ጊዜዎችን ለማግኘት ቀናትን ይጠቀሙ።',
+            ],
+            [
+                'question' => 'የጊዜ ማህተምን ወደ ቀን መቀየር እችላለሁ?',
+                'answer' => 'ለዚያ የዩኒክስ ጊዜ ማህተም መቀየሪያን ይጠቀሙ። ይህ መሳሪያ የሚቀይረው የጊዜ ርዝመትን ነው።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም፦ :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ፦ :value',
+            'unknown_unit' => 'የሚቀየርበትንና የሚለወጥበትን አሃድ ይምረጡ',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'የሙቀት መቀየሪያ',
+        'title' => 'የሙቀት መቀየሪያ፦ ሴልሲየስ፣ ፋራናይት፣ ኬልቪን እና ራንኪን',
+        'description' => 'ሙቀቶችን በሴልሲየስ፣ ፋራናይት፣ ኬልቪን እና ራንኪን መካከል ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'ከሴልሲየስ ወደ ፋራናይት ለመቀየር ቀመሩ ምንድን ነው?',
+                'answer' => '°F = °C × 9/5 + 32። ለምሳሌ፣ 20 °C ከ 68 °F ጋር እኩል ነው።',
+            ],
+            [
+                'question' => 'አሉታዊ የሙቀት መጠኖችን መቀየር እችላለሁ?',
+                'answer' => 'አዎ። ከምልክቱ ጋር ቁጥሩን ያስገቡ፣ ለምሳሌ -40። በ-40 የሴልሺየስ እና የፋራናይት ሚዛኖች ይገናኛሉ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም: :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ: :value',
+            'unknown_unit' => 'ለመቀየር ከ እና ወደ የሚሉትን አሃዶች ይምረጡ',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'የፍጥነት መለወጫ',
+        'title' => 'የፍጥነት መለወጫ: ኪሜ/ሰዓት፣ ማይል በሰዓት፣ ሜ/ሰ፣ ኖት እና ማሕ',
+        'description' => 'በሰከንድ ሜትር፣ በሰዓት ኪሎሜትር፣ በሰዓት ማይል፣ ኖት፣ በሰከንድ ጫማ እና ማሕ መካከል ፍጥነትን ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'ኪሜ/ሰዓትን ወደ ማይል በሰዓት እንዴት እቀይራለሁ?',
+                'answer' => 'በ 1.609344 ያካፍሉ። ለምሳሌ፣ 100 ኪሜ/ሰዓት በግምት 62.14 ማይል በሰዓት ነው።',
+            ],
+            [
+                'question' => 'እዚህ ማሕ 1 ምን ፍጥነት ነው?',
+                'answer' => '343 ሜ/ሰ፣ በ20 °C ደረቅ አየር ውስጥ ያለው የድምፅ ፍጥነት ነው። ትክክለኛው ዋጋ እንደ ሙቀትና ከፍታ ይለያያል።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም: :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ: :value',
+            'unknown_unit' => 'ለመቀየር ከ እና ወደ የሚሉትን አሃዶች ይምረጡ',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'የመረጃ ማከማቻ መለወጫ',
+        'title' => 'የመረጃ ማከማቻ መለወጫ: ባይት፣ KB፣ MB፣ GB፣ TB እና GiB',
+        'description' => 'የፋይልና የዲስክ መጠኖችን በቢት፣ ባይት፣ ኪሎባይት፣ ሜጋባይት፣ ጊጋባይት እና ቴራባይት፣ እንዲሁም በሁለትዮሽ ቅርጾቻቸው KiB፣ MiB፣ GiB እና TiB መካከል ይቀይሩ።',
+        'faq' => [
+            [
+                'question' => 'የእኔ 1 TB ድራይቭ ለምን ወደ 931 GB አካባቢ ያሳያል?',
+                'answer' => 'የዲስክ ሰሪዎች አስርዮሽ አሃዶችን (1 TB = 10¹² ባይት) ይጠቀማሉ፤ ብዙ ሲስተሞችም ሁለትዮሽ አሃዶችን (1 TiB = 2⁴⁰ ባይት) ያሳያሉ። 1 TB በግምት 0.909 TiB ሲሆን፣ "931 GB" ተብሎ ይታያል።',
+            ],
+            [
+                'question' => 'በ b እና B መካከል ያለው ልዩነት ምንድን ነው?',
+                'answer' => 'ትንሽ b ቢት ሲሆን ትልቅ B ደግሞ ባይት ነው፤ ባይት 8 ቢት ነው። የአውታረ መረብ ፍጥነቶች ብዙውን ጊዜ በቢት ይገለጻሉ።',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'ቁጥር አይደለም: :value',
+            'invalid_unit' => 'ያልታወቀ አሃድ: :value',
+            'unknown_unit' => 'ለመቀየር ከ እና ወደ የሚሉትን አሃዶች ይምረጡ',
+        ],
+    ],
+];

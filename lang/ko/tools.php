@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON 포매터',
+        'title' => 'JSON 포매터 & 유효성 검사기 온라인',
+        'description' => 'JSON을 보기 좋게 정리하고, 유효성을 검사하고, 압축하고, 정렬합니다. 오류는 정확한 줄과 열 위치와 함께 표시됩니다.',
+        'faq' => [
+            [
+                'question' => '제 JSON이 서버로 전송되나요?',
+                'answer' => '아니요. 포매팅과 유효성 검사는 모두 브라우저 안에서만 실행됩니다.',
+            ],
+            [
+                'question' => 'JSON을 압축할 수도 있나요?',
+                'answer' => '네. 모드를 Minify로 설정하면 모든 공백이 제거됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 JSON',
+            'location' => '줄 :line, 열 :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON 뷰어',
+        'title' => 'JSON 뷰어 온라인 - JSON을 트리로 살펴보기',
+        'description' => 'JSON을 접고 펼칠 수 있는 트리로 보여 줍니다. 키와 값을 검색하고, 노드의 경로를 복사할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '제 JSON이 서버로 전송되나요?',
+                'answer' => '아니요. JSON은 전부 브라우저 안에서 파싱되어 트리로 그려집니다.',
+            ],
+            [
+                'question' => '값의 경로는 어떻게 가져오나요?',
+                'answer' => '트리의 행을 아무 곳이나 클릭하세요. $.users[0].name 같은 경로가 트리 아래에 표시되며, 이를 복사하는 버튼이 함께 나타납니다.',
+            ],
+            [
+                'question' => '큰 파일도 열 수 있나요?',
+                'answer' => '네. 처음에는 상위 레벨만 그리고, 더 깊은 레벨은 열 때 그려서 큰 문서도 빠르게 동작합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 JSON',
+            'location' => '줄 :line, 열 :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML 포매터',
+        'title' => 'XML 포매터 & 뷰티파이어 온라인',
+        'description' => '원하는 들여쓰기 방식으로 XML을 보기 좋게 정리하고 유효성을 검사합니다.',
+        'faq' => [
+            [
+                'question' => '제 XML의 유효성을 검사하나요?',
+                'answer' => '네. 브라우저의 XML 파서가 문서를 검사하고 첫 번째 오류를 알려 줍니다.',
+            ],
+            [
+                'question' => '주석과 CDATA는 유지되나요?',
+                'answer' => '네. 주석, CDATA 섹션, 처리 지시문은 원래 그대로 유지됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL 포매터',
+        'title' => 'SQL 포매터 & 뷰티파이어 온라인',
+        'description' => 'MySQL, PostgreSQL, SQLite, SQL Server, Oracle용 SQL 쿼리를 보기 좋게 정리합니다.',
+        'faq' => [
+            [
+                'question' => '지원되는 SQL 방언은 무엇인가요?',
+                'answer' => '표준 SQL, MySQL, PostgreSQL, SQLite, SQL Server(T-SQL), Oracle PL/SQL을 지원합니다.',
+            ],
+            [
+                'question' => '제 쿼리를 실행하나요?',
+                'answer' => '아니요. 쿼리는 브라우저에서 서식만 바뀌며 실행되지 않습니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL을 포맷할 수 없습니다',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS 뷰티파이어',
+        'title' => 'HTML, CSS & JavaScript 뷰티파이어 온라인',
+        'description' => '압축되었거나 어지러운 HTML, CSS, JavaScript 코드를 보기 좋게 정리합니다.',
+        'faq' => [
+            [
+                'question' => '압축된 코드를 다시 풀 수 있나요?',
+                'answer' => '네. 압축된 코드를 붙여넣으면 읽기 쉬운 줄로 다시 들여쓰기됩니다.',
+            ],
+            [
+                'question' => '내 코드의 동작이 바뀌나요?',
+                'answer' => '아니요. 공백과 줄바꿈만 바뀝니다.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML & CSV 변환기',
+        'title' => 'JSON을 YAML, XML, CSV 또는 TOML로 온라인 변환',
+        'description' => 'JSON, YAML, XML, CSV, TOML 사이에서 어느 방향으로든 데이터를 변환하세요.',
+        'faq' => [
+            [
+                'question' => '중첩된 객체는 CSV에 어떻게 기록되나요?',
+                'answer' => '각 행은 객체여야 합니다. 중첩된 값은 해당 셀에 JSON 텍스트로 기록됩니다.',
+            ],
+            [
+                'question' => 'XML은 JSON으로 어떻게 매핑되나요?',
+                'answer' => '속성은 @로 시작하는 키가 되고, 반복되는 요소는 배열이 되며, 텍스트가 섞인 내용은 #text에 들어갑니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => '잘못된 입력',
+            'xml_unsupported' => 'XML 입력에는 DOMParser를 지원하는 브라우저가 필요합니다.',
+            'csv_needs_rows' => 'CSV 출력에는 객체 목록이 필요합니다. 예: [{"id": 1}]',
+            'row' => '행 :row',
+            'toml_needs_table' => 'TOML 출력에는 최상위 수준의 JSON 객체가 필요합니다. 예: {"name": "app"}',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown을 HTML로',
+        'title' => 'Markdown을 HTML로 변환하기 (실시간 미리보기)',
+        'description' => 'GitHub 스타일 Markdown을 HTML로 변환하고 결과를 미리 봅니다.',
+        'faq' => [
+            [
+                'question' => '어떤 Markdown 방언을 사용하나요?',
+                'answer' => '표, 작업 목록, 펜스 코드 블록을 포함한 GitHub 스타일 Markdown입니다.',
+            ],
+            [
+                'question' => '미리보기는 안전한가요?',
+                'answer' => '네. 미리보기는 스크립트가 실행될 수 없는 샌드박스에서 표시됩니다.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML을 Markdown으로',
+        'title' => 'HTML을 Markdown으로 온라인 변환',
+        'description' => '브라우저에서 HTML을 깔끔한 CommonMark 또는 GitHub 스타일 Markdown으로 변환하세요.',
+        'faq' => [
+            [
+                'question' => 'CommonMark와 GFM의 차이는 무엇인가요?',
+                'answer' => 'CommonMark는 엄격한 Markdown 표준입니다. GitHub Flavored Markdown은 이를 바탕으로 표, 취소선, 작업 목록을 추가합니다. CommonMark 모드에서는 표와 취소선이 HTML로 유지되며, 이는 CommonMark에서 허용됩니다.',
+            ],
+            [
+                'question' => '스크립트와 스타일도 변환되나요?',
+                'answer' => '아니요. Markdown에는 대응되는 요소가 없으므로 script, style, form 요소는 제거됩니다.',
+            ],
+            [
+                'question' => 'Markdown을 다시 HTML로 변환할 수 있나요?',
+                'answer' => '네. 실시간 미리보기도 보여 주는 Markdown을 HTML로 변환하는 도구를 사용하세요.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix 타임스탬프 변환기',
+        'title' => 'Unix 타임스탬프를 날짜로 변환하는 도구',
+        'description' => 'Unix 타임스탬프를 날짜로, 날짜를 타임스탬프로 UTC와 사용자 시간대 기준으로 변환하세요.',
+        'faq' => [
+            [
+                'question' => '초 단위인가요, 밀리초 단위인가요?',
+                'answer' => '둘 다 가능합니다. 12자리 이상의 숫자는 밀리초로 읽힙니다.',
+            ],
+            [
+                'question' => '어떤 날짜 형식을 입력할 수 있나요?',
+                'answer' => '2026-01-31T09:00:00Z 같은 ISO 8601 형식과 대부분의 일반적인 날짜 형식을 지원합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Unix 타임스탬프 또는 날짜를 입력하세요.',
+            'unix_seconds' => 'Unix 초',
+            'unix_milliseconds' => 'Unix 밀리초',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => '로컬 (:zone)',
+            'relative' => '상대 시간',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => '색상 변환기',
+        'title' => '색상 변환기: HEX, RGB, HSL & OKLCH',
+        'description' => 'HEX, RGB, HSL, OKLCH 색상 형식 사이를 투명도 포함하여 변환합니다.',
+        'faq' => [
+            [
+                'question' => '어떤 입력 형식을 사용할 수 있나요?',
+                'answer' => 'HEX(#rgb, #rrggbb, 알파 포함), rgb(), hsl(), oklch()를 최신 문법과 쉼표 문법 모두 지원합니다.',
+            ],
+            [
+                'question' => 'OKLCH란 무엇인가요?',
+                'answer' => '같은 크기의 변화가 사람 눈에 같은 차이로 보이도록 설계된 색 공간입니다. 모든 최신 브라우저에서 지원됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '인식할 수 없는 색상입니다. HEX, rgb(), hsl() 또는 oklch()를 사용해 주세요.',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => '대소문자 변환기',
+        'title' => '대소문자 변환기: camelCase, snake_case, kebab-case',
+        'description' => '텍스트를 camelCase, PascalCase, snake_case, kebab-case, Title Case 등으로 변환합니다.',
+        'faq' => [
+            [
+                'question' => '여러 줄을 한 번에 변환할 수 있나요?',
+                'answer' => '네. 각 줄을 따로 변환합니다.',
+            ],
+            [
+                'question' => '약어도 처리되나요?',
+                'answer' => '네. "getUserByID"와 "HTTPResponse"는 올바른 단어로 나뉩니다.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 인코딩 & 디코딩',
+        'title' => '온라인 Base64 인코더 & 디코더',
+        'description' => '텍스트를 Base64로 인코딩하거나 Base64를 텍스트로 디코딩합니다. UTF-8을 완벽하게 지원합니다.',
+        'faq' => [
+            [
+                'question' => 'URL 안전 Base64란 무엇인가요?',
+                'answer' => '+와 / 대신 -와 _를 사용하고 = 패딩을 제거하여 URL에 넣기 적합하게 만든 형식입니다.',
+            ],
+            [
+                'question' => '이모지와 악센트 문자도 지원하나요?',
+                'answer' => '네. 텍스트를 먼저 UTF-8로 인코딩합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 Base64이거나, 결과가 UTF-8 텍스트가 아닙니다.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL 인코딩 & 디코딩',
+        'title' => '온라인 URL 인코더 & 디코더',
+        'description' => 'URL과 쿼리 문자열 값을 퍼센트 인코딩하거나 디코딩합니다.',
+        'faq' => [
+            [
+                'question' => 'URL 구성 요소인가요, 전체 URL인가요?',
+                'answer' => 'URL 구성 요소 인코딩은 /, ?, &, = 같은 문자도 인코딩합니다. 전체 URL 인코딩은 이런 문자를 그대로 두어 URL이 계속 작동하도록 합니다.',
+            ],
+            [
+                'question' => '+는 공백으로 디코딩되나요?',
+                'answer' => '네. HTML 폼 데이터처럼 URL 구성 요소를 디코딩할 때 그렇게 처리합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 퍼센트 인코딩이 :line번째 줄에 있습니다.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT 디코더',
+        'title' => 'JWT 디코더: JSON 웹 토큰 클레임 읽기',
+        'description' => 'JSON 웹 토큰을 디코딩하여 헤더, 페이로드, 만료 시간을 확인합니다.',
+        'faq' => [
+            [
+                'question' => '여기에 토큰을 붙여 넣어도 안전한가요?',
+                'answer' => '토큰은 브라우저 안에서만 디코딩됩니다. 그래도 실제 운영 환경의 토큰은 공유하지 마세요.',
+            ],
+            [
+                'question' => '서명을 검증하나요?',
+                'answer' => '아니요. 검증하려면 비밀 키나 공개 키가 필요하며, 이 키는 서버 밖으로 나가서는 안 됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT는 점(.)으로 구분된 세 부분으로 이루어집니다.',
+            'invalid_part' => ':part을(를) 디코딩할 수 없습니다.',
+            'header' => '헤더',
+            'payload' => '페이로드',
+            'claims' => '시간 클레임',
+            'issued_at' => '발급 시각',
+            'not_before' => '유효 시작 시각',
+            'expires_at' => '만료 시각',
+            'expired' => '만료됨',
+            'not_expired' => '아직 유효함',
+            'signature_note' => '서명은 검증되지 않았습니다. 검증하려면 비밀 키나 공개 키가 필요합니다.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID & ULID 생성기',
+        'title' => 'UUID v4, UUID v7 & ULID 생성기',
+        'description' => '무작위 UUID v4, 시간순으로 정렬되는 UUID v7, ULID 값을 한꺼번에 생성하세요.',
+        'faq' => [
+            [
+                'question' => '어떤 버전을 써야 하나요?',
+                'answer' => 'UUID v7과 ULID는 생성 시각 순으로 정렬되므로 데이터베이스 키에 적합합니다. UUID v4는 완전히 무작위입니다.',
+            ],
+            [
+                'question' => '충분히 무작위인가요?',
+                'answer' => '네. 브라우저의 암호학적으로 안전한 난수 생성기를 사용합니다.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => '해시 생성기',
+        'title' => 'MD5, SHA-1, SHA-256 & SHA-512 해시 생성기',
+        'description' => '모든 텍스트의 MD5, SHA-1, SHA-256, SHA-384, SHA-512 해시를 생성하세요.',
+        'faq' => [
+            [
+                'question' => '이 도구로 비밀번호를 해시할 수 있나요?',
+                'answer' => '비밀번호를 단순 해시로 저장하지 마세요. 대신 서버에서 bcrypt나 Argon2를 사용하세요.',
+            ],
+            [
+                'question' => 'MD5는 아직 안전한가요?',
+                'answer' => '체크섬 용도로만 쓸 수 있습니다. MD5와 SHA-1은 보안 용도로는 이미 깨졌습니다.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA 해시는 보안 연결(HTTPS)이 필요합니다. 이 페이지를 HTTPS로 열어 주세요.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => '단어 & 글자 수 세기',
+        'title' => '온라인 단어 수 & 글자 수 세기',
+        'description' => '어떤 언어로 된 글이든 단어, 글자, 문장, 문단 수와 예상 읽기 시간을 세어 드립니다.',
+        'faq' => [
+            [
+                'question' => '일본어나 중국어 단어도 셀 수 있나요?',
+                'answer' => '네. 브라우저의 언어 인식 텍스트 분할기를 사용해 단어를 찾습니다.',
+            ],
+            [
+                'question' => '읽기 시간은 어떻게 계산하나요?',
+                'answer' => '분당 200단어를 기준으로 계산하며, 올림 처리합니다.',
+            ],
+        ],
+        'labels' => [
+            'words' => '단어',
+            'characters' => '글자',
+            'characters_no_spaces' => '공백 제외 글자',
+            'sentences' => '문장',
+            'paragraphs' => '단락',
+            'lines' => '줄',
+            'reading_time' => '읽기 시간',
+            'minutes' => ':count분',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML 뷰어',
+        'title' => 'XML 뷰어 온라인 - XML을 트리로 살펴보기',
+        'description' => '속성, 검색, 노드 경로를 포함해 XML을 접을 수 있는 트리로 보세요. 포맷팅과 유효성 검사도 지원합니다.',
+        'faq' => [
+            [
+                'question' => '제 XML이 서버로 전송되나요?',
+                'answer' => '아니요. XML은 브라우저 안에서 분석되어 트리로 표시됩니다.',
+            ],
+            [
+                'question' => '속성은 어떻게 표시되나요?',
+                'answer' => '속성은 @id처럼 @로 시작하는 키로 표시됩니다. 하위 요소와 섞여 있는 텍스트는 #text로 표시됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML 뷰어',
+        'title' => 'HTML 뷰어 온라인 - HTML 미리보기 및 보기 좋게 정리',
+        'description' => 'HTML을 붙여 넣으면 렌더링된 결과를 보고 들여쓰기가 정돈된 코드를 받을 수 있습니다. 스크립트는 차단되므로 미리보기는 안전합니다.',
+        'faq' => [
+            [
+                'question' => '제 HTML의 JavaScript가 실행되나요?',
+                'answer' => '아니요. 미리보기는 스크립트가 꺼진 샌드박스 프레임에서 표시되므로, 붙여 넣은 코드는 실행되거나 이 페이지에 접근할 수 없습니다.',
+            ],
+            [
+                'question' => '제 HTML이 업로드되나요?',
+                'answer' => '아니요. 포맷팅과 미리보기 모두 브라우저에서 이루어집니다.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS 검사기',
+        'title' => 'CSS 검사기 온라인 - CSS 오류 확인',
+        'description' => '알 수 없는 속성, 잘못된 값, 잘못된 선택자, 닫히지 않은 중괄호를 줄 번호와 함께 찾아냅니다.',
+        'faq' => [
+            [
+                'question' => '검사기는 무엇이 유효한지 어떻게 판단하나요?',
+                'answer' => '브라우저의 CSS 엔진에 확인을 요청합니다. 브라우저가 지원하지 않는 속성이나 값은 오류로 표시되므로, 결과는 최신 브라우저를 기준으로 합니다.',
+            ],
+            [
+                'question' => '공급업체 접두사가 붙은 속성은 왜 표시되나요?',
+                'answer' => '-moz-와 같은 접두사는 한 브라우저에서만 동작합니다. 현재 사용 중인 브라우저가 이를 인식하지 못하면 목록에 표시되므로, 여전히 필요한지 확인할 수 있습니다.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '브라우저에서 CSS를 검사할 수 없습니다.',
+            'missing_colon' => '"속성: 값" 형식이어야 하지만 ":text"이(가) 있습니다',
+            'empty_value' => '":property"에 값이 없습니다',
+            'unknown_property' => '알 수 없는 속성 ":property"',
+            'unknown_vendor_property' => '이 브라우저에서 지원하지 않는 공급업체 접두사 속성 ":property"',
+            'invalid_value' => '":property" 속성의 잘못된 값: :value',
+            'unknown_at_rule' => '알 수 없는 at-rule :name',
+            'missing_selector' => '규칙에 선택자가 없습니다',
+            'invalid_selector' => '잘못된 선택자 ":selector"',
+            'unexpected_brace' => '열린 블록이 없는 "}"가 예상치 못하게 나타났습니다',
+            'unexpected_text' => '예상치 못한 텍스트 ":text"',
+            'unclosed_block' => '여기서 열린 블록이 닫히지 않았습니다',
+            'valid' => '오류가 없습니다.',
+            'summary' => ':rules개 규칙과 :declarations개 선언을 검사했습니다.',
+            'found' => '문제 :count개 발견',
+            'line' => '줄 :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel을 HTML 표로 변환',
+        'title' => 'Excel을 HTML 표로 변환하는 온라인 도구',
+        'description' => 'Excel 또는 Google 스프레드시트에서 셀을 붙여 넣거나 CSV를 넣으면 실시간 미리보기와 함께 깔끔한 HTML 표를 만들어 드립니다.',
+        'faq' => [
+            [
+                'question' => '.xlsx 파일을 업로드할 수 있나요?',
+                'answer' => '직접은 안 됩니다. Excel에서 셀을 선택해 복사한 다음 여기에 붙여 넣으세요. CSV 파일을 열 수도 있습니다.',
+            ],
+            [
+                'question' => 'HTML은 이스케이프 처리되나요?',
+                'answer' => '네. 셀에 있는 <, & 같은 문자는 이스케이프 처리되므로, 표에는 붙여 넣은 내용이 그대로 표시됩니다.',
+            ],
+        ],
+        'labels' => [
+            'empty' => '행을 찾을 수 없습니다',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => '10진법, 16진법 변환기',
+        'title' => '16진법을 10진법으로, 10진법을 16진법 및 2진법으로 변환하는 도구',
+        'description' => '10진법, 16진법, 2진법, 8진법 사이에서 숫자를 변환합니다. 매우 큰 수와 음수도 처리할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '입력한 진법을 어떻게 알아내나요?',
+                'answer' => '접두사를 사용하세요. 16진법은 0x, 2진법은 0b, 8진법은 0o를 붙입니다. 접두사가 없으면 숫자만 있는 경우 10진법으로, A~F 문자가 있으면 16진법으로 인식합니다. \'From\'에서 진법을 직접 선택할 수도 있습니다.',
+            ],
+            [
+                'question' => '입력 크기에 제한이 있나요?',
+                'answer' => '실질적인 제한은 없습니다. 숫자는 큰 정수(big integer)로 처리되므로 모든 자릿수가 그대로 유지됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '올바른 숫자가 아닙니다: :value',
+            'decimal' => '10진법',
+            'hex' => '16진법',
+            'binary' => '2진법',
+            'octal' => '8진법',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM을 PX로 변환기',
+        'title' => 'REM을 PX로, PX를 REM으로 변환하는 도구',
+        'description' => '기준 글꼴 크기를 지정해 rem을 px로, px를 rem으로 변환합니다. 단일 값과 CSS 블록 전체를 모두 처리할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '기준 글꼴 크기는 얼마로 설정해야 하나요?',
+                'answer' => '브라우저의 기본값은 16px이므로 1rem = 16px입니다. 사이트의 html 요소에 다른 글꼴 크기를 지정했다면 그 값으로 바꾸세요.',
+            ],
+            [
+                'question' => 'CSS를 붙여 넣을 수 있나요?',
+                'answer' => '네. 텍스트에 있는 모든 rem 값(반대 방향으로 변환할 때는 px 값)이 변환되고 나머지 내용은 그대로 유지됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => '기준 글꼴 크기는 0보다 커야 합니다',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => '색상 음영 생성기',
+        'title' => 'HEX 색상으로 틴트, 셰이드, 톤을 만드는 도구',
+        'description' => 'HEX, RGB 또는 HSL 색상의 틴트, 셰이드, 톤을 10% 단위로 만듭니다. 색상 견본을 클릭하면 복사됩니다.',
+        'faq' => [
+            [
+                'question' => '틴트, 셰이드, 톤의 차이는 무엇인가요?',
+                'answer' => '틴트는 흰색을, 셰이드는 검은색을, 톤은 회색을 섞은 색입니다. 각 행은 입력한 색에서 순수한 혼합색까지 10% 단위로 변합니다.',
+            ],
+            [
+                'question' => '어떤 색상 형식을 입력할 수 있나요?',
+                'answer' => 'HEX(#3b82f6), rgb(), hsl(), oklch()를 입력할 수 있습니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '올바른 색상이 아닙니다. #3b82f6, rgb(59 130 246) 또는 hsl(217 91% 60%)를 입력해 보세요.',
+            'tints' => '틴트',
+            'shades' => '셰이드',
+            'tones' => '색상 농도',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => '이미지를 Base64로',
+        'title' => 'Base64 이미지 변환기 온라인',
+        'description' => '이미지를 Base64 데이터 URL, CSS 배경, HTML img 태그 또는 Markdown으로 변환합니다. 오프라인에서도 작동합니다.',
+        'faq' => [
+            [
+                'question' => '제 이미지가 업로드되나요?',
+                'answer' => '아니요. 파일은 브라우저에서만 읽히며 사용자의 기기를 벗어나지 않습니다.',
+            ],
+            [
+                'question' => '이미지를 Base64로 인라인해야 하는 경우는 언제인가요?',
+                'answer' => '작은 아이콘이나 이미지의 경우 요청 횟수를 줄일 수 있습니다. Base64는 원본 파일보다 약 1/3 정도 크므로, 큰 이미지는 일반 파일로 계속 사용하세요.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '이 파일을 이미지로 읽을 수 없습니다',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64를 이미지로',
+        'title' => 'Base64 이미지 디코더 온라인',
+        'description' => 'Base64 또는 데이터 URL을 붙여넣으면 이미지를 미리 보고, 크기를 확인하고, 파일로 다운로드할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => 'data:image/... 접두사가 필요한가요?',
+                'answer' => '아니요. 순수한 Base64만 입력해도 됩니다. 이미지 형식은 파일 앞부분의 바이트를 기준으로 자동 감지됩니다.',
+            ],
+            [
+                'question' => '어떤 형식을 지원하나요?',
+                'answer' => '브라우저에서 표시할 수 있는 한 PNG, JPEG, GIF, WebP, SVG, BMP, ICO, AVIF를 지원합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '올바른 Base64가 아닙니다',
+            'not_image' => '이 Base64에는 브라우저에서 표시할 수 있는 이미지가 없습니다',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => '이진수를 텍스트로',
+        'title' => '이진수 텍스트 & ASCII 변환기 온라인',
+        'description' => '이진수, 16진수, 8진수 또는 10진수 ASCII 코드를 텍스트로 변환하고 다시 되돌릴 수 있습니다. UTF-8과 이모지를 지원합니다.',
+        'faq' => [
+            [
+                'question' => '10진수 형식은 무엇을 하나요?',
+                'answer' => '"Hi"를 나타내는 72 105처럼 문자 코드를 읽고 씁니다. 영어 텍스트는 ASCII 코드를, 그 밖의 문자는 유니코드 코드 포인트를 사용합니다.',
+            ],
+            [
+                'question' => '바이트 사이에 공백이 필요한가요?',
+                'answer' => '아니요. 0100100001101001처럼 길게 이어진 값도 8비트 바이트 단위로 자동 분리됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token"은(는) 이 형식에서 사용할 수 없습니다',
+            'byte_range' => '":token"은(는) 1바이트(255)를 초과합니다',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => '텍스트 암호화 & 복호화',
+        'title' => 'AES-256으로 텍스트 암호화 및 복호화 온라인',
+        'description' => '비밀번호로 텍스트를 AES-256-GCM 방식으로 암호화한 뒤, 같은 비밀번호로 복호화합니다.',
+        'faq' => [
+            [
+                'question' => '암호화 강도는 어느 정도인가요?',
+                'answer' => 'AES-256-GCM을 사용합니다. 키는 PBKDF2-SHA-256 방식으로 비밀번호와 무작위 솔트를 이용해 250,000번 반복하여 만들어지므로, 긴 비밀번호를 사용하는 것이 가장 중요합니다.',
+            ],
+            [
+                'question' => '결과가 매번 다른 이유는 무엇인가요?',
+                'answer' => '암호화할 때마다 새로운 무작위 솔트와 IV를 사용하므로, 같은 텍스트라도 결과가 같지 않습니다. 어떤 결과든 복호화할 수 있습니다.',
+            ],
+            [
+                'question' => '다른 도구로 만든 텍스트도 복호화할 수 있나요?',
+                'answer' => '이 도구로 만든 텍스트만 가능합니다. 다른 도구는 서로 다른 형식을 사용합니다.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '이 브라우저에서는 암호화를 지원하지 않습니다. 보안(https) 페이지를 사용하세요.',
+            'password_required' => '비밀번호를 입력하세요',
+            'invalid' => '이 도구로 암호화된 텍스트가 아닙니다',
+            'wrong_password' => '비밀번호가 틀렸거나 텍스트가 변경되었습니다',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => '랜덤 이모지 생성기',
+        'title' => '랜덤 이모지 생성기 - 이모지 무작위 뽑기',
+        'description' => '모든 카테고리에서 무작위 이모지를 뽑거나, 스마일리, 동물, 음식, 국기 등 원하는 카테고리만 골라 뽑아 보세요.',
+        'faq' => [
+            [
+                'question' => '뽑힌 이모지는 정말 무작위인가요?',
+                'answer' => '네. 브라우저의 안전한 난수 생성기를 사용합니다.',
+            ],
+            [
+                'question' => '일부 이모지가 다르게 보이는 이유는 무엇인가요?',
+                'answer' => '이모지 모양은 운영체제마다 고유한 글꼴로 그려지기 때문에 Apple, Android, Windows에서 조금씩 다르게 보입니다.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => '숫자를 글자로 변환',
+        'title' => '숫자를 글자로 바꿔 주는 온라인 변환기',
+        'description' => '영어, 스페인어, 베트남어, 일본어로 숫자를 소수점까지 글자로 풀어 써 보세요.',
+        'faq' => [
+            [
+                'question' => '얼마나 큰 숫자까지 글자로 바꿀 수 있나요?',
+                'answer' => '최대 30자리까지 가능하며, 소수점 자릿수는 제한이 없습니다.',
+            ],
+            [
+                'question' => '소수점은 어떻게 읽나요?',
+                'answer' => '소수점 뒤의 숫자는 한 자리씩 읽습니다. 예를 들어 3.14는 "three point one four"로 읽습니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'too_large' => '숫자는 최대 :digits자리까지 입력할 수 있습니다',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML 검사기',
+        'title' => 'TOML 검사기 온라인 - TOML 문법 확인',
+        'description' => 'Cargo.toml이나 pyproject.toml 같은 TOML 파일의 문법 오류를 정확한 줄과 열 위치와 함께 확인하세요.',
+        'faq' => [
+            [
+                'question' => '어떤 TOML 버전을 지원하나요?',
+                'answer' => 'TOML 1.0을 지원합니다. Cargo, Poetry, uv 등 대부분의 도구가 사용하는 현재 버전입니다.',
+            ],
+            [
+                'question' => '제 파일이 서버에 업로드되나요?',
+                'answer' => '아니요. 파일은 브라우저에서 바로 분석됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 TOML',
+            'location' => '줄 :line, 열 :column',
+            'valid' => '올바른 TOML입니다.',
+            'summary' => ':tables개의 테이블과 :keys개의 키가 있습니다.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript 검사기',
+        'title' => 'JavaScript 검사기 온라인 - JS 문법 확인',
+        'description' => 'JavaScript 문법 오류를 정확한 줄과 열 위치와 함께 찾아 드립니다. 코드는 분석만 하며 실행하지 않습니다.',
+        'faq' => [
+            [
+                'question' => '제 코드가 실행되나요?',
+                'answer' => '아니요. acorn 파서로 분석만 하므로 코드가 실행되지 않습니다.',
+            ],
+            [
+                'question' => '버그나 코딩 스타일도 검사하나요?',
+                'answer' => '아니요. 괄호, 쉼표, 키워드 등 문법만 검사합니다. 버그나 스타일 문제는 ESLint 같은 린터가 찾아 줍니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 JavaScript',
+            'location' => '줄 :line, 열 :column',
+            'valid' => '문법 오류가 없습니다.',
+            'summary' => ':type로 분석했으며 최상위 문이 :statements개 있습니다.',
+            'module' => '모듈',
+            'script' => '스크립트',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua 뷰티파이어',
+        'title' => 'Lua 뷰티파이어 & 포매터 온라인',
+        'description' => '일관된 들여쓰기와 간격으로 Lua 코드를 정리합니다. 널리 쓰이는 Lua 포매터인 StyLua를 사용합니다.',
+        'faq' => [
+            [
+                'question' => '어떤 Lua 버전을 지원하나요?',
+                'answer' => 'Lua 5.1부터 5.4까지와 Luau(Roblox)를 지원합니다.',
+            ],
+            [
+                'question' => '제 코드가 업로드되나요?',
+                'answer' => '아니요. StyLua는 WebAssembly로 브라우저에서 실행되므로 코드는 사용자의 기기에 그대로 남습니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua를 정리할 수 없습니다',
+            'location' => '줄 :line, 열 :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON을 JSONL로 변환기',
+        'title' => 'JSON을 JSONL(JSON Lines)로 변환하기 온라인',
+        'description' => 'JSON 배열을 한 줄에 객체 하나씩 있는 JSON Lines로 바꾸거나, JSONL을 다시 JSON 배열로 바꿀 수 있습니다.',
+        'faq' => [
+            [
+                'question' => 'JSONL이란 무엇인가요?',
+                'answer' => 'JSON Lines는 한 줄에 JSON 값 하나씩 담는 텍스트 형식입니다. 한 줄씩 읽을 수 있어서 로그, 데이터 내보내기, 머신러닝 데이터셋에 많이 쓰입니다.',
+            ],
+            [
+                'question' => 'JSON이 배열이 아니면 어떻게 되나요?',
+                'answer' => '객체 하나는 한 줄이 됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 JSON',
+            'location' => '줄 :line, 열 :column',
+            'invalid_line' => '줄 :line에 잘못된 JSON이 있습니다',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML을 JSON으로 변환기',
+        'title' => 'TOML을 JSON으로 변환하기 온라인',
+        'description' => 'TOML 설정 파일을 JSON으로 변환합니다. 테이블, 테이블 배열, 날짜를 모두 지원합니다.',
+        'faq' => [
+            [
+                'question' => 'TOML의 날짜는 어떻게 변환되나요?',
+                'answer' => 'JSON에는 날짜 타입이 없으므로, 날짜와 시간은 ISO 8601 문자열로 변환됩니다.',
+            ],
+            [
+                'question' => '제 파일이 업로드되나요?',
+                'answer' => '아니요. 변환은 브라우저에서 실행됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 TOML',
+            'location' => '줄 :line, 열 :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON을 TOML로 변환기',
+        'title' => 'JSON을 TOML로 변환하기 온라인',
+        'description' => '설정 파일을 위해 JSON을 TOML로 변환합니다. 중첩된 객체는 테이블이 됩니다.',
+        'faq' => [
+            [
+                'question' => 'null 값은 어떻게 되나요?',
+                'answer' => 'TOML에는 null이 없으므로, 값이 null인 키는 제외됩니다.',
+            ],
+            [
+                'question' => 'JSON은 왜 객체여야 하나요?',
+                'answer' => 'TOML 문서는 항상 키의 테이블이므로, JSON의 최상위는 배열이나 단일 값이 아니라 객체여야 합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '잘못된 JSON',
+            'location' => '줄 :line, 열 :column',
+            'needs_object' => '최상위는 JSON 객체여야 합니다. 예: {"name": "app"}',
+            'cannot_convert' => 'TOML로 변환할 수 없습니다',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML을 JSX로 변환기',
+        'title' => 'React용 HTML을 JSX로 변환기',
+        'description' => 'React를 위해 HTML을 JSX로 변환합니다. className, htmlFor, style 객체, camelCase 속성, 자체 닫힘 태그를 지원합니다.',
+        'faq' => [
+            [
+                'question' => '무엇이 바뀌나요?',
+                'answer' => 'class는 className으로, for는 htmlFor로 바뀌고, 인라인 스타일은 객체가 되며, tabindex 같은 속성은 camelCase로 바뀝니다. 빈 태그는 자체 닫힘 태그가 되고, 주석은 JSX 주석이 됩니다.',
+            ],
+            [
+                'question' => 'HTML이 실행되나요?',
+                'answer' => '아니요. 비활성 template 안에서 파싱되므로 스크립트와 이벤트 핸들러는 실행되지 않습니다.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => '마크다운 표 생성기',
+        'title' => '엑셀 또는 CSV로 마크다운 표 생성기',
+        'description' => '엑셀, 구글 시트 또는 CSV에서 셀을 붙여넣으면 줄이 깔끔하게 정렬된 마크다운 표를 만들어 드립니다.',
+        'faq' => [
+            [
+                'question' => '이 표는 어디에서 사용할 수 있나요?',
+                'answer' => 'GitHub, GitLab, Notion, Obsidian과 GitHub 플레이버 마크다운 표를 지원하는 모든 곳에서 사용할 수 있습니다.',
+            ],
+            [
+                'question' => '셀에 있는 | 문자는 어떻게 되나요?',
+                'answer' => '표가 깨지지 않도록 \\|로 이스케이프됩니다.',
+            ],
+        ],
+        'labels' => [
+            'empty' => '행을 찾을 수 없습니다',
+            'column' => '열 :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX 표 생성기',
+        'title' => '엑셀 또는 CSV로 LaTeX 표 생성기',
+        'description' => '스프레드시트나 CSV에서 셀을 붙여넣으면 특수문자를 이스케이프 처리한 LaTeX tabular를 만들어 드립니다.',
+        'faq' => [
+            [
+                'question' => '특수문자도 처리되나요?',
+                'answer' => '네. 표가 컴파일되도록 &, %, $, #, _ 같은 문자는 이스케이프됩니다.',
+            ],
+            [
+                'question' => '테두리를 없앨 수 있나요?',
+                'answer' => '네. 테두리 옵션을 끄면 머리글 아래에 선이 하나만 있는 깔끔한 표가 만들어집니다.',
+            ],
+        ],
+        'labels' => [
+            'empty' => '행을 찾을 수 없습니다',
+            'caption' => '표 캡션',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => '인치-픽셀 변환기',
+        'title' => '인치-픽셀 변환기 (픽셀-인치 변환도 가능)',
+        'description' => '어떤 DPI에서든 인치를 픽셀로, 또 픽셀을 인치로 변환합니다. 화면, 인쇄, 이미지 크기에 활용하세요.',
+        'faq' => [
+            [
+                'question' => '어떤 DPI를 사용해야 하나요?',
+                'answer' => 'CSS와 대부분의 화면은 96, 구형 Mac과 일부 디자인 도구는 72, 인쇄는 300을 사용합니다.',
+            ],
+            [
+                'question' => '여러 값을 한 번에 변환할 수 있나요?',
+                'answer' => '네. 한 줄에 값 하나씩 입력하세요.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI는 0보다 커야 합니다',
+            'invalid' => '숫자가 아닙니다: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => '로마 숫자 변환기',
+        'title' => '로마 숫자 변환기 & 타투용 날짜 변환기',
+        'description' => '숫자를 로마 숫자로, 또 로마 숫자를 숫자로 변환하고, 타투나 각인에 쓰는 날짜를 로마 숫자로 바꿔 드립니다.',
+        'faq' => [
+            [
+                'question' => '날짜를 로마 숫자로 어떻게 쓰나요?',
+                'answer' => '점, 슬래시 또는 대시로 구분해 12.25.2020처럼 입력하세요. 각 부분이 변환되고 구분자는 그대로 유지됩니다: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => '가장 큰 숫자는 얼마인가요?',
+                'answer' => '3999(MMMCMXCIX)이며, 표준 로마 숫자로 표현할 수 있는 가장 큰 수입니다.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value은(는) 범위를 벗어났습니다. 로마 숫자는 1부터 3999까지입니다.',
+            'invalid' => '숫자도 로마 숫자도 아닙니다: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => '재생 속도 계산기',
+        'title' => '동영상 및 팟캐스트용 재생 속도 계산기',
+        'description' => '1.25×, 1.5×, 2× 또는 원하는 다른 속도로 재생하면 동영상, 강의, 팟캐스트가 얼마나 걸리는지 알아보세요.',
+        'faq' => [
+            [
+                'question' => '어떤 시간 형식을 입력할 수 있나요?',
+                'answer' => '1:23:45, 23:45, 초 단위 숫자, 또는 1h 20m 30s 형식입니다.',
+            ],
+            [
+                'question' => '재생 목록의 총 시간을 계산할 수 있나요?',
+                'answer' => '한 줄에 하나씩 재생 시간을 입력하면 각각을 새 속도로 재생했을 때의 시간을 보여 드립니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '재생 시간이 아닙니다: :value',
+            'saves' => ':time 절약',
+            'adds' => ':time 추가',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON 여러 줄 문자열',
+        'title' => 'JSON 여러 줄 문자열 변환기 - JSON용 텍스트 이스케이프',
+        'description' => '여러 줄 텍스트를 \\n과 이스케이프된 따옴표가 포함된 JSON 문자열로 바꾸거나, JSON 문자열을 다시 텍스트로 바꿉니다.',
+        'faq' => [
+            [
+                'question' => 'JSON 문자열에서 줄바꿈을 쓸 수 없는 이유는 무엇인가요?',
+                'answer' => 'JSON은 문자열 안에 줄바꿈 문자를 직접 넣는 것을 허용하지 않습니다. 줄바꿈은 \\n으로, 따옴표는 \\"로 써야 합니다.',
+            ],
+            [
+                'question' => '다시 변환할 수 있나요?',
+                'answer' => '네. 디코드를 선택하거나 바꾸기를 누르면 JSON 문자열을 일반 텍스트로 되돌릴 수 있습니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '올바른 JSON 문자열이 아닙니다',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => '여러 줄을 한 줄로 변환',
+        'title' => '여러 줄을 한 줄로 변환기 - 온라인에서 줄 합치기',
+        'description' => '여러 줄을 공백, 쉼표 또는 원하는 구분자로 구분하여 한 줄로 합칩니다.',
+        'faq' => [
+            [
+                'question' => '쉼표로 구분된 목록을 만들 수 있나요?',
+                'answer' => '네. 구분자로 쉼표 또는 쉼표 + 공백을 선택하세요.',
+            ],
+            [
+                'question' => '줄 공백 제거는 무엇을 하나요?',
+                'answer' => '각 줄의 앞뒤 공백을 제거하고 빈 줄을 삭제합니다.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => '작은 글씨 생성기',
+        'title' => '작은 글씨 생성기 - ᴛɪɴʏ 텍스트, 위첨자 & 아래첨자',
+        'description' => '작은 대문자, 위첨자, 아래첨자 문자로 작은 글씨를 만들어 어디에나 붙여넣으세요.',
+        'faq' => [
+            [
+                'question' => '일부 글자가 그대로인 이유는 무엇인가요?',
+                'answer' => '유니코드에는 모든 글자의 작은 버전이 있는 것은 아니며, 특히 아래첨자는 더 그렇습니다. 이런 글자는 원래 모양 그대로 유지됩니다.',
+            ],
+            [
+                'question' => '어디에서 사용할 수 있나요?',
+                'answer' => '소셜 미디어 소개글, 사용자 이름, 채팅, 문서 등에서 사용할 수 있습니다. 글꼴이 아니라 일반 유니코드 텍스트입니다.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => '작은 대문자',
+            'superscript' => '위첨자',
+            'subscript' => '아래첨자',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => '세로 글쓰기 생성기',
+        'title' => '세로 글쓰기 생성기 - 위에서 아래로 텍스트 쓰기',
+        'description' => '텍스트를 위에서 아래로 세로로 씁니다. 각 줄은 왼쪽에서 오른쪽 또는 오른쪽에서 왼쪽으로 이어지는 열이 됩니다.',
+        'faq' => [
+            [
+                'question' => '여러 열은 어떻게 만드나요?',
+                'answer' => '각 열은 입력란의 한 줄에 따로 적으세요.',
+            ],
+            [
+                'question' => '일본어와 중국어에도 작동하나요?',
+                'answer' => '네. 전통적인 세로쓰기 배열을 원하면 오른쪽에서 왼쪽을 선택하세요.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => '글리치 텍스트 생성기',
+        'title' => '글리치 텍스트 생성기 - 으스스한 잘고 (Zalgo) 텍스트',
+        'description' => '유니코드 결합 기호를 겹겹이 쌓아 텍스트를 으스스한 글리치(잘고) 텍스트로 바꿔 보세요. 어디든 복사해서 붙여 넣을 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '글리치 텍스트는 어떻게 작동하나요?',
+                'answer' => '각 글자의 위, 가운데, 아래에 유니코드 결합 기호가 추가됩니다. 이 기호들이 겹겹이 쌓이면서 주변 줄까지 넘쳐 퍼집니다.',
+            ],
+            [
+                'question' => '어디서나 제대로 보이나요?',
+                'answer' => '대부분의 앱에서는 보이지만, 일부 사이트는 결합 기호를 제한하거나 제거합니다. 가장 좋은 결과를 원하면 낮음 강도를 사용하세요.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => '가독성 점수',
+        'title' => '플레시-킨케이드 학년 수준 및 가독성 계산기',
+        'description' => '영어 텍스트의 플레시 읽기 쉬움 점수와 플레시-킨케이드 학년 수준을 확인하세요.',
+        'faq' => [
+            [
+                'question' => '좋은 점수는 어느 정도인가요?',
+                'answer' => '일반 독자를 위해서는 읽기 쉬움 점수 60 이상, 또는 학년 수준 8 이하를 목표로 하세요.',
+            ],
+            [
+                'question' => '다른 언어에도 사용할 수 있나요?',
+                'answer' => '이 공식들은 영어를 위해 만들어졌습니다. 다른 언어의 결과는 신뢰할 수 없습니다.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => '영어 텍스트를 입력하세요',
+            'reading_ease' => '플레시 읽기 쉬움',
+            'grade_level' => '플레시-킨케이드 학년 수준',
+            'sentences' => '문장',
+            'words' => '단어',
+            'syllables' => '음절',
+            'words_per_sentence' => '문장당 단어 수',
+            'syllables_per_word' => '단어당 음절 수',
+            'very_easy' => '매우 쉬움',
+            'easy' => '쉬움',
+            'fairly_easy' => '비교적 쉬움',
+            'standard' => '일반 영어',
+            'fairly_difficult' => '비교적 어려움',
+            'difficult' => '어려움',
+            'very_difficult' => '매우 어려움',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => '무작위 색상 생성기',
+        'title' => '무작위 색상 생성기 - HEX, RGB & HSL',
+        'description' => 'HEX, RGB 또는 HSL 형식의 무작위 색상을 생성하세요. 원하는 색에서 시작하거나 파스텔, 선명한 색, 어두운 색 계열만 골라 생성할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '색상은 어떻게 고르나요?',
+                'answer' => '색조, 채도, 명도는 선택한 색 계열의 범위 안에서 무작위로 정해집니다.',
+            ],
+            [
+                'question' => '색상 하나만 복사할 수 있나요?',
+                'answer' => '네. 색상 견본을 클릭하면 그 값이 복사됩니다.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => '메모하기 쉬운 비밀번호 생성기',
+        'title' => '메모하기 쉬운 비밀번호 생성기 - 무작위 패스프레이즈',
+        'description' => '기억하고 입력하기 쉬운 무작위 단어로 이루어진 강력한 비밀번호를 만들어 보세요.',
+        'faq' => [
+            [
+                'question' => '이 비밀번호는 안전한가요?',
+                'answer' => '네, 충분히 길다면 안전합니다. 단어 하나마다 약 8.8비트의 무작위성이 더해지며, 숫자가 포함된 5개 단어는 약 51비트를 제공합니다. 중요한 계정에는 6개 이상의 단어를 사용하세요.',
+            ],
+            [
+                'question' => '비밀번호가 어디론가 전송되나요?',
+                'answer' => '아니요. 브라우저의 안전한 난수 생성기를 사용해 브라우저 안에서 만들어집니다.',
+            ],
+        ],
+        'labels' => [
+            'strength' => '각 비밀번호에는 약 :bits비트의 무작위성이 있습니다.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => '사용자 이름 생성기',
+        'title' => '게임 & Twitch용 무작위 사용자 이름 생성기',
+        'description' => '게임, Twitch, 소셜 미디어 또는 테스트 계정에 사용할 고유한 사용자 이름을 생성하세요.',
+        'faq' => [
+            [
+                'question' => '이름은 어떻게 만들어지나요?',
+                'answer' => '무작위 형용사와 명사를 조합하며, 더 고유한 이름이 되도록 선택적으로 숫자를 붙일 수 있습니다.',
+            ],
+            [
+                'question' => '이 이름들을 사용할 수 있나요?',
+                'answer' => '이름은 무작위로 만들어지므로, 사용하려는 사이트에서 직접 확인하세요.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => '예/아니요 생성기',
+        'title' => '예/아니요 생성기 - 무작위 결정 도구',
+        'description' => '결정하기 어려우신가요? 무작위로 \'예\' 또는 \'아니요\' 답을 받아보세요. \'아마도\'를 선택 항목으로 포함할 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '답변이 정말 무작위인가요?',
+                'answer' => '네. 각 답변은 같은 확률로 선택되며, 브라우저의 안전한 난수 생성기를 사용합니다.',
+            ],
+            [
+                'question' => '\'아마도\' 답변도 나오나요?',
+                'answer' => '네. \'"아마도" 포함\' 옵션을 켜 주세요.',
+            ],
+        ],
+        'labels' => [
+            'yes' => '예',
+            'no' => '아니요',
+            'maybe' => '아마도',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => '진실 혹은 도전 생성기',
+        'title' => '진실 혹은 도전 생성기 - 무작위 질문과 도전 과제',
+        'description' => '파티와 게임 나이트를 위한 무작위 진실 질문과 도전 과제를 받아보세요. 가족이 함께 즐길 수 있습니다.',
+        'faq' => [
+            [
+                'question' => '질문들은 가족이 함께 즐기기에 적절한가요?',
+                'answer' => '네. 모든 질문과 도전 과제는 친구와 가족이 함께 즐기기에 적합합니다.',
+            ],
+            [
+                'question' => '질문은 어떤 언어로 되어 있나요?',
+                'answer' => '질문과 도전 과제는 영어로 되어 있습니다.',
+            ],
+        ],
+        'labels' => [
+            'truth' => '진실',
+            'dare' => '도전',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => '무작위 빠른 발음 놀이',
+        'title' => '무작위 빠른 발음 놀이(텅 트위스터) 생성기',
+        'description' => '발음 연습이나 친구에게 도전하기 위해 무작위로 고른 영어 고전 빠른 발음 문장을 받아보세요.',
+        'faq' => [
+            [
+                'question' => '이것들은 어떻게 사용하나요?',
+                'answer' => '각 문장을 세 번씩, 매번 더 빠르게 말해 보세요. 말하기 연습이나 발표 전 준비 운동에 아주 좋습니다.',
+            ],
+            [
+                'question' => '이것들은 어떤 언어로 되어 있나요?',
+                'answer' => '이것들은 고전적인 영어 빠른 말 놀이(텅 트위스터)입니다.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => '랜덤 속담 생성기',
+        'title' => '랜덤 속담 생성기 - 영어 속담',
+        'description' => '영감, 교훈 또는 글쓰기 주제를 위해 전통적인 영어 속담을 무작위로 받아보세요.',
+        'faq' => [
+            [
+                'question' => '속담은 어디에서 왔나요?',
+                'answer' => '이것들은 널리 알려진 영어권 전통 격언입니다.',
+            ],
+            [
+                'question' => '다른 속담을 받을 수 있나요?',
+                'answer' => '네. 새로운 속담을 보려면 생성 버튼을 클릭하세요.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => '랜덤 퀴즈 생성기',
+        'title' => '답과 함께 보는 랜덤 퀴즈 질문',
+        'description' => '퀴즈나 게임의 밤을 위해 답이 있는 무작위 일반 상식 퀴즈 질문을 받아보세요.',
+        'faq' => [
+            [
+                'question' => '어떤 주제가 포함되나요?',
+                'answer' => '과학, 지리, 자연, 인체, 숫자 등이 포함됩니다.',
+            ],
+            [
+                'question' => '질문은 어떤 언어로 되어 있나요?',
+                'answer' => '질문은 영어로 되어 있습니다.',
+            ],
+        ],
+        'labels' => [
+            'question' => '질문',
+            'answer' => '답',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => '랜덤 단어 생성기',
+        'title' => '랜덤 단어 생성기 - 명사, 프랑스어 & 스페인어 단어',
+        'description' => '영어 명사, 형용사, 동사 또는 뜻이 함께 나오는 프랑스어와 스페인어 단어를 무작위로 받아보세요.',
+        'faq' => [
+            [
+                'question' => '랜덤 단어는 어디에 활용할 수 있나요?',
+                'answer' => '그림 그리기 주제, 글쓰기 아이디어, 단어 게임, 이름 짓기, 언어 연습에 활용할 수 있습니다.',
+            ],
+            [
+                'question' => '프랑스어와 스페인어 단어에도 번역이 있나요?',
+                'answer' => '네. 각 단어 옆 괄호 안에 영어 뜻이 표시됩니다.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => '랜덤 일본 이름 생성기',
+        'title' => '한자가 포함된 랜덤 일본 이름 생성기',
+        'description' => '흔한 성과 이름을 사용해, 한자로 된 무작위 일본 이름과 로마자 읽기를 받아보세요.',
+        'faq' => [
+            [
+                'question' => '실제 일본 이름인가요?',
+                'answer' => '네. 흔한 일본 성과 인기 있는 이름을 조합한 것입니다.',
+            ],
+            [
+                'question' => '성이 왜 먼저 나오나요?',
+                'answer' => '일본에서는 성이 먼저 옵니다. 괄호 안의 로마자는 영어에서 흔히 쓰는 이름-성 순서를 따릅니다.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => '판타지 이름 생성기',
+        'title' => '판타지 이름 생성기 - 드워프, 마법사, 뱀파이어 & D&D 이름',
+        'description' => '엘프, 드워프, 마법사, 뱀파이어, 드래곤본, 티플링, 신 등 판타지 캐릭터의 이름을 만들어 보세요.',
+        'faq' => [
+            [
+                'question' => '이름이 겹치지 않나요?',
+                'answer' => '음절과 칭호를 조합해 만들기 때문에 매번 새로운 조합을 얻을 수 있습니다.',
+            ],
+            [
+                'question' => '게임이나 책에 이 이름을 사용해도 되나요?',
+                'answer' => '네. 이름은 자동으로 생성된 것이므로 자유롭게 사용하셔도 됩니다.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => '장소 이름 생성기',
+        'title' => '판타지 마을, 왕국 & 학교 이름 생성기',
+        'description' => '마을, 왕국, 명소, 마법 학교와 학교의 이름을 생성하고 이야기 배경 아이디어도 얻으세요.',
+        'faq' => [
+            [
+                'question' => '이야기 배경이란 무엇인가요?',
+                'answer' => '이야기가 펼쳐지는 장소에 대한 한 줄짜리 아이디어입니다. 예를 들어 백 년 동안 비가 내리지 않은 떠다니는 도시 같은 것입니다.',
+            ],
+            [
+                'question' => '게임이나 책에 이 이름을 사용해도 되나요?',
+                'answer' => '네. 생성된 이름이므로 자유롭게 사용하셔도 됩니다.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => '책 제목 생성기',
+        'title' => '책 제목 생성기 - 판타지, 미스터리, 로맨스 & SF',
+        'description' => '판타지, 미스터리, 로맨스, SF, 스릴러 이야기를 위한 책 제목 아이디어를 얻으세요.',
+        'faq' => [
+            [
+                'question' => '이 제목들은 실제 책의 제목인가요?',
+                'answer' => '아닙니다. 템플릿으로 만든 제목이며, 짧은 제목은 우연히 기존 책과 같을 수도 있습니다.',
+            ],
+            [
+                'question' => '장르를 선택할 수 있나요?',
+                'answer' => '네. 원하는 장르를 고르거나 섞어서 보려면 \'전체\'를 선택하세요.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => '할로윈 의상 생성기',
+        'title' => '무작위 할로윈 의상 아이디어 생성기',
+        'description' => '한 사람이나 단체를 위한 무작위 할로윈 의상 아이디어를 얻으세요.',
+        'faq' => [
+            [
+                'question' => '어떤 종류의 아이디어를 주나요?',
+                'answer' => '반전 요소와 고전 캐릭터를 조합한 아이디어입니다. 예를 들어 디스코 드라큘라나 졸린 미라 같은 것입니다.',
+            ],
+            [
+                'question' => '단체 의상도 있나요?',
+                'answer' => '네. \'단체 의상\'을 켜면 친구나 가족을 위한 아이디어를 얻을 수 있습니다.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => '무작위 스포츠 생성기',
+        'title' => '무작위 스포츠 생성기',
+        'description' => '게임, 체육 수업, 그림 주제 또는 새로운 도전을 위해 무작위로 스포츠를 골라 보세요.',
+        'faq' => [
+            [
+                'question' => '스포츠는 몇 가지인가요?',
+                'answer' => '양궁부터 요가까지 60개가 넘습니다.',
+            ],
+            [
+                'question' => '같은 종목이 반복되지 않게 고를 수 있나요?',
+                'answer' => '네. 목록마다 같은 스포츠가 반복되지 않습니다.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => '길이 변환기',
+        'title' => '길이 변환기: 미터, 피트, 인치, 마일 등',
+        'description' => '미터법과 야드파운드법 길이를 서로 변환하세요: 밀리미터, 센티미터, 미터, 킬로미터, 인치, 피트, 야드, 마일, 해리.',
+        'faq' => [
+            [
+                'question' => '1인치는 몇 센티미터인가요?',
+                'answer' => '정확히 2.54cm입니다. 1인치는 1959년부터 25.4mm로 정의되어 있습니다.',
+            ],
+            [
+                'question' => '한 목록에서 단위를 섞어 쓸 수 있나요?',
+                'answer' => '네. 6 ft나 12 in처럼 숫자 뒤에 단위를 붙이면 그 줄은 해당 단위에서 변환됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위: :value',
+            'unknown_unit' => '변환할 단위와 바꿀 단위를 선택하세요',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => '무게 변환기',
+        'title' => '무게 변환기: 킬로그램, 파운드, 온스, 스톤 등',
+        'description' => '그램, 킬로그램, 톤, 온스, 파운드, 스톤, 미국 및 영국 톤, 캐럿 사이의 무게와 질량을 변환하세요.',
+        'faq' => [
+            [
+                'question' => '1킬로그램은 몇 파운드인가요?',
+                'answer' => '약 2.2046입니다. 1파운드는 정확히 0.45359237 kg입니다.',
+            ],
+            [
+                'question' => '미국 톤과 영국 톤의 차이는 무엇인가요?',
+                'answer' => '미국(쇼트) 톤은 2,000 lb, 약 907 kg입니다. 영국(롱) 톤은 2,240 lb, 약 1,016 kg입니다. 미터법 톤(메트릭 톤)은 1,000 kg입니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위: :value',
+            'unknown_unit' => '변환할 단위와 변환 결과의 단위를 선택하세요',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => '부피 변환기',
+        'title' => '부피 변환기: 리터, 갤런, 컵, 액량 온스 등',
+        'description' => '밀리리터, 리터, 세제곱미터, 티스푼, 테이블스푼, 컵, 파인트, 쿼트, 미국 및 영국 갤런 사이의 액체 및 요리 부피를 변환합니다.',
+        'faq' => [
+            [
+                'question' => '미국 갤런과 영국 갤런은 같은가요?',
+                'answer' => '아닙니다. 미국 갤런은 약 3.785 L이고, 영국(임페리얼) 갤런은 약 4.546 L입니다. 파인트와 액량 온스도 다르므로 알맞은 단위를 선택하세요.',
+            ],
+            [
+                'question' => '사용되는 컵은 어떤 컵인가요?',
+                'answer' => '미국 관습 단위의 컵으로, 미국 갤런의 1/16이며 약 236.6 mL입니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위: :value',
+            'unknown_unit' => '변환할 단위와 변환 결과의 단위를 선택하세요',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => '넓이 변환기',
+        'title' => '넓이 변환기: 제곱미터, 제곱피트, 에이커, 헥타르 등',
+        'description' => '제곱밀리미터, 제곱센티미터, 제곱미터, 제곱킬로미터, 헥타르, 제곱인치, 평방피트, 야드, 마일, 에이커 사이의 넓이를 변환합니다.',
+        'faq' => [
+            [
+                'question' => '제곱미터는 몇 제곱피트인가요?',
+                'answer' => '약 10.764입니다.',
+            ],
+            [
+                'question' => '1에이커는 얼마나 큰가요?',
+                'answer' => '43,560제곱피트이며, 약 4,047 m² 또는 0.405헥타르입니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위: :value',
+            'unknown_unit' => '변환할 단위와 변환 결과의 단위를 선택하세요',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => '시간 변환기',
+        'title' => '시간 단위 변환기: 초, 분, 시간, 일, 년 등',
+        'description' => '나노초, 밀리초, 초, 분, 시간, 일, 주, 개월, 년, 십 년, 세기 사이의 기간을 변환합니다.',
+        'faq' => [
+            [
+                'question' => '여기서 한 달과 1년은 얼마나 긴가요?',
+                'answer' => '평균 그레고리력 1년은 365.2425일이며, 한 달은 그것의 12분의 1인 약 30.44일입니다. 정확한 달력 기간이 필요하면 일 단위를 사용하세요.',
+            ],
+            [
+                'question' => '타임스탬프를 날짜로 변환할 수 있나요?',
+                'answer' => '이 작업은 유닉스 타임스탬프 변환기를 사용하세요. 이 도구는 시간의 길이를 변환합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위: :value',
+            'unknown_unit' => '변환할 단위와 변환 결과의 단위를 선택하세요',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => '온도 변환기',
+        'title' => '온도 변환기: 섭씨, 화씨, 켈빈, 랭킨',
+        'description' => '섭씨, 화씨, 켈빈, 랭킨 사이의 온도를 변환합니다.',
+        'faq' => [
+            [
+                'question' => '섭씨를 화씨로 바꾸는 공식은 무엇인가요?',
+                'answer' => '°F = °C × 9/5 + 32. 예를 들어 20 °C는 68 °F입니다.',
+            ],
+            [
+                'question' => '음수 온도도 변환할 수 있나요?',
+                'answer' => '네. -40처럼 마이너스 기호를 입력하면 됩니다. -40에서는 섭씨와 화씨 눈금이 같은 값이 됩니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위입니다: :value',
+            'unknown_unit' => '변환할 원래 단위와 바꿀 단위를 선택하세요',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => '속도 변환기',
+        'title' => '속도 변환기: km/h, mph, m/s, 노트 & 마하',
+        'description' => '초당 미터, 시속 킬로미터, 시속 마일, 노트, 초당 피트, 마하 단위 간에 속도를 변환합니다.',
+        'faq' => [
+            [
+                'question' => 'km/h를 mph로 바꾸려면 어떻게 하나요?',
+                'answer' => '1.609344로 나누면 됩니다. 예를 들어 100 km/h는 약 62.14 mph입니다.',
+            ],
+            [
+                'question' => '여기서 마하 1은 몇 속도인가요?',
+                'answer' => '343 m/s이며, 이는 20 °C 건조 공기에서의 음속입니다. 실제 값은 온도와 고도에 따라 달라집니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위입니다: :value',
+            'unknown_unit' => '변환할 원래 단위와 바꿀 단위를 선택하세요',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => '데이터 저장 용량 변환기',
+        'title' => '데이터 저장 용량 변환기: 바이트, KB, MB, GB, TB & GiB',
+        'description' => '파일 및 디스크 용량을 비트, 바이트, 킬로바이트, 메가바이트, 기가바이트, 테라바이트와 이진 단위인 KiB, MiB, GiB, TiB 사이에서 변환합니다.',
+        'faq' => [
+            [
+                'question' => '왜 1 TB 드라이브가 약 931 GB로 표시되나요?',
+                'answer' => '드라이브 제조사는 10진수 단위(1 TB = 10¹² 바이트)를 사용하고, 많은 시스템은 이진 단위(1 TiB = 2⁴⁰ 바이트)로 표시합니다. 1 TB는 약 0.909 TiB이며, 이것이 "931 GB"로 표시됩니다.',
+            ],
+            [
+                'question' => '소문자 b와 대문자 B의 차이는 무엇인가요?',
+                'answer' => '소문자 b는 비트이고 대문자 B는 바이트이며, 1바이트는 8비트입니다. 네트워크 속도는 보통 비트 단위로 표시합니다.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '숫자가 아닙니다: :value',
+            'invalid_unit' => '알 수 없는 단위입니다: :value',
+            'unknown_unit' => '변환할 원래 단위와 바꿀 단위를 선택하세요',
+        ],
+    ],
+];

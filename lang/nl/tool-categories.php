@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Opmaak en validatie',
+        'description' => 'Formatteer, bekijk en valideer JSON, XML, HTML, CSS, SQL, TOML, JavaScript en Lua.',
+    ],
+
+    'converters' => [
+        'name' => 'Converters',
+        'description' => 'Converteer dataformaten, tabellen, kleuren, getallen en tekstnotaties.',
+    ],
+
+    'units' => [
+        'name' => 'Eenheidsconverters',
+        'description' => 'Converteer lengte, gewicht, volume, oppervlakte, tijd, temperatuur, snelheid, datagroottes, tijdstempels en CSS-eenheden.',
+    ],
+
+    'encoders' => [
+        'name' => 'Encoders en decoders',
+        'description' => 'Codeer, decodeer en versleutel: Base64, afbeeldingen, URL\'s, binair, JWT\'s en JSON-strings.',
+    ],
+
+    'generators' => [
+        'name' => 'Generators',
+        'description' => 'Genereer UUID\'s, hashes, wachtwoorden, gebruikersnamen en kleuren.',
+    ],
+
+    'text' => [
+        'name' => 'Teksthulpmiddelen',
+        'description' => 'Tel woorden, controleer de leesbaarheid, schrijf getallen uit en stijl tekst.',
+    ],
+
+    'fun' => [
+        'name' => 'Leuke generators',
+        'description' => 'Willekeurige namen, woorden, weetjes, spreekwoorden, uitdagingen en andere ideeën voor spelletjes en verhalen.',
+    ],
+];

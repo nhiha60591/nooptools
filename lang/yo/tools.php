@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Validator Online',
+        'description' => 'Ṣe ọna kika, ṣayẹwo, dín ati tò JSON. Àṣìṣe yóò fi laini ati ọwọn gan-an hàn.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa fi JSON mi ránṣẹ́ sí server kan?',
+                'answer' => 'Rárá. Ìṣètò ati ìfọwọ́sí ń ṣiṣẹ́ pátápátá nínú ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Ṣé mo lè dín JSON kù pẹ̀lú?',
+                'answer' => 'Bẹ́ẹ̀ ni. Ṣètò Mode sí Minify láti yọ gbogbo àyè òfo kúrò.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON Àìtọ́',
+            'location' => 'laini :line, ọwọ́n :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - Wo JSON gẹ́gẹ́ bí igi',
+        'description' => 'Wo JSON gẹ́gẹ́ bí igi tí a lè dì. Wá àwọn kọ́kọ́rọ́ ati iye, kí o sì daakọ ọ̀nà ìpele èyíkéyìí.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa fi JSON mi ránṣẹ́ sí server kan?',
+                'answer' => 'Rárá. A ka JSON, a sì fi í hàn gẹ́gẹ́ bí igi pátápátá nínú ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe máa rí ọ̀nà sí iye kan?',
+                'answer' => 'Tẹ ìlà èyíkéyìí nínú igi náà. Ọ̀nà rẹ̀, bí $.users[0].name, yóò hàn lábẹ́ igi pẹ̀lú bọ́tìnnì láti daakọ ẹ̀.',
+            ],
+            [
+                'question' => 'Ṣé ó lè ṣí fáìlì tó tóbi?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àwọn ìpele àkọ́kọ́ nìkan ni a fà ní ìbẹ̀rẹ̀, àwọn ìpele jíjìnnà a sì máa fà nígbà tí o bá ṣí wọn, nítorí náà àwọn ìwé ńlá máa yára.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON Àìtọ́',
+            'location' => 'laini :line, ọwọ́n :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier Online',
+        'description' => 'Ṣe ọna kika XML pẹ̀lú ìfọ́ tí o yàn, kí o sì ṣayẹwo rẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Ṣé ó ń ṣayẹ̀wò XML mi?',
+                'answer' => 'Bẹ́ẹ̀ ni. Olùṣàyẹ̀wò XML ti aṣàwákiri rẹ ń ṣe àyẹ̀wò ìwé náà, ó sì ń fi àṣìṣe àkọ́kọ́ hàn.',
+            ],
+            [
+                'question' => 'Ṣé a máa pa ọ̀rọ̀ ìsọ̀rọ̀ ati CDATA mọ́?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àwọn ọ̀rọ̀ ìsọ̀rọ̀, àwọn apá CDATA ati àwọn ìtọ́ni ìṣiṣẹ́ ni a máa tọ́jú bí wọ́n ṣe wà.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML Àìtọ́',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier Online',
+        'description' => 'Ṣe ọna kika àwọn ìbéèrè SQL fún MySQL, PostgreSQL, SQLite, SQL Server ati Oracle.',
+        'faq' => [
+            [
+                'question' => 'Àwọn èdè SQL wo ni a ṣe atìlẹ́yìn fún?',
+                'answer' => 'SQL boṣewa, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) ati Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Ṣé ó ń sáré ìbéèrè mi?',
+                'answer' => 'Rárá. A ń tún ìbéèrè náà ṣe nínú ẹ̀rọ aṣàwákiri rẹ nìkan, a kò sì ní sáré rẹ̀ rárá.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kò ṣeé ṣe láti ṣe ọna kika SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Online',
+        'description' => 'Ṣe ẹwà koodu HTML, CSS ati JavaScript tí a dín kù tàbí tí ó rúdù.',
+        'faq' => [
+            [
+                'question' => 'Ṣé ó lè tú koodu tí a dín kù?',
+                'answer' => 'Bẹẹni. Fi koodu ti a ti dín kù (minified) sii, a óò tò ó padà sí àwọn ìlà tí ó rọrùn láti kà.',
+            ],
+            [
+                'question' => 'Ṣé ó máa yí bí koodu mi ṣe ń ṣiṣẹ́ padà?',
+                'answer' => 'Rara. Àyípadà kan ṣoṣo ni yóò wáyé: àwọn àyè òfo (whitespace) àti ìfọ́ ìlà nìkan ni yóò yípadà.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML & CSV Converter',
+        'title' => 'Yí JSON padà sí YAML, XML, CSV tàbí TOML Lórí Ayélujára',
+        'description' => 'Yí dátà padà láàárín JSON, YAML, XML, CSV àti TOML ní ọ̀nà èyíkéyìí.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń kọ àwọn ohun elo (object) tí a fi sínú ara wọn sínú CSV?',
+                'answer' => 'Ìlà kọ̀ọ̀kan gbọ́dọ̀ jẹ́ ohun elo (object). Àwọn iye tí a fi sínú ara wọn ni a ó kọ gẹ́gẹ́ bí ọ̀rọ̀ JSON nínú sẹ́ẹ̀lì wọn.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń ṣe ìmúdọ́gba XML sí JSON?',
+                'answer' => 'Àwọn àmì (attributes) di kọ́kọ́rọ́ tí ó bẹ̀rẹ̀ pẹ̀lú @, àwọn èròjà tí a tún ṣe di àtòjọ (array), ọ̀rọ̀ tí a dàpọ̀ mọ́ èròjà sì lọ sínú #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Ìbáwọlé tí kò tọ̀nà',
+            'xml_unsupported' => 'Ìbáwọlé XML nílò ẹ̀rọ aṣàwákiri tí ó ní DOMParser.',
+            'csv_needs_rows' => 'Ìjáde CSV nílò àtòjọ àwọn ohun elo (object), fún àpẹẹrẹ [{"id": 1}].',
+            'row' => 'ìlà :row',
+            'toml_needs_table' => 'Ìjáde TOML nílò ohun elo JSON ní ipele òkè, fún àpẹẹrẹ {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown sí HTML',
+        'title' => 'Olùyípadà Markdown sí HTML pẹ̀lú Àwotẹ́lẹ̀ Lẹ́sẹẹsẹ',
+        'description' => 'Yí Markdown tí ó jẹ́ GitHub-flavored padà sí HTML, kí o sì wo èsì rẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Irú Markdown wo ni a ń lò?',
+                'answer' => 'Markdown tí ó jẹ́ GitHub-flavored, pẹ̀lú àwọn tábìlì, àtòjọ iṣẹ́ àti àwọn bulọ́ọ̀kì koodu tí a há mọ́.',
+            ],
+            [
+                'question' => 'Ṣé àwotẹ́lẹ̀ yìí wà ní ààbò?',
+                'answer' => 'Bẹẹni. A ń fi àwotẹ́lẹ̀ náà hàn nínú sandbox tí àwọn script kò lè ṣiṣẹ́ nínú rẹ̀.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML sí Markdown',
+        'title' => 'Olùyípadà HTML sí Markdown Lórí Ayélujára',
+        'description' => 'Yí HTML padà sí Markdown CommonMark tàbí GitHub-flavored tí ó mọ́ tónítóní nínú ẹ̀rọ aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ìyàtọ̀ tó wà láàárín CommonMark àti GFM?',
+                'answer' => 'CommonMark ni ìlànà Markdown tí ó lágbára. GitHub Flavored Markdown kọ́ lórí rẹ̀ pẹ̀lú àwọn tábìlì, ìlà tí a fi sí àárín ọ̀rọ̀ (strikethrough) àti àtòjọ iṣẹ́. Nínú ipò CommonMark, a máa pa àwọn tábìlì àti strikethrough mọ́ gẹ́gẹ́ bí HTML, èyí tí CommonMark gbà láàyè.',
+            ],
+            [
+                'question' => 'Ṣé a máa yí script àti style padà?',
+                'answer' => 'Rara. A máa yọ àwọn èròjà script, style àti form kúrò, nítorí Markdown kò ní nǹkan tó bá wọn mu.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí Markdown padà sí HTML?',
+                'answer' => 'Bẹẹni. Lo olùyípadà Markdown sí HTML, tó tún fi àwotẹ́lẹ̀ lẹ́sẹẹsẹ hàn.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix Timestamp Converter',
+        'title' => 'Olùyípadà Unix Timestamp sí Ọjọ́',
+        'description' => 'Yí àwọn Unix timestamp padà sí ọjọ́ àti ọjọ́ sí timestamp, ní UTC àti ní agbègbè àkókò rẹ.',
+        'faq' => [
+            [
+                'question' => 'Ìṣẹ́jú-aáyá tàbí millisecond?',
+                'answer' => 'Méjèèjì. Nọ́mbà tí ó ní nọ́mbà 12 tàbí jù bẹ́ẹ̀ lọ ni a kà gẹ́gẹ́ bí millisecond.',
+            ],
+            [
+                'question' => 'Àwọn irú ọjọ́ wo ni mo lè tẹ̀ sí i?',
+                'answer' => 'ISO 8601 bí 2026-01-31T09:00:00Z, àti ọ̀pọ̀ irú ọjọ́ tí a mọ̀ jù.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tẹ Unix timestamp tàbí ọjọ́ sí i.',
+            'unix_seconds' => 'Àkókò Unix ní ìṣẹ́jú-aáyá',
+            'unix_milliseconds' => 'Àkókò Unix ní milliseconds',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Agbègbè (:zone)',
+            'relative' => 'Ìbátan',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Olùyípadà Àwọ̀',
+        'title' => 'Olùyípadà Àwọ̀: HEX, RGB, HSL àti OKLCH',
+        'description' => 'Yí àwọ̀ padà láàárín HEX, RGB, HSL àti OKLCH, pẹ̀lú ìhàn gbangba (transparency).',
+        'faq' => [
+            [
+                'question' => 'Àwọn ọ̀nà ìtẹ̀wọ́lé wo ló ṣiṣẹ́?',
+                'answer' => 'HEX (#rgb, #rrggbb, pẹ̀lú alpha), rgb(), hsl() àti oklch() nínú àkọtọ́ tuntun tàbí àkọtọ́ pẹ̀lú comma.',
+            ],
+            [
+                'question' => 'Kí ni OKLCH?',
+                'answer' => 'Àyè àwọ̀ kan tí ìyípadà tó dọ́gba máa ń hàn bí ìyàtọ̀ tó dọ́gba lójú ènìyàn. Gbogbo ẹ̀rọ aṣàwákiri ìgbàlódé ló ń ṣe àtìlẹ́yìn rẹ̀.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Àwọ̀ tí a kò mọ̀. Lo HEX, rgb(), hsl() tàbí oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Olùyípadà Ọ̀ràn',
+        'title' => 'Olùyípadà Ọ̀ràn: camelCase, snake_case, kebab-case',
+        'description' => 'Yí ọ̀rọ̀ padà sí camelCase, PascalCase, snake_case, kebab-case, Title Case àti bẹ́ẹ̀ bẹ́ẹ̀ lọ.',
+        'faq' => [
+            [
+                'question' => 'Ṣé mo lè yí ọ̀pọ̀ ìlà padà ní ẹ̀ẹ̀kan?',
+                'answer' => 'Bẹ́ẹ̀ ni. A máa yí ìlà kọ̀ọ̀kan padà lọ́tọ̀ọ̀tọ̀.',
+            ],
+            [
+                'question' => 'Ṣé a máa ń tọ́jú àdídúrọ̀ (acronyms)?',
+                'answer' => 'Bẹ́ẹ̀ ni. "getUserByID" àti "HTTPResponse" yóò pín sí àwọn ọ̀rọ̀ tó tọ́.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 Encode & Decode',
+        'title' => 'Base64 Encoder & Decoder Lórí Ayélujára',
+        'description' => 'Yí ọ̀rọ̀ padà sí Base64 tàbí yí Base64 padà sí ọ̀rọ̀, pẹ̀lú àtìlẹ́yìn kíkún fún UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Kí ni URL-safe Base64?',
+                'answer' => 'Ó ń lo - àti _ dípò + àti /, ó sì ń pa àmì = ìfikún rẹ̀ rẹ́, nítorí náà ó bá URL mu.',
+            ],
+            [
+                'question' => 'Ṣé ó ń ṣe àtìlẹ́yìn emoji àti àmì ohùn (accents)?',
+                'answer' => 'Bẹ́ẹ̀ ni. A kọ́kọ́ yí ọ̀rọ̀ padà sí UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 tí kò tọ̀nà, tàbí èsì náà kì í ṣe ọ̀rọ̀ UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL Encode & Decode',
+        'title' => 'URL Encoder & Decoder Lórí Ayélujára',
+        'description' => 'Ṣe percent-encode tàbí decode fún URL àti àwọn iye query string.',
+        'faq' => [
+            [
+                'question' => 'Ẹ̀yà URL tàbí URL kíkún?',
+                'answer' => 'Ẹ̀yà URL ń yí àwọn àmì bí / ? & = padà pẹ̀lú. URL kíkún ń fi wọ́n sílẹ̀ kí URL náà lè ṣiṣẹ́.',
+            ],
+            [
+                'question' => 'Ṣé a máa ń yí + padà sí àyè?',
+                'answer' => 'Bẹ́ẹ̀ ni, nígbà tí a bá ń decode ẹ̀yà URL, bí i nínú dátà fọ́ọ̀mù HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Percent-encoding tí kò tọ̀ ní ìlà :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT Decoder',
+        'title' => 'JWT Decoder: Ka Àwọn Claims ti JSON Web Token',
+        'description' => 'Decode JSON Web Token láti ka orí (header), ẹrù (payload) àti ìgbà tó máa parí rẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Ṣé ó dára láti lẹ token kan síbí?',
+                'answer' => 'A ṣe ìyípadà token náà nínú ẹ̀rọ aṣàwákiri rẹ nìkan. Síbẹ̀, yẹra fún pínpín àwọn token iṣẹ́ gidi.',
+            ],
+            [
+                'question' => 'Ṣé ó ń ṣàyẹ̀wò ìbuwọ́lù náà?',
+                'answer' => 'Rárá. Láti ṣàyẹ̀wò, a nílò àṣírí tàbí kọ́kọ́rọ́ gbangba, àti pé kò yẹ kí wọ́n fi ẹ̀rọ olupèsè rẹ sílẹ̀ láé.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT ní ẹ̀yà mẹ́ta, tí àmì ìdálẹ́ (dot) yà sọ́tọ̀.',
+            'invalid_part' => 'A kò le ṣe ìyípadà :part náà.',
+            'header' => 'Àkọ̀ríì',
+            'payload' => 'Ẹrù àṣẹ',
+            'claims' => 'Àwọn ààmì àkókò',
+            'issued_at' => 'A ṣẹ̀dá ní',
+            'not_before' => 'Kò tó àkókò láti bẹ̀rẹ̀',
+            'expires_at' => 'Yóò parí ní',
+            'expired' => 'pari',
+            'not_expired' => 'ṣì wà ní ààyè',
+            'signature_note' => 'Ìbuwọ́lù kò tíì ṣàyẹ̀wò: ṣíṣàyẹ̀wò nílò àṣírí tàbí kọ́kọ́rọ́ gbangba.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID & ULID Ẹ̀rọ Ìṣẹ̀dá',
+        'title' => 'UUID v4, UUID v7 & ULID Ẹ̀rọ Ìṣẹ̀dá',
+        'description' => 'Ṣẹ̀dá àwọn iye UUID v4 alaílànà, UUID v7 tí a tò nípasẹ̀ àkókò àti ULID ní ọ̀pọ̀lọpọ̀.',
+        'faq' => [
+            [
+                'question' => 'Ẹ̀yà wo ni mo yẹ kí n lò?',
+                'answer' => 'UUID v7 àti ULID ń tò nípasẹ̀ àkókò ìṣẹ̀dá, èyí tó bá àwọn kọ́kọ́rọ́ ibi ìpamọ́ dátà mu. UUID v4 jẹ́ alaílànà pátápátá.',
+            ],
+            [
+                'question' => 'Ṣé wọ́n ní ìdàrú tó tó?',
+                'answer' => 'Bẹ́ẹ̀ ni. Wọ́n ń lo ẹ̀rọ ìṣẹ̀dá nọ́ńbà alaílànà tí a dáàbò bò nípa ìsípayá ti aṣàwákiri rẹ.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Ẹ̀rọ Ìṣẹ̀dá Hash',
+        'title' => 'MD5, SHA-1, SHA-256 & SHA-512 Ẹ̀rọ Ìṣẹ̀dá Hash',
+        'description' => 'Ṣẹ̀dá hash MD5, SHA-1, SHA-256, SHA-384 àti SHA-512 ti ọ̀rọ̀ eyikeyi.',
+        'faq' => [
+            [
+                'question' => 'Ṣé mo lè fi èyí hash ọ̀rọ̀ aṣínà?',
+                'answer' => 'Má ṣe tọ́jú ọ̀rọ̀ aṣínà gẹ́gẹ́ bí hash lásán. Dípò bẹ́ẹ̀, lo bcrypt tàbí Argon2 lórí olupèsè rẹ.',
+            ],
+            [
+                'question' => 'Ṣé MD5 ṣì wà láìléwu?',
+                'answer' => 'Ó wà fún ṣíṣàyẹ̀wò odidi nìkan. MD5 àti SHA-1 ti bàjẹ́ fún lílo ààbò.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Àwọn hash SHA nílò ìsopọ̀ tí ó ní ààbò (HTTPS). Ṣíojú ìwé yìí lórí HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Ẹ̀rọ Ka Ọ̀rọ̀ & Ohun Kikọ',
+        'title' => 'Ẹ̀rọ Ka Ọ̀rọ̀ & Ka Ohun Kikọ Lórí Ayélujára',
+        'description' => 'Ka ọ̀rọ̀, ohun kikọ, gbólóhùn, ìpínrọ̀ àti àkókò kíkà ní èdè èyíkéyìí.',
+        'faq' => [
+            [
+                'question' => 'Ṣé ó ń ka ọ̀rọ̀ Japanese tàbí Chinese?',
+                'answer' => 'Bẹ́ẹ̀ ni. A ń rí ọ̀rọ̀ nípasẹ̀ olùpín ọ̀rọ̀ tó mọ èdè ti aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò àkókò kíkà?',
+                'answer' => 'Ní ọ̀rọ̀ 200 fún ìṣẹ́jú kan, a yí i sókè.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Ọ̀rọ̀',
+            'characters' => 'Àwọn ohun kikọ',
+            'characters_no_spaces' => 'Àwọn ohun kikọ láìsí àyè',
+            'sentences' => 'Àwọn gbólóhùn',
+            'paragraphs' => 'Àwọn ìpínrọ̀',
+            'lines' => 'Àwọn ìlà',
+            'reading_time' => 'Àkókò kíkà',
+            'minutes' => ':count ìṣẹ́jú',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'XML Viewer Online - Ṣàwárí XML gẹ́gẹ́ bí igi',
+        'description' => 'Wo XML gẹ́gẹ́ bí igi tí a lè ṣí àti pa, pẹ̀lú àwọn ànfààní (attributes), wíwá àti ọ̀nà àwọn nódù. Ó tún ń ṣe àtúnṣe ọ̀nà kíkọ àti ṣàyẹ̀wò rẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa fi XML mi ránṣẹ́ sí ẹ̀rọ àlejò (server)?',
+                'answer' => 'Rárá. A ń ka XML náà, a sì ń yà á sí igi nínú ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń fi àwọn ànfààní (attributes) hàn?',
+                'answer' => 'Àwọn ànfààní á hàn gẹ́gẹ́ bí kọ́kọ́rọ́ tí ó bẹ̀rẹ̀ pẹ̀lú @, bí i @id. Ọ̀rọ̀ tí a dàpọ̀ mọ́ àwọn nódù ọmọ á hàn gẹ́gẹ́ bí #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML àìtọ́',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'HTML Viewer Online - Ṣàwòrán & Ṣe HTML lẹ́wà',
+        'description' => 'Lẹ́ HTML sí ibí láti rí i tí a ṣàfihàn, kí o sì rí i tí a ti tò ó dáadáa. A dí àwọn script lọ́wọ́, nítorí náà àwòrán náà wà ní ààbò.',
+        'faq' => [
+            [
+                'question' => 'Ṣé JavaScript nínú HTML mi máa ń ṣiṣẹ́?',
+                'answer' => 'Rárá. Àwòrán náà wà nínú férémù tí a ya sọ́tọ̀, pẹ̀lú script tí a ti pa, nítorí náà kóòdù tí o lẹ̀ kò lè ṣiṣẹ́ tàbí dé ojú-ìwé yìí.',
+            ],
+            [
+                'question' => 'Ṣé a gbé HTML mi sókè?',
+                'answer' => 'Rárá. Ṣíṣe ìtò àti àwòrán méjèèjì ń ṣẹlẹ̀ nínú ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'CSS Validator Online - Ṣàyẹ̀wò CSS fún àṣìṣe',
+        'description' => 'Wá àwọn ohun-ìní (properties) tí a kò mọ̀, àwọn iye àìtọ́, àwọn selector àìtọ́ àti àwọn braces tí a kò tì, pẹ̀lú nọ́ńbà ìlà.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni olùṣàyẹ̀wò ṣe ń pinnu ohun tó tọ́?',
+                'answer' => 'Ó ń béèrè lọ́wọ́ ẹ́ńjìnnì CSS ti aṣàwákiri rẹ. Ohun-ìní tàbí iye tí aṣàwákiri rẹ kò ṣe atìlẹ́yìn fún ni a máa ròyìn, nítorí náà èsì tẹ̀lé àwọn aṣàwákiri òde-òní.',
+            ],
+            [
+                'question' => 'Kí ló dé tí a fi ń sàmì sí ohun-ìní tí ó ní ìpele olùtajà (vendor prefix)?',
+                'answer' => 'Àwọn ìpele bí -moz- wúlò nínú aṣàwákiri kan ṣoṣo. Tí aṣàwákiri rẹ lọ́wọ́lọ́wọ́ kò mọ̀ ọ́, a ó kọ ọ́ sílẹ̀ kí o lè ṣàyẹ̀wò bóyá ó ṣì wúlò.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣàyẹ̀wò CSS.',
+            'missing_colon' => 'A retí "ohun-ìní: iye" ṣùgbọ́n a rí ":text"',
+            'empty_value' => '":property" kò ní iye',
+            'unknown_property' => 'Ohun-ìní ":property" kò mọ̀',
+            'unknown_vendor_property' => 'Ohun-ìní ":property" tí ó ní ìpele olùtajà kò wà nínú aṣàwákiri yìí',
+            'invalid_value' => 'Iye àìtọ́ fún ":property": :value',
+            'unknown_at_rule' => 'At-rule :name kò mọ̀',
+            'missing_selector' => 'Òfin kan kò ní selector rẹ̀',
+            'invalid_selector' => 'Selector ":selector" kò tọ́',
+            'unexpected_brace' => '"}" tí a kò retí láìsí bulọ́ọ̀kì tí a ṣí',
+            'unexpected_text' => 'Ọ̀rọ̀ tí a kò retí ":text"',
+            'unclosed_block' => 'Bulọ́ọ̀kì tí a ṣí níbí kò tíì di pípa',
+            'valid' => 'Kò rí àṣìṣe kankan.',
+            'summary' => 'A ṣàyẹ̀wò :rules òfin àti :declarations ìkéde.',
+            'found' => 'Ó rí àwọn ìṣòro :count',
+            'line' => 'Ìlà :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel sí Tábìlì HTML',
+        'title' => 'Olùyípadà Excel sí Tábìlì HTML Lórí Ayélujára',
+        'description' => 'Lẹ àwọn sẹ́ẹ̀lì láti Excel tàbí Google Sheets, tàbí CSV, kí o sì rí tábìlì HTML tó mọ́ pẹ̀lú àwotẹ́lẹ̀ tààrà.',
+        'faq' => [
+            [
+                'question' => 'Ṣé mo lè gbé fáìlì .xlsx sókè?',
+                'answer' => 'Rárá, kìí ṣe taara. Yan àwọn sẹ́ẹ̀lì inú Excel, dà wọ́n kọ́, kí o sì lẹ mọ́ ibí. O tún lè ṣí fáìlì CSV.',
+            ],
+            [
+                'question' => 'Ṣé a ti yí HTML padà?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àwọn ohun bíi < àti & nínú àwọn sẹ́ẹ̀lì rẹ ni a yí padà, nítorí náà tábìlì yóò fi gangan ohun tí o lẹ̀ hàn.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kò rí ìlà kankan',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Olùyípadà Ìpìlẹ̀ Nọ́mbà',
+        'title' => 'Olùyípadà Hex sí Decimal, Decimal sí Hex àti Binary Lórí Ayélujára',
+        'description' => 'Yí àwọn nọ́mbà padà láàrin decimal, hexadecimal, binary àti octal. Ó ń ṣiṣẹ́ pẹ̀lú àwọn nọ́mbà tó tóbi gan-an àti àwọn tí ó jẹ́ odì.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni ó ṣe mọ ìpìlẹ̀ tí mo tẹ̀?',
+                'answer' => 'Lo àmì ìṣáájú: 0x fún hex, 0b fún binary, 0o fún octal. Tí kò bá sí àmì kankan, nọ́mbà nìkan túmọ̀ sí decimal, àti àwọn lẹ́tà A-F túmọ̀ sí hex. O tún lè yan ìpìlẹ̀ ní From.',
+            ],
+            [
+                'question' => 'Ṣé ìwọ̀n kan wà fún iye nọ́mbà?',
+                'answer' => 'Kò sí ààlà tó ṣe pàtàkì. A ń mú àwọn nọ́mbà gẹ́gẹ́ bí big integers, nítorí náà gbogbo nọ́mbà ni a ó pamọ́.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà tó tọ́: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binary',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Olùyípadà REM sí PX',
+        'title' => 'Olùyípadà REM sí PX àti PX sí REM',
+        'description' => 'Yí rem padà sí px àti px padà sí rem pẹ̀lú ìwọ̀n fọ́ǹtì ìpilẹ̀ tí o bá fẹ́. Ó ń ṣiṣẹ́ lórí iye kan àti lórí gbogbo bulọ́ọ̀kì CSS.',
+        'faq' => [
+            [
+                'question' => 'Ìwọ̀n fọ́ǹtì ìpilẹ̀ wo ni kí n lò?',
+                'answer' => 'Àwọn aṣàwákiri ń lo 16px gẹ́gẹ́ bí àìyípadà, nítorí náà 1rem = 16px. Yí i padà tí ojú opó rẹ bá ní ìwọ̀n fọ́ǹtì mìíràn lórí eroja html.',
+            ],
+            [
+                'question' => 'Ṣé mo lè lẹ CSS?',
+                'answer' => 'Bẹ́ẹ̀ ni. Gbogbo iye rem (tàbí iye px, nígbà tí a bá ń yí padà ní ọ̀nà mìíràn) nínú ọ̀rọ̀ náà ni a yí padà, a sì tọ́jú ìyókù.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Ìwọ̀n fọ́ǹtì ìpilẹ̀ gbọ́dọ̀ tóbi ju 0 lọ',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Olùṣe Àwọ̀ Shades',
+        'title' => 'Shades, Tints àti Tones Àwọ̀ láti HEX Lórí Ayélujára',
+        'description' => 'Ṣe tints, shades àti tones ti àwọ̀ HEX, RGB tàbí HSL èyíkéyìí ní ìgbésẹ̀ 10%. Tẹ ìbò àwọ̀ kan láti dà á kọ́.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ìyàtọ̀ láàrin tints, shades àti tones?',
+                'answer' => 'Tint ń fi funfun kun, shade ń fi dúdú kun, tone sì ń fi grey kun. Ìlà kọ̀ọ̀kan ń lọ láti àwọ̀ rẹ sí àdàpọ̀ mímọ́ ní ìgbésẹ̀ 10%.',
+            ],
+            [
+                'question' => 'Àwọn ọ̀nà àwọ̀ wo ni mo lè tẹ̀?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() àti oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe àwọ̀ tó tọ́. Gbìyànjú #3b82f6, rgb(59 130 246) tàbí hsl(217 91% 60%).',
+            'tints' => 'Tints',
+            'shades' => 'Shades',
+            'tones' => 'Àwọn ìpele àwọ̀',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Aworan sí Base64',
+        'title' => 'Olùyípadà Aworan sí Base64 Lórí Ayélujára',
+        'description' => 'Yí aworan padà sí URL data Base64, bàbà CSS, àmì img HTML tàbí Markdown. Ó ń ṣiṣẹ́ láìsí ìsopọ̀ intánẹ́ẹ̀tì.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa gbé aworan mi sókè?',
+                'answer' => 'Rárá. Ẹ̀rọ aṣàwákiri rẹ ló ka faili náà, kò sì ní fi ẹ̀rọ rẹ sílẹ̀ rárá.',
+            ],
+            [
+                'question' => 'Ìgbà wo ni mo yẹ kí n fi aworan sínú rẹ̀ gẹ́gẹ́ bí Base64?',
+                'answer' => 'Fún àwọn àmì àti aworan kékeré, láti dín ìbéèrè kan kù. Base64 tóbi ju faili náà lọ ní nǹkan bí ìdámẹ́ta, nítorí náà, máa lo faili déédéé fún aworan ńlá.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kò lè ka faili yìí gẹ́gẹ́ bí aworan',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 sí Aworan',
+        'title' => 'Olùyípadà Base64 sí Aworan Lórí Ayélujára',
+        'description' => 'Lẹ Base64 tàbí URL data láti wo aworan, rí iwọn rẹ̀, kí o sì gbà á sílẹ̀ gẹ́gẹ́ bí faili.',
+        'faq' => [
+            [
+                'question' => 'Ṣé mo nílò àṣẹ́kù data:image/... ni?',
+                'answer' => 'Rárá. Base64 lásán náà ṣiṣẹ́. Irú aworan náà ni a mọ̀ láti ara baìtì àkọ́kọ́ faili náà.',
+            ],
+            [
+                'question' => 'Àwọn irú faili wo ni a ṣe àtìlẹ́yìn fún?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO àti AVIF, níwọ̀n bí aṣàwákiri rẹ bá lè fihàn wọ́n.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 yìí kò tọ́',
+            'not_image' => 'Base64 yìí kò ní aworan tí aṣàwákiri rẹ lè fihàn',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Alakomeji sí Ọ̀rọ̀',
+        'title' => 'Olùyípadà Alakomeji sí Ọ̀rọ̀ & ASCII Lórí Ayélujára',
+        'description' => 'Yí àwọn koodu alakomeji, hex, octal tàbí decimal ASCII padà sí ọ̀rọ̀, àti sẹ́yìn. Ó ń ṣe àtìlẹ́yìn UTF-8 àti emoji.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ọ̀nà Decimal ń ṣe?',
+                'answer' => 'Ó ń ka, ó sì ń kọ koodu ohun kikọ, bí 72 105 fún "Hi". Ìwọ̀nyí ni koodu ASCII fún ọ̀rọ̀ Gẹ̀ẹ́sì àti Unicode code points fún ohun gbogbo mìíràn.',
+            ],
+            [
+                'question' => 'Ṣé mo nílò àyè láàrin àwọn baìtì?',
+                'answer' => 'Rárá. Ìlà gígùn bí 0100100001101001 ni a máa pín sí baìtì 8-bit láifọwọ́yi.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" kò wúlò fún ọ̀nà yìí',
+            'byte_range' => '":token" tóbi ju baìtì kan lọ (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Encrypt & Decrypt Ọ̀rọ̀',
+        'title' => 'Fi ọ̀rọ̀ pamọ́ àti ṣí i payá Lórí Ayélujára pẹ̀lú AES-256',
+        'description' => 'Fi ọ̀rọ̀ pamọ́ pẹ̀lú ọ̀rọ̀ aṣínà nípa lílo AES-256-GCM, lẹ́yìn náà ṣí i payá pẹ̀lú ọ̀rọ̀ aṣínà kan náà.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni ìpamọ́ yìí ṣe lágbára tó?',
+                'answer' => 'Ó ń lo AES-256-GCM. A fi ọ̀rọ̀ aṣínà rẹ dá kọ́kọ́rọ́ náà pẹ̀lú PBKDF2-SHA-256 àti ìgbésẹ̀ 250,000 pẹ̀lú salt alàìdánidá, nítorí náà ọ̀rọ̀ aṣínà gígùn ṣe pàtàkì jùlọ.',
+            ],
+            [
+                'question' => 'Kí nìdí tí àbájáde fi ń yàtọ̀ ní gbogbo ìgbà?',
+                'answer' => 'A máa ń lo salt àti IV alàìdánidá tuntun ní gbogbo ìgbà, nítorí náà ọ̀rọ̀ kan náà kì í pamọ́ sí àbájáde kan náà. Èyíkéyìí nínú àbájáde náà ni a lè ṣí payá.',
+            ],
+            [
+                'question' => 'Ṣé mo lè ṣí ọ̀rọ̀ tí àwọn irinṣẹ́ mìíràn ṣe payá?',
+                'answer' => 'Ọ̀rọ̀ tí irinṣẹ́ yìí ṣe nìkan. Àwọn irinṣẹ́ mìíràn ń lo àwọn irú mìíràn.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò ṣe àtìlẹ́yìn ìpamọ́ níbí. Lo ojú-ìwé tí ó ní ààbò (https).',
+            'password_required' => 'Tẹ ọ̀rọ̀ aṣínà sí i',
+            'invalid' => 'Èyí kì í ṣe ọ̀rọ̀ tí irinṣẹ́ yìí pamọ́',
+            'wrong_password' => 'Ọ̀rọ̀ aṣínà kò tọ̀nà, tàbí a ti yí ọ̀rọ̀ náà padà',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Olupilẹṣẹ Emoji Alailẹgbẹ',
+        'title' => 'Olupilẹṣẹ Emoji Alailẹgbẹ - Yan Emoji Alailẹgbẹ',
+        'description' => 'Gba emoji alailẹgbẹ lati gbogbo ẹ̀ka tabi kan awọn ẹ̀rín-ojú, ẹranko, oúnjẹ, àsíá àti bẹ́ẹ̀ bẹ́ẹ̀ lọ.',
+        'faq' => [
+            [
+                'question' => 'Ǹjẹ́ yíyan náà jẹ́ alailẹgbẹ gan-an?',
+                'answer' => 'Bẹ́ẹ̀ ni. Wọ́n ń lo ẹ̀rọ ìpèsè nọ́mbà alailẹgbẹ aláàbò ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Kí nìdí tí àwọn emoji kan fi dà bí ìyàtọ̀?',
+                'answer' => 'Ẹ̀rọ kọ̀ọ̀kan ń fa emoji pẹ̀lú fọ́ǹtì tirẹ̀, nítorí náà wọ́n dà bí ìyàtọ̀ díẹ̀ lórí Apple, Android àti Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Nọ́mbà sí Ọ̀rọ̀',
+        'title' => 'Olùyípadà Nọ́mbà sí Ọ̀rọ̀ Lórí Ayélujára',
+        'description' => 'Kọ nọ́mbà sí ọ̀rọ̀ ní Gẹ̀ẹ́sì, Sípáníìṣì, Vietnamese tàbí Japanese, pẹ̀lú àwọn ìpín.',
+        'faq' => [
+            [
+                'question' => 'Nọ́mbà tó tóbi tó wo ló lè kọ sí ọ̀rọ̀?',
+                'answer' => 'Títí dé nọ́mbà 30, pẹ̀lú iye ìpín èyíkéyìí.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń ka àwọn ìpín?',
+                'answer' => 'Nọ́mbà kọ̀ọ̀kan lẹ́yìn ààmì ìpín, bí i "three point one four" fún 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'too_large' => 'Nọ́mbà lè ní nọ́mbà :digits pọ̀ jùlọ',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Ẹ̀rọ Ìyẹ̀wò TOML',
+        'title' => 'Ẹ̀rọ Ìyẹ̀wò TOML Lórí Ayélujára - Ṣàyẹ̀wò Ìlànà TOML',
+        'description' => 'Ṣàyẹ̀wò àwọn faili TOML bí Cargo.toml tàbí pyproject.toml fún àṣìṣe ìlànà, pẹ̀lú ìlà àti ọ̀wọ́n gangan.',
+        'faq' => [
+            [
+                'question' => 'Ẹ̀yà TOML wo ni a ń ṣe àtìlẹ́yìn fún?',
+                'answer' => 'TOML 1.0, ẹ̀yà lọ́wọ́lọ́wọ́ tí Cargo, Poetry, uv àti ọ̀pọ̀ irinṣẹ́ mìíràn ń lò.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ a gbé faili mi sókè?',
+                'answer' => 'Rárá. A ń ṣe àyẹ̀wò faili náà nínú aṣàwákiri rẹ.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML tí kò wulo',
+            'location' => 'Ìlà :line, ọ̀wọ́n :column',
+            'valid' => 'TOML tó wulo.',
+            'summary' => ':tables tábìlì àti :keys kọ́kọ́rọ́.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Ẹ̀rọ Ìyẹ̀wò JavaScript',
+        'title' => 'Ẹ̀rọ Ìyẹ̀wò JavaScript Lórí Ayélujára - Ṣàyẹ̀wò Ìlànà JS',
+        'description' => 'Wá àwọn àṣìṣe ìlànà JavaScript pẹ̀lú ìlà àti ọ̀wọ́n gangan. A ń ka kóòdù rẹ nìkan, a kò sì ń sáré rẹ̀ rí.',
+        'faq' => [
+            [
+                'question' => 'Ǹjẹ́ kóòdù mi ń sáré?',
+                'answer' => 'Rárá. A ń ka a nìkan pẹ̀lú ẹ̀rọ acorn, nítorí náà kò sí nǹkan kan nínú rẹ̀ tí a ń ṣe.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ ó ń ṣàyẹ̀wò àṣìṣe tàbí ọ̀nà kíkọ?',
+                'answer' => 'Rárá. Ó ń ṣàyẹ̀wò ìlànà nìkan: biraketi, kọ́mà, kọ́kọ́rọ́ àti bẹ́ẹ̀ bẹ́ẹ̀ lọ. Linter bí ESLint ń wá àwọn àṣìṣe àti ìṣòro ọ̀nà kíkọ.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript tí kò wulo',
+            'location' => 'Ìlà :line, ọ̀wọ́n :column',
+            'valid' => 'Kò rí àṣìṣe ìlànà kankan.',
+            'summary' => 'A kà á gẹ́gẹ́ bí :type pẹ̀lú àwọn ọ̀rọ̀-ìpinlẹ̀ ipele-oke :statements.',
+            'module' => 'module kan',
+            'script' => 'script kan',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Olùyípadà Lua',
+        'title' => 'Olùṣàtúnṣe & Olùṣètò Lua Lórí Ayélujára',
+        'description' => 'Ṣètò koodu Lua pẹ̀lú ìfọ̀kànbalẹ̀ àti àyè tó bámu. Ó ń lo StyLua, olùṣètò Lua tó gbajúmọ̀.',
+        'faq' => [
+            [
+                'question' => 'Àwọn ẹ̀yà Lua wo ni a ń ṣe àtìlẹ́yìn fún?',
+                'answer' => 'Lua 5.1 sí 5.4 àti Luau (Roblox).',
+            ],
+            [
+                'question' => 'Ǹjẹ́ a ń gbé koodu mi sí ibòmíràn?',
+                'answer' => 'Rárá. StyLua ń ṣiṣẹ́ nínú ẹ̀rọ aṣàwákiri rẹ gẹ́gẹ́ bí WebAssembly, nítorí náà koodu náà wà lórí ẹ̀rọ rẹ.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kò lè ṣètò Lua',
+            'location' => 'ila :line, ọwọ̀n :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Olùyípadà JSON sí JSONL',
+        'title' => 'JSON sí Olùyípadà JSONL (JSON Lines) Lórí Ayélujára',
+        'description' => 'Yí akojọ JSON padà sí JSON Lines, ohun kan lórí ila kọ̀ọ̀kan, tàbí yí JSONL padà sí akojọ JSON.',
+        'faq' => [
+            [
+                'question' => 'Kí ni JSONL?',
+                'answer' => 'JSON Lines jẹ́ ọ̀nà kíkọ ọ̀rọ̀ tí iye JSON kan wà lórí ila kọ̀ọ̀kan. A máa ń lò ó fún àkọsílẹ̀, ìjáde dátà àti dátà ẹ̀kọ́ ẹ̀rọ nítorí a lè kà á ní ila kọ̀ọ̀kan.',
+            ],
+            [
+                'question' => 'Kí ni bí JSON mi kò bá jẹ́ akojọ?',
+                'answer' => 'Ohun kan ṣoṣo di ila kan ṣoṣo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON àìtọ́',
+            'location' => 'ila :line, ọwọ̀n :column',
+            'invalid_line' => 'JSON àìtọ́ lórí ila :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Olùyípadà TOML sí JSON',
+        'title' => 'Olùyípadà TOML sí JSON Lórí Ayélujára',
+        'description' => 'Yí àwọn fáìlì ìṣètò TOML padà sí JSON. Àwọn tábìlì, akojọ tábìlì àti ọjọ́ gbogbo ni a ń ṣe àtìlẹ́yìn fún.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń yí ọjọ́ TOML padà?',
+                'answer' => 'Ọjọ́ àti àkókò di àwọn ọ̀rọ̀ ISO 8601, nítorí JSON kò ní irú ọjọ́ kan.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ a ń gbé fáìlì mi sókè?',
+                'answer' => 'Rárá. Ìyípadà náà ń ṣiṣẹ́ nínú ẹ̀rọ aṣàwákiri rẹ.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML àìtọ́',
+            'location' => 'ila :line, ọwọ̀n :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Olùyípadà JSON sí TOML',
+        'title' => 'JSON sí Olùyípadà TOML Lórí Ayélujára',
+        'description' => 'Yí JSON padà sí TOML fún àwọn fáìlì ìṣètò. Àwọn ohun tí a fi sínú ara wọn di tábìlì.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ó ń ṣẹlẹ̀ sí àwọn iye null?',
+                'answer' => 'TOML kò ní null, nítorí náà a fi àwọn kọ́kọ́rọ́ tí iye wọn jẹ́ null sílẹ̀.',
+            ],
+            [
+                'question' => 'Kí ló dé tí JSON gbọ́dọ̀ jẹ́ ohun kan?',
+                'answer' => 'Àkọsílẹ̀ TOML jẹ́ tábìlì kọ́kọ́rọ́ nígbà gbogbo, nítorí náà ipele òkè JSON gbọ́dọ̀ jẹ́ ohun kan, kì í ṣe akojọ tàbí iye kan ṣoṣo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON àìtọ́',
+            'location' => 'ila :line, ọwọ̀n :column',
+            'needs_object' => 'Ipele òkè gbọ́dọ̀ jẹ́ ohun JSON, fún àpẹẹrẹ {"name": "app"}.',
+            'cannot_convert' => 'A kò lè yí padà sí TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Olùyípadà HTML sí JSX',
+        'title' => 'Olùyípadà HTML sí JSX fún React',
+        'description' => 'Yí HTML padà sí JSX fún React: className, htmlFor, àwọn ohun-èlò style, àwọn àmì camelCase àti àwọn tag tí ó parí ara wọn.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ó ń yí padà?',
+                'answer' => 'class di className, for di htmlFor, style inú-ìlà di àwọn ohun-èlò, àwọn àmì bí tabindex di camelCase, àwọn tag aláìní ìparí ni a parí wọn fúnra wọn, àti àwọn ìfiwéran di àwọn ìfiwéran JSX.',
+            ],
+            [
+                'question' => 'Ṣé HTML náà ń ṣiṣẹ́?',
+                'answer' => 'Rárá. A ń ṣe àtúpalẹ̀ rẹ̀ nínú àwòṣe tí kò ní ìṣiṣẹ́, nítorí náà àwọn script àti event handler kò lọ ṣiṣẹ́ rí.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Olùdá Tábìlì Markdown',
+        'title' => 'Olùdá Tábìlì Markdown láti Excel tàbí CSV',
+        'description' => 'Lẹ àwọn sẹ́ẹ̀lì láti Excel, Google Sheets tàbí CSV, kí o sì gba tábìlì Markdown tí a tò déédéé.',
+        'faq' => [
+            [
+                'question' => 'Níbo ni tábìlì yìí ti ń ṣiṣẹ́?',
+                'answer' => 'Lórí GitHub, GitLab, Notion, Obsidian àti ibikíbi tí ó bá ń ṣe àtìlẹ́yìn tábìlì Markdown ara GitHub.',
+            ],
+            [
+                'question' => 'Kí ni nípa àmì | nínú àwọn sẹ́ẹ̀lì mi?',
+                'answer' => 'A fi \\| ṣe é ní ìsálà, kí ó má baà ba tábìlì jẹ́.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kò rí ìlà kankan',
+            'column' => 'Ọwọ́n :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Olùdá Tábìlì LaTeX',
+        'title' => 'Olùdá Tábìlì LaTeX láti Excel tàbí CSV',
+        'description' => 'Lẹ àwọn sẹ́ẹ̀lì láti inú ìwé ìṣirò tàbí CSV, kí o sì gba tabular LaTeX, pẹ̀lú àwọn àmì pàtàkì tí a ti sálà.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa ń tọ́jú àwọn àmì pàtàkì?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àwọn àmì bí &, %, $, # àti _ ni a fi sálà kí tábìlì lè ṣiṣẹ́ nígbà tí a bá ṣe ìkọ́lé rẹ̀.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yọ èbútè kúrò?',
+                'answer' => 'Bẹ́ẹ̀ ni. Pa Borders láti rí tábìlì mímọ́ pẹ̀lú ìlà kan ní ìsàlẹ̀ àkọlé.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kò rí ìlà kankan',
+            'caption' => 'Àkọlé tábìlì',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Olùyípadà Inch sí Pixel',
+        'title' => 'Olùyípadà Inch sí Pixel (àti Pixel sí Inch)',
+        'description' => 'Yí inch padà sí pixel àti padà sẹ́yìn ní DPI èyíkéyìí, fún àwọn ìboju, títẹ̀ àti ìwọ̀n àwòrán.',
+        'faq' => [
+            [
+                'question' => 'Èwo DPI ni kí n lò?',
+                'answer' => '96 fún CSS àti ọ̀pọ̀ ìboju, 72 fún àwọn Mac àgbà àti àwọn irinṣẹ́ oníṣe kan, àti 300 fún títẹ̀.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí ọ̀pọ̀ iye padà?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ iye kan ní ìlà kọ̀ọ̀kan.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI gbọ́dọ̀ tóbi ju 0 lọ',
+            'invalid' => 'Kìí ṣe nọ́mbà: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Olùyípadà Nọ́mbà Róòmù',
+        'title' => 'Olùyípadà Nọ́mbà Róòmù & Olùyípadà Ọjọ́ fún Tattoo',
+        'description' => 'Yí nọ́mbà padà sí nọ́mbà Róòmù àti padà sẹ́yìn, kí o sì yí ọjọ́ padà sí nọ́mbà Róòmù fún tattoo àti ìfínrọ̀.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe máa kọ ọjọ́ ní nọ́mbà Róòmù?',
+                'answer' => 'Tẹ ẹ́ pẹ̀lú àmì ojúlówó, slash tàbí dash, bí 12.25.2020. A máa yí apá kọ̀ọ̀kan padà, a sì máa pa àwọn olùyà mọ́: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Kí ni nọ́mbà tóbi jù?',
+                'answer' => '3999 (MMMCMXCIX), nọ́mbà tóbi jù nínú nọ́mbà Róòmù boṣewa.',
+            ],
+        ],
+        'labels' => [
+            'range' => '):value kò sí nínú ìwọ̀n. Àwọn nọ́mbà Roman wà láti 1 dé 3999.',
+            'invalid' => 'Kì í ṣe nọ́mbà tàbí nọ́mbà Roman: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Iyara Ìṣiṣẹ́ Fídíò',
+        'title' => 'Ẹ̀rọ Ìṣirò Iyara Ìṣiṣẹ́ fún Fídíò àti Podcast',
+        'description' => 'Mọ bí fídíò, ẹ̀kọ́ tàbí podcast yóò ṣe gùn tó ní 1.25×, 1.5×, 2× tàbí iyara mìíràn yòówù.',
+        'faq' => [
+            [
+                'question' => 'Àwọn ọ̀nà àkókò wo ni mo lè tẹ̀?',
+                'answer' => '1:23:45, 23:45, iye àwọn ìṣẹ́jú-àáyá, tàbí 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ mo lè fi àkọsílẹ̀ orin kún un?',
+                'answer' => 'Tẹ ìgbà kọ̀ọ̀kan sí ìlà kọ̀ọ̀kan láti rí i ní iyara tuntun.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe ìgbà: :value',
+            'saves' => 'fi :time pamọ́',
+            'adds' => 'fi :time kún un',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Multiline String',
+        'title' => 'Olùyípadà JSON Multiline String - Ṣe Ọ̀rọ̀ Fún JSON',
+        'description' => 'Yí ọ̀rọ̀ orílápọ̀ sí ọ̀rọ̀ JSON pẹ̀lú \\n àti àmì ìfọkànsí, tàbí yí ọ̀rọ̀ JSON padà sí ọ̀rọ̀ déédéé.',
+        'faq' => [
+            [
+                'question' => 'Kí ló dé tí àwọn ọ̀rọ̀ JSON kò fi lè gba ọ̀pọ̀ ìlà?',
+                'answer' => 'JSON kò gba ìfọ́ ìlà tààrà nínú ọ̀rọ̀. Gbọ́dọ̀ kọ wọ́n bí \\n, àti àmì ìdánilọ́wọ́ bí \\".',
+            ],
+            [
+                'question' => 'Ṣé mo lè yípadà padà?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yan Decode, tàbí tẹ Swap, láti yí ọ̀rọ̀ JSON padà sí ọ̀rọ̀ déédéé.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Eyi kì í ṣe ọ̀rọ̀ JSON tó tọ́',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Multiline sí Single Line',
+        'title' => 'Olùyípadà Multiline sí Single Line - So Ìlà Pọ̀ Lórí Ayélujára',
+        'description' => 'So ọ̀pọ̀ ìlà pọ̀ di ìlà kan pẹ̀lú àáyè, àmì ìdákọ́ (comma) tàbí àmì ìyàtọ̀ èyíkéyìí.',
+        'faq' => [
+            [
+                'question' => 'Ṣé mo lè ṣe àtòjọ tí a fi àmì ìdákọ́ yà sọ́tọ̀?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yan Comma tàbí Comma + space gẹ́gẹ́ bí àmì ìyàtọ̀.',
+            ],
+            [
+                'question' => 'Kí ni Trim lines ń ṣe?',
+                'answer' => 'Ó ń mú àwọn àáyè ní ibẹ̀rẹ̀ àti ní ìparí ìlà kọ̀ọ̀kan kúrò, ó sì ń pa àwọn ìlà òfo rẹ́.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Kékeré',
+        'title' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Kékeré - ᴛɪɴʏ Text, Superscript & Subscript',
+        'description' => 'Ṣe ọ̀rọ̀ kékeré pẹ̀lú àwọn lẹ́tà small caps, superscript àti subscript tí o lè lẹ̀mọ́ ibikíbi.',
+        'faq' => [
+            [
+                'question' => 'Kí ló dé tí àwọn lẹ́tà kan fi wà déédéé?',
+                'answer' => 'Unicode kò ní ẹ̀yà kékeré fún gbogbo lẹ́tà, pàápàá jùlọ ní subscript. Àwọn lẹ́tà yẹn wà bí wọ́n ṣe wà.',
+            ],
+            [
+                'question' => 'Níbo ni mo ti lè lò ó?',
+                'answer' => 'Nínú àlàyé media awujọ, orúkọ oníkálùkù, ìfiránṣẹ́ àti àwọn ìwé. Ọ̀rọ̀ Unicode lásán ni, kì í ṣe fọ́ǹtì.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Small caps',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Inaro',
+        'title' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Inaro - Kọ Ọ̀rọ̀ Láti Òkè Sí Ìsàlẹ̀',
+        'description' => 'Kọ ọ̀rọ̀ ní inaro, láti òkè sí ìsàlẹ̀. Ìlà kọ̀ọ̀kan di ọwọ̀n, láti òsì sí ọ̀tún tàbí láti ọ̀tún sí òsì.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè ṣe ọpọ̀ ọwọ̀n?',
+                'answer' => 'Kọ ọwọ̀n kọ̀ọ̀kan sí ọ̀nà ìtẹ̀wọlé tirẹ̀ lórí ìlà kọ̀ọ̀kan.',
+            ],
+            [
+                'question' => 'Ṣé ó ń ṣiṣẹ́ pẹ̀lú èdè Japanese àti Chinese?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yan Right to left fún ìṣètò inaro àtijọ́.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Glitch',
+        'title' => 'Ẹ̀rọ Ṣíṣe Ọ̀rọ̀ Glitch - Ọ̀rọ̀ Zalgo Ẹlẹ́rù',
+        'description' => 'Yí ọ̀rọ̀ padà sí ọ̀rọ̀ glitch (Zalgo) tó ń bani lẹ́rù pẹ̀lú àwọn àmì Unicode tí a kó sí ara wọn. Dà á kọ́, kí o sì lẹ̀ ẹ́ ibikíbi.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni ọ̀rọ̀ glitch ṣe ń ṣiṣẹ́?',
+                'answer' => 'A ó fi àwọn àmì Unicode combining sí òkè, àárín àti ìsàlẹ̀ lẹ́tà kọ̀ọ̀kan. Wọ́n máa kó ara wọn jọ, wọ́n sì máa tàn sí àwọn ìlà tó wà nítòsí.',
+            ],
+            [
+                'question' => 'Ṣé yóò hàn ní gbogbo ibi?',
+                'answer' => 'Ọ̀pọ̀ ohun èlò ló máa fihàn án, ṣùgbọ́n àwọn ojú òpó kan máa ń dín tàbí yọ àwọn àmì combining kúrò. Lo Low intensity fún èsì tó dára jùlọ.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Àmì Ìwọ̀n Ìkàwé',
+        'title' => 'Ìṣirò Ìkàwé Flesch-Kincaid & Ìwọ̀n Ìpele',
+        'description' => 'Gba àmì Flesch Reading Ease àti ìpele ìwọ̀n Flesch-Kincaid ti ọ̀rọ̀ Gẹ̀ẹ́sì.',
+        'faq' => [
+            [
+                'question' => 'Kí ni àmì tó dára?',
+                'answer' => 'Fún àwọn òǹkàwé gbogbogbò, ṣe ìfojúsùn Reading Ease tó tó 60 tàbí jù bẹ́ẹ̀ lọ, tàbí ìpele ìwọ̀n 8 tàbí kéré sí i.',
+            ],
+            [
+                'question' => 'Ṣé ó ń ṣiṣẹ́ fún àwọn èdè mìíràn?',
+                'answer' => 'A ṣe àwọn agbekalẹ̀ yìí fún èdè Gẹ̀ẹ́sì. Àbájáde fún àwọn èdè mìíràn kì í ṣe ohun tó gbẹ́kẹ̀ lé.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Tẹ ọ̀rọ̀ Gẹ̀ẹ́sì díẹ̀',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Ìpele Ìwọ̀n Flesch-Kincaid',
+            'sentences' => 'Àwọn gbólóhùn',
+            'words' => 'Àwọn ọ̀rọ̀',
+            'syllables' => 'Àwọn syllable',
+            'words_per_sentence' => 'Àwọn ọ̀rọ̀ fún gbólóhùn kọ̀ọ̀kan',
+            'syllables_per_word' => 'Àwọn syllable fún ọ̀rọ̀ kọ̀ọ̀kan',
+            'very_easy' => 'Rọrùn gan-an',
+            'easy' => 'Rọrùn',
+            'fairly_easy' => 'Ó fẹ́rẹ̀ẹ́ rọrùn',
+            'standard' => 'Gẹ̀ẹ́sì pẹ̀tẹ́lẹ̀',
+            'fairly_difficult' => 'Ó fẹ́rẹ̀ẹ́ le',
+            'difficult' => 'Le',
+            'very_difficult' => 'Le gan-an',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Ẹ̀rọ Àwọ̀ Àìfọwọ́sí',
+        'title' => 'Ẹ̀rọ Àwọ̀ Àìfọwọ́sí - HEX, RGB & HSL',
+        'description' => 'Ṣẹ̀dá àwọn àwọ̀ àìfọwọ́sí gẹ́gẹ́ bí HEX, RGB tàbí HSL, láti àwọ̀ èyíkéyìí tàbí kìkì àwọn ohun orin pastel, vivid tàbí dudu.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń yan àwọn àwọ̀?',
+                'answer' => 'Hue, saturation àti lightness ni a ń yàn láìfọwọ́sí láàárín ibiti ohun orin tí o yàn wà.',
+            ],
+            [
+                'question' => 'Ṣé mo lè dà àwọ̀ kan?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ swatch kan láti dà iye rẹ̀.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Olupilẹṣẹ Ọrọigbaniwọle Tí Ó Rọrun Láti Rántí',
+        'title' => 'Olupilẹṣẹ Ọrọigbaniwọle Tí Ó Rọrun Láti Rántí - Ọrọ Ìkọjá Lẹ́nu Àlàyé Àìròtẹ́lẹ̀',
+        'description' => 'Ṣẹ̀dá ọrọigbaniwọle alágbára tí a fi àwọn ọ̀rọ̀ àìròtẹ́lẹ̀ ṣe, tí ó rọrun láti rántí àti láti tẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Ṣé àwọn ọrọigbaniwọle yìí ní ààbò?',
+                'answer' => 'Bẹ́ẹ̀ ni, tí wọ́n bá gùn tó. Ọ̀rọ̀ kọ̀ọ̀kan ń fi nǹkan bí 8.8 bit ìdààmú kún un; ọ̀rọ̀ márùn-ún pẹ̀lú nọ́mbà kan ń fún ni nǹkan bí 51 bit. Lo ọ̀rọ̀ mẹ́fà tàbí ju bẹ́ẹ̀ lọ fún àwọn àkáántì pàtàkì.',
+            ],
+            [
+                'question' => 'Ṣé a máa ń fi àwọn ọrọigbaniwọle yìí ránṣẹ́ sí ibìkan?',
+                'answer' => 'Rárá. A ń ṣe wọ́n nínú ẹ̀rọ aṣàwákiri rẹ pẹ̀lú olùpilẹ̀ṣẹ̀ nọ́mbà àìròtẹ́lẹ̀ tó ní ààbò.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Ọrọigbaniwọle kọ̀ọ̀kan ní nǹkan bí :bits bit ìdààmú.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Olupilẹṣẹ Orúkọ Oníṣe',
+        'title' => 'Olupilẹṣẹ Orúkọ Oníṣe Àìròtẹ́lẹ̀ fún Eré & Twitch',
+        'description' => 'Ṣẹ̀dá orúkọ oníṣe alailẹgbẹ fún eré, Twitch, ìkànnì àjọlò tàbí àkáántì ìdánwò.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣe àwọn orúkọ?',
+                'answer' => 'A máa ń so ọ̀rọ̀ ìṣàpèjúwe àti orúkọ àìròtẹ́lẹ̀ pọ̀, pẹ̀lú nọ́mbà kan tí o bá fẹ́ láti mú un yàtọ̀ síi.',
+            ],
+            [
+                'question' => 'Ṣé àwọn orúkọ yìí wà fún lílò?',
+                'answer' => 'Wọ́n jẹ́ àìròtẹ́lẹ̀, nítorí náà ṣayẹ̀wò lórí ààyè tí o fẹ́ lò.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Olupilẹṣẹ Bẹ́ẹ̀ni tàbí Bẹ́ẹ̀kọ́',
+        'title' => 'Olupilẹṣẹ Bẹ́ẹ̀ni tàbí Bẹ́ẹ̀kọ́ - Olupinnu Ìpinnu Àìròtẹ́lẹ̀',
+        'description' => 'Ko le pinnu? Gba idahun àìròtẹ́lẹ̀ bẹ́ẹ̀ni tàbí bẹ́ẹ̀kọ́, pẹ̀lú "bóyá" gẹ́gẹ́ bí àṣàyàn.',
+        'faq' => [
+            [
+                'question' => 'Ṣé idahun náà jẹ́ àìròtẹ́lẹ̀ gan-an ni?',
+                'answer' => 'Bẹ́ẹ̀ ni. Idahun kọ̀ọ̀kan ní àǹfààní dọ́gba láti jáde, a yan án pẹ̀lú olùpilẹ̀ṣẹ̀ nọ́mbà àìròtẹ́lẹ̀ tó ní ààbò ti aṣàwákiri rẹ.',
+            ],
+            [
+                'question' => 'Ṣé ó lè sọ pé bóyá?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tan "Bóyá" sí i.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Bẹ́ẹ̀ni',
+            'no' => 'Bẹ́ẹ̀kọ́',
+            'maybe' => 'Bóyá',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Olupilẹṣẹ Òtítọ́ tàbí Ìpèníjà',
+        'title' => 'Olupilẹṣẹ Òtítọ́ tàbí Ìpèníjà - Ìbéèrè àti Ìpèníjà Àìròtẹ́lẹ̀',
+        'description' => 'Gba ìbéèrè òtítọ́ àìròtẹ́lẹ̀ àti ìpèníjà fún àwọn ayẹyẹ àti alẹ́ eré. Ó bára ẹbí mu.',
+        'faq' => [
+            [
+                'question' => 'Ṣé àwọn ìbéèrè náà bá ẹbí mu?',
+                'answer' => 'Bẹ́ẹ̀ ni. Gbogbo ìbéèrè àti ìpèníjà bá ọ̀rẹ́ àti ẹbí mu.',
+            ],
+            [
+                'question' => 'Ní èdè wo ni àwọn ìbéèrè náà wà?',
+                'answer' => 'Àwọn ìbéèrè àti ìpèníjà wà ní Gẹ̀ẹ́sì.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Òtítọ́',
+            'dare' => 'Ìpèníjà',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Gbólóhùn Ìlù Ahọ́n Àìròtẹ́lẹ̀',
+        'title' => 'Olupilẹṣẹ Gbólóhùn Ìlù Ahọ́n Àìròtẹ́lẹ̀',
+        'description' => 'Gba gbólóhùn ìlù ahọ́n Gẹ̀ẹ́sì àtijọ́ àìròtẹ́lẹ̀ láti fi ṣe àdánwò ọ̀rọ̀ sísọ tàbí láti pe àwọn ọ̀rẹ́ wò.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè lò wọ́n?',
+                'answer' => 'Sọ ọ̀kọ̀ọ̀kan ní ẹ̀ẹ̀mẹ́ta, pẹ̀lú ìyára sí i ní ìgbà kọ̀ọ̀kan. Wọ́n dára fún ṣíṣe àdánwò ọ̀rọ̀ sísọ àti ìgbóná ara ṣáájú ọ̀rọ̀ sísọ.',
+            ],
+            [
+                'question' => 'Ní èdè wo ni wọ́n wà?',
+                'answer' => 'Wọ́n jẹ́ àwọn ìsọ̀rọ̀ tí a mọ̀ dáadáa ní Gẹ̀ẹ́sì, tí ó sì ti wà láti ìgbà pípẹ́.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Olùpèsè Òwe Àlàyé',
+        'title' => 'Olùpèsè Òwe Àlàyé - Àwọn Òwe Gẹ̀ẹ́sì',
+        'description' => 'Gba òwe Gẹ̀ẹ́sì àtijọ́ kan lásán fún ìmísí, ẹ̀kọ́ tàbí àwọn ìbéèrè fún kíkọ ìwé.',
+        'faq' => [
+            [
+                'question' => 'Ibo ni àwọn òwe ti wá?',
+                'answer' => 'Wọ́n jẹ́ àwọn ọ̀rọ̀ àtijọ́ tí a mọ̀ dáadáa ní èdè Gẹ̀ẹ́sì.',
+            ],
+            [
+                'question' => 'Ṣé mo lè gba òmíràn?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ Generate fún òwe tuntun.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Olùpèsè Ìbéèrè Ìmọ̀ Lásán',
+        'title' => 'Àwọn Ìbéèrè Ìmọ̀ Lásán pẹ̀lú Ìdáhùn',
+        'description' => 'Gba àwọn ìbéèrè ìmọ̀ gbogbogbò lásán pẹ̀lú ìdáhùn fún ìdíje ìbéèrè àti alẹ́ eré.',
+        'faq' => [
+            [
+                'question' => 'Àwọn kókó wo ni a bò?',
+                'answer' => 'Ìmọ̀ sáyẹ́ǹsì, ilẹ̀ ayé, ìseda, ara ènìyàn, nọ́mbà àti àwọn mìíràn.',
+            ],
+            [
+                'question' => 'Ní èdè wo ni àwọn ìbéèrè wà?',
+                'answer' => 'Àwọn ìbéèrè wà ní èdè Gẹ̀ẹ́sì.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Ìbéèrè',
+            'answer' => 'Ìdáhùn',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Olùpèsè Ọ̀rọ̀ Lásán',
+        'title' => 'Olùpèsè Ọ̀rọ̀ Lásán - Orúkọ-ìsọ̀rọ̀, Faransé àti Sípáníìṣì',
+        'description' => 'Gba orúkọ-ìsọ̀rọ̀, ìṣe-àpèjúwe tàbí ọ̀rọ̀-ìṣe Gẹ̀ẹ́sì lásán, tàbí àwọn ọ̀rọ̀ Faransé àti Sípáníìṣì pẹ̀lú ìtumọ̀ wọn.',
+        'faq' => [
+            [
+                'question' => 'Fún kí ni mo ṣe lè lo àwọn ọ̀rọ̀ lásán?',
+                'answer' => 'Fífa àwòrán, ìmísí kíkọ, eré ọ̀rọ̀, orúkọ àti ìṣe èdè.',
+            ],
+            [
+                'question' => 'Ṣé àwọn ọ̀rọ̀ Faransé àti Sípáníìṣì ní ìtúmọ̀?',
+                'answer' => 'Bẹ́ẹ̀ ni. Ọ̀kọ̀ọ̀kan ń fi ìtumọ̀ Gẹ̀ẹ́sì rẹ̀ hàn nínú àmì ìfàsẹ́yìn.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Olùpèsè Orúkọ Japan Lásán',
+        'title' => 'Olùpèsè Orúkọ Japan Lásán pẹ̀lú Kanji',
+        'description' => 'Gba orúkọ Japan lásán nínú kanji pẹ̀lú kíkà romaji wọn, lílo orúkọ ìdílé àti orúkọ ẹni tí ó wọ́pọ̀.',
+        'faq' => [
+            [
+                'question' => 'Ṣé orúkọ Japan gidi ni wọ̀nyí?',
+                'answer' => 'Bẹ́ẹ̀ ni. Wọ́n dapọ̀ orúkọ ìdílé Japan tí ó wọ́pọ̀ àti orúkọ ẹni tí ó gbajúmọ̀.',
+            ],
+            [
+                'question' => 'Èéṣe tí orúkọ ìdílé fi wà ní iwájú?',
+                'answer' => 'Ní èdè Japan, orúkọ ìdílé ni ó wà ní iwájú. Romaji nínú àmì ìfàsẹ́yìn ń lo ìlànà orúkọ ẹni ní iwájú tí ó wọ́pọ̀ ní Gẹ̀ẹ́sì.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Olùpèsè Orúkọ Ìtàn Àròsọ',
+        'title' => 'Olùpèsè Orúkọ Ìtàn Àròsọ - Dwarf, Oṣó, Vampire àti Orúkọ D&D',
+        'description' => 'Ṣe orúkọ fún àwọn ẹ̀dá ìtàn àròsọ: elf, dwarf, oṣó, vampire, dragonborn, tiefling, òrìṣà àti mìíràn.',
+        'faq' => [
+            [
+                'question' => 'Ṣé orúkọ kọ̀ọ̀kan yàtọ̀ ni?',
+                'answer' => 'A fi sílébù àti àkọlé kọ́ wọn, nítorí náà o máa rí ọ̀pọ̀ àpapọ̀ tuntun.',
+            ],
+            [
+                'question' => 'Ṣé mo lè lò wọ́n nínú eré tàbí ìwé mi?',
+                'answer' => 'Bẹ́ẹ̀ ni. A ṣe àwọn orúkọ náà ní ìlànà, nítorí náà lò wọ́n bí o ṣe fẹ́.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Olùpèsè Orúkọ Ibi',
+        'title' => 'Olùpèsè Orúkọ Ìlú, Ìjọba àti Ilé-ẹ̀kọ́ Ìtàn Àròsọ',
+        'description' => 'Ṣe ìpilẹ̀ṣẹ̀ orúkọ fún àwọn ìlú, ìjọba, àmì ìdánimọ̀ ilẹ̀, ilé-ẹ̀kọ́ idán àti ilé-ẹ̀kọ́, àti àwọn èrò nípa ibi tí ìtàn ti ń ṣẹlẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ibi tí ìtàn ti ń ṣẹlẹ̀ jẹ́?',
+                'answer' => 'Èrò kan ní ìlà kan nípa ibi tí ìtàn kan ti ń ṣẹlẹ̀, bí ìlú tó ń léfòó níbi tí òjò kò ti rọ̀ fún ọgọ́rùn-ún ọdún.',
+            ],
+            [
+                'question' => 'Ṣé mo lè lo àwọn orúkọ yìí nínú eré tàbí ìwé mi?',
+                'answer' => 'Bẹ́ẹ̀ ni. A ṣẹ̀dá wọn, nítorí náà lò wọ́n bí o ṣe fẹ́.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Olùṣẹ̀dá Àkọlé Ìwé',
+        'title' => 'Olùṣẹ̀dá Àkọlé Ìwé - Ìtàn Ìtànjẹ, Ohun Ìjìnlẹ̀, Ìfẹ́ àti Sáyẹ́ǹsì Ọjọ́ Iwájú',
+        'description' => 'Gba èrò àkọlé ìwé fún ìtàn ìtànjẹ, ohun ìjìnlẹ̀, ìfẹ́, ìtàn sáyẹ́ǹsì àti ìtàn ìdààmú.',
+        'faq' => [
+            [
+                'question' => 'Ṣé àkọlé wọ̀nyí jẹ́ ti ìwé gidi?',
+                'answer' => 'Rárá. A ṣe wọn látinú àwòrán tí a ti ṣètò, bí àkọlé kúkúrú kan tilẹ̀ lè bá ìwé tó wà tẹ́lẹ̀ mu.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yan irú ìtàn?',
+                'answer' => 'Bẹ́ẹ̀ ni, tàbí yan Èyíkéyìí fún àdàpọ̀.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Olùṣẹ̀dá Aṣọ Ìwọ̀ Halloween',
+        'title' => 'Olùṣẹ̀dá Èrò Aṣọ Halloween Láìṣe Àṣàyàn',
+        'description' => 'Gba èrò aṣọ Halloween láìṣe àṣàyàn fún ẹni kan tàbí gbogbo ẹgbẹ́ kan.',
+        'faq' => [
+            [
+                'question' => 'Irú èrò wo ló ń fún ni?',
+                'answer' => 'Àyípadà kan pẹ̀lú ohun kíkọ́ àtijọ́, bí fampáyà disco tàbí mọ́mì tó ń sùn.',
+            ],
+            [
+                'question' => 'Ṣé ó ní aṣọ ẹgbẹ́?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tan Aṣọ ẹgbẹ́ láti gba èrò fún ọ̀rẹ́ àti ẹbí.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Olùṣẹ̀dá Eré Ìdárayá Láìṣe Àṣàyàn',
+        'title' => 'Olùṣẹ̀dá Eré Ìdárayá Láìṣe Àṣàyàn',
+        'description' => 'Yan eré ìdárayá láìṣe àṣàyàn fún eré, ẹ̀kọ́ PE, ìtọ́ka ìyàwòrán tàbí láti gbìyànjú nǹkan tuntun.',
+        'faq' => [
+            [
+                'question' => 'Ìdárayá mélòó ni ó wà?',
+                'answer' => 'Ju 60 lọ, láti ìbọn ọfà títí dé yoga.',
+            ],
+            [
+                'question' => 'Ṣé ó lè yan láìsí àtúnwí?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àtòjọ kọ̀ọ̀kan kì í tún eré ìdárayá kan ṣe.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Olùyípadà Gígùn',
+        'title' => 'Olùyípadà Gígùn: Mítà, Ẹsẹ̀, Inṣì, Maili àti Síwájú Sí i',
+        'description' => 'Yí padà láàárín gígùn metric àti imperial: milimítà, sentimítà, mítà, kílómítà, inṣì, ẹsẹ̀, yádì, maili àti maili òkun.',
+        'faq' => [
+            [
+                'question' => 'Sentimítà mélòó ni ó wà nínú inṣì kan?',
+                'answer' => 'Gangan 2.54. A ti ṣàlàyé inṣì kan gẹ́gẹ́ bí 25.4 mm látọdún 1959.',
+            ],
+            [
+                'question' => 'Ṣé mo lè dapọ̀ àwọn ìwọ̀n nínú àtòjọ kan?',
+                'answer' => 'Bẹ́ẹ̀ ni. Fi ìwọ̀n kún lẹ́yìn nọ́ńbà, bí 6 ft tàbí 12 in, a sì ti yí ìlà náà padà láti ìwọ̀n yẹn.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́ńbà: :value',
+            'invalid_unit' => 'Ìwọ̀n àìmọ̀: :value',
+            'unknown_unit' => 'Yan ìwọ̀n láti yípadà láti àti sí',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Olùyípadà Ìwúwo',
+        'title' => 'Olùyípadà Ìwúwo: Kílógíráàmù, Pọ́ọ̀nù, Òùnsì, Stone àti Síwájú Sí i',
+        'description' => 'Yí ìwúwo àti ìwọ̀n padà láàárín gíráàmù, kílógíráàmù, tonnu, òùnsì, pọ́ọ̀nù, stone, tọ́ọ̀nù US àti UK àti karati.',
+        'faq' => [
+            [
+                'question' => 'Pọ́ọ̀nù mélòó ni ó wà nínú kílógíráàmù kan?',
+                'answer' => 'Nǹkan bí 2.2046. Poun kan jẹ́ 0.45359237 kg gangan.',
+            ],
+            [
+                'question' => 'Kí ni ìyàtọ̀ tó wà láàárín tọ́n US àti tọ́n UK?',
+                'answer' => 'Tọ́n US (kúkúrú) jẹ́ 2,000 lb, nǹkan bí 907 kg. Tọ́n UK (gígùn) jẹ́ 2,240 lb, nǹkan bí 1,016 kg. Tọ́n mẹ́ẹ̀tríìkì jẹ́ 1,000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹ̀yọ láti yí padà láti ibẹ̀ àti sí ibẹ̀',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Ẹ̀rọ Ìyípadà Ìwọ̀n Ìdọ̀gbà',
+        'title' => 'Ẹ̀rọ Ìyípadà Ìwọ̀n Ìdọ̀gbà: Lítà, Gálọ́nì, Kọ́ọ̀pù, Ọ́yọ́ Fluid & Bẹ́ẹ̀ bẹ́ẹ̀ lọ',
+        'description' => 'Yí ìwọ̀n omi àti ti ìdáná padà láàárín mílílítà, lítà, mítà kúbù, sibi tíì, sibi tábìlì, kọ́ọ̀pù, pìntì, kuótì àti gálọ́nì US tàbí UK.',
+        'faq' => [
+            [
+                'question' => 'Ṣé gálọ́nì US àti UK jọra ni?',
+                'answer' => 'Rárá. Gálọ́nì US jẹ́ nǹkan bí 3.785 L, gálọ́nì UK (imperial) sì jẹ́ nǹkan bí 4.546 L. Pìntì àti ọ́yọ́ fluid náà yàtọ̀ pẹ̀lú, nítorí náà yan èyí tó tọ́.',
+            ],
+            [
+                'question' => 'Kọ́ọ̀pù wo ni a ń lò?',
+                'answer' => 'Kọ́ọ̀pù àṣà US, 1/16 gálọ́nì US, nǹkan bí 236.6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹ̀yọ láti yí padà láti ibẹ̀ àti sí ibẹ̀',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Ẹ̀rọ Ìyípadà Ilẹ̀',
+        'title' => 'Ẹ̀rọ Ìyípadà Ilẹ̀: Mítà Onígun, Ẹsẹ̀ Onígun, Ààrì, Hẹ́kítà & Bẹ́ẹ̀ bẹ́ẹ̀ lọ',
+        'description' => 'Yí ilẹ̀ padà láàárín mílímítà onígun, sẹ̀ǹtímítà, mítà àti kìlómítà onígun, hẹ́kítà, inṣì onígun, ẹsẹ̀, yádì àti máìlì, àti ààrì.',
+        'faq' => [
+            [
+                'question' => 'Ẹsẹ̀ onígun mélòó ló wà nínú mítà onígun kan?',
+                'answer' => 'Nǹkan bí 10.764.',
+            ],
+            [
+                'question' => 'Ìwọ̀n ààrì kan tóbi tó?',
+                'answer' => '43,560 ẹsẹ̀ onígun, nǹkan bí 4,047 m² tàbí 0.405 hẹ́kítà.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹ̀yọ láti yí padà láti ibẹ̀ àti sí ibẹ̀',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Ẹ̀rọ Ìyípadà Àkókò',
+        'title' => 'Ẹ̀rọ Ìyípadà Ẹ̀yọ Àkókò: Ìṣẹ́jú-àáyá, Ìṣẹ́jú, Wákàtí, Ọjọ́, Ọdún & Bẹ́ẹ̀ bẹ́ẹ̀ lọ',
+        'description' => 'Yí ìgbà tí nǹkan gba padà láàárín nanosẹ́ḱ́ǹdì, millisẹ́ḱ́ǹdì, ìṣẹ́jú-àáyá, ìṣẹ́jú, wákàtí, ọjọ́, ọ̀sẹ̀, oṣù, ọdún, ọdún mẹ́wàá àti ọ̀rúndún.',
+        'faq' => [
+            [
+                'question' => 'Oṣù tàbí ọdún ti gùn tó níbí?',
+                'answer' => 'Ọdún Gregorian àpapọ̀ tí ó ní ọjọ́ 365.2425, àti oṣù tí ó jẹ́ ìdámejì méjìlá ti ìyẹn, nǹkan bí ọjọ́ 30.44. Lo ọjọ́ fún àkókò kàlẹ́ńdà tó péye.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí ìsàmì àkókò padà sí ọjọ́?',
+                'answer' => 'Lo Ẹ̀rọ Ìyípadà Unix Timestamp fún iyẹn. Ẹ̀rọ yìí ń yí gígùn àkókò padà.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹ̀yọ láti yí padà láti ibẹ̀ àti sí ibẹ̀',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Ẹ̀rọ Ìyípadà Ìgbóná',
+        'title' => 'Ẹ̀rọ Ìyípadà Ìgbóná: Celsius, Fahrenheit, Kelvin & Rankine',
+        'description' => 'Yí ìgbóná padà láàárín Celsius, Fahrenheit, Kelvin àti Rankine.',
+        'faq' => [
+            [
+                'question' => 'Kí ni agbékalẹ̀ fún Celsius sí Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Fún àpẹẹrẹ, 20 °C jẹ́ 68 °F.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí ìwọ̀n otútù tí ó wà ní ìsàlẹ̀ odo padà?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ àmì minus sí i, bí i -40. Ní -40, ìwọ̀n Celsius àti Fahrenheit a pàdé.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹyọ láti yí padà láti àti sí',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Olùyípadà Iyára',
+        'title' => 'Olùyípadà Iyára: km/h, mph, m/s, Knots & Mach',
+        'description' => 'Yí iyára padà láàárín mítà fún ìṣẹ́jú-àáyá, kìlómítà fún wákàtí, máìlì fún wákàtí, knots, ẹsẹ̀ fún ìṣẹ́jú-àáyá àti Mach.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè yí km/h padà sí mph?',
+                'answer' => 'Pín sí 1.609344. Fún àpẹẹrẹ, 100 km/h jẹ́ nǹkan bí 62.14 mph.',
+            ],
+            [
+                'question' => 'Iyára wo ni Mach 1 jẹ́ níbí?',
+                'answer' => '343 m/s, iyára ohùn nínú afẹ́fẹ́ gbígbẹ ní 20 °C. Iye gidi yí padà pẹ̀lú ìwọ̀n otútù àti gíga.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹyọ láti yí padà láti àti sí',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Olùyípadà Ìpamọ́ Dátà',
+        'title' => 'Olùyípadà Ìpamọ́ Dátà: Bytes, KB, MB, GB, TB & GiB',
+        'description' => 'Yí ìwọ̀n fáìlì àti díráfù padà láàárín bits, bytes, kilobytes, megabytes, gigabytes àti terabytes, àti àwọn ẹ̀dà alákọ̀ọ́kan wọn KiB, MiB, GiB àti TiB.',
+        'faq' => [
+            [
+                'question' => 'Kí ló dé tí díráfù 1 TB mi fi fi nǹkan bí 931 GB hàn?',
+                'answer' => 'Àwọn olùṣe díráfù lo ẹyọ desimali (1 TB = 10¹² bytes) àti ọ̀pọ̀ ètò fi ẹyọ alákọ̀ọ́kan hàn (1 TiB = 2⁴⁰ bytes). 1 TB jẹ́ nǹkan bí 0.909 TiB, tí a fi hàn bí "931 GB".',
+            ],
+            [
+                'question' => 'Kí ni ìyàtọ̀ láàárín b àti B?',
+                'answer' => 'Lẹ́tà b kékeré jẹ́ bit, B ńlá sì jẹ́ byte, tí ó jẹ́ bits 8. Iyára nẹ́tíwọ̀kì sábà máa ń wà ní bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kì í ṣe nọ́mbà: :value',
+            'invalid_unit' => 'Ẹ̀yọ àìmọ̀: :value',
+            'unknown_unit' => 'Yan ẹyọ láti yí padà láti àti sí',
+        ],
+    ],
+];

@@ -2,74 +2,146 @@
 
 return [
     'mode' => 'モード',
+
     'indent' => 'インデント',
+
     'sort_keys' => 'キーを並べ替え',
+
     'dialect' => '方言',
+
     'keyword_case' => 'キーワード',
+
     'language' => '言語',
+
     'from' => '変換元',
+
     'to' => '変換先',
+
     'case' => 'ケース',
+
     'url_safe' => 'URLセーフ',
+
     'scope' => 'エンコード対象',
+
     'version' => '種類',
+
     'count' => '個数',
+
     'uppercase' => '大文字',
 
     'flavor' => '形式',
 
     'header' => '1行目を見出しにする',
+
     'base' => '基準フォントサイズ (px)',
+
     'password' => 'パスワード',
+
     'category' => 'カテゴリ',
+
     'format' => '形式',
 
     'wrap_quotes' => '引用符で囲む',
+
     'component' => 'コンポーネントで囲む',
+
     'align' => '配置',
+
     'borders' => '罫線',
+
     'dpi' => 'DPI',
+
     'speed' => '速度',
+
     'source_type' => 'コードの種類',
+
     'quotes' => '引用符',
+
     'separator' => '区切り文字',
+
     'trim_lines' => '行の空白を除去',
+
     'direction' => '列の向き',
+
     'intensity' => '強さ',
+
     'tone' => 'トーン',
+
     'words' => '単語数',
+
     'capitalize' => '先頭を大文字',
+
     'add_number' => '数字を追加',
+
     'include_maybe' => '「たぶん」を含める',
+
     'type' => '種類',
+
     'word_type' => '単語の種類',
+
     'gender' => '性別',
+
     'style' => 'スタイル',
+
     'place' => '場所',
+
     'genre' => 'ジャンル',
+
     'group' => 'グループ仮装',
 
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
-        '2' => 'スペース2つ',
-        '4' => 'スペース4つ',
+        2 => 'スペース2つ',
+        4 => 'スペース4つ',
         'tab' => 'タブ',
         'sql' => '標準SQL',
+        'mysql' => 'MySQL',
+        'postgresql' => 'PostgreSQL',
+        'sqlite' => 'SQLite',
+        'transactsql' => 'SQL Server',
+        'plsql' => 'Oracle PL/SQL',
         'upper' => '大文字',
         'lower' => '小文字',
         'preserve' => 'そのまま',
+        'html' => 'HTML',
+        'css' => 'CSS',
+        'javascript' => 'JavaScript',
+        'json' => 'JSON',
+        'yaml' => 'YAML',
+        'xml' => 'XML',
+        'csv' => 'CSV',
+        'toml' => 'TOML',
+        'camel' => 'camelCase',
+        'pascal' => 'PascalCase',
+        'snake' => 'snake_case',
+        'kebab' => 'kebab-case',
+        'constant' => 'CONSTANT_CASE',
+        'title' => 'Title Case',
         'sentence' => '文頭のみ大文字',
         'encode' => 'エンコード',
         'decode' => 'デコード',
         'component' => 'URLコンポーネント',
         'full' => 'URL全体',
+        'v4' => 'UUID v4',
+        'v7' => 'UUID v7',
+        'ulid' => 'ULID',
+        'gfm' => 'GitHub Flavored (GFM)',
+        'commonmark' => 'CommonMark',
         'auto' => '自動判定',
+        'en' => 'English',
+        'es' => 'Español',
+        'vi' => 'Tiếng Việt',
+        'ja' => '日本語',
         'decimal' => '10進数',
         'hex' => '16進数',
         'binary' => '2進数',
         'octal' => '8進数',
+        'rem_to_px' => 'REM → PX',
+        'px_to_rem' => 'PX → REM',
+        'data_url' => 'Data URL',
         'base64' => 'Base64のみ',
+        'markdown' => 'Markdown',
         'encrypt' => '暗号化',
         'decrypt' => '復号',
         'all' => 'すべて',
@@ -82,6 +154,8 @@ return [
         'objects' => '物',
         'symbols' => '記号',
         'flags' => '国旗',
+        'to_jsonl' => 'JSON → JSONL',
+        'to_json' => 'JSONL → JSON',
         'left' => '左揃え',
         'center' => '中央揃え',
         'right' => '右揃え',
@@ -101,6 +175,9 @@ return [
         'low' => '弱',
         'medium' => '中',
         'high' => '強',
+        'hex_color' => 'HEX',
+        'rgb' => 'RGB',
+        'hsl' => 'HSL',
         'any' => 'すべて',
         'pastel' => 'パステル',
         'vivid' => 'ビビッド',

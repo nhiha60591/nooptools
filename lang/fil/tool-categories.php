@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Mga formatter at validator',
+        'description' => 'I-format, tingnan at i-validate ang JSON, XML, HTML, CSS, SQL, TOML, JavaScript at Lua.',
+    ],
+
+    'converters' => [
+        'name' => 'Mga converter',
+        'description' => 'I-convert ang mga format ng data, talahanayan, kulay, numero at kaso ng teksto.',
+    ],
+
+    'units' => [
+        'name' => 'Mga unit converter',
+        'description' => 'I-convert ang haba, timbang, volume, lawak, oras, temperatura, bilis, laki ng data, timestamp at mga unit ng CSS.',
+    ],
+
+    'encoders' => [
+        'name' => 'Mga encoder at decoder',
+        'description' => 'I-encode, i-decode at i-encrypt: Base64, mga larawan, URL, binary, JWT at JSON string.',
+    ],
+
+    'generators' => [
+        'name' => 'Mga generator',
+        'description' => 'Mag-generate ng mga UUID, hash, password, username at kulay.',
+    ],
+
+    'text' => [
+        'name' => 'Mga tool sa teksto',
+        'description' => 'Magbilang ng salita, suriin ang readability, isulat nang buo ang mga numero at i-style ang teksto.',
+    ],
+
+    'fun' => [
+        'name' => 'Mga fun generator',
+        'description' => 'Mga random na pangalan, salita, trivia, kasabihan, hamon at iba pang ideya para sa mga laro at kuwento.',
+    ],
+];

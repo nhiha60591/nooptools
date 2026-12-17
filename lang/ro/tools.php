@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'Formator & validator JSON online',
+        'description' => 'Formatează, validează, minimizează și sortează JSON. Erorile indică linia și coloana exactă.',
+        'faq' => [
+            [
+                'question' => 'Îmi este trimis JSON-ul meu pe un server?',
+                'answer' => 'Nu. Formatarea și validarea se fac complet în browserul dumneavoastră.',
+            ],
+            [
+                'question' => 'Pot minimiza și JSON-ul?',
+                'answer' => 'Da. Setați Mode pe Minify pentru a elimina toate spațiile albe.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON invalid',
+            'location' => 'linia :line, coloana :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'Vizualizator JSON online - Explorează JSON ca arbore',
+        'description' => 'Vizualizează JSON ca arbore pliabil. Caută chei și valori și copiază calea oricărui nod.',
+        'faq' => [
+            [
+                'question' => 'Îmi este trimis JSON-ul meu pe un server?',
+                'answer' => 'Nu. JSON-ul este analizat și afișat ca arbore complet în browserul dumneavoastră.',
+            ],
+            [
+                'question' => 'Cum obțin calea către o valoare?',
+                'answer' => 'Faceți clic pe orice rând din arbore. Calea sa, de exemplu $.users[0].name, apare sub arbore, cu un buton pentru a o copia.',
+            ],
+            [
+                'question' => 'Poate deschide fișiere mari?',
+                'answer' => 'Da. Inițial sunt afișate doar primele niveluri, iar nivelurile mai adânci sunt afișate la deschidere, astfel documentele mari rămân rapide.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON invalid',
+            'location' => 'linia :line, coloana :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'Formatator & beautifier XML online',
+        'description' => 'Formatează și validează XML cu indentarea aleasă de dumneavoastră.',
+        'faq' => [
+            [
+                'question' => 'Validează XML-ul meu?',
+                'answer' => 'Da. Parserul XML al browserului dumneavoastră verifică documentul și raportează prima eroare.',
+            ],
+            [
+                'question' => 'Se păstrează comentariile și CDATA?',
+                'answer' => 'Da. Comentariile, secțiunile CDATA și instrucțiunile de procesare sunt păstrate așa cum sunt.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML invalid',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'Formatator & beautifier SQL online',
+        'description' => 'Formatează interogările SQL pentru MySQL, PostgreSQL, SQLite, SQL Server și Oracle.',
+        'faq' => [
+            [
+                'question' => 'Ce dialecte SQL sunt acceptate?',
+                'answer' => 'SQL standard, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) și Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Rulează interogarea mea?',
+                'answer' => 'Nu. Interogarea este doar reformatată în browserul dumneavoastră și nu este niciodată executată.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu s-a putut formata SQL-ul',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'Beautifier HTML, CSS & JS',
+        'title' => 'Beautifier HTML, CSS & JavaScript online',
+        'description' => 'Formatează cod HTML, CSS și JavaScript minimizat sau dezordonat.',
+        'faq' => [
+            [
+                'question' => 'Poate decomprima codul minimizat?',
+                'answer' => 'Da. Lipiți codul minificat și acesta va fi reindentat în linii ușor de citit.',
+            ],
+            [
+                'question' => 'Modifică modul în care funcționează codul meu?',
+                'answer' => 'Nu. Se modifică doar spațiile albe și întreruperile de linie.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Convertor JSON, YAML, XML și CSV',
+        'title' => 'Convertește JSON în YAML, XML, CSV sau TOML online',
+        'description' => 'Convertește date între JSON, YAML, XML, CSV și TOML, în orice direcție.',
+        'faq' => [
+            [
+                'question' => 'Cum sunt scrise obiectele imbricate în CSV?',
+                'answer' => 'Fiecare rând trebuie să fie un obiect. Valorile imbricate sunt scrise ca text JSON în celula lor.',
+            ],
+            [
+                'question' => 'Cum este mapat XML în JSON?',
+                'answer' => 'Atributele devin chei care încep cu @, elementele repetate devin tablouri, iar textul amestecat ajunge în #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Date de intrare nevalide',
+            'xml_unsupported' => 'Intrarea XML necesită un browser cu DOMParser.',
+            'csv_needs_rows' => 'Ieșirea CSV necesită o listă de obiecte, de exemplu [{"id": 1}].',
+            'row' => 'rândul :row',
+            'toml_needs_table' => 'Ieșirea TOML necesită un obiect JSON la nivelul superior, de exemplu {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown în HTML',
+        'title' => 'Convertor Markdown în HTML cu previzualizare live',
+        'description' => 'Convertește Markdown cu aromă GitHub în HTML și previzualizează rezultatul.',
+        'faq' => [
+            [
+                'question' => 'Ce variantă de Markdown este folosită?',
+                'answer' => 'Markdown cu aromă GitHub, inclusiv tabele, liste de sarcini și blocuri de cod delimitate.',
+            ],
+            [
+                'question' => 'Este previzualizarea sigură?',
+                'answer' => 'Da. Previzualizarea este afișată într-un sandbox în care scripturile nu pot rula.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML în Markdown',
+        'title' => 'Convertor HTML în Markdown online',
+        'description' => 'Convertește HTML în Markdown CommonMark sau Markdown cu aromă GitHub, curat, direct în browser.',
+        'faq' => [
+            [
+                'question' => 'Care este diferența dintre CommonMark și GFM?',
+                'answer' => 'CommonMark este standardul strict al Markdown. Markdown cu aromă GitHub se bazează pe acesta, adăugând tabele, text tăiat și liste de sarcini. În modul CommonMark, tabelele și textul tăiat sunt păstrate ca HTML, lucru permis de CommonMark.',
+            ],
+            [
+                'question' => 'Sunt convertite scripturile și stilurile?',
+                'answer' => 'Nu. Elementele script, style și form sunt eliminate, deoarece Markdown nu are un echivalent pentru ele.',
+            ],
+            [
+                'question' => 'Pot converti Markdown înapoi în HTML?',
+                'answer' => 'Da. Folosiți convertorul Markdown în HTML, care afișează și o previzualizare live.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Convertor de marcaj de timp Unix',
+        'title' => 'Convertor de marcaj de timp Unix în dată',
+        'description' => 'Convertește marcajele de timp Unix în date și datele în marcaje de timp, în UTC și în fusul tău orar.',
+        'faq' => [
+            [
+                'question' => 'Secunde sau milisecunde?',
+                'answer' => 'Ambele. Numerele cu 12 sau mai multe cifre sunt citite ca milisecunde.',
+            ],
+            [
+                'question' => 'Ce formate de dată pot introduce?',
+                'answer' => 'ISO 8601, de exemplu 2026-01-31T09:00:00Z, și majoritatea formatelor de dată comune.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Introduceți un marcaj de timp Unix sau o dată.',
+            'unix_seconds' => 'Secunde Unix',
+            'unix_milliseconds' => 'Unix milisecunde',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Local (:zone)',
+            'relative' => 'Relativ',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Convertor de culori',
+        'title' => 'Convertor de culori: HEX, RGB, HSL și OKLCH',
+        'description' => 'Convertește culorile între HEX, RGB, HSL și OKLCH, cu transparență.',
+        'faq' => [
+            [
+                'question' => 'Ce formate de intrare funcționează?',
+                'answer' => 'HEX (#rgb, #rrggbb, cu canal alfa), rgb(), hsl() și oklch(), în sintaxa modernă sau cu virgule.',
+            ],
+            [
+                'question' => 'Ce este OKLCH?',
+                'answer' => 'Un spațiu de culoare în care modificările egale par la fel de diferite pentru ochi. Este acceptat de toate browserele moderne.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Culoare nerecunoscută. Folosiți HEX, rgb(), hsl() sau oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Convertor de litere',
+        'title' => 'Convertor de litere: camelCase, snake_case, kebab-case',
+        'description' => 'Convertește textul în camelCase, PascalCase, snake_case, kebab-case, Title Case și altele.',
+        'faq' => [
+            [
+                'question' => 'Pot converti mai multe linii deodată?',
+                'answer' => 'Da. Fiecare linie este convertită separat.',
+            ],
+            [
+                'question' => 'Sunt tratate acronimele?',
+                'answer' => 'Da. „getUserByID” și „HTTPResponse” sunt împărțite în cuvintele corecte.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Codare și decodare Base64',
+        'title' => 'Codificator și decodificator Base64 online',
+        'description' => 'Codifică text în Base64 sau decodifică Base64 în text, cu suport complet UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Ce este Base64 sigur pentru URL?',
+                'answer' => 'Folosește - și _ în loc de + și / și elimină completarea cu =, astfel încât să poată fi inclus în URL-uri.',
+            ],
+            [
+                'question' => 'Acceptă emoji și diacritice?',
+                'answer' => 'Da. Textul este mai întâi codificat în UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 invalid sau rezultatul nu este text UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'Codare și decodare URL',
+        'title' => 'Codificator și decodificator URL online',
+        'description' => 'Codifică sau decodifică URL-uri și valori din șirul de interogare, cu procent.',
+        'faq' => [
+            [
+                'question' => 'Componentă URL sau URL complet?',
+                'answer' => 'Componenta URL codifică și caractere precum / ? & =. URL-ul complet le păstrează, astfel încât adresa să funcționeze în continuare.',
+            ],
+            [
+                'question' => 'Este + decodat ca spațiu?',
+                'answer' => 'Da, la decodarea unei componente URL, ca în datele din formularele HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Codificare procentuală invalidă la linia :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'Decodificator JWT',
+        'title' => 'Decodificator JWT: citește revendicările JSON Web Token',
+        'description' => 'Decodifică un JSON Web Token pentru a citi antetul, payload-ul și data de expirare.',
+        'faq' => [
+            [
+                'question' => 'Este sigur să lipesc aici un token?',
+                'answer' => 'Tokenul este decodat doar în browserul tău. Totuși, evită să distribui tokenuri active din producție.',
+            ],
+            [
+                'question' => 'Verifică semnătura?',
+                'answer' => 'Nu. Verificarea necesită cheia secretă sau cheia publică, care nu ar trebui să părăsească niciodată serverul tău.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Un JWT are trei părți separate prin puncte.',
+            'invalid_part' => 'Nu s-a putut decoda :part.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Revendicări de timp',
+            'issued_at' => 'Emis la',
+            'not_before' => 'Nu înainte de',
+            'expires_at' => 'Expiră la',
+            'expired' => 'expirat',
+            'not_expired' => 'încă valid',
+            'signature_note' => 'Semnătura nu a fost verificată: verificarea necesită cheia secretă sau cheia publică.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Generator UUID & ULID',
+        'title' => 'Generator UUID v4, UUID v7 & ULID',
+        'description' => 'Generează în masă valori UUID v4 aleatorii, UUID v7 ordonate după timp și ULID.',
+        'faq' => [
+            [
+                'question' => 'Ce versiune ar trebui să folosesc?',
+                'answer' => 'UUID v7 și ULID se sortează după momentul creării, ceea ce se potrivește cheilor din baze de date. UUID v4 este complet aleatoriu.',
+            ],
+            [
+                'question' => 'Sunt suficient de aleatorii?',
+                'answer' => 'Da. Folosesc generatorul de numere aleatoare criptografic sigur al browserului tău.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Generator de hash-uri',
+        'title' => 'Generator de hash-uri MD5, SHA-1, SHA-256 & SHA-512',
+        'description' => 'Generează hash-uri MD5, SHA-1, SHA-256, SHA-384 și SHA-512 pentru orice text.',
+        'faq' => [
+            [
+                'question' => 'Pot folosi asta pentru a hasha parole?',
+                'answer' => 'Nu stoca parolele ca simple hash-uri. Folosește în schimb bcrypt sau Argon2 pe serverul tău.',
+            ],
+            [
+                'question' => 'MD5 mai este sigur?',
+                'answer' => 'Doar pentru sume de control. MD5 și SHA-1 sunt compromise pentru utilizări de securitate.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hash-urile SHA necesită o conexiune sigură (HTTPS). Deschide această pagină prin HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Contor de cuvinte & caractere',
+        'title' => 'Contor de cuvinte & contor de caractere online',
+        'description' => 'Numără cuvinte, caractere, propoziții, paragrafe și timpul de citire în orice limbă.',
+        'faq' => [
+            [
+                'question' => 'Numără cuvintele japoneze sau chinezești?',
+                'answer' => 'Da. Cuvintele sunt identificate cu segmentatorul de text din browserul tău, care ține cont de limbă.',
+            ],
+            [
+                'question' => 'Cum se calculează timpul de citire?',
+                'answer' => 'La 200 de cuvinte pe minut, rotunjit în sus.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Cuvinte',
+            'characters' => 'Caractere',
+            'characters_no_spaces' => 'Caractere fără spații',
+            'sentences' => 'Propoziții',
+            'paragraphs' => 'Paragrafe',
+            'lines' => 'Linii',
+            'reading_time' => 'Timp de citire',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'Vizualizator XML online - explorează XML ca arbore',
+        'description' => 'Vizualizează XML ca un arbore pliabil, cu atribute, căutare și căi către noduri. Poate și formata și valida.',
+        'faq' => [
+            [
+                'question' => 'XML-ul meu este trimis către un server?',
+                'answer' => 'Nu. XML-ul este analizat și afișat ca arbore direct în browserul tău.',
+            ],
+            [
+                'question' => 'Cum sunt afișate atributele?',
+                'answer' => 'Atributele apar ca chei care încep cu @, de exemplu @id. Textul amestecat cu elemente copil apare ca #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML invalid',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'Vizualizator HTML online - previzualizare și indentare HTML',
+        'description' => 'Lipește HTML-ul pentru a vedea randarea și a-l obține indentat frumos. Scripturile sunt blocate, deci previzualizarea este sigură.',
+        'faq' => [
+            [
+                'question' => 'Rulează JavaScript din HTML-ul meu?',
+                'answer' => 'Nu. Previzualizarea este un cadru izolat (sandbox) cu scripturile dezactivate, deci codul lipit nu poate rula și nu poate ajunge la această pagină.',
+            ],
+            [
+                'question' => 'HTML-ul meu este încărcat pe un server?',
+                'answer' => 'Nu. Formatarea și previzualizarea au loc în browserul tău.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'Validator CSS online - verifică erorile din CSS',
+        'description' => 'Găsește proprietăți necunoscute, valori invalide, selectori greșiți și acolade nenchise, cu numerele liniilor.',
+        'faq' => [
+            [
+                'question' => 'Cum decide validatorul ce este valid?',
+                'answer' => 'Întreabă motorul CSS al browserului tău. Este raportată o proprietate sau o valoare pe care browserul tău nu o acceptă, deci rezultatele urmează browserele moderne.',
+            ],
+            [
+                'question' => 'De ce este marcată o proprietate cu prefix de furnizor?',
+                'answer' => 'Prefixele precum -moz- funcționează doar într-un singur browser. Dacă browserul tău actual nu le cunoaște, sunt listate pentru a verifica dacă mai sunt necesare.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu poate verifica CSS-ul.',
+            'missing_colon' => 'Se aștepta „proprietate: valoare”, dar s-a găsit „:text”',
+            'empty_value' => '„:property” nu are nicio valoare',
+            'unknown_property' => 'Proprietate necunoscută „:property”',
+            'unknown_vendor_property' => 'Proprietatea cu prefix de furnizor „:property” nu este acceptată de acest browser',
+            'invalid_value' => 'Valoare invalidă pentru „:property”: :value',
+            'unknown_at_rule' => 'Regulă at-rule necunoscută :name',
+            'missing_selector' => 'O regulă nu are selectorul',
+            'invalid_selector' => 'Selector invalid „:selector”',
+            'unexpected_brace' => '„}” neașteptat, fără bloc deschis',
+            'unexpected_text' => 'Text neașteptat „:text”',
+            'unclosed_block' => 'Blocul deschis aici nu este niciodată închis',
+            'valid' => 'Nu s-au găsit erori.',
+            'summary' => ':rules reguli și :declarations declarații verificate.',
+            'found' => 'Am găsit :count probleme',
+            'line' => 'Linia :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel în tabel HTML',
+        'title' => 'Convertor online Excel în tabel HTML',
+        'description' => 'Lipește celule din Excel sau Google Sheets, sau un CSV, și obține un tabel HTML curat, cu previzualizare în timp real.',
+        'faq' => [
+            [
+                'question' => 'Pot încărca un fișier .xlsx?',
+                'answer' => 'Nu direct. Selectează celulele din Excel, copiază-le și lipește-le aici. Poți deschide și un fișier CSV.',
+            ],
+            [
+                'question' => 'Este HTML-ul escapat?',
+                'answer' => 'Da. Caracterele precum < și & din celule sunt escapate, astfel încât tabelul afișează exact ce ai lipit.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nu s-au găsit rânduri',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Convertor de baze numerice',
+        'title' => 'Convertor hexadecimal în zecimal, zecimal în hexadecimal și binar',
+        'description' => 'Convertește numere între zecimal, hexazecimal, binar și octal. Acceptă numere foarte mari și negative.',
+        'faq' => [
+            [
+                'question' => 'De unde știe ce bază am introdus?',
+                'answer' => 'Folosește un prefix: 0x pentru hexazecimal, 0b pentru binar, 0o pentru octal. Fără prefix, doar cifrele înseamnă zecimal, iar literele A-F înseamnă hexazecimal. Poți alege și baza în câmpul De la.',
+            ],
+            [
+                'question' => 'Există o limită de dimensiune?',
+                'answer' => 'Nu există o limită practică. Numerele sunt tratate ca numere întregi mari, deci fiecare cifră este păstrată.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr valid: :value',
+            'decimal' => 'Zecimal',
+            'hex' => 'Hexazecimal',
+            'binary' => 'Binar',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Convertor REM în PX',
+        'title' => 'Convertor REM în PX și PX în REM',
+        'description' => 'Convertește rem în px și px în rem cu orice dimensiune de bază a fontului. Funcționează atât pe valori individuale, cât și pe blocuri CSS întregi.',
+        'faq' => [
+            [
+                'question' => 'Ce dimensiune de bază a fontului ar trebui să folosesc?',
+                'answer' => 'Browserele folosesc implicit 16px, deci 1rem = 16px. Schimbă valoarea dacă site-ul tău setează altă dimensiune a fontului pe elementul html.',
+            ],
+            [
+                'question' => 'Pot lipi CSS?',
+                'answer' => 'Da. Fiecare valoare rem (sau px, când convertești în sens invers) din text este convertită, iar restul este păstrat.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Dimensiunea de bază a fontului trebuie să fie mai mare decât 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Generator de nuanțe de culoare',
+        'title' => 'Generator de nuanțe, tente și tonuri de culoare din HEX',
+        'description' => 'Creează tente, nuanțe și tonuri pentru orice culoare HEX, RGB sau HSL, în pași de 10%. Fă clic pe o mostră pentru a o copia.',
+        'faq' => [
+            [
+                'question' => 'Care este diferența dintre tente, nuanțe și tonuri?',
+                'answer' => 'O tentă adaugă alb, o nuanță adaugă negru, iar un ton adaugă gri. Fiecare rând pornește de la culoarea ta și ajunge la amestecul pur, în pași de 10%.',
+            ],
+            [
+                'question' => 'Ce formate de culoare pot introduce?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() și oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este o culoare validă. Încearcă #3b82f6, rgb(59 130 246) sau hsl(217 91% 60%).',
+            'tints' => 'Tente',
+            'shades' => 'Nuanțe',
+            'tones' => 'Tonuri',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Imagine în Base64',
+        'title' => 'Convertor online de imagine în Base64',
+        'description' => 'Transformă o imagine într-un URL de date Base64, fundal CSS, etichetă HTML img sau Markdown. Funcționează offline.',
+        'faq' => [
+            [
+                'question' => 'Imaginea mea este încărcată?',
+                'answer' => 'Nu. Fișierul este citit de browserul tău și nu părăsește niciodată dispozitivul tău.',
+            ],
+            [
+                'question' => 'Când ar trebui să includ o imagine în Base64?',
+                'answer' => 'Pentru iconițe și imagini mici, ca să economisești o cerere. Base64 este cu aproximativ o treime mai mare decât fișierul, așa că folosește în continuare fișiere normale pentru imaginile mari.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu s-a putut citi acest fișier ca imagine',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 în imagine',
+        'title' => 'Decodor online de Base64 în imagine',
+        'description' => 'Lipește Base64 sau un URL de date pentru a previzualiza imaginea, a vedea dimensiunea ei și a o descărca ca fișier.',
+        'faq' => [
+            [
+                'question' => 'Am nevoie de prefixul data:image/...?',
+                'answer' => 'Nu. Base64 simplu funcționează și el. Tipul imaginii este detectat din primii octeți ai fișierului.',
+            ],
+            [
+                'question' => 'Ce formate sunt acceptate?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO și AVIF, atât timp cât browserul tău le poate afișa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Acesta nu este un Base64 valid',
+            'not_image' => 'Acest Base64 nu conține o imagine pe care browserul tău să o poată afișa',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binar în text',
+        'title' => 'Convertor online binar în text și ASCII',
+        'description' => 'Convertește coduri binare, hexazecimale, octale sau zecimale ASCII în text și invers. Acceptă UTF-8 și emoji.',
+        'faq' => [
+            [
+                'question' => 'Ce face formatul Zecimal?',
+                'answer' => 'Citește și scrie coduri de caractere, de exemplu 72 105 pentru „Hi”. Acestea sunt codurile ASCII pentru textul în engleză și punctele de cod Unicode pentru restul.',
+            ],
+            [
+                'question' => 'Am nevoie de spații între octeți?',
+                'answer' => 'Nu. Un șir lung precum 0100100001101001 este împărțit automat în octeți de 8 biți.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '„:token” nu este valid pentru acest format',
+            'byte_range' => '„:token” este mai mare decât un octet (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Criptează și decriptează text',
+        'title' => 'Criptează și decriptează text online cu AES-256',
+        'description' => 'Criptează un text cu o parolă folosind AES-256-GCM, apoi decriptează-l cu aceeași parolă.',
+        'faq' => [
+            [
+                'question' => 'Cât de puternică este criptarea?',
+                'answer' => 'Folosește AES-256-GCM. Cheia este generată din parola ta cu PBKDF2-SHA-256 și 250.000 de runde, plus un salt aleatoriu, așa că o parolă lungă contează cel mai mult.',
+            ],
+            [
+                'question' => 'De ce rezultatul este diferit de fiecare dată?',
+                'answer' => 'Un salt și un IV aleatorii noi sunt folosite de fiecare dată, așa că același text nu se criptează niciodată în același rezultat. Oricare dintre rezultate poate fi decriptat.',
+            ],
+            [
+                'question' => 'Pot decripta text creat de alte instrumente?',
+                'answer' => 'Doar text creat de acest instrument. Alte instrumente folosesc formate diferite.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu acceptă criptarea aici. Folosește o pagină securizată (https).',
+            'password_required' => 'Introdu o parolă',
+            'invalid' => 'Acesta nu este text criptat de acest instrument',
+            'wrong_password' => 'Parolă greșită sau textul a fost modificat',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Generator de emoji-uri aleatorii',
+        'title' => 'Generator de emoji-uri aleatorii - Alege emoji-uri aleatorii',
+        'description' => 'Obține emoji-uri aleatorii din toate categoriile sau doar zâmbete, animale, mâncare, steaguri și altele.',
+        'faq' => [
+            [
+                'question' => 'Alegerile sunt cu adevărat aleatorii?',
+                'answer' => 'Da. Folosesc generatorul sigur de numere aleatorii al browserului tău.',
+            ],
+            [
+                'question' => 'De ce arată unele emoji-uri diferit?',
+                'answer' => 'Fiecare sistem desenează emoji-urile cu propriul font, așa că arată ușor diferit pe Apple, Android și Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Numere în cuvinte',
+        'title' => 'Convertor online de numere în cuvinte',
+        'description' => 'Scrie numerele cu litere în engleză, spaniolă, vietnameză sau japoneză, inclusiv zecimale.',
+        'faq' => [
+            [
+                'question' => 'Cât de mare poate fi numărul pe care îl scrie?',
+                'answer' => 'Până la 30 de cifre, cu orice număr de zecimale.',
+            ],
+            [
+                'question' => 'Cum se citesc zecimalele?',
+                'answer' => 'Cifră cu cifră după virgulă, de exemplu „trei virgulă unu patru” pentru 3,14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'too_large' => 'Numerele pot avea cel mult :digits cifre',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Validator TOML',
+        'title' => 'Validator TOML online - Verifică sintaxa TOML',
+        'description' => 'Verifică fișiere TOML precum Cargo.toml sau pyproject.toml pentru erori de sintaxă, cu linia și coloana exactă.',
+        'faq' => [
+            [
+                'question' => 'Ce versiune TOML este acceptată?',
+                'answer' => 'TOML 1.0, versiunea actuală folosită de Cargo, Poetry, uv și de majoritatea celorlalte instrumente.',
+            ],
+            [
+                'question' => 'Fișierul meu este încărcat?',
+                'answer' => 'Nu. Fișierul este analizat în browserul tău.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML invalid',
+            'location' => 'linia :line, coloana :column',
+            'valid' => 'TOML valid.',
+            'summary' => ':tables tabele și :keys chei.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Validator JavaScript',
+        'title' => 'Validator JavaScript online - Verifică sintaxa JS',
+        'description' => 'Găsește erorile de sintaxă JavaScript cu linia și coloana exactă. Codul tău este doar analizat, niciodată executat.',
+        'faq' => [
+            [
+                'question' => 'Codul meu se execută?',
+                'answer' => 'Nu. Este doar analizat cu parserul acorn, deci nimic din el nu este executat.',
+            ],
+            [
+                'question' => 'Verifică și erori de logică sau stil?',
+                'answer' => 'Nu. Verifică doar sintaxa: paranteze, virgule, cuvinte cheie și altele. Un linter precum ESLint găsește erorile de logică și problemele de stil.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript invalid',
+            'location' => 'linia :line, coloana :column',
+            'valid' => 'Nu s-au găsit erori de sintaxă.',
+            'summary' => 'Analizat ca :type, cu :statements instrucțiuni de nivel superior.',
+            'module' => 'un modul',
+            'script' => 'un script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Formatator Lua',
+        'title' => 'Formatator și beautifier Lua online',
+        'description' => 'Formatează codul Lua cu indentare și spațiere consecvente. Folosește StyLua, popularul formatator pentru Lua.',
+        'faq' => [
+            [
+                'question' => 'Ce versiuni de Lua sunt acceptate?',
+                'answer' => 'Lua 5.1 până la 5.4 și Luau (Roblox).',
+            ],
+            [
+                'question' => 'Codul meu este încărcat pe server?',
+                'answer' => 'Nu. StyLua rulează în browser ca WebAssembly, astfel căși codul rămâne pe dispozitivul tău.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu s-a putut formata codul Lua',
+            'location' => 'rândul :line, coloana :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Convertor JSON în JSONL',
+        'title' => 'Convertor online JSON în JSONL (JSON Lines)',
+        'description' => 'Transformă un array JSON în JSON Lines, câte un obiect pe fiecare rând, sau transformă JSONL înapoi într-un array JSON.',
+        'faq' => [
+            [
+                'question' => 'Ce este JSONL?',
+                'answer' => 'JSON Lines este un format text cu o valoare JSON pe fiecare rând. Este folosit pentru jurnale, exporturi de date și seturi de date pentru învățare automată, deoarece poate fi citit rând cu rând.',
+            ],
+            [
+                'question' => 'Ce se întâmplă dacă JSON-ul meu nu este un array?',
+                'answer' => 'Un singur obiect devine o singură linie.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON invalid',
+            'location' => 'rândul :line, coloana :column',
+            'invalid_line' => 'JSON invalid pe rândul :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Convertor TOML în JSON',
+        'title' => 'Convertor online TOML în JSON',
+        'description' => 'Convertește fișierele de configurare TOML în JSON. Sunt acceptate tabele, array-uri de tabele și date.',
+        'faq' => [
+            [
+                'question' => 'Cum sunt convertite datele TOML?',
+                'answer' => 'Datele și orele devin șiruri ISO 8601, deoarece JSON nu are un tip pentru dată.',
+            ],
+            [
+                'question' => 'Fișierul meu este încărcat pe server?',
+                'answer' => 'Nu. Conversia se desfășoară în browser.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML invalid',
+            'location' => 'rândul :line, coloana :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Convertor JSON în TOML',
+        'title' => 'Convertor online JSON în TOML',
+        'description' => 'Convertește JSON în TOML pentru fișiere de configurare. Obiectele imbricate devin tabele.',
+        'faq' => [
+            [
+                'question' => 'Ce se întâmplă cu valorile null?',
+                'answer' => 'TOML nu are null, așa că cheile cu valori null sunt omise.',
+            ],
+            [
+                'question' => 'De ce trebuie JSON-ul să fie un obiect?',
+                'answer' => 'Un document TOML este întotdeauna un tabel de chei, așa că nivelul superior al JSON-ului trebuie să fie un obiect, nu un array sau o valoare simplă.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON invalid',
+            'location' => 'rândul :line, coloana :column',
+            'needs_object' => 'Nivelul superior trebuie să fie un obiect JSON, de exemplu {"name": "app"}.',
+            'cannot_convert' => 'Nu se poate converti în TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Convertor HTML în JSX',
+        'title' => 'Convertor HTML în JSX pentru React',
+        'description' => 'Convertește HTML în JSX pentru React: className, htmlFor, obiecte style, atribute în camelCase și etichete auto-închise.',
+        'faq' => [
+            [
+                'question' => 'Ce modifică?',
+                'answer' => 'class devine className, for devine htmlFor, stilurile inline devin obiecte, atributele precum tabindex devin camelCase, etichetele void sunt auto-închise, iar comentariile devin comentarii JSX.',
+            ],
+            [
+                'question' => 'Se execută HTML-ul?',
+                'answer' => 'Nu. Este analizat într-un șablon inert, astfel încât scripturile și gestionarii de evenimente nu se execută niciodată.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Generator de tabele Markdown',
+        'title' => 'Generator de tabele Markdown din Excel sau CSV',
+        'description' => 'Lipește celulele din Excel, Google Sheets sau CSV și obține un tabel Markdown aliniat ordonat.',
+        'faq' => [
+            [
+                'question' => 'Unde funcționează tabelul?',
+                'answer' => 'Pe GitHub, GitLab, Notion, Obsidian și oriunde este acceptat Markdown în stil GitHub (GitHub-flavored Markdown) pentru tabele.',
+            ],
+            [
+                'question' => 'Ce se întâmplă cu caracterul | din celulele mele?',
+                'answer' => 'Este scris ca \\| pentru a nu strica tabelul.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nu s-au găsit rânduri',
+            'column' => 'Coloana :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Generator de tabele LaTeX',
+        'title' => 'Generator de tabele LaTeX din Excel sau CSV',
+        'description' => 'Lipește celulele dintr-o foaie de calcul sau dintr-un CSV și obține un tabular LaTeX, cu caracterele speciale scrise corect.',
+        'faq' => [
+            [
+                'question' => 'Caracterele speciale sunt tratate?',
+                'answer' => 'Da. Caractere precum &, %, $, # și _ sunt escapate, astfel încât tabelul se compilează.',
+            ],
+            [
+                'question' => 'Pot elimina bordurile?',
+                'answer' => 'Da. Dezactivează Borders pentru un tabel curat, cu o singură linie sub antet.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nu s-au găsit rânduri',
+            'caption' => 'Legenda tabelului',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Convertor de la țoli la pixeli',
+        'title' => 'Convertor de la țoli la pixeli (și de la pixeli la țoli)',
+        'description' => 'Convertește țoli în pixeli și invers, la orice DPI, pentru ecrane, tipar și dimensiuni de imagini.',
+        'faq' => [
+            [
+                'question' => 'Ce DPI ar trebui să folosesc?',
+                'answer' => '96 pentru CSS și majoritatea ecranelor, 72 pentru Mac-urile mai vechi și unele instrumente de design, iar 300 pentru tipar.',
+            ],
+            [
+                'question' => 'Pot converti mai multe valori?',
+                'answer' => 'Da. Introdu câte o valoare pe rând.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI-ul trebuie să fie mai mare decât 0',
+            'invalid' => 'Nu este un număr: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Convertor de cifre romane',
+        'title' => 'Convertor de cifre romane și de date pentru tatuaje',
+        'description' => 'Convertește numere în cifre romane și invers, și transformă date în cifre romane pentru tatuaje și gravuri.',
+        'faq' => [
+            [
+                'question' => 'Cum scriu o dată în cifre romane?',
+                'answer' => 'Introdu-o cu puncte, bare oblice sau liniuțe, de exemplu 12.25.2020. Fiecare parte este convertită, iar separatorii sunt păstrați: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Care este cel mai mare număr?',
+                'answer' => '3999 (MMMCMXCIX), cel mai mare număr în cifre romane standard.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value este în afara intervalului. Cifrele romane merg de la 1 la 3999.',
+            'invalid' => 'Nu este un număr sau o cifră romană: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Calculator de viteză de redare',
+        'title' => 'Calculator de viteză de redare pentru videoclipuri și podcasturi',
+        'description' => 'Afla cât durează un videoclip, un curs sau un podcast la 1,25×, 1,5×, 2× sau la orice altă viteză.',
+        'faq' => [
+            [
+                'question' => 'Ce formate de timp pot introduce?',
+                'answer' => '1:23:45, 23:45, un număr de secunde sau 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Pot aduna un playlist?',
+                'answer' => 'Introdu câte o durată pe fiecare rând ca să vezi fiecare durată la noua viteză.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este o durată: :value',
+            'saves' => 'economisește :time',
+            'adds' => 'adaugă :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Șir JSON pe mai multe rânduri',
+        'title' => 'Convertor de șir JSON pe mai multe rânduri - Scapă textul pentru JSON',
+        'description' => 'Transformă textul pe mai multe rânduri într-un șir JSON cu \\n și ghilimele scăpate sau transformă un șir JSON înapoi în text.',
+        'faq' => [
+            [
+                'question' => 'De ce șirurile JSON nu pot ocupa mai multe rânduri?',
+                'answer' => 'JSON nu permite întreruperi de rând brute în șiruri. Acestea trebuie scrise ca \\n, iar ghilimelele ca \\".',
+            ],
+            [
+                'question' => 'Pot converti înapoi?',
+                'answer' => 'Da. Alege Decodează sau apasă Inversează ca să transformi un șir JSON înapoi în text obișnuit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Acesta nu este un șir JSON valid',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Multiline în single line',
+        'title' => 'Convertor de la mai multe rânduri la un rând - Unește rândurile online',
+        'description' => 'Unește mai multe rânduri într-un singur rând cu un spațiu, o virgulă sau orice alt separator.',
+        'faq' => [
+            [
+                'question' => 'Pot face o listă separată prin virgule?',
+                'answer' => 'Da. Alege Virgulă sau Virgulă + spațiu ca separator.',
+            ],
+            [
+                'question' => 'Ce face Taie rândurile?',
+                'answer' => 'Elimină spațiile de la începutul și sfârșitul fiecărui rând și șterge rândurile goale.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Generator de text mic',
+        'title' => 'Generator de text mic - ᴛɪɴʏ Text, Exponent și Indice',
+        'description' => 'Creează text mic cu litere mici capitale, exponent și indice pe care le poți lipi oriunde.',
+        'faq' => [
+            [
+                'question' => 'De ce unele litere rămân normale?',
+                'answer' => 'Unicode nu are o versiune mică pentru fiecare literă, mai ales la indice. Acele litere sunt păstrate așa cum sunt.',
+            ],
+            [
+                'question' => 'Unde pot să-l folosesc?',
+                'answer' => 'În biografii de pe rețele sociale, nume de utilizator, conversații și documente. Este text Unicode simplu, nu un font.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Litere mici capitale',
+            'superscript' => 'Exponent',
+            'subscript' => 'Indice',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Generator de text vertical',
+        'title' => 'Generator de text vertical - Scrie text de sus în jos',
+        'description' => 'Scrie text vertical, de sus în jos. Fiecare rând devine o coloană, de la stânga la dreapta sau de la dreapta la stânga.',
+        'faq' => [
+            [
+                'question' => 'Cum fac mai multe coloane?',
+                'answer' => 'Scrie fiecare coloană pe propriul rând de introducere.',
+            ],
+            [
+                'question' => 'Funcționează cu japoneză și chineză?',
+                'answer' => 'Da. Alege Dreapta spre stânga pentru aspectul vertical tradițional.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Generator de text glitch',
+        'title' => 'Generator de text glitch - text Zalgo înfricoșător',
+        'description' => 'Transformă textul într-un text glitch (Zalgo) înfricoșător, cu semne Unicode suprapuse. Copiază și lipește-l oriunde.',
+        'faq' => [
+            [
+                'question' => 'Cum funcționează textul glitch?',
+                'answer' => 'Semnele combinatorii Unicode sunt adăugate deasupra, prin și dedesubtul fiecărei litere. Se suprapun și se revarsă peste rândurile din apropiere.',
+            ],
+            [
+                'question' => 'Se va afișa peste tot?',
+                'answer' => 'Majoritatea aplicațiilor îl afișează, dar unele site-uri limitează sau elimină semnele combinatorii. Folosește intensitatea Scăzută pentru cele mai bune rezultate.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Scor de lizibilitate',
+        'title' => 'Calculator Flesch-Kincaid pentru nivelul de clasă și lizibilitate',
+        'description' => 'Obține scorul Flesch Reading Ease și nivelul de clasă Flesch-Kincaid pentru un text în engleză.',
+        'faq' => [
+            [
+                'question' => 'Ce scor este bun?',
+                'answer' => 'Pentru cititorii obișnuiți, urmărește un Reading Ease de 60 sau mai mult, sau un nivel de clasă de 8 sau mai puțin.',
+            ],
+            [
+                'question' => 'Funcționează și în alte limbi?',
+                'answer' => 'Formulele au fost create pentru limba engleză. Rezultatele pentru alte limbi nu sunt fiabile.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Introdu un text în engleză',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Nivel de clasă Flesch-Kincaid',
+            'sentences' => 'Propoziții',
+            'words' => 'Cuvinte',
+            'syllables' => 'Silabe',
+            'words_per_sentence' => 'Cuvinte pe propoziție',
+            'syllables_per_word' => 'Silabe pe cuvânt',
+            'very_easy' => 'Foarte ușor',
+            'easy' => 'Ușor',
+            'fairly_easy' => 'Destul de ușor',
+            'standard' => 'Engleză simplă',
+            'fairly_difficult' => 'Destul de dificil',
+            'difficult' => 'Dificil',
+            'very_difficult' => 'Foarte dificil',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Generator de culori aleatorii',
+        'title' => 'Generator de culori aleatorii - HEX, RGB și HSL',
+        'description' => 'Generează culori aleatorii în format HEX, RGB sau HSL, dintr-o culoare oarecare sau doar în tonuri pastelate, vii ori închise.',
+        'faq' => [
+            [
+                'question' => 'Cum sunt alese culorile?',
+                'answer' => 'Nuanța, saturația și luminozitatea sunt alese aleatoriu în intervalul tonului pe care îl alegi.',
+            ],
+            [
+                'question' => 'Pot copia o singură culoare?',
+                'answer' => 'Da. Apasă pe o mostră pentru a copia valoarea acesteia.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generator de parole memorabile',
+        'title' => 'Generator de parole memorabile - Fraze de acces aleatorii',
+        'description' => 'Creează parole puternice formate din cuvinte aleatorii, ușor de reținut și de tastat.',
+        'faq' => [
+            [
+                'question' => 'Sunt sigure aceste parole?',
+                'answer' => 'Da, dacă sunt suficient de lungi. Fiecare cuvânt adaugă aproximativ 8,8 biți de aleatoriu; 5 cuvinte cu un număr oferă aproximativ 51 de biți. Folosește 6 sau mai multe cuvinte pentru conturile importante.',
+            ],
+            [
+                'question' => 'Sunt trimise parolele undeva?',
+                'answer' => 'Nu. Sunt generate în browserul tău, cu generatorul său sigur de numere aleatorii.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Fiecare parolă are aproximativ :bits biți de aleatoriu.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Generator de nume de utilizator',
+        'title' => 'Generator aleatoriu de nume de utilizator pentru jocuri și Twitch',
+        'description' => 'Generează nume de utilizator unice pentru jocuri, Twitch, rețele sociale sau conturi de test.',
+        'faq' => [
+            [
+                'question' => 'Cum sunt create numele?',
+                'answer' => 'Se combină un adjectiv și un substantiv aleatorii, cu un număr opțional pentru a le face mai unice.',
+            ],
+            [
+                'question' => 'Sunt disponibile aceste nume?',
+                'answer' => 'Sunt aleatorii, așa că verifică pe site-ul pe care vrei să îl folosești.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Generator de da sau nu',
+        'title' => 'Generator de da sau nu - Generator aleatoriu de decizii',
+        'description' => 'Nu te poți decide? Primești un răspuns aleatoriu da sau nu, cu „poate” ca opțiune.',
+        'faq' => [
+            [
+                'question' => 'Răspunsul este cu adevărat aleatoriu?',
+                'answer' => 'Da. Fiecare răspuns are aceeași șansă, ales cu generatorul sigur de numere aleatorii al browserului tău.',
+            ],
+            [
+                'question' => 'Poate spune și poate?',
+                'answer' => 'Da. Activează opțiunea Include „Poate”.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Da',
+            'no' => 'Nu',
+            'maybe' => 'Poate',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Generator de adevăr sau provocare',
+        'title' => 'Generator de adevăr sau provocare - Întrebări și provocări aleatorii',
+        'description' => 'Primești întrebări aleatorii de adevăr și provocări pentru petreceri și seri de jocuri. Potrivit pentru toată familia.',
+        'faq' => [
+            [
+                'question' => 'Sunt întrebările potrivite pentru toată familia?',
+                'answer' => 'Da. Toate întrebările și provocările sunt potrivite pentru prieteni și familie.',
+            ],
+            [
+                'question' => 'În ce limbă sunt promptele?',
+                'answer' => 'Întrebările și provocările sunt în limba engleză.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Adevăr',
+            'dare' => 'Provocare',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Limbaj neclar aleatoriu',
+        'title' => 'Generator aleatoriu de limbaje neclare',
+        'description' => 'Primești un limbaj neclar clasic, în engleză, pentru a exersa pronunția sau a le lansa provocări prietenilor.',
+        'faq' => [
+            [
+                'question' => 'Cum ar trebui să le folosesc?',
+                'answer' => 'Spune fiecare de trei ori, din ce în ce mai repede. Sunt excelente pentru exersarea vorbirii și pentru încălzire înainte de prezentări.',
+            ],
+            [
+                'question' => 'În ce limbă sunt acestea?',
+                'answer' => 'Sunt tongue twisters clasice în limba engleză.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Generator aleatoriu de proverbe',
+        'title' => 'Generator aleatoriu de proverbe - Proverbe engleze',
+        'description' => 'Obține un proverb tradițional englezesc, ales aleatoriu, pentru inspirație, lecții sau idei de scriere.',
+        'faq' => [
+            [
+                'question' => 'De unde provin proverbele?',
+                'answer' => 'Sunt cunoscute ca zicători tradiționale englezești.',
+            ],
+            [
+                'question' => 'Pot obține încă unul?',
+                'answer' => 'Da. Apasă pe Generează pentru un proverb nou.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Generator aleatoriu de întrebări de cultură generală',
+        'title' => 'Întrebări aleatorii de cultură generală cu răspunsuri',
+        'description' => 'Obține întrebări aleatorii de cultură generală, cu răspunsuri, pentru quiz-uri și seri de jocuri.',
+        'faq' => [
+            [
+                'question' => 'Ce subiecte sunt acoperite?',
+                'answer' => 'Științe, geografie, natură, corpul uman, numere și multe altele.',
+            ],
+            [
+                'question' => 'În ce limbă sunt întrebările?',
+                'answer' => 'Întrebările sunt în limba engleză.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Întrebare',
+            'answer' => 'Răspuns',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Generator aleatoriu de cuvinte',
+        'title' => 'Generator aleatoriu de cuvinte - Substantive, cuvinte în franceză și spaniolă',
+        'description' => 'Obține substantive, adjective sau verbe engleze aleatorii, sau cuvinte în franceză și spaniolă, cu sensul lor.',
+        'faq' => [
+            [
+                'question' => 'Pentru ce pot folosi cuvintele aleatorii?',
+                'answer' => 'Idei pentru desen, inspirație pentru scris, jocuri de cuvinte, nume și exerciții de limbă.',
+            ],
+            [
+                'question' => 'Cuvintele în franceză și spaniolă au traduceri?',
+                'answer' => 'Da. Fiecare cuvânt își afișează sensul în engleză între paranteze.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Generator aleatoriu de nume japoneze',
+        'title' => 'Generator aleatoriu de nume japoneze cu kanji',
+        'description' => 'Obține nume japoneze aleatorii în kanji, cu lectura lor în romaji, folosind nume de familie și prenume comune.',
+        'faq' => [
+            [
+                'question' => 'Sunt acestea nume japoneze reale?',
+                'answer' => 'Da. Combină nume de familie japoneze comune și prenume populare.',
+            ],
+            [
+                'question' => 'De ce numele de familie vine primul?',
+                'answer' => 'În japoneză, numele de familie vine primul. Romaji-ul din paranteze urmează ordinea prenume-nume, obișnuită în engleză.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Generator de nume fantasy',
+        'title' => 'Generator de nume fantasy - Nume pentru pitici, vrăjitori, vampiri și D&D',
+        'description' => 'Creează nume pentru personaje fantasy: elfi, pitici, vrăjitori, vampiri, dragonborn, tieflings, zei și multe altele.',
+        'faq' => [
+            [
+                'question' => 'Sunt numele unice?',
+                'answer' => 'Sunt construite din silabe și titluri, astfel că obții multe combinații noi.',
+            ],
+            [
+                'question' => 'Pot să le folosesc în jocul sau cartea mea?',
+                'answer' => 'Da. Numele sunt generate, așa că le poți folosi cum dorești.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Generator de nume de locuri',
+        'title' => 'Generator de nume pentru orașe, regate și școli fantasy',
+        'description' => 'Generează nume pentru orașe, regate, repere, școli de magie și școli, plus idei de decor pentru povești.',
+        'faq' => [
+            [
+                'question' => 'Ce este un decor pentru povești?',
+                'answer' => 'O idee dintr-o propoziție despre locul în care se petrece o poveste, de exemplu un oraș plutitor în care nu a plouat de o sută de ani.',
+            ],
+            [
+                'question' => 'Pot folosi numele în jocul sau cartea mea?',
+                'answer' => 'Da. Sunt generate, așa că le poți folosi cum dorești.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Generator de titluri de cărți',
+        'title' => 'Generator de titluri de cărți - Fantasy, mister, romantic și science fiction',
+        'description' => 'Obține idei de titluri pentru povești de fantasy, mister, romantic, science fiction și thriller.',
+        'faq' => [
+            [
+                'question' => 'Sunt acestea titluri de cărți reale?',
+                'answer' => 'Nu. Sunt create din șabloane, deși un titlu scurt poate coincide întâmplător cu al unei cărți existente.',
+            ],
+            [
+                'question' => 'Pot alege un gen?',
+                'answer' => 'Da, sau alege Oricare pentru un amestec.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Generator de costume de Halloween',
+        'title' => 'Generator aleatoriu de idei pentru costume de Halloween',
+        'description' => 'Obține idei aleatorii de costume de Halloween pentru o persoană sau pentru un grup întreg.',
+        'faq' => [
+            [
+                'question' => 'Ce fel de idei oferă?',
+                'answer' => 'O întorsătură plus un personaj clasic, de exemplu un vampir disco sau o mumie somnoroasă.',
+            ],
+            [
+                'question' => 'Are costume de grup?',
+                'answer' => 'Da. Activează Costum de grup pentru idei pentru prieteni și familii.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Generator aleatoriu de sporturi',
+        'title' => 'Generator aleatoriu de sporturi',
+        'description' => 'Alege sporturi aleatorii pentru jocuri, ore de educație fizică, subiecte de desen sau pentru a încerca ceva nou.',
+        'faq' => [
+            [
+                'question' => 'Câte sporturi există?',
+                'answer' => 'Mai mult de 60, de la tir cu arcul până la yoga.',
+            ],
+            [
+                'question' => 'Poate alege fără repetări?',
+                'answer' => 'Da. Fiecare listă nu repetă niciodată un sport.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Convertor de lungimi',
+        'title' => 'Convertor de lungimi: metri, picioare, inci, mile și altele',
+        'description' => 'Convertește între lungimi metrice și imperiale: milimetri, centimetri, metri, kilometri, inci, picioare, yarzi, mile și mile marine.',
+        'faq' => [
+            [
+                'question' => 'Câți centimetri are un inci?',
+                'answer' => 'Exact 2,54. Un inci este definit ca 25,4 mm din 1959.',
+            ],
+            [
+                'question' => 'Pot amesteca unități într-o listă?',
+                'answer' => 'Da. Adaugă o unitate după un număr, de exemplu 6 ft sau 12 in, iar acel rând este convertit din unitatea respectivă.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alege o unitate din care și în care să convertești',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Convertor de greutate',
+        'title' => 'Convertor de greutate: kilograme, livre, uncii, stone și altele',
+        'description' => 'Convertește greutatea și masa între grame, kilograme, tone, uncii, livre, stone, tone SUA și Marea Britanie și carate.',
+        'faq' => [
+            [
+                'question' => 'Câte livre are un kilogram?',
+                'answer' => 'Aproximativ 2,2046. O livră este exact 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Care este diferența dintre o tonă americană și o tonă britanică?',
+                'answer' => 'O tonă americană (short) înseamnă 2.000 lb, aproximativ 907 kg. O tonă britanică (long) înseamnă 2.240 lb, aproximativ 1.016 kg. O tonă metrică are 1.000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate din care să convertiți și una în care să convertiți',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Convertor de volum',
+        'title' => 'Convertor de volum: litri, galoane, cești, uncii lichide și multe altele',
+        'description' => 'Convertiți volumele de lichide și de gătit între mililitri, litri, metri cubi, lingurițe, linguri, cești, pinte, cuarte și galoane americane sau britanice.',
+        'faq' => [
+            [
+                'question' => 'Sunt galoanele americane și cele britanice la fel?',
+                'answer' => 'Nu. Un galon american are aproximativ 3,785 L, iar un galon britanic (imperial) are aproximativ 4,546 L. Pintele și uncia lichidă diferă și ele, așa că alegeți unitatea potrivită.',
+            ],
+            [
+                'question' => 'Ce ceașcă se folosește?',
+                'answer' => 'Ceașca standard americană, adică 1/16 dintr-un galon american, aproximativ 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate din care să convertiți și una în care să convertiți',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Convertor de suprafață',
+        'title' => 'Convertor de suprafață: metri pătrați, picioare pătrate, acri, hectare și multe altele',
+        'description' => 'Convertiți suprafețele între milimetri pătrați, centimetri pătrați, metri pătrați și kilometri pătrați, hectare, țoli pătrați, picioare, yarzi și mile pătrate, precum și acri.',
+        'faq' => [
+            [
+                'question' => 'Câte picioare pătrate are un metru pătrat?',
+                'answer' => 'Aproximativ 10,764.',
+            ],
+            [
+                'question' => 'Cât de mare este un acru?',
+                'answer' => '43.560 de picioare pătrate, aproximativ 4.047 m² sau 0,405 hectare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate din care să convertiți și una în care să convertiți',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Convertor de timp',
+        'title' => 'Convertor de unități de timp: secunde, minute, ore, zile, ani și multe altele',
+        'description' => 'Convertiți durate între nanosecunde, milisecunde, secunde, minute, ore, zile, săptămâni, luni, ani, decenii și secole.',
+        'faq' => [
+            [
+                'question' => 'Cât durează o lună sau un an aici?',
+                'answer' => 'Un an gregorian mediu de 365,2425 zile, iar o lună de o douăsprezecime din acesta, aproximativ 30,44 zile. Folosiți zilele pentru intervale exacte din calendar.',
+            ],
+            [
+                'question' => 'Pot converti un timestamp într-o dată?',
+                'answer' => 'Folosiți în acest scop Convertorul Unix Timestamp. Acest instrument convertește durate de timp.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate din care să convertiți și una în care să convertiți',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Convertor de temperatură',
+        'title' => 'Convertor de temperatură: Celsius, Fahrenheit, Kelvin și Rankine',
+        'description' => 'Convertiți temperaturile între grade Celsius, Fahrenheit, Kelvin și Rankine.',
+        'faq' => [
+            [
+                'question' => 'Care este formula de conversie de la Celsius la Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. De exemplu, 20 °C este egal cu 68 °F.',
+            ],
+            [
+                'question' => 'Pot converti temperaturi negative?',
+                'answer' => 'Da. Introduceți semnul minus, de exemplu -40. La -40, scalele Celsius și Fahrenheit au aceeași valoare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate de convertit din și în',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Convertor de viteză',
+        'title' => 'Convertor de viteză: km/h, mph, m/s, noduri și Mach',
+        'description' => 'Convertiți viteza între metri pe secundă, kilometri pe oră, mile pe oră, noduri, picioare pe secundă și Mach.',
+        'faq' => [
+            [
+                'question' => 'Cum convertesc km/h în mph?',
+                'answer' => 'Împărțiți la 1,609344. De exemplu, 100 km/h înseamnă aproximativ 62,14 mph.',
+            ],
+            [
+                'question' => 'Ce viteză reprezintă Mach 1 aici?',
+                'answer' => '343 m/s, viteza sunetului în aer uscat la 20 °C. Valoarea reală se modifică în funcție de temperatură și altitudine.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate de convertit din și în',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Convertor de spațiu de stocare a datelor',
+        'title' => 'Convertor de spațiu de stocare a datelor: Bytes, KB, MB, GB, TB și GiB',
+        'description' => 'Convertiți dimensiunile fișierelor și ale discurilor între biți, bytes, kilobytes, megabytes, gigabytes și terabytes, precum și versiunile lor binare KiB, MiB, GiB și TiB.',
+        'faq' => [
+            [
+                'question' => 'De ce unitatea mea de 1 TB arată aproximativ 931 GB?',
+                'answer' => 'Producătorii de discuri folosesc unități zecimale (1 TB = 10¹² bytes), iar multe sisteme afișează unități binare (1 TiB = 2⁴⁰ bytes). 1 TB este aproximativ 0,909 TiB, afișat ca „931 GB”.',
+            ],
+            [
+                'question' => 'Care este diferența dintre b și B?',
+                'answer' => 'Un b mic este un bit, iar un B mare este un byte, adică 8 biți. Vitezele rețelei sunt de obicei exprimate în biți.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nu este un număr: :value',
+            'invalid_unit' => 'Unitate necunoscută: :value',
+            'unknown_unit' => 'Alegeți o unitate de convertit din și în',
+        ],
+    ],
+];

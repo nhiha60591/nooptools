@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Formatery i walidatory',
+        'description' => 'Formatuj, przeglądaj i sprawdzaj poprawność JSON, XML, HTML, CSS, SQL, TOML, JavaScript i Lua.',
+    ],
+
+    'converters' => [
+        'name' => 'Konwertery',
+        'description' => 'Konwertuj formaty danych, tabele, kolory, liczby i wielkość liter w tekście.',
+    ],
+
+    'units' => [
+        'name' => 'Konwertery jednostek',
+        'description' => 'Konwertuj długość, wagę, objętość, powierzchnię, czas, temperaturę, prędkość, rozmiary danych, znaczniki czasu i jednostki CSS.',
+    ],
+
+    'encoders' => [
+        'name' => 'Kodery i dekodery',
+        'description' => 'Koduj, dekoduj i szyfruj: Base64, obrazy, URL-e, dane binarne, JWT i ciągi JSON.',
+    ],
+
+    'generators' => [
+        'name' => 'Generatory',
+        'description' => 'Generuj UUID, hashe, hasła, nazwy użytkowników i kolory.',
+    ],
+
+    'text' => [
+        'name' => 'Narzędzia tekstowe',
+        'description' => 'Licz słowa, sprawdzaj czytelność, zapisuj liczby słownie i stylizuj tekst.',
+    ],
+
+    'fun' => [
+        'name' => 'Generatory zabawowe',
+        'description' => 'Losowe imiona, słowa, ciekawostki, przysłowia, wyzwania i inne pomysły na gry i opowiadania.',
+    ],
+];

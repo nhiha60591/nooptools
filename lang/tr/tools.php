@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Biçimlendirici ve Doğrulayıcı Çevrimiçi',
+        'description' => 'JSON\'u biçimlendirin, doğrulayın, küçültün ve sıralayın. Hatalar tam satır ve sütunu gösterir.',
+        'faq' => [
+            [
+                'question' => 'JSON\'um bir sunucuya gönderiliyor mu?',
+                'answer' => 'Hayır. Biçimlendirme ve doğrulama tamamen tarayıcınızda çalışır.',
+            ],
+            [
+                'question' => 'JSON\'u küçültebilir miyim?',
+                'answer' => 'Evet. Tüm boşlukları kaldırmak için Mod\'u Küçült olarak ayarlayın.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz JSON',
+            'location' => 'satır :line, sütun :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Görüntüleyici',
+        'title' => 'JSON Görüntüleyici Çevrimiçi - JSON\'u Ağaç Olarak İnceleyin',
+        'description' => 'JSON\'u daraltılabilir bir ağaç olarak görüntüleyin. Anahtar ve değerlerde arama yapın ve herhangi bir düğümün yolunu kopyalayın.',
+        'faq' => [
+            [
+                'question' => 'JSON\'um bir sunucuya gönderiliyor mu?',
+                'answer' => 'Hayır. JSON tamamen tarayıcınızda ayrıştırılır ve ağaç olarak çizilir.',
+            ],
+            [
+                'question' => 'Bir değerin yolunu nasıl alırım?',
+                'answer' => 'Ağaçtaki herhangi bir satıra tıklayın. $.users[0].name gibi yolu, kopyalamak için bir düğmeyle birlikte ağacın altında görünür.',
+            ],
+            [
+                'question' => 'Büyük dosyaları açabilir mi?',
+                'answer' => 'Evet. Başlangıçta yalnızca ilk seviyeler çizilir, daha derin seviyeler siz açtığınızda çizilir, bu sayede büyük belgeler hızlı kalır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz JSON',
+            'location' => 'satır :line, sütun :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Biçimlendirici',
+        'title' => 'XML Biçimlendirici ve Güzelleştirici Çevrimiçi',
+        'description' => 'XML\'i girintileme tercihinizle güzel biçimde yazdırın ve doğrulayın.',
+        'faq' => [
+            [
+                'question' => 'XML\'imi doğrular mı?',
+                'answer' => 'Evet. Tarayıcınızın XML ayrıştırıcısı belgeyi kontrol eder ve ilk hatayı bildirir.',
+            ],
+            [
+                'question' => 'Yorumlar ve CDATA korunuyor mu?',
+                'answer' => 'Evet. Yorumlar, CDATA bölümleri ve işleme talimatları olduğu gibi korunur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Biçimlendirici',
+        'title' => 'SQL Biçimlendirici ve Güzelleştirici Çevrimiçi',
+        'description' => 'MySQL, PostgreSQL, SQLite, SQL Server ve Oracle için SQL sorgularını biçimlendirin.',
+        'faq' => [
+            [
+                'question' => 'Hangi SQL lehçeleri destekleniyor?',
+                'answer' => 'Standart SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) ve Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Sorgumu çalıştırır mı?',
+                'answer' => 'Hayır. Sorgu yalnızca tarayıcınızda yeniden biçimlendirilir ve asla çalıştırılmaz.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL biçimlendirilemedi',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS ve JS Güzelleştirici',
+        'title' => 'HTML, CSS ve JavaScript Güzelleştirici Çevrimiçi',
+        'description' => 'Küçültülmüş veya düzensiz HTML, CSS ve JavaScript kodunu güzelleştirin.',
+        'faq' => [
+            [
+                'question' => 'Kod sıkıştırması açılabilir mi?',
+                'answer' => 'Evet. Küçültülmüş kodu yapıştırın, okunabilir satırlar halinde yeniden girintilenir.',
+            ],
+            [
+                'question' => 'Kodumun çalışma şeklini değiştirir mi?',
+                'answer' => 'Hayır. Yalnızca boşluklar ve satır sonları değişir.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML ve CSV Dönüştürücü',
+        'title' => 'JSON\'u YAML, XML, CSV veya TOML\'a Çevirin (Çevrimiçi)',
+        'description' => 'JSON, YAML, XML, CSV ve TOML arasında her yönde veri dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'İç içe geçmiş nesneler CSV\'ye nasıl yazılır?',
+                'answer' => 'Her satır bir nesne olmalıdır. İç içe değerler, bulundukları hücreye JSON metni olarak yazılır.',
+            ],
+            [
+                'question' => 'XML, JSON\'a nasıl eşlenir?',
+                'answer' => 'Öznitelikler @ ile başlayan anahtarlar olur, tekrarlanan öğeler diziye dönüşür ve karışık metin #text içine yazılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Geçersiz giriş',
+            'xml_unsupported' => 'XML girdisi için DOMParser destekleyen bir tarayıcı gerekir.',
+            'csv_needs_rows' => 'CSV çıktısı için nesnelerden oluşan bir liste gerekir, örneğin [{"id": 1}].',
+            'row' => 'satır :row',
+            'toml_needs_table' => 'TOML çıktısı için en üst düzeyde bir JSON nesnesi gerekir, örneğin {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown\'dan HTML\'e',
+        'title' => 'Canlı Önizlemeli Markdown\'dan HTML\'e Dönüştürücü',
+        'description' => 'GitHub uyumlu Markdown\'ı HTML\'e dönüştürün ve sonucu önizleyin.',
+        'faq' => [
+            [
+                'question' => 'Hangi Markdown türü kullanılıyor?',
+                'answer' => 'GitHub uyumlu Markdown kullanılır; tablolar, görev listeleri ve kod bloklarını da içerir.',
+            ],
+            [
+                'question' => 'Önizleme güvenli mi?',
+                'answer' => 'Evet. Önizleme, betiklerin çalıştırılamadığı bir korumalı alanda gösterilir.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML\'den Markdown\'a',
+        'title' => 'HTML\'den Markdown\'a Çevrimiçi Dönüştürücü',
+        'description' => 'HTML\'yi tarayıcınızda temiz CommonMark veya GitHub uyumlu Markdown\'a dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'CommonMark ile GFM arasındaki fark nedir?',
+                'answer' => 'CommonMark, katı bir Markdown standardıdır. GitHub Flavored Markdown bunun üzerine tablolar, üstü çizili metin ve görev listeleri ekler. CommonMark modunda tablolar ve üstü çizili metin, CommonMark\'ın izin verdiği şekilde HTML olarak korunur.',
+            ],
+            [
+                'question' => 'Betikler ve stiller dönüştürülür mü?',
+                'answer' => 'Hayır. Markdown\'ın bunlara karşılık gelen bir öğesi olmadığı için betik, stil ve form öğeleri kaldırılır.',
+            ],
+            [
+                'question' => 'Markdown\'ı tekrar HTML\'e çevirebilir miyim?',
+                'answer' => 'Evet. Canlı önizleme de gösteren Markdown\'dan HTML\'e dönüştürücüyü kullanın.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix Zaman Damgası Dönüştürücü',
+        'title' => 'Unix Zaman Damgasını Tarihe Dönüştürücü',
+        'description' => 'Unix zaman damgalarını tarihlere, tarihleri de zaman damgalarına çevirin; UTC ve kendi saat diliminizde.',
+        'faq' => [
+            [
+                'question' => 'Saniye mi milisaniye mi?',
+                'answer' => 'İkisi de. 12 veya daha fazla haneli sayılar milisaniye olarak okunur.',
+            ],
+            [
+                'question' => 'Hangi tarih biçimlerini girebilirim?',
+                'answer' => '2026-01-31T09:00:00Z gibi ISO 8601 biçimini ve en yaygın tarih biçimlerinin çoğunu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bir Unix zaman damgası veya tarih girin.',
+            'unix_seconds' => 'Unix saniyesi',
+            'unix_milliseconds' => 'Unix milisaniye',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Yerel (:zone)',
+            'relative' => 'Göreli',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Renk Dönüştürücü',
+        'title' => 'Renk Dönüştürücü: HEX, RGB, HSL ve OKLCH',
+        'description' => 'HEX, RGB, HSL ve OKLCH arasında renkleri saydamlık desteğiyle dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Hangi giriş biçimleri çalışır?',
+                'answer' => 'HEX (#rgb, #rrggbb, saydamlık dahil), rgb(), hsl() ve oklch() değerleri; modern veya virgüllü söz dizimiyle.',
+            ],
+            [
+                'question' => 'OKLCH nedir?',
+                'answer' => 'Eşit değişikliklerin göze eşit farklı göründüğü bir renk uzayıdır. Tüm modern tarayıcılar tarafından desteklenir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tanınmayan renk. HEX, rgb(), hsl() veya oklch() kullanın.',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Büyük/Küçük Harf Dönüştürücü',
+        'title' => 'Büyük/Küçük Harf Dönüştürücü: camelCase, snake_case, kebab-case',
+        'description' => 'Metni camelCase, PascalCase, snake_case, kebab-case, Başlık Biçimi ve daha fazlasına dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Birden çok satırı aynı anda dönüştürebilir miyim?',
+                'answer' => 'Evet. Her satır ayrı ayrı dönüştürülür.',
+            ],
+            [
+                'question' => 'Kısaltmalar işleniyor mu?',
+                'answer' => 'Evet. "getUserByID" ve "HTTPResponse" doğru kelimelere ayrılır.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 Kodlama ve Çözme',
+        'title' => 'Base64 Kodlayıcı ve Çözücü Çevrimiçi',
+        'description' => 'Metni Base64\'e kodlayın veya Base64\'ü metne çözün; tam UTF-8 desteğiyle.',
+        'faq' => [
+            [
+                'question' => 'URL güvenli Base64 nedir?',
+                'answer' => 'Base64\'teki + ve / yerine - ve _ kullanır ve = dolgusunu kaldırır; böylece URL\'lerde kullanılabilir.',
+            ],
+            [
+                'question' => 'Emoji ve aksanlı harfleri destekliyor mu?',
+                'answer' => 'Evet. Metin önce UTF-8 olarak kodlanır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz Base64 veya sonuç UTF-8 metni değil.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL Kodlama ve Çözme',
+        'title' => 'URL Kodlayıcı ve Çözücü Çevrimiçi',
+        'description' => 'URL\'leri ve sorgu dizesi değerlerini yüzde kodlamasıyla kodlayın veya çözün.',
+        'faq' => [
+            [
+                'question' => 'URL bileşeni mi yoksa tam URL mi?',
+                'answer' => 'URL bileşeni, / ? & = gibi karakterleri de kodlar. Tam URL ise bu karakterleri korur, böylece URL çalışmaya devam eder.',
+            ],
+            [
+                'question' => '+ işareti boşluk olarak çözülüyor mu?',
+                'answer' => 'Evet, bir URL bileşeni çözülürken, HTML form verilerinde olduğu gibi.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz yüzde kodlaması :line. satırda.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT Çözücü',
+        'title' => 'JWT Çözücü: JSON Web Token İddialarını Okuyun',
+        'description' => 'Bir JSON Web Token\'ın başlığını, yükünü ve son kullanma tarihini okumak için çözün.',
+        'faq' => [
+            [
+                'question' => 'Belirteci buraya yapıştırmak güvenli mi?',
+                'answer' => 'Belirteç yalnızca tarayıcınızda çözümlenir. Yine de canlı üretim belirteçlerini paylaşmaktan kaçının.',
+            ],
+            [
+                'question' => 'İmzayı doğrular mı?',
+                'answer' => 'Hayır. Doğrulama için gizli anahtar ya da genel anahtar gerekir; bu anahtarların sunucunuzdan asla çıkmaması gerekir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bir JWT, noktalarla ayrılmış üç bölümden oluşur.',
+            'invalid_part' => '":part" bölümü çözümlenemedi.',
+            'header' => 'Başlık',
+            'payload' => 'Yük',
+            'claims' => 'Zaman bilgileri',
+            'issued_at' => 'Düzenlenme zamanı',
+            'not_before' => 'Bundan önce geçerli değil',
+            'expires_at' => 'Son kullanma tarihi',
+            'expired' => 'süresi dolmuş',
+            'not_expired' => 'hâlâ geçerli',
+            'signature_note' => 'İmza doğrulanmadı: doğrulama için gizli anahtar ya da genel anahtar gerekir.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID ve ULID Üretici',
+        'title' => 'UUID v4, UUID v7 ve ULID Üretici',
+        'description' => 'Rastgele UUID v4, zaman sıralı UUID v7 ve ULID değerlerini toplu olarak üretin.',
+        'faq' => [
+            [
+                'question' => 'Hangi sürümü kullanmalıyım?',
+                'answer' => 'UUID v7 ve ULID, oluşturulma zamanına göre sıralanır; bu da veritabanı anahtarları için uygundur. UUID v4 tamamen rastgeledir.',
+            ],
+            [
+                'question' => 'Yeterince rastgele mi?',
+                'answer' => 'Evet. Tarayıcınızın kriptografik olarak güvenli rastgele sayı üreticisini kullanırlar.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hash Üretici',
+        'title' => 'MD5, SHA-1, SHA-256 ve SHA-512 Hash Üretici',
+        'description' => 'Herhangi bir metnin MD5, SHA-1, SHA-256, SHA-384 ve SHA-512 hash değerlerini üretin.',
+        'faq' => [
+            [
+                'question' => 'Bununla parola hash\'leyebilir miyim?',
+                'answer' => 'Parolaları düz hash olarak saklamayın. Bunun yerine sunucunuzda bcrypt ya da Argon2 kullanın.',
+            ],
+            [
+                'question' => 'MD5 hâlâ güvenli mi?',
+                'answer' => 'Yalnızca sağlama toplamları için. MD5 ve SHA-1, güvenlik amaçlı kullanımlarda kırılmıştır.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA hash\'leri güvenli (HTTPS) bağlantı gerektirir. Bu sayfayı HTTPS üzerinden açın.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Kelime ve Karakter Sayacı',
+        'title' => 'Çevrimiçi Kelime Sayacı ve Karakter Sayacı',
+        'description' => 'Herhangi bir dildeki kelimeleri, karakterleri, cümleleri, paragrafları ve okuma süresini sayın.',
+        'faq' => [
+            [
+                'question' => 'Japonca ya da Çince kelimeleri sayar mı?',
+                'answer' => 'Evet. Kelimeler, tarayıcınızın dile duyarlı metin bölümleyicisi ile bulunur.',
+            ],
+            [
+                'question' => 'Okuma süresi nasıl hesaplanır?',
+                'answer' => 'Dakikada 200 kelime esas alınır ve yukarı yuvarlanır.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Kelimeler',
+            'characters' => 'Karakterler',
+            'characters_no_spaces' => 'Boşluksuz karakterler',
+            'sentences' => 'Cümleler',
+            'paragraphs' => 'Paragraflar',
+            'lines' => 'Satırlar',
+            'reading_time' => 'Okuma süresi',
+            'minutes' => ':count dk',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Görüntüleyici',
+        'title' => 'Çevrimiçi XML Görüntüleyici - XML\'i Ağaç Olarak İnceleyin',
+        'description' => 'XML\'i öznitelikleri, arama ve düğüm yollarıyla daraltılabilir bir ağaç olarak görüntüleyin. Biçimlendirme ve doğrulama da yapar.',
+        'faq' => [
+            [
+                'question' => 'XML\'im bir sunucuya gönderiliyor mu?',
+                'answer' => 'Hayır. XML tarayıcınızda ayrıştırılır ve ağaç olarak çizilir.',
+            ],
+            [
+                'question' => 'Öznitelikler nasıl gösterilir?',
+                'answer' => 'Öznitelikler @ ile başlayan anahtarlar olarak görünür, örneğin @id. Alt öğelerle karışık metin #text olarak görünür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Görüntüleyici',
+        'title' => 'Çevrimiçi HTML Görüntüleyici - HTML\'i Önizleyin ve Düzenleyin',
+        'description' => 'HTML\'i yapıştırarak nasıl göründüğünü görün ve düzgün girintilenmiş halini alın. Betikler engellendiğinden önizleme güvenlidir.',
+        'faq' => [
+            [
+                'question' => 'HTML\'imdeki JavaScript çalışır mı?',
+                'answer' => 'Hayır. Önizleme, betikleri kapalı olan korumalı bir çerçevedir; bu nedenle yapıştırılan kod çalışamaz ve bu sayfaya erişemez.',
+            ],
+            [
+                'question' => 'HTML\'im yükleniyor mu?',
+                'answer' => 'Hayır. Biçimlendirme ve önizleme, ikisi de tarayıcınızda gerçekleşir.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Doğrulayıcı',
+        'title' => 'Çevrimiçi CSS Doğrulayıcı - CSS\'te Hataları Kontrol Edin',
+        'description' => 'Bilinmeyen özellikleri, geçersiz değerleri, hatalı seçicileri ve kapatılmamış parantezleri satır numaralarıyla birlikte bulun.',
+        'faq' => [
+            [
+                'question' => 'Doğrulayıcı neyin geçerli olduğuna nasıl karar veriyor?',
+                'answer' => 'Tarayıcınızın CSS motoruna danışır. Tarayıcınızın desteklemediği bir özellik ya da değer bildirilir; bu nedenle sonuçlar modern tarayıcılara göre belirlenir.',
+            ],
+            [
+                'question' => 'Satıcı önekli bir özellik neden işaretleniyor?',
+                'answer' => '-moz- gibi önekler yalnızca tek bir tarayıcıda çalışır. Mevcut tarayıcınız bunu tanımıyorsa, hâlâ gerekli olup olmadığını kontrol edebilmeniz için listelenir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız CSS\'i kontrol edemiyor.',
+            'missing_colon' => '"özellik: değer" bekleniyordu ancak ":text" bulundu',
+            'empty_value' => '":property" özelliğinin değeri yok',
+            'unknown_property' => 'Bilinmeyen özellik ":property"',
+            'unknown_vendor_property' => '":property" satıcı önekli özelliği bu tarayıcı tarafından desteklenmiyor',
+            'invalid_value' => '":property" için geçersiz değer: :value',
+            'unknown_at_rule' => 'Bilinmeyen at-kuralı :name',
+            'missing_selector' => 'Bir kuralın seçicisi eksik',
+            'invalid_selector' => 'Geçersiz seçici ":selector"',
+            'unexpected_brace' => 'Açık bloğu olmayan beklenmeyen "}"',
+            'unexpected_text' => 'Beklenmeyen metin ":text"',
+            'unclosed_block' => 'Burada açılan blok hiç kapatılmamış',
+            'valid' => 'Hata bulunamadı.',
+            'summary' => ':rules kural ve :declarations bildirim denetlendi.',
+            'found' => ':count sorun bulundu',
+            'line' => 'Satır :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel\'den HTML Tablosuna',
+        'title' => 'Çevrimiçi Excel\'den HTML Tablosu Dönüştürücü',
+        'description' => 'Excel veya Google E-Tablolar\'dan hücreleri ya da CSV\'yi yapıştırın, canlı önizlemeli temiz bir HTML tablosu elde edin.',
+        'faq' => [
+            [
+                'question' => 'Bir .xlsx dosyası yükleyebilir miyim?',
+                'answer' => 'Doğrudan değil. Excel\'de hücreleri seçin, kopyalayın ve buraya yapıştırın. Ayrıca bir CSV dosyasını da açabilirsiniz.',
+            ],
+            [
+                'question' => 'HTML kaçış karakterlerine dönüştürülüyor mu?',
+                'answer' => 'Evet. Hücrelerinizdeki < ve & gibi karakterler kaçış karakterlerine dönüştürülür, böylece tablo yapıştırdığınız içeriği birebir gösterir.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Satır bulunamadı',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Sayı Tabanı Dönüştürücü',
+        'title' => 'Onaltılık\'tan Ondalık\'a, Ondalık\'tan Onaltılık\'a ve İkilik Dönüştürücü',
+        'description' => 'Sayıları ondalık, onaltılık, ikilik ve sekizlik arasında dönüştürün. Çok büyük ve negatif sayıları destekler.',
+        'faq' => [
+            [
+                'question' => 'Yazdığım tabanı nasıl anlıyor?',
+                'answer' => 'Önek kullanın: onaltılık için 0x, ikilik için 0b, sekizlik için 0o. Önek yoksa yalnızca rakamlar ondalık, A-F harfleri ise onaltılık kabul edilir. Ayrıca Kaynak alanından tabanı da seçebilirsiniz.',
+            ],
+            [
+                'question' => 'Bir boyut sınırı var mı?',
+                'answer' => 'Pratikte bir sınır yok. Sayılar büyük tamsayı olarak işlenir, bu yüzden her basamak korunur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçerli bir sayı değil: :value',
+            'decimal' => 'Ondalık',
+            'hex' => 'Onaltılık',
+            'binary' => 'İkilik',
+            'octal' => 'Sekizlik',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM\'den PX\'e Dönüştürücü',
+        'title' => 'REM\'den PX\'e ve PX\'den REM\'e Dönüştürücü',
+        'description' => 'Herhangi bir temel yazı tipi boyutuyla rem değerlerini px\'e, px değerlerini rem\'e dönüştürün. Tek değerlerde ve tüm CSS bloklarında çalışır.',
+        'faq' => [
+            [
+                'question' => 'Hangi temel yazı tipi boyutunu kullanmalıyım?',
+                'answer' => 'Tarayıcılar varsayılan olarak 16px kullanır, yani 1rem = 16px. Siteniz html öğesinde farklı bir yazı tipi boyutu tanımladıysa bunu değiştirin.',
+            ],
+            [
+                'question' => 'CSS yapıştırabilir miyim?',
+                'answer' => 'Evet. Metindeki her rem değeri (ters yönde dönüştürürken her px değeri) çevrilir, geri kalan içerik olduğu gibi korunur.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Temel yazı tipi boyutu 0\'dan büyük olmalıdır',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Renk Tonları Oluşturucu',
+        'title' => 'HEX ile Renk Tonları, Açık Tonlar ve Koyu Tonlar Oluşturucu',
+        'description' => 'Herhangi bir HEX, RGB veya HSL rengin açık tonlarını, koyu tonlarını ve gri karışımlarını %10 adımlarla oluşturun. Bir renk örneğine tıklayarak kopyalayın.',
+        'faq' => [
+            [
+                'question' => 'Açık ton, koyu ton ve gri ton arasındaki fark nedir?',
+                'answer' => 'Açık ton beyaz ekler, koyu ton siyah ekler, gri ton ise gri ekler. Her satır, rengizden saf karışıma %10 adımlarla ilerler.',
+            ],
+            [
+                'question' => 'Hangi renk biçimlerini girebilirim?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() ve oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçerli bir renk değil. #3b82f6, rgb(59 130 246) veya hsl(217 91% 60%) deneyin.',
+            'tints' => 'Açık Tonlar',
+            'shades' => 'Koyu Tonlar',
+            'tones' => 'Tonlar',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Görselden Base64\'e',
+        'title' => 'Çevrimiçi Görselden Base64\'e Dönüştürücü',
+        'description' => 'Bir görseli Base64 veri URL\'sine, CSS arka planına, HTML img etiketine veya Markdown\'a dönüştürün. Çevrimdışı çalışır.',
+        'faq' => [
+            [
+                'question' => 'Görselim yükleniyor mu?',
+                'answer' => 'Hayır. Dosya tarayıcınız tarafından okunur ve cihazınızdan asla çıkmaz.',
+            ],
+            [
+                'question' => 'Görseli ne zaman Base64 olarak gömmeliyim?',
+                'answer' => 'Küçük simgeler ve görseller için, bir istekten tasarruf etmek amacıyla. Base64, dosyadan yaklaşık üçte bir daha büyüktür; bu yüzden büyük görseller için normal dosyaları kullanmaya devam edin.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu dosya görsel olarak okunamadı',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64\'ten Görsele',
+        'title' => 'Çevrimiçi Base64\'ten Görsele Çözücü',
+        'description' => 'Görseli önizlemek, boyutunu görmek ve dosya olarak indirmek için Base64 veya veri URL\'si yapıştırın.',
+        'faq' => [
+            [
+                'question' => 'data:image/... öneki gerekli mi?',
+                'answer' => 'Hayır. Düz Base64 de çalışır. Görsel türü, dosyanın ilk baytlarından algılanır.',
+            ],
+            [
+                'question' => 'Hangi biçimler destekleniyor?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO ve AVIF; tarayıcınız bunları gösterebildiği sürece.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu geçerli bir Base64 değil',
+            'not_image' => 'Bu Base64, tarayıcınızın gösterebileceği bir görsel içermiyor',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'İkiliden Metne',
+        'title' => 'Çevrimiçi İkiliden Metne ve ASCII Dönüştürücü',
+        'description' => 'İkili, onaltılık, sekizlik veya ondalık ASCII kodlarını metne ve tersine dönüştürün. UTF-8 ve emoji desteklenir.',
+        'faq' => [
+            [
+                'question' => 'Ondalık biçimi ne işe yarar?',
+                'answer' => 'Karakter kodlarını okur ve yazar; örneğin "Hi" için 72 105. Bunlar İngilizce metin için ASCII kodları, diğer her şey için ise Unicode kod noktalarıdır.',
+            ],
+            [
+                'question' => 'Baytlar arasında boşluk gerekli mi?',
+                'answer' => 'Hayır. 0100100001101001 gibi uzun bir dizi otomatik olarak 8 bitlik baytlara ayrılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" bu biçim için geçerli değil',
+            'byte_range' => '":token" bir bayttan (255) büyük',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Metni Şifrele ve Çöz',
+        'title' => 'AES-256 ile Metni Çevrimiçi Şifreleme ve Çözme',
+        'description' => 'Metni bir parolayla AES-256-GCM kullanarak şifreleyin, ardından aynı parolayla çözün.',
+        'faq' => [
+            [
+                'question' => 'Şifreleme ne kadar güçlü?',
+                'answer' => 'AES-256-GCM kullanır. Anahtar, parolanızdan PBKDF2-SHA-256 ile 250.000 tur ve rastgele bir tuz kullanılarak üretilir; bu yüzden en çok uzun bir parola önemlidir.',
+            ],
+            [
+                'question' => 'Çıktı her seferinde neden farklı?',
+                'answer' => 'Her seferinde yeni bir rastgele tuz ve IV kullanılır; bu yüzden aynı metin asla aynı sonuca şifrelenmez. Sonuçların hepsi çözülebilir.',
+            ],
+            [
+                'question' => 'Başka araçlarla oluşturulan metni çözebilir miyim?',
+                'answer' => 'Yalnızca bu araçla oluşturulmuş metni. Diğer araçlar farklı biçimler kullanır.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız burada şifrelemeyi desteklemiyor. Güvenli (https) bir sayfa kullanın.',
+            'password_required' => 'Bir parola girin',
+            'invalid' => 'Bu, bu araçla şifrelenmiş bir metin değil',
+            'wrong_password' => 'Yanlış parola veya metin değiştirilmiş',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Rastgele Emoji Oluşturucu',
+        'title' => 'Rastgele Emoji Oluşturucu - Rastgele Emoji Seçin',
+        'description' => 'Tüm kategorilerden ya da yalnızca yüz ifadeleri, hayvanlar, yiyecekler, bayraklar ve daha fazlasından rastgele emojiler alın.',
+        'faq' => [
+            [
+                'question' => 'Seçimler gerçekten rastgele mi?',
+                'answer' => 'Evet. Tarayıcınızın güvenli rastgele sayı üretecini kullanırlar.',
+            ],
+            [
+                'question' => 'Bazı emojiler neden farklı görünüyor?',
+                'answer' => 'Her sistem emojileri kendi yazı tipiyle çizdiği için Apple, Android ve Windows üzerinde hafifçe farklı görünürler.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Sayıyı Yazıya Çevir',
+        'title' => 'Çevrimiçi Sayıyı Yazıya Çevirme Aracı',
+        'description' => 'Sayıları İngilizce, İspanyolca, Vietnamca veya Japonca olarak ondalık kısımlar dahil yazıyla yazın.',
+        'faq' => [
+            [
+                'question' => 'Ne kadar büyük bir sayı yazılabilir?',
+                'answer' => '30 haneye kadar, istediğiniz sayıda ondalık basamakla.',
+            ],
+            [
+                'question' => 'Ondalık kısımlar nasıl okunur?',
+                'answer' => 'Ondalık noktadan sonra her rakam tek tek okunur; örneğin 3,14 için "üç virgül bir dört".',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'too_large' => 'Sayılar en fazla :digits haneli olabilir',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML Doğrulayıcı',
+        'title' => 'Çevrimiçi TOML Doğrulayıcı - TOML Sözdizimini Kontrol Edin',
+        'description' => 'Cargo.toml veya pyproject.toml gibi TOML dosyalarında sözdizimi hatalarını, tam satır ve sütun bilgisiyle kontrol edin.',
+        'faq' => [
+            [
+                'question' => 'Hangi TOML sürümü destekleniyor?',
+                'answer' => 'TOML 1.0, Cargo, Poetry, uv ve diğer birçok araçta kullanılan güncel sürüm.',
+            ],
+            [
+                'question' => 'Dosyam yükleniyor mu?',
+                'answer' => 'Hayır. Dosya tarayıcınızda çözümlenir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz TOML',
+            'location' => 'satır :line, sütun :column',
+            'valid' => 'Geçerli TOML.',
+            'summary' => ':tables tablo ve :keys anahtar.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript Doğrulayıcı',
+        'title' => 'Çevrimiçi JavaScript Doğrulayıcı - JS Sözdizimini Kontrol Edin',
+        'description' => 'Tam satır ve sütun bilgisiyle JavaScript sözdizimi hatalarını bulun. Kodunuz yalnızca çözümlenir, asla çalıştırılmaz.',
+        'faq' => [
+            [
+                'question' => 'Kodum çalışıyor mu?',
+                'answer' => 'Hayır. Kod yalnızca acorn ayrıştırıcısıyla çözümlenir, içindeki hiçbir şey çalıştırılmaz.',
+            ],
+            [
+                'question' => 'Hata ya da stil kontrolü yapıyor mu?',
+                'answer' => 'Hayır. Yalnızca sözdizimini kontrol eder: parantezler, virgüller, anahtar sözcükler vb. Hataları ve stil sorunlarını ESLint gibi bir linter bulur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz JavaScript',
+            'location' => 'satır :line, sütun :column',
+            'valid' => 'Sözdizimi hatası bulunamadı.',
+            'summary' => 'Kod :type olarak çözümlendi, üst düzeyde :statements deyim var.',
+            'module' => 'bir modül',
+            'script' => 'bir betik',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Biçimlendirici ve Düzenleyici Çevrimiçi',
+        'description' => 'Tutarlı girinti ve boşluklarla Lua kodunu biçimlendirin. Popüler bir Lua biçimlendiricisi olan StyLua kullanır.',
+        'faq' => [
+            [
+                'question' => 'Hangi Lua sürümleri destekleniyor?',
+                'answer' => 'Lua 5.1 ile 5.4 arası ve Luau (Roblox).',
+            ],
+            [
+                'question' => 'Kodum yükleniyor mu?',
+                'answer' => 'Hayır. StyLua, WebAssembly olarak tarayıcınızda çalışır, bu yüzden kodunuz cihazınızda kalır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua biçimlendirilemedi',
+            'location' => 'satır :line, sütun :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON - JSONL Dönüştürücü',
+        'title' => 'JSON\'dan JSONL (JSON Lines) Dönüştürücü Çevrimiçi',
+        'description' => 'Bir JSON dizisini her satırda bir nesne olacak şekilde JSON Lines\'a dönüştürün ya da JSONL\'yi tekrar JSON dizisine çevirin.',
+        'faq' => [
+            [
+                'question' => 'JSONL nedir?',
+                'answer' => 'JSON Lines, her satırda bir JSON değeri bulunan metin tabanlı bir biçimdir. Satır satır okunabildiği için günlük kayıtlarında, veri dışa aktarımlarında ve makine öğrenmesi veri kümelerinde kullanılır.',
+            ],
+            [
+                'question' => 'JSON\'um dizi değilse ne olur?',
+                'answer' => 'Tek bir nesne tek bir satır olur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz JSON',
+            'location' => 'satır :line, sütun :column',
+            'invalid_line' => 'Satır :line üzerinde geçersiz JSON',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML - JSON Dönüştürücü',
+        'title' => 'TOML\'dan JSON\'a Dönüştürücü Çevrimiçi',
+        'description' => 'Yapılandırma dosyalarındaki TOML\'u JSON\'a dönüştürün. Tablolar, tablo dizileri ve tarihler desteklenir.',
+        'faq' => [
+            [
+                'question' => 'TOML tarihleri nasıl dönüştürülür?',
+                'answer' => 'Tarih ve saatler ISO 8601 metinlerine dönüştürülür, çünkü JSON\'un tarih türü yoktur.',
+            ],
+            [
+                'question' => 'Dosyam yükleniyor mu?',
+                'answer' => 'Hayır. Dönüştürme işlemi tarayıcınızda çalışır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz TOML',
+            'location' => 'satır :line, sütun :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON - TOML Dönüştürücü',
+        'title' => 'JSON\'dan TOML\'a Dönüştürücü Çevrimiçi',
+        'description' => 'Yapılandırma dosyaları için JSON\'u TOML\'a dönüştürün. İç içe nesneler tablolara dönüşür.',
+        'faq' => [
+            [
+                'question' => 'null değerleri ne olur?',
+                'answer' => 'TOML\'da null yoktur, bu yüzden null değerli anahtarlar dışarıda bırakılır.',
+            ],
+            [
+                'question' => 'JSON neden bir nesne olmalı?',
+                'answer' => 'Bir TOML belgesi her zaman anahtarlardan oluşan bir tablodur, bu yüzden JSON\'un en üst düzeyi dizi ya da tek bir değer değil, bir nesne olmalıdır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz JSON',
+            'location' => 'satır :line, sütun :column',
+            'needs_object' => 'En üst düzey bir JSON nesnesi olmalıdır, örneğin {"name": "app"}.',
+            'cannot_convert' => 'TOML\'a dönüştürülemiyor',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML - JSX Dönüştürücü',
+        'title' => 'React için HTML\'den JSX\'e Dönüştürücü',
+        'description' => 'React için HTML\'i JSX\'e dönüştürün: className, htmlFor, style nesneleri, camelCase öznitelikler ve kendiliğinden kapanan etiketler.',
+        'faq' => [
+            [
+                'question' => 'Ne değiştiriyor?',
+                'answer' => 'class, className olur; for, htmlFor olur; satır içi stiller nesnelere dönüşür; tabindex gibi öznitelikler camelCase olur; boş etiketler kendiliğinden kapatılır ve yorumlar JSX yorumlarına dönüşür.',
+            ],
+            [
+                'question' => 'HTML çalıştırılıyor mu?',
+                'answer' => 'Hayır. HTML etkisiz bir şablonda ayrıştırılır, bu yüzden komut dosyaları ve olay işleyicileri hiçbir zaman çalışmaz.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown Tablo Oluşturucu',
+        'title' => 'Excel veya CSV\'den Markdown Tablo Oluşturucu',
+        'description' => 'Excel, Google E-Tablolar veya CSV\'den hücreleri yapıştırın, düzgün hizalanmış bir Markdown tablosu alın.',
+        'faq' => [
+            [
+                'question' => 'Tablo nerelerde çalışır?',
+                'answer' => 'GitHub, GitLab, Notion, Obsidian ve GitHub uyumlu Markdown tablolarını destekleyen tüm yerlerde.',
+            ],
+            [
+                'question' => 'Hücrelerimdeki | karakteri ne olacak?',
+                'answer' => 'Tabloyu bozmaması için \\| olarak kaçış karakteriyle yazılır.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Satır bulunamadı',
+            'column' => 'Sütun :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX Tablo Oluşturucu',
+        'title' => 'Excel veya CSV\'den LaTeX Tablo Oluşturucu',
+        'description' => 'Bir e-tablodan veya CSV\'den hücreleri yapıştırın, özel karakterleri kaçışlanmış bir LaTeX tabular elde edin.',
+        'faq' => [
+            [
+                'question' => 'Özel karakterler işleniyor mu?',
+                'answer' => 'Evet. Tablonun derlenebilmesi için &, %, $, # ve _ gibi karakterler kaçışlanır.',
+            ],
+            [
+                'question' => 'Kenarlıkları kaldırabilir miyim?',
+                'answer' => 'Evet. Başlığın altında tek çizgili temiz bir tablo için Kenarlıklar seçeneğini kapatın.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Satır bulunamadı',
+            'caption' => 'Tablo başlığı',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'İnç\'ten Piksel\'e Dönüştürücü',
+        'title' => 'İnç\'ten Piksel\'e (ve Piksel\'den İnç\'e) Dönüştürücü',
+        'description' => 'Ekranlar, baskı ve görsel boyutları için istediğiniz DPI değerinde inç ile piksel arasında iki yönlü dönüştürme yapın.',
+        'faq' => [
+            [
+                'question' => 'Hangi DPI değerini kullanmalıyım?',
+                'answer' => 'CSS ve çoğu ekran için 96, eski Mac\'ler ve bazı tasarım araçları için 72, baskı için 300.',
+            ],
+            [
+                'question' => 'Çok sayıda değer dönüştürebilir miyim?',
+                'answer' => 'Evet. Her satıra bir değer girin.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI değeri 0\'dan büyük olmalıdır',
+            'invalid' => 'Sayı değil: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Romen Rakamı Dönüştürücü',
+        'title' => 'Dövmeler için Romen Rakamı ve Tarih Dönüştürücü',
+        'description' => 'Sayıları Romen rakamlarına ve tekrar geri dönüştürün; dövmeler ve gravürler için tarihleri Romen rakamlarına çevirin.',
+        'faq' => [
+            [
+                'question' => 'Tarihi Romen rakamlarıyla nasıl yazarım?',
+                'answer' => 'Noktalar, eğik çizgiler veya tire ile girin, örneğin 12.25.2020. Her bölüm dönüştürülür ve ayraçlar korunur: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'En büyük sayı nedir?',
+                'answer' => 'Standart Romen rakamlarındaki en büyük sayı olan 3999 (MMMCMXCIX).',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value aralık dışında. Roma rakamları 1 ile 3999 arasındadır.',
+            'invalid' => 'Sayı veya Roma rakamı değil: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Oynatma Hızı Hesaplayıcı',
+        'title' => 'Videolar ve Podcast\'ler için Oynatma Hızı Hesaplayıcı',
+        'description' => 'Bir video, kurs veya podcast\'in 1,25×, 1,5×, 2× ya da başka bir hızda ne kadar süreceğini öğrenin.',
+        'faq' => [
+            [
+                'question' => 'Hangi zaman biçimlerini girebilirim?',
+                'answer' => '1:23:45, 23:45, saniye cinsinden bir sayı veya 1s 20dk 30sn.',
+            ],
+            [
+                'question' => 'Bir oynatma listesini toplayabilir miyim?',
+                'answer' => 'Her satıra bir süre girin; her biri yeni hızda ayrı ayrı gösterilsin.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Süre değil: :value',
+            'saves' => ':time kazandırır',
+            'adds' => ':time ekler',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Çok Satırlı Metin',
+        'title' => 'JSON Çok Satırlı Metin Dönüştürücü - JSON için Metin Kaçışı',
+        'description' => 'Çok satırlı metni \\n ve kaçışlı tırnak işaretleriyle bir JSON metnine dönüştürün ya da bir JSON metnini yeniden düz metne çevirin.',
+        'faq' => [
+            [
+                'question' => 'JSON metinleri neden birden fazla satıra yayılamaz?',
+                'answer' => 'JSON, metinlerde ham satır sonlarına izin vermez. Bunların \\n olarak, tırnak işaretlerinin ise \\" olarak yazılması gerekir.',
+            ],
+            [
+                'question' => 'Geri dönüştürebilir miyim?',
+                'answer' => 'Evet. JSON metnini yeniden normal metne çevirmek için Çöz seçeneğini seçin ya da Değiştir düğmesine basın.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu geçerli bir JSON metni değil',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Çok Satırdan Tek Satıra',
+        'title' => 'Çok Satırdan Tek Satıra Dönüştürücü - Satırları Çevrimiçi Birleştirin',
+        'description' => 'Birden fazla satırı bir boşluk, virgül veya başka bir ayırıcıyla tek satırda birleştirin.',
+        'faq' => [
+            [
+                'question' => 'Virgülle ayrılmış bir liste oluşturabilir miyim?',
+                'answer' => 'Evet. Ayırıcı olarak Virgül ya da Virgül + boşluk seçin.',
+            ],
+            [
+                'question' => 'Satırları Kırp ne işe yarar?',
+                'answer' => 'Her satırın başındaki ve sonundaki boşlukları kaldırır ve boş satırları siler.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Küçük Metin Oluşturucu',
+        'title' => 'Küçük Metin Oluşturucu - ᴛɪɴʏ Metin, Üst Simge ve Alt Simge',
+        'description' => 'Küçük harfli, üst simge ve alt simge karakterlerle küçük metin oluşturun; istediğiniz yere yapıştırın.',
+        'faq' => [
+            [
+                'question' => 'Bazı harfler neden normal kalıyor?',
+                'answer' => 'Unicode, her harfin küçük biçimini içermez; özellikle alt simgelerde bu geçerlidir. Bu harfler olduğu gibi bırakılır.',
+            ],
+            [
+                'question' => 'Nerede kullanabilirim?',
+                'answer' => 'Sosyal medya biyografilerinde, kullanıcı adlarında, sohbetlerde ve belgelerde. Bu bir yazı tipi değil, düz Unicode metindir.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Küçük büyük harf',
+            'superscript' => 'Üst simge',
+            'subscript' => 'Alt simge',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Dikey Metin Oluşturucu',
+        'title' => 'Dikey Metin Oluşturucu - Metni Yukarıdan Aşağıya Yazın',
+        'description' => 'Metni dikey olarak, yukarıdan aşağıya yazın. Her satır soldan sağa ya da sağdan sola bir sütun olur.',
+        'faq' => [
+            [
+                'question' => 'Birden fazla sütun nasıl oluşturulur?',
+                'answer' => 'Her sütunu ayrı bir giriş satırına yazın.',
+            ],
+            [
+                'question' => 'Japonca ve Çince ile çalışır mı?',
+                'answer' => 'Evet. Geleneksel dikey düzen için Sağdan sola seçeneğini seçin.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch Metin Oluşturucu',
+        'title' => 'Glitch Metin Oluşturucu - Ürkütücü Zalgo Metni',
+        'description' => 'Metni, üst üste binen Unicode işaretleriyle ürkütücü glitch (Zalgo) metnine dönüştürün. Nereye isterseniz kopyalayıp yapıştırın.',
+        'faq' => [
+            [
+                'question' => 'Glitch metni nasıl çalışır?',
+                'answer' => 'Her harfin üstüne, ortasına ve altına Unicode birleştirici işaretleri eklenir. Bu işaretler üst üste biner ve yakındaki satırlara taşar.',
+            ],
+            [
+                'question' => 'Her yerde görünür mü?',
+                'answer' => 'Çoğu uygulama bunu gösterir, ancak bazı siteler birleştirici işaretleri sınırlandırır ya da kaldırır. En iyi sonuç için Düşük yoğunluk seçeneğini kullanın.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Okunabilirlik Puanı',
+        'title' => 'Flesch-Kincaid Okuma Seviyesi ve Okunabilirlik Hesaplayıcı',
+        'description' => 'İngilizce metnin Flesch Okuma Kolaylığı puanını ve Flesch-Kincaid sınıf seviyesini öğrenin.',
+        'faq' => [
+            [
+                'question' => 'İyi bir puan nedir?',
+                'answer' => 'Genel okuyucular için Okuma Kolaylığı 60 veya üzeri, ya da sınıf seviyesi 8 veya daha düşük olmayı hedefleyin.',
+            ],
+            [
+                'question' => 'Diğer dillerde çalışır mı?',
+                'answer' => 'Formüller İngilizce için geliştirilmiştir. Diğer diller için sonuçlar güvenilir değildir.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Lütfen biraz İngilizce metin girin',
+            'reading_ease' => 'Flesch Okuma Kolaylığı',
+            'grade_level' => 'Flesch-Kincaid Sınıf Seviyesi',
+            'sentences' => 'Cümleler',
+            'words' => 'Kelimeler',
+            'syllables' => 'Heceler',
+            'words_per_sentence' => 'Cümle başına kelime',
+            'syllables_per_word' => 'Kelime başına hece',
+            'very_easy' => 'Çok kolay',
+            'easy' => 'Kolay',
+            'fairly_easy' => 'Oldukça kolay',
+            'standard' => 'Sade İngilizce',
+            'fairly_difficult' => 'Oldukça zor',
+            'difficult' => 'Zor',
+            'very_difficult' => 'Çok zor',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Rastgele Renk Oluşturucu',
+        'title' => 'Rastgele Renk Oluşturucu - HEX, RGB ve HSL',
+        'description' => 'Herhangi bir renkten ya da yalnızca pastel, canlı veya koyu tonlardan HEX, RGB veya HSL biçiminde rastgele renkler oluşturun.',
+        'faq' => [
+            [
+                'question' => 'Renkler nasıl seçilir?',
+                'answer' => 'Ton, doygunluk ve parlaklık, seçtiğiniz tonun aralığında rastgele belirlenir.',
+            ],
+            [
+                'question' => 'Tek bir rengi kopyalayabilir miyim?',
+                'answer' => 'Evet. Değerini kopyalamak için bir renk örneğine tıklayın.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Rastgele Hatırlanabilir Parola Oluşturucu',
+        'title' => 'Rastgele Hatırlanabilir Parola Oluşturucu - Rastgele Parola Cümleleri',
+        'description' => 'Hatırlaması ve yazması kolay rastgele kelimelerden oluşan güçlü parolalar oluşturun.',
+        'faq' => [
+            [
+                'question' => 'Bu parolalar güvenli mi?',
+                'answer' => 'Evet, yeterince uzun olduklarında. Her kelime yaklaşık 8,8 bit rastgelelik ekler; bir sayı içeren 5 kelime yaklaşık 51 bit verir. Önemli hesaplar için 6 veya daha fazla kelime kullanın.',
+            ],
+            [
+                'question' => 'Parolalar bir yere gönderiliyor mu?',
+                'answer' => 'Hayır. Parolalar, tarayıcınızın güvenli rastgele sayı üreteci kullanılarak tarayıcınızda oluşturulur.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Her parolanın yaklaşık :bits bit rastgelelik değeri vardır.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Kullanıcı Adı Oluşturucu',
+        'title' => 'Oyunlar ve Twitch için Rastgele Kullanıcı Adı Oluşturucu',
+        'description' => 'Oyunlar, Twitch, sosyal medya veya test hesapları için benzersiz kullanıcı adları oluşturun.',
+        'faq' => [
+            [
+                'question' => 'Adlar nasıl oluşturuluyor?',
+                'answer' => 'Rastgele bir sıfat ve bir isim birleştirilir; daha benzersiz olmaları için isteğe bağlı bir sayı eklenebilir.',
+            ],
+            [
+                'question' => 'Bu adlar kullanılabilir mi?',
+                'answer' => 'Adlar rastgele oluşturulur, bu yüzden kullanmak istediğiniz sitede kontrol edin.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Evet mi Hayır mı Oluşturucu',
+        'title' => 'Evet mi Hayır mı Oluşturucu - Rastgele Karar Verici',
+        'description' => 'Karar veremiyor musunuz? "Belki" seçeneğiyle rastgele bir evet veya hayır cevabı alın.',
+        'faq' => [
+            [
+                'question' => 'Cevap gerçekten rastgele mi?',
+                'answer' => 'Evet. Her cevabın çıkma olasılığı eşittir ve tarayıcınızın güvenli rastgele sayı üreteci ile seçilir.',
+            ],
+            [
+                'question' => 'Belki diyebilir mi?',
+                'answer' => 'Evet. "Belki" seçeneğini ekleyin.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Evet',
+            'no' => 'Hayır',
+            'maybe' => 'Belki',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Doğruluk mu Cesaret mi Oluşturucu',
+        'title' => 'Doğruluk mu Cesaret mi Oluşturucu - Rastgele Sorular ve Cesaret Görevleri',
+        'description' => 'Partiler ve oyun geceleri için rastgele doğruluk soruları ve cesaret görevleri alın. Aile dostudur.',
+        'faq' => [
+            [
+                'question' => 'Sorular aile dostu mu?',
+                'answer' => 'Evet. Tüm sorular ve cesaret görevleri arkadaşlar ve aile için uygundur.',
+            ],
+            [
+                'question' => 'Sorular hangi dilde?',
+                'answer' => 'Sorular ve cesaret görevleri İngilizce\'dir.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Doğruluk',
+            'dare' => 'Cesaret',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Rastgele Tekerleme',
+        'title' => 'Rastgele Tekerleme Oluşturucu',
+        'description' => 'Telaffuzunuzu geliştirmek veya arkadaşlarınızı zorlamak için rastgele klasik bir İngilizce tekerleme alın.',
+        'faq' => [
+            [
+                'question' => 'Bunları nasıl kullanmalıyım?',
+                'answer' => 'Her birini üç kez, her seferinde biraz daha hızlı söyleyin. Konuşma pratiği ve sunumlardan önce ısınmak için harikadırlar.',
+            ],
+            [
+                'question' => 'Hangi dilde?',
+                'answer' => 'Bunlar klasik İngilizce dil sürçmeceleridir.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Rastgele Atasözü Üretici',
+        'title' => 'Rastgele Atasözü Üretici - İngilizce Atasözleri',
+        'description' => 'Ilham, ders veya yazı yazma fikirleri için rastgele geleneksel bir İngilizce atasözü alın.',
+        'faq' => [
+            [
+                'question' => 'Atasözleri nereden geliyor?',
+                'answer' => 'Bunlar iyi bilinen geleneksel İngilizce sözlerdir.',
+            ],
+            [
+                'question' => 'Başka bir tane alabilir miyim?',
+                'answer' => 'Evet. Yeni bir atasözü için Üret düğmesine tıklayın.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Rastgele Bilgi Yarışması Üretici',
+        'title' => 'Cevaplarıyla Rastgele Bilgi Yarışması Soruları',
+        'description' => 'Bilgi yarışmaları ve oyun geceleri için cevaplarıyla rastgele genel kültür soruları alın.',
+        'faq' => [
+            [
+                'question' => 'Hangi konular kapsanıyor?',
+                'answer' => 'Bilim, coğrafya, doğa, insan vücudu, sayılar ve daha fazlası.',
+            ],
+            [
+                'question' => 'Sorular hangi dilde?',
+                'answer' => 'Sorular İngilizce.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Soru',
+            'answer' => 'Cevap',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Rastgele Kelime Üretici',
+        'title' => 'Rastgele Kelime Üretici - İsimler, Fransızca ve İspanyolca Kelimeler',
+        'description' => 'Rastgele İngilizce isimler, sıfatlar veya fiiller ya da Fransızca ve İspanyolca kelimeler anlamlarıyla birlikte alın.',
+        'faq' => [
+            [
+                'question' => 'Rastgele kelimeleri ne için kullanabilirim?',
+                'answer' => 'Çizim konuları, yazı fikirleri, kelime oyunları, isimler ve dil pratiği için.',
+            ],
+            [
+                'question' => 'Fransızca ve İspanyolca kelimelerin çevirileri var mı?',
+                'answer' => 'Evet. Her biri parantez içinde İngilizce anlamını gösterir.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Rastgele Japon İsmi Üretici',
+        'title' => 'Kanjili Rastgele Japon İsmi Üretici',
+        'description' => 'Yaygın soyadları ve adları kullanarak, kanji yazılı rastgele Japon isimlerini romaji okunuşlarıyla birlikte alın.',
+        'faq' => [
+            [
+                'question' => 'Bunlar gerçek Japon isimleri mi?',
+                'answer' => 'Evet. Yaygın Japon soyadlarını ve popüler adları bir araya getirirler.',
+            ],
+            [
+                'question' => 'Neden soyad önce geliyor?',
+                'answer' => 'Japonca\'da soyad önce gelir. Parantez içindeki romaji ise İngilizce\'de yaygın olan ad-önce sırasını kullanır.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantastik İsim Üretici',
+        'title' => 'Fantastik İsim Üretici - Cüce, Büyücü, Vampir ve D&D İsimleri',
+        'description' => 'Elfler, cüceler, büyücüler, vampirler, dragonborn, tieflingler, tanrılar ve daha fazlası gibi fantastik karakterler için isimler oluşturun.',
+        'faq' => [
+            [
+                'question' => 'İsimler benzersiz mi?',
+                'answer' => 'Heceler ve unvanlardan oluşturulurlar, bu yüzden çok sayıda yeni kombinasyon elde edersiniz.',
+            ],
+            [
+                'question' => 'Bu isimleri oyunumda veya kitabımda kullanabilir miyim?',
+                'answer' => 'Evet. İsimler üretilmiştir, bu yüzden onları istediğiniz gibi kullanabilirsiniz.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Yer Adı Üretici',
+        'title' => 'Fantastik Kasaba, Krallık ve Okul Adı Üretici',
+        'description' => 'Yer adları, krallıklar, simge yapılar, büyü okulları ve okulları ile hikâye mekânı fikirleri üretin.',
+        'faq' => [
+            [
+                'question' => 'Hikâye mekânı nedir?',
+                'answer' => 'Bir hikâyenin nerede geçtiğine dair tek satırlık bir fikir; örneğin yüz yıldır yağmur yağmamış uçan bir şehir gibi.',
+            ],
+            [
+                'question' => 'Adları oyunumda veya kitabımda kullanabilir miyim?',
+                'answer' => 'Evet. Adlar üretilmiş olduğu için istediğiniz gibi kullanabilirsiniz.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Kitap Başlığı Üretici',
+        'title' => 'Kitap Başlığı Üretici - Fantastik, Gizem, Romantik ve Bilim Kurgu',
+        'description' => 'Fantastik, gizem, romantik, bilim kurgu ve gerilim hikâyeleri için kitap başlığı fikirleri edinin.',
+        'faq' => [
+            [
+                'question' => 'Bunlar gerçek kitapların başlıkları mı?',
+                'answer' => 'Hayır. Şablonlardan oluşturulurlar, ancak kısa bir başlık tesadüfen var olan bir kitapla aynı olabilir.',
+            ],
+            [
+                'question' => 'Bir tür seçebilir miyim?',
+                'answer' => 'Evet ya da karışık bir liste için Herhangi biri seçeneğini seçebilirsiniz.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Cadılar Bayramı Kostüm Üretici',
+        'title' => 'Rastgele Cadılar Bayramı Kostüm Fikri Üretici',
+        'description' => 'Tek bir kişi veya tüm bir grup için rastgele Cadılar Bayramı kostüm fikirleri edinin.',
+        'faq' => [
+            [
+                'question' => 'Ne tür fikirler veriyor?',
+                'answer' => 'Bir sürpriz unsur ile klasik bir karakter; örneğin disko vampiri ya da uykulu mumya gibi.',
+            ],
+            [
+                'question' => 'Grup kostümleri var mı?',
+                'answer' => 'Evet. Arkadaşlar ve aileler için fikirler almak üzere Grup kostümü seçeneğini açın.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Rastgele Spor Üretici',
+        'title' => 'Rastgele Spor Üretici',
+        'description' => 'Oyunlar, beden eğitimi dersleri, çizim konuları veya yeni bir şey denemek için rastgele sporlar seçin.',
+        'faq' => [
+            [
+                'question' => 'Kaç spor var?',
+                'answer' => 'Okçuluktan yogaya kadar 60\'tan fazla.',
+            ],
+            [
+                'question' => 'Tekrar etmeden seçebilir mi?',
+                'answer' => 'Evet. Her liste bir sporu asla tekrarlamaz.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Uzunluk Dönüştürücü',
+        'title' => 'Uzunluk Dönüştürücü: Metre, Feet, İnç, Mil ve Daha Fazlası',
+        'description' => 'Metrik ve İngiliz birimleri arasında dönüştürme yapın: milimetre, santimetre, metre, kilometre, inç, feet, yard, mil ve deniz mili.',
+        'faq' => [
+            [
+                'question' => 'Bir inçte kaç santimetre vardır?',
+                'answer' => 'Tam olarak 2,54. İnç, 1959\'dan beri 25,4 mm olarak tanımlanmaktadır.',
+            ],
+            [
+                'question' => 'Tek bir listede birimleri karıştırabilir miyim?',
+                'answer' => 'Evet. Bir sayının ardına 6 ft veya 12 in gibi bir birim ekleyin; o satır bu birimden dönüştürülür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürülecek ve dönüştürülecek birimi seçin',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Ağırlık Dönüştürücü',
+        'title' => 'Ağırlık Dönüştürücü: Kilogram, Pound, Ons, Stone ve Daha Fazlası',
+        'description' => 'Ağırlık ve kütleyi gram, kilogram, ton, ons, pound, stone, ABD ve İngiliz tonu ile karat arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Bir kilogramda kaç pound vardır?',
+                'answer' => 'Yaklaşık 2,2046. Bir pound tam olarak 0,45359237 kg\'dır.',
+            ],
+            [
+                'question' => 'US ton ile UK ton arasındaki fark nedir?',
+                'answer' => 'US (short) ton 2.000 lb, yaklaşık 907 kg\'dır. UK (long) ton ise 2.240 lb, yaklaşık 1.016 kg\'dır. Metrik ton ise 1.000 kg\'dır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürülecek ve dönüştürülen birimi seçin',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Hacim Dönüştürücü',
+        'title' => 'Hacim Dönüştürücü: Litre, Galon, Bardak, Fluid Ounce ve Daha Fazlası',
+        'description' => 'Sıvı ve mutfak hacimlerini mililitre, litre, metreküp, çay kaşığı, yemek kaşığı, bardak, pint, quart ile US veya UK galon arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'US ve UK galonları aynı mı?',
+                'answer' => 'Hayır. Bir US galon yaklaşık 3,785 L, bir UK (imperial) galon ise yaklaşık 4,546 L\'dir. Pint ve fluid ounce değerleri de farklıdır, bu yüzden doğru birimi seçin.',
+            ],
+            [
+                'question' => 'Hangi bardak kullanılıyor?',
+                'answer' => 'US geleneksel bardağı, bir US galonun 1/16\'sı, yaklaşık 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürülecek ve dönüştürülen birimi seçin',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Alan Dönüştürücü',
+        'title' => 'Alan Dönüştürücü: Metrekare, Fit Kare, Dönüm, Hektar ve Daha Fazlası',
+        'description' => 'Alanı milimetrekare, santimetrekare, metrekare ve kilometrekare, hektar, inç kare, fit, yard ve mil kare ile dönüm arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Bir metrekarede kaç fit kare vardır?',
+                'answer' => 'Yaklaşık 10,764.',
+            ],
+            [
+                'question' => 'Bir dönüm ne kadar büyüktür?',
+                'answer' => '43.560 fit kare, yaklaşık 4.047 m² veya 0,405 hektar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürülecek ve dönüştürülen birimi seçin',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Zaman Dönüştürücü',
+        'title' => 'Zaman Birimi Dönüştürücü: Saniye, Dakika, Saat, Gün, Yıl ve Daha Fazlası',
+        'description' => 'Süreleri nanosaniye, milisaniye, saniye, dakika, saat, gün, hafta, ay, yıl, on yıl ve yüzyıl arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Burada bir ay veya bir yıl ne kadar sürer?',
+                'answer' => 'Ortalama Gregoryen yılı 365,2425 gündür, bir ay ise bunun on ikide biri, yaklaşık 30,44 gündür. Tam takvim süreleri için gün birimini kullanın.',
+            ],
+            [
+                'question' => 'Bir zaman damgasını tarihe dönüştürebilir miyim?',
+                'answer' => 'Bunun için Unix Zaman Damgası Dönüştürücü\'yü kullanın. Bu araç sürelerin uzunluğunu dönüştürür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürülecek ve dönüştürülen birimi seçin',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Sıcaklık Dönüştürücü',
+        'title' => 'Sıcaklık Dönüştürücü: Celsius, Fahrenheit, Kelvin ve Rankine',
+        'description' => 'Sıcaklıkları Celsius, Fahrenheit, Kelvin ve Rankine arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Celsius\'tan Fahrenheit\'a dönüşüm formülü nedir?',
+                'answer' => '°F = °C × 9/5 + 32. Örneğin, 20 °C, 68 °F\'dir.',
+            ],
+            [
+                'question' => 'Negatif sıcaklıkları dönüştürebilir miyim?',
+                'answer' => 'Evet. -40 gibi eksi işaretini girin. -40\'ta Celsius ve Fahrenheit ölçekleri birbirine eşit olur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürmek için kaynak ve hedef birimi seçin',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Hız Dönüştürücü',
+        'title' => 'Hız Dönüştürücü: km/s, mil/s, m/s, Knot ve Mach',
+        'description' => 'Hızı metre/saniye, kilometre/saat, mil/saat, knot, fit/saniye ve Mach arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'km/s değerini mil/s\'ye nasıl dönüştürürüm?',
+                'answer' => '1,609344\'e bölün. Örneğin, 100 km/s yaklaşık 62,14 mil/s eder.',
+            ],
+            [
+                'question' => 'Burada Mach 1 hangi hıza karşılık gelir?',
+                'answer' => '343 m/s; kuru havada 20 °C\'deki ses hızıdır. Gerçek değer sıcaklık ve rakıma göre değişir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürmek için kaynak ve hedef birimi seçin',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Veri Depolama Dönüştürücü',
+        'title' => 'Veri Depolama Dönüştürücü: Bayt, KB, MB, GB, TB ve GiB',
+        'description' => 'Dosya ve disk boyutlarını bit, bayt, kilobayt, megabayt, gigabayt ve terabayt ile bunların ikili karşılıkları KiB, MiB, GiB ve TiB arasında dönüştürün.',
+        'faq' => [
+            [
+                'question' => 'Neden 1 TB\'lık diskim yaklaşık 931 GB gösteriyor?',
+                'answer' => 'Disk üreticileri ondalık birimleri kullanır (1 TB = 10¹² bayt), birçok sistem ise ikili birimleri gösterir (1 TiB = 2⁴⁰ bayt). 1 TB, yaklaşık 0,909 TiB\'dir ve "931 GB" olarak gösterilir.',
+            ],
+            [
+                'question' => 'Küçük b ile büyük B arasındaki fark nedir?',
+                'answer' => 'Küçük b bit, büyük B ise 8 bitten oluşan bayttır. Ağ hızları genellikle bit cinsinden verilir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sayı değil: :value',
+            'invalid_unit' => 'Bilinmeyen birim: :value',
+            'unknown_unit' => 'Dönüştürmek için kaynak ve hedef birimi seçin',
+        ],
+    ],
+];

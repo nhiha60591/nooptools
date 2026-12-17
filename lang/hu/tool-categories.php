@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Formázók és érvényesítők',
+        'description' => 'JSON, XML, HTML, CSS, SQL, TOML, JavaScript és Lua formázása, megtekintése és érvényesítése.',
+    ],
+
+    'converters' => [
+        'name' => 'Átalakítók',
+        'description' => 'Adatformátumok, táblázatok, színek, számok és szövegkis-/nagybetűk átalakítása.',
+    ],
+
+    'units' => [
+        'name' => 'Mértékegység-átalakítók',
+        'description' => 'Hossz, tömeg, térfogat, terület, idő, hőmérséklet, sebesség, adatméretek, időbélyegek és CSS-mértékegységek átalakítása.',
+    ],
+
+    'encoders' => [
+        'name' => 'Kódolók és dekódolók',
+        'description' => 'Kódolás, dekódolás és titkosítás: Base64, képek, URL-ek, bináris adatok, JWT-k és JSON-szövegek.',
+    ],
+
+    'generators' => [
+        'name' => 'Generátorok',
+        'description' => 'UUID-k, hash-ek, jelszavak, felhasználónevek és színek generálása.',
+    ],
+
+    'text' => [
+        'name' => 'Szövegeszközök',
+        'description' => 'Szavak számolása, olvashatóság ellenőrzése, számok betűvel kiírása és szöveg stílusának alakítása.',
+    ],
+
+    'fun' => [
+        'name' => 'Vicces generátorok',
+        'description' => 'Véletlenszerű nevek, szavak, érdekességek, közmondások, kihívások és más ötletek játékokhoz és történetekhez.',
+    ],
+];

@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON-formaterare',
+        'title' => 'JSON-formaterare och validerare online',
+        'description' => 'Formatera, validera, minifiera och sortera JSON. Fel visar exakt rad och kolumn.',
+        'faq' => [
+            [
+                'question' => 'Skickas min JSON till en server?',
+                'answer' => 'Nej. Formatering och validering sker helt i din webbläsare.',
+            ],
+            [
+                'question' => 'Kan jag minifiera JSON också?',
+                'answer' => 'Ja. Välj Minifiera i Läge för att ta bort all blankstegsteckning.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig JSON',
+            'location' => 'rad :line, kolumn :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON-visare',
+        'title' => 'JSON-visare online - utforska JSON som ett träd',
+        'description' => 'Visa JSON som ett hopfällbart träd. Sök efter nycklar och värden och kopiera sökvägen till valfri nod.',
+        'faq' => [
+            [
+                'question' => 'Skickas min JSON till en server?',
+                'answer' => 'Nej. JSON tolkas och ritas som ett träd helt i din webbläsare.',
+            ],
+            [
+                'question' => 'Hur får jag sökvägen till ett värde?',
+                'answer' => 'Klicka på valfri rad i trädet. Dess sökväg, till exempel $.users[0].name, visas under trädet med en knapp för att kopiera den.',
+            ],
+            [
+                'question' => 'Kan den öppna stora filer?',
+                'answer' => 'Ja. Från början ritas bara de översta nivåerna, och djupare nivåer ritas när du öppnar dem, så stora dokument förblir snabba.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig JSON',
+            'location' => 'rad :line, kolumn :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML-formaterare',
+        'title' => 'XML-formaterare och beautifier online',
+        'description' => 'Formatera och validera XML med valfri indrag.',
+        'faq' => [
+            [
+                'question' => 'Validerar den min XML?',
+                'answer' => 'Ja. Din webbläsares XML-tolk kontrollerar dokumentet och rapporterar det första felet.',
+            ],
+            [
+                'question' => 'Behålls kommentarer och CDATA?',
+                'answer' => 'Ja. Kommentarer, CDATA-sektioner och processinstruktioner behålls som de är.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL-formaterare',
+        'title' => 'SQL-formaterare och beautifier online',
+        'description' => 'Formatera SQL-frågor för MySQL, PostgreSQL, SQLite, SQL Server och Oracle.',
+        'faq' => [
+            [
+                'question' => 'Vilka SQL-dialekter stöds?',
+                'answer' => 'Standard-SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) och Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Kör den min fråga?',
+                'answer' => 'Nej. Frågan formateras bara om i din webbläsare och körs aldrig.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kunde inte formatera SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML-, CSS- och JS-beautifier',
+        'title' => 'HTML-, CSS- och JavaScript-beautifier online',
+        'description' => 'Beautifiera minifierad eller rörig HTML-, CSS- och JavaScript-kod.',
+        'faq' => [
+            [
+                'question' => 'Kan den avminifiera kod?',
+                'answer' => 'Ja. Klistra in minifierad kod så formateras den om till läsbara rader.',
+            ],
+            [
+                'question' => 'Ändrar det hur min kod fungerar?',
+                'answer' => 'Nej. Endast blanksteg och radbrytningar ändras.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON-, YAML-, XML- och CSV-konverterare',
+        'title' => 'Konvertera JSON till YAML, XML, CSV eller TOML online',
+        'description' => 'Konvertera data mellan JSON, YAML, XML, CSV och TOML åt vilket håll som helst.',
+        'faq' => [
+            [
+                'question' => 'Hur skrivs kapslade objekt till CSV?',
+                'answer' => 'Varje rad måste vara ett objekt. Kapslade värden skrivs som JSON-text i sin cell.',
+            ],
+            [
+                'question' => 'Hur mappas XML till JSON?',
+                'answer' => 'Attribut blir nycklar som börjar med @, upprepade element blir arrayer och blandad text hamnar i #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Ogiltig indata',
+            'xml_unsupported' => 'XML-indata kräver en webbläsare med DOMParser.',
+            'csv_needs_rows' => 'CSV-utdata kräver en lista med objekt, till exempel [{"id": 1}].',
+            'row' => 'rad :row',
+            'toml_needs_table' => 'TOML-utdata kräver ett JSON-objekt på översta nivån, till exempel {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown till HTML',
+        'title' => 'Markdown till HTML-konverterare med live-förhandsvisning',
+        'description' => 'Konvertera GitHub-flavored Markdown till HTML och förhandsgranska resultatet.',
+        'faq' => [
+            [
+                'question' => 'Vilken Markdown-variant används?',
+                'answer' => 'GitHub-flavored Markdown, inklusive tabeller, uppgiftslistor och kodblock med stängsel.',
+            ],
+            [
+                'question' => 'Är förhandsvisningen säker?',
+                'answer' => 'Ja. Förhandsvisningen visas i en sandlåda där skript inte kan köras.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML till Markdown',
+        'title' => 'HTML till Markdown-konverterare online',
+        'description' => 'Konvertera HTML till ren CommonMark- eller GitHub-flavored Markdown direkt i webbläsaren.',
+        'faq' => [
+            [
+                'question' => 'Vad är skillnaden mellan CommonMark och GFM?',
+                'answer' => 'CommonMark är den strikta Markdown-standarden. GitHub Flavored Markdown bygger på den med tabeller, genomstrykning och uppgiftslistor. I CommonMark-läge behålls tabeller och genomstrykning som HTML, vilket CommonMark tillåter.',
+            ],
+            [
+                'question' => 'Konverteras skript och stilar?',
+                'answer' => 'Nej. Element för skript, stilar och formulär tas bort, eftersom Markdown inte har någon motsvarighet till dem.',
+            ],
+            [
+                'question' => 'Kan jag konvertera Markdown tillbaka till HTML?',
+                'answer' => 'Ja. Använd Markdown till HTML-konverteraren, som också visar en live-förhandsvisning.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix-tidsstämpelkonverterare',
+        'title' => 'Unix-tidsstämpel till datumkonverterare',
+        'description' => 'Konvertera Unix-tidsstämplar till datum och datum till tidsstämplar, i UTC och i din tidszon.',
+        'faq' => [
+            [
+                'question' => 'Sekunder eller millisekunder?',
+                'answer' => 'Båda. Tal med 12 eller fler siffror tolkas som millisekunder.',
+            ],
+            [
+                'question' => 'Vilka datumformat kan jag ange?',
+                'answer' => 'ISO 8601, till exempel 2026-01-31T09:00:00Z, och de flesta vanliga datumformat.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ange en Unix-tidsstämpel eller ett datum.',
+            'unix_seconds' => 'Unix-sekunder',
+            'unix_milliseconds' => 'Unix-millisekunder',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Lokal (:zone)',
+            'relative' => 'Relativ',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Färgomvandlare',
+        'title' => 'Färgomvandlare: HEX, RGB, HSL och OKLCH',
+        'description' => 'Omvandla färger mellan HEX, RGB, HSL och OKLCH, med transparens.',
+        'faq' => [
+            [
+                'question' => 'Vilka indataformat fungerar?',
+                'answer' => 'HEX (#rgb, #rrggbb, med alfa), rgb(), hsl() och oklch() i modern eller kommaseparerad syntax.',
+            ],
+            [
+                'question' => 'Vad är OKLCH?',
+                'answer' => 'Ett färgrymd där lika stora förändringar ser lika olika ut för ögat. Det stöds av alla moderna webbläsare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Okänd färg. Använd HEX, rgb(), hsl() eller oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Versalomvandlare',
+        'title' => 'Versalomvandlare: camelCase, snake_case, kebab-case',
+        'description' => 'Omvandla text till camelCase, PascalCase, snake_case, kebab-case, Title Case och fler.',
+        'faq' => [
+            [
+                'question' => 'Kan jag konvertera många rader samtidigt?',
+                'answer' => 'Ja. Varje rad konverteras separat.',
+            ],
+            [
+                'question' => 'Hanteras akronymer?',
+                'answer' => 'Ja. "getUserByID" och "HTTPResponse" delas upp i rätt ord.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 kodning och avkodning',
+        'title' => 'Base64-kodare och -avkodare online',
+        'description' => 'Koda text till Base64 eller avkoda Base64 till text, med fullt stöd för UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Vad är URL-säker Base64?',
+                'answer' => 'Den använder - och _ i stället för + och / och utelämnar =-utfyllnaden, så att den passar i URL:er.',
+            ],
+            [
+                'question' => 'Stöds emoji och accenter?',
+                'answer' => 'Ja. Texten kodas först som UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig Base64, eller så är resultatet inte UTF-8-text.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL-kodning och avkodning',
+        'title' => 'URL-kodare och -avkodare online',
+        'description' => 'Procentkoda eller avkoda URL:er och värden i frågesträngar.',
+        'faq' => [
+            [
+                'question' => 'URL-komponent eller hel URL?',
+                'answer' => 'URL-komponent kodar även tecken som / ? & =. Hel URL behåller dem så att URL:en fortfarande fungerar.',
+            ],
+            [
+                'question' => 'Avkodas + som mellanslag?',
+                'answer' => 'Ja, vid avkodning av en URL-komponent, till exempel i HTML-formulärdata.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig procentkodning på rad :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT-avkodare',
+        'title' => 'JWT-avkodare: läs JSON Web Token-claims',
+        'description' => 'Avkoda en JSON Web Token för att läsa dess header, payload och utgångstid.',
+        'faq' => [
+            [
+                'question' => 'Är det säkert att klistra in en token här?',
+                'answer' => 'Token avkodas endast i din webbläsare. Undvik ändå att dela aktiva produktionstokens.',
+            ],
+            [
+                'question' => 'Verifierar den signaturen?',
+                'answer' => 'Nej. Verifiering kräver hemligheten eller den publika nyckeln, som aldrig bör lämna din server.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'En JWT har tre delar som är åtskilda med punkter.',
+            'invalid_part' => 'Kunde inte avkoda :part.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Tidsanspråk',
+            'issued_at' => 'Utfärdad',
+            'not_before' => 'Giltig tidigast',
+            'expires_at' => 'Går ut',
+            'expired' => 'utgången',
+            'not_expired' => 'fortfarande giltig',
+            'signature_note' => 'Signaturen är inte verifierad: verifiering kräver hemligheten eller den publika nyckeln.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID- & ULID-generator',
+        'title' => 'UUID v4, UUID v7 & ULID-generator',
+        'description' => 'Generera slumpmässiga UUID v4-, tidsordnade UUID v7- och ULID-värden i bulk.',
+        'faq' => [
+            [
+                'question' => 'Vilken version ska jag använda?',
+                'answer' => 'UUID v7 och ULID sorteras efter skapelsetid, vilket passar bra som databasnycklar. UUID v4 är helt slumpmässig.',
+            ],
+            [
+                'question' => 'Är de tillräckligt slumpmässiga?',
+                'answer' => 'Ja. De använder din webbläsares kryptografiskt säkra slumpgenerator.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hashgenerator',
+        'title' => 'MD5, SHA-1, SHA-256 & SHA-512 hashgenerator',
+        'description' => 'Generera MD5-, SHA-1-, SHA-256-, SHA-384- och SHA-512-hashar av valfri text.',
+        'faq' => [
+            [
+                'question' => 'Kan jag hasha lösenord med det här?',
+                'answer' => 'Lagra inte lösenord som vanliga hashar. Använd bcrypt eller Argon2 på din server i stället.',
+            ],
+            [
+                'question' => 'Är MD5 fortfarande säkert?',
+                'answer' => 'Endast för kontrollsummor. MD5 och SHA-1 är bristfälliga för säkerhetsändamål.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA-hashar kräver en säker (HTTPS) anslutning. Öppna den här sidan via HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Ord- & teckenräknare',
+        'title' => 'Ordräknare & teckenräknare online',
+        'description' => 'Räkna ord, tecken, meningar, stycken och läsningstid på vilket språk som helst.',
+        'faq' => [
+            [
+                'question' => 'Räknar den japanska eller kinesiska ord?',
+                'answer' => 'Ja. Orden identifieras med din webbläsares språkmedvetna textsegmenterare.',
+            ],
+            [
+                'question' => 'Hur beräknas läsningstiden?',
+                'answer' => 'Med 200 ord per minut, avrundat uppåt.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Ord',
+            'characters' => 'Tecken',
+            'characters_no_spaces' => 'Tecken utan mellanslag',
+            'sentences' => 'Meningar',
+            'paragraphs' => 'Stycken',
+            'lines' => 'Rader',
+            'reading_time' => 'Läsningstid',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML-visare',
+        'title' => 'XML-visare online – utforska XML som ett träd',
+        'description' => 'Visa XML som ett hopfällbart träd med attribut, sökning och nodsökvägar. Formaterar och validerar även.',
+        'faq' => [
+            [
+                'question' => 'Skickas min XML till en server?',
+                'answer' => 'Nej. XML:en tolkas och visas som ett träd i din webbläsare.',
+            ],
+            [
+                'question' => 'Hur visas attribut?',
+                'answer' => 'Attribut visas som nycklar som börjar med @, till exempel @id. Text blandad med underelement visas som #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML-visare',
+        'title' => 'HTML-visare online – förhandsgranska och snygga till HTML',
+        'description' => 'Klistra in HTML för att se den renderad och få den snyggt indragen. Skript blockeras, så förhandsgranskningen är säker.',
+        'faq' => [
+            [
+                'question' => 'Körs JavaScript i min HTML?',
+                'answer' => 'Nej. Förhandsgranskningen är en sandlåderam med skript avstängda, så inkluderad kod kan varken köras eller nå den här sidan.',
+            ],
+            [
+                'question' => 'Laddas min HTML upp?',
+                'answer' => 'Nej. Formatering och förhandsgranskning sker båda i din webbläsare.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS-validerare',
+        'title' => 'CSS-validerare online – kontrollera CSS efter fel',
+        'description' => 'Hittar okända egenskaper, ogiltiga värden, felaktiga selektorer och oavslutade klammerparenteser, med radnummer.',
+        'faq' => [
+            [
+                'question' => 'Hur avgör valideraren vad som är giltigt?',
+                'answer' => 'Den frågar din webbläsares CSS-motor. En egenskap eller ett värde som din webbläsare inte stöder rapporteras, så resultaten följer moderna webbläsare.',
+            ],
+            [
+                'question' => 'Varför flaggas en egenskap med leverantörsprefix?',
+                'answer' => 'Prefix som -moz- fungerar bara i en webbläsare. Om din nuvarande webbläsare inte känner till det listas det så att du kan kontrollera att det fortfarande behövs.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare kan inte kontrollera CSS.',
+            'missing_colon' => 'Förväntade "egenskap: värde" men hittade ":text"',
+            'empty_value' => '":property" saknar värde',
+            'unknown_property' => 'Okänd egenskap ":property"',
+            'unknown_vendor_property' => 'Egenskapen ":property" med leverantörsprefix stöds inte av den här webbläsaren',
+            'invalid_value' => 'Ogiltigt värde för ":property": :value',
+            'unknown_at_rule' => 'Okänd at-regel :name',
+            'missing_selector' => 'En regel saknar sin selektor',
+            'invalid_selector' => 'Ogiltig selektor ":selector"',
+            'unexpected_brace' => 'Oväntad "}" utan öppet block',
+            'unexpected_text' => 'Oväntad text ":text"',
+            'unclosed_block' => 'Blocket som öppnades här stängs aldrig',
+            'valid' => 'Inga fel hittades.',
+            'summary' => ':rules regler och :declarations deklarationer kontrollerades.',
+            'found' => 'Hittade :count problem',
+            'line' => 'Rad :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel till HTML-tabell',
+        'title' => 'Excel till HTML-tabellkonverterare online',
+        'description' => 'Klistra in celler från Excel eller Google Sheets, eller CSV, och få en ren HTML-tabell med live-förhandsvisning.',
+        'faq' => [
+            [
+                'question' => 'Kan jag ladda upp en .xlsx-fil?',
+                'answer' => 'Inte direkt. Markera cellerna i Excel, kopiera dem och klistra in här. Du kan också öppna en CSV-fil.',
+            ],
+            [
+                'question' => 'Är HTML:en escapad?',
+                'answer' => 'Ja. Tecken som < och & i dina celler escapas, så tabellen visar exakt det du klistrade in.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Inga rader hittades',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Talbasomvandlare',
+        'title' => 'Hex till decimal, decimal till hex och binär omvandlare',
+        'description' => 'Konvertera tal mellan decimal, hexadecimal, binär och oktal. Hanterar mycket stora och negativa tal.',
+        'faq' => [
+            [
+                'question' => 'Hur vet verktyget vilken bas jag skrev?',
+                'answer' => 'Använd ett prefix: 0x för hex, 0b för binärt och 0o för oktalt. Utan prefix betyder enbart siffror decimalt och bokstäverna A-F betyder hex. Du kan också välja bas under Från.',
+            ],
+            [
+                'question' => 'Finns det någon storleksgräns?',
+                'answer' => 'Ingen praktisk gräns. Talen hanteras som stora heltal, så varje siffra bevaras.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett giltigt tal: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binär',
+            'octal' => 'Oktal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM till PX-omvandlare',
+        'title' => 'REM till PX och PX till REM-omvandlare',
+        'description' => 'Konvertera rem till px och px till rem med valfri basstorlek på teckensnittet. Fungerar på enskilda värden och hela CSS-block.',
+        'faq' => [
+            [
+                'question' => 'Vilken basstorlek på teckensnittet ska jag använda?',
+                'answer' => 'Webbläsare använder 16px som standard, så 1rem = 16px. Ändra det om din sida anger en annan teckenstorlek på html-elementet.',
+            ],
+            [
+                'question' => 'Kan jag klistra in CSS?',
+                'answer' => 'Ja. Varje rem-värde (eller px-värde, när du konverterar åt andra hållet) i texten omvandlas och resten behålls.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Basstorleken på teckensnittet måste vara större än 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Färgnyanser-generator',
+        'title' => 'Färgnyanser, toner och grånyanser från HEX',
+        'description' => 'Skapa ljusare nyanser, mörkare nyanser och grånade toner av valfri HEX-, RGB- eller HSL-färg i steg om 10 %. Klicka på en färgruta för att kopiera den.',
+        'faq' => [
+            [
+                'question' => 'Vad är skillnaden mellan ljusare nyanser, mörkare nyanser och toner?',
+                'answer' => 'En ljusare nyans blandar in vitt, en mörkare nyans blandar in svart och en ton blandar in grått. Varje rad går från din färg till den rena blandningen i steg om 10 %.',
+            ],
+            [
+                'question' => 'Vilka färgformat kan jag ange?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() och oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte en giltig färg. Prova #3b82f6, rgb(59 130 246) eller hsl(217 91% 60%).',
+            'tints' => 'Ljusare nyanser',
+            'shades' => 'Mörkare nyanser',
+            'tones' => 'Toner',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Bild till Base64',
+        'title' => 'Bild till Base64-omvandlare online',
+        'description' => 'Omvandla en bild till en Base64-datawebbadress, CSS-bakgrund, HTML img-tagg eller Markdown. Fungerar offline.',
+        'faq' => [
+            [
+                'question' => 'Laddas min bild upp?',
+                'answer' => 'Nej. Filen läses av din webbläsare och lämnar aldrig din enhet.',
+            ],
+            [
+                'question' => 'När bör jag bädda in en bild som Base64?',
+                'answer' => 'För små ikoner och bilder, för att spara en förfrågan. Base64 är ungefär en tredjedel större än filen, så använd vanliga filer för stora bilder.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Det gick inte att läsa den här filen som en bild',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 till bild',
+        'title' => 'Base64 till bildavkodare online',
+        'description' => 'Klistra in Base64 eller en datawebbadress för att förhandsgranska bilden, se dess storlek och ladda ner den som en fil.',
+        'faq' => [
+            [
+                'question' => 'Behöver jag prefixet data:image/...?',
+                'answer' => 'Nej. Ren Base64 fungerar också. Bildtypen identifieras utifrån filens första byte.',
+            ],
+            [
+                'question' => 'Vilka format stöds?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO och AVIF, så länge din webbläsare kan visa dem.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Den här Base64-koden är inte giltig',
+            'not_image' => 'Den här Base64-koden innehåller ingen bild som din webbläsare kan visa',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binär till text',
+        'title' => 'Binär till text och ASCII-omvandlare online',
+        'description' => 'Omvandla binära, hexadecimala, oktala eller decimala ASCII-koder till text och tillbaka. Stöder UTF-8 och emojis.',
+        'faq' => [
+            [
+                'question' => 'Vad gör decimalformatet?',
+                'answer' => 'Det läser och skriver teckenkoder, till exempel 72 105 för "Hi". Det är ASCII-koder för engelsk text och Unicode-kodpunkter för allt annat.',
+            ],
+            [
+                'question' => 'Behöver jag mellanslag mellan byte?',
+                'answer' => 'Nej. En lång sekvens som 0100100001101001 delas automatiskt upp i 8-bitars byte.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" är inte giltigt för det här formatet',
+            'byte_range' => '":token" är större än en byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Kryptera och dekryptera text',
+        'title' => 'Kryptera och dekryptera text online med AES-256',
+        'description' => 'Kryptera text med ett lösenord med AES-256-GCM och dekryptera den sedan med samma lösenord.',
+        'faq' => [
+            [
+                'question' => 'Hur starkt är krypteringen?',
+                'answer' => 'Den använder AES-256-GCM. Nyckeln skapas från ditt lösenord med PBKDF2-SHA-256 och 250 000 varv samt ett slumpmässigt salt, så ett långt lösenord är viktigast.',
+            ],
+            [
+                'question' => 'Varför blir resultatet olika varje gång?',
+                'answer' => 'Ett nytt slumpmässigt salt och IV används varje gång, så samma text krypteras aldrig till samma resultat. Alla resultat kan dekrypteras.',
+            ],
+            [
+                'question' => 'Kan jag dekryptera text som skapats av andra verktyg?',
+                'answer' => 'Endast text som skapats av det här verktyget. Andra verktyg använder andra format.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare stöder inte kryptering här. Använd en säker (https) sida.',
+            'password_required' => 'Ange ett lösenord',
+            'invalid' => 'Det här är inte text som krypterats av det här verktyget',
+            'wrong_password' => 'Fel lösenord, eller så har texten ändrats',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Slumpmässig emoji-generator',
+        'title' => 'Slumpmässig emoji-generator - Slumpa fram emojis',
+        'description' => 'Få slumpmässiga emojis från alla kategorier eller bara ansikten, djur, mat, flaggor och mer.',
+        'faq' => [
+            [
+                'question' => 'Är urvalet verkligen slumpmässigt?',
+                'answer' => 'Ja. Den använder din webbläsares säkra slumptalsgenerator.',
+            ],
+            [
+                'question' => 'Varför ser vissa emojis annorlunda ut?',
+                'answer' => 'Varje system ritar emojis med sitt eget teckensnitt, så de ser lite olika ut på Apple, Android och Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Siffror till ord',
+        'title' => 'Omvandlare från siffror till ord online',
+        'description' => 'Skriv ut tal i ord på engelska, spanska, vietnamesiska eller japanska, även med decimaler.',
+        'faq' => [
+            [
+                'question' => 'Hur stort tal kan den skriva ut?',
+                'answer' => 'Upp till 30 siffror, med valfritt antal decimaler.',
+            ],
+            [
+                'question' => 'Hur läses decimaler?',
+                'answer' => 'Siffra för siffra efter decimaltecknet, till exempel "tre komma ett fyra" för 3,14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'too_large' => 'Tal kan ha högst :digits siffror',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML-validerare',
+        'title' => 'TOML-validerare online - kontrollera TOML-syntax',
+        'description' => 'Kontrollera TOML-filer som Cargo.toml eller pyproject.toml för syntaxfel, med exakt rad och kolumn.',
+        'faq' => [
+            [
+                'question' => 'Vilken TOML-version stöds?',
+                'answer' => 'TOML 1.0, den aktuella versionen som används av Cargo, Poetry, uv och de flesta andra verktyg.',
+            ],
+            [
+                'question' => 'Laddas min fil upp?',
+                'answer' => 'Nej. Filen tolkas i din webbläsare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig TOML',
+            'location' => 'rad :line, kolumn :column',
+            'valid' => 'Giltig TOML.',
+            'summary' => ':tables tabeller och :keys nycklar.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript-validerare',
+        'title' => 'JavaScript-validerare online - kontrollera JS-syntax',
+        'description' => 'Hitta syntaxfel i JavaScript med exakt rad och kolumn. Din kod tolkas bara, den körs aldrig.',
+        'faq' => [
+            [
+                'question' => 'Körs min kod?',
+                'answer' => 'Nej. Den tolkas bara med tolken acorn, så inget i den körs.',
+            ],
+            [
+                'question' => 'Letar den efter buggar eller stil?',
+                'answer' => 'Nej. Den kontrollerar bara syntax: parenteser, kommatecken, nyckelord med mera. En linter som ESLint hittar buggar och stilproblem.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltigt JavaScript',
+            'location' => 'rad :line, kolumn :column',
+            'valid' => 'Inga syntaxfel hittades.',
+            'summary' => 'Tolkad som :type med :statements satser på toppnivå.',
+            'module' => 'en modul',
+            'script' => 'ett skript',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua-formaterare',
+        'title' => 'Lua-formaterare och beautifier online',
+        'description' => 'Formatera Lua-kod med jämn indrag och mellanslag. Använder StyLua, den populära Lua-formateraren.',
+        'faq' => [
+            [
+                'question' => 'Vilka Lua-versioner stöds?',
+                'answer' => 'Lua 5.1 till 5.4 och Luau (Roblox).',
+            ],
+            [
+                'question' => 'Laddas min kod upp?',
+                'answer' => 'Nej. StyLua körs i din webbläsare som WebAssembly, så koden stannar på din enhet.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kunde inte formatera Lua',
+            'location' => 'rad :line, kolumn :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON till JSONL-konverterare',
+        'title' => 'JSON till JSONL (JSON Lines) konverterare online',
+        'description' => 'Gör om en JSON-array till JSON Lines, ett objekt per rad, eller gör om JSONL tillbaka till en JSON-array.',
+        'faq' => [
+            [
+                'question' => 'Vad är JSONL?',
+                'answer' => 'JSON Lines är ett textformat med ett JSON-värde per rad. Det används för loggar, dataexporter och maskininlärningsdataset eftersom det kan läsas rad för rad.',
+            ],
+            [
+                'question' => 'Vad händer om min JSON inte är en array?',
+                'answer' => 'Ett enskilt objekt blir en enda rad.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig JSON',
+            'location' => 'rad :line, kolumn :column',
+            'invalid_line' => 'Ogiltig JSON på rad :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML till JSON-konverterare',
+        'title' => 'TOML till JSON-konverterare online',
+        'description' => 'Konvertera TOML-konfigurationsfiler till JSON. Tabeller, arrayer av tabeller och datum stöds.',
+        'faq' => [
+            [
+                'question' => 'Hur konverteras TOML-datum?',
+                'answer' => 'Datum och tider blir ISO 8601-strängar, eftersom JSON saknar en datumtyp.',
+            ],
+            [
+                'question' => 'Laddas min fil upp?',
+                'answer' => 'Nej. Konverteringen körs i din webbläsare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig TOML',
+            'location' => 'rad :line, kolumn :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON till TOML-konverterare',
+        'title' => 'JSON till TOML-konverterare online',
+        'description' => 'Konvertera JSON till TOML för konfigurationsfiler. Kapslade objekt blir tabeller.',
+        'faq' => [
+            [
+                'question' => 'Vad händer med null-värden?',
+                'answer' => 'TOML har ingen null, så nycklar med null-värden utelämnas.',
+            ],
+            [
+                'question' => 'Varför måste JSON vara ett objekt?',
+                'answer' => 'Ett TOML-dokument är alltid en tabell med nycklar, så den översta nivån i JSON måste vara ett objekt, inte en array eller ett enskilt värde.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig JSON',
+            'location' => 'rad :line, kolumn :column',
+            'needs_object' => 'Den översta nivån måste vara ett JSON-objekt, till exempel {"name": "app"}.',
+            'cannot_convert' => 'Kan inte konverteras till TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML till JSX-konverterare',
+        'title' => 'HTML till JSX-konverterare för React',
+        'description' => 'Konvertera HTML till JSX för React: className, htmlFor, style-objekt, camelCase-attribut och självstängande taggar.',
+        'faq' => [
+            [
+                'question' => 'Vad ändrar den?',
+                'answer' => 'class blir className, for blir htmlFor, inline-stilar blir objekt, attribut som tabindex blir camelCase, tomma taggar görs självstängande och kommentarer blir JSX-kommentarer.',
+            ],
+            [
+                'question' => 'Körs HTML-koden?',
+                'answer' => 'Nej. Den tolkas i en inert mall, så skript och händelsehanterare körs aldrig.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Generator för Markdown-tabeller',
+        'title' => 'Generator för Markdown-tabeller från Excel eller CSV',
+        'description' => 'Klistra in celler från Excel, Google Kalkylark eller CSV och få en snyggt justerad Markdown-tabell.',
+        'faq' => [
+            [
+                'question' => 'Var fungerar tabellen?',
+                'answer' => 'På GitHub, GitLab, Notion, Obsidian och överallt som stödjer tabeller i GitHub-flavored Markdown.',
+            ],
+            [
+                'question' => 'Vad händer med tecknet | i mina celler?',
+                'answer' => 'Det escapas som \\| så att det inte bryter tabellen.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Inga rader hittades',
+            'column' => 'Kolumn :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Generator för LaTeX-tabeller',
+        'title' => 'Generator för LaTeX-tabeller från Excel eller CSV',
+        'description' => 'Klistra in celler från ett kalkylblad eller CSV och få en LaTeX-tabular där specialtecken är escapade.',
+        'faq' => [
+            [
+                'question' => 'Hanteras specialtecken?',
+                'answer' => 'Ja. Tecken som &, %, $, # och _ escapas så att tabellen kompileras.',
+            ],
+            [
+                'question' => 'Kan jag ta bort kanterna?',
+                'answer' => 'Ja. Stäng av Kanter för en ren tabell med en linje under rubriken.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Inga rader hittades',
+            'caption' => 'Tabellbildtext',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Omvandlare från tum till pixlar',
+        'title' => 'Omvandlare från tum till pixlar (och pixlar till tum)',
+        'description' => 'Konvertera tum till pixlar och tillbaka med valfri DPI, för skärmar, utskrift och bildstorlekar.',
+        'faq' => [
+            [
+                'question' => 'Vilken DPI ska jag använda?',
+                'answer' => '96 för CSS och de flesta skärmar, 72 för äldre Mac och vissa designverktyg, och 300 för utskrift.',
+            ],
+            [
+                'question' => 'Kan jag konvertera många värden?',
+                'answer' => 'Ja. Skriv ett värde per rad.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI måste vara större än 0',
+            'invalid' => 'Inte ett tal: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Omvandlare för romerska siffror',
+        'title' => 'Omvandlare för romerska siffror och datum till romerska siffror för tatueringar',
+        'description' => 'Konvertera tal till romerska siffror och tillbaka, och omvandla datum till romerska siffror för tatueringar och gravyrer.',
+        'faq' => [
+            [
+                'question' => 'Hur skriver jag ett datum med romerska siffror?',
+                'answer' => 'Skriv det med punkter, snedstreck eller bindestreck, till exempel 12.25.2020. Varje del konverteras och avgränsarna behålls: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Vad är det största talet?',
+                'answer' => '3999 (MMMCMXCIX), det största talet i standardiserade romerska siffror.',
+            ],
+        ],
+        'labels' => [
+            'range' => '“:value” ligger utanför intervallet. Romerska siffror går från 1 till 3999.',
+            'invalid' => 'Varken ett tal eller en romersk siffra: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Uppspelningshastighetskalkylator',
+        'title' => 'Uppspelningshastighetskalkylator för videor och poddar',
+        'description' => 'Ta reda på hur lång tid en video, kurs eller podcast tar vid 1,25×, 1,5×, 2× eller någon annan hastighet.',
+        'faq' => [
+            [
+                'question' => 'Vilka tidsformat kan jag ange?',
+                'answer' => '1:23:45, 23:45, ett antal sekunder eller 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Kan jag summera en spellista?',
+                'answer' => 'Ange en längd per rad för att se varje längd vid den nya hastigheten.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte en giltig längd: :value',
+            'saves' => 'sparar :time',
+            'adds' => 'lägger till :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON-multiradssträng',
+        'title' => 'JSON-omvandlare för flerradiga strängar – escapa text för JSON',
+        'description' => 'Gör flerradig text till en JSON-sträng med \\n och escapade citattecken, eller omvandla en JSON-sträng tillbaka till text.',
+        'faq' => [
+            [
+                'question' => 'Varför kan JSON-strängar inte gå över flera rader?',
+                'answer' => 'JSON tillåter inte råa radbrytningar i strängar. De måste skrivas som \\n och citattecken som \\".',
+            ],
+            [
+                'question' => 'Kan jag konvertera tillbaka?',
+                'answer' => 'Ja. Välj Avkoda eller tryck på Byt för att omvandla en JSON-sträng tillbaka till vanlig text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Det här är inte en giltig JSON-sträng',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Flerrad till enrad',
+        'title' => 'Omvandlare från flera rader till en rad – slå ihop rader online',
+        'description' => 'Slå ihop flera rader till en rad med ett mellanslag, ett kommatecken eller valfri avskiljare.',
+        'faq' => [
+            [
+                'question' => 'Kan jag skapa en kommaseparerad lista?',
+                'answer' => 'Ja. Välj Komma eller Komma + mellanslag som avskiljare.',
+            ],
+            [
+                'question' => 'Vad gör Trimma rader?',
+                'answer' => 'Det tar bort mellanslag i början och slutet av varje rad och tar bort tomma rader.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Generator för små texter',
+        'title' => 'Generator för små texter – ᴛɪɴʏ Text, upphöjd och nedsänkt',
+        'description' => 'Skapa liten text med kapitäler samt upphöjda och nedsänkta bokstäver som du kan klistra in var som helst.',
+        'faq' => [
+            [
+                'question' => 'Varför förblir vissa bokstäver normala?',
+                'answer' => 'Unicode har inte en liten version av varje bokstav, särskilt inte för nedsänkt text. Dessa bokstäver behålls som de är.',
+            ],
+            [
+                'question' => 'Var kan jag använda den?',
+                'answer' => 'I bios på sociala medier, användarnamn, chattar och dokument. Det är vanlig Unicode-text, inte ett typsnitt.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kapitäler',
+            'superscript' => 'Upphöjd',
+            'subscript' => 'Nedsänkt',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Generator för vertikal text',
+        'title' => 'Generator för vertikal text – skriv text uppifrån och ner',
+        'description' => 'Skriv text vertikalt, uppifrån och ner. Varje rad blir en kolumn, från vänster till höger eller från höger till vänster.',
+        'faq' => [
+            [
+                'question' => 'Hur gör jag flera kolumner?',
+                'answer' => 'Skriv varje kolumn på en egen inmatningsrad.',
+            ],
+            [
+                'question' => 'Fungerar det med japanska och kinesiska?',
+                'answer' => 'Ja. Välj Höger till vänster för den traditionella vertikala layouten.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch-textgenerator',
+        'title' => 'Glitch-textgenerator – Kusligt Zalgo-text',
+        'description' => 'Förvandla text till kuslig glitch-text (Zalgo) med staplade Unicode-märken. Kopiera och klistra in den var som helst.',
+        'faq' => [
+            [
+                'question' => 'Hur fungerar glitch-text?',
+                'answer' => 'Unicode-kombineringstecken läggs ovanför, genom och under varje bokstav. De staplas och flödar över raderna intill.',
+            ],
+            [
+                'question' => 'Visas den överallt?',
+                'answer' => 'De flesta appar visar den, men vissa webbplatser begränsar eller tar bort kombineringstecken. Använd Låg intensitet för bästa resultat.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Läsbarhetspoäng',
+        'title' => 'Flesch-Kincaid-årskurs och läsbarhetskalkylator',
+        'description' => 'Få fram Flesch Reading Ease-poängen och Flesch-Kincaid-årskursen för engelsk text.',
+        'faq' => [
+            [
+                'question' => 'Vad är en bra poäng?',
+                'answer' => 'För allmänna läsare bör du sikta på en Reading Ease på 60 eller mer, eller en årskurs på 8 eller lägre.',
+            ],
+            [
+                'question' => 'Fungerar det på andra språk?',
+                'answer' => 'Formlerna togs fram för engelska. Resultat för andra språk är inte tillförlitliga.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Ange lite engelsk text',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid-årskurs',
+            'sentences' => 'Meningar',
+            'words' => 'Ord',
+            'syllables' => 'Stavelser',
+            'words_per_sentence' => 'Ord per mening',
+            'syllables_per_word' => 'Stavelser per ord',
+            'very_easy' => 'Mycket lätt',
+            'easy' => 'Lätt',
+            'fairly_easy' => 'Ganska lätt',
+            'standard' => 'Klar engelska',
+            'fairly_difficult' => 'Ganska svår',
+            'difficult' => 'Svår',
+            'very_difficult' => 'Mycket svår',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Slumpmässig färggenerator',
+        'title' => 'Slumpmässig färggenerator – HEX, RGB & HSL',
+        'description' => 'Generera slumpmässiga färger som HEX, RGB eller HSL, utifrån valfri färg eller bara pastell-, livfulla eller mörka toner.',
+        'faq' => [
+            [
+                'question' => 'Hur väljs färgerna?',
+                'answer' => 'Nyans, mättnad och ljushet väljs slumpmässigt inom intervallet för den ton du väljer.',
+            ],
+            [
+                'question' => 'Kan jag kopiera en färg?',
+                'answer' => 'Ja. Klicka på en färgruta för att kopiera dess värde.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generator för minnesvärda lösenord',
+        'title' => 'Generator för minnesvärda lösenord – Slumpmässiga lösenfraser',
+        'description' => 'Skapa starka lösenord av slumpmässiga ord som är lätta att komma ihåg och skriva.',
+        'faq' => [
+            [
+                'question' => 'Är dessa lösenord säkra?',
+                'answer' => 'Ja, om de är tillräckligt långa. Varje ord ger cirka 8,8 bitar slumpmässighet; 5 ord med en siffra ger cirka 51 bitar. Använd 6 eller fler ord för viktiga konton.',
+            ],
+            [
+                'question' => 'Skickas lösenorden någonstans?',
+                'answer' => 'Nej. De skapas i din webbläsare med dess säkra slumptalsgenerator.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Varje lösenord har cirka :bits bitar slumpmässighet.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Generator för användarnamn',
+        'title' => 'Slumpmässig generator för användarnamn till spel och Twitch',
+        'description' => 'Skapa unika användarnamn för spel, Twitch, sociala medier eller testkonton.',
+        'faq' => [
+            [
+                'question' => 'Hur skapas namnen?',
+                'answer' => 'Ett slumpmässigt adjektiv och substantiv kombineras, med en valfri siffra för att göra dem mer unika.',
+            ],
+            [
+                'question' => 'Är dessa namn lediga?',
+                'answer' => 'De är slumpmässiga, så kontrollera på den webbplats du vill använda.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Generator för ja eller nej',
+        'title' => 'Generator för ja eller nej – Slumpmässig beslutsfattare',
+        'description' => 'Kan du inte bestämma dig? Få ett slumpmässigt ja- eller nejsvar, med "kanske" som alternativ.',
+        'faq' => [
+            [
+                'question' => 'Är svaret verkligen slumpmässigt?',
+                'answer' => 'Ja. Varje svar har lika stor chans att väljas med din webbläsares säkra slumptalsgenerator.',
+            ],
+            [
+                'question' => 'Kan den säga kanske?',
+                'answer' => 'Ja. Aktivera Inkludera "Kanske".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ja',
+            'no' => 'Nej',
+            'maybe' => 'Kanske',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Generator för sanning eller konsekvens',
+        'title' => 'Generator för sanning eller konsekvens – Slumpmässiga frågor och utmaningar',
+        'description' => 'Få slumpmässiga sanningsfrågor och utmaningar till fester och spelkvällar. Lämpligt för hela familjen.',
+        'faq' => [
+            [
+                'question' => 'Är frågorna lämpliga för hela familjen?',
+                'answer' => 'Ja. Alla frågor och utmaningar passar vänner och familj.',
+            ],
+            [
+                'question' => 'På vilket språk är frågorna?',
+                'answer' => 'Frågorna och utmaningarna är på engelska.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Sanning',
+            'dare' => 'Konsekvens',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Slumpmässig tungvrickare',
+        'title' => 'Generator för slumpmässiga tungvrickare',
+        'description' => 'Få en slumpmässig klassisk engelsk tungvrickare för att öva uttal eller utmana vänner.',
+        'faq' => [
+            [
+                'question' => 'Hur ska jag använda dem?',
+                'answer' => 'Säg var och en tre gånger, snabbare varje gång. De är utmärkta för talövningar och som uppvärmning inför föredrag.',
+            ],
+            [
+                'question' => 'På vilket språk är de?',
+                'answer' => 'De är klassiska engelska tungvridare.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Slumpmässig ordspelsgenerator',
+        'title' => 'Slumpmässig ordspelsgenerator – engelska ordspråk',
+        'description' => 'Få ett slumpmässigt traditionellt engelskt ordspråk som inspiration, lärdomar eller skrivuppslag.',
+        'faq' => [
+            [
+                'question' => 'Var kommer ordspråken ifrån?',
+                'answer' => 'De är välkända traditionella engelska talesätt.',
+            ],
+            [
+                'question' => 'Kan jag få ett till?',
+                'answer' => 'Ja. Klicka på Generera för ett nytt ordspråk.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Slumpmässig frågesportsgenerator',
+        'title' => 'Slumpmässiga quizfrågor med svar',
+        'description' => 'Få slumpmässiga allmänbildningsfrågor med svar till quiz och spelkvällar.',
+        'faq' => [
+            [
+                'question' => 'Vilka ämnen täcks?',
+                'answer' => 'Vetenskap, geografi, natur, människokroppen, siffror med mera.',
+            ],
+            [
+                'question' => 'Vilket språk är frågorna på?',
+                'answer' => 'Frågorna är på engelska.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Fråga',
+            'answer' => 'Svar',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Slumpmässig ordgenerator',
+        'title' => 'Slumpmässig ordgenerator – substantiv, franska och spanska ord',
+        'description' => 'Få slumpmässiga engelska substantiv, adjektiv eller verb, eller franska och spanska ord med deras betydelse.',
+        'faq' => [
+            [
+                'question' => 'Vad kan jag använda slumpmässiga ord till?',
+                'answer' => 'Ritövningar, skrividéer, ordlekar, namn och språkövning.',
+            ],
+            [
+                'question' => 'Har de franska och spanska orden översättningar?',
+                'answer' => 'Ja. Varje ord visar sin engelska betydelse inom parentes.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Slumpmässig japansk namngenerator',
+        'title' => 'Slumpmässiga japanska namn med kanji',
+        'description' => 'Få slumpmässiga japanska namn i kanji med deras romaji-läsning, baserade på vanliga efternamn och förnamn.',
+        'faq' => [
+            [
+                'question' => 'Är detta riktiga japanska namn?',
+                'answer' => 'Ja. De kombinerar vanliga japanska efternamn och populära förnamn.',
+            ],
+            [
+                'question' => 'Varför står efternamnet först?',
+                'answer' => 'På japanska kommer efternamnet först. Romajin inom parentes använder ordningen förnamn först, vilket är vanligt på engelska.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasynamngenerator',
+        'title' => 'Fantasynamngenerator – dvärg-, trollkarls-, vampyr- och D&D-namn',
+        'description' => 'Skapa namn till fantasykaraktärer: alver, dvärgar, trollkarlar, vampyrer, drakfödda, tieflingar, gudar med mera.',
+        'faq' => [
+            [
+                'question' => 'Är namnen unika?',
+                'answer' => 'De är uppbyggda av stavelser och titlar, så du får många nya kombinationer.',
+            ],
+            [
+                'question' => 'Kan jag använda dem i mitt spel eller i min bok?',
+                'answer' => 'Ja. Namnen är genererade, så använd dem precis som du vill.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Platsnamnsgenerator',
+        'title' => 'Generator för fantasistäder, kungarikens och skolnamn',
+        'description' => 'Generera namn på städer, kungariken, sevärdheter, magiskolor och skolor, samt idéer till berättelsers miljöer.',
+        'faq' => [
+            [
+                'question' => 'Vad är en berättelsemiljö?',
+                'answer' => 'En enradig idé om var en berättelse utspelar sig, till exempel en svävande stad där det inte har regnat på hundra år.',
+            ],
+            [
+                'question' => 'Kan jag använda namnen i mitt spel eller min bok?',
+                'answer' => 'Ja. Namnen är genererade, så du får använda dem precis hur du vill.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Boktitelgenerator',
+        'title' => 'Boktitelgenerator - Fantasy, deckare, romantik och science fiction',
+        'description' => 'Få idéer till boktitlar för berättelser inom fantasy, deckare, romantik, science fiction och thriller.',
+        'faq' => [
+            [
+                'question' => 'Är dessa titlar från riktiga böcker?',
+                'answer' => 'Nej. De är skapade utifrån mallar, även om en kort titel av en slump kan råka matcha en befintlig bok.',
+            ],
+            [
+                'question' => 'Kan jag välja genre?',
+                'answer' => 'Ja, eller välj Alla för en blandning.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Maskeradkostymgenerator',
+        'title' => 'Slumpmässig idégenerator för maskeradkostymer',
+        'description' => 'Få slumpmässiga idéer till maskeradkostymer för en person eller en hel grupp.',
+        'faq' => [
+            [
+                'question' => 'Vilken sorts idéer ger den?',
+                'answer' => 'En twist plus en klassisk figur, till exempel en discovampyr eller en sömnig mumie.',
+            ],
+            [
+                'question' => 'Har den gruppkostymer?',
+                'answer' => 'Ja. Slå på Gruppkostym för idéer till vänner och familjer.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Slumpmässig sportgenerator',
+        'title' => 'Slumpmässig sportgenerator',
+        'description' => 'Välj slumpmässiga sporter till lekar, idrottslektioner, ritövningar eller för att prova något nytt.',
+        'faq' => [
+            [
+                'question' => 'Hur många sporter finns det?',
+                'answer' => 'Över 60, från bågskytte till yoga.',
+            ],
+            [
+                'question' => 'Kan den välja utan upprepningar?',
+                'answer' => 'Ja. Varje lista upprepar aldrig en sport.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Längdomvandlare',
+        'title' => 'Längdomvandlare: Meter, fot, tum, miles och mer',
+        'description' => 'Omvandla mellan metriska och brittiska/amerikanska längdenheter: millimeter, centimeter, meter, kilometer, tum, fot, yard, miles och nautiska mil.',
+        'faq' => [
+            [
+                'question' => 'Hur många centimeter är det i en tum?',
+                'answer' => 'Exakt 2,54. En tum har sedan 1959 definierats som 25,4 mm.',
+            ],
+            [
+                'question' => 'Kan jag blanda enheter i en lista?',
+                'answer' => 'Ja. Lägg till en enhet efter ett tal, till exempel 6 ft eller 12 in, så omvandlas den raden från den enheten.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att omvandla från och till',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Viktomvandlare',
+        'title' => 'Viktomvandlare: Kilogram, pund, uns, stone och mer',
+        'description' => 'Omvandla vikt och massa mellan gram, kilogram, ton, uns, pund, stone, US- och UK-ton samt karat.',
+        'faq' => [
+            [
+                'question' => 'Hur många pund är det i ett kilogram?',
+                'answer' => 'Ungefär 2,2046. Ett pund är exakt 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Vad är skillnaden mellan ett amerikanskt ton och ett brittiskt ton?',
+                'answer' => 'Ett amerikanskt (short) ton är 2 000 lb, ungefär 907 kg. Ett brittiskt (long) ton är 2 240 lb, ungefär 1 016 kg. Ett metriskt ton är 1 000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att konvertera från och till',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Volymomvandlare',
+        'title' => 'Volymomvandlare: liter, gallon, koppar, fluid ounces och mer',
+        'description' => 'Omvandla flytande och matvolymer mellan milliliter, liter, kubikmeter, tesked, matsked, koppar, pint, quart och amerikanska eller brittiska gallon.',
+        'faq' => [
+            [
+                'question' => 'Är amerikanska och brittiska gallon samma sak?',
+                'answer' => 'Nej. En amerikansk gallon är ungefär 3,785 L och en brittisk (imperial) gallon är ungefär 4,546 L. Pint och fluid ounces skiljer sig också åt, så välj rätt enhet.',
+            ],
+            [
+                'question' => 'Vilken kopp används?',
+                'answer' => 'Den amerikanska standardkoppen, 1/16 av en amerikansk gallon, ungefär 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att konvertera från och till',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Areaomvandlare',
+        'title' => 'Areaomvandlare: kvadratmeter, kvadratfot, acre, hektar och mer',
+        'description' => 'Omvandla area mellan kvadratmillimeter, kvadratcentimeter, kvadratmeter och kvadratkilometer, hektar, kvadratumar, kvadratfot, kvadratyard och kvadratmile samt acre.',
+        'faq' => [
+            [
+                'question' => 'Hur många kvadratfot finns det i en kvadratmeter?',
+                'answer' => 'Ungefär 10,764.',
+            ],
+            [
+                'question' => 'Hur stor är en acre?',
+                'answer' => '43 560 kvadratfot, ungefär 4 047 m² eller 0,405 hektar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att konvertera från och till',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Tidsomvandlare',
+        'title' => 'Tidsenhetsomvandlare: sekunder, minuter, timmar, dagar, år och mer',
+        'description' => 'Omvandla tidslångder mellan nanosekunder, millisekunder, sekunder, minuter, timmar, dagar, veckor, månader, år, decennier och århundraden.',
+        'faq' => [
+            [
+                'question' => 'Hur lång är en månad eller ett år här?',
+                'answer' => 'Ett genomsnittligt gregorianskt år på 365,2425 dagar, och en månad som är en tolftedel av det, ungefär 30,44 dagar. Använd dagar för exakta kalenderperioder.',
+            ],
+            [
+                'question' => 'Kan jag omvandla en tidsstämpel till ett datum?',
+                'answer' => 'Använd Unix-tidsstämpelkonverteraren för det. Det här verktyget omvandlar tidslängder.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att konvertera från och till',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Temperaturomvandlare',
+        'title' => 'Temperaturomvandlare: Celsius, Fahrenheit, Kelvin och Rankine',
+        'description' => 'Omvandla temperaturer mellan Celsius, Fahrenheit, Kelvin och Rankine.',
+        'faq' => [
+            [
+                'question' => 'Vilken formel gäller för att omvandla Celsius till Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Till exempel är 20 °C lika med 68 °F.',
+            ],
+            [
+                'question' => 'Kan jag omvandla negativa temperaturer?',
+                'answer' => 'Ja. Skriv ett minustecken, till exempel -40. Vid -40 möts Celsius- och Fahrenheitskalorna.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att omvandla från och till',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Hastighetsomvandlare',
+        'title' => 'Hastighetsomvandlare: km/h, mph, m/s, knop och Mach',
+        'description' => 'Omvandla hastighet mellan meter per sekund, kilometer per timme, miles per timme, knop, fot per sekund och Mach.',
+        'faq' => [
+            [
+                'question' => 'Hur omvandlar jag km/h till mph?',
+                'answer' => 'Dela med 1,609344. Till exempel är 100 km/h ungefär 62,14 mph.',
+            ],
+            [
+                'question' => 'Vilken hastighet är Mach 1 här?',
+                'answer' => '343 m/s, ljudets hastighet i torr luft vid 20 °C. Det verkliga värdet varierar med temperatur och höjd.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att omvandla från och till',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Omvandlare för datalagring',
+        'title' => 'Omvandlare för datalagring: byte, KB, MB, GB, TB och GiB',
+        'description' => 'Omvandla storlek på filer och diskar mellan bit, byte, kilobyte, megabyte, gigabyte och terabyte samt deras binära varianter KiB, MiB, GiB och TiB.',
+        'faq' => [
+            [
+                'question' => 'Varför visar min 1 TB-disk ungefär 931 GB?',
+                'answer' => 'Diskтillverkare använder decimalenheter (1 TB = 10¹² byte) och många system visar binära enheter (1 TiB = 2⁴⁰ byte). 1 TB är ungefär 0,909 TiB, vilket visas som "931 GB".',
+            ],
+            [
+                'question' => 'Vad är skillnaden mellan b och B?',
+                'answer' => 'Ett gemener b är en bit och ett versal B är en byte, vilket är 8 bitar. Nätverkshastigheter anges vanligtvis i bitar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Inte ett tal: :value',
+            'invalid_unit' => 'Okänd enhet: :value',
+            'unknown_unit' => 'Välj en enhet att omvandla från och till',
+        ],
+    ],
+];

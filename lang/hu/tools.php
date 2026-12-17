@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON formázó',
+        'title' => 'JSON formázó és validátor online',
+        'description' => 'Formázza, ellenőrizze, tömörítse és rendezze a JSON-t. A hibák pontos sort és oszlopot jeleznek.',
+        'faq' => [
+            [
+                'question' => 'Elküldi a rendszer a JSON-men a szerverre?',
+                'answer' => 'Nem. A formázás és az ellenőrzés teljes egészében a böngészőjében fut le.',
+            ],
+            [
+                'question' => 'Lehet a JSON-t is tömöríteni?',
+                'answer' => 'Igen. Állítsa a Mód beállítást Tömörítés értékre, hogy eltávolítsa az összes szóközt és sortörést.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen JSON',
+            'location' => 'sor: :line, oszlop: :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON megjelenítő',
+        'title' => 'JSON megjelenítő online – a JSON fa nézetben',
+        'description' => 'Összecsukható fa formájában jeleníti meg a JSON-t. Keressen kulcsokban és értékekben, és másolja ki bármely csomópont elérési útvonalát.',
+        'faq' => [
+            [
+                'question' => 'Elküldi a rendszer a JSON-men a szerverre?',
+                'answer' => 'Nem. A JSON feldolgozása és fává alakítása teljes egészében a böngészőjében történik.',
+            ],
+            [
+                'question' => 'Hogyan kapom meg egy érték elérési útvonalát?',
+                'answer' => 'Kattintson a fa bármely sorára. Az útvonala, például $.users[0].name, a fa alatt jelenik meg, mellette a másolás gombbal.',
+            ],
+            [
+                'question' => 'Meg tud nyitni nagy fájlokat?',
+                'answer' => 'Igen. Kezdetben csak a felső szinteket rajzolja ki, a mélyebb szinteket pedig akkor, amikor kinyitja őket, így a nagy dokumentumok is gyorsak maradnak.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen JSON',
+            'location' => 'sor: :line, oszlop: :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML formázó',
+        'title' => 'XML formázó és szépítő online',
+        'description' => 'XML formázása és ellenőrzése a választott behúzással.',
+        'faq' => [
+            [
+                'question' => 'Ellenőrzi az XML-emet?',
+                'answer' => 'Igen. A böngészője XML-elemzője ellenőrzi a dokumentumot, és jelzi az első hibát.',
+            ],
+            [
+                'question' => 'Megmaradnak a megjegyzések és a CDATA?',
+                'answer' => 'Igen. A megjegyzések, a CDATA-szakaszok és a feldolgozási utasítások változatlanul megmaradnak.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL formázó',
+        'title' => 'SQL formázó és szépítő online',
+        'description' => 'SQL-lekérdezések formázása MySQL, PostgreSQL, SQLite, SQL Server és Oracle adatbázisokhoz.',
+        'faq' => [
+            [
+                'question' => 'Mely SQL-dialektusok támogatottak?',
+                'answer' => 'Standard SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) és Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Lefuttatja a lekérdezésemet?',
+                'answer' => 'Nem. A lekérdezés csak a böngészőjében formázódik újra, és soha nem fut le.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem sikerült formázni az SQL-t',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS és JS szépítő',
+        'title' => 'HTML, CSS és JavaScript szépítő online',
+        'description' => 'Tömörített vagy rendezetlen HTML, CSS és JavaScript kód szépítése.',
+        'faq' => [
+            [
+                'question' => 'Ki tudja bontani a tömörített kódot?',
+                'answer' => 'Igen. Illessze be a tömörített kódot, és olvasható sorokra tagolva jelenik meg.',
+            ],
+            [
+                'question' => 'Megváltoztatja a kódom működését?',
+                'answer' => 'Nem. Csak a szóközök és a sortörések változnak.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML és CSV konverter',
+        'title' => 'JSON konvertálása YAML, XML, CSV vagy TOML formátumba online',
+        'description' => 'Adatok konvertálása JSON, YAML, XML, CSV és TOML formátumok között, bármelyik irányba.',
+        'faq' => [
+            [
+                'question' => 'Hogyan kerülnek a beágyazott objektumok CSV-be?',
+                'answer' => 'Minden sornak objektumnak kell lennie. A beágyazott értékek JSON szövegként kerülnek a celládba.',
+            ],
+            [
+                'question' => 'Hogyan képeződik le az XML JSON-ra?',
+                'answer' => 'A attribútumok @-tal kezdődő kulcsokká válnak, az ismétlődő elemek tömbökké, a vegyes szöveg pedig a #text kulcsba kerül.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Érvénytelen bemenet',
+            'xml_unsupported' => 'Az XML-bemenethez DOMParser-t támogató böngésző szükséges.',
+            'csv_needs_rows' => 'A CSV-kimenethez objektumok listája kell, például [{"id": 1}].',
+            'row' => 'sor :row',
+            'toml_needs_table' => 'A TOML-kimenethez a legfelső szinten JSON-objektum kell, például {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown HTML-re',
+        'title' => 'Markdown HTML-re konverter élő előnézettel',
+        'description' => 'GitHub-stílusú Markdown konvertálása HTML-re, az eredmény előnézetével.',
+        'faq' => [
+            [
+                'question' => 'Melyik Markdown-változatot használja?',
+                'answer' => 'GitHub-stílusú Markdown, beleértve a táblázatokat, a feladatlistákat és a kerített kódblokkokat.',
+            ],
+            [
+                'question' => 'Biztonságos az előnézet?',
+                'answer' => 'Igen. Az előnézet olyan sandboxban jelenik meg, ahol a szkriptek nem futhatnak.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML Markdownra',
+        'title' => 'HTML Markdownra konverter online',
+        'description' => 'HTML tiszta CommonMark vagy GitHub-stílusú Markdown formátumba konvertálása a böngészőben.',
+        'faq' => [
+            [
+                'question' => 'Mi a különbség a CommonMark és a GFM között?',
+                'answer' => 'A CommonMark a szigorú Markdown-szabvány. A GitHub Flavored Markdown erre épül, és táblázatokat, áthúzást és feladatlistákat is tartalmaz. CommonMark módban a táblázatok és az áthúzás HTML-ként maradnak meg, amit a CommonMark megenged.',
+            ],
+            [
+                'question' => 'Konvertálódnak a szkriptek és a stílusok?',
+                'answer' => 'Nem. A script, style és űrlapelemek eltávolításra kerülnek, mert a Markdownnak nincs megfelelőjük.',
+            ],
+            [
+                'question' => 'Vissza lehet alakítani a Markdownt HTML-re?',
+                'answer' => 'Igen. Használja a Markdown HTML-re konvertert, amely élő előnézetet is mutat.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix időbélyeg konverter',
+        'title' => 'Unix időbélyeg dátummá konvertáló',
+        'description' => 'Unix időbélyegek dátummá és dátumok időbélyeggé alakítása, UTC-ben és a saját időzónájában.',
+        'faq' => [
+            [
+                'question' => 'Másodperc vagy millisekundum?',
+                'answer' => 'Mindkettő. A 12 vagy több számjegyű számokat milliszekundumként értelmezzük.',
+            ],
+            [
+                'question' => 'Milyen dátumformátumokat adhatok meg?',
+                'answer' => 'ISO 8601 formátumot, például 2026-01-31T09:00:00Z, és a legtöbb elterjedt dátumformátumot.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Adjon meg egy Unix időbélyeget vagy egy dátumot.',
+            'unix_seconds' => 'Unix másodperc',
+            'unix_milliseconds' => 'Unix milliszekundum',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Helyi (:zone)',
+            'relative' => 'Relatív',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Színkonverter',
+        'title' => 'Színkonverter: HEX, RGB, HSL és OKLCH',
+        'description' => 'Színek átalakítása HEX, RGB, HSL és OKLCH formátum között, átlátszósággal együtt.',
+        'faq' => [
+            [
+                'question' => 'Milyen bemeneti formátumok működnek?',
+                'answer' => 'HEX (#rgb, #rrggbb, alfa-értékkel), rgb(), hsl() és oklch() modern vagy vesszős szintaxisban.',
+            ],
+            [
+                'question' => 'Mi az OKLCH?',
+                'answer' => 'Egy színtér, amelyben az azonos mértékű változások a szemnek egyformán érzékelhetően különbözőnek tűnnek. Minden modern böngésző támogatja.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ismeretlen szín. Használja a HEX, rgb(), hsl() vagy oklch() formátumot.',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Kisbetű-nagybetű átalakító',
+        'title' => 'Kisbetű-nagybetű átalakító: camelCase, snake_case, kebab-case',
+        'description' => 'Szöveg átalakítása camelCase, PascalCase, snake_case, kebab-case, Title Case és más formátumokra.',
+        'faq' => [
+            [
+                'question' => 'Konvertálhatok egyszerre több sort?',
+                'answer' => 'Igen. Minden sort külön alakítunk át.',
+            ],
+            [
+                'question' => 'Kezelik a rövidítéseket?',
+                'answer' => 'Igen. A "getUserByID" és a "HTTPResponse" szavakra megfelelően bontjuk.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 kódolás és dekódolás',
+        'title' => 'Base64 kódoló és dekódoló online',
+        'description' => 'Szöveg kódolása Base64 formátumba, vagy Base64 dekódolása szöveggé, teljes UTF-8 támogatással.',
+        'faq' => [
+            [
+                'question' => 'Mi az URL-biztos Base64?',
+                'answer' => 'A + és / karakterek helyett - és _ karaktert használ, a = kitöltést pedig elhagyja, így URL-ben is használható.',
+            ],
+            [
+                'question' => 'Támogatja az emojikat és az ékezetes betűket?',
+                'answer' => 'Igen. A szöveget először UTF-8 kódolással alakítjuk.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen Base64, vagy az eredmény nem UTF-8 szöveg.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL kódolás és dekódolás',
+        'title' => 'URL kódoló és dekódoló online',
+        'description' => 'URL-ek és lekérdezési paraméterek értékeinek százalékos kódolása vagy dekódolása.',
+        'faq' => [
+            [
+                'question' => 'URL-komponens vagy teljes URL?',
+                'answer' => 'Az URL-komponens a / ? & = karaktereket is kódolja. A teljes URL megtartja őket, hogy az URL továbbra is működjön.',
+            ],
+            [
+                'question' => 'A + karaktert szóközként dekódolja?',
+                'answer' => 'Igen, URL-komponens dekódolásakor, például HTML űrlapadatoknál.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen százalékos kódolás a :line. sorban.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT dekódoló',
+        'title' => 'JWT dekódoló: JSON Web Token állítások olvasása',
+        'description' => 'JSON Web Token dekódolása, hogy megnézhessük a fejlécét, a tartalmát és a lejárati idejét.',
+        'faq' => [
+            [
+                'question' => 'Biztonságos beillesztni ide egy tokent?',
+                'answer' => 'A token csak a böngésződben dekódolódik. Mindazonáltal kerüld az éles környezetből származó érvényes tokenek megosztását.',
+            ],
+            [
+                'question' => 'Ellenőrzi az aláírást?',
+                'answer' => 'Nem. Az ellenőrzéshez a titkos kulcs vagy a nyilvános kulcs kell, amelyeket soha nem szabad a szerveredről kiadni.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'A JWT három részből áll, amelyeket pontok választanak el egymástól.',
+            'invalid_part' => 'A :part nem dekódolható.',
+            'header' => 'Fejléc',
+            'payload' => 'Payload',
+            'claims' => 'Időre vonatkozó állítások',
+            'issued_at' => 'Kiállítás ideje',
+            'not_before' => 'Nem érvényes before',
+            'expires_at' => 'Lejárat ideje',
+            'expired' => 'lejárt',
+            'not_expired' => 'még érvényes',
+            'signature_note' => 'Az aláírás nincs ellenőrizve: az ellenőrzéshez a titkos kulcs vagy a nyilvános kulcs szükséges.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID és ULID generátor',
+        'title' => 'UUID v4, UUID v7 és ULID generátor',
+        'description' => 'Véletlenszerű UUID v4, időrendben rendezhető UUID v7 és ULID értékek generálása tömegesen.',
+        'faq' => [
+            [
+                'question' => 'Melyik verziót használjam?',
+                'answer' => 'A UUID v7 és az ULID a létrehozás ideje szerint rendezhető, ami adatbázis-kulcsokhoz jól illik. A UUID v4 teljesen véletlenszerű.',
+            ],
+            [
+                'question' => 'Elég véletlenszerűek?',
+                'answer' => 'Igen. A böngésződ kriptográfiailag biztonságos véletlenszám-generátorát használják.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hash generátor',
+        'title' => 'MD5, SHA-1, SHA-256 és SHA-512 hash generátor',
+        'description' => 'Bármilyen szöveg MD5, SHA-1, SHA-256, SHA-384 és SHA-512 hash-ének generálása.',
+        'faq' => [
+            [
+                'question' => 'Jelszavakat lehet ezzel hashelni?',
+                'answer' => 'Ne tárolj jelszavakat sima hash-ként. Helyette használj bcrypt vagy Argon2 algoritmust a szerveren.',
+            ],
+            [
+                'question' => 'Biztonságos még az MD5?',
+                'answer' => 'Csak ellenőrző összegekhez. Az MD5 és a SHA-1 biztonsági célokra már feltörhető.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'A SHA hash-ekhez biztonságos (HTTPS) kapcsolat szükséges. Nyisd meg ezt az oldalt HTTPS-en keresztül.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Szó- és karakterszámláló',
+        'title' => 'Szószámláló és karakterszámláló online',
+        'description' => 'Bármely nyelven számolja a szavakat, karaktereket, mondatokat, bekezdéseket és az olvasási időt.',
+        'faq' => [
+            [
+                'question' => 'Számolja a japán vagy kínai szavakat is?',
+                'answer' => 'Igen. A szavakat a böngésződ nyelvfüggő szövegszegmentálója határozza meg.',
+            ],
+            [
+                'question' => 'Hogyan számítják ki az olvasási időt?',
+                'answer' => 'Percenkénti 200 szóval számolva, felfelé kerekítve.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Szavak',
+            'characters' => 'Karakterek',
+            'characters_no_spaces' => 'Karakterek szóközök nélkül',
+            'sentences' => 'Mondatok',
+            'paragraphs' => 'Bekezdések',
+            'lines' => 'Sorok',
+            'reading_time' => 'Olvasási idő',
+            'minutes' => ':count perc',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML-megjelenítő',
+        'title' => 'XML-megjelenítő online – XML megtekintése fastruktúraként',
+        'description' => 'Az XML összecsukható fastruktúraként jeleníthető meg attribútumokkal, kereséssel és csomóponti útvonalakkal. Formázza és ellenőrzi is.',
+        'faq' => [
+            [
+                'question' => 'Elküldődik az XML a szerverre?',
+                'answer' => 'Nem. Az XML-t a böngésző dolgozza fel és jeleníti meg fastruktúraként.',
+            ],
+            [
+                'question' => 'Hogyan jelennek meg az attribútumok?',
+                'answer' => 'Az attribútumok @-tal kezdődő kulcsokként jelennek meg, például @id. A gyermekelemekkel vegyesen álló szöveg #text néven látszik.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML-megjelenítő',
+        'title' => 'HTML-megjelenítő online – előnézet és HTML szépre formázása',
+        'description' => 'Illessze be a HTML-t, hogy megjelenítve lássa, és szépen behúzva kapja vissza. A szkriptek le vannak tiltva, így az előnézet biztonságos.',
+        'faq' => [
+            [
+                'question' => 'Futnak a HTML-ben lévő JavaScript-kódok?',
+                'answer' => 'Nem. Az előnézet szkriptek nélkül, homokozott keretben jelenik meg, így a beillesztett kód nem futhat le, és nem érheti el ezt az oldalt.',
+            ],
+            [
+                'question' => 'Feltöltődik a HTML-em?',
+                'answer' => 'Nem. A formázás és az előnézet is a böngészőben történik.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS-ellenőrző',
+        'title' => 'CSS-ellenőrző online – CSS hibák keresése',
+        'description' => 'Megtalálja az ismeretlen tulajdonságokat, a hibás értékeket, a rossz szelektorokat és a le nem zárt kapcsos zárójeleket, sorszámokkal együtt.',
+        'faq' => [
+            [
+                'question' => 'Hogyan dönti el az ellenőrző, mi érvényes?',
+                'answer' => 'A böngészője CSS-motorját kérdezi meg. Minden olyan tulajdonságot vagy értéket jelez, amelyet a böngészője nem támogat, így az eredmények a modern böngészőkhöz igazodnak.',
+            ],
+            [
+                'question' => 'Miért jelölődik meg a gyártóspecifikus előtagos tulajdonság?',
+                'answer' => 'Az olyan előtagok, mint a -moz-, csak egy böngészőben működnek. Ha az aktuális böngészője nem ismeri, listázza, hogy ellenőrizhesse, még mindig szükséges-e.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngészője nem tudja ellenőrizni a CSS-t.',
+            'missing_colon' => 'Várt: „tulajdonság: érték”, de ezt találtam: „:text”',
+            'empty_value' => 'A(z) „:property” tulajdonságnak nincs értéke',
+            'unknown_property' => 'Ismeretlen tulajdonság: „:property”',
+            'unknown_vendor_property' => 'A(z) „:property” gyártóspecifikus tulajdonságot ez a böngésző nem támogatja',
+            'invalid_value' => 'Érvénytelen érték a(z) „:property” tulajdonsághoz: :value',
+            'unknown_at_rule' => 'Ismeretlen at-szabály: :name',
+            'missing_selector' => 'Egy szabályból hiányzik a szelektor',
+            'invalid_selector' => 'Érvénytelen szelektor: „:selector”',
+            'unexpected_brace' => 'Váratlan „}” nyitott blokk nélkül',
+            'unexpected_text' => 'Váratlan szöveg: „:text”',
+            'unclosed_block' => 'Az itt nyitott blokkot soha nem zárják le',
+            'valid' => 'Nem található hiba.',
+            'summary' => ':rules szabály és :declarations deklaráció ellenőrizve.',
+            'found' => ':count probléma található',
+            'line' => 'Sor: :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel - HTML táblázat',
+        'title' => 'Excel - HTML táblázat konverter online',
+        'description' => 'Illessz be cellákat Excelből vagy Google Sheetsből, vagy CSV-ből, és tiszta HTML táblázatot kapsz élő előnézettel.',
+        'faq' => [
+            [
+                'question' => 'Feltölthetek .xlsx fájlt?',
+                'answer' => 'Nem közvetlenül. Jelöld ki a cellákat Excelben, másold ki, majd illeszd ide. CSV fájlt is megnyithatsz.',
+            ],
+            [
+                'question' => 'Escape-elve van a HTML?',
+                'answer' => 'Igen. A cellákban lévő karakterek, például a < és az &, escape-elve lesznek, így a táblázat pontosan azt mutatja, amit beillesztettél.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nem találhatók sorok',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Számrendszer-váltó',
+        'title' => 'Hexadecimális - decimális és decimális - hexadecimális & bináris váltó',
+        'description' => 'Számokat válthatsz tizedes, hexadecimális, bináris és oktális számrendszer között. Kezeli a nagyon nagy és a negatív számokat is.',
+        'faq' => [
+            [
+                'question' => 'Honnan tudja, melyik számrendszerben írtam be a számot?',
+                'answer' => 'Használj előtagot: 0x a hexadecimálishoz, 0b a bináris, 0o az oktális számokhoz. Előtag nélkül a csak számjegyekből álló érték tizedes, az A-F betűk pedig hexadecimálisak. A Forrás mezőben is kiválaszthatod a számrendszert.',
+            ],
+            [
+                'question' => 'Van méretkorlát?',
+                'answer' => 'Nincs gyakorlati korlát. A számokat nagy egészekként kezeli, így minden számjegy megmarad.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem érvényes szám: :value',
+            'decimal' => 'Decimális',
+            'hex' => 'Hexadecimális',
+            'binary' => 'Bináris',
+            'octal' => 'Oktális',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM - PX váltó',
+        'title' => 'REM - PX & PX - REM váltó',
+        'description' => 'Váltás rem és px között tetszőleges alap betűmérettel. Egyetlen értéken és teljes CSS blokkon is működik.',
+        'faq' => [
+            [
+                'question' => 'Milyen alap betűméretet használjak?',
+                'answer' => 'A böngészők alapértelmezés szerint 16px-et használnak, így 1rem = 16px. Módosítsd, ha az oldaladon a html elem más betűméretet állít be.',
+            ],
+            [
+                'question' => 'Beilleszthetek CSS-t?',
+                'answer' => 'Igen. A szövegben minden rem érték (fordított irányban a px érték) átváltásra kerül, a többi rész pedig változatlan marad.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Az alap betűméretnek nagyobbnak kell lennie 0-nál',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Színárnyalat-generátor',
+        'title' => 'Színárnyalatok, világosabb és tompított változatok generálása HEX-ből',
+        'description' => 'Készíts világosabb árnyalatokat, sötétebb árnyalatokat és tompított változatokat bármely HEX, RGB vagy HSL színből 10%-os lépésekben. Kattints egy színmintára a másoláshoz.',
+        'faq' => [
+            [
+                'question' => 'Mi a különbség a világosabb árnyalat, a sötétebb árnyalat és a tompított változat között?',
+                'answer' => 'A világosabb árnyalat fehéret, a sötétebb árnyalat feketét, a tompított változat pedig szürkét ad a színhez. Minden sor 10%-os lépésekben halad a saját színedtől a tiszta keverékig.',
+            ],
+            [
+                'question' => 'Milyen színformátumokat adhatok meg?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() és oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem érvényes szín. Próbáld ezeket: #3b82f6, rgb(59 130 246) vagy hsl(217 91% 60%).',
+            'tints' => 'Világosabb árnyalatok',
+            'shades' => 'Sötétebb árnyalatok',
+            'tones' => 'Színek árnyalatai',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Kép Base64-re',
+        'title' => 'Kép Base64-re konvertáló online',
+        'description' => 'Alakítson képet Base64 adat-URL-lé, CSS háttérré, HTML img taggé vagy Markdownná. Offline is működik.',
+        'faq' => [
+            [
+                'question' => 'Feltöltődik a képem?',
+                'answer' => 'Nem. A fájlt a böngésző olvassa be, és soha nem hagyja el az eszközét.',
+            ],
+            [
+                'question' => 'Mikor érdemes a képet Base64-ként beágyazni?',
+                'answer' => 'Kis ikonokhoz és képekhez, hogy egy kérést megspóroljon. A Base64 körülbelül egyharmadával nagyobb a fájlnál, ezért nagy képeknél maradjon a normál fájl.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ez a fájl nem olvasható képként',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 kép',
+        'title' => 'Base64 képdekódoló online',
+        'description' => 'Illesszen be Base64-et vagy adat-URL-t a kép előnézetéhez, mérete megtekintéséhez és fájlként való letöltéshez.',
+        'faq' => [
+            [
+                'question' => 'Szükségem van a data:image/... előtagra?',
+                'answer' => 'Nem. A sima Base64 is működik. A képtípust a fájl első bájtjai alapján ismerjük fel.',
+            ],
+            [
+                'question' => 'Mely formátumok támogatottak?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO és AVIF, feltéve, hogy a böngészője meg tudja jeleníteni őket.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ez nem érvényes Base64',
+            'not_image' => 'Ez a Base64 nem tartalmaz olyan képet, amelyet a böngésző meg tudna jeleníteni',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Bináris szöveggé',
+        'title' => 'Bináris szöveg és ASCII konvertáló online',
+        'description' => 'Alakítsa át a bináris, hexadecimális, oktális vagy decimális ASCII-kódokat szöveggé és vissza. Támogatja az UTF-8-at és az emojikat.',
+        'faq' => [
+            [
+                'question' => 'Mit csinál a Decimális formátum?',
+                'answer' => 'Karakterkódokat olvas és ír, például a 72 105 a "Hi" szöveget jelenti. Az angol szöveg ASCII-kódjait használja, minden más esetben Unicode kódpontokat.',
+            ],
+            [
+                'question' => 'Kell szóköz a bájtok közé?',
+                'answer' => 'Nem. A hosszú, például 0100100001101001 sorozatot a rendszer automatikusan 8 bites bájtokra bontja.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" nem érvényes ebben a formátumban',
+            'byte_range' => '":token" nagyobb, mint egy bájt (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Szöveg titkosítása és visszafejtése',
+        'title' => 'Szöveg titkosítása és visszafejtése online AES-256 módszerrel',
+        'description' => 'Titkosítsa a szöveget jelszóval AES-256-GCM módszerrel, majd fejtse vissza ugyanazzal a jelszóval.',
+        'faq' => [
+            [
+                'question' => 'Mennyire erős a titkosítás?',
+                'answer' => 'AES-256-GCM algoritmust használ. A kulcsot a jelszavából készíti PBKDF2-SHA-256 eljárással, 250 000 körrel és véletlen sóval, ezért leginkább a hosszú jelszó számít.',
+            ],
+            [
+                'question' => 'Miért más a kimenet minden alkalommal?',
+                'answer' => 'Minden alkalommal új véletlen sót és IV-t használunk, ezért ugyanaz a szöveg sosem titkosodik ugyanarra az eredményre. Bármelyik eredmény visszafejthető.',
+            ],
+            [
+                'question' => 'Vissza tudom fejteni más eszközökkel készített szöveget?',
+                'answer' => 'Csak ezzel az eszközzel készített szöveget. Más eszközök más formátumot használnak.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngészője itt nem támogatja a titkosítást. Használjon biztonságos (https) oldalt.',
+            'password_required' => 'Adjon meg egy jelszót',
+            'invalid' => 'Ez nem ezzel az eszközzel titkosított szöveg',
+            'wrong_password' => 'Hibás jelszó, vagy a szöveget módosították',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Véletlenszerű emoji generátor',
+        'title' => 'Véletlenszerű emoji generátor - Véletlenszerű emojik választása',
+        'description' => 'Véletlenszerű emojikat kapsz az összes kategóriából, vagy csak mosolygós arcokat, állatokat, ételeket, zászlókat és egyebeket.',
+        'faq' => [
+            [
+                'question' => 'Tényleg véletlenszerűek a választások?',
+                'answer' => 'Igen. A böngésződ biztonságos véletlenszám-generátorát használják.',
+            ],
+            [
+                'question' => 'Miért néznek ki egyes emojik másképp?',
+                'answer' => 'Minden rendszer saját betűkészlettel rajzolja ki az emojikat, ezért Apple, Android és Windows alatt kissé eltérően néznek ki.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Szám szavakká',
+        'title' => 'Számok szavakká alakító online eszköz',
+        'description' => 'Számokat írhatsz ki szavakkal angolul, spanyolul, vietnámiul vagy japánul, tizedestörtekkel együtt.',
+        'faq' => [
+            [
+                'question' => 'Milyen nagy számot tud kiírni?',
+                'answer' => 'Legfeljebb 30 jegyű számot, tetszőleges számú tizedesjegygyel.',
+            ],
+            [
+                'question' => 'Hogyan olvasódnak a tizedestörtek?',
+                'answer' => 'A tizedesvessző után számjegyenként, például a 3,14 esetén „három egész egy négy”.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'too_large' => 'A számok legfeljebb :digits jegyűek lehetnek',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML ellenőrző',
+        'title' => 'TOML ellenőrző online - TOML szintaxis ellenőrzése',
+        'description' => 'TOML fájlok, például Cargo.toml vagy pyproject.toml szintaktikai hibáinak ellenőrzése, a pontos sor és oszlop megjelölésével.',
+        'faq' => [
+            [
+                'question' => 'Melyik TOML-verziót támogatja?',
+                'answer' => 'A TOML 1.0-s verziót, amelyet a Cargo, a Poetry, az uv és a legtöbb más eszköz használ.',
+            ],
+            [
+                'question' => 'Feltöltődik a fájlom?',
+                'answer' => 'Nem. A fájl feldolgozása a böngésződben történik.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen TOML',
+            'location' => 'sor :line, oszlop :column',
+            'valid' => 'Érvényes TOML.',
+            'summary' => ':tables tábla és :keys kulcs.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => ' JavaScript ellenőrző',
+        'title' => 'JavaScript ellenőrző online - JS szintaxis ellenőrzése',
+        'description' => 'JavaScript szintaktikai hibák keresése a pontos sor és oszlop megjelölésével. A kódod csak feldolgozásra kerül, soha nem fut le.',
+        'faq' => [
+            [
+                'question' => 'Lefut a kódom?',
+                'answer' => 'Nem. Csak az acorn elemzővel dolgozzuk fel, így semmi nem hajtódik végre belőle.',
+            ],
+            [
+                'question' => 'Hibákat vagy stílusproblémákat is keres?',
+                'answer' => 'Nem. Csak a szintaxist ellenőrzi: zárójeleket, vesszőket, kulcsszavakat és hasonlókat. A hibákat és a stílusproblémákat olyan linter találja meg, mint az ESLint.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen JavaScript',
+            'location' => 'sor :line, oszlop :column',
+            'valid' => 'Nem találtunk szintaktikai hibát.',
+            'summary' => 'Elemzés kész: :type, :statements legfelső szintű utasítással.',
+            'module' => 'modulként',
+            'script' => 'szkriptként',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua szépítő',
+        'title' => 'Lua szépítő és formázó online',
+        'description' => 'Formázza a Lua kódot egységes behúzással és térközökkel. A StyLua nevű, népszerű Lua formázót használja.',
+        'faq' => [
+            [
+                'question' => 'Mely Lua verziók támogatottak?',
+                'answer' => 'Lua 5.1-től 5.4-ig, valamint a Luau (Roblox) nyelv.',
+            ],
+            [
+                'question' => 'Feltöltésre kerül a kódom?',
+                'answer' => 'Nem. A StyLua WebAssembly formátumban fut a böngészőjében, így a kód a saját eszközén marad.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'A Lua kódot nem sikerült formázni',
+            'location' => 'sor: :line, oszlop: :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON-ból JSONL átalakító',
+        'title' => 'JSON-ból JSONL (JSON Lines) átalakító online',
+        'description' => 'Alakítsa a JSON tömböt JSON Lines formátumra, soronként egy objektummal, vagy alakítsa vissza a JSONL-t JSON tömbbé.',
+        'faq' => [
+            [
+                'question' => 'Mi az a JSONL?',
+                'answer' => 'A JSON Lines egy szöveges formátum, soronként egy JSON értékkel. Naplókhoz, adatexportokhoz és gépi tanulási adathalmazokhoz használják, mert soronként olvasható.',
+            ],
+            [
+                'question' => 'Mi történik, ha a JSON nem tömb?',
+                'answer' => 'Egyetlen objektum egyetlen sorrá alakul.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen JSON',
+            'location' => 'sor: :line, oszlop: :column',
+            'invalid_line' => 'Érvénytelen JSON a(z) :line. sorban',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML-ból JSON átalakító',
+        'title' => 'TOML-ból JSON átalakító online',
+        'description' => 'Alakítsa át a TOML konfigurációs fájlokat JSON formátumra. Támogatott a táblázatok, a táblázatok tömbjei és a dátumok kezelése.',
+        'faq' => [
+            [
+                'question' => 'Hogyan alakulnak át a TOML dátumok?',
+                'answer' => 'A dátumok és időpontok ISO 8601 szöveges formátumot kapnak, mert a JSON-nak nincs dátumtípusa.',
+            ],
+            [
+                'question' => 'Feltöltésre kerül a fájlom?',
+                'answer' => 'Nem. Az átalakítás a böngészőjében fut.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen TOML',
+            'location' => 'sor: :line, oszlop: :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON-ból TOML átalakító',
+        'title' => 'JSON-ból TOML átalakító online',
+        'description' => 'Alakítsa a JSON-t TOML formátumra konfigurációs fájlokhoz. A beágyazott objektumok táblázatokká válnak.',
+        'faq' => [
+            [
+                'question' => 'Mi történik a null értékekkel?',
+                'answer' => 'A TOML-ban nincs null, ezért a null értékű kulcsok kimaradnak.',
+            ],
+            [
+                'question' => 'Miért kell a JSON-nak objektumnak lennie?',
+                'answer' => 'A TOML dokumentum mindig kulcsok táblázata, ezért a JSON legfelső szintjének objektumnak kell lennie, nem tömbnek vagy egyetlen értéknek.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen JSON',
+            'location' => 'sor: :line, oszlop: :column',
+            'needs_object' => 'A legfelső szintnek JSON objektumnak kell lennie, például {"name": "app"}.',
+            'cannot_convert' => 'Nem alakítható át TOML formátumra',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML-ből JSX átalakító',
+        'title' => 'HTML–JSX konverter React-hez',
+        'description' => 'HTML konvertálása JSX-re React-hez: className, htmlFor, style objektumok, camelCase attribútumok és önzáró címkék.',
+        'faq' => [
+            [
+                'question' => 'Mit változtat meg?',
+                'answer' => 'A class className lesz, a for htmlFor, a soron belüli stílusokból objektumok lesznek, a tabindex-hez hasonló attribútumok camelCase formát kapnak, az üres elemek önzáróak lesznek, a kommentekből pedig JSX-kommentek lesznek.',
+            ],
+            [
+                'question' => 'Lefut a HTML?',
+                'answer' => 'Nem. Inert sablonban kerül feldolgozásra, így a szkriptek és eseménykezelők soha nem futnak le.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown táblázat generátor',
+        'title' => 'Markdown táblázat generátor Excelből vagy CSV-ből',
+        'description' => 'Illessze be a cellákat Excelből, Google Táblázatokból vagy CSV-ből, és kapjon szépen igazított Markdown táblázatot.',
+        'faq' => [
+            [
+                'question' => 'Hol működik a táblázat?',
+                'answer' => 'A GitHubon, GitLabon, Notionben, Obsidianben és mindenhol, ahol támogatott a GitHub-flavored Markdown táblázat.',
+            ],
+            [
+                'question' => 'Mi a helyzet a | karakterrel a cellákban?',
+                'answer' => 'A \\| formában lesz escapelve, így nem töri el a táblázatot.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nem található sor',
+            'column' => 'Oszlop :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX táblázat generátor',
+        'title' => 'LaTeX táblázat generátor Excelből vagy CSV-ből',
+        'description' => 'Illessze be a cellákat egy táblázatkezelőből vagy CSV-ből, és kapjon LaTeX tabular környezetet, a speciális karakterek escapelésével.',
+        'faq' => [
+            [
+                'question' => 'Kezelik a speciális karaktereket?',
+                'answer' => 'Igen. Az olyan karakterek, mint a &, %, $, # és _, escapelve lesznek, hogy a táblázat lefordulhasson.',
+            ],
+            [
+                'question' => 'Eltávolíthatom a kereteket?',
+                'answer' => 'Igen. Kapcsolja ki a Kereteket a tiszta táblázathoz, amelyben csak egy vonal van a fejléc alatt.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nem található sor',
+            'caption' => 'Táblázat címe',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Hüvelyk–pixel konverter',
+        'title' => 'Hüvelyk pixellé (és pixel hüvelykké) konvertáló',
+        'description' => 'Konvertálja a hüvelyket pixelre és vissza bármilyen DPI-n, képernyőkhöz, nyomtatáshoz és képméretekhez.',
+        'faq' => [
+            [
+                'question' => 'Milyen DPI-t használjak?',
+                'answer' => 'CSS-hez és a legtöbb képernyőhöz 96, a régebbi Mac gépekhez és néhány tervezőprogramhoz 72, nyomtatáshoz pedig 300.',
+            ],
+            [
+                'question' => 'Több értéket is átalakíthatok?',
+                'answer' => 'Igen. Soronként egy értéket adjon meg.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'A DPI-nek nagyobbnak kell lennie 0-nál',
+            'invalid' => 'Nem szám: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Római szám konverter',
+        'title' => 'Római szám- és dátumkonverter tetoválásokhoz',
+        'description' => 'Konvertálja a számokat római számokká és vissza, valamint alakítsa a dátumokat római számokká tetoválásokhoz és gravírozáshoz.',
+        'faq' => [
+            [
+                'question' => 'Hogyan írjak dátumot római számokkal?',
+                'answer' => 'Pontokkal, perjelekkel vagy kötőjelekkel adja meg, például 12.25.2020. Minden részt átalakítunk, az elválasztójeleket pedig megtartjuk: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Mi a legnagyobb szám?',
+                'answer' => '3999 (MMMCMXCIX), ez a legnagyobb szám a szabványos római számokban.',
+            ],
+        ],
+        'labels' => [
+            'range' => 'Az :value érték kívül esik a tartományon. A római számok 1 és 3999 közé esnek.',
+            'invalid' => 'Nem szám vagy római szám: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Lejátszási sebesség számológép',
+        'title' => 'Lejátszási sebesség számológép videókhoz és podcastekhez',
+        'description' => 'Megtudhatod, mennyi ideig tart egy videó, kurzus vagy podcast 1,25×, 1,5×, 2× vagy bármilyen más sebességgel.',
+        'faq' => [
+            [
+                'question' => 'Milyen időformátumokat adhatok meg?',
+                'answer' => '1:23:45, 23:45, másodpercek száma vagy 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Össze tudom adni a lejátszólistát?',
+                'answer' => 'Soronként egy időtartamot adj meg, és mindegyiket megkapod az új sebességgel.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem időtartam: :value',
+            'saves' => ':time megtakarítás',
+            'adds' => ':time hozzáadása',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON többsoros karakterlánc',
+        'title' => 'JSON többsoros karakterlánc átalakító – szöveg escape-elése JSON-hoz',
+        'description' => 'Alakítsd át a többsoros szöveget JSON-karakterlánccá \\n jelölésekkel és escape-elt idézőjelekkel, vagy alakítsd vissza a JSON-karakterláncot szöveggé.',
+        'faq' => [
+            [
+                'question' => 'Miért nem nyúlhúzódhatnak a JSON-karakterláncok több soron át?',
+                'answer' => 'A JSON nem engedi a nyers sortöréseket karakterláncokban. Ezeket \\n-ként kell megadni, az idézőjeleket pedig \\"-ként.',
+            ],
+            [
+                'question' => 'Vissza tudom alakítani?',
+                'answer' => 'Igen. A Dekódolás opció kiválasztásával vagy a Csere gombbal a JSON-karakterláncot visszaalakíthatod normál szöveggé.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ez nem érvényes JSON-karakterlánc',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Többsoros szöveg egysoros szöveggé',
+        'title' => 'Többsoros szöveg egysorossá alakító – sorok összefűzése online',
+        'description' => 'Több sort összefűzhetsz egy sorba szóközzel, vesszővel vagy bármilyen más elválasztóval.',
+        'faq' => [
+            [
+                'question' => 'Készíthetek vesszővel elválasztott listát?',
+                'answer' => 'Igen. Elválasztóként válaszd a Vessző vagy a Vessző + szóköz lehetőséget.',
+            ],
+            [
+                'question' => 'Mit csinál a Sorok szegélyezése?',
+                'answer' => 'Eltávolítja a szóközöket minden sor elejéről és végéről, és kihagyja az üres sorokat.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Kisbetűs szöveg generátor',
+        'title' => 'Kisbetűs szöveg generátor – apró szöveg, felső és alsó index',
+        'description' => 'Készíts kisbetűs szöveget kiskapitälis, felső- és alsóindexes betűkkel, amelyeket bárhová beilleszthetsz.',
+        'faq' => [
+            [
+                'question' => 'Miért maradnak egyes betűk normálisak?',
+                'answer' => 'A Unicode nem tartalmazza minden betű kisméretű változatát, különösen az alsóindexes formákat. Ezeket a betűket változatlanul hagyjuk.',
+            ],
+            [
+                'question' => 'Hol használhatom?',
+                'answer' => 'Közösségi média profilokban, felhasználónevekben, csevegésekben és dokumentumokban. Ez sima Unicode szöveg, nem betűtípus.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kiskapitális',
+            'superscript' => 'Felső index',
+            'subscript' => 'Alsó index',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Függőleges szöveg generátor',
+        'title' => 'Függőleges szöveg generátor – írj szöveget fentről lefelé',
+        'description' => 'Írj szöveget függőlegesen, fentről lefelé. Minden sor egy oszlopot alkot, balról jobbra vagy jobbról balra.',
+        'faq' => [
+            [
+                'question' => 'Hogyan készítek több oszlopot?',
+                'answer' => 'Írd minden oszlopot külön bemeneti sorba.',
+            ],
+            [
+                'question' => 'Működik japán és kínai szöveggel is?',
+                'answer' => 'Igen. A hagyományos függőleges elrendezéshez válaszd a Jobbról balra opciót.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch szöveggenerátor',
+        'title' => 'Glitch szöveggenerátor – Nyugtalanító Zalgo szöveg',
+        'description' => 'Alakítsd a szöveget nyugtalanító glitch (Zalgo) szöveggé, egymásra halmozott Unicode jelekkel. Másold és illeszd be bárhová.',
+        'faq' => [
+            [
+                'question' => 'Hogyan működik a glitch szöveg?',
+                'answer' => 'Minden betű fölé, közé és alá Unicode kombinálójeleket kerülnek. Ezek egymásra halmozódnak, és átlógnak a közeli sorokba.',
+            ],
+            [
+                'question' => 'Mindenhol megjelenik?',
+                'answer' => 'A legtöbb alkalmazás megjeleníti, de egyes oldalak korlátozzák vagy eltávolítják a kombinálójeleket. A legjobb eredmény érdekében használd az Alacsony intenzitás beállítást.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Olvashatósági pontszám',
+        'title' => 'Flesch–Kincaid osztályzat és olvashatósági számító',
+        'description' => 'Kiszámítja az angol szöveg Flesch-féle olvashatósági pontszámát és Flesch–Kincaid osztályzatát.',
+        'faq' => [
+            [
+                'question' => 'Mi számít jó pontszámnak?',
+                'answer' => 'Általános olvasók számára törekedj 60 vagy afeletti olvashatósági pontszámra, vagy legfeljebb 8-as osztályzatszintre.',
+            ],
+            [
+                'question' => 'Működik más nyelveken is?',
+                'answer' => 'A képleteket angol szövegekre dolgozták ki. Más nyelvek esetén az eredmények nem megbízhatók.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Írj be egy kis angol szöveget',
+            'reading_ease' => 'Flesch-féle olvashatóság',
+            'grade_level' => 'Flesch–Kincaid osztályzatszint',
+            'sentences' => 'Mondatok',
+            'words' => 'Szavak',
+            'syllables' => 'Szótagok',
+            'words_per_sentence' => 'Szavak mondatonként',
+            'syllables_per_word' => 'Szótagok szavanként',
+            'very_easy' => 'Nagyon könnyű',
+            'easy' => 'Könnyű',
+            'fairly_easy' => 'Viszonylag könnyű',
+            'standard' => 'Közérthető angol',
+            'fairly_difficult' => 'Viszonylag nehéz',
+            'difficult' => 'Nehéz',
+            'very_difficult' => 'Nagyon nehéz',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Véletlenszerű színgenerátor',
+        'title' => 'Véletlenszerű színgenerátor – HEX, RGB és HSL',
+        'description' => 'Véletlenszerű színeket generál HEX, RGB vagy HSL formátumban, bármely színből vagy csak pasztell, élénk vagy sötét árnyalatokban.',
+        'faq' => [
+            [
+                'question' => 'Hogyan választódnak ki a színek?',
+                'answer' => 'Az árnyalat, a telítettség és a világosság véletlenszerűen kerül kiválasztásra a megadott tónus tartományán belül.',
+            ],
+            [
+                'question' => 'Lemásolhatok egy színt?',
+                'answer' => 'Igen. Kattints egy színmintára az értékének másolásához.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Memorable Password Generator',
+        'title' => 'Memorable Password Generator - Véletlen jelmondatok',
+        'description' => 'Erős jelszavak létrehozása véletlen szavakból, amelyeket könnyű megjegyezni és begépelni.',
+        'faq' => [
+            [
+                'question' => 'Biztonságosak ezek a jelszavak?',
+                'answer' => 'Igen, ha elég hosszúak. Minden szó körülbelül 8,8 bit véletlenszerűséget ad hozzá; 5 szó és egy szám körülbelül 51 bitet jelent. Fontos fiókokhoz használjon 6 vagy több szót.',
+            ],
+            [
+                'question' => 'Elküldik valahová a jelszavakat?',
+                'answer' => 'Nem. Ezeket a böngészőben, annak biztonságos véletlenszám-generátorával készítjük.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Minden jelszó körülbelül :bits bit véletlenszerűséget tartalmaz.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Felhasználónév-generátor',
+        'title' => 'Véletlen felhasználónév-generátor játékokhoz és Twitchhez',
+        'description' => 'Egyedi felhasználóneveket készíthet játékokhoz, Twitchhez, közösségi médiához vagy teszt fiókokhoz.',
+        'faq' => [
+            [
+                'question' => 'Hogyan készülnek a nevek?',
+                'answer' => 'Véletlenszerű melléknevet és főnevet kapcsolunk össze, opcionálisan egy számmal, hogy egyedibbek legyenek.',
+            ],
+            [
+                'question' => 'Elérhetők ezek a nevek?',
+                'answer' => 'Véletlenszerűek, ezért ellenőrizze le azon az oldalon, amelyet használni szeretne.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Igen vagy nem generátor',
+        'title' => 'Igen vagy nem generátor - Véletlen döntéshozó',
+        'description' => 'Nem tud dönteni? Kapjon véletlenszerű igen vagy nem választ, „talán” lehetőséggel.',
+        'faq' => [
+            [
+                'question' => 'Tényleg véletlenszerű a válasz?',
+                'answer' => 'Igen. Minden válasz egyformán valószínű, és a böngésző biztonságos véletlenszám-generátorával választjuk ki.',
+            ],
+            [
+                'question' => 'Mondhat talánt is?',
+                'answer' => 'Igen. Kapcsolja be a „Talán” opciót.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Igen',
+            'no' => 'Nem',
+            'maybe' => 'Talán',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Igazság vagy merészség generátor',
+        'title' => 'Igazság vagy merészség generátor - Véletlen kérdések és merész feladatok',
+        'description' => 'Véletlenszerű igazságkérdéseket és merész feladatokat buliakra és játékestékre. Családbarát.',
+        'faq' => [
+            [
+                'question' => 'Családbarátak a kérdések?',
+                'answer' => 'Igen. Minden kérdés és feladat barátoknak és családnak egyaránt megfelel.',
+            ],
+            [
+                'question' => 'Milyen nyelvűek a feladatok?',
+                'answer' => 'A kérdések és feladatok angol nyelvűek.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Igazság',
+            'dare' => 'Merészség',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Véletlen nyelvtörő',
+        'title' => 'Véletlen nyelvtörő generátor',
+        'description' => 'Kapjon egy véletlenszerű klasszikus angol nyelvtörőt a kiejtés gyakorlásához vagy barátai kihívásához.',
+        'faq' => [
+            [
+                'question' => 'Hogyan használjam ezeket?',
+                'answer' => 'Mondja el mindegyiket háromszor, minden alkalommal gyorsabban. Kiválóak beszédgyakorlásra és előadás előtti bemelegítésre.',
+            ],
+            [
+                'question' => 'Milyen nyelvűek?',
+                'answer' => 'Ezek klasszikus angol nyelvtörők.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Véletlenszerű közmondásgenerátor',
+        'title' => 'Véletlenszerű közmondásgenerátor – angol közmondások',
+        'description' => 'Véletlenszerű, hagyományos angol közmondás inspirációhoz, tanulságokhoz vagy íráshoz.',
+        'faq' => [
+            [
+                'question' => 'Honnan származnak a közmondások?',
+                'answer' => 'Jól ismert, hagyományos angol mondások.',
+            ],
+            [
+                'question' => 'Kaphatok egy másikat is?',
+                'answer' => 'Igen. A Generálás gombra kattintva új közmondást kapsz.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Véletlenszerű kvízkérdés-generátor',
+        'title' => 'Véletlenszerű kvízkérdések válaszokkal',
+        'description' => 'Véletlenszerű, általános műveltségi kvízkérdéseket kapsz válaszokkal kvízekhez és társasjáték-estekre.',
+        'faq' => [
+            [
+                'question' => 'Mely témakörök szerepelnek?',
+                'answer' => 'Tudomány, földrajz, természet, az emberi test, számok és még sok más.',
+            ],
+            [
+                'question' => 'Milyen nyelven vannak a kérdések?',
+                'answer' => 'A kérdések angol nyelvűek.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Kérdés',
+            'answer' => 'Válasz',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Véletlenszerű szógenerátor',
+        'title' => 'Véletlenszerű szógenerátor – főnevek, francia és spanyol szavak',
+        'description' => 'Véletlenszerű angol főneveket, mellékneveket vagy igéket kapsz, illetve francia és spanyol szavakat jelentésükkel.',
+        'faq' => [
+            [
+                'question' => 'Mire használhatom a véletlenszerű szavakat?',
+                'answer' => 'Rajzolási ötletekre, íráshoz, szójátékokhoz, nevekhez és nyelvgyakorláshoz.',
+            ],
+            [
+                'question' => 'Vannak fordításai a francia és spanyol szavaknak?',
+                'answer' => 'Igen. Mindegyik zárójelben mutatja az angol jelentését.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Véletlenszerű japán névgenerátor',
+        'title' => 'Véletlenszerű japán névgenerátor kandzsikkal',
+        'description' => 'Véletlenszerű japán neveket kapsz kandzsival, romadzsi átírással, gyakori vezeték- és utónevek felhasználásával.',
+        'faq' => [
+            [
+                'question' => 'Valódi japán nevek ezek?',
+                'answer' => 'Igen. Gyakori japán vezetéknevek és népszerű utónevek kombinációi.',
+            ],
+            [
+                'question' => 'Miért áll elöl a vezetéknév?',
+                'answer' => 'Japánul a vezetéknév áll elöl. A zárójelben lévő romadzsi az angolban szokásos utónév-vezetéknév sorrendet követi.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasy névgenerátor',
+        'title' => 'Fantasy névgenerátor – törpe, varázsló, vámpír és D&D nevek',
+        'description' => 'Nevek készítése fantasy karakterekhez: tündék, törpék, varázslók, vámpírok, sárkányszületettek, tieflingek, istenek és még sok más.',
+        'faq' => [
+            [
+                'question' => 'Egyediek a nevek?',
+                'answer' => 'Szótagokból és címekből épülnek fel, így sok új kombinációt kapsz.',
+            ],
+            [
+                'question' => 'Használhatom őket a játékomban vagy könyvemben?',
+                'answer' => 'Igen. A nevek generáltak, így szabadon felhasználhatod őket.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Helynévgenerátor',
+        'title' => 'Fantasy város-, királyság- és iskolanévgenerátor',
+        'description' => 'Névgenerátor városokhoz, királyságokhoz, nevezetes helyekhez, varázsiskolákhoz és iskolákhoz, valamint történetekhez illő helyszín-ötletekkel.',
+        'faq' => [
+            [
+                'question' => 'Mi az a történetbeli helyszín?',
+                'answer' => 'Egyetlen mondatos ötlet arról, hol játszódik a történet, például egy lebegő város, ahol száz éve nem esett eső.',
+            ],
+            [
+                'question' => 'Felhasználhatom a neveket a játékomban vagy a könyvemben?',
+                'answer' => 'Igen. A nevek véletlenszerűen készülnek, így szabadon használhatod őket.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Könyvcím-generátor',
+        'title' => 'Könyvcím-generátor - Fantasy, krimi, romantikus és sci-fi',
+        'description' => 'Könyvcím-ötleteket kaphatsz fantasy, krimi, romantikus, sci-fi és thriller történetekhez.',
+        'faq' => [
+            [
+                'question' => 'Valódi könyvek címei ezek?',
+                'answer' => 'Nem. Sablonok alapján készülnek, bár egy-egy rövid cím véletlenül egyezhet egy létező könyvével.',
+            ],
+            [
+                'question' => 'Választhatok műfajt?',
+                'answer' => 'Igen, vagy a Bármi opciót választva keveredett ötleteket kapsz.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Halloween-jelmez generátor',
+        'title' => 'Véletlenszerű Halloween-jelmezötlet-generátor',
+        'description' => 'Véletlenszerű Halloween-jelmezötleteket kaphatsz egy személynek vagy egy egész csoportnak.',
+        'faq' => [
+            [
+                'question' => 'Milyen jellegű ötleteket ad?',
+                'answer' => 'Egy csavart és egy klasszikus figurát, például diszkó vámpírt vagy álmos múmiát.',
+            ],
+            [
+                'question' => 'Van csoportos jelmez is?',
+                'answer' => 'Igen. Kapcsold be a Csoportos jelmez opciót, és barátoknak vagy családoknak szóló ötleteket kapsz.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Véletlenszerű sportok generátor',
+        'title' => 'Véletlenszerű sportválasztó',
+        'description' => 'Válassz véletlenszerű sportokat játékokhoz, testnevelés órákhoz, rajzfeladatokhoz vagy új dolgok kipróbálásához.',
+        'faq' => [
+            [
+                'question' => 'Hány sport van?',
+                'answer' => 'Több mint 60, az íjászattól a jógáig.',
+            ],
+            [
+                'question' => 'Lehet ismétlődés nélkül választani?',
+                'answer' => 'Igen. Minden listában egy sport sem ismétlődik.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Hosszúságváltó',
+        'title' => 'Hosszúságváltó: méter, láb, hüvelyk, mérföld és más mértékegységek',
+        'description' => 'Váltás metrikus és angolszász hosszúságmértékek között: milliméter, centiméter, méter, kilométer, hüvelyk, láb, yard, mérföld és tengeri mérföld.',
+        'faq' => [
+            [
+                'question' => 'Hány centiméter van egy hüvelykben?',
+                'answer' => 'Pontosan 2,54. A hüvelyket 1959 óta 25,4 mm-ben határozzák meg.',
+            ],
+            [
+                'question' => 'Keverhetek mértékegységeket egy listában?',
+                'answer' => 'Igen. Tegyél egy számot után mértékegységet, például 6 ft vagy 12 in, és a sor az adott egységből lesz átváltva.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válassz mértékegységet, amelyből és amelyre váltani szeretnél',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Tömegváltó',
+        'title' => 'Tömegváltó: kilogramm, font, uncia, stone és más mértékegységek',
+        'description' => 'Váltás tömeg között: gramm, kilogramm, tonna, uncia, font, stone, amerikai és brit tonna, valamint karát.',
+        'faq' => [
+            [
+                'question' => 'Hány font van egy kilogrammban?',
+                'answer' => 'Körülbelül 2,2046. Egy font pontosan 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Mi a különbség az amerikai és a brit tonna között?',
+                'answer' => 'Az amerikai (rövid) tonna 2000 font, azaz körülbelül 907 kg. A brit (hosszú) tonna 2240 font, azaz körülbelül 1016 kg. A metrikus tonna 1000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amiből és amire átvált',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Térfogat-átváltó',
+        'title' => 'Térfogat-átváltó: liter, gallon, csésze, folyadékunca és más egységek',
+        'description' => 'Átváltás folyadék- és főzési térfogatok között: milliliter, liter, köbméter, teáskanál, evőkanál, csésze, pint, quart, valamint amerikai és brit gallon.',
+        'faq' => [
+            [
+                'question' => 'Egyenlő az amerikai és a brit gallon?',
+                'answer' => 'Nem. Egy amerikai gallon körülbelül 3,785 liter, a brit (imperiális) gallon pedig körülbelül 4,546 liter. A pint és a folyadékunca is eltér, ezért válassza ki a megfelelő egységet.',
+            ],
+            [
+                'question' => 'Melyik csészét használják?',
+                'answer' => 'Az amerikai szokásos csésze, ami egy amerikai gallon 1/16-od része, körülbelül 236,6 ml.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amiből és amire átvált',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Területátváltó',
+        'title' => 'Területátváltó: négyzetméter, négyzetláb, acre, hektár és más egységek',
+        'description' => 'Területek átváltása négyzetmilliméter, négyzetcentiméter, négyzetméter és négyzetkilométer, hektár, négyzethüvelyk, láb, yard, mérföld és acre között.',
+        'faq' => [
+            [
+                'question' => 'Hány négyzetláb van egy négyzetméterben?',
+                'answer' => 'Körülbelül 10,764.',
+            ],
+            [
+                'question' => 'Mekkora egy acre?',
+                'answer' => '43 560 négyzetláb, azaz körülbelül 4047 m² vagy 0,405 hektár.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amiből és amire átvált',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Időátváltó',
+        'title' => 'Időegység-átváltó: másodperc, perc, óra, nap, év és más egységek',
+        'description' => 'Időtartamok átváltása nanoszekundum, milliszekundum, másodperc, perc, óra, nap, hét, hónap, év, évtized és évszázad között.',
+        'faq' => [
+            [
+                'question' => 'Mennyi ideig tart itt egy hónap vagy egy év?',
+                'answer' => 'Az átlagos gregorián év 365,2425 nap, a hónap pedig ennek tizenkettede, körülbelül 30,44 nap. Pontos naptári időtartamokhoz használja a napokat.',
+            ],
+            [
+                'question' => 'Át tudom alakítani az időbélyeget dátummá?',
+                'answer' => 'Ehhez használja az Unix időbélyeg-átalakítót. Ez az eszköz időtartamokat vált át.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amiből és amire átvált',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Hőmérséklet-átváltó',
+        'title' => 'Hőmérséklet-átváltó: Celsius, Fahrenheit, Kelvin és Rankine',
+        'description' => 'Átváltás Celsius, Fahrenheit, Kelvin és Rankine között.',
+        'faq' => [
+            [
+                'question' => 'Mi a képlet Celsiusból Fahrenheitbe váltáshoz?',
+                'answer' => '°F = °C × 9/5 + 32. Például 20 °C az 68 °F.',
+            ],
+            [
+                'question' => 'Átválthatók negatív hőmérsékletek is?',
+                'answer' => 'Igen. Adjon meg mínuszjelet, például -40. -40 fokon a Celsius- és a Fahrenheit-skála találkozik.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amelyből és amelybe át szeretne váltani',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Sebességváltó',
+        'title' => 'Sebességváltó: km/h, mph, m/s, csomó és Mach',
+        'description' => 'Váltson át sebességeket méter/másodperc, kilométer/óra, mérföld/óra, csomó, láb/másodperc és Mach között.',
+        'faq' => [
+            [
+                'question' => 'Hogyan váltom át a km/h-t mph-ra?',
+                'answer' => 'Osszon 1,609344-gyel. Például 100 km/h körülbelül 62,14 mph.',
+            ],
+            [
+                'question' => 'Mekkora sebesség a Mach 1 itt?',
+                'answer' => '343 m/s, a hang sebessége száraz levegőben 20 °C-on. A valós érték a hőmérséklettől és a magasságtól függően változik.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amelyből és amelybe át szeretne váltani',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Adattároló-váltó',
+        'title' => 'Adattároló-váltó: bájt, KB, MB, GB, TB és GiB',
+        'description' => 'Váltson át fájl- és lemezméreteket bit, bájt, kilobájt, megabájt, gigabájt és terabájt között, valamint ezek bináris változataira: KiB, MiB, GiB és TiB.',
+        'faq' => [
+            [
+                'question' => 'Miért mutat az 1 TB-os meghajtóm körülbelül 931 GB-ot?',
+                'answer' => 'A meghajtógyártók decimális egységeket használnak (1 TB = 10¹² bájt), sok rendszer viszont bináris egységeket mutat (1 TiB = 2⁴⁰ bájt). Az 1 TB körülbelül 0,909 TiB, ami „931 GB”-ként jelenik meg.',
+            ],
+            [
+                'question' => 'Mi a különbség a b és a B között?',
+                'answer' => 'A kisbetűs b a bit, a nagybetűs B pedig a bájt, ami 8 bit. A hálózati sebességeket általában bitben adják meg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nem szám: :value',
+            'invalid_unit' => 'Ismeretlen mértékegység: :value',
+            'unknown_unit' => 'Válasszon mértékegységet, amelyből és amelybe át szeretne váltani',
+        ],
+    ],
+];
