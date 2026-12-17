@@ -7,7 +7,11 @@ return [
     ],
     'converters' => [
         'name' => 'Chuyển đổi',
-        'description' => 'Chuyển đổi định dạng dữ liệu, bảng, đơn vị, màu, số, mốc thời gian và kiểu chữ.',
+        'description' => 'Chuyển đổi định dạng dữ liệu, bảng, màu, số và kiểu chữ.',
+    ],
+    'units' => [
+        'name' => 'Chuyển đổi đơn vị',
+        'description' => 'Chuyển đổi độ dài, khối lượng, thể tích, diện tích, thời gian, nhiệt độ, tốc độ, dung lượng, mốc thời gian và đơn vị CSS.',
     ],
     'encoders' => [
         'name' => 'Mã hóa & giải mã',

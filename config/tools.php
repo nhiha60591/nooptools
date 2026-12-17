@@ -28,6 +28,7 @@ return [
     'categories' => [
         'formatters' => ['icon' => 'code-bracket', 'color' => 'violet'],
         'converters' => ['icon' => 'arrows-right-left', 'color' => 'sky'],
+        'units' => ['icon' => 'scale', 'color' => 'teal'],
         'encoders' => ['icon' => 'lock-closed', 'color' => 'amber'],
         'generators' => ['icon' => 'sparkles', 'color' => 'emerald'],
         'text' => ['icon' => 'document-text', 'color' => 'rose'],
@@ -180,7 +181,7 @@ return [
         ],
 
         'rem-to-px' => [
-            'category' => 'converters',
+            'category' => 'units',
             'swappable' => true,
             'options' => [
                 'mode' => ['type' => 'select', 'choices' => ['rem_to_px', 'px_to_rem'], 'default' => 'rem_to_px'],
@@ -217,7 +218,7 @@ return [
         ],
 
         'timestamp-converter' => [
-            'category' => 'converters',
+            'category' => 'units',
             'options' => [],
             'sample' => '1767225600',
         ],
@@ -493,7 +494,7 @@ return [
         ],
 
         'inches-to-pixels' => [
-            'category' => 'converters',
+            'category' => 'units',
             'swappable' => true,
             'options' => [
                 'mode' => ['type' => 'select', 'choices' => ['in_to_px', 'px_to_in'], 'default' => 'in_to_px'],
@@ -738,6 +739,118 @@ return [
                 'count' => ['type' => 'number', 'min' => 1, 'max' => 60, 'default' => 5],
             ],
             'sample' => null,
+        ],
+
+        'length-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['mm', 'cm', 'm', 'km', 'in', 'ft', 'yd', 'mi', 'nmi', 'um', 'nm'], 'default' => 'km'],
+                'to' => ['type' => 'select', 'choices' => ['mm', 'cm', 'm', 'km', 'in', 'ft', 'yd', 'mi', 'nmi', 'um', 'nm', 'all_units'], 'default' => 'mi'],
+            ],
+            'sample' => "5\n10 km\n6 ft\n12 in",
+            'example' => [
+                'input' => "10\n42.195",
+                'output' => "6.213711922 mi\n26.21875746 mi",
+            ],
+        ],
+
+        'weight-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['mg', 'g', 'kg', 'tonne', 'oz', 'lb', 'st', 'us_ton', 'uk_ton', 'ct'], 'default' => 'kg'],
+                'to' => ['type' => 'select', 'choices' => ['mg', 'g', 'kg', 'tonne', 'oz', 'lb', 'st', 'us_ton', 'uk_ton', 'ct', 'all_units'], 'default' => 'lb'],
+            ],
+            'sample' => "70\n500 g\n12 st",
+            'example' => [
+                'input' => "1\n70",
+                'output' => "2.204622622 lb\n154.3235835 lb",
+            ],
+        ],
+
+        'volume-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['ml', 'l', 'm3', 'tsp_us', 'tbsp_us', 'floz_us', 'cup_us', 'pt_us', 'qt_us', 'gal_us', 'floz_uk', 'pt_uk', 'gal_uk', 'in3', 'ft3'], 'default' => 'l'],
+                'to' => ['type' => 'select', 'choices' => ['ml', 'l', 'm3', 'tsp_us', 'tbsp_us', 'floz_us', 'cup_us', 'pt_us', 'qt_us', 'gal_us', 'floz_uk', 'pt_uk', 'gal_uk', 'in3', 'ft3', 'all_units'], 'default' => 'gal_us'],
+            ],
+            'sample' => "1\n2 cups\n500 mL",
+            'example' => [
+                'input' => "1\n3.785411784",
+                'output' => "0.2641720524 gal\n1 gal",
+            ],
+        ],
+
+        'area-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['mm2', 'cm2', 'm2', 'ha', 'km2', 'in2', 'ft2', 'yd2', 'acre', 'mi2'], 'default' => 'm2'],
+                'to' => ['type' => 'select', 'choices' => ['mm2', 'cm2', 'm2', 'ha', 'km2', 'in2', 'ft2', 'yd2', 'acre', 'mi2', 'all_units'], 'default' => 'ft2'],
+            ],
+            'sample' => "50\n1 acre\n2 ha",
+            'example' => [
+                'input' => "1\n100",
+                'output' => "10.76391042 ft²\n1076.391042 ft²",
+            ],
+        ],
+
+        'time-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['ns', 'us', 'ms', 's', 'min', 'h', 'd', 'wk', 'mo', 'yr', 'decade', 'century'], 'default' => 'h'],
+                'to' => ['type' => 'select', 'choices' => ['ns', 'us', 'ms', 's', 'min', 'h', 'd', 'wk', 'mo', 'yr', 'decade', 'century', 'all_units'], 'default' => 'min'],
+            ],
+            'sample' => "1.5\n3 d\n90 s",
+            'example' => [
+                'input' => "1.5\n24",
+                'output' => "90 min\n1440 min",
+            ],
+        ],
+
+        'temperature-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['c', 'f', 'k', 'r'], 'default' => 'c'],
+                'to' => ['type' => 'select', 'choices' => ['c', 'f', 'k', 'r', 'all_units'], 'default' => 'f'],
+            ],
+            'sample' => "25\n100\n-40\n300 K",
+            'example' => [
+                'input' => "0\n37\n100",
+                'output' => "32 °F\n98.6 °F\n212 °F",
+            ],
+        ],
+
+        'speed-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['m_s', 'km_h', 'mph', 'kn', 'ft_s', 'mach'], 'default' => 'km_h'],
+                'to' => ['type' => 'select', 'choices' => ['m_s', 'km_h', 'mph', 'kn', 'ft_s', 'mach', 'all_units'], 'default' => 'mph'],
+            ],
+            'sample' => "100\n30 m/s\n20 kn",
+            'example' => [
+                'input' => "50\n100",
+                'output' => "31.06855961 mph\n62.13711922 mph",
+            ],
+        ],
+
+        'data-storage-converter' => [
+            'category' => 'units',
+            'swappable' => true,
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['bit', 'byte', 'kb', 'mb', 'gb', 'tb', 'pb', 'kib', 'mib', 'gib', 'tib', 'pib'], 'default' => 'gb'],
+                'to' => ['type' => 'select', 'choices' => ['bit', 'byte', 'kb', 'mb', 'gb', 'tb', 'pb', 'kib', 'mib', 'gib', 'tib', 'pib', 'all_units'], 'default' => 'gib'],
+            ],
+            'sample' => "1\n500\n1 TB",
+            'example' => [
+                'input' => "1\n500",
+                'output' => "0.9313225746 GiB\n465.6612873 GiB",
+            ],
         ],
     ],
 

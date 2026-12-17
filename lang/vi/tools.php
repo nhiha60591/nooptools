@@ -861,4 +861,123 @@ return [
         ],
     ],
 
+    'length-converter' => [
+        'name' => 'Chuyển đổi độ dài',
+        'title' => 'Chuyển đổi độ dài: mét, feet, inch, dặm và hơn nữa',
+        'description' => 'Chuyển đổi độ dài hệ mét và hệ Anh: milimét, xentimét, mét, kilômét, inch, feet, yard, dặm và hải lý.',
+        'faq' => [
+            ['question' => '1 inch bằng bao nhiêu xentimét?', 'answer' => 'Đúng 2,54 cm. Từ năm 1959, 1 inch được định nghĩa là 25,4 mm.'],
+            ['question' => 'Có thể trộn đơn vị trong một danh sách không?', 'answer' => 'Có. Ghi đơn vị sau số, như 6 ft hoặc 12 in, và dòng đó sẽ được đổi từ đơn vị ấy.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Chuyển đổi khối lượng',
+        'title' => 'Chuyển đổi khối lượng: kilôgam, pound, ounce, stone và hơn nữa',
+        'description' => 'Chuyển đổi khối lượng giữa gam, kilôgam, tấn, ounce, pound, stone, tấn Mỹ, tấn Anh và carat.',
+        'faq' => [
+            ['question' => '1 kilôgam bằng bao nhiêu pound?', 'answer' => 'Khoảng 2,2046. 1 pound đúng bằng 0,45359237 kg.'],
+            ['question' => 'Tấn Mỹ và tấn Anh khác nhau thế nào?', 'answer' => 'Tấn Mỹ (tấn ngắn) là 2.000 lb, khoảng 907 kg. Tấn Anh (tấn dài) là 2.240 lb, khoảng 1.016 kg. Tấn hệ mét là 1.000 kg.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Chuyển đổi thể tích',
+        'title' => 'Chuyển đổi thể tích: lít, gallon, cốc, ounce chất lỏng và hơn nữa',
+        'description' => 'Chuyển đổi thể tích chất lỏng và nấu ăn giữa mililít, lít, mét khối, thìa cà phê, thìa canh, cốc, pint, quart và gallon Mỹ hoặc Anh.',
+        'faq' => [
+            ['question' => 'Gallon Mỹ và gallon Anh có bằng nhau không?', 'answer' => 'Không. Gallon Mỹ khoảng 3,785 L, gallon Anh khoảng 4,546 L. Pint và ounce chất lỏng cũng khác nhau.'],
+            ['question' => 'Dùng loại cốc nào?', 'answer' => 'Cốc đo lường Mỹ, bằng 1/16 gallon Mỹ, khoảng 236,6 mL.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Chuyển đổi diện tích',
+        'title' => 'Chuyển đổi diện tích: mét vuông, feet vuông, mẫu Anh, héc-ta và hơn nữa',
+        'description' => 'Chuyển đổi diện tích giữa milimét, xentimét, mét, kilômét vuông, héc-ta, inch, feet, yard, dặm vuông và mẫu Anh.',
+        'faq' => [
+            ['question' => '1 mét vuông bằng bao nhiêu feet vuông?', 'answer' => 'Khoảng 10,764.'],
+            ['question' => '1 mẫu Anh (acre) rộng bao nhiêu?', 'answer' => '43.560 feet vuông, khoảng 4.047 m² hay 0,405 héc-ta.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Chuyển đổi thời gian',
+        'title' => 'Chuyển đổi đơn vị thời gian: giây, phút, giờ, ngày, năm và hơn nữa',
+        'description' => 'Chuyển đổi khoảng thời gian giữa nano giây, mili giây, giây, phút, giờ, ngày, tuần, tháng, năm, thập kỷ và thế kỷ.',
+        'faq' => [
+            ['question' => 'Một tháng hay một năm được tính là bao lâu?', 'answer' => 'Năm Gregory trung bình 365,2425 ngày, tháng bằng một phần mười hai, khoảng 30,44 ngày. Dùng ngày khi cần khoảng lịch chính xác.'],
+            ['question' => 'Có đổi mốc thời gian sang ngày được không?', 'answer' => 'Hãy dùng công cụ Chuyển đổi Unix timestamp. Công cụ này đổi độ dài thời gian.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Chuyển đổi nhiệt độ',
+        'title' => 'Chuyển đổi nhiệt độ: độ C, độ F, Kelvin và Rankine',
+        'description' => 'Chuyển đổi nhiệt độ giữa độ C, độ F, Kelvin và Rankine.',
+        'faq' => [
+            ['question' => 'Công thức đổi độ C sang độ F là gì?', 'answer' => '°F = °C × 9/5 + 32. Ví dụ, 20 °C là 68 °F.'],
+            ['question' => 'Có đổi được nhiệt độ âm không?', 'answer' => 'Có. Nhập dấu trừ, như -40. Ở -40 độ, thang C và F trùng nhau.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Chuyển đổi tốc độ',
+        'title' => 'Chuyển đổi tốc độ: km/h, mph, m/s, hải lý/giờ và Mach',
+        'description' => 'Chuyển đổi tốc độ giữa mét trên giây, kilômét trên giờ, dặm trên giờ, hải lý trên giờ, feet trên giây và Mach.',
+        'faq' => [
+            ['question' => 'Đổi km/h sang mph thế nào?', 'answer' => 'Chia cho 1,609344. Ví dụ, 100 km/h khoảng 62,14 mph.'],
+            ['question' => 'Mach 1 ở đây là bao nhiêu?', 'answer' => '343 m/s, tốc độ âm thanh trong không khí khô ở 20 °C. Giá trị thực thay đổi theo nhiệt độ và độ cao.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Chuyển đổi dung lượng dữ liệu',
+        'title' => 'Chuyển đổi dung lượng: byte, KB, MB, GB, TB và GiB',
+        'description' => 'Chuyển đổi kích thước tệp và ổ đĩa giữa bit, byte, kilobyte, megabyte, gigabyte, terabyte và các dạng nhị phân KiB, MiB, GiB, TiB.',
+        'faq' => [
+            ['question' => 'Sao ổ 1 TB chỉ hiện khoảng 931 GB?', 'answer' => 'Nhà sản xuất dùng đơn vị thập phân (1 TB = 10¹² byte), còn nhiều hệ điều hành hiển thị đơn vị nhị phân (1 TiB = 2⁴⁰ byte). 1 TB khoảng 0,909 TiB, hiển thị là "931 GB".'],
+            ['question' => 'b và B khác nhau thế nào?', 'answer' => 'b thường là bit, B hoa là byte, bằng 8 bit. Tốc độ mạng thường tính bằng bit.'],
+        ],
+        'labels' => [
+            'invalid' => 'Không phải số: :value',
+            'invalid_unit' => 'Đơn vị không xác định: :value',
+            'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
 ];

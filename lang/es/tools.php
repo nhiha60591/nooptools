@@ -861,4 +861,123 @@ return [
         ],
     ],
 
+    'length-converter' => [
+        'name' => 'Conversor de longitud',
+        'title' => 'Conversor de longitud: metros, pies, pulgadas, millas y más',
+        'description' => 'Convierte longitudes métricas e imperiales: milímetros, centímetros, metros, kilómetros, pulgadas, pies, yardas, millas y millas náuticas.',
+        'faq' => [
+            ['question' => '¿Cuántos centímetros tiene una pulgada?', 'answer' => 'Exactamente 2,54. La pulgada se define como 25,4 mm desde 1959.'],
+            ['question' => '¿Puedo mezclar unidades en una lista?', 'answer' => 'Sí. Escribe una unidad tras el número, como 6 ft o 12 in, y esa línea se convierte desde esa unidad.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Conversor de peso',
+        'title' => 'Conversor de peso: kilogramos, libras, onzas, stones y más',
+        'description' => 'Convierte peso y masa entre gramos, kilogramos, toneladas, onzas, libras, stones, toneladas de EE. UU. y del R. U. y quilates.',
+        'faq' => [
+            ['question' => '¿Cuántas libras tiene un kilogramo?', 'answer' => 'Unas 2,2046. Una libra es exactamente 0,45359237 kg.'],
+            ['question' => '¿Qué diferencia hay entre la tonelada corta y la larga?', 'answer' => 'La tonelada corta (EE. UU.) son 2000 lb, unos 907 kg. La larga (R. U.) son 2240 lb, unos 1016 kg. La tonelada métrica son 1000 kg.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Conversor de volumen',
+        'title' => 'Conversor de volumen: litros, galones, tazas, onzas líquidas y más',
+        'description' => 'Convierte volúmenes de líquidos y de cocina entre mililitros, litros, metros cúbicos, cucharaditas, cucharadas, tazas, pintas, cuartos y galones de EE. UU. o del R. U.',
+        'faq' => [
+            ['question' => '¿Son iguales los galones de EE. UU. y del R. U.?', 'answer' => 'No. El galón estadounidense son unos 3,785 L y el imperial unos 4,546 L. Las pintas y las onzas líquidas también difieren.'],
+            ['question' => '¿Qué taza se usa?', 'answer' => 'La taza estadounidense, 1/16 de galón de EE. UU., unos 236,6 mL.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Conversor de área',
+        'title' => 'Conversor de área: metros cuadrados, pies cuadrados, acres, hectáreas y más',
+        'description' => 'Convierte superficies entre milímetros, centímetros, metros y kilómetros cuadrados, hectáreas, pulgadas, pies, yardas y millas cuadradas, y acres.',
+        'faq' => [
+            ['question' => '¿Cuántos pies cuadrados tiene un metro cuadrado?', 'answer' => 'Unos 10,764.'],
+            ['question' => '¿Cuánto mide un acre?', 'answer' => '43 560 pies cuadrados, unos 4047 m² o 0,405 hectáreas.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Conversor de tiempo',
+        'title' => 'Conversor de unidades de tiempo: segundos, minutos, horas, días, años y más',
+        'description' => 'Convierte duraciones entre nanosegundos, milisegundos, segundos, minutos, horas, días, semanas, meses, años, décadas y siglos.',
+        'faq' => [
+            ['question' => '¿Cuánto dura un mes o un año aquí?', 'answer' => 'Un año gregoriano medio de 365,2425 días, y un mes de la doceava parte, unos 30,44 días. Usa días para periodos exactos del calendario.'],
+            ['question' => '¿Puedo convertir una marca de tiempo en una fecha?', 'answer' => 'Para eso usa el Conversor de marcas de tiempo Unix. Esta herramienta convierte duraciones.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Conversor de temperatura',
+        'title' => 'Conversor de temperatura: Celsius, Fahrenheit, Kelvin y Rankine',
+        'description' => 'Convierte temperaturas entre Celsius, Fahrenheit, Kelvin y Rankine.',
+        'faq' => [
+            ['question' => '¿Cuál es la fórmula de Celsius a Fahrenheit?', 'answer' => '°F = °C × 9/5 + 32. Por ejemplo, 20 °C son 68 °F.'],
+            ['question' => '¿Puedo convertir temperaturas negativas?', 'answer' => 'Sí. Escribe un signo menos, como -40. A -40 las escalas Celsius y Fahrenheit coinciden.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Conversor de velocidad',
+        'title' => 'Conversor de velocidad: km/h, mph, m/s, nudos y Mach',
+        'description' => 'Convierte velocidades entre metros por segundo, kilómetros por hora, millas por hora, nudos, pies por segundo y Mach.',
+        'faq' => [
+            ['question' => '¿Cómo paso de km/h a mph?', 'answer' => 'Divide entre 1,609344. Por ejemplo, 100 km/h son unas 62,14 mph.'],
+            ['question' => '¿Qué velocidad es Mach 1 aquí?', 'answer' => '343 m/s, la velocidad del sonido en aire seco a 20 °C. El valor real cambia con la temperatura y la altitud.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Conversor de almacenamiento de datos',
+        'title' => 'Conversor de almacenamiento: bytes, KB, MB, GB, TB y GiB',
+        'description' => 'Convierte tamaños de archivos y discos entre bits, bytes, kilobytes, megabytes, gigabytes y terabytes, y sus versiones binarias KiB, MiB, GiB y TiB.',
+        'faq' => [
+            ['question' => '¿Por qué mi disco de 1 TB muestra unos 931 GB?', 'answer' => 'Los fabricantes usan unidades decimales (1 TB = 10¹² bytes) y muchos sistemas muestran unidades binarias (1 TiB = 2⁴⁰ bytes). 1 TB son unos 0,909 TiB, que se muestran como «931 GB».'],
+            ['question' => '¿Qué diferencia hay entre b y B?', 'answer' => 'La b minúscula es un bit y la B mayúscula un byte, que son 8 bits. Las velocidades de red suelen darse en bits.'],
+        ],
+        'labels' => [
+            'invalid' => 'No es un número: :value',
+            'invalid_unit' => 'Unidad desconocida: :value',
+            'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
 ];

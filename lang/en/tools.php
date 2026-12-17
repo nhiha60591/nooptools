@@ -866,4 +866,123 @@ return [
         ],
     ],
 
+    'length-converter' => [
+        'name' => 'Length Converter',
+        'title' => 'Length Converter: Meters, Feet, Inches, Miles & More',
+        'description' => 'Convert between metric and imperial lengths: millimeters, centimeters, meters, kilometers, inches, feet, yards, miles and nautical miles.',
+        'faq' => [
+            ['question' => 'How many centimeters are in an inch?', 'answer' => 'Exactly 2.54. An inch has been defined as 25.4 mm since 1959.'],
+            ['question' => 'Can I mix units in one list?', 'answer' => 'Yes. Add a unit after a number, like 6 ft or 12 in, and that line is converted from that unit.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Weight Converter',
+        'title' => 'Weight Converter: Kilograms, Pounds, Ounces, Stones & More',
+        'description' => 'Convert weight and mass between grams, kilograms, tonnes, ounces, pounds, stones, US and UK tons and carats.',
+        'faq' => [
+            ['question' => 'How many pounds are in a kilogram?', 'answer' => 'About 2.2046. A pound is exactly 0.45359237 kg.'],
+            ['question' => 'What is the difference between a US ton and a UK ton?', 'answer' => 'A US (short) ton is 2,000 lb, about 907 kg. A UK (long) ton is 2,240 lb, about 1,016 kg. A metric tonne is 1,000 kg.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Volume Converter',
+        'title' => 'Volume Converter: Liters, Gallons, Cups, Fluid Ounces & More',
+        'description' => 'Convert liquid and cooking volumes between milliliters, liters, cubic meters, teaspoons, tablespoons, cups, pints, quarts and US or UK gallons.',
+        'faq' => [
+            ['question' => 'Are US and UK gallons the same?', 'answer' => 'No. A US gallon is about 3.785 L and a UK (imperial) gallon is about 4.546 L. Pints and fluid ounces differ too, so pick the right one.'],
+            ['question' => 'Which cup is used?', 'answer' => 'The US customary cup, 1/16 of a US gallon, about 236.6 mL.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Area Converter',
+        'title' => 'Area Converter: Square Meters, Square Feet, Acres, Hectares & More',
+        'description' => 'Convert area between square millimeters, centimeters, meters and kilometers, hectares, square inches, feet, yards and miles, and acres.',
+        'faq' => [
+            ['question' => 'How many square feet are in a square meter?', 'answer' => 'About 10.764.'],
+            ['question' => 'How big is an acre?', 'answer' => '43,560 square feet, about 4,047 m² or 0.405 hectares.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Time Converter',
+        'title' => 'Time Unit Converter: Seconds, Minutes, Hours, Days, Years & More',
+        'description' => 'Convert durations between nanoseconds, milliseconds, seconds, minutes, hours, days, weeks, months, years, decades and centuries.',
+        'faq' => [
+            ['question' => 'How long is a month or a year here?', 'answer' => 'An average Gregorian year of 365.2425 days, and a month of one twelfth of that, about 30.44 days. Use days for exact calendar spans.'],
+            ['question' => 'Can I convert a timestamp to a date?', 'answer' => 'Use the Unix Timestamp Converter for that. This tool converts lengths of time.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Temperature Converter',
+        'title' => 'Temperature Converter: Celsius, Fahrenheit, Kelvin & Rankine',
+        'description' => 'Convert temperatures between Celsius, Fahrenheit, Kelvin and Rankine.',
+        'faq' => [
+            ['question' => 'What is the formula for Celsius to Fahrenheit?', 'answer' => '°F = °C × 9/5 + 32. For example, 20 °C is 68 °F.'],
+            ['question' => 'Can I convert negative temperatures?', 'answer' => 'Yes. Enter a minus sign, like -40. At -40 the Celsius and Fahrenheit scales meet.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Speed Converter',
+        'title' => 'Speed Converter: km/h, mph, m/s, Knots & Mach',
+        'description' => 'Convert speed between meters per second, kilometers per hour, miles per hour, knots, feet per second and Mach.',
+        'faq' => [
+            ['question' => 'How do I convert km/h to mph?', 'answer' => 'Divide by 1.609344. For example, 100 km/h is about 62.14 mph.'],
+            ['question' => 'What speed is Mach 1 here?', 'answer' => '343 m/s, the speed of sound in dry air at 20 °C. The real value changes with temperature and altitude.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Data Storage Converter',
+        'title' => 'Data Storage Converter: Bytes, KB, MB, GB, TB & GiB',
+        'description' => 'Convert file and disk sizes between bits, bytes, kilobytes, megabytes, gigabytes and terabytes, and their binary versions KiB, MiB, GiB and TiB.',
+        'faq' => [
+            ['question' => 'Why does my 1 TB drive show about 931 GB?', 'answer' => 'Drive makers use decimal units (1 TB = 10¹² bytes) and many systems show binary units (1 TiB = 2⁴⁰ bytes). 1 TB is about 0.909 TiB, shown as "931 GB".'],
+            ['question' => 'What is the difference between b and B?', 'answer' => 'A lowercase b is a bit and an uppercase B is a byte, which is 8 bits. Network speeds are usually in bits.'],
+        ],
+        'labels' => [
+            'invalid' => 'Not a number: :value',
+            'invalid_unit' => 'Unknown unit: :value',
+            'unknown_unit' => 'Choose a unit to convert from and to',
+        ],
+    ],
 ];

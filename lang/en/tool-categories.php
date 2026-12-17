@@ -7,7 +7,11 @@ return [
     ],
     'converters' => [
         'name' => 'Converters',
-        'description' => 'Convert data formats, tables, units, colors, numbers, timestamps and text cases.',
+        'description' => 'Convert data formats, tables, colors, numbers and text cases.',
+    ],
+    'units' => [
+        'name' => 'Unit converters',
+        'description' => 'Convert length, weight, volume, area, time, temperature, speed, data sizes, timestamps and CSS units.',
     ],
     'encoders' => [
         'name' => 'Encoders & decoders',

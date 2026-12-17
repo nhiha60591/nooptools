@@ -7,7 +7,11 @@ return [
     ],
     'converters' => [
         'name' => 'Conversores',
-        'description' => 'Convierte formatos de datos, tablas, unidades, colores, números, marcas de tiempo y mayúsculas.',
+        'description' => 'Convierte formatos de datos, tablas, colores, números y mayúsculas.',
+    ],
+    'units' => [
+        'name' => 'Conversores de unidades',
+        'description' => 'Convierte longitud, peso, volumen, área, tiempo, temperatura, velocidad, tamaños de datos, marcas de tiempo y unidades CSS.',
     ],
     'encoders' => [
         'name' => 'Codificadores y decodificadores',

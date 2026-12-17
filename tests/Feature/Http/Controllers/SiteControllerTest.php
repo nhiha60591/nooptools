@@ -41,6 +41,12 @@ describe('category', function () {
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'image-to-base64', 'base64-to-image', 'binary-to-text', 'encrypt-decrypt', 'url-encoder', 'jwt-decoder', 'json-multiline-string']);
     });
 
+    it('groups the unit converters in their own category', function () {
+        $this->get('/en/units')
+            ->assertOk()
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['rem-to-px', 'timestamp-converter', 'inches-to-pixels', 'length-converter', 'weight-converter', 'volume-converter', 'area-converter', 'time-converter', 'temperature-converter', 'speed-converter', 'data-storage-converter']);
+    });
+
     it('returns 404 for an unknown category', function () {
         $this->get('/en/not-a-category')->assertNotFound();
     });
