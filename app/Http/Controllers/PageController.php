@@ -43,7 +43,7 @@ class PageController extends Controller
         return view('site.page', [
             'title' => $title,
             'description' => $description,
-            'updated' => $updatedAt === null ? null : Carbon::parse($updatedAt)->locale(app()->getLocale())->isoFormat('LL'),
+            'updated' => $updatedAt === null ? null : Carbon::parse($updatedAt)->settings(['locale' => app()->getLocale()])->isoFormat('LL'),
             'contentView' => "site.pages.{$page}.".app()->getLocale(),
             'alternates' => LocalizedUrls::for("site.{$page}"),
             'contactEmail' => config('app.contact_email'),
