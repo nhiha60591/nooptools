@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Vithibiti na vikagua',
+        'description' => 'Panga, tazama na thibitisha JSON, XML, HTML, CSS, SQL, TOML, JavaScript na Lua.',
+    ],
+
+    'converters' => [
+        'name' => 'Vibadilishi',
+        'description' => 'Badilisha miundo ya data, jedwali, rangi, namba na mitindo ya herufi.',
+    ],
+
+    'units' => [
+        'name' => 'Vibadilishi vya vipimo',
+        'description' => 'Badilisha urefu, uzito, ujazo, eneo, muda, joto, kasi, ukubwa wa data, muhuri wa muda na vipimo vya CSS.',
+    ],
+
+    'encoders' => [
+        'name' => 'Visimbaji na vifafanuzi',
+        'description' => 'Simba, fafanua na fiche: Base64, picha, URL, binary, JWT na mifuatano ya JSON.',
+    ],
+
+    'generators' => [
+        'name' => 'Vizalishi',
+        'description' => 'Zalisha UUID, hashi, nywila, majina ya watumiaji na rangi.',
+    ],
+
+    'text' => [
+        'name' => 'Zana za maandishi',
+        'description' => 'Hesabu maneno, angalia urahisi wa kusoma, andika namba kwa maneno na upange mtindo wa maandishi.',
+    ],
+
+    'fun' => [
+        'name' => 'Vizalishi vya burudani',
+        'description' => 'Majina, maneno, mambo ya kujua, methali, changamoto na mawazo mengine ya michezo na hadithi kwa nasibu.',
+    ],
+];

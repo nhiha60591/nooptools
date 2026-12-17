@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => '格式化與驗證工具',
+        'description' => '格式化、檢視並驗證 JSON、XML、HTML、CSS、SQL、TOML、JavaScript 和 Lua。',
+    ],
+
+    'converters' => [
+        'name' => '轉換工具',
+        'description' => '轉換資料格式、表格、顏色、數字和文字大小寫。',
+    ],
+
+    'units' => [
+        'name' => '單位換算工具',
+        'description' => '換算長度、重量、容量、面積、時間、溫度、速度、資料大小、時間戳記和 CSS 單位。',
+    ],
+
+    'encoders' => [
+        'name' => '編碼與解碼工具',
+        'description' => '編碼、解碼與加密：Base64、圖片、網址、二進位、JWT 和 JSON 字串。',
+    ],
+
+    'generators' => [
+        'name' => '產生器',
+        'description' => '產生 UUID、雜湊值、密碼、使用者名稱和顏色。',
+    ],
+
+    'text' => [
+        'name' => '文字工具',
+        'description' => '計算字數、檢查可讀性、將數字拼寫成文字並調整文字風格。',
+    ],
+
+    'fun' => [
+        'name' => '趣味產生器',
+        'description' => '隨機姓名、單字、冷知識、諺語、挑戰和其他適用於遊戲與故事的靈感。',
+    ],
+];

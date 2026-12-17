@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter a validátor online',
+        'description' => 'Formátujte, validujte, minifikujte a řaďte JSON. Chyby zobrazují přesný řádek a sloupec.',
+        'faq' => [
+            [
+                'question' => 'Odesílá se mé JSON na server?',
+                'answer' => 'Ne. Formátování i validace běží výhradně ve vašem prohlížeči.',
+            ],
+            [
+                'question' => 'Mohu JSON také minifikovat?',
+                'answer' => 'Ano. Nastavte Režim na Minifikovat a odstraní se všechny bílé znaky.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný JSON',
+            'location' => 'řádek :line, sloupec :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'Prohlížeč JSON online - prohlížejte JSON jako strom',
+        'description' => 'Zobrazte JSON jako rozbalovací strom. Vyhledávejte klíče a hodnoty a kopírujte cestu k libovolnému uzlu.',
+        'faq' => [
+            [
+                'question' => 'Odesílá se mé JSON na server?',
+                'answer' => 'Ne. JSON se zpracuje a vykreslí jako strom výhradně ve vašem prohlížeči.',
+            ],
+            [
+                'question' => 'Jak získám cestu k hodnotě?',
+                'answer' => 'Klikněte na libovolný řádek stromu. Jeho cesta, například $.users[0].name, se zobrazí pod stromem s tlačítkem pro kopírování.',
+            ],
+            [
+                'question' => 'Dokáže otevřít velké soubory?',
+                'answer' => 'Ano. Zpočátku se vykreslí jen první úrovně a hlubší úrovně se vykreslí až při jejich otevření, takže velké dokumenty zůstanou rychlé.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný JSON',
+            'location' => 'řádek :line, sloupec :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'Formátovač a zvýrazňovač XML online',
+        'description' => 'Formátujte a validujte XML s odsazením podle vaší volby.',
+        'faq' => [
+            [
+                'question' => 'Kontroluje můj XML validitu?',
+                'answer' => 'Ano. XML parser vašeho prohlížeče dokument zkontroluje a zobrazí první chybu.',
+            ],
+            [
+                'question' => 'Zachovávají se komentáře a CDATA?',
+                'answer' => 'Ano. Komentáře, sekce CDATA i instrukce pro zpracování se zachovají beze změny.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'Formátovač a zvýrazňovač SQL online',
+        'description' => 'Formátujte SQL dotazy pro MySQL, PostgreSQL, SQLite, SQL Server a Oracle.',
+        'faq' => [
+            [
+                'question' => 'Které dialekty SQL jsou podporovány?',
+                'answer' => 'Standardní SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) a Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Spouští se můj dotaz?',
+                'answer' => 'Ne. Dotaz se pouze přeformátuje ve vašem prohlížeči a nikdy se neprovede.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL se nepodařilo naformátovat',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'Zvýrazňovač HTML, CSS a JavaScriptu online',
+        'description' => 'Zpřehledněte zminifikovaný nebo nepřehledný kód HTML, CSS a JavaScriptu.',
+        'faq' => [
+            [
+                'question' => 'Umí zrušit minifikaci kódu?',
+                'answer' => 'Ano. Vložte minifikovaný kód a ten se znovu odsadí do čitelných řádků.',
+            ],
+            [
+                'question' => 'Mění se tím, jak můj kód funguje?',
+                'answer' => 'Ne. Mění se pouze mezery a zalomení řádků.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML a CSV převodník',
+        'title' => 'Převod JSON do YAML, XML, CSV nebo TOML online',
+        'description' => 'Převod dat mezi JSON, YAML, XML, CSV a TOML v libovolném směru.',
+        'faq' => [
+            [
+                'question' => 'Jak se vnořené objekty zapisují do CSV?',
+                'answer' => 'Každý řádek musí být objekt. Vnořené hodnoty se zapisují jako text JSON do své buňky.',
+            ],
+            [
+                'question' => 'Jak se XML mapuje na JSON?',
+                'answer' => 'Atributy se stanou klíči začínajícími na @, opakované elementy se změní na pole a smíšený text jde do #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Neplatný vstup',
+            'xml_unsupported' => 'Vstup XML vyžaduje prohlížeč s podporou DOMParser.',
+            'csv_needs_rows' => 'Výstup CSV vyžaduje seznam objektů, například [{"id": 1}].',
+            'row' => 'řádek :row',
+            'toml_needs_table' => 'Výstup TOML vyžaduje na nejvyšší úrovni objekt JSON, například {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown do HTML',
+        'title' => 'Převodník Markdown do HTML s živým náhledem',
+        'description' => 'Převod Markdownu s příchutí GitHub do HTML a zobrazení výsledku v náhledu.',
+        'faq' => [
+            [
+                'question' => 'Jaká varianta Markdownu se používá?',
+                'answer' => 'Markdown s příchutí GitHub, včetně tabulek, seznamů úkolů a ohraničených bloků kódu.',
+            ],
+            [
+                'question' => 'Je náhled bezpečný?',
+                'answer' => 'Ano. Náhled se zobrazuje v sandboxu, kde nelze spouštět skripty.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML do Markdownu',
+        'title' => 'Převodník HTML do Markdownu online',
+        'description' => 'Převod HTML na čistý CommonMark nebo Markdown s příchutí GitHub přímo v prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Jaký je rozdíl mezi CommonMarkem a GFM?',
+                'answer' => 'CommonMark je přísný standard Markdownu. GitHub Flavored Markdown na něm staví a přidává tabulky, přeškrtnutí a seznamy úkolů. V režimu CommonMark se tabulky a přeškrtnutí ponechávají jako HTML, což CommonMark umožňuje.',
+            ],
+            [
+                'question' => 'Převádějí se skripty a styly?',
+                'answer' => 'Ne. Elementy script, style a form se odstraňují, protože Markdown pro ně nemá ekvivalent.',
+            ],
+            [
+                'question' => 'Mohu převést Markdown zpět do HTML?',
+                'answer' => 'Ano. Použijte převodník Markdown do HTML, který navíc zobrazuje živý náhled.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Převodník Unix timestampu',
+        'title' => 'Převodník Unix timestampu na datum',
+        'description' => 'Převod Unix timestampů na data a dat na timestampy v UTC i ve vašem časovém pásmu.',
+        'faq' => [
+            [
+                'question' => 'Sekundy, nebo milisekundy?',
+                'answer' => 'Obojí. Čísla s 12 a více číslicemi se čtou jako milisekundy.',
+            ],
+            [
+                'question' => 'Jaké formáty data mohu zadat?',
+                'answer' => 'ISO 8601, například 2026-01-31T09:00:00Z, a většinu běžných formátů data.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Zadejte Unix timestamp nebo datum.',
+            'unix_seconds' => 'Unixové sekundy',
+            'unix_milliseconds' => 'Unix milisekundy',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Místní (:zone)',
+            'relative' => 'Relativní',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Převodník barev',
+        'title' => 'Převodník barev: HEX, RGB, HSL a OKLCH',
+        'description' => 'Převádějte barvy mezi formáty HEX, RGB, HSL a OKLCH, včetně průhlednosti.',
+        'faq' => [
+            [
+                'question' => 'Jaké vstupní formáty fungují?',
+                'answer' => 'HEX (#rgb, #rrggbb, s alfa kanálem), rgb(), hsl() a oklch() v moderní nebo čárkové syntaxi.',
+            ],
+            [
+                'question' => 'Co je OKLCH?',
+                'answer' => 'Barevný prostor, ve kterém stejné změny vypadají lidskému oku stejně odlišně. Podporují ho všechny moderní prohlížeče.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Barva nebyla rozpoznána. Použijte HEX, rgb(), hsl() nebo oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Převodník velikosti písmen',
+        'title' => 'Převodník velikosti písmen: camelCase, snake_case, kebab-case',
+        'description' => 'Převádějte text do formátů camelCase, PascalCase, snake_case, kebab-case, Title Case a dalších.',
+        'faq' => [
+            [
+                'question' => 'Mohu převést více řádků najednou?',
+                'answer' => 'Ano. Každý řádek se převede samostatně.',
+            ],
+            [
+                'question' => 'Zpracovávají se zkratky?',
+                'answer' => 'Ano. Výrazy „getUserByID“ a „HTTPResponse“ se rozdělí na správná slova.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 kódování a dekódování',
+        'title' => 'Kodér a dekodér Base64 online',
+        'description' => 'Kódujte text do Base64 nebo dekódujte Base64 zpět na text, s plnou podporou UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Co je Base64 bezpečné pro URL?',
+                'answer' => 'Používá znaky - a _ místo + a / a vynechává výplňový znak =, takže se hodí do URL adres.',
+            ],
+            [
+                'question' => 'Podporuje emotikony a diakritiku?',
+                'answer' => 'Ano. Text se nejprve zakóduje do UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný Base64 nebo výsledek není text v UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'Kódování a dekódování URL',
+        'title' => 'Kodér a dekodér URL online',
+        'description' => 'Procentuálně kódujte nebo dekódujte URL adresy a hodnoty v řetězci dotazu.',
+        'faq' => [
+            [
+                'question' => 'Součást URL, nebo celá URL?',
+                'answer' => 'Součást URL kóduje také znaky jako / ? & =. Celá URL je ponechá, aby adresa dál fungovala.',
+            ],
+            [
+                'question' => 'Dekóduje se znak + jako mezera?',
+                'answer' => 'Ano, při dekódování části URL, jako u dat z HTML formulářů.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatné procentuální kódování na řádku :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'Dekodér JWT',
+        'title' => 'Dekodér JWT: čtení tvrzení JSON Web Token',
+        'description' => 'Dekódujte JSON Web Token a přečtěte si jeho hlavičku, obsah (payload) a dobu platnosti.',
+        'faq' => [
+            [
+                'question' => 'Je bezpečné sem vložit token?',
+                'answer' => 'Token se dekóduje pouze ve vašem prohlížeči. Přesto se vyhněte sdílení živých produkčních tokenů.',
+            ],
+            [
+                'question' => 'Ověřuje podpis?',
+                'answer' => 'Ne. Ověření vyžaduje tajný klíč nebo veřejný klíč, které by nikdy neměly opustit váš server.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT se skládá ze tří částí oddělených tečkami.',
+            'invalid_part' => 'Nepodařilo se dekódovat: :part.',
+            'header' => 'Hlavička',
+            'payload' => 'Payload',
+            'claims' => 'Časové údaje',
+            'issued_at' => 'Vydáno',
+            'not_before' => 'Neplatné před',
+            'expires_at' => 'Vyprší',
+            'expired' => 'vypršel',
+            'not_expired' => 'stále platný',
+            'signature_note' => 'Podpis neověřen: ověření vyžaduje tajný klíč nebo veřejný klíč.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID a ULID generátor',
+        'title' => 'Generátor UUID v4, UUID v7 a ULID',
+        'description' => 'Generujte náhodné hodnoty UUID v4, časově seřaditelné UUID v7 a ULID hromadně.',
+        'faq' => [
+            [
+                'question' => 'Kterou verzi mám použít?',
+                'answer' => 'UUID v7 a ULID se řadí podle času vzniku, což se hodí pro databázové klíče. UUID v4 je zcela náhodné.',
+            ],
+            [
+                'question' => 'Jsou dostatečně náhodné?',
+                'answer' => 'Ano. Používají kryptograficky bezpečný generátor náhodných čísel vašeho prohlížeče.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Generátor hashů',
+        'title' => 'Generátor MD5, SHA-1, SHA-256 a SHA-512 hashů',
+        'description' => 'Generujte hashe MD5, SHA-1, SHA-256, SHA-384 a SHA-512 z libovolného textu.',
+        'faq' => [
+            [
+                'question' => 'Můžu hashovat hesla tímto nástrojem?',
+                'answer' => 'Hesla neukládejte jako prosté hashe. Použijte raději bcrypt nebo Argon2 na svém serveru.',
+            ],
+            [
+                'question' => 'Je MD5 ještě bezpečné?',
+                'answer' => 'Jen pro kontrolní součty. MD5 a SHA-1 jsou pro bezpečnostní účely prolomené.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hashe SHA vyžadují zabezpečené (HTTPS) připojení. Otevřete tuto stránku přes HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Počítadlo slov a znaků',
+        'title' => 'Počítadlo slov a znaků online',
+        'description' => 'Počítejte slova, znaky, věty, odstavce a dobu čtení v libovolném jazyce.',
+        'faq' => [
+            [
+                'question' => 'Počítá japonská nebo čínská slova?',
+                'answer' => 'Ano. Slova se rozpoznávají pomocí segmentace textu podle jazyka, kterou podporuje váš prohlížeč.',
+            ],
+            [
+                'question' => 'Jak se počítá doba čtení?',
+                'answer' => 'Při rychlosti 200 slov za minutu, zaokrouhleno nahoru.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Slova',
+            'characters' => 'Znaky',
+            'characters_no_spaces' => 'Znaky bez mezer',
+            'sentences' => 'Věty',
+            'paragraphs' => 'Odstavce',
+            'lines' => 'Řádky',
+            'reading_time' => 'Doba čtení',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML prohlížeč',
+        'title' => 'Online XML prohlížeč – procházejte XML jako strom',
+        'description' => 'Zobrazte XML jako rozbalitelný strom s atributy, vyhledáváním a cestami k uzlům. Umí také formátovat a ověřovat.',
+        'faq' => [
+            [
+                'question' => 'Odesílá se můj XML na server?',
+                'answer' => 'Ne. XML se zpracuje a vykreslí jako strom přímo ve vašem prohlížeči.',
+            ],
+            [
+                'question' => 'Jak se zobrazují atributy?',
+                'answer' => 'Atributy se zobrazují jako klíče začínající znakem @, například @id. Text smíšený s podřízenými prvky se zobrazí jako #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatné XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML prohlížeč',
+        'title' => 'Online HTML prohlížeč – náhled a úprava HTML',
+        'description' => 'Vložte HTML a zobrazí se jeho náhled a úhledně odsazený kód. Skripty jsou blokovány, takže náhled je bezpečný.',
+        'faq' => [
+            [
+                'question' => 'Spouští se JavaScript v mém HTML?',
+                'answer' => 'Ne. Náhled je v izolovaném rámci s vypnutými skripty, takže vložený kód nemůže běžet ani se nemůže dostat na tuto stránku.',
+            ],
+            [
+                'question' => 'Nahrává se můj HTML kód na server?',
+                'answer' => 'Ne. Formátování i náhled probíhají ve vašem prohlížeči.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS validátor',
+        'title' => 'Online CSS validátor – kontrola CSS na chyby',
+        'description' => 'Najděte neznámé vlastnosti, neplatné hodnoty, chybné selektory a neuzavřené složené závorky, včetně čísel řádků.',
+        'faq' => [
+            [
+                'question' => 'Podle čeho validátor rozhoduje, co je platné?',
+                'answer' => 'Využívá CSS engine vašeho prohlížeče. Vlastnost nebo hodnota, kterou prohlížeč nepodporuje, se nahlásí, takže výsledky odpovídají moderním prohlížečům.',
+            ],
+            [
+                'question' => 'Proč je vlastnost s prefixem výrobce označena?',
+                'answer' => 'Prefixy jako -moz- fungují jen v jednom prohlížeči. Pokud je váš prohlížeč neznává, zobrazí se seznam, abyste si ověřili, zda ještě jsou potřeba.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč nedokáže zkontrolovat CSS.',
+            'missing_colon' => 'Očekáváno „vlastnost: hodnota“, ale nalezeno „:text“',
+            'empty_value' => '„:property“ nemá hodnotu',
+            'unknown_property' => 'Neznámá vlastnost „:property“',
+            'unknown_vendor_property' => 'Vlastnost s prefixem výrobce „:property“ tento prohlížeč nepodporuje',
+            'invalid_value' => 'Neplatná hodnota pro „:property“: :value',
+            'unknown_at_rule' => 'Neznámé pravidlo at-rule :name',
+            'missing_selector' => 'Pravidlu chybí selektor',
+            'invalid_selector' => 'Neplatný selektor „:selector“',
+            'unexpected_brace' => 'Neočekávaná „}“ bez otevřeného bloku',
+            'unexpected_text' => 'Neočekávaný text „:text“',
+            'unclosed_block' => 'Blok otevřený zde není nikdy uzavřen',
+            'valid' => 'Nebyly nalezeny žádné chyby.',
+            'summary' => ':rules pravidel a :declarations deklarací zkontrolováno.',
+            'found' => 'Nalezeno problémů: :count',
+            'line' => 'Řádek :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel na HTML tabulku',
+        'title' => 'Převodník Excelu na HTML tabulku online',
+        'description' => 'Vložte buňky z Excelu nebo Google Sheets, případně CSV, a získejte čistou HTML tabulku s živým náhledem.',
+        'faq' => [
+            [
+                'question' => 'Mohu nahrát soubor .xlsx?',
+                'answer' => 'Ne přímo. Vyberte buňky v Excelu, zkopírujte je a vložte sem. Můžete také otevřít soubor CSV.',
+            ],
+            [
+                'question' => 'Je HTML escapované?',
+                'answer' => 'Ano. Znaky jako < a & ve vašich buňkách jsou escapovány, takže tabulka zobrazuje přesně to, co jste vložili.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nenalezeny žádné řádky',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Převodník číselných soustav',
+        'title' => 'Hex na decimální, decimální na hex a binární převodník',
+        'description' => 'Převádějte čísla mezi desítkovou, šestnáctkovou, binární a osmičkovou soustavou. Zvládne velmi velká i záporná čísla.',
+        'faq' => [
+            [
+                'question' => 'Jak pozná, jakou soustavu jsem zadal?',
+                'answer' => 'Použijte předponu: 0x pro hex, 0b pro binární, 0o pro osmičkovou. Bez předpony znamenají pouze číslice desítkovou soustavu a písmena A–F šestnáctkovou. Soustavu můžete také zvolit v poli Z.',
+            ],
+            [
+                'question' => 'Existuje limit velikosti?',
+                'answer' => 'Žádný prakticky neexistuje. Čísla se zpracovávají jako velká celá čísla, takže se zachovává každá číslice.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatné číslo: :value',
+            'decimal' => 'Desítková',
+            'hex' => 'Šestnáctková',
+            'binary' => 'Binární',
+            'octal' => 'Osmičková',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Převodník REM na PX',
+        'title' => 'Převodník REM na PX a PX na REM',
+        'description' => 'Převádějte rem na px a px na rem s libovolnou základní velikostí písma. Funguje na jednotlivé hodnoty i na celé bloky CSS.',
+        'faq' => [
+            [
+                'question' => 'Jakou základní velikost písma mám použít?',
+                'answer' => 'Prohlížeče používají výchozí hodnotu 16px, takže 1rem = 16px. Změňte ji, pokud váš web nastavuje jinou velikost písma na prvku html.',
+            ],
+            [
+                'question' => 'Mohu vložit CSS?',
+                'answer' => 'Ano. Každá hodnota rem (nebo px, při převodu opačným směrem) v textu se převede a zbytek zůstane zachován.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Základní velikost písma musí být větší než 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Generátor odstínů barev',
+        'title' => 'Odstíny, tóny a půltóny barvy z HEX',
+        'description' => 'Vytvořte světlejší tóny, tmavší odstíny a tlumené varianty libovolné barvy HEX, RGB nebo HSL po krocích 10 %. Kliknutím na vzorek jej zkopírujete.',
+        'faq' => [
+            [
+                'question' => 'Jaký je rozdíl mezi světlejšími tóny, odstíny a tlumenými variantami?',
+                'answer' => 'Světlejší tón přidává bílou, odstín přidává černou a tlumená varianta přidává šedou. Každý řádek přechází od vaší barvy k čisté směsi po krocích 10 %.',
+            ],
+            [
+                'question' => 'Jaké formáty barev mohu zadat?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() a oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatná barva. Zkuste #3b82f6, rgb(59 130 246) nebo hsl(217 91% 60%).',
+            'tints' => 'Světlejší tóny',
+            'shades' => 'Odstíny',
+            'tones' => 'Odstíny',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Obrázek na Base64',
+        'title' => 'Převodník obrázku na Base64 online',
+        'description' => 'Převeďte obrázek na datovou URL Base64, CSS pozadí, HTML značku img nebo Markdown. Funguje offline.',
+        'faq' => [
+            [
+                'question' => 'Je můj obrázek nahráván?',
+                'answer' => 'Ne. Soubor načte váš prohlížeč a nikdy neopustí vaše zařízení.',
+            ],
+            [
+                'question' => 'Kdy má smysl vložit obrázek jako Base64?',
+                'answer' => 'U malých ikon a obrázků, abyste ušetřili požadavek. Base64 je přibližně o třetinu větší než soubor, takže u velkých obrázků dál používejte běžné soubory.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tento soubor nelze načíst jako obrázek',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 na obrázek',
+        'title' => 'Dekodér Base64 na obrázek online',
+        'description' => 'Vložte Base64 nebo datovou URL a zobrazte náhled obrázku, zjistěte jeho velikost a stáhněte ho jako soubor.',
+        'faq' => [
+            [
+                'question' => 'Potřebuji předponu data:image/...?',
+                'answer' => 'Ne. Samotný Base64 funguje také. Typ obrázku se zjistí podle prvních bajtů souboru.',
+            ],
+            [
+                'question' => 'Které formáty jsou podporovány?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO a AVIF, pokud je váš prohlížeč dokáže zobrazit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Toto není platný Base64',
+            'not_image' => 'Tento Base64 neobsahuje obrázek, který váš prohlížeč umí zobrazit',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binární kód na text',
+        'title' => 'Převodník binárního kódu na text a ASCII online',
+        'description' => 'Převádějte binární, hexadecimální, osmičkové nebo desítkové kódy ASCII na text a zpět. Podporuje UTF-8 a emotikony.',
+        'faq' => [
+            [
+                'question' => 'Co dělá formát Decimal?',
+                'answer' => 'Čte a zapisuje kódy znaků, například 72 105 pro „Hi“. Jde o kódy ASCII pro anglický text a kódové body Unicode pro ostatní znaky.',
+            ],
+            [
+                'question' => 'Potřebuji mezery mezi bajty?',
+                'answer' => 'Ne. Dlouhý řetězec jako 0100100001101001 se automaticky rozdělí na osmibitové bajty.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" není pro tento formát platné',
+            'byte_range' => '":token" je větší než jeden bajt (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Šifrovat a dešifrovat text',
+        'title' => 'Šifrování a dešifrování textu online pomocí AES-256',
+        'description' => 'Zašifrujte text heslem pomocí AES-256-GCM a poté ho dešifrujte stejným heslem.',
+        'faq' => [
+            [
+                'question' => 'Jak silné je šifrování?',
+                'answer' => 'Používá AES-256-GCM. Klíč se vytváří z vašeho hesla pomocí PBKDF2-SHA-256 s 250 000 iteracemi a náhodnou solí, takže nejvíce záleží na délce hesla.',
+            ],
+            [
+                'question' => 'Proč je výstup pokaždé jiný?',
+                'answer' => 'Při každém šifrování se použije nová náhodná sůl a IV, takže stejný text nikdy nevytvoří stejný výsledek. Dešifrovat lze kterýkoli z výsledků.',
+            ],
+            [
+                'question' => 'Mohu dešifrovat text vytvořený jinými nástroji?',
+                'answer' => 'Pouze text vytvořený tímto nástrojem. Jiné nástroje používají jiné formáty.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč zde nepodporuje šifrování. Použijte zabezpečenou stránku (https).',
+            'password_required' => 'Zadejte heslo',
+            'invalid' => 'Toto není text zašifrovaný tímto nástrojem',
+            'wrong_password' => 'Chybné heslo nebo byl text změněn',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Generátor náhodných emoji',
+        'title' => 'Generátor náhodných emoji - Vyberte náhodná emoji',
+        'description' => 'Získejte náhodná emoji ze všech kategorií nebo jen z kategorií smajlíci, zvířata, jídlo, vlajky a další.',
+        'faq' => [
+            [
+                'question' => 'Jsou výběry opravdu náhodné?',
+                'answer' => 'Ano. Používají bezpečný generátor náhodných čísel vašeho prohlížeče.',
+            ],
+            [
+                'question' => 'Proč některá emoji vypadají jinak?',
+                'answer' => 'Každý systém vykresluje emoji vlastním písmem, takže na Apple, Androidu a Windows vypadají mírně odlišně.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Číslo slovy',
+        'title' => 'Převodník čísel na slova online',
+        'description' => 'Napište čísla slovy v angličtině, španělštině, vietnamštině nebo japonštině, včetně desetinných míst.',
+        'faq' => [
+            [
+                'question' => 'Jak velké číslo lze převést na slova?',
+                'answer' => 'Až 30 číslic s libovolným počtem desetinných míst.',
+            ],
+            [
+                'question' => 'Jak se čtou desetinná místa?',
+                'answer' => 'Číslici po číslici za desetinnou čárkou, například „three point one four“ pro 3,14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'too_large' => 'Čísla mohou mít nejvýše :digits číslic',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Validátor TOML',
+        'title' => 'Validátor TOML online - Kontrola syntaxe TOML',
+        'description' => 'Zkontrolujte soubory TOML, například Cargo.toml nebo pyproject.toml, zda neobsahují syntaktické chyby, s přesným řádkem a sloupcem.',
+        'faq' => [
+            [
+                'question' => 'Která verze TOML je podporována?',
+                'answer' => 'TOML 1.0, aktuální verze používaná nástroji Cargo, Poetry, uv a většinou dalších nástrojů.',
+            ],
+            [
+                'question' => 'Je můj soubor nahráván?',
+                'answer' => 'Ne. Soubor se zpracovává ve vašem prohlížeči.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný TOML',
+            'location' => 'řádek :line, sloupec :column',
+            'valid' => 'Platný TOML.',
+            'summary' => ':tables tabulek a :keys klíčů.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Validátor JavaScriptu',
+        'title' => 'Validátor JavaScriptu online - Kontrola syntaxe JS',
+        'description' => 'Najděte syntaktické chyby v JavaScriptu s přesným řádkem a sloupcem. Váš kód se pouze analyzuje, nikdy se nespouští.',
+        'faq' => [
+            [
+                'question' => 'Spustí se můj kód?',
+                'answer' => 'Ne. Kód se pouze analyzuje parserem acorn, takže se nic z něj nevykonává.',
+            ],
+            [
+                'question' => 'Kontroluje to chyby nebo styl?',
+                'answer' => 'Ne. Kontroluje pouze syntaxi: závorky, čárky, klíčová slova a podobně. Nástroj jako ESLint najde chyby a problémy se stylem.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný JavaScript',
+            'location' => 'řádek :line, sloupec :column',
+            'valid' => 'Nebyly nalezeny žádné syntaktické chyby.',
+            'summary' => 'Analyzováno jako :type s :statements příkazy nejvyšší úrovně.',
+            'module' => 'modul',
+            'script' => 'skript',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Formátovač Lua',
+        'title' => 'Formátovač a beautifier Lua online',
+        'description' => 'Formátujte kód v Lua s jednotným odsazením a mezerami. Používá StyLua, oblíbený formátovač jazyka Lua.',
+        'faq' => [
+            [
+                'question' => 'Které verze Lua jsou podporovány?',
+                'answer' => 'Lua 5.1 až 5.4 a Luau (Roblox).',
+            ],
+            [
+                'question' => 'Je můj kód nahráván?',
+                'answer' => 'Ne. StyLua běží ve vašem prohlížeči jako WebAssembly, takže kód zůstává na vašem zařízení.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua se nepodařilo naformátovat',
+            'location' => 'řádek :line, sloupec :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Převodník JSON na JSONL',
+        'title' => 'Převodník JSON na JSONL (JSON Lines) online',
+        'description' => 'Převeďte pole JSON na JSON Lines, jeden objekt na řádek, nebo převeďte JSONL zpět na pole JSON.',
+        'faq' => [
+            [
+                'question' => 'Co je JSONL?',
+                'answer' => 'JSON Lines je textový formát, kde každý řádek obsahuje jednu hodnotu JSON. Používá se pro logy, datové exporty a datové sady pro strojové učení, protože jej lze číst řádek po řádku.',
+            ],
+            [
+                'question' => 'Co když můj JSON není pole?',
+                'answer' => 'Jediný objekt se převede na jediný řádek.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný JSON',
+            'location' => 'řádek :line, sloupec :column',
+            'invalid_line' => 'Neplatný JSON na řádku :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Převodník TOML na JSON',
+        'title' => 'Převodník TOML na JSON online',
+        'description' => 'Převádějte konfigurační soubory TOML na JSON. Podporovány jsou tabulky, pole tabulek i data.',
+        'faq' => [
+            [
+                'question' => 'Jak se převádějí data v TOML?',
+                'answer' => 'Data a časy se převádějí na řetězce ISO 8601, protože JSON nemá datový typ.',
+            ],
+            [
+                'question' => 'Je můj soubor nahráván?',
+                'answer' => 'Ne. Převod probíhá ve vašem prohlížeči.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný TOML',
+            'location' => 'řádek :line, sloupec :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Převodník JSON na TOML',
+        'title' => 'Převodník JSON na TOML online',
+        'description' => 'Převádějte JSON na TOML pro konfigurační soubory. Vnořené objekty se změní na tabulky.',
+        'faq' => [
+            [
+                'question' => 'Co se stane s hodnotami null?',
+                'answer' => 'TOML nemá hodnotu null, takže klíče s hodnotou null jsou vynechány.',
+            ],
+            [
+                'question' => 'Proč musí být JSON objekt?',
+                'answer' => 'Dokument TOML je vždy tabulka klíčů, takže nejvyšší úroveň JSON musí být objekt, nikoli pole nebo jediná hodnota.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný JSON',
+            'location' => 'řádek :line, sloupec :column',
+            'needs_object' => 'Nejvyšší úroveň musí být objekt JSON, například {"name": "app"}.',
+            'cannot_convert' => 'Nelze převést na TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Převodník HTML na JSX',
+        'title' => 'Převodník HTML do JSX pro React',
+        'description' => 'Převeďte HTML na JSX pro React: className, htmlFor, objekty stylů, atributy v camelCase a samozavírací značky.',
+        'faq' => [
+            [
+                'question' => 'Co se změní?',
+                'answer' => 'class se změní na className, for na htmlFor, inline styly na objekty, atributy jako tabindex na camelCase, prázdné značky se samozavřou a komentáře se změní na komentáře JSX.',
+            ],
+            [
+                'question' => 'Spustí se HTML?',
+                'answer' => 'Ne. HTML se zpracuje v neaktivní šabloně, takže skripty a obslužné rutiny událostí se nikdy nespustí.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Generátor tabulek v Markdownu',
+        'title' => 'Generátor tabulek v Markdownu z Excelu nebo CSV',
+        'description' => 'Vložte buňky z Excelu, Google Sheets nebo CSV a získejte úhledně zarovnanou tabulku v Markdownu.',
+        'faq' => [
+            [
+                'question' => 'Kde tabulka funguje?',
+                'answer' => 'Na GitHubu, GitLabu, Notionu, Obsidianu a všude, kde jsou podporovány tabulky v GitHub-flavored Markdownu.',
+            ],
+            [
+                'question' => 'Co znak | v mých buňkách?',
+                'answer' => 'Je escapován jako \\|, takže nerozbije tabulku.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nebyly nalezeny žádné řádky',
+            'column' => 'Sloupec :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Generátor tabulek v LaTeXu',
+        'title' => 'Generátor tabulek v LaTeXu z Excelu nebo CSV',
+        'description' => 'Vložte buňky z tabulkového procesoru nebo CSV a získejte LaTeXové prostředí tabular se speciálními znaky escapovanými.',
+        'faq' => [
+            [
+                'question' => 'Jsou speciální znaky ošetřeny?',
+                'answer' => 'Ano. Znaky jako &, %, $, # a _ jsou escapovány, aby tabulka šla zkompilovat.',
+            ],
+            [
+                'question' => 'Mohu odstranit okraje?',
+                'answer' => 'Ano. Vypněte možnost Okraje a získáte čistou tabulku s jednou čárou pod záhlavím.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nebyly nalezeny žádné řádky',
+            'caption' => 'Popisek tabulky',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Převodník palců na pixely',
+        'title' => 'Převodník palců na pixely (a pixelů na palce)',
+        'description' => 'Převádějte palce na pixely a zpět při libovolném DPI, pro obrazovky, tisk a velikosti obrázků.',
+        'faq' => [
+            [
+                'question' => 'Jaké DPI mám použít?',
+                'answer' => '96 pro CSS a většinu obrazovek, 72 pro starší Macy a některé grafické nástroje a 300 pro tisk.',
+            ],
+            [
+                'question' => 'Mohu převést více hodnot?',
+                'answer' => 'Ano. Zadejte jednu hodnotu na řádek.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI musí být větší než 0',
+            'invalid' => 'Není číslo: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Převodník římských číslic',
+        'title' => 'Převodník římských číslic a převodník data pro tetování',
+        'description' => 'Převádějte čísla na římské číslice a zpět a převádějte data na římské číslice pro tetování a rytiny.',
+        'faq' => [
+            [
+                'question' => 'Jak zapsat datum římskými číslicemi?',
+                'answer' => 'Zadejte ho s tečkami, lomítky nebo pomlčkami, například 12.25.2020. Každá část se převede a oddělovače se zachovají: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Jaké je největší číslo?',
+                'answer' => '3999 (MMMCMXCIX), největší číslo ve standardních římských číslicích.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value je mimo rozsah. Římské číslice sahají od 1 do 3999.',
+            'invalid' => 'Není číslo ani římská číslice: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Kalkulačka rychlosti přehrávání',
+        'title' => 'Kalkulátor rychlosti přehrávání pro videa a podcasty',
+        'description' => 'Zjistěte, jak dlouho trvá video, kurz nebo podcast při 1,25×, 1,5×, 2× nebo jiné rychlosti.',
+        'faq' => [
+            [
+                'question' => 'Jaké formáty času mohu zadat?',
+                'answer' => '1:23:45, 23:45, počet sekund nebo 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Mohu sečíst seznam skladeb?',
+                'answer' => 'Zadejte jednu délku na řádek a uvidíte každou při nové rychlosti.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není délka: :value',
+            'saves' => 'ušetří :time',
+            'adds' => 'přidá :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON víceřádkový řetězec',
+        'title' => 'Převodník víceřádkových řetězců pro JSON – escapování textu pro JSON',
+        'description' => 'Převeďte víceřádkový text na řetězec JSON s \\n a escapovanými uvozovkami, nebo převeďte řetězec JSON zpět na text.',
+        'faq' => [
+            [
+                'question' => 'Proč řetězce v JSONu nemohou být na více řádcích?',
+                'answer' => 'JSON nepovoluje surové zalomení řádků v řetězcích. Musí být zapsána jako \\n a uvozovky jako \\".',
+            ],
+            [
+                'question' => 'Mohu převést zpět?',
+                'answer' => 'Ano. Zvolte Dekódovat nebo stiskněte Prohodit a převedete řetězec JSON zpět na běžný text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Toto není platný řetězec JSON',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Víceřádkový na jednořádkový',
+        'title' => 'Převodník z více řádků na jeden – spojení řádků online',
+        'description' => 'Spojte více řádků do jednoho s mezerou, čárkou nebo libovolným oddělovačem.',
+        'faq' => [
+            [
+                'question' => 'Mohu vytvořit seznam oddělený čárkami?',
+                'answer' => 'Ano. Jako oddělovač zvolte Čárka nebo Čárka + mezera.',
+            ],
+            [
+                'question' => 'Co dělá Oříznout řádky?',
+                'answer' => 'Odstraní mezery na začátku a na konci každého řádku a vynechá prázdné řádky.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Generátor malého textu',
+        'title' => 'Generátor malého textu - ᴛɪɴʏ text, horní a dolní index',
+        'description' => 'Vytvořte malý text pomocí malých kapitálek a horních a dolních indexů, který můžete vložit kamkoli.',
+        'faq' => [
+            [
+                'question' => 'Proč některá písmena zůstávají normální?',
+                'answer' => 'Unicode nemá malou verzi každého písmene, zejména u dolního indexu. Tato písmena zůstávají beze změny.',
+            ],
+            [
+                'question' => 'Kde to mohu použít?',
+                'answer' => 'V popisech na sociálních sítích, uživatelských jménech, chatech a dokumentech. Jde o prostý text Unicode, nikoli o písmo.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Malé kapitálky',
+            'superscript' => 'Horní index',
+            'subscript' => 'Dolní index',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Generátor svislého textu',
+        'title' => 'Generátor svislého textu – psaní textu shora dolů',
+        'description' => 'Pište text svisle, shora dolů. Každý řádek se stane sloupcem zleva doprava nebo zprava doleva.',
+        'faq' => [
+            [
+                'question' => 'Jak vytvořím více sloupců?',
+                'answer' => 'Každý sloupec napište na samostatný řádek vstupu.',
+            ],
+            [
+                'question' => 'Funguje to s japonštinou a čínštinou?',
+                'answer' => 'Ano. Pro tradiční svislé rozložení zvolte Zprava doleva.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Generátor glitch textu',
+        'title' => 'Generátor glitch textu - děsivý Zalgo text',
+        'description' => 'Proměňte text v děsivý glitch (Zalgo) text pomocí nahromaděných Unicode znaků. Zkopírujte a vložte kamkoli.',
+        'faq' => [
+            [
+                'question' => 'Jak glitch text funguje?',
+                'answer' => 'Unicode kombinující znaky se přidávají nad, skrz a pod každé písmeno. Hromadí se a přelévají se do okolních řádků.',
+            ],
+            [
+                'question' => 'Zobrazí se to všude?',
+                'answer' => 'Většina aplikací to zobrazí, ale některé weby kombinující znaky omezují nebo odstraňují. Pro nejlepší výsledky použijte nízkou intenzitu.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Čitelnost textu',
+        'title' => 'Kalkulačka Flesch-Kincaidova stupně a čitelnosti textu',
+        'description' => 'Zjistěte skóre snadnosti čtení podle Fleschové a stupeň Flesch-Kincaidova indexu anglického textu.',
+        'faq' => [
+            [
+                'question' => 'Jaké je dobré skóre?',
+                'answer' => 'Pro běžné čtenáře se snažte o skóre snadnosti čtení 60 nebo více, případně o stupeň 8 nebo nižší.',
+            ],
+            [
+                'question' => 'Funguje to i v jiných jazycích?',
+                'answer' => 'Vzorce byly vytvořeny pro angličtinu. Výsledky pro jiné jazyky nejsou spolehlivé.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Zadejte anglický text',
+            'reading_ease' => 'Flescheho skóre snadnosti čtení',
+            'grade_level' => 'Flesch-Kincaidův stupeň',
+            'sentences' => 'Věty',
+            'words' => 'Slova',
+            'syllables' => 'Slabiky',
+            'words_per_sentence' => 'Slova na větu',
+            'syllables_per_word' => 'Slabiky na slovo',
+            'very_easy' => 'Velmi snadné',
+            'easy' => 'Snadné',
+            'fairly_easy' => 'Poměrně snadné',
+            'standard' => 'Jednoduchá angličtina',
+            'fairly_difficult' => 'Poměrně obtížné',
+            'difficult' => 'Obtížné',
+            'very_difficult' => 'Velmi obtížné',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Generátor náhodných barev',
+        'title' => 'Generátor náhodných barev - HEX, RGB a HSL',
+        'description' => 'Generujte náhodné barvy ve formátu HEX, RGB nebo HSL, z libovolné barvy nebo jen v pastelových, živých či tmavých tónech.',
+        'faq' => [
+            [
+                'question' => 'Jak se barvy vybírají?',
+                'answer' => 'Odstín, sytost a světlost se náhodně vybírají v rozsahu tónu, který zvolíte.',
+            ],
+            [
+                'question' => 'Mohu zkopírovat jednu barvu?',
+                'answer' => 'Ano. Kliknutím na vzorek zkopírujete jeho hodnotu.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generátor paměťových hesel',
+        'title' => 'Generátor paměťových hesel - náhodné hesla z frází',
+        'description' => 'Vytvořte silná hesla z náhodných slov, která se snadno pamatují a snadno přepisují.',
+        'faq' => [
+            [
+                'question' => 'Jsou tato hesla bezpečná?',
+                'answer' => 'Ano, pokud jsou dostatečně dlouhá. Každé slovo přidá přibližně 8,8 bitu náhodnosti; 5 slov s číslem dá přibližně 51 bitů. U důležitých účtů používejte 6 nebo více slov.',
+            ],
+            [
+                'question' => 'Odesílají se hesla někam?',
+                'answer' => 'Ne. Vytvářejí se přímo ve vašem prohlížeči pomocí jeho bezpečného generátoru náhodných čísel.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Každé heslo má přibližně :bits bitů náhodnosti.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Generátor uživatelských jmen',
+        'title' => 'Generátor náhodných uživatelských jmen pro hry a Twitch',
+        'description' => 'Vygenerujte jedinečná uživatelská jména pro hry, Twitch, sociální sítě nebo testovací účty.',
+        'faq' => [
+            [
+                'question' => 'Jak se jména vytvářejí?',
+                'answer' => 'Náhodné přídavné jméno a podstatné jméno se spojí, volitelně s číslem, aby bylo jméno ještě jedinečnější.',
+            ],
+            [
+                'question' => 'Jsou tato jména volná?',
+                'answer' => 'Jsou náhodná, takže si to ověřte na webu, který chcete použít.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Generátor ano nebo ne',
+        'title' => 'Generátor ano nebo ne - náhodný rozhodovač',
+        'description' => 'Nemůžete se rozhodnout? Získejte náhodnou odpověď ano nebo ne, s možností „možná“.',
+        'faq' => [
+            [
+                'question' => 'Je odpověď opravdu náhodná?',
+                'answer' => 'Ano. Každá odpověď má stejnou šanci a vybírá se pomocí bezpečného generátoru náhodných čísel ve vašem prohlížeči.',
+            ],
+            [
+                'question' => 'Může odpovědět i možná?',
+                'answer' => 'Ano. Zapněte možnost Zahrnout „Možná“.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ano',
+            'no' => 'Ne',
+            'maybe' => 'Možná',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Generátor pravda nebo výzva',
+        'title' => 'Generátor pravda nebo výzva - náhodné otázky a výzvy',
+        'description' => 'Získejte náhodné otázky pravda a výzvy na večírky a herní večery. Vhodné pro celou rodinu.',
+        'faq' => [
+            [
+                'question' => 'Jsou otázky vhodné pro celou rodinu?',
+                'answer' => 'Ano. Všechny otázky a výzvy se hodí pro přátele i rodinu.',
+            ],
+            [
+                'question' => 'V jakém jazyce jsou zadání?',
+                'answer' => 'Otázky a výzvy jsou v angličtině.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Pravda',
+            'dare' => 'Výzva',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Náhodný jazykolam',
+        'title' => 'Generátor náhodných jazykolamů',
+        'description' => 'Získejte náhodný klasický anglický jazykolam k procvičení výslovnosti nebo k výzvě pro přátele.',
+        'faq' => [
+            [
+                'question' => 'Jak je mám používat?',
+                'answer' => 'Řekněte každý třikrát, pokaždé rychleji. Jsou skvělé na procvičování řeči a na rozcvičení před projevy.',
+            ],
+            [
+                'question' => 'V jakém jazyce jsou?',
+                'answer' => 'Jsou to klasické anglické jazykolamy.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Generátor náhodných přísloví',
+        'title' => 'Generátor náhodných přísloví – anglická přísloví',
+        'description' => 'Získejte náhodné tradiční anglické přísloví pro inspiraci, poučení nebo náměty na psaní.',
+        'faq' => [
+            [
+                'question' => 'Odkud přísloví pocházejí?',
+                'answer' => 'Jsou to dobře známá tradiční anglická přísloví.',
+            ],
+            [
+                'question' => 'Můžu dostat další?',
+                'answer' => 'Ano. Klikněte na Generovat a získáte nové přísloví.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Generátor náhodných kvízových otázek',
+        'title' => 'Náhodné otázky z kvízů s odpověďmi',
+        'description' => 'Získejte náhodné otázky z všeobecných znalostí s odpověďmi pro kvízy a herní večery.',
+        'faq' => [
+            [
+                'question' => 'Jaká témata jsou zahrnuta?',
+                'answer' => 'Věda, zeměpis, příroda, lidské tělo, čísla a další.',
+            ],
+            [
+                'question' => 'V jakém jazyce jsou otázky?',
+                'answer' => 'Otázky jsou v angličtině.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Otázka',
+            'answer' => 'Odpověď',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Generátor náhodných slov',
+        'title' => 'Generátor náhodných slov – podstatná jména, francouzská a španělská slova',
+        'description' => 'Získejte náhodná anglická podstatná jména, přídavná jména nebo slovesa, případně francouzská a španělská slova s jejich významem.',
+        'faq' => [
+            [
+                'question' => 'K čemu se dají náhodná slova použít?',
+                'answer' => 'Náměty na kresbu, nápady na psaní, slovní hry, jména a procvičování jazyka.',
+            ],
+            [
+                'question' => 'Mají francouzská a španělská slova překlad?',
+                'answer' => 'Ano. U každého slova je v závorce uveden jeho anglický význam.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Generátor náhodných japonských jmen',
+        'title' => 'Generátor náhodných japonských jmen s kandžim',
+        'description' => 'Získejte náhodná japonská jména v kandži s jejich čtením v romadži, složená z běžných příjmení a jmen.',
+        'faq' => [
+            [
+                'question' => 'Jsou to skutečná japonská jména?',
+                'answer' => 'Ano. Kombinují běžná japonská příjmení a oblíbená křestní jména.',
+            ],
+            [
+                'question' => 'Proč je příjmení na prvním místě?',
+                'answer' => 'Japonsky je příjmení na prvním místě. Romadži v závorce používá pořadí křestní jméno první, které je běžné v angličtině.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Generátor fantasy jmen',
+        'title' => 'Generátor fantasy jmen – trpaslík, kouzelník, upír a jména pro D&D',
+        'description' => 'Vytvářejte jména pro fantasy postavy: elfy, trpaslíky, kouzelníky, upíry, drakorozené, tiefling, bohy a další.',
+        'faq' => [
+            [
+                'question' => 'Jsou jména jedinečná?',
+                'answer' => 'Skládají se ze slabik a titulů, takže dostanete mnoho nových kombinací.',
+            ],
+            [
+                'question' => 'Můžu je použít ve hře nebo knize?',
+                'answer' => 'Ano. Jména jsou vygenerována, takže je můžete používat, jak chcete.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Generátor názvů míst',
+        'title' => 'Generátor názvů fantasy měst, království a škol',
+        'description' => 'Generujte názvy měst, království, význačných míst, magických škol i běžných škol a také nápady na prostředí příběhu.',
+        'faq' => [
+            [
+                'question' => 'Co je prostředí příběhu?',
+                'answer' => 'Jednořádkový nápad na to, kde se příběh odehrává, například plovoucí město, kde sto let nepršelo.',
+            ],
+            [
+                'question' => 'Můžu názvy použít ve své hře nebo knize?',
+                'answer' => 'Ano. Jsou vygenerované, takže je můžete používat jak chcete.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Generátor názvů knih',
+        'title' => 'Generátor názvů knih – fantasy, detektivky, romance a sci-fi',
+        'description' => 'Získejte nápady na názvy knih pro fantasy, detektivní, romantické, sci-fi a thrillerové příběhy.',
+        'faq' => [
+            [
+                'question' => 'Jsou to názvy skutečných knih?',
+                'answer' => 'Ne. Vznikly podle šablon, i když se krátký název může náhodou shodovat s existující knihou.',
+            ],
+            [
+                'question' => 'Můžu si vybrat žánr?',
+                'answer' => 'Ano, nebo zvolte Libovolný a dostanete směs.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Generátor halloweenských kostýmů',
+        'title' => 'Náhodný generátor nápadů na halloweenské kostýmy',
+        'description' => 'Získejte náhodné nápady na halloweenské kostýmy pro jednu osobu nebo celou skupinu.',
+        'faq' => [
+            [
+                'question' => 'Jaké nápady nabízí?',
+                'answer' => 'Nečekaný prvek plus klasická postava, například diskotékový upír nebo ospalá mumie.',
+            ],
+            [
+                'question' => 'Má skupinové kostýmy?',
+                'answer' => 'Ano. Zapněte Skupinový kostým a dostanete nápady pro přátele i rodiny.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Generátor náhodných sportů',
+        'title' => 'Generátor náhodného sportu',
+        'description' => 'Vyberte náhodné sporty pro hry, hodiny tělocviku, náměty na kresbu nebo když chcete zkusit něco nového.',
+        'faq' => [
+            [
+                'question' => 'Kolik je sportů?',
+                'answer' => 'Více než 60, od lukostřelby po jógu.',
+            ],
+            [
+                'question' => 'Může vybírat bez opakování?',
+                'answer' => 'Ano. Každý seznam se žádný sport neopakuje.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Převodník délek',
+        'title' => 'Převodník délek: metry, stopy, palce, míle a další',
+        'description' => 'Převádějte mezi metrickými a imperiálními délkami: milimetry, centimetry, metry, kilometry, palce, stopy, yardy, míle a námořní míle.',
+        'faq' => [
+            [
+                'question' => 'Kolik centimetrů je v palci?',
+                'answer' => 'Přesně 2,54. Palec je od roku 1959 definován jako 25,4 mm.',
+            ],
+            [
+                'question' => 'Můžu v jednom seznamu kombinovat jednotky?',
+                'answer' => 'Ano. Za číslo přidejte jednotku, například 6 ft nebo 12 in, a daný řádek se převede z této jednotky.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není to číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které se má převádět',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Převodník hmotnosti',
+        'title' => 'Převodník hmotnosti: kilogramy, libry, unce, stone a další',
+        'description' => 'Převádějte hmotnost a hmotnost mezi gramy, kilogramy, tunami, unciemi, librami, stone, americkými a britskými tunami a karáty.',
+        'faq' => [
+            [
+                'question' => 'Kolik liber je v kilogramu?',
+                'answer' => 'Přibližně 2,2046. Jedna libra je přesně 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Jaký je rozdíl mezi americkou a britskou tunou?',
+                'answer' => 'Americká (krátká) tuna má 2 000 lb, tj. přibližně 907 kg. Britská (dlouhá) tuna má 2 240 lb, tj. přibližně 1 016 kg. Metrická tuna má 1 000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Převodník objemu',
+        'title' => 'Převodník objemu: litry, galony, šálky, unce a další',
+        'description' => 'Převádějte objemy kapalin i kuchyňských surovin mezi mililitry, litry, krychlovými metry, lžičkami, polévkovými lžícemi, šálky, pinty, kvarty a americkými nebo britskými galony.',
+        'faq' => [
+            [
+                'question' => 'Jsou americké a britské galony stejné?',
+                'answer' => 'Ne. Americký galon má přibližně 3,785 l a britský (imperiální) galon přibližně 4,546 l. Liší se i pinty a tekuté unce, proto vyberte správnou jednotku.',
+            ],
+            [
+                'question' => 'Který šálek se používá?',
+                'answer' => 'Americký standardní šálek, tedy 1/16 amerického galonu, přibližně 236,6 ml.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Převodník plochy',
+        'title' => 'Převodník plochy: čtvereční metry, čtvereční stopy, akry, hektary a další',
+        'description' => 'Převádějte plochu mezi čtverečními milimetry, centimetry, metry a kilometry, hektary, čtverečními palci, stopami, yardy a míli a akry.',
+        'faq' => [
+            [
+                'question' => 'Kolik čtverečních stop je v jednom čtverečním metru?',
+                'answer' => 'Přibližně 10,764.',
+            ],
+            [
+                'question' => 'Jak velký je akr?',
+                'answer' => '43 560 čtverečních stop, tj. přibližně 4 047 m² nebo 0,405 hektaru.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Převodník času',
+        'title' => 'Převodník jednotek času: sekundy, minuty, hodiny, dny, roky a další',
+        'description' => 'Převádějte délky časových úseků mezi nanosekundami, milisekundami, sekundami, minutami, hodinami, dny, týdny, měsíci, roky, dekádami a stoletími.',
+        'faq' => [
+            [
+                'question' => 'Jak dlouhý je zde měsíc nebo rok?',
+                'answer' => 'Průměrný gregoriánský rok má 365,2425 dne a měsíc je jedna dvanáctina tohoto roku, tedy přibližně 30,44 dne. Pro přesné kalendářní úseky používejte dny.',
+            ],
+            [
+                'question' => 'Mohu převést časové razítko na datum?',
+                'answer' => 'K tomu použijte Převodník Unix časového razítka. Tento nástroj převádí délky časových úseků.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Převodník teploty',
+        'title' => 'Převodník teploty: Celsius, Fahrenheit, Kelvin a Rankine',
+        'description' => 'Převádějte teploty mezi stupni Celsia, Fahrenheita, Kelvinem a Rankinem.',
+        'faq' => [
+            [
+                'question' => 'Jaký je vzorec pro převod z Celsia na Fahrenheita?',
+                'answer' => '°F = °C × 9/5 + 32. Například 20 °C je 68 °F.',
+            ],
+            [
+                'question' => 'Dají se převádět záporné teploty?',
+                'answer' => 'Ano. Zadejte znaménko mínus, například -40. Při -40 se stupnice Celsia a Fahrenheita protínají.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Převodník rychlosti',
+        'title' => 'Převodník rychlosti: km/h, mph, m/s, uzly a Mach',
+        'description' => 'Převádějte rychlost mezi metry za sekundu, kilometry za hodinu, míli za hodinu, uzly, stopami za sekundu a Machem.',
+        'faq' => [
+            [
+                'question' => 'Jak převést km/h na mph?',
+                'answer' => 'Vydělte číslem 1,609344. Například 100 km/h je přibližně 62,14 mph.',
+            ],
+            [
+                'question' => 'Jaká je zde rychlost Mach 1?',
+                'answer' => '343 m/s, tedy rychlost zvuku v suchém vzduchu při 20 °C. Skutečná hodnota se mění s teplotou a nadmořskou výškou.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Převodník datových velikostí',
+        'title' => 'Převodník datových velikostí: bajty, KB, MB, GB, TB a GiB',
+        'description' => 'Převádějte velikosti souborů a disků mezi bity, bajty, kilobajty, megabajty, gigabajty a terabajty a jejich binárními verzemi KiB, MiB, GiB a TiB.',
+        'faq' => [
+            [
+                'question' => 'Proč můj disk o velikosti 1 TB ukazuje přibližně 931 GB?',
+                'answer' => 'Výrobci disků používají desítkové jednotky (1 TB = 10¹² bajtů), zatímco mnoho systémů zobrazuje binární jednotky (1 TiB = 2⁴⁰ bajtů). 1 TB je přibližně 0,909 TiB, což se zobrazí jako „931 GB“.',
+            ],
+            [
+                'question' => 'Jaký je rozdíl mezi b a B?',
+                'answer' => 'Malé b znamená bit a velké B znamená bajt, což je 8 bitů. Rychlosti sítí se obvykle udávají v bitech.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Není číslo: :value',
+            'invalid_unit' => 'Neznámá jednotka: :value',
+            'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
+        ],
+    ],
+];

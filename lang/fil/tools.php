@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter at Validator Online',
+        'description' => 'I-format, i-validate, i-minify, at i-sort ang JSON. Ipinapakita ng mga error ang eksaktong linya at column.',
+        'faq' => [
+            [
+                'question' => 'Ipinapadala ba ang JSON ko sa server?',
+                'answer' => 'Hindi. Ang pag-format at pag-validate ay ganap na nangyayari sa iyong browser.',
+            ],
+            [
+                'question' => 'Maaari ko bang i-minify ang JSON?',
+                'answer' => 'Oo. Itakda ang Mode sa Minify para alisin ang lahat ng whitespace.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong JSON',
+            'location' => 'linya :line, column :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - Tingnan ang JSON bilang Tree',
+        'description' => 'Tingnan ang JSON bilang collapsible na tree. Maghanap ng mga key at value at kopyahin ang path ng anumang node.',
+        'faq' => [
+            [
+                'question' => 'Ipinapadala ba ang JSON ko sa server?',
+                'answer' => 'Hindi. Ang JSON ay ina-parse at ipinapakita bilang tree nang ganap sa iyong browser.',
+            ],
+            [
+                'question' => 'Paano ko makukuha ang path ng isang value?',
+                'answer' => 'I-click ang kahit anong row sa tree. Lalabas ang path nito, gaya ng $.users[0].name, sa ilalim ng tree kasama ang button para kopyahin ito.',
+            ],
+            [
+                'question' => 'Kaya ba nitong magbukas ng malalaking file?',
+                'answer' => 'Oo. Sa simula, ang unang mga antas lamang ang ipinapakita, at ang mas malalalim na antas ay ipinapakita kapag binuksan mo ang mga ito, kaya mabilis pa rin ang malalaking dokumento.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong JSON',
+            'location' => 'linya :line, column :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter at Beautifier Online',
+        'description' => 'I-pretty-print at i-validate ang XML gamit ang indentation na iyong pipiliin.',
+        'faq' => [
+            [
+                'question' => 'Vinivalidate ba nito ang XML ko?',
+                'answer' => 'Oo. Sinusuri ng XML parser ng iyong browser ang dokumento at ipinapakita ang unang error.',
+            ],
+            [
+                'question' => 'Nananatili ba ang mga comment at CDATA?',
+                'answer' => 'Oo. Ang mga comment, CDATA section, at processing instruction ay nananatili kung paano sila.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter at Beautifier Online',
+        'description' => 'I-format ang mga SQL query para sa MySQL, PostgreSQL, SQLite, SQL Server, at Oracle.',
+        'faq' => [
+            [
+                'question' => 'Aling mga SQL dialect ang suportado?',
+                'answer' => 'Standard SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL), at Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Pinapatakbo ba nito ang query ko?',
+                'answer' => 'Hindi. Ang query ay muling inaayos lamang sa iyong browser at hindi kailanman pinapatakbo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi ma-format ang SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS at JS Beautifier',
+        'title' => 'HTML, CSS at JavaScript Beautifier Online',
+        'description' => 'I-beautify ang minified o magulong HTML, CSS, at JavaScript code.',
+        'faq' => [
+            [
+                'question' => 'Kaya ba nitong i-un-minify ang code?',
+                'answer' => 'Oo. I-paste ang minified na code at muling iaayos ito sa mga nababasang linya.',
+            ],
+            [
+                'question' => 'Binabago ba nito kung paano gumagana ang code ko?',
+                'answer' => 'Hindi. Espasyo at line break lang ang nagbabago.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML at CSV Converter',
+        'title' => 'I-convert ang JSON sa YAML, XML, CSV o TOML Online',
+        'description' => 'I-convert ang data sa pagitan ng JSON, YAML, XML, CSV at TOML sa anumang direksyon.',
+        'faq' => [
+            [
+                'question' => 'Paano isinusulat ang mga nested object sa CSV?',
+                'answer' => 'Dapat bawat row ay isang object. Ang mga nested na value ay isinusulat bilang JSON text sa loob ng cell nito.',
+            ],
+            [
+                'question' => 'Paano namamapa ang XML sa JSON?',
+                'answer' => 'Ang mga attribute ay nagiging key na nagsisimula sa @, ang mga paulit-ulit na element ay nagiging array, at ang halo-halong text ay napupunta sa #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Hindi wastong input',
+            'xml_unsupported' => 'Kailangan ng XML input ng browser na may DOMParser.',
+            'csv_needs_rows' => 'Kailangan ng CSV output ng listahan ng mga object, halimbawa [{"id": 1}].',
+            'row' => 'row :row',
+            'toml_needs_table' => 'Kailangan ng TOML output ng JSON object sa pinakataas na antas, halimbawa {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown sa HTML',
+        'title' => 'Markdown sa HTML Converter na may Live Preview',
+        'description' => 'I-convert ang GitHub-flavored Markdown sa HTML at i-preview ang resulta.',
+        'faq' => [
+            [
+                'question' => 'Aling Markdown flavor ang ginagamit?',
+                'answer' => 'GitHub-flavored Markdown, kasama ang mga table, task list at fenced code block.',
+            ],
+            [
+                'question' => 'Ligtas ba ang preview?',
+                'answer' => 'Oo. Ipinapakita ang preview sa sandbox kung saan hindi maaaring tumakbo ang mga script.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML sa Markdown',
+        'title' => 'HTML sa Markdown Converter Online',
+        'description' => 'I-convert ang HTML sa malinis na CommonMark o GitHub-flavored Markdown sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Ano ang pagkakaiba ng CommonMark at GFM?',
+                'answer' => 'Ang CommonMark ay ang mahigpit na pamantayan ng Markdown. Ang GitHub Flavored Markdown ay nakabatay dito at may dagdag na table, strikethrough at task list. Sa CommonMark mode, ang mga table at strikethrough ay pinananatili bilang HTML, na pinapayagan ng CommonMark.',
+            ],
+            [
+                'question' => 'Na-convert ba ang mga script at style?',
+                'answer' => 'Hindi. Tinatanggal ang script, style at form element, dahil walang katumbas ang mga ito sa Markdown.',
+            ],
+            [
+                'question' => 'Maaari ko bang i-convert ang Markdown pabalik sa HTML?',
+                'answer' => 'Oo. Gamitin ang Markdown sa HTML converter, na nagpapakita rin ng live preview.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix Timestamp Converter',
+        'title' => 'Unix Timestamp sa Date Converter',
+        'description' => 'I-convert ang Unix timestamp sa petsa at petsa sa timestamp, sa UTC at sa iyong time zone.',
+        'faq' => [
+            [
+                'question' => 'Segundo o milisegundo?',
+                'answer' => 'Pareho. Ang mga numerong may 12 o higit pang digit ay binabasa bilang milisegundo.',
+            ],
+            [
+                'question' => 'Anong mga format ng petsa ang maaari kong ilagay?',
+                'answer' => 'ISO 8601 tulad ng 2026-01-31T09:00:00Z, at karamihan sa mga karaniwang format ng petsa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Maglagay ng Unix timestamp o petsa.',
+            'unix_seconds' => 'Unix segundo',
+            'unix_milliseconds' => 'Unix milliseconds',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Lokal (:zone)',
+            'relative' => 'Kamag-anak',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Tagapagpalit ng Kulay',
+        'title' => 'Tagapagpalit ng Kulay: HEX, RGB, HSL at OKLCH',
+        'description' => 'I-convert ang mga kulay sa pagitan ng HEX, RGB, HSL at OKLCH, kasama ang transparency.',
+        'faq' => [
+            [
+                'question' => 'Anong mga format ng input ang gumagana?',
+                'answer' => 'HEX (#rgb, #rrggbb, may alpha), rgb(), hsl() at oklch() sa modernong o comma na syntax.',
+            ],
+            [
+                'question' => 'Ano ang OKLCH?',
+                'answer' => 'Isang color space kung saan ang pantay na pagbabago ay mukhang pantay ding magkaiba sa mata. Suportado ito ng lahat ng modernong browser.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi kilalang kulay. Gumamit ng HEX, rgb(), hsl() o oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Tagapagpalit ng Case',
+        'title' => 'Tagapagpalit ng Case: camelCase, snake_case, kebab-case',
+        'description' => 'I-convert ang teksto sa camelCase, PascalCase, snake_case, kebab-case, Title Case at iba pa.',
+        'faq' => [
+            [
+                'question' => 'Maaari ko bang i-convert ang maraming linya nang sabay-sabay?',
+                'answer' => 'Oo. Hiwalay na na-convert ang bawat linya.',
+            ],
+            [
+                'question' => 'Naha-handle ba ang mga acronym?',
+                'answer' => 'Oo. Ang "getUserByID" at "HTTPResponse" ay hinahati sa tamang mga salita.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 Encode at Decode',
+        'title' => 'Base64 Encoder at Decoder Online',
+        'description' => 'I-encode ang teksto sa Base64 o i-decode ang Base64 pabalik sa teksto, na may buong suporta sa UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Ano ang URL-safe na Base64?',
+                'answer' => 'Gumagamit ito ng - at _ sa halip na + at /, at inaalis ang = padding, kaya angkop ito sa mga URL.',
+            ],
+            [
+                'question' => 'Sinusuportahan ba nito ang emoji at accent?',
+                'answer' => 'Oo. Ang teksto ay unang ie-encode bilang UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi valid ang Base64, o hindi UTF-8 na teksto ang resulta.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL Encode at Decode',
+        'title' => 'URL Encoder at Decoder Online',
+        'description' => 'I-percent-encode o i-decode ang mga URL at value ng query string.',
+        'faq' => [
+            [
+                'question' => 'URL component o buong URL?',
+                'answer' => 'Ine-encode din ng URL component ang mga karakter tulad ng / ? & =. Pinapanatili ng buong URL ang mga ito para gumana pa rin ang URL.',
+            ],
+            [
+                'question' => 'Nade-decode ba ang + bilang espasyo?',
+                'answer' => 'Oo, kapag nagde-decode ng URL component, gaya ng sa datos ng HTML form.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi valid na percent-encoding sa linya :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT Decoder',
+        'title' => 'JWT Decoder: Basahin ang JSON Web Token Claims',
+        'description' => 'I-decode ang isang JSON Web Token para mabasa ang header, payload at expiry nito.',
+        'faq' => [
+            [
+                'question' => 'Ligtas ba na i-paste dito ang isang token?',
+                'answer' => 'Dine-decode lang ang token sa iyong browser. Gayunpaman, iwasang ibahagi ang mga aktibong production token.',
+            ],
+            [
+                'question' => 'Bine-verify ba nito ang signature?',
+                'answer' => 'Hindi. Kailangan ng secret o public key para sa pag-verify, at hindi dapat lumabas ang mga ito sa iyong server.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ang JWT ay may tatlong bahagi na pinaghihiwalay ng tuldok.',
+            'invalid_part' => 'Hindi ma-decode ang :part.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Mga time claim',
+            'issued_at' => 'Issued at',
+            'not_before' => 'Not before',
+            'expires_at' => 'Expires at',
+            'expired' => 'expired',
+            'not_expired' => 'valid pa rin',
+            'signature_note' => 'Hindi na-verify ang signature: kailangan ng secret o public key para sa pag-verify.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID at ULID Generator',
+        'title' => 'UUID v4, UUID v7 at ULID Generator',
+        'description' => 'Gumawa ng random na UUID v4, UUID v7 na may pagkakasunod-sunod ayon sa oras, at mga ULID value nang maramihan.',
+        'faq' => [
+            [
+                'question' => 'Aling bersyon ang dapat kong gamitin?',
+                'answer' => 'Ang UUID v7 at ULID ay nakaayos ayon sa oras ng paglikha, kaya bagay ito sa mga database key. Ganap na random ang UUID v4.',
+            ],
+            [
+                'question' => 'Sapat na ba ang randomness nila?',
+                'answer' => 'Oo. Gumagamit sila ng cryptographically secure na random generator ng iyong browser.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hash Generator',
+        'title' => 'MD5, SHA-1, SHA-256 at SHA-512 Hash Generator',
+        'description' => 'Gumawa ng MD5, SHA-1, SHA-256, SHA-384 at SHA-512 hash ng kahit anong teksto.',
+        'faq' => [
+            [
+                'question' => 'Maaari ba akong mag-hash ng password dito?',
+                'answer' => 'Huwag mag-imbak ng password bilang simpleng hash. Gumamit na lang ng bcrypt o Argon2 sa iyong server.',
+            ],
+            [
+                'question' => 'Ligtas pa ba ang MD5?',
+                'answer' => 'Para sa checksum lamang. Sira na ang MD5 at SHA-1 para sa mga layuning pangseguridad.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Kailangan ng SHA hash ang secure na (HTTPS) na koneksyon. Buksan ang pahinang ito sa HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Word at Character Counter',
+        'title' => 'Word Counter at Character Counter Online',
+        'description' => 'Bilangin ang mga salita, karakter, pangungusap, talata at oras ng pagbasa sa anumang wika.',
+        'faq' => [
+            [
+                'question' => 'Kaya bang bilangin ang mga salitang Hapon o Tsino?',
+                'answer' => 'Oo. Natutukoy ang mga salita gamit ang language-aware text segmenter ng iyong browser.',
+            ],
+            [
+                'question' => 'Paano kinakalkula ang oras ng pagbasa?',
+                'answer' => 'Sa bilis na 200 salita kada minuto, pataas ang pag-round.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Mga Salita',
+            'characters' => 'Mga Karakter',
+            'characters_no_spaces' => 'Mga karakter na walang espasyo',
+            'sentences' => 'Mga Pangungusap',
+            'paragraphs' => 'Mga talata',
+            'lines' => 'Mga linya',
+            'reading_time' => 'Tinatayang oras ng pagbasa',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'XML Viewer Online - Tingnan ang XML bilang Puno',
+        'description' => 'Tingnan ang XML bilang punong maaaring tiklupin, kasama ang mga attribute, paghahanap, at landas ng node. Nagfo-format at nagva-validate din.',
+        'faq' => [
+            [
+                'question' => 'Ipinapadala ba sa server ang aking XML?',
+                'answer' => 'Hindi. Ang XML ay binabasa at ipinapakita bilang puno sa iyong browser.',
+            ],
+            [
+                'question' => 'Paano ipinapakita ang mga attribute?',
+                'answer' => 'Lumalabas ang mga attribute bilang mga key na nagsisimula sa @, gaya ng @id. Ang tekstong halo sa mga child element ay lumalabas bilang #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'HTML Viewer Online - Silipin at Ayusin ang HTML',
+        'description' => 'I-paste ang HTML para makita ang rendered na resulta at maayos na indentation. Naka-block ang mga script, kaya ligtas ang preview.',
+        'faq' => [
+            [
+                'question' => 'Tatakbo ba ang JavaScript sa aking HTML?',
+                'answer' => 'Hindi. Ang preview ay nasa sandboxed frame na naka-off ang mga script, kaya hindi tatakbo ang na-paste na code at hindi ito makakaabot sa pahinang ito.',
+            ],
+            [
+                'question' => 'Ina-upload ba ang aking HTML?',
+                'answer' => 'Hindi. Parehong nangyayari sa iyong browser ang pag-format at ang preview.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'CSS Validator Online - Suriin ang CSS para sa Mga Error',
+        'description' => 'Hanapin ang mga hindi kilalang property, di-wastong value, maling selector, at hindi nakasarang braces, kasama ang mga numero ng linya.',
+        'faq' => [
+            [
+                'question' => 'Paano nagpapasya ang validator kung ano ang wasto?',
+                'answer' => 'Tinatanong nito ang CSS engine ng iyong browser. Iniuulat ang property o value na hindi sinusuportahan ng iyong browser, kaya sumusunod ang resulta sa mga modernong browser.',
+            ],
+            [
+                'question' => 'Bakit minamarkahan ang property na may vendor prefix?',
+                'answer' => 'Ang mga prefix gaya ng -moz- ay gumagana lamang sa isang browser. Kung hindi ito kilala ng kasalukuyan mong browser, nakalista ito para masuri mo kung kailangan pa rin ito.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi kayang suriin ng iyong browser ang CSS.',
+            'missing_colon' => 'Inaasahan ang "property: value" pero nakita ang ":text"',
+            'empty_value' => 'Walang value ang ":property"',
+            'unknown_property' => 'Hindi kilalang property na ":property"',
+            'unknown_vendor_property' => 'Hindi sinusuportahan ng browser na ito ang property na may vendor prefix na ":property"',
+            'invalid_value' => 'Di-wastong value para sa ":property": :value',
+            'unknown_at_rule' => 'Hindi kilalang at-rule na :name',
+            'missing_selector' => 'Walang selector ang isang rule',
+            'invalid_selector' => 'Di-wastong selector na ":selector"',
+            'unexpected_brace' => 'Hindi inaasahang "}" na walang bukas na block',
+            'unexpected_text' => 'Hindi inaasahang teksto na ":text"',
+            'unclosed_block' => 'Hindi nasarang ang block na binuksan dito',
+            'valid' => 'Walang nakitang error.',
+            'summary' => ':rules rule at :declarations declaration ang nasuri.',
+            'found' => 'Nakakita ng :count na problema',
+            'line' => 'Linya :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel sa HTML Table',
+        'title' => 'Excel sa HTML Table Converter Online',
+        'description' => 'I-paste ang mga cell mula sa Excel o Google Sheets, o CSV, at makakakuha ka ng malinis na HTML table na may live preview.',
+        'faq' => [
+            [
+                'question' => 'Maaari ba akong mag-upload ng .xlsx file?',
+                'answer' => 'Hindi direkta. Piliin ang mga cell sa Excel, kopyahin ang mga ito at i-paste dito. Maaari ka ring magbukas ng CSV file.',
+            ],
+            [
+                'question' => 'Naka-escape ba ang HTML?',
+                'answer' => 'Oo. Ang mga karakter tulad ng < at & sa iyong mga cell ay naka-escape, kaya eksaktong ipinapakita ng table ang iyong na-paste.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Walang nakitang row',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Number Base Converter',
+        'title' => 'Hex sa Decimal, Decimal sa Hex at Binary Converter',
+        'description' => 'I-convert ang mga numero sa pagitan ng decimal, hexadecimal, binary at octal. Kaya nitong hawakan ang napakalaki at negatibong mga numero.',
+        'faq' => [
+            [
+                'question' => 'Paano nito malalaman kung anong base ang na-type ko?',
+                'answer' => 'Gumamit ng prefix: 0x para sa hex, 0b para sa binary, 0o para sa octal. Kung wala, ang mga digit lamang ay decimal at ang mga letrang A-F ay hex. Maaari mo ring piliin ang base sa From.',
+            ],
+            [
+                'question' => 'May limitasyon ba sa laki?',
+                'answer' => 'Walang praktikal na limitasyon. Ang mga numero ay hinahawakan bilang big integer, kaya napapanatili ang bawat digit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi wastong numero: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binary',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM sa PX Converter',
+        'title' => 'REM sa PX at PX sa REM Converter',
+        'description' => 'I-convert ang rem sa px at px sa rem gamit ang anumang base font size. Gumagana sa iisang halaga at sa buong CSS block.',
+        'faq' => [
+            [
+                'question' => 'Anong base font size ang dapat kong gamitin?',
+                'answer' => 'Ang mga browser ay gumagamit ng 16px bilang default, kaya 1rem = 16px. Palitan ito kung ang iyong site ay may ibang font size sa html element.',
+            ],
+            [
+                'question' => 'Maaari ba akong mag-paste ng CSS?',
+                'answer' => 'Oo. Ang bawat halaga ng rem (o px, kapag kabaligtaran ang conversion) sa teksto ay na-convert at nananatili ang iba.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Dapat mas malaki sa 0 ang base font size',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Color Shades Generator',
+        'title' => 'Color Shades, Tints at Tones Generator mula sa HEX',
+        'description' => 'Gumawa ng tints, shades at tones ng anumang HEX, RGB o HSL na kulay sa 10% na hakbang. I-click ang swatch para kopyahin ito.',
+        'faq' => [
+            [
+                'question' => 'Ano ang pagkakaiba ng tints, shades at tones?',
+                'answer' => 'Ang tint ay nagdaragdag ng puti, ang shade ay nagdaragdag ng itim at ang tone ay nagdaragdag ng gray. Bawat row ay papunta mula sa iyong kulay hanggang sa purong halo sa 10% na hakbang.',
+            ],
+            [
+                'question' => 'Anong mga format ng kulay ang maaari kong ilagay?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() at oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi wastong kulay. Subukan ang #3b82f6, rgb(59 130 246) o hsl(217 91% 60%).',
+            'tints' => 'Tints',
+            'shades' => 'Shades',
+            'tones' => 'Mga Tono',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Image sa Base64',
+        'title' => 'Image sa Base64 Converter Online',
+        'description' => 'I-convert ang image sa Base64 data URL, CSS background, HTML img tag o Markdown. Gumagana offline.',
+        'faq' => [
+            [
+                'question' => 'Naia-upload ba ang image ko?',
+                'answer' => 'Hindi. Binabasa ng iyong browser ang file at hindi ito umaalis sa iyong device.',
+            ],
+            [
+                'question' => 'Kailan dapat i-inline ang image bilang Base64?',
+                'answer' => 'Para sa maliliit na icon at image, upang makatipid ng isang request. Mga isang-katlo ang laki ng Base64 kumpara sa orihinal na file, kaya gumamit pa rin ng normal na file para sa malalaking image.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi mabasa ang file na ito bilang image',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 sa Image',
+        'title' => 'Base64 to Image Decoder Online',
+        'description' => 'I-paste ang Base64 o data URL para makita ang preview ng image, ang laki nito, at i-download ito bilang file.',
+        'faq' => [
+            [
+                'question' => 'Kailangan ba ang data:image/... prefix?',
+                'answer' => 'Hindi. Gumagana rin ang plain na Base64. Natutukoy ang uri ng image mula sa unang bytes ng file.',
+            ],
+            [
+                'question' => 'Aling mga format ang suportado?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO at AVIF, basta kayang ipakita ng iyong browser ang mga ito.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi valid na Base64 ito',
+            'not_image' => 'Hindi naglalaman ang Base64 na ito ng image na kayang ipakita ng iyong browser',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binary sa Text',
+        'title' => 'Binary sa Text at ASCII Converter Online',
+        'description' => 'I-convert ang binary, hex, octal o decimal na ASCII code pabalik-balik sa text. Sinusuportahan ang UTF-8 at emoji.',
+        'faq' => [
+            [
+                'question' => 'Ano ang ginagawa ng Decimal format?',
+                'answer' => 'Binabasa at isinusulat nito ang mga character code, gaya ng 72 105 para sa "Hi". Ito ang mga ASCII code para sa Ingles na text at Unicode code point para sa iba pa.',
+            ],
+            [
+                'question' => 'Kailangan ba ng espasyo sa pagitan ng bytes?',
+                'answer' => 'Hindi. Ang mahabang sunod-sunod na tulad ng 0100100001101001 ay awtomatikong hahatiin sa 8-bit na bytes.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" ay hindi valid para sa format na ito',
+            'byte_range' => '":token" ay mas malaki sa isang byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'I-encrypt at I-decrypt ang Text',
+        'title' => 'I-encrypt at I-decrypt ang Text Online gamit ang AES-256',
+        'description' => 'I-encrypt ang text gamit ang password gamit ang AES-256-GCM, at i-decrypt ito gamit ang parehong password.',
+        'faq' => [
+            [
+                'question' => 'Gaano kalakas ang encryption?',
+                'answer' => 'Gumagamit ito ng AES-256-GCM. Ginagawa ang key mula sa iyong password gamit ang PBKDF2-SHA-256 na may 250,000 ulit at random salt, kaya pinakamahalaga ang mahaba at malakas na password.',
+            ],
+            [
+                'question' => 'Bakit magkaiba ang output sa bawat pagkakataon?',
+                'answer' => 'Gumagamit ng bagong random salt at IV sa bawat pagkakataon, kaya hindi kailanman nagiging pareho ang resulta ng parehong text. Anumang resulta ay maaaring i-decrypt.',
+            ],
+            [
+                'question' => 'Maaari ko bang i-decrypt ang text na gawa ng ibang tool?',
+                'answer' => 'Text lamang na gawa ng tool na ito. Magkakaiba ang format ng ibang tool.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi sinusuportahan ng iyong browser ang encryption dito. Gumamit ng secure (https) na page.',
+            'password_required' => 'Maglagay ng password',
+            'invalid' => 'Hindi ito text na na-encrypt ng tool na ito',
+            'wrong_password' => 'Maling password, o nabago ang text',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Random Emoji Generator',
+        'title' => 'Random Emoji Generator - Mag-pick ng Random na Emoji',
+        'description' => 'Kumuha ng random na emoji mula sa lahat ng kategorya o mula lang sa mga smiley, hayop, pagkain, bandila at iba pa.',
+        'faq' => [
+            [
+                'question' => 'Totoo bang random ang mga napipili?',
+                'answer' => 'Oo. Gumagamit ang mga ito ng secure random number generator ng iyong browser.',
+            ],
+            [
+                'question' => 'Bakit magkaiba ang itsura ng ilang emoji?',
+                'answer' => 'Ang bawat system ay may sariling font para sa emoji, kaya bahagyang magkaiba ang itsura nila sa Apple, Android at Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Number to Words',
+        'title' => 'Number to Words Converter Online',
+        'description' => 'I-spell out ang mga numero sa salita sa Ingles, Espanyol, Vietnamese o Japanese, kasama ang mga decimal.',
+        'faq' => [
+            [
+                'question' => 'Gaano kalaking numero ang kaya nitong i-spell out?',
+                'answer' => 'Hanggang 30 digit, na may anumang bilang ng decimal.',
+            ],
+            [
+                'question' => 'Paano binabasa ang mga decimal?',
+                'answer' => 'Isa-isang digit pagkatapos ng decimal point, halimbawa ay "three point one four" para sa 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'too_large' => 'Maximum na :digits digit lang ang maaaring taglayin ng mga numero',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML Validator',
+        'title' => 'TOML Validator Online - Suriin ang TOML Syntax',
+        'description' => 'Suriin ang mga TOML file gaya ng Cargo.toml o pyproject.toml para sa mga syntax error, kasama ang eksaktong linya at column.',
+        'faq' => [
+            [
+                'question' => 'Anong bersyon ng TOML ang suportado?',
+                'answer' => 'TOML 1.0, ang kasalukuyang bersyon na ginagamit ng Cargo, Poetry, uv at karamihan sa iba pang tool.',
+            ],
+            [
+                'question' => 'Ina-upload ba ang file ko?',
+                'answer' => 'Hindi. Sa iyong browser pino-parse ang file.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi valid na TOML',
+            'location' => 'linya :line, column :column',
+            'valid' => 'Valid na TOML.',
+            'summary' => ':tables na table at :keys na key.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript Validator',
+        'title' => 'JavaScript Validator Online - Suriin ang JS Syntax',
+        'description' => 'Hanapin ang mga syntax error ng JavaScript kasama ang eksaktong linya at column. Sini-parse lang ang iyong code, hindi ito pinapatakbo.',
+        'faq' => [
+            [
+                'question' => 'Tumatakbo ba ang code ko?',
+                'answer' => 'Hindi. Sini-parse lang ito gamit ang acorn parser, kaya walang ini-execute na anuman dito.',
+            ],
+            [
+                'question' => 'Tinitingnan ba nito ang mga bug o style?',
+                'answer' => 'Hindi. Syntax lang ang tinitingnan nito: mga bracket, comma, keyword at iba pa. Ang linter gaya ng ESLint ang humahanap ng mga bug at isyu sa style.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi valid na JavaScript',
+            'location' => 'linya :line, column :column',
+            'valid' => 'Walang nakitang syntax error.',
+            'summary' => 'Na-parse bilang :type na may :statements na top-level statement.',
+            'module' => 'isang module',
+            'script' => 'isang script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier at Formatter Online',
+        'description' => 'I-format ang Lua code na may pare-parehong indentation at spacing. Gumagamit ng StyLua, ang sikat na Lua formatter.',
+        'faq' => [
+            [
+                'question' => 'Aling mga bersyon ng Lua ang suportado?',
+                'answer' => 'Lua 5.1 hanggang 5.4 at Luau (Roblox).',
+            ],
+            [
+                'question' => 'Ina-upload ba ang code ko?',
+                'answer' => 'Hindi. Tumatakbo ang StyLua sa browser mo bilang WebAssembly, kaya nananatili ang code sa device mo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi ma-format ang Lua',
+            'location' => 'linya :line, column :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON to JSONL Converter',
+        'title' => 'JSON to JSONL (JSON Lines) Converter Online',
+        'description' => 'I-convert ang JSON array sa JSON Lines, isang object bawat linya, o i-convert ang JSONL pabalik sa JSON array.',
+        'faq' => [
+            [
+                'question' => 'Ano ang JSONL?',
+                'answer' => 'Ang JSON Lines ay text format na may isang JSON value bawat linya. Ginagamit ito para sa logs, data exports, at machine-learning datasets dahil puwede itong basahin linya por linya.',
+            ],
+            [
+                'question' => 'Paano kung hindi array ang JSON ko?',
+                'answer' => 'Ang isang object lamang ay nagiging isang linya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong JSON',
+            'location' => 'linya :line, column :column',
+            'invalid_line' => 'Di-wastong JSON sa linya :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML to JSON Converter',
+        'title' => 'TOML to JSON Converter Online',
+        'description' => 'I-convert ang TOML config files sa JSON. Suportado ang tables, arrays of tables, at dates.',
+        'faq' => [
+            [
+                'question' => 'Paano na-convert ang mga TOML date?',
+                'answer' => 'Ang mga petsa at oras ay nagiging ISO 8601 strings, dahil walang date type ang JSON.',
+            ],
+            [
+                'question' => 'Ina-upload ba ang file ko?',
+                'answer' => 'Hindi. Ginagawa ang conversion sa browser mo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong TOML',
+            'location' => 'linya :line, column :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON to TOML Converter',
+        'title' => 'JSON to TOML Converter Online',
+        'description' => 'I-convert ang JSON sa TOML para sa config files. Nagiging tables ang mga nested object.',
+        'faq' => [
+            [
+                'question' => 'Ano ang mangyayari sa null values?',
+                'answer' => 'Walang null ang TOML, kaya hindi isinasama ang mga key na may null values.',
+            ],
+            [
+                'question' => 'Bakit dapat object ang JSON?',
+                'answer' => 'Ang TOML document ay laging table ng mga key, kaya dapat object ang pinakataas na antas ng JSON, hindi array o iisang value.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong JSON',
+            'location' => 'linya :line, column :column',
+            'needs_object' => 'Dapat JSON object ang pinakataas na antas, halimbawa {"name": "app"}.',
+            'cannot_convert' => 'Hindi ma-convert sa TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML to JSX Converter',
+        'title' => 'HTML sa JSX Converter para sa React',
+        'description' => 'I-convert ang HTML sa JSX para sa React: className, htmlFor, style objects, camelCase na attributes at self-closing na tags.',
+        'faq' => [
+            [
+                'question' => 'Ano ang binabago nito?',
+                'answer' => 'Nagiging className ang class, nagiging htmlFor ang for, nagiging objects ang inline styles, nagiging camelCase ang mga attribute tulad ng tabindex, sinasara sa sarili ang void tags, at nagiging JSX comments ang mga comment.',
+            ],
+            [
+                'question' => 'Tumatakbo ba ang HTML?',
+                'answer' => 'Hindi. Pinoproseso ito sa isang inert template, kaya hindi kailanman tumatakbo ang mga script at event handler.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown Table Generator',
+        'title' => 'Markdown Table Generator mula sa Excel o CSV',
+        'description' => 'I-paste ang mga cell mula sa Excel, Google Sheets o CSV at makakakuha ka ng maayos na nakahanay na Markdown table.',
+        'faq' => [
+            [
+                'question' => 'Saan gumagana ang table?',
+                'answer' => 'Sa GitHub, GitLab, Notion, Obsidian at saanman sinusuportahan ang GitHub-flavored Markdown tables.',
+            ],
+            [
+                'question' => 'Paano naman ang | na character sa mga cell ko?',
+                'answer' => 'Ino-escape ito bilang \\| para hindi masira ang table.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Walang nakitang row',
+            'column' => 'Column :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX Table Generator',
+        'title' => 'LaTeX Table Generator mula sa Excel o CSV',
+        'description' => 'I-paste ang mga cell mula sa spreadsheet o CSV at makakakuha ka ng LaTeX tabular, na may naka-escape na mga espesyal na character.',
+        'faq' => [
+            [
+                'question' => 'Nahahawakan ba ang mga espesyal na character?',
+                'answer' => 'Oo. Ang mga character tulad ng &, %, $, # at _ ay ino-escape para ma-compile ang table.',
+            ],
+            [
+                'question' => 'Maaari ko bang alisin ang mga border?',
+                'answer' => 'Oo. I-off ang Borders para sa malinis na table na may isang linya sa ilalim ng header.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Walang nakitang row',
+            'caption' => 'Caption ng table',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Inches to Pixels Converter',
+        'title' => 'Inches to Pixels (at Pixels to Inches) Converter',
+        'description' => 'I-convert ang inches sa pixels at pabalik sa anumang DPI, para sa screen, print at laki ng larawan.',
+        'faq' => [
+            [
+                'question' => 'Anong DPI ang dapat kong gamitin?',
+                'answer' => '96 para sa CSS at karamihan ng screen, 72 para sa mas lumang Mac at ilang design tool, at 300 para sa print.',
+            ],
+            [
+                'question' => 'Maaari ba akong mag-convert ng maraming halaga?',
+                'answer' => 'Oo. Maglagay ng isang halaga bawat linya.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'Dapat mas malaki sa 0 ang DPI',
+            'invalid' => 'Hindi numero: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Roman Numeral Converter',
+        'title' => 'Roman Numeral Converter at Date Converter para sa Tattoo',
+        'description' => 'I-convert ang mga numero sa Roman numerals at pabalik, at gawing Roman numerals ang mga petsa para sa tattoo at ukit.',
+        'faq' => [
+            [
+                'question' => 'Paano ko isusulat ang petsa sa Roman numerals?',
+                'answer' => 'Ilagay ito gamit ang tuldok, slash o gitling, gaya ng 12.25.2020. Bawat bahagi ay kino-convert at nananatili ang mga separator: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Ano ang pinakamalaking numero?',
+                'answer' => '3999 (MMMCMXCIX), ang pinakamalaking numero sa karaniwang Roman numerals.',
+            ],
+        ],
+        'labels' => [
+            'range' => 'Wala sa saklaw ang :value. Ang mga Roman numeral ay mula 1 hanggang 3999.',
+            'invalid' => 'Hindi numero o Roman numeral: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Calculator ng Bilis ng Pag-playback',
+        'title' => 'Calculator ng Bilis ng Pag-playback para sa Video at Podcast',
+        'description' => 'Alamin kung gaano katagal ang isang video, kurso o podcast sa 1.25×, 1.5×, 2× o anumang ibang bilis.',
+        'faq' => [
+            [
+                'question' => 'Anong mga format ng oras ang puwede kong ilagay?',
+                'answer' => '1:23:45, 23:45, bilang ng segundo, o 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Puwede ko bang idagdag ang isang playlist?',
+                'answer' => 'Maglagay ng isang tagal bawat linya para makita ang bawat isa sa bagong bilis.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi ito tagal: :value',
+            'saves' => 'nakakatipid ng :time',
+            'adds' => 'nagdaragdag ng :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Multiline String',
+        'title' => 'Converter ng JSON Multiline String - I-escape ang Teksto para sa JSON',
+        'description' => 'Gawing JSON string ang multi-line na teksto gamit ang \\n at naka-escape na quotes, o ibalik ang JSON string sa teksto.',
+        'faq' => [
+            [
+                'question' => 'Bakit hindi maaaring sumaklaw sa maraming linya ang JSON string?',
+                'answer' => 'Hindi pinapayagan ng JSON ang direktang line break sa loob ng string. Dapat itong isulat bilang \\n, at ang quotes bilang \\".',
+            ],
+            [
+                'question' => 'Puwede ko bang ibalik ang conversion?',
+                'answer' => 'Oo. Piliin ang Decode, o pindutin ang Swap, para gawing normal na teksto ang JSON string.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi ito balidong JSON string',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Multiline papunta sa Single Line',
+        'title' => 'Converter ng Multiline papuntang Single Line - Pagsamahin ang mga Linya Online',
+        'description' => 'Pagsamahin ang maraming linya sa iisang linya gamit ang espasyo, kuwit o anumang separator.',
+        'faq' => [
+            [
+                'question' => 'Puwede ba akong gumawa ng listahang pinaghihiwalay ng kuwit?',
+                'answer' => 'Oo. Piliin ang Comma o Comma + space bilang separator.',
+            ],
+            [
+                'question' => 'Ano ang ginagawa ng Trim lines?',
+                'answer' => 'Inaalis nito ang mga espasyo sa simula at dulo ng bawat linya at tinatanggal ang mga walang laman na linya.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Small Text Generator',
+        'title' => 'Small Text Generator - ᴛɪɴʏ Text, Superscript at Subscript',
+        'description' => 'Gumawa ng maliit na teksto gamit ang small caps, superscript at subscript na letra na puwede mong i-paste kahit saan.',
+        'faq' => [
+            [
+                'question' => 'Bakit may ilang letrang nananatiling normal?',
+                'answer' => 'Walang maliit na bersyon ng bawat letra ang Unicode, lalo na sa subscript. Pinananatili ang mga letrang iyon kung paano sila.',
+            ],
+            [
+                'question' => 'Saan ko ito magagamit?',
+                'answer' => 'Sa social media bio, username, chat at dokumento. Plain Unicode text ito, hindi font.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Small caps',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Vertical Text Generator',
+        'title' => 'Vertical Text Generator - Sumulat ng Teksto mula Itaas Pababa',
+        'description' => 'Sumulat ng teksto nang patayo, mula itaas pababa. Ang bawat linya ay nagiging column, mula kaliwa pakanan o kanan pakaliwa.',
+        'faq' => [
+            [
+                'question' => 'Paano ako gagawa ng maraming column?',
+                'answer' => 'Isulat ang bawat column sa sarili nitong input line.',
+            ],
+            [
+                'question' => 'Gumagana ba ito sa Japanese at Chinese?',
+                'answer' => 'Oo. Piliin ang Right to left para sa tradisyonal na vertical na layout.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch Text Generator',
+        'title' => 'Glitch Text Generator - Nakakatakot na Zalgo Text',
+        'description' => 'Gawing nakakatakot na glitch (Zalgo) text ang iyong teksto gamit ang magkakapatong na Unicode mark. Kopyahin at i-paste kahit saan.',
+        'faq' => [
+            [
+                'question' => 'Paano gumagana ang glitch text?',
+                'answer' => 'Idinadagdag ang Unicode combining mark sa ibabaw, gitna, at ilalim ng bawat letra. Nagsasalansan ang mga ito at umaapaw sa mga linyang malapit.',
+            ],
+            [
+                'question' => 'Makikita ba ito kahit saan?',
+                'answer' => 'Karamihan sa mga app ay nagpapakita nito, pero may ilang site na naglilimita o nag-aalis ng combining mark. Gamitin ang Low intensity para sa pinakamagandang resulta.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Readability Score',
+        'title' => 'Flesch-Kincaid Grade Level at Readability Calculator',
+        'description' => 'Alamin ang Flesch Reading Ease score at Flesch-Kincaid grade level ng tekstong Ingles.',
+        'faq' => [
+            [
+                'question' => 'Ano ang magandang score?',
+                'answer' => 'Para sa karaniwang mambabasa, layunin ang Reading Ease na 60 pataas, o grade level na 8 pababa.',
+            ],
+            [
+                'question' => 'Gumagana ba ito sa ibang wika?',
+                'answer' => 'Ginawa ang mga formula para sa Ingles. Hindi maaasahan ang resulta para sa ibang wika.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Maglagay ng tekstong Ingles',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid Grade Level',
+            'sentences' => 'Mga pangungusap',
+            'words' => 'Mga salita',
+            'syllables' => 'Mga pantig',
+            'words_per_sentence' => 'Mga salita bawat pangungusap',
+            'syllables_per_word' => 'Mga pantig bawat salita',
+            'very_easy' => 'Napakadali',
+            'easy' => 'Madali',
+            'fairly_easy' => 'Medyo madali',
+            'standard' => 'Plain English',
+            'fairly_difficult' => 'Medyo mahirap',
+            'difficult' => 'Mahirap',
+            'very_difficult' => 'Napakahirap',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Random Color Generator',
+        'title' => 'Random Color Generator - HEX, RGB at HSL',
+        'description' => 'Gumawa ng random na kulay bilang HEX, RGB o HSL, mula sa anumang kulay o tono lang na pastel, matingkad, o madilim.',
+        'faq' => [
+            [
+                'question' => 'Paano pinipili ang mga kulay?',
+                'answer' => 'Ang hue, saturation, at lightness ay random na pinipili sa loob ng saklaw ng tono na pinili mo.',
+            ],
+            [
+                'question' => 'Maaari ko bang kopyahin ang isang kulay?',
+                'answer' => 'Oo. I-click ang swatch para kopyahin ang halaga nito.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Tagapagbuo ng Nakakatandaang Password',
+        'title' => 'Tagapagbuo ng Nakakatandaang Password - Random na Passphrase',
+        'description' => 'Gumawa ng malalakas na password na binubuo ng random na mga salita na madaling tandaan at i-type.',
+        'faq' => [
+            [
+                'question' => 'Ligtas ba ang mga password na ito?',
+                'answer' => 'Oo, kapag sapat ang haba. Ang bawat salita ay nagdadagdag ng humigit-kumulang 8.8 bits ng randomness; ang 5 salita na may kasamang numero ay nagbibigay ng humigit-kumulang 51 bits. Gumamit ng 6 o higit pang salita para sa mahahalagang account.',
+            ],
+            [
+                'question' => 'Ipinapadala ba kahit saan ang mga password?',
+                'answer' => 'Hindi. Ginagawa ang mga ito sa loob ng iyong browser gamit ang secure nitong random number generator.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Ang bawat password ay may humigit-kumulang :bits bits ng randomness.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Tagapagbuo ng Username',
+        'title' => 'Random na Tagapagbuo ng Username para sa Mga Laro at Twitch',
+        'description' => 'Bumuo ng natatanging username para sa mga laro, Twitch, social media o test account.',
+        'faq' => [
+            [
+                'question' => 'Paano ginagawa ang mga pangalan?',
+                'answer' => 'Pinagsasama ang isang random na pang-uri at pangngalan, na may opsyonal na numero para maging mas natatangi.',
+            ],
+            [
+                'question' => 'Available ba ang mga pangalang ito?',
+                'answer' => 'Random ang mga ito, kaya tingnan muna ito sa site na nais mong gamitin.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Tagapagbuo ng Oo o Hindi',
+        'title' => 'Tagapagbuo ng Oo o Hindi - Random na Tagapagpasya',
+        'description' => 'Hindi makapagdesisyon? Kumuha ng random na sagot na oo o hindi, na may "siguro" bilang opsyon.',
+        'faq' => [
+            [
+                'question' => 'Talagang random ba ang sagot?',
+                'answer' => 'Oo. Pantay ang tsansa ng bawat sagot, at pinipili ito gamit ang secure random number generator ng iyong browser.',
+            ],
+            [
+                'question' => 'Puwede bang sumagot ng siguro?',
+                'answer' => 'Oo. I-on ang Isama ang "Siguro".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Oo',
+            'no' => 'Hindi',
+            'maybe' => 'Siguro',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Tagapagbuo ng Katotohanan o Hamon',
+        'title' => 'Tagapagbuo ng Katotohanan o Hamon - Random na Tanong at Hamon',
+        'description' => 'Kumuha ng random na tanong at hamon para sa mga party at game night. Angkop sa buong pamilya.',
+        'faq' => [
+            [
+                'question' => 'Angkop ba sa pamilya ang mga tanong?',
+                'answer' => 'Oo. Angkop sa mga kaibigan at pamilya ang lahat ng tanong at hamon.',
+            ],
+            [
+                'question' => 'Anong wika ang mga tanong?',
+                'answer' => 'Nasa Ingles ang mga tanong at hamon.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Katotohanan',
+            'dare' => 'Hamon',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Random na Tongue Twister',
+        'title' => 'Tagapagbuo ng Random na Tongue Twister',
+        'description' => 'Kumuha ng random na klasikong Ingles na tongue twister para sanayin ang pagbigkas o hamunin ang mga kaibigan.',
+        'faq' => [
+            [
+                'question' => 'Paano ko sila gagamitin?',
+                'answer' => 'Sabihin ang bawat isa nang tatlong beses, mas mabilis sa bawat ulit. Mainam ito para sa pagsasanay sa pagsasalita at pag-init bago magsalita sa harap ng madla.',
+            ],
+            [
+                'question' => 'Anong wika sila?',
+                'answer' => 'Ito ay mga klasikong tongue twister sa Ingles.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Random Proverb Generator',
+        'title' => 'Random Proverb Generator - Mga Salawikain sa Ingles',
+        'description' => 'Kumuha ng random na tradisyonal na salawikain sa Ingles para sa inspirasyon, aral o mga paksa sa pagsulat.',
+        'faq' => [
+            [
+                'question' => 'Saan galing ang mga salawikain?',
+                'answer' => 'Ito ay mga kilalang tradisyonal na kasabihan sa Ingles.',
+            ],
+            [
+                'question' => 'Maaari pa ba akong makakuha ng isa pa?',
+                'answer' => 'Oo. I-click ang Generate para sa bagong salawikain.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Random Trivia Generator',
+        'title' => 'Random Trivia Questions with Answers',
+        'description' => 'Kumuha ng random na trivia questions sa pangkalahatang kaalaman, kasama ang mga sagot, para sa quiz at game night.',
+        'faq' => [
+            [
+                'question' => 'Anong mga paksa ang saklaw?',
+                'answer' => 'Agham, heograpiya, kalikasan, katawan ng tao, numero at iba pa.',
+            ],
+            [
+                'question' => 'Anong wika ang mga tanong?',
+                'answer' => 'Ang mga tanong ay nasa Ingles.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Tanong',
+            'answer' => 'Sagot',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Random Word Generator',
+        'title' => 'Random Word Generator - Pangngalan, Salitang Pranses at Espanyol',
+        'description' => 'Kumuha ng random na pangngalan, pang-uri o pandiwa sa Ingles, o mga salitang Pranses at Espanyol kasama ang kahulugan nito.',
+        'faq' => [
+            [
+                'question' => 'Para saan ko magagamit ang random na salita?',
+                'answer' => 'Mga ideya sa pagguhit, mga ideya sa pagsulat, laro ng salita, pangalan at pagsasanay sa wika.',
+            ],
+            [
+                'question' => 'May salin ba ang mga salitang Pranses at Espanyol?',
+                'answer' => 'Oo. Ang bawat isa ay may kahulugan sa Ingles sa loob ng bracket.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Random Japanese Name Generator',
+        'title' => 'Random Japanese Name Generator with Kanji',
+        'description' => 'Kumuha ng random na pangalang Hapon sa kanji kasama ang romaji na pagbasa, gamit ang karaniwang apelyido at pangalan.',
+        'faq' => [
+            [
+                'question' => 'Totoo bang mga pangalang Hapon ang mga ito?',
+                'answer' => 'Oo. Pinagsasama nito ang karaniwang apelyido at sikat na pangalan sa Japan.',
+            ],
+            [
+                'question' => 'Bakit nauuna ang apelyido?',
+                'answer' => 'Sa Japanese, nauuna ang apelyido. Ang romaji sa loob ng bracket ay sumusunod sa ayos na pangalan muna, na karaniwan sa Ingles.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasy Name Generator',
+        'title' => 'Fantasy Name Generator - Dwarf, Wizard, Vampire at D&D Names',
+        'description' => 'Gumawa ng mga pangalan para sa fantasy na karakter: elf, dwarf, wizard, vampire, dragonborn, tiefling, diyos at iba pa.',
+        'faq' => [
+            [
+                'question' => 'Natatangi ba ang mga pangalan?',
+                'answer' => 'Binubuo ang mga ito mula sa pantig at titulo, kaya marami kang makukuhang bagong kombinasyon.',
+            ],
+            [
+                'question' => 'Maaari ko bang gamitin ang mga ito sa laro o libro ko?',
+                'answer' => 'Oo. Ang mga pangalan ay nilikha ng generator, kaya gamitin mo ito ayon sa gusto mo.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Place Name Generator',
+        'title' => 'Fantasy Town, Kingdom at School Name Generator',
+        'description' => 'Gumawa ng mga pangalan para sa mga bayan, kaharian, pook-palatandaan, paaralan ng mahika at paaralan, pati mga ideya para sa tagpuan ng kuwento.',
+        'faq' => [
+            [
+                'question' => 'Ano ang tagpuan ng kuwento?',
+                'answer' => 'Isang ideya sa isang linya tungkol sa lugar kung saan nagaganap ang kuwento, gaya ng lumulutang na lungsod na hindi umulan sa loob ng isang daang taon.',
+            ],
+            [
+                'question' => 'Puwede ko bang gamitin ang mga pangalan sa aking laro o libro?',
+                'answer' => 'Oo. Nabuo ang mga ito ng generator, kaya gamitin mo ang mga ito kung paano mo gusto.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Tagalikha ng Pamagat ng Libro',
+        'title' => 'Tagalikha ng Pamagat ng Libro - Fantasy, Misteryo, Romansa at Sci-Fi',
+        'description' => 'Kumuha ng mga ideya sa pamagat ng libro para sa mga kuwento ng fantasy, misteryo, romansa, science fiction at thriller.',
+        'faq' => [
+            [
+                'question' => 'Totoong pamagat ba ng mga libro ang mga ito?',
+                'answer' => 'Hindi. Gawa ang mga ito mula sa mga template, bagaman maaaring magkataong tumugma ang isang maikling pamagat sa umiiral na libro.',
+            ],
+            [
+                'question' => 'Puwede ba akong pumili ng genre?',
+                'answer' => 'Oo, o piliin ang Kahit ano para sa halo.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Tagalikha ng Kasuotan sa Halloween',
+        'title' => 'Random na Tagalikha ng Ideya sa Kasuotan sa Halloween',
+        'description' => 'Kumuha ng random na ideya sa kasuotan sa Halloween para sa isang tao o buong grupo.',
+        'faq' => [
+            [
+                'question' => 'Anong uri ng ideya ang ibinibigay nito?',
+                'answer' => 'Isang pagbabago kasama ang klasikong karakter, gaya ng disco vampire o antukin na mummy.',
+            ],
+            [
+                'question' => 'May mga kasuotan ba para sa grupo?',
+                'answer' => 'Oo. I-on ang Kasuotan ng grupo para sa mga ideya para sa magkakaibigan at pamilya.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Tagalikha ng Random na Sports',
+        'title' => 'Tagalikha ng Random na Sport',
+        'description' => 'Pumili ng random na sports para sa laro, aralin sa PE, gabay sa pagguhit o pagsubok ng bago.',
+        'faq' => [
+            [
+                'question' => 'Ilan ang sports na mayroon?',
+                'answer' => 'Higit sa 60, mula archery hanggang yoga.',
+            ],
+            [
+                'question' => 'Puwede ba itong pumili nang walang ulit?',
+                'answer' => 'Oo. Walang ulit na sport sa bawat listahan.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Tagapagpalit ng Haba',
+        'title' => 'Tagapagpalit ng Haba: Metro, Talampakan, Pulgada, Milya at Iba Pa',
+        'description' => 'Magpalit sa pagitan ng metriko at imperyal na haba: milimetro, sentimetro, metro, kilometro, pulgada, talampakan, yarda, milya at nautical mile.',
+        'faq' => [
+            [
+                'question' => 'Ilang sentimetro ang nasa isang pulgada?',
+                'answer' => 'Eksaktong 2.54. Itinakda na ang isang pulgada bilang 25.4 mm mula noong 1959.',
+            ],
+            [
+                'question' => 'Puwede ko bang paghaluin ang mga yunit sa isang listahan?',
+                'answer' => 'Oo. Magdagdag ng yunit pagkatapos ng numero, gaya ng 6 ft o 12 in, at made-convert ang linyang iyon mula sa yunit na iyon.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na pagmumulan at patutunguhan ng pagpapalit',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Tagapagpalit ng Timbang',
+        'title' => 'Tagapagpalit ng Timbang: Kilogramo, Libra, Onsa, Stone at Iba Pa',
+        'description' => 'Magpalit ng timbang at masa sa pagitan ng gramo, kilogramo, tonelada, onsa, libra, stone, US at UK ton, at carat.',
+        'faq' => [
+            [
+                'question' => 'Ilang libra ang nasa isang kilogramo?',
+                'answer' => 'Mga 2.2046. Ang isang pound ay eksaktong 0.45359237 kg.',
+            ],
+            [
+                'question' => 'Ano ang pagkakaiba ng US ton at UK ton?',
+                'answer' => 'Ang US (short) ton ay 2,000 lb, mga 907 kg. Ang UK (long) ton ay 2,240 lb, mga 1,016 kg. Ang metric tonne ay 1,000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na pagmumulan at patutunguhan ng conversion',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Converter ng Volume',
+        'title' => 'Volume Converter: Litro, Galon, Tasa, Fluid Ounce at Iba Pa',
+        'description' => 'I-convert ang volume ng likido at panluto sa pagitan ng mililitro, litro, cubic meter, kutsaritang panghimagas, kutsarang panghapag, tasa, pint, quart, at US o UK na galon.',
+        'faq' => [
+            [
+                'question' => 'Pareho ba ang US at UK na galon?',
+                'answer' => 'Hindi. Ang isang US na galon ay mga 3.785 L at ang isang UK (imperial) na galon ay mga 4.546 L. Magkaiba rin ang pint at fluid ounce, kaya piliin ang tamang yunit.',
+            ],
+            [
+                'question' => 'Aling tasa ang ginagamit?',
+                'answer' => 'Ang US customary na tasa, 1/16 ng isang US na galon, mga 236.6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na pagmumulan at patutunguhan ng conversion',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Converter ng Area',
+        'title' => 'Area Converter: Square Meter, Square Feet, Acre, Hectare at Iba Pa',
+        'description' => 'I-convert ang area sa pagitan ng square millimeter, sentimetro, metro at kilometro, hectare, square inch, feet, yard at milya, at acre.',
+        'faq' => [
+            [
+                'question' => 'Ilang square feet ang nasa isang square meter?',
+                'answer' => 'Mga 10.764.',
+            ],
+            [
+                'question' => 'Gaano kalaki ang isang acre?',
+                'answer' => '43,560 square feet, mga 4,047 m² o 0.405 hectare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na pagmumulan at patutunguhan ng conversion',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Converter ng Oras',
+        'title' => 'Time Unit Converter: Segundo, Minuto, Oras, Araw, Taon at Iba Pa',
+        'description' => 'I-convert ang tagal sa pagitan ng nanosecond, millisecond, segundo, minuto, oras, araw, linggo, buwan, taon, dekada at siglo.',
+        'faq' => [
+            [
+                'question' => 'Gaano katagal ang isang buwan o isang taon dito?',
+                'answer' => 'Karaniwang taong Gregorian na 365.2425 araw, at ang isang buwan ay isang-ikalabindalawa nito, mga 30.44 araw. Gamitin ang mga araw para sa eksaktong saklaw ng kalendaryo.',
+            ],
+            [
+                'question' => 'Maaari bang i-convert ang timestamp sa petsa?',
+                'answer' => 'Gamitin ang Unix Timestamp Converter para diyan. Ang tool na ito ay nagko-convert ng haba ng panahon.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na pagmumulan at patutunguhan ng conversion',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Converter ng Temperatura',
+        'title' => 'Temperature Converter: Celsius, Fahrenheit, Kelvin at Rankine',
+        'description' => 'I-convert ang temperatura sa pagitan ng Celsius, Fahrenheit, Kelvin at Rankine.',
+        'faq' => [
+            [
+                'question' => 'Ano ang formula para sa Celsius patungong Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Halimbawa, ang 20 °C ay katumbas ng 68 °F.',
+            ],
+            [
+                'question' => 'Puwede ba akong mag-convert ng negatibong temperatura?',
+                'answer' => 'Oo. Maglagay ng minus sign, gaya ng -40. Sa -40, nagkakatugma ang Celsius at Fahrenheit na sukat.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na iko-convert mula at tungo sa',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Speed Converter',
+        'title' => 'Speed Converter: km/h, mph, m/s, Knots at Mach',
+        'description' => 'I-convert ang bilis sa pagitan ng meters per second, kilometers per hour, miles per hour, knots, feet per second at Mach.',
+        'faq' => [
+            [
+                'question' => 'Paano ko iko-convert ang km/h sa mph?',
+                'answer' => 'Hatiin sa 1.609344. Halimbawa, ang 100 km/h ay humigit-kumulang 62.14 mph.',
+            ],
+            [
+                'question' => 'Anong bilis ang Mach 1 dito?',
+                'answer' => '343 m/s, ang bilis ng tunog sa tuyong hangin sa 20 °C. Nagbabago ang aktuwal na halaga depende sa temperatura at taas.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na iko-convert mula at tungo sa',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Data Storage Converter',
+        'title' => 'Data Storage Converter: Bytes, KB, MB, GB, TB at GiB',
+        'description' => 'I-convert ang laki ng file at disk sa pagitan ng bits, bytes, kilobytes, megabytes, gigabytes at terabytes, at ang kanilang binary na bersyon na KiB, MiB, GiB at TiB.',
+        'faq' => [
+            [
+                'question' => 'Bakit nagpapakita ng humigit-kumulang 931 GB ang 1 TB na drive ko?',
+                'answer' => 'Gumagamit ang mga gumagawa ng drive ng decimal na yunit (1 TB = 10¹² bytes) at maraming sistema ang nagpapakita ng binary na yunit (1 TiB = 2⁴⁰ bytes). Ang 1 TB ay humigit-kumulang 0.909 TiB, na ipinapakitang "931 GB".',
+            ],
+            [
+                'question' => 'Ano ang pagkakaiba ng b at B?',
+                'answer' => 'Ang maliit na b ay bit at ang malaking B ay byte, na may 8 bits. Karaniwang nasa bits ang bilis ng network.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hindi numero: :value',
+            'invalid_unit' => 'Hindi kilalang yunit: :value',
+            'unknown_unit' => 'Pumili ng yunit na iko-convert mula at tungo sa',
+        ],
+    ],
+];

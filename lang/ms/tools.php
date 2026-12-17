@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Pengesah Dalam Talian',
+        'description' => 'Format, sahkan, minimumkan dan isih JSON. Ralat menunjukkan baris dan lajur yang tepat.',
+        'faq' => [
+            [
+                'question' => 'Adakah JSON saya dihantar ke pelayan?',
+                'answer' => 'Tidak. Pemformatan dan pengesahan dijalankan sepenuhnya dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Bolehkah saya memampatkan JSON juga?',
+                'answer' => 'Ya. Tetapkan Mod kepada Minify untuk membuang semua ruang putih.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak sah',
+            'location' => 'baris :line, lajur :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Dalam Talian - Teroka JSON sebagai Pepohon',
+        'description' => 'Papar JSON sebagai pepohon yang boleh dilipat. Cari kunci dan nilai, dan salin laluan mana-mana nod.',
+        'faq' => [
+            [
+                'question' => 'Adakah JSON saya dihantar ke pelayan?',
+                'answer' => 'Tidak. JSON dihuraikan dan dipaparkan sebagai pepohon sepenuhnya dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Bagaimana saya mendapatkan laluan ke sesuatu nilai?',
+                'answer' => 'Klik mana-mana baris dalam pepohon. Laluannya, seperti $.users[0].name, dipaparkan di bawah pepohon dengan butang untuk menyalinnya.',
+            ],
+            [
+                'question' => 'Bolehkah ia membuka fail besar?',
+                'answer' => 'Ya. Pada mulanya hanya peringkat pertama dipaparkan, dan peringkat yang lebih dalam dipaparkan apabila anda membukanya, supaya dokumen besar kekal pantas.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak sah',
+            'location' => 'baris :line, lajur :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier Dalam Talian',
+        'description' => 'Cetak XML dengan kemas dan sahkan, dengan pilihan lekukan anda sendiri.',
+        'faq' => [
+            [
+                'question' => 'Adakah ia mengesahkan XML saya?',
+                'answer' => 'Ya. Penghurai XML pelayar anda menyemak dokumen dan melaporkan ralat pertama.',
+            ],
+            [
+                'question' => 'Adakah ulasan dan CDATA dikekalkan?',
+                'answer' => 'Ya. Ulasan, bahagian CDATA dan arahan pemprosesan dikekalkan seperti asalnya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML tidak sah',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier Dalam Talian',
+        'description' => 'Format pertanyaan SQL untuk MySQL, PostgreSQL, SQLite, SQL Server dan Oracle.',
+        'faq' => [
+            [
+                'question' => 'Dialek SQL manakah yang disokong?',
+                'answer' => 'SQL standard, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) dan Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Adakah ia menjalankan pertanyaan saya?',
+                'answer' => 'Tidak. Pertanyaan hanya diformat semula dalam pelayar anda dan tidak pernah dilaksanakan.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tidak dapat memformat SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Dalam Talian',
+        'description' => 'Kemaskan kod HTML, CSS dan JavaScript yang dimampatkan atau bersepah.',
+        'faq' => [
+            [
+                'question' => 'Bolehkah ia menyahmampatkan kod?',
+                'answer' => 'Ya. Tampal kod yang dimampatkan dan ia akan diindentasi semula kepada baris yang mudah dibaca.',
+            ],
+            [
+                'question' => 'Adakah ia mengubah cara kod saya berfungsi?',
+                'answer' => 'Tidak. Hanya ruang kosong dan pemisah baris yang berubah.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Penukar JSON, YAML, XML & CSV',
+        'title' => 'Tukar JSON kepada YAML, XML, CSV atau TOML Dalam Talian',
+        'description' => 'Tukar data antara JSON, YAML, XML, CSV dan TOML dalam sebarang arah.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah objek bersarang ditulis ke dalam CSV?',
+                'answer' => 'Setiap baris mesti berupa objek. Nilai bersarang ditulis sebagai teks JSON dalam sel masing-masing.',
+            ],
+            [
+                'question' => 'Bagaimanakah XML dipetakan kepada JSON?',
+                'answer' => 'Atribut menjadi kunci yang bermula dengan @, elemen berulang menjadi tatasusunan, dan teks campuran dimasukkan ke dalam #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Input tidak sah',
+            'xml_unsupported' => 'Input XML memerlukan pelayar yang menyokong DOMParser.',
+            'csv_needs_rows' => 'Output CSV memerlukan senarai objek, contohnya [{"id": 1}].',
+            'row' => 'baris :row',
+            'toml_needs_table' => 'Output TOML memerlukan objek JSON pada peringkat teratas, contohnya {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown kepada HTML',
+        'title' => 'Penukar Markdown kepada HTML dengan Pratonton Langsung',
+        'description' => 'Tukar Markdown gaya GitHub kepada HTML dan pratonton hasilnya.',
+        'faq' => [
+            [
+                'question' => 'Varian Markdown yang manakah digunakan?',
+                'answer' => 'Markdown gaya GitHub, termasuk jadual, senarai tugasan dan blok kod berpagar.',
+            ],
+            [
+                'question' => 'Adakah pratonton selamat?',
+                'answer' => 'Ya. Pratonton dipaparkan dalam sandbox yang tidak membenarkan skrip dijalankan.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML kepada Markdown',
+        'title' => 'Penukar HTML kepada Markdown Dalam Talian',
+        'description' => 'Tukar HTML kepada Markdown CommonMark atau Markdown gaya GitHub yang kemas dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Apakah perbezaan antara CommonMark dan GFM?',
+                'answer' => 'CommonMark ialah standard Markdown yang ketat. GitHub Flavored Markdown dibina di atasnya dengan jadual, coretan dan senarai tugasan. Dalam mod CommonMark, jadual dan coretan dikekalkan sebagai HTML, yang dibenarkan oleh CommonMark.',
+            ],
+            [
+                'question' => 'Adakah skrip dan gaya ditukar?',
+                'answer' => 'Tidak. Elemen skrip, gaya dan borang dibuang kerana Markdown tidak mempunyai padanannya.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar Markdown kembali kepada HTML?',
+                'answer' => 'Boleh. Gunakan penukar Markdown kepada HTML, yang juga menunjukkan pratonton langsung.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Penukar Cap Masa Unix',
+        'title' => 'Penukar Cap Masa Unix kepada Tarikh',
+        'description' => 'Tukar cap masa Unix kepada tarikh dan tarikh kepada cap masa, dalam UTC dan zon masa anda.',
+        'faq' => [
+            [
+                'question' => 'Saat atau milisaat?',
+                'answer' => 'Kedua-duanya. Nombor dengan 12 digit atau lebih dibaca sebagai milisaat.',
+            ],
+            [
+                'question' => 'Format tarikh yang manakah boleh saya masukkan?',
+                'answer' => 'ISO 8601 seperti 2026-01-31T09:00:00Z, dan kebanyakan format tarikh lazim.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Masukkan cap masa Unix atau tarikh.',
+            'unix_seconds' => 'Saat Unix',
+            'unix_milliseconds' => 'Unix milliseconds',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Tempatan (:zone)',
+            'relative' => 'Relatif',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Penukar Warna',
+        'title' => 'Penukar Warna: HEX, RGB, HSL & OKLCH',
+        'description' => 'Tukar warna antara HEX, RGB, HSL dan OKLCH, dengan ketelusan.',
+        'faq' => [
+            [
+                'question' => 'Format input apa yang boleh digunakan?',
+                'answer' => 'HEX (#rgb, #rrggbb, dengan alfa), rgb(), hsl() dan oklch() dalam sintaks moden atau sintaks koma.',
+            ],
+            [
+                'question' => 'Apa itu OKLCH?',
+                'answer' => 'Ruang warna yang menjadikan perubahan yang sama kelihatan sama berbeza di mata. Ia disokong oleh semua pelayar moden.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Warna tidak dikenali. Gunakan HEX, rgb(), hsl() atau oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Penukar Huruf',
+        'title' => 'Penukar Huruf: camelCase, snake_case, kebab-case',
+        'description' => 'Tukar teks kepada camelCase, PascalCase, snake_case, kebab-case, Title Case dan lain-lain.',
+        'faq' => [
+            [
+                'question' => 'Bolehkah saya menukar banyak baris sekaligus?',
+                'answer' => 'Boleh. Setiap baris ditukar secara berasingan.',
+            ],
+            [
+                'question' => 'Adakah akronim dikendalikan?',
+                'answer' => 'Ya. "getUserByID" dan "HTTPResponse" dipisahkan kepada perkataan yang betul.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 Encode & Decode',
+        'title' => 'Penyahkod & Penyandi Base64 Dalam Talian',
+        'description' => 'Enkodkan teks kepada Base64 atau nyahkodkan Base64 kepada teks, dengan sokongan UTF-8 sepenuhnya.',
+        'faq' => [
+            [
+                'question' => 'Apa itu Base64 selamat-URL?',
+                'answer' => 'Ia menggunakan - dan _ dan bukannya + dan /, serta membuang isian =, supaya sesuai digunakan dalam URL.',
+            ],
+            [
+                'question' => 'Adakah ia menyokong emoji dan aksen?',
+                'answer' => 'Ya. Teks ditukar kepada UTF-8 terlebih dahulu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 tidak sah, atau hasilnya bukan teks UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL Encode & Decode',
+        'title' => 'Penyahkod & Penyandi URL Dalam Talian',
+        'description' => 'Enkod peratusan atau nyahkod URL dan nilai rentetan kueri.',
+        'faq' => [
+            [
+                'question' => 'Komponen URL atau URL penuh?',
+                'answer' => 'Komponen URL turut menyandikan aksara seperti / ? & =. URL penuh mengekalkannya supaya URL itu tetap berfungsi.',
+            ],
+            [
+                'question' => 'Adakah + dinyahkod sebagai ruang?',
+                'answer' => 'Ya, apabila menyahkod komponen URL, seperti dalam data borang HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Pengekodan peratusan tidak sah pada baris :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT Decoder',
+        'title' => 'Penyahkod JWT: Baca Tuntutan JSON Web Token',
+        'description' => 'Nyahkod JSON Web Token untuk membaca pengepala, muatan dan tarikh luput.',
+        'faq' => [
+            [
+                'question' => 'Adakah selamat untuk menampal token di sini?',
+                'answer' => 'Token ini hanya dinyahkodkan dalam pelayar anda. Walau bagaimanapun, elakkan berkongsi token pengeluaran yang sedang aktif.',
+            ],
+            [
+                'question' => 'Adakah ia mengesahkan tandatangan?',
+                'answer' => 'Tidak. Pengesahan memerlukan kunci rahsia atau kunci awam, yang tidak sepatutnya meninggalkan pelayan anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT mempunyai tiga bahagian yang dipisahkan dengan titik.',
+            'invalid_part' => 'Tidak dapat menyahkod :part.',
+            'header' => 'Pengepala',
+            'payload' => 'Muatan',
+            'claims' => 'Maklumat masa',
+            'issued_at' => 'Dikeluarkan pada',
+            'not_before' => 'Tidak sah sebelum',
+            'expires_at' => 'Tamat tempoh pada',
+            'expired' => 'tamat tempoh',
+            'not_expired' => 'masih sah',
+            'signature_note' => 'Tandatangan tidak disahkan: pengesahan memerlukan kunci rahsia atau kunci awam.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Penjana UUID & ULID',
+        'title' => 'Penjana UUID v4, UUID v7 & ULID',
+        'description' => 'Jana nilai UUID v4 rawak, UUID v7 yang disusun mengikut masa dan ULID secara pukal.',
+        'faq' => [
+            [
+                'question' => 'Versi manakah yang patut saya guna?',
+                'answer' => 'UUID v7 dan ULID disusun mengikut masa penciptaan, sesuai untuk kunci pangkalan data. UUID v4 sepenuhnya rawak.',
+            ],
+            [
+                'question' => 'Adakah ia cukup rawak?',
+                'answer' => 'Ya. Ia menggunakan penjana nombor rawak selamat secara kriptografi dalam pelayar anda.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Penjana Hash',
+        'title' => 'Penjana Hash MD5, SHA-1, SHA-256 & SHA-512',
+        'description' => 'Jana hash MD5, SHA-1, SHA-256, SHA-384 dan SHA-512 bagi sebarang teks.',
+        'faq' => [
+            [
+                'question' => 'Bolehkah saya mencincang kata laluan dengan alat ini?',
+                'answer' => 'Jangan simpan kata laluan sebagai hash biasa. Gunakan bcrypt atau Argon2 pada pelayan anda.',
+            ],
+            [
+                'question' => 'Adakah MD5 masih selamat?',
+                'answer' => 'Hanya untuk semakan integriti. MD5 dan SHA-1 tidak selamat untuk tujuan keselamatan.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hash SHA memerlukan sambungan selamat (HTTPS). Buka halaman ini melalui HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Pengira Perkataan & Aksara',
+        'title' => 'Pengira Perkataan & Pengira Aksara Dalam Talian',
+        'description' => 'Kira perkataan, aksara, ayat, perenggan dan masa membaca dalam mana-mana bahasa.',
+        'faq' => [
+            [
+                'question' => 'Adakah ia mengira perkataan Jepun atau Cina?',
+                'answer' => 'Ya. Perkataan dikenal pasti menggunakan pemecah teks berasaskan bahasa dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Bagaimanakah masa membaca dikira?',
+                'answer' => 'Pada 200 perkataan seminit, dibundarkan ke atas.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Perkataan',
+            'characters' => 'Aksara',
+            'characters_no_spaces' => 'Aksara tanpa ruang',
+            'sentences' => 'Ayat',
+            'paragraphs' => 'Perenggan',
+            'lines' => 'Baris',
+            'reading_time' => 'Masa membaca',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Pemapar XML',
+        'title' => 'Pemapar XML Dalam Talian - Terokai XML sebagai Pokok',
+        'description' => 'Lihat XML sebagai pokok yang boleh dilipat dengan atribut, carian dan laluan nod. Turut memformat dan mengesahkan.',
+        'faq' => [
+            [
+                'question' => 'Adakah XML saya dihantar ke pelayan?',
+                'answer' => 'Tidak. XML dihuraikan dan dipaparkan sebagai pokok dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Bagaimanakah atribut dipaparkan?',
+                'answer' => 'Atribut dipaparkan sebagai kunci yang bermula dengan @, seperti @id. Teks yang bercampur dengan elemen anak dipaparkan sebagai #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML tidak sah',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Pemapar HTML',
+        'title' => 'Pemapar HTML Dalam Talian - Pratonton & Kemaskan HTML',
+        'description' => 'Tampal HTML untuk melihatnya dipaparkan dan dapatkan lekukan yang kemas. Skrip disekat, jadi pratonton adalah selamat.',
+        'faq' => [
+            [
+                'question' => 'Adakah JavaScript dalam HTML saya dijalankan?',
+                'answer' => 'Tidak. Pratonton ialah bingkai terpencil dengan skrip dimatikan, jadi kod yang ditampal tidak boleh dijalankan atau mencapai halaman ini.',
+            ],
+            [
+                'question' => 'Adakah HTML saya dimuat naik?',
+                'answer' => 'Tidak. Pemformatan dan pratonton kedua-duanya berlaku dalam pelayar anda.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Pengesah CSS',
+        'title' => 'Pengesah CSS Dalam Talian - Semak CSS untuk Ralat',
+        'description' => 'Cari sifat yang tidak diketahui, nilai yang tidak sah, pemilih yang salah dan kurungan kerinting yang tidak ditutup, dengan nombor baris.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah pengesah menentukan apa yang sah?',
+                'answer' => 'Ia bertanya kepada enjin CSS pelayar anda. Sifat atau nilai yang tidak disokong oleh pelayar anda akan dilaporkan, jadi keputusan mengikut pelayar moden.',
+            ],
+            [
+                'question' => 'Mengapa sifat berawalan vendor ditandakan?',
+                'answer' => 'Awalan seperti -moz- hanya berfungsi dalam satu pelayar. Jika pelayar semasa anda tidak mengenalinya, ia disenaraikan supaya anda boleh semak sama ada ia masih diperlukan.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak dapat menyemak CSS.',
+            'missing_colon' => 'Dijangka "sifat: nilai" tetapi ditemui ":text"',
+            'empty_value' => '":property" tidak mempunyai nilai',
+            'unknown_property' => 'Sifat tidak diketahui ":property"',
+            'unknown_vendor_property' => 'Sifat berawalan vendor ":property" tidak disokong oleh pelayar ini',
+            'invalid_value' => 'Nilai tidak sah untuk ":property": :value',
+            'unknown_at_rule' => 'Peraturan at-rule tidak diketahui :name',
+            'missing_selector' => 'Peraturan tidak mempunyai pemilihnya',
+            'invalid_selector' => 'Pemilih tidak sah ":selector"',
+            'unexpected_brace' => '"}" tidak dijangka tanpa blok terbuka',
+            'unexpected_text' => 'Teks tidak dijangka ":text"',
+            'unclosed_block' => 'Blok yang dibuka di sini tidak pernah ditutup',
+            'valid' => 'Tiada ralat ditemui.',
+            'summary' => ':rules peraturan dan :declarations deklarasi disemak.',
+            'found' => 'Dijumpai :count masalah',
+            'line' => 'Baris :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel ke Jadual HTML',
+        'title' => 'Penukar Excel ke Jadual HTML Dalam Talian',
+        'description' => 'Tampal sel daripada Excel atau Google Sheets, atau CSV, dan dapatkan jadual HTML yang kemas dengan pratonton langsung.',
+        'faq' => [
+            [
+                'question' => 'Bolehkah saya muat naik fail .xlsx?',
+                'answer' => 'Tidak secara langsung. Pilih sel dalam Excel, salin dan tampal di sini. Anda juga boleh membuka fail CSV.',
+            ],
+            [
+                'question' => 'Adakah HTML dilarikan (escaped)?',
+                'answer' => 'Ya. Aksara seperti < dan & dalam sel anda dilarikan, jadi jadual memaparkan tepat apa yang anda tampal.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tiada baris dijumpai',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Penukar Asas Nombor',
+        'title' => 'Penukar Heksadesimal ke Perpuluhan, Perpuluhan ke Heksadesimal & Binari',
+        'description' => 'Tukar nombor antara perpuluhan, heksadesimal, binari dan oktal. Mengendalikan nombor yang sangat besar dan negatif.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana ia tahu asas yang saya taip?',
+                'answer' => 'Gunakan awalan: 0x untuk heksadesimal, 0b untuk binari, 0o untuk oktal. Tanpa awalan, digit sahaja bermaksud perpuluhan dan huruf A-F bermaksud heksadesimal. Anda juga boleh memilih asas dalam Daripada.',
+            ],
+            [
+                'question' => 'Adakah terdapat had saiz?',
+                'answer' => 'Tiada had praktikal. Nombor dikendalikan sebagai integer besar, jadi setiap digit dikekalkan.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor yang sah: :value',
+            'decimal' => 'Perpuluhan',
+            'hex' => 'Heksadesimal',
+            'binary' => 'Binari',
+            'octal' => 'Oktal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Penukar REM ke PX',
+        'title' => 'Penukar REM ke PX & PX ke REM',
+        'description' => 'Tukar rem ke px dan px ke rem dengan sebarang saiz fon asas. Berfungsi pada nilai tunggal dan keseluruhan blok CSS.',
+        'faq' => [
+            [
+                'question' => 'Saiz fon asas yang manakah patut saya gunakan?',
+                'answer' => 'Pelayar menggunakan 16px secara lalai, jadi 1rem = 16px. Tukarkannya jika laman anda menetapkan saiz fon yang berbeza pada elemen html.',
+            ],
+            [
+                'question' => 'Bolehkah saya tampal CSS?',
+                'answer' => 'Ya. Setiap nilai rem (atau nilai px, apabila menukar arah sebaliknya) dalam teks ditukar dan bahagian lain dikekalkan.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Saiz fon asas mesti lebih besar daripada 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Penjana Tona Warna',
+        'title' => 'Penjana Tona, Tint & Shade Warna daripada HEX',
+        'description' => 'Hasilkan tint, shade dan tone bagi mana-mana warna HEX, RGB atau HSL dalam langkah 10%. Klik sampel warna untuk menyalinnya.',
+        'faq' => [
+            [
+                'question' => 'Apakah perbezaan antara tint, shade dan tone?',
+                'answer' => 'Tint menambah putih, shade menambah hitam dan tone menambah kelabu. Setiap baris bergerak dari warna anda ke campuran tulen dalam langkah 10%.',
+            ],
+            [
+                'question' => 'Format warna apakah yang boleh saya masukkan?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() dan oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Warna tidak sah. Cuba #3b82f6, rgb(59 130 246) atau hsl(217 91% 60%).',
+            'tints' => 'Tint',
+            'shades' => 'Shade',
+            'tones' => 'Warna',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Imej ke Base64',
+        'title' => 'Penukar Imej ke Base64 Dalam Talian',
+        'description' => 'Tukarkan imej kepada URL data Base64, latar belakang CSS, tag img HTML atau Markdown. Berfungsi luar talian.',
+        'faq' => [
+            [
+                'question' => 'Adakah imej saya dimuat naik?',
+                'answer' => 'Tidak. Fail dibaca oleh pelayar anda dan tidak meninggalkan peranti anda.',
+            ],
+            [
+                'question' => 'Bilakah saya perlu memasukkan imej sebagai Base64?',
+                'answer' => 'Untuk ikon dan imej kecil, bagi menjimatkan satu permintaan. Base64 kira-kira sepertiga lebih besar daripada fail, jadi gunakan fail biasa untuk imej besar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Fail ini tidak dapat dibaca sebagai imej',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 ke Imej',
+        'title' => 'Penyahkod Base64 ke Imej Dalam Talian',
+        'description' => 'Tampal Base64 atau URL data untuk melihat pratonton imej, melihat saiznya dan memuat turunnya sebagai fail.',
+        'faq' => [
+            [
+                'question' => 'Adakah saya perlukan awalan data:image/...?',
+                'answer' => 'Tidak. Base64 biasa juga boleh digunakan. Jenis imej dikesan daripada beberapa bait pertama fail.',
+            ],
+            [
+                'question' => 'Format manakah yang disokong?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO dan AVIF, selagi pelayar anda boleh memaparkannya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 ini tidak sah',
+            'not_image' => 'Base64 ini tidak mengandungi imej yang boleh dipaparkan oleh pelayar anda',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binari ke Teks',
+        'title' => 'Penukar Binari ke Teks & ASCII Dalam Talian',
+        'description' => 'Tukarkan kod ASCII binari, heks, oktal atau perpuluhan kepada teks dan sebaliknya. Menyokong UTF-8 dan emoji.',
+        'faq' => [
+            [
+                'question' => 'Apakah fungsi format Perpuluhan?',
+                'answer' => 'Format ini membaca dan menulis kod aksara, contohnya 72 105 untuk "Hi". Ini ialah kod ASCII bagi teks Bahasa Inggeris dan titik kod Unicode bagi aksara lain.',
+            ],
+            [
+                'question' => 'Perlukah ada ruang antara bait?',
+                'answer' => 'Tidak. Rentetan panjang seperti 0100100001101001 dibahagikan kepada bait 8-bit secara automatik.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" tidak sah untuk format ini',
+            'byte_range' => '":token" lebih besar daripada satu bait (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Sulitkan & Nyahsulitkan Teks',
+        'title' => 'Sulitkan dan Nyahsulitkan Teks Dalam Talian dengan AES-256',
+        'description' => 'Sulitkan teks dengan kata laluan menggunakan AES-256-GCM, kemudian nyahsulitkannya dengan kata laluan yang sama.',
+        'faq' => [
+            [
+                'question' => 'Sekuat manakah penyulitan ini?',
+                'answer' => 'Ia menggunakan AES-256-GCM. Kunci dijana daripada kata laluan anda dengan PBKDF2-SHA-256 dengan 250,000 pusingan dan garam rawak, jadi kata laluan yang panjang adalah paling penting.',
+            ],
+            [
+                'question' => 'Mengapa output berbeza setiap kali?',
+                'answer' => 'Garam dan IV rawak yang baharu digunakan setiap kali, jadi teks yang sama tidak akan disulitkan kepada hasil yang sama. Mana-mana hasil boleh dinyahsulitkan.',
+            ],
+            [
+                'question' => 'Bolehkah saya nyahsulitkan teks yang dibuat oleh alat lain?',
+                'answer' => 'Hanya teks yang dibuat oleh alat ini. Alat lain menggunakan format yang berbeza.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak menyokong penyulitan di sini. Gunakan halaman selamat (https).',
+            'password_required' => 'Masukkan kata laluan',
+            'invalid' => 'Ini bukan teks yang disulitkan oleh alat ini',
+            'wrong_password' => 'Kata laluan salah, atau teks telah diubah',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Penjana Emoji Rawak',
+        'title' => 'Penjana Emoji Rawak - Pilih Emoji Secara Rawak',
+        'description' => 'Dapatkan emoji rawak daripada semua kategori atau hanya senyuman, haiwan, makanan, bendera dan lain-lain.',
+        'faq' => [
+            [
+                'question' => 'Adakah pilihan ini benar-benar rawak?',
+                'answer' => 'Ya. Ia menggunakan penjana nombor rawak yang selamat dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Mengapa sesetengah emoji kelihatan berbeza?',
+                'answer' => 'Setiap sistem memaparkan emoji dengan fon tersendiri, jadi ia kelihatan sedikit berbeza pada Apple, Android dan Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Nombor kepada Perkataan',
+        'title' => 'Penukar Nombor kepada Perkataan Dalam Talian',
+        'description' => 'Tulis nombor dalam bentuk perkataan dalam bahasa Inggeris, Sepanyol, Vietnam atau Jepun, termasuk perpuluhan.',
+        'faq' => [
+            [
+                'question' => 'Berapa besarkah nombor yang boleh ditulis?',
+                'answer' => 'Sehingga 30 digit, dengan bilangan perpuluhan yang mana-mana.',
+            ],
+            [
+                'question' => 'Bagaimanakah perpuluhan dibaca?',
+                'answer' => 'Digit demi digit selepas titik perpuluhan, contohnya "tiga titik satu empat" untuk 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'too_large' => 'Nombor boleh mempunyai paling banyak :digits digit',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Pengesah TOML',
+        'title' => 'Pengesah TOML Dalam Talian - Semak Sintaks TOML',
+        'description' => 'Semak fail TOML seperti Cargo.toml atau pyproject.toml untuk ralat sintaks, dengan baris dan lajur yang tepat.',
+        'faq' => [
+            [
+                'question' => 'Versi TOML yang manakah disokong?',
+                'answer' => 'TOML 1.0, versi semasa yang digunakan oleh Cargo, Poetry, uv dan kebanyakan alat lain.',
+            ],
+            [
+                'question' => 'Adakah fail saya dimuat naik?',
+                'answer' => 'Tidak. Fail dihuraikan dalam pelayar anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML tidak sah',
+            'location' => 'baris :line, lajur :column',
+            'valid' => 'TOML sah.',
+            'summary' => ':tables jadual dan :keys kunci.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Pengesah JavaScript',
+        'title' => 'Pengesah JavaScript Dalam Talian - Semak Sintaks JS',
+        'description' => 'Cari ralat sintaks JavaScript dengan baris dan lajur yang tepat. Kod anda hanya dihuraikan, tidak sekali-kali dijalankan.',
+        'faq' => [
+            [
+                'question' => 'Adakah kod saya dijalankan?',
+                'answer' => 'Tidak. Ia hanya dihuraikan dengan penghurai acorn, jadi tiada apa-apa di dalamnya dilaksanakan.',
+            ],
+            [
+                'question' => 'Adakah ia menyemak pepijat atau gaya?',
+                'answer' => 'Tidak. Ia hanya menyemak sintaks: kurungan, koma, kata kunci dan sebagainya. Linter seperti ESLint mengesan pepijat dan isu gaya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript tidak sah',
+            'location' => 'baris :line, lajur :column',
+            'valid' => 'Tiada ralat sintaks ditemui.',
+            'summary' => 'Dihuraikan sebagai :type dengan :statements pernyataan peringkat atas.',
+            'module' => 'modul',
+            'script' => 'skrip',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Penukar Lua',
+        'title' => 'Penukar & Pemformat Lua Dalam Talian',
+        'description' => 'Format kod Lua dengan lekukan dan jarak yang seragam. Menggunakan StyLua, pemformat Lua yang popular.',
+        'faq' => [
+            [
+                'question' => 'Versi Lua manakah yang disokong?',
+                'answer' => 'Lua 5.1 hingga 5.4 dan Luau (Roblox).',
+            ],
+            [
+                'question' => 'Adakah kod saya dimuat naik?',
+                'answer' => 'Tidak. StyLua berjalan dalam pelayar anda sebagai WebAssembly, jadi kod kekal pada peranti anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tidak dapat memformat Lua',
+            'location' => 'baris :line, lajur :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Penukar JSON kepada JSONL',
+        'title' => 'Penukar JSON kepada JSONL (JSON Lines) Dalam Talian',
+        'description' => 'Tukar tatasusunan JSON kepada JSON Lines, satu objek setiap baris, atau tukar JSONL kembali kepada tatasusunan JSON.',
+        'faq' => [
+            [
+                'question' => 'Apakah itu JSONL?',
+                'answer' => 'JSON Lines ialah format teks dengan satu nilai JSON setiap baris. Ia digunakan untuk log, eksport data dan set data pembelajaran mesin kerana ia boleh dibaca baris demi baris.',
+            ],
+            [
+                'question' => 'Bagaimana jika JSON saya bukan tatasusunan?',
+                'answer' => 'Satu objek tunggal menjadi satu baris.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak sah',
+            'location' => 'baris :line, lajur :column',
+            'invalid_line' => 'JSON tidak sah pada baris :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Penukar TOML kepada JSON',
+        'title' => 'Penukar TOML kepada JSON Dalam Talian',
+        'description' => 'Tukar fail konfigurasi TOML kepada JSON. Jadual, tatasusunan jadual dan tarikh semuanya disokong.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah tarikh TOML ditukar?',
+                'answer' => 'Tarikh dan masa ditukar kepada rentetan ISO 8601, kerana JSON tidak mempunyai jenis tarikh.',
+            ],
+            [
+                'question' => 'Adakah fail saya dimuat naik?',
+                'answer' => 'Tidak. Penukaran berjalan dalam pelayar anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML tidak sah',
+            'location' => 'baris :line, lajur :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Penukar JSON kepada TOML',
+        'title' => 'Penukar JSON kepada TOML Dalam Talian',
+        'description' => 'Tukar JSON kepada TOML untuk fail konfigurasi. Objek bersarang menjadi jadual.',
+        'faq' => [
+            [
+                'question' => 'Apakah yang berlaku kepada nilai null?',
+                'answer' => 'TOML tidak mempunyai null, jadi kunci dengan nilai null ditinggalkan.',
+            ],
+            [
+                'question' => 'Mengapa JSON mesti berupa objek?',
+                'answer' => 'Dokumen TOML sentiasa berupa jadual kunci, jadi aras atas JSON mesti objek, bukan tatasusunan atau satu nilai tunggal.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak sah',
+            'location' => 'baris :line, lajur :column',
+            'needs_object' => 'Aras atas mesti berupa objek JSON, contohnya {"name": "app"}.',
+            'cannot_convert' => 'Tidak dapat ditukar kepada TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Penukar HTML kepada JSX',
+        'title' => 'Penukar HTML ke JSX untuk React',
+        'description' => 'Tukar HTML kepada JSX untuk React: className, htmlFor, objek style, atribut camelCase dan tag penutup sendiri.',
+        'faq' => [
+            [
+                'question' => 'Apa yang ditukar?',
+                'answer' => 'class ditukar kepada className, for kepada htmlFor, gaya sebaris menjadi objek, atribut seperti tabindex menjadi camelCase, tag void ditutup sendiri dan komen menjadi komen JSX.',
+            ],
+            [
+                'question' => 'Adakah HTML dijalankan?',
+                'answer' => 'Tidak. HTML dihuraikan dalam templat tidak aktif, jadi skrip dan pengendali acara tidak pernah dijalankan.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Penjana Jadual Markdown',
+        'title' => 'Penjana Jadual Markdown daripada Excel atau CSV',
+        'description' => 'Tampal sel daripada Excel, Google Sheets atau CSV dan dapatkan jadual Markdown yang tersusun kemas.',
+        'faq' => [
+            [
+                'question' => 'Di manakah jadual ini berfungsi?',
+                'answer' => 'Di GitHub, GitLab, Notion, Obsidian dan mana-mana tempat yang menyokong jadual Markdown gaya GitHub.',
+            ],
+            [
+                'question' => 'Bagaimana dengan aksara | dalam sel saya?',
+                'answer' => 'Ia dilepaskan sebagai \\| supaya tidak merosakkan jadual.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tiada baris ditemui',
+            'column' => 'Lajur :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Penjana Jadual LaTeX',
+        'title' => 'Penjana Jadual LaTeX daripada Excel atau CSV',
+        'description' => 'Tampal sel daripada hamparan atau CSV dan dapatkan jadual LaTeX tabular, dengan aksara khas dilepaskan.',
+        'faq' => [
+            [
+                'question' => 'Adakah aksara khas dikendalikan?',
+                'answer' => 'Ya. Aksara seperti &, %, $, # dan _ dilepaskan supaya jadual boleh dikompil.',
+            ],
+            [
+                'question' => 'Bolehkah saya membuang sempadan?',
+                'answer' => 'Ya. Matikan Borders untuk jadual yang kemas dengan satu garisan di bawah pengepala.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tiada baris ditemui',
+            'caption' => 'Kapsyen jadual',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Penukar Inci ke Piksel',
+        'title' => 'Penukar Inci ke Piksel (dan Piksel ke Inci)',
+        'description' => 'Tukar inci kepada piksel dan sebaliknya pada mana-mana DPI, untuk skrin, cetakan dan saiz imej.',
+        'faq' => [
+            [
+                'question' => 'DPI manakah patut saya gunakan?',
+                'answer' => '96 untuk CSS dan kebanyakan skrin, 72 untuk Mac lama dan sesetengah alat reka bentuk, dan 300 untuk cetakan.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar banyak nilai?',
+                'answer' => 'Ya. Masukkan satu nilai setiap baris.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI mesti lebih besar daripada 0',
+            'invalid' => 'Bukan nombor: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Penukar Nombor Roman',
+        'title' => 'Penukar Nombor Roman & Penukar Tarikh untuk Tatu',
+        'description' => 'Tukar nombor kepada nombor Roman dan sebaliknya, serta tukar tarikh kepada nombor Roman untuk tatu dan ukiran.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana saya menulis tarikh dalam nombor Roman?',
+                'answer' => 'Masukkan dengan titik, garis miring atau sengkang, contohnya 12.25.2020. Setiap bahagian ditukar dan pemisah dikekalkan: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Apakah nombor terbesar?',
+                'answer' => '3999 (MMMCMXCIX), nombor terbesar dalam nombor Roman piawai.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value di luar julat. Nombor Roman adalah dari 1 hingga 3999.',
+            'invalid' => 'Bukan nombor atau nombor Roman: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Pengira Kelajuan Main Balik',
+        'title' => 'Pengira Kelajuan Main Balik untuk Video & Podcast',
+        'description' => 'Ketahui berapa lama video, kursus atau podcast mengambil masa pada 1.25×, 1.5×, 2× atau kelajuan lain.',
+        'faq' => [
+            [
+                'question' => 'Format masa yang manakah boleh saya masukkan?',
+                'answer' => '1:23:45, 23:45, bilangan saat, atau 1j 20m 30s.',
+            ],
+            [
+                'question' => 'Bolehkah saya menjumlahkan senarai main?',
+                'answer' => 'Masukkan satu tempoh setiap baris untuk melihat setiap satunya pada kelajuan baharu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan tempoh: :value',
+            'saves' => 'menjimatkan :time',
+            'adds' => 'menambah :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Rentetan Berbilang Baris JSON',
+        'title' => 'Penukar Rentetan Berbilang Baris JSON - Larikan Teks untuk JSON',
+        'description' => 'Tukarkan teks berbilang baris kepada rentetan JSON dengan \\n dan tanda petikan yang di-escape, atau tukarkan rentetan JSON kembali kepada teks.',
+        'faq' => [
+            [
+                'question' => 'Mengapa rentetan JSON tidak boleh merentasi baris?',
+                'answer' => 'JSON tidak membenarkan pemecahan baris mentah dalam rentetan. Ia mesti ditulis sebagai \\n, dan tanda petikan sebagai \\".',
+            ],
+            [
+                'question' => 'Bolehkah saya tukar balik?',
+                'answer' => 'Boleh. Pilih Nyahkod, atau tekan Tukar, untuk menukar rentetan JSON kembali kepada teks biasa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ini bukan rentetan JSON yang sah',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Berbilang Baris ke Satu Baris',
+        'title' => 'Penukar Berbilang Baris ke Satu Baris - Cantum Baris Dalam Talian',
+        'description' => 'Cantumkan beberapa baris menjadi satu baris dengan ruang, koma atau mana-mana pemisah.',
+        'faq' => [
+            [
+                'question' => 'Bolehkah saya membuat senarai dipisahkan koma?',
+                'answer' => 'Boleh. Pilih Koma atau Koma + ruang sebagai pemisah.',
+            ],
+            [
+                'question' => 'Apa fungsi Potong baris?',
+                'answer' => 'Ia membuang ruang di awal dan akhir setiap baris serta memadamkan baris kosong.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Penjana Teks Kecil',
+        'title' => 'Penjana Teks Kecil - ᴛᴇᴋs ᴋᴇᴄɪʟ, Superskrip & Subskrip',
+        'description' => 'Hasilkan teks kecil dengan huruf kecil besar (small caps), superskrip dan subskrip yang boleh anda tampal di mana-mana.',
+        'faq' => [
+            [
+                'question' => 'Mengapa sesetengah huruf kekal normal?',
+                'answer' => 'Unicode tidak mempunyai versi kecil bagi setiap huruf, terutamanya dalam subskrip. Huruf-huruf tersebut dikekalkan seperti asal.',
+            ],
+            [
+                'question' => 'Di manakah saya boleh menggunakannya?',
+                'answer' => 'Dalam bio media sosial, nama pengguna, sembang dan dokumen. Ia ialah teks Unicode biasa, bukan fon.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Huruf kecil besar',
+            'superscript' => 'Superskrip',
+            'subscript' => 'Subskrip',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Penjana Teks Menegak',
+        'title' => 'Penjana Teks Menegak - Tulis Teks dari Atas ke Bawah',
+        'description' => 'Tulis teks secara menegak, dari atas ke bawah. Setiap baris menjadi satu lajur, dari kiri ke kanan atau dari kanan ke kiri.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana saya membuat beberapa lajur?',
+                'answer' => 'Tulis setiap lajur pada baris input yang berasingan.',
+            ],
+            [
+                'question' => 'Adakah ia berfungsi dengan bahasa Jepun dan Cina?',
+                'answer' => 'Ya. Pilih Kanan ke kiri untuk susun atur menegak tradisional.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Penjana Teks Glitch',
+        'title' => 'Penjana Teks Glitch - Teks Zalgo Menyeramkan',
+        'description' => 'Tukar teks kepada teks glitch (Zalgo) yang menyeramkan dengan tanda Unicode bertindih. Salin dan tampal di mana-mana.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah teks glitch berfungsi?',
+                'answer' => 'Tanda gabungan Unicode ditambah di atas, di tengah dan di bawah setiap huruf. Tanda-tanda ini bertindih dan melimpah ke baris berdekatan.',
+            ],
+            [
+                'question' => 'Adakah ia akan dipaparkan di mana-mana?',
+                'answer' => 'Kebanyakan aplikasi memaparkannya, tetapi sesetengah laman web mengehadkan atau mengeluarkan tanda gabungan. Gunakan Keamatan rendah untuk hasil terbaik.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Skor Kebolehbacaan',
+        'title' => 'Kalkulator Tahap Gred & Kebolehbacaan Flesch-Kincaid',
+        'description' => 'Dapatkan skor Kemudahan Bacaan Flesch dan tahap gred Flesch-Kincaid bagi teks Bahasa Inggeris.',
+        'faq' => [
+            [
+                'question' => 'Apakah skor yang baik?',
+                'answer' => 'Bagi pembaca umum, sasarkan Kemudahan Bacaan 60 atau lebih, atau tahap gred 8 atau kurang.',
+            ],
+            [
+                'question' => 'Adakah ia berfungsi dalam bahasa lain?',
+                'answer' => 'Formula ini direka untuk Bahasa Inggeris. Keputusan untuk bahasa lain tidak boleh dipercayai.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Masukkan sedikit teks Bahasa Inggeris',
+            'reading_ease' => 'Kemudahan Bacaan Flesch',
+            'grade_level' => 'Tahap Gred Flesch-Kincaid',
+            'sentences' => 'Ayat',
+            'words' => 'Perkataan',
+            'syllables' => 'Suku kata',
+            'words_per_sentence' => 'Perkataan setiap ayat',
+            'syllables_per_word' => 'Suku kata setiap perkataan',
+            'very_easy' => 'Sangat mudah',
+            'easy' => 'Mudah',
+            'fairly_easy' => 'Agak mudah',
+            'standard' => 'Bahasa Inggeris biasa',
+            'fairly_difficult' => 'Agak sukar',
+            'difficult' => 'Sukar',
+            'very_difficult' => 'Sangat sukar',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Penjana Warna Rawak',
+        'title' => 'Penjana Warna Rawak - HEX, RGB & HSL',
+        'description' => 'Jana warna rawak sebagai HEX, RGB atau HSL, daripada mana-mana warna atau hanya nada pastel, terang atau gelap.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah warna dipilih?',
+                'answer' => 'Rona, ketepuan dan kecerahan dipilih secara rawak dalam julat nada yang anda pilih.',
+            ],
+            [
+                'question' => 'Bolehkah saya menyalin satu warna?',
+                'answer' => 'Ya. Klik sampel warna untuk menyalin nilainya.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Penjana Kata Laluan Mudah Diingat',
+        'title' => 'Penjana Kata Laluan Mudah Diingat - Frasa Laluan Rawak',
+        'description' => 'Cipta kata laluan kukuh yang terdiri daripada perkataan rawak yang mudah diingat dan ditaip.',
+        'faq' => [
+            [
+                'question' => 'Adakah kata laluan ini selamat?',
+                'answer' => 'Ya, apabila cukup panjang. Setiap perkataan menambah kira-kira 8.8 bit keacakan; 5 perkataan dengan nombor memberikan kira-kira 51 bit. Gunakan 6 perkataan atau lebih untuk akaun yang penting.',
+            ],
+            [
+                'question' => 'Adakah kata laluan dihantar ke mana-mana?',
+                'answer' => 'Tidak. Ia dijana dalam pelayar anda menggunakan penjana nombor rawak yang selamat.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Setiap kata laluan mempunyai kira-kira :bits bit keacakan.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Penjana Nama Pengguna',
+        'title' => 'Penjana Nama Pengguna Rawak untuk Permainan & Twitch',
+        'description' => 'Jana nama pengguna yang unik untuk permainan, Twitch, media sosial atau akaun ujian.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah nama dihasilkan?',
+                'answer' => 'Kata sifat dan kata nama rawak digabungkan, dengan nombor pilihan untuk menjadikannya lebih unik.',
+            ],
+            [
+                'question' => 'Adakah nama ini tersedia?',
+                'answer' => 'Nama ini dijana secara rawak, jadi sila semak di laman web yang ingin anda gunakan.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Penjana Ya atau Tidak',
+        'title' => 'Penjana Ya atau Tidak - Pembuat Keputusan Rawak',
+        'description' => 'Tak dapat membuat keputusan? Dapatkan jawapan rawak ya atau tidak, dengan "mungkin" sebagai pilihan.',
+        'faq' => [
+            [
+                'question' => 'Adakah jawapannya benar-benar rawak?',
+                'answer' => 'Ya. Setiap jawapan mempunyai kebarangkalian yang sama, dipilih menggunakan penjana nombor rawak yang selamat dalam pelayar anda.',
+            ],
+            [
+                'question' => 'Bolehkah ia berkata mungkin?',
+                'answer' => 'Boleh. Hidupkan Sertakan "Mungkin".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ya',
+            'no' => 'Tidak',
+            'maybe' => 'Mungkin',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Penjana Benar atau Cabaran',
+        'title' => 'Penjana Benar atau Cabaran - Soalan & Cabaran Rawak',
+        'description' => 'Dapatkan soalan benar dan cabaran rawak untuk parti dan malam permainan. Mesra keluarga.',
+        'faq' => [
+            [
+                'question' => 'Adakah soalan ini mesra keluarga?',
+                'answer' => 'Ya. Semua soalan dan cabaran sesuai untuk rakan dan keluarga.',
+            ],
+            [
+                'question' => 'Dalam bahasa apakah gesaan ini?',
+                'answer' => 'Soalan dan cabaran adalah dalam bahasa Inggeris.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Benar',
+            'dare' => 'Cabaran',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Penyebut Tekateki Lidah Rawak',
+        'title' => 'Penjana Tekateki Lidah Rawak',
+        'description' => 'Dapatkan tekateki lidah klasik bahasa Inggeris secara rawak untuk melatih sebutan atau mencabar rakan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah saya patut menggunakannya?',
+                'answer' => 'Sebut setiap satu tiga kali, makin laju setiap kali. Ia sangat sesuai untuk latihan pertuturan dan memanaskan badan sebelum ucapan.',
+            ],
+            [
+                'question' => 'Dalam bahasa apakah ia?',
+                'answer' => 'Ini ialah tekaan lidah Inggeris yang klasik.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Penjana Peribahasa Rawak',
+        'title' => 'Penjana Peribahasa Rawak - Peribahasa Inggeris',
+        'description' => 'Dapatkan peribahasa Inggeris tradisional secara rawak untuk inspirasi, pengajaran atau idea penulisan.',
+        'faq' => [
+            [
+                'question' => 'Dari manakah peribahasa ini datang?',
+                'answer' => 'Ini ialah ungkapan tradisional Inggeris yang terkenal.',
+            ],
+            [
+                'question' => 'Bolehkah saya dapatkan yang lain?',
+                'answer' => 'Ya. Klik Jana untuk peribahasa baharu.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Penjana Trivia Rawak',
+        'title' => 'Soalan Trivia Rawak dengan Jawapan',
+        'description' => 'Dapatkan soalan trivia pengetahuan am secara rawak beserta jawapannya untuk kuiz dan malam permainan.',
+        'faq' => [
+            [
+                'question' => 'Topik apakah yang dilitupi?',
+                'answer' => 'Sains, geografi, alam semula jadi, badan manusia, nombor dan banyak lagi.',
+            ],
+            [
+                'question' => 'Dalam bahasa apakah soalan-soalannya?',
+                'answer' => 'Soalan-soalan ini dalam bahasa Inggeris.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Soalan',
+            'answer' => 'Jawapan',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Penjana Perkataan Rawak',
+        'title' => 'Penjana Perkataan Rawak - Kata Nama, Perkataan Perancis & Sepanyol',
+        'description' => 'Dapatkan kata nama, kata sifat atau kata kerja Inggeris secara rawak, atau perkataan Perancis dan Sepanyol beserta maksudnya.',
+        'faq' => [
+            [
+                'question' => 'Untuk apa saya boleh guna perkataan rawak?',
+                'answer' => 'Idea lukisan, idea penulisan, permainan perkataan, nama dan latihan bahasa.',
+            ],
+            [
+                'question' => 'Adakah perkataan Perancis dan Sepanyol mempunyai terjemahan?',
+                'answer' => 'Ya. Setiap perkataan menunjukkan maksud Inggerisnya dalam kurungan.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Penjana Nama Jepun Rawak',
+        'title' => 'Penjana Nama Jepun Rawak dengan Kanji',
+        'description' => 'Dapatkan nama Jepun secara rawak dalam kanji beserta bacaan romajinya, menggunakan nama keluarga dan nama diri yang lazim.',
+        'faq' => [
+            [
+                'question' => 'Adakah ini nama Jepun yang sebenar?',
+                'answer' => 'Ya. Nama-nama ini menggabungkan nama keluarga Jepun yang lazim dan nama diri yang popular.',
+            ],
+            [
+                'question' => 'Mengapa nama keluarga diletakkan dahulu?',
+                'answer' => 'Dalam bahasa Jepun, nama keluarga datang dahulu. Romaji dalam kurungan menggunakan susunan nama diri dahulu yang lazim dalam bahasa Inggeris.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Penjana Nama Fantasi',
+        'title' => 'Penjana Nama Fantasi - Nama Kurcaci, Ahli Sihir, Pontianak & D&D',
+        'description' => 'Hasilkan nama untuk watak fantasi: elf, kurcaci, ahli sihir, pontianak, dragonborn, tieflings, dewa dan banyak lagi.',
+        'faq' => [
+            [
+                'question' => 'Adakah nama-nama ini unik?',
+                'answer' => 'Nama-nama ini dibina daripada suku kata dan gelaran, jadi anda akan mendapat banyak gabungan baharu.',
+            ],
+            [
+                'question' => 'Bolehkah saya gunakan nama-nama ini dalam permainan atau buku saya?',
+                'answer' => 'Ya. Nama-nama ini dijana secara automatik, jadi gunakanlah mengikut kehendak anda.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Penjana Nama Tempat',
+        'title' => 'Penjana Nama Bandar, Kerajaan & Sekolah Fantasi',
+        'description' => 'Jana nama untuk bandar, kerajaan, mercu tanda, sekolah sihir dan sekolah, serta idea latar cerita.',
+        'faq' => [
+            [
+                'question' => 'Apakah latar cerita?',
+                'answer' => 'Idea ringkas satu baris tentang tempat berlakunya sesuatu cerita, seperti bandar terapung yang tidak hujan selama seratus tahun.',
+            ],
+            [
+                'question' => 'Bolehkah saya gunakan nama-nama ini dalam permainan atau buku saya?',
+                'answer' => 'Boleh. Nama-nama ini dijana secara automatik, jadi gunakanlah sesuka hati anda.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Penjana Tajuk Buku',
+        'title' => 'Penjana Tajuk Buku - Fantasi, Misteri, Romantik & Fiksyen Sains',
+        'description' => 'Dapatkan idea tajuk buku untuk cerita fantasi, misteri, romantik, fiksyen sains dan thriller.',
+        'faq' => [
+            [
+                'question' => 'Adakah tajuk-tajuk ini tajuk buku sebenar?',
+                'answer' => 'Tidak. Tajuk ini dihasilkan daripada templat, walaupun tajuk pendek mungkin kebetulan sama dengan buku yang sedia ada.',
+            ],
+            [
+                'question' => 'Bolehkah saya pilih genre?',
+                'answer' => 'Boleh, atau pilih Mana-mana untuk campuran.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Penjana Kostum Halloween',
+        'title' => 'Penjana Idea Kostum Halloween Rawak',
+        'description' => 'Dapatkan idea kostum Halloween rawak untuk seorang individu atau satu kumpulan.',
+        'faq' => [
+            [
+                'question' => 'Apakah jenis idea yang diberikan?',
+                'answer' => 'Gabungan satu sentuhan kelakar dengan watak klasik, seperti pontianak disko atau mumia yang mengantuk.',
+            ],
+            [
+                'question' => 'Adakah ia mempunyai kostum berkumpulan?',
+                'answer' => 'Ada. Hidupkan Kostum berkumpulan untuk mendapatkan idea bagi rakan dan keluarga.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Penjana Sukan Rawak',
+        'title' => 'Penjana Sukan Rawak',
+        'description' => 'Pilih sukan secara rawak untuk permainan, pelajaran PJ, subjek lukisan atau mencuba sesuatu yang baharu.',
+        'faq' => [
+            [
+                'question' => 'Berapa banyak sukan yang ada?',
+                'answer' => 'Lebih daripada 60, daripada memanah hingga yoga.',
+            ],
+            [
+                'question' => 'Bolehkah ia memilih tanpa pengulangan?',
+                'answer' => 'Boleh. Setiap senarai tidak sekali-kali mengulangi sukan.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Penukar Panjang',
+        'title' => 'Penukar Panjang: Meter, Kaki, Inci, Batu & Lain-lain',
+        'description' => 'Tukar antara unit panjang metrik dan imperial: milimeter, sentimeter, meter, kilometer, inci, kaki, ela, batu dan batu nautika.',
+        'faq' => [
+            [
+                'question' => 'Berapa banyak sentimeter dalam satu inci?',
+                'answer' => 'Tepat 2.54. Satu inci telah ditakrifkan sebagai 25.4 mm sejak 1959.',
+            ],
+            [
+                'question' => 'Bolehkah saya campurkan unit dalam satu senarai?',
+                'answer' => 'Boleh. Tambah unit selepas nombor, seperti 6 ft atau 12 in, dan baris tersebut akan ditukar daripada unit itu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak dikenali: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Penukar Berat',
+        'title' => 'Penukar Berat: Kilogram, Paun, Auns, Stone & Lain-lain',
+        'description' => 'Tukar berat dan jisim antara gram, kilogram, tan metrik, auns, paun, stone, tan AS dan UK serta karat.',
+        'faq' => [
+            [
+                'question' => 'Berapa banyak paun dalam satu kilogram?',
+                'answer' => 'Lebih kurang 2.2046. Satu paun ialah tepat 0.45359237 kg.',
+            ],
+            [
+                'question' => 'Apakah perbezaan antara ton AS dan ton UK?',
+                'answer' => 'Satu ton AS (pendek) ialah 2,000 lb, lebih kurang 907 kg. Satu ton UK (panjang) ialah 2,240 lb, lebih kurang 1,016 kg. Satu tan metrik ialah 1,000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak diketahui: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Penukar Isipadu',
+        'title' => 'Penukar Isipadu: Liter, Gelen, Cawan, Auns Cecair & Lain-lain',
+        'description' => 'Tukar isipadu cecair dan bahan masakan antara mililiter, liter, meter padu, sudu teh, sudu besar, cawan, pain, kuart dan gelen AS atau UK.',
+        'faq' => [
+            [
+                'question' => 'Adakah gelen AS dan gelen UK sama?',
+                'answer' => 'Tidak. Satu gelen AS lebih kurang 3.785 L dan satu gelen UK (imperial) lebih kurang 4.546 L. Pain dan auns cecair juga berbeza, jadi pilih yang betul.',
+            ],
+            [
+                'question' => 'Cawan yang manakah digunakan?',
+                'answer' => 'Cawan adat AS, 1/16 daripada satu gelen AS, lebih kurang 236.6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak diketahui: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Penukar Luas',
+        'title' => 'Penukar Luas: Meter Persegi, Kaki Persegi, Ekar, Hektar & Lain-lain',
+        'description' => 'Tukar luas antara milimeter persegi, sentimeter persegi, meter persegi dan kilometer persegi, hektar, inci persegi, kaki, ela dan batu persegi, serta ekar.',
+        'faq' => [
+            [
+                'question' => 'Berapakah kaki persegi dalam satu meter persegi?',
+                'answer' => 'Lebih kurang 10.764.',
+            ],
+            [
+                'question' => 'Sebesar manakah satu ekar?',
+                'answer' => '43,560 kaki persegi, lebih kurang 4,047 m² atau 0.405 hektar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak diketahui: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Penukar Masa',
+        'title' => 'Penukar Unit Masa: Saat, Minit, Jam, Hari, Tahun & Lain-lain',
+        'description' => 'Tukar tempoh antara nanosaat, milisaat, saat, minit, jam, hari, minggu, bulan, tahun, dekad dan abad.',
+        'faq' => [
+            [
+                'question' => 'Berapa lamakah sebulan atau setahun di sini?',
+                'answer' => 'Purata tahun Gregorian ialah 365.2425 hari, dan sebulan ialah satu per dua belas daripadanya, lebih kurang 30.44 hari. Gunakan hari untuk tempoh kalendar yang tepat.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar cap masa kepada tarikh?',
+                'answer' => 'Gunakan Penukar Cap Masa Unix untuk tujuan itu. Alat ini menukar tempoh masa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak diketahui: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Penukar Suhu',
+        'title' => 'Penukar Suhu: Celsius, Fahrenheit, Kelvin & Rankine',
+        'description' => 'Tukar suhu antara Celsius, Fahrenheit, Kelvin dan Rankine.',
+        'faq' => [
+            [
+                'question' => 'Apakah formula untuk Celsius kepada Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Contohnya, 20 °C ialah 68 °F.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar suhu negatif?',
+                'answer' => 'Boleh. Masukkan tanda tolak, seperti -40. Pada -40, skala Celsius dan Fahrenheit bertemu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak dikenali: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Penukar Kelajuan',
+        'title' => 'Penukar Kelajuan: km/j, mph, m/s, Knot & Mach',
+        'description' => 'Tukar kelajuan antara meter sesaat, kilometer sejam, batu sejam, knot, kaki sesaat dan Mach.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah saya menukar km/j kepada mph?',
+                'answer' => 'Bahagikan dengan 1.609344. Contohnya, 100 km/j adalah lebih kurang 62.14 mph.',
+            ],
+            [
+                'question' => 'Berapakah kelajuan Mach 1 di sini?',
+                'answer' => '343 m/s, iaitu kelajuan bunyi dalam udara kering pada 20 °C. Nilai sebenar berubah mengikut suhu dan ketinggian.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak dikenali: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Penukar Storan Data',
+        'title' => 'Penukar Storan Data: Bait, KB, MB, GB, TB & GiB',
+        'description' => 'Tukar saiz fail dan cakera antara bit, bait, kilobait, megabait, gigabait dan terabait, serta versi perduanya KiB, MiB, GiB dan TiB.',
+        'faq' => [
+            [
+                'question' => 'Mengapa pemacu 1 TB saya menunjukkan kira-kira 931 GB?',
+                'answer' => 'Pengeluar pemacu menggunakan unit perpuluhan (1 TB = 10¹² bait) dan banyak sistem menunjukkan unit perduaan (1 TiB = 2⁴⁰ bait). 1 TB adalah lebih kurang 0.909 TiB, dipaparkan sebagai "931 GB".',
+            ],
+            [
+                'question' => 'Apakah perbezaan antara b dan B?',
+                'answer' => 'b huruf kecil ialah bit dan B huruf besar ialah bait, iaitu 8 bit. Kelajuan rangkaian biasanya dinyatakan dalam bit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan nombor: :value',
+            'invalid_unit' => 'Unit tidak dikenali: :value',
+            'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
+        ],
+    ],
+];

@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Validator online',
+        'description' => 'JSON formatieren, validieren, minifizieren und sortieren. Fehler werden mit genauer Zeile und Spalte angezeigt.',
+        'faq' => [
+            [
+                'question' => 'Wird mein JSON an einen Server gesendet?',
+                'answer' => 'Nein. Formatierung und Validierung laufen vollständig in deinem Browser.',
+            ],
+            [
+                'question' => 'Kann ich JSON auch minifizieren?',
+                'answer' => 'Ja. Stelle den Modus auf „Minifizieren“, um alle Leerzeichen zu entfernen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges JSON',
+            'location' => 'Zeile :line, Spalte :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer online – JSON als Baum anzeigen',
+        'description' => 'JSON als aufklappbaren Baum anzeigen. Schlüssel und Werte durchsuchen und den Pfad jedes Knotens kopieren.',
+        'faq' => [
+            [
+                'question' => 'Wird mein JSON an einen Server gesendet?',
+                'answer' => 'Nein. Das JSON wird vollständig in deinem Browser geparst und als Baum dargestellt.',
+            ],
+            [
+                'question' => 'Wie bekomme ich den Pfad zu einem Wert?',
+                'answer' => 'Klicke auf eine beliebige Zeile im Baum. Ihr Pfad, z. B. $.users[0].name, erscheint unter dem Baum mit einer Schaltfläche zum Kopieren.',
+            ],
+            [
+                'question' => 'Kann es große Dateien öffnen?',
+                'answer' => 'Ja. Zunächst werden nur die ersten Ebenen dargestellt, tiefere Ebenen erst beim Aufklappen – so bleiben auch große Dokumente schnell.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges JSON',
+            'location' => 'Zeile :line, Spalte :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier online',
+        'description' => 'XML mit wählbarer Einrückung schön formatieren und validieren.',
+        'faq' => [
+            [
+                'question' => 'Wird mein XML validiert?',
+                'answer' => 'Ja. Der XML-Parser deines Browsers prüft das Dokument und meldet den ersten Fehler.',
+            ],
+            [
+                'question' => 'Bleiben Kommentare und CDATA erhalten?',
+                'answer' => 'Ja. Kommentare, CDATA-Abschnitte und Verarbeitungsanweisungen bleiben unverändert erhalten.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier online',
+        'description' => 'SQL-Abfragen für MySQL, PostgreSQL, SQLite, SQL Server und Oracle formatieren.',
+        'faq' => [
+            [
+                'question' => 'Welche SQL-Dialekte werden unterstützt?',
+                'answer' => 'Standard-SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) und Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Wird meine Abfrage ausgeführt?',
+                'answer' => 'Nein. Die Abfrage wird nur in deinem Browser neu formatiert und nie ausgeführt.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL konnte nicht formatiert werden',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier online',
+        'description' => 'Minifizierten oder unübersichtlichen HTML-, CSS- und JavaScript-Code verschönern.',
+        'faq' => [
+            [
+                'question' => 'Kann es minifizierten Code wieder lesbar machen?',
+                'answer' => 'Ja. Füge minifizierten Code ein, und er wird mit Einrückungen in lesbare Zeilen umgebrochen.',
+            ],
+            [
+                'question' => 'Verändert das Tool, wie mein Code funktioniert?',
+                'answer' => 'Nein. Nur Leerzeichen und Zeilenumbrüche ändern sich.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON-, YAML-, XML- & CSV-Konverter',
+        'title' => 'JSON online in YAML, XML, CSV oder TOML umwandeln',
+        'description' => 'Wandle Daten zwischen JSON, YAML, XML, CSV und TOML in jede Richtung um.',
+        'faq' => [
+            [
+                'question' => 'Wie werden verschachtelte Objekte in CSV geschrieben?',
+                'answer' => 'Jede Zeile muss ein Objekt sein. Verschachtelte Werte werden als JSON-Text in ihre Zelle geschrieben.',
+            ],
+            [
+                'question' => 'Wie wird XML auf JSON abgebildet?',
+                'answer' => 'Attribute werden zu Schlüsseln mit vorangestelltem @, wiederholte Elemente werden zu Arrays und gemischter Text landet in #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Ungültige Eingabe',
+            'xml_unsupported' => 'Für XML-Eingaben ist ein Browser mit DOMParser erforderlich.',
+            'csv_needs_rows' => 'Für die CSV-Ausgabe wird eine Liste von Objekten benötigt, zum Beispiel [{"id": 1}].',
+            'row' => 'Zeile :row',
+            'toml_needs_table' => 'Für die TOML-Ausgabe wird auf oberster Ebene ein JSON-Objekt benötigt, zum Beispiel {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown in HTML',
+        'title' => 'Markdown-zu-HTML-Konverter mit Live-Vorschau',
+        'description' => 'Wandle GitHub-flavored Markdown in HTML um und sieh dir das Ergebnis in der Vorschau an.',
+        'faq' => [
+            [
+                'question' => 'Welche Markdown-Variante wird verwendet?',
+                'answer' => 'GitHub-flavored Markdown, inklusive Tabellen, Aufgabenlisten und eingezäunten Codeblöcken.',
+            ],
+            [
+                'question' => 'Ist die Vorschau sicher?',
+                'answer' => 'Ja. Die Vorschau wird in einer Sandbox angezeigt, in der keine Skripte ausgeführt werden können.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML in Markdown',
+        'title' => 'HTML-zu-Markdown-Konverter online',
+        'description' => 'Wandle HTML direkt im Browser in sauberes CommonMark oder GitHub-flavored Markdown um.',
+        'faq' => [
+            [
+                'question' => 'Was ist der Unterschied zwischen CommonMark und GFM?',
+                'answer' => 'CommonMark ist der strikte Markdown-Standard. GitHub Flavored Markdown baut darauf auf und ergänzt Tabellen, Durchstreichungen und Aufgabenlisten. Im CommonMark-Modus bleiben Tabellen und Durchstreichungen als HTML erhalten, was CommonMark erlaubt.',
+            ],
+            [
+                'question' => 'Werden Skripte und Styles umgewandelt?',
+                'answer' => 'Nein. Script-, Style- und Formularelemente werden entfernt, weil es in Markdown dafür keine Entsprechung gibt.',
+            ],
+            [
+                'question' => 'Kann ich Markdown wieder in HTML umwandeln?',
+                'answer' => 'Ja. Nutze dafür den Markdown-zu-HTML-Konverter, der auch eine Live-Vorschau anzeigt.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix-Timestamp-Konverter',
+        'title' => 'Unix-Timestamp in Datum umrechnen',
+        'description' => 'Rechne Unix-Timestamps in Datumsangaben um und umgekehrt – in UTC und in deiner Zeitzone.',
+        'faq' => [
+            [
+                'question' => 'Sekunden oder Millisekunden?',
+                'answer' => 'Beides. Zahlen mit 12 oder mehr Stellen werden als Millisekunden interpretiert.',
+            ],
+            [
+                'question' => 'Welche Datumsformate kann ich eingeben?',
+                'answer' => 'ISO 8601 wie 2026-01-31T09:00:00Z sowie die meisten gängigen Datumsformate.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Gib einen Unix-Timestamp oder ein Datum ein.',
+            'unix_seconds' => 'Unix-Sekunden',
+            'unix_milliseconds' => 'Unix-Millisekunden',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Lokal (:zone)',
+            'relative' => 'Relativ',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Farbkonverter',
+        'title' => 'Farbkonverter: HEX, RGB, HSL & OKLCH',
+        'description' => 'Farben zwischen HEX, RGB, HSL und OKLCH umrechnen, inklusive Transparenz.',
+        'faq' => [
+            [
+                'question' => 'Welche Eingabeformate werden unterstützt?',
+                'answer' => 'HEX (#rgb, #rrggbb, mit Alpha), rgb(), hsl() und oklch() in moderner oder kommagetrennter Syntax.',
+            ],
+            [
+                'question' => 'Was ist OKLCH?',
+                'answer' => 'Ein Farbraum, in dem gleich große Änderungen für das Auge gleich stark wirken. Alle modernen Browser unterstützen ihn.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Unbekannte Farbe. Verwende HEX, rgb(), hsl() oder oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Groß-/Kleinschreibung umwandeln',
+        'title' => 'Schreibweise umwandeln: camelCase, snake_case, kebab-case',
+        'description' => 'Text in camelCase, PascalCase, snake_case, kebab-case, Title Case und mehr umwandeln.',
+        'faq' => [
+            [
+                'question' => 'Kann ich viele Zeilen auf einmal umwandeln?',
+                'answer' => 'Ja. Jede Zeile wird einzeln umgewandelt.',
+            ],
+            [
+                'question' => 'Werden Akronyme berücksichtigt?',
+                'answer' => 'Ja. „getUserByID“ und „HTTPResponse“ werden korrekt in Wörter zerlegt.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 kodieren & dekodieren',
+        'title' => 'Base64 Encoder & Decoder online',
+        'description' => 'Text in Base64 kodieren oder Base64 in Text dekodieren, mit voller UTF-8-Unterstützung.',
+        'faq' => [
+            [
+                'question' => 'Was ist URL-sicheres Base64?',
+                'answer' => 'Es verwendet - und _ statt + und / und lässt das =-Padding weg, sodass es in URLs passt.',
+            ],
+            [
+                'question' => 'Werden Emojis und Akzente unterstützt?',
+                'answer' => 'Ja. Text wird zuerst als UTF-8 kodiert.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges Base64 oder das Ergebnis ist kein UTF-8-Text.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL kodieren & dekodieren',
+        'title' => 'URL Encoder & Decoder online',
+        'description' => 'URLs und Query-String-Werte per Prozentkodierung kodieren oder dekodieren.',
+        'faq' => [
+            [
+                'question' => 'URL-Komponente oder vollständige URL?',
+                'answer' => 'URL-Komponente kodiert auch Zeichen wie / ? & =. Vollständige URL behält sie bei, damit die URL weiterhin funktioniert.',
+            ],
+            [
+                'question' => 'Wird + als Leerzeichen dekodiert?',
+                'answer' => 'Ja, beim Dekodieren einer URL-Komponente, wie bei HTML-Formulardaten.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültige Prozentkodierung in Zeile :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT-Decoder',
+        'title' => 'JWT-Decoder: Claims von JSON Web Tokens lesen',
+        'description' => 'Ein JSON Web Token dekodieren, um Header, Payload und Ablaufzeit zu lesen.',
+        'faq' => [
+            [
+                'question' => 'Ist es sicher, hier ein Token einzufügen?',
+                'answer' => 'Das Token wird ausschließlich in deinem Browser dekodiert. Trotzdem solltest du keine aktiven Produktions-Tokens weitergeben.',
+            ],
+            [
+                'question' => 'Wird die Signatur überprüft?',
+                'answer' => 'Nein. Für die Überprüfung ist der geheime oder öffentliche Schlüssel nötig, und der sollte deinen Server nie verlassen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ein JWT besteht aus drei durch Punkte getrennten Teilen.',
+            'invalid_part' => 'Der Teil :part konnte nicht dekodiert werden.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Zeit-Claims',
+            'issued_at' => 'Ausgestellt am',
+            'not_before' => 'Nicht gültig vor',
+            'expires_at' => 'Läuft ab am',
+            'expired' => 'abgelaufen',
+            'not_expired' => 'noch gültig',
+            'signature_note' => 'Signatur nicht überprüft: Für die Überprüfung ist der geheime oder öffentliche Schlüssel nötig.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID- & ULID-Generator',
+        'title' => 'UUID-v4-, UUID-v7- & ULID-Generator',
+        'description' => 'Erzeuge zufällige UUID v4, zeitlich sortierte UUID v7 und ULID-Werte in großen Mengen.',
+        'faq' => [
+            [
+                'question' => 'Welche Version sollte ich verwenden?',
+                'answer' => 'UUID v7 und ULID lassen sich nach Erstellungszeit sortieren und eignen sich daher gut als Datenbankschlüssel. UUID v4 ist vollständig zufällig.',
+            ],
+            [
+                'question' => 'Sind sie zufällig genug?',
+                'answer' => 'Ja. Sie nutzen den kryptografisch sicheren Zufallsgenerator deines Browsers.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hash-Generator',
+        'title' => 'MD5-, SHA-1-, SHA-256- & SHA-512-Hash-Generator',
+        'description' => 'Erzeuge MD5-, SHA-1-, SHA-256-, SHA-384- und SHA-512-Hashes aus beliebigem Text.',
+        'faq' => [
+            [
+                'question' => 'Kann ich damit Passwörter hashen?',
+                'answer' => 'Speichere Passwörter nicht als einfache Hashes. Verwende stattdessen bcrypt oder Argon2 auf deinem Server.',
+            ],
+            [
+                'question' => 'Ist MD5 noch sicher?',
+                'answer' => 'Nur für Prüfsummen. MD5 und SHA-1 gelten für Sicherheitszwecke als gebrochen.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA-Hashes erfordern eine sichere Verbindung (HTTPS). Öffne diese Seite über HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Wörter- & Zeichenzähler',
+        'title' => 'Wörter zählen & Zeichen zählen online',
+        'description' => 'Zähle Wörter, Zeichen, Sätze, Absätze und Lesezeit in jeder Sprache.',
+        'faq' => [
+            [
+                'question' => 'Werden auch japanische oder chinesische Wörter gezählt?',
+                'answer' => 'Ja. Wörter werden mit der sprachabhängigen Textsegmentierung deines Browsers erkannt.',
+            ],
+            [
+                'question' => 'Wie wird die Lesezeit berechnet?',
+                'answer' => 'Mit 200 Wörtern pro Minute, aufgerundet.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Wörter',
+            'characters' => 'Zeichen',
+            'characters_no_spaces' => 'Zeichen ohne Leerzeichen',
+            'sentences' => 'Sätze',
+            'paragraphs' => 'Absätze',
+            'lines' => 'Zeilen',
+            'reading_time' => 'Lesezeit',
+            'minutes' => ':count Min.',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML-Viewer',
+        'title' => 'XML-Viewer online – XML als Baum anzeigen',
+        'description' => 'XML als aufklappbaren Baum mit Attributen, Suche und Knotenpfaden anzeigen. Formatiert und validiert auch.',
+        'faq' => [
+            [
+                'question' => 'Wird mein XML an einen Server gesendet?',
+                'answer' => 'Nein. Das XML wird in deinem Browser geparst und als Baum dargestellt.',
+            ],
+            [
+                'question' => 'Wie werden Attribute angezeigt?',
+                'answer' => 'Attribute erscheinen als Schlüssel, die mit @ beginnen, etwa @id. Text, der mit Kindelementen gemischt ist, erscheint als #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML-Viewer',
+        'title' => 'HTML-Viewer online – HTML anzeigen & verschönern',
+        'description' => 'HTML einfügen, gerendert ansehen und sauber eingerückt erhalten. Skripte werden blockiert, die Vorschau ist also sicher.',
+        'faq' => [
+            [
+                'question' => 'Wird JavaScript in meinem HTML ausgeführt?',
+                'answer' => 'Nein. Die Vorschau ist ein Sandbox-Frame mit deaktivierten Skripten, sodass eingefügter Code weder ausgeführt werden noch auf diese Seite zugreifen kann.',
+            ],
+            [
+                'question' => 'Wird mein HTML hochgeladen?',
+                'answer' => 'Nein. Formatierung und Vorschau finden beide in deinem Browser statt.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS-Validator',
+        'title' => 'CSS-Validator online – CSS auf Fehler prüfen',
+        'description' => 'Findet unbekannte Eigenschaften, ungültige Werte, fehlerhafte Selektoren und nicht geschlossene Klammern – mit Zeilennummern.',
+        'faq' => [
+            [
+                'question' => 'Wie entscheidet der Validator, was gültig ist?',
+                'answer' => 'Er fragt die CSS-Engine deines Browsers. Eigenschaften oder Werte, die dein Browser nicht unterstützt, werden gemeldet – die Ergebnisse richten sich also nach modernen Browsern.',
+            ],
+            [
+                'question' => 'Warum wird eine Eigenschaft mit Herstellerpräfix markiert?',
+                'answer' => 'Präfixe wie -moz- funktionieren nur in einem Browser. Kennt dein aktueller Browser sie nicht, wird sie aufgeführt, damit du prüfen kannst, ob sie noch nötig ist.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser kann kein CSS prüfen.',
+            'missing_colon' => '„Eigenschaft: Wert“ erwartet, aber „:text“ gefunden',
+            'empty_value' => '„:property“ hat keinen Wert',
+            'unknown_property' => 'Unbekannte Eigenschaft „:property“',
+            'unknown_vendor_property' => 'Eigenschaft mit Herstellerpräfix „:property“ wird von diesem Browser nicht unterstützt',
+            'invalid_value' => 'Ungültiger Wert für „:property“: :value',
+            'unknown_at_rule' => 'Unbekannte At-Regel :name',
+            'missing_selector' => 'Einer Regel fehlt der Selektor',
+            'invalid_selector' => 'Ungültiger Selektor „:selector“',
+            'unexpected_brace' => 'Unerwartete „}“ ohne offenen Block',
+            'unexpected_text' => 'Unerwarteter Text „:text“',
+            'unclosed_block' => 'Der hier geöffnete Block wird nie geschlossen',
+            'valid' => 'Keine Fehler gefunden.',
+            'summary' => ':rules Regeln und :declarations Deklarationen geprüft.',
+            'found' => 'Es wurden :count Probleme gefunden',
+            'line' => 'Zeile :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel zu HTML-Tabelle',
+        'title' => 'Excel in HTML-Tabelle umwandeln – Online-Konverter',
+        'description' => 'Füge Zellen aus Excel oder Google Sheets oder CSV ein und erhalte eine saubere HTML-Tabelle mit Live-Vorschau.',
+        'faq' => [
+            [
+                'question' => 'Kann ich eine .xlsx-Datei hochladen?',
+                'answer' => 'Nicht direkt. Markiere die Zellen in Excel, kopiere sie und füge sie hier ein. Du kannst auch eine CSV-Datei öffnen.',
+            ],
+            [
+                'question' => 'Wird das HTML maskiert?',
+                'answer' => 'Ja. Zeichen wie < und & in deinen Zellen werden maskiert, sodass die Tabelle genau das zeigt, was du eingefügt hast.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Keine Zeilen gefunden',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Zahlensystem-Umrechner',
+        'title' => 'Hex in Dezimal, Dezimal in Hex & Binär umrechnen',
+        'description' => 'Rechne Zahlen zwischen Dezimal-, Hexadezimal-, Binär- und Oktalsystem um. Funktioniert auch mit sehr großen und negativen Zahlen.',
+        'faq' => [
+            [
+                'question' => 'Woher weiß das Tool, welche Basis ich eingegeben habe?',
+                'answer' => 'Verwende ein Präfix: 0x für Hex, 0b für Binär, 0o für Oktal. Ohne Präfix bedeuten reine Ziffern Dezimal und Buchstaben A–F Hex. Du kannst die Basis auch unter „Von“ auswählen.',
+            ],
+            [
+                'question' => 'Gibt es eine Größenbeschränkung?',
+                'answer' => 'Praktisch keine. Zahlen werden als große Ganzzahlen verarbeitet, sodass jede Ziffer erhalten bleibt.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine gültige Zahl: :value',
+            'decimal' => 'Dezimal',
+            'hex' => 'Hexadezimal',
+            'binary' => 'Binär',
+            'octal' => 'Oktal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM-zu-PX-Umrechner',
+        'title' => 'REM in PX & PX in REM umrechnen',
+        'description' => 'Rechne rem in px und px in rem mit beliebiger Basis-Schriftgröße um. Funktioniert mit einzelnen Werten und ganzen CSS-Blöcken.',
+        'faq' => [
+            [
+                'question' => 'Welche Basis-Schriftgröße sollte ich verwenden?',
+                'answer' => 'Browser verwenden standardmäßig 16px, also 1rem = 16px. Ändere den Wert, wenn deine Website eine andere Schriftgröße für das html-Element festlegt.',
+            ],
+            [
+                'question' => 'Kann ich CSS einfügen?',
+                'answer' => 'Ja. Jeder rem-Wert (bzw. px-Wert bei der umgekehrten Umrechnung) im Text wird umgerechnet, der Rest bleibt erhalten.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Die Basis-Schriftgröße muss größer als 0 sein',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Farbabstufungen-Generator',
+        'title' => 'Farbabstufungen, Aufhellungen & Abtönungen aus HEX erzeugen',
+        'description' => 'Erzeuge Aufhellungen, Abdunklungen und Abtönungen jeder HEX-, RGB- oder HSL-Farbe in 10-%-Schritten. Klicke auf ein Farbfeld, um es zu kopieren.',
+        'faq' => [
+            [
+                'question' => 'Was ist der Unterschied zwischen Aufhellungen, Abdunklungen und Abtönungen?',
+                'answer' => 'Eine Aufhellung mischt Weiß hinzu, eine Abdunklung Schwarz und eine Abtönung Grau. Jede Reihe verläuft in 10-%-Schritten von deiner Farbe bis zur reinen Mischfarbe.',
+            ],
+            [
+                'question' => 'Welche Farbformate kann ich eingeben?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() und oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine gültige Farbe. Versuche #3b82f6, rgb(59 130 246) oder hsl(217 91% 60%).',
+            'tints' => 'Aufhellungen',
+            'shades' => 'Abdunklungen',
+            'tones' => 'Abtönungen',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Bild zu Base64',
+        'title' => 'Bild in Base64 umwandeln – online',
+        'description' => 'Wandle ein Bild in eine Base64-Data-URL, einen CSS-Hintergrund, ein HTML-img-Tag oder Markdown um. Funktioniert offline.',
+        'faq' => [
+            [
+                'question' => 'Wird mein Bild hochgeladen?',
+                'answer' => 'Nein. Die Datei wird von deinem Browser gelesen und verlässt nie dein Gerät.',
+            ],
+            [
+                'question' => 'Wann sollte ich ein Bild als Base64 einbetten?',
+                'answer' => 'Bei kleinen Icons und Bildern, um eine Anfrage zu sparen. Base64 ist etwa ein Drittel größer als die Datei, daher solltest du für große Bilder weiterhin normale Dateien verwenden.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Diese Datei konnte nicht als Bild gelesen werden',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 zu Bild',
+        'title' => 'Base64 in Bild umwandeln – online',
+        'description' => 'Füge Base64 oder eine Data-URL ein, um das Bild in der Vorschau zu sehen, seine Größe zu prüfen und es als Datei herunterzuladen.',
+        'faq' => [
+            [
+                'question' => 'Brauche ich das Präfix data:image/...?',
+                'answer' => 'Nein. Reines Base64 funktioniert auch. Der Bildtyp wird anhand der ersten Bytes der Datei erkannt.',
+            ],
+            [
+                'question' => 'Welche Formate werden unterstützt?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO und AVIF, sofern dein Browser sie anzeigen kann.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Das ist kein gültiges Base64',
+            'not_image' => 'Dieses Base64 enthält kein Bild, das dein Browser anzeigen kann',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binär zu Text',
+        'title' => 'Binär zu Text & ASCII umwandeln – online',
+        'description' => 'Wandle Binär-, Hex-, Oktal- oder dezimale ASCII-Codes in Text um und zurück. Unterstützt UTF-8 und Emojis.',
+        'faq' => [
+            [
+                'question' => 'Was macht das Dezimalformat?',
+                'answer' => 'Es liest und schreibt Zeichencodes, etwa 72 105 für „Hi“. Für englischen Text sind das die ASCII-Codes, für alles andere die Unicode-Codepoints.',
+            ],
+            [
+                'question' => 'Brauche ich Leerzeichen zwischen den Bytes?',
+                'answer' => 'Nein. Eine lange Folge wie 0100100001101001 wird automatisch in 8-Bit-Bytes aufgeteilt.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '„:token“ ist für dieses Format ungültig',
+            'byte_range' => '„:token“ ist größer als ein Byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Text verschlüsseln & entschlüsseln',
+        'title' => 'Text online mit AES-256 verschlüsseln und entschlüsseln',
+        'description' => 'Verschlüssle Text mit einem Passwort per AES-256-GCM und entschlüssle ihn mit demselben Passwort.',
+        'faq' => [
+            [
+                'question' => 'Wie stark ist die Verschlüsselung?',
+                'answer' => 'Sie nutzt AES-256-GCM. Der Schlüssel wird aus deinem Passwort mit PBKDF2-SHA-256, 250.000 Runden und einem zufälligen Salt abgeleitet – am wichtigsten ist also ein langes Passwort.',
+            ],
+            [
+                'question' => 'Warum ist die Ausgabe jedes Mal anders?',
+                'answer' => 'Jedes Mal werden ein neuer zufälliger Salt und IV verwendet, sodass derselbe Text nie zum gleichen Ergebnis verschlüsselt wird. Jedes der Ergebnisse lässt sich entschlüsseln.',
+            ],
+            [
+                'question' => 'Kann ich Text entschlüsseln, der mit anderen Tools erstellt wurde?',
+                'answer' => 'Nur Text, der mit diesem Tool erstellt wurde. Andere Tools verwenden andere Formate.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser unterstützt hier keine Verschlüsselung. Nutze eine sichere (https-)Seite.',
+            'password_required' => 'Gib ein Passwort ein',
+            'invalid' => 'Das ist kein mit diesem Tool verschlüsselter Text',
+            'wrong_password' => 'Falsches Passwort oder der Text wurde verändert',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Zufälliger Emoji-Generator',
+        'title' => 'Zufälliger Emoji-Generator – zufällige Emojis auswählen',
+        'description' => 'Erhalte zufällige Emojis aus allen Kategorien oder nur Smileys, Tiere, Essen, Flaggen und mehr.',
+        'faq' => [
+            [
+                'question' => 'Ist die Auswahl wirklich zufällig?',
+                'answer' => 'Ja. Sie nutzt den sicheren Zufallszahlengenerator deines Browsers.',
+            ],
+            [
+                'question' => 'Warum sehen manche Emojis anders aus?',
+                'answer' => 'Jedes System stellt Emojis mit einer eigenen Schriftart dar, daher sehen sie auf Apple, Android und Windows leicht unterschiedlich aus.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Zahl in Worte',
+        'title' => 'Zahlen in Worte umwandeln – online',
+        'description' => 'Schreibe Zahlen in Worten aus – auf Englisch, Spanisch, Vietnamesisch oder Japanisch, auch mit Nachkommastellen.',
+        'faq' => [
+            [
+                'question' => 'Wie große Zahlen können ausgeschrieben werden?',
+                'answer' => 'Bis zu 30 Stellen, mit beliebig vielen Nachkommastellen.',
+            ],
+            [
+                'question' => 'Wie werden Nachkommastellen gelesen?',
+                'answer' => 'Ziffer für Ziffer nach dem Dezimaltrennzeichen, etwa „three point one four“ für 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'too_large' => 'Zahlen dürfen höchstens :digits Stellen haben',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML-Validator',
+        'title' => 'TOML-Validator online – TOML-Syntax prüfen',
+        'description' => 'Prüfe TOML-Dateien wie Cargo.toml oder pyproject.toml auf Syntaxfehler, mit genauer Zeile und Spalte.',
+        'faq' => [
+            [
+                'question' => 'Welche TOML-Version wird unterstützt?',
+                'answer' => 'TOML 1.0, die aktuelle Version, die von Cargo, Poetry, uv und den meisten anderen Tools verwendet wird.',
+            ],
+            [
+                'question' => 'Wird meine Datei hochgeladen?',
+                'answer' => 'Nein. Die Datei wird in deinem Browser geparst.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges TOML',
+            'location' => 'Zeile :line, Spalte :column',
+            'valid' => 'Gültiges TOML.',
+            'summary' => ':tables Tabellen und :keys Schlüssel.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript-Validator',
+        'title' => 'JavaScript-Validator online – JS-Syntax prüfen',
+        'description' => 'Finde JavaScript-Syntaxfehler mit genauer Zeile und Spalte. Dein Code wird nur geparst, nie ausgeführt.',
+        'faq' => [
+            [
+                'question' => 'Wird mein Code ausgeführt?',
+                'answer' => 'Nein. Er wird nur mit dem acorn-Parser geparst, es wird also nichts davon ausgeführt.',
+            ],
+            [
+                'question' => 'Prüft das Tool auf Bugs oder Stil?',
+                'answer' => 'Nein. Es prüft nur die Syntax: Klammern, Kommas, Schlüsselwörter usw. Ein Linter wie ESLint findet Bugs und Stilprobleme.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges JavaScript',
+            'location' => 'Zeile :line, Spalte :column',
+            'valid' => 'Keine Syntaxfehler gefunden.',
+            'summary' => 'Als :type mit :statements Anweisungen auf oberster Ebene geparst.',
+            'module' => 'Modul',
+            'script' => 'Skript',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier & Formatter online',
+        'description' => 'Formatiere Lua-Code mit einheitlicher Einrückung und Abständen. Nutzt StyLua, den beliebten Lua-Formatter.',
+        'faq' => [
+            [
+                'question' => 'Welche Lua-Versionen werden unterstützt?',
+                'answer' => 'Lua 5.1 bis 5.4 und Luau (Roblox).',
+            ],
+            [
+                'question' => 'Wird mein Code hochgeladen?',
+                'answer' => 'Nein. StyLua läuft als WebAssembly in deinem Browser, dein Code bleibt also auf deinem Gerät.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua konnte nicht formatiert werden',
+            'location' => 'Zeile :line, Spalte :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON-zu-JSONL-Konverter',
+        'title' => 'JSON in JSONL (JSON Lines) umwandeln – online',
+        'description' => 'Wandle ein JSON-Array in JSON Lines um, ein Objekt pro Zeile, oder JSONL zurück in ein JSON-Array.',
+        'faq' => [
+            [
+                'question' => 'Was ist JSONL?',
+                'answer' => 'JSON Lines ist ein Textformat mit einem JSON-Wert pro Zeile. Es wird für Logs, Datenexporte und Machine-Learning-Datensätze verwendet, weil es sich Zeile für Zeile lesen lässt.',
+            ],
+            [
+                'question' => 'Was ist, wenn mein JSON kein Array ist?',
+                'answer' => 'Ein einzelnes Objekt wird zu einer einzelnen Zeile.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges JSON',
+            'location' => 'Zeile :line, Spalte :column',
+            'invalid_line' => 'Ungültiges JSON in Zeile :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML-zu-JSON-Konverter',
+        'title' => 'TOML in JSON umwandeln – online',
+        'description' => 'Wandle TOML-Konfigurationsdateien in JSON um. Tabellen, Arrays von Tabellen und Datumswerte werden unterstützt.',
+        'faq' => [
+            [
+                'question' => 'Wie werden TOML-Datumswerte umgewandelt?',
+                'answer' => 'Datums- und Zeitangaben werden zu ISO-8601-Strings, da JSON keinen Datumstyp kennt.',
+            ],
+            [
+                'question' => 'Wird meine Datei hochgeladen?',
+                'answer' => 'Nein. Die Umwandlung läuft in deinem Browser.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges TOML',
+            'location' => 'Zeile :line, Spalte :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON-zu-TOML-Konverter',
+        'title' => 'JSON in TOML umwandeln – online',
+        'description' => 'Wandle JSON in TOML für Konfigurationsdateien um. Verschachtelte Objekte werden zu Tabellen.',
+        'faq' => [
+            [
+                'question' => 'Was passiert mit null-Werten?',
+                'answer' => 'TOML kennt kein null, daher werden Schlüssel mit null-Werten weggelassen.',
+            ],
+            [
+                'question' => 'Warum muss das JSON ein Objekt sein?',
+                'answer' => 'Ein TOML-Dokument ist immer eine Tabelle aus Schlüsseln, daher muss die oberste Ebene des JSON ein Objekt sein, kein Array und kein einzelner Wert.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges JSON',
+            'location' => 'Zeile :line, Spalte :column',
+            'needs_object' => 'Die oberste Ebene muss ein JSON-Objekt sein, zum Beispiel {"name": "app"}.',
+            'cannot_convert' => 'Umwandlung in TOML nicht möglich',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML-zu-JSX-Konverter',
+        'title' => 'HTML-zu-JSX-Konverter für React',
+        'description' => 'HTML in JSX für React umwandeln: className, htmlFor, Style-Objekte, camelCase-Attribute und selbstschließende Tags.',
+        'faq' => [
+            [
+                'question' => 'Was wird geändert?',
+                'answer' => 'class wird zu className, for wird zu htmlFor, Inline-Styles werden zu Objekten, Attribute wie tabindex werden zu camelCase, Void-Tags werden selbstschließend und Kommentare werden zu JSX-Kommentaren.',
+            ],
+            [
+                'question' => 'Wird das HTML ausgeführt?',
+                'answer' => 'Nein. Es wird in einem inerten Template geparst, sodass Skripte und Event-Handler nie ausgeführt werden.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown-Tabellen-Generator',
+        'title' => 'Markdown-Tabellen-Generator aus Excel oder CSV',
+        'description' => 'Zellen aus Excel, Google Sheets oder CSV einfügen und eine sauber ausgerichtete Markdown-Tabelle erhalten.',
+        'faq' => [
+            [
+                'question' => 'Wo funktioniert die Tabelle?',
+                'answer' => 'Auf GitHub, GitLab, Notion, Obsidian und überall, wo Tabellen in GitHub-Flavored Markdown unterstützt werden.',
+            ],
+            [
+                'question' => 'Was passiert mit dem Zeichen | in meinen Zellen?',
+                'answer' => 'Es wird als \\| maskiert, damit die Tabelle nicht kaputtgeht.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Keine Zeilen gefunden',
+            'column' => 'Spalte :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX-Tabellen-Generator',
+        'title' => 'LaTeX-Tabellen-Generator aus Excel oder CSV',
+        'description' => 'Zellen aus einer Tabellenkalkulation oder CSV einfügen und eine LaTeX-tabular-Umgebung mit maskierten Sonderzeichen erhalten.',
+        'faq' => [
+            [
+                'question' => 'Werden Sonderzeichen berücksichtigt?',
+                'answer' => 'Ja. Zeichen wie &, %, $, # und _ werden maskiert, damit die Tabelle kompiliert.',
+            ],
+            [
+                'question' => 'Kann ich die Rahmen entfernen?',
+                'answer' => 'Ja. Deaktiviere „Rahmen“ für eine schlichte Tabelle mit einer Linie unter der Kopfzeile.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Keine Zeilen gefunden',
+            'caption' => 'Tabellenbeschriftung',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Zoll-in-Pixel-Rechner',
+        'title' => 'Zoll in Pixel (und Pixel in Zoll) umrechnen',
+        'description' => 'Zoll in Pixel und zurück bei beliebiger DPI umrechnen – für Bildschirme, Druck und Bildgrößen.',
+        'faq' => [
+            [
+                'question' => 'Welche DPI sollte ich verwenden?',
+                'answer' => '96 für CSS und die meisten Bildschirme, 72 für ältere Macs und einige Design-Tools und 300 für den Druck.',
+            ],
+            [
+                'question' => 'Kann ich viele Werte umrechnen?',
+                'answer' => 'Ja. Gib einen Wert pro Zeile ein.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI muss größer als 0 sein',
+            'invalid' => 'Keine Zahl: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Römische-Zahlen-Umrechner',
+        'title' => 'Römische Zahlen umrechnen & Datum in römischen Zahlen für Tattoos',
+        'description' => 'Zahlen in römische Zahlen und zurück umrechnen und Datumsangaben für Tattoos und Gravuren in römische Zahlen umwandeln.',
+        'faq' => [
+            [
+                'question' => 'Wie schreibe ich ein Datum in römischen Zahlen?',
+                'answer' => 'Gib es mit Punkten, Schrägstrichen oder Bindestrichen ein, etwa 25.12.2020. Jeder Teil wird umgewandelt und die Trennzeichen bleiben erhalten: XXV.XII.MMXX.',
+            ],
+            [
+                'question' => 'Was ist die größte Zahl?',
+                'answer' => '3999 (MMMCMXCIX), die größte Zahl in der üblichen römischen Schreibweise.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value liegt außerhalb des gültigen Bereichs. Römische Zahlen reichen von 1 bis 3999.',
+            'invalid' => 'Keine Zahl und keine römische Zahl: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Wiedergabegeschwindigkeit-Rechner',
+        'title' => 'Wiedergabegeschwindigkeit-Rechner für Videos & Podcasts',
+        'description' => 'Finde heraus, wie lange ein Video, Kurs oder Podcast bei 1,25×, 1,5×, 2× oder jeder anderen Geschwindigkeit dauert.',
+        'faq' => [
+            [
+                'question' => 'Welche Zeitformate kann ich eingeben?',
+                'answer' => '1:23:45, 23:45, eine Anzahl Sekunden oder 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Kann ich eine Playlist zusammenrechnen?',
+                'answer' => 'Gib eine Dauer pro Zeile ein, um jede bei der neuen Geschwindigkeit zu sehen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine gültige Dauer: :value',
+            'saves' => 'spart :time',
+            'adds' => 'dauert :time länger',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON-Multiline-String',
+        'title' => 'JSON-Multiline-String-Konverter – Text für JSON escapen',
+        'description' => 'Wandle mehrzeiligen Text in einen JSON-String mit \\n und escapten Anführungszeichen um – oder einen JSON-String zurück in Text.',
+        'faq' => [
+            [
+                'question' => 'Warum können JSON-Strings nicht über mehrere Zeilen gehen?',
+                'answer' => 'JSON erlaubt keine echten Zeilenumbrüche in Strings. Sie müssen als \\n geschrieben werden, Anführungszeichen als \\".',
+            ],
+            [
+                'question' => 'Kann ich zurückwandeln?',
+                'answer' => 'Ja. Wähle „Dekodieren“ oder klicke auf „Tauschen“, um einen JSON-String wieder in normalen Text umzuwandeln.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Das ist kein gültiger JSON-String',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Mehrzeilig zu einzeilig',
+        'title' => 'Mehrere Zeilen zu einer Zeile – Zeilen online zusammenfügen',
+        'description' => 'Füge mehrere Zeilen mit Leerzeichen, Komma oder einem beliebigen Trennzeichen zu einer Zeile zusammen.',
+        'faq' => [
+            [
+                'question' => 'Kann ich eine kommagetrennte Liste erstellen?',
+                'answer' => 'Ja. Wähle „Komma“ oder „Komma + Leerzeichen“ als Trennzeichen.',
+            ],
+            [
+                'question' => 'Was bewirkt „Zeilen trimmen“?',
+                'answer' => 'Es entfernt Leerzeichen am Anfang und Ende jeder Zeile und löscht leere Zeilen.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Kleine-Schrift-Generator',
+        'title' => 'Kleine-Schrift-Generator – ᴋʟᴇɪɴᴇ Schrift, hochgestellt & tiefgestellt',
+        'description' => 'Erstelle kleine Schrift mit Kapitälchen sowie hoch- und tiefgestellten Buchstaben, die du überall einfügen kannst.',
+        'faq' => [
+            [
+                'question' => 'Warum bleiben manche Buchstaben normal?',
+                'answer' => 'Unicode hat nicht für jeden Buchstaben eine kleine Version, vor allem nicht tiefgestellt. Diese Buchstaben bleiben unverändert.',
+            ],
+            [
+                'question' => 'Wo kann ich das verwenden?',
+                'answer' => 'In Social-Media-Bios, Benutzernamen, Chats und Dokumenten. Es ist reiner Unicode-Text, keine Schriftart.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kapitälchen',
+            'superscript' => 'Hochgestellt',
+            'subscript' => 'Tiefgestellt',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Vertikaler-Text-Generator',
+        'title' => 'Vertikaler-Text-Generator – Text von oben nach unten schreiben',
+        'description' => 'Schreibe Text vertikal von oben nach unten. Jede Zeile wird zu einer Spalte, von links nach rechts oder von rechts nach links.',
+        'faq' => [
+            [
+                'question' => 'Wie erstelle ich mehrere Spalten?',
+                'answer' => 'Schreibe jede Spalte in eine eigene Eingabezeile.',
+            ],
+            [
+                'question' => 'Funktioniert es mit Japanisch und Chinesisch?',
+                'answer' => 'Ja. Wähle „Von rechts nach links“ für das traditionelle vertikale Layout.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch-Text-Generator',
+        'title' => 'Glitch-Text-Generator – gruseliger Zalgo-Text',
+        'description' => 'Verwandle Text in gruseligen Glitch-Text (Zalgo) mit gestapelten Unicode-Zeichen. Kopiere und füge ihn überall ein.',
+        'faq' => [
+            [
+                'question' => 'Wie funktioniert Glitch-Text?',
+                'answer' => 'Über, durch und unter jeden Buchstaben werden kombinierende Unicode-Zeichen gesetzt. Sie stapeln sich und ragen in die benachbarten Zeilen hinein.',
+            ],
+            [
+                'question' => 'Wird er überall angezeigt?',
+                'answer' => 'Die meisten Apps zeigen ihn an, manche Websites begrenzen oder entfernen kombinierende Zeichen jedoch. Mit niedriger Intensität erzielst du die besten Ergebnisse.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Lesbarkeitsindex',
+        'title' => 'Flesch-Kincaid-Klassenstufe & Lesbarkeitsrechner',
+        'description' => 'Ermittle den Flesch-Reading-Ease-Wert und die Flesch-Kincaid-Klassenstufe englischer Texte.',
+        'faq' => [
+            [
+                'question' => 'Was ist ein guter Wert?',
+                'answer' => 'Für ein breites Publikum solltest du einen Reading-Ease-Wert von 60 oder mehr bzw. eine Klassenstufe von 8 oder weniger anstreben.',
+            ],
+            [
+                'question' => 'Funktioniert es auch in anderen Sprachen?',
+                'answer' => 'Die Formeln wurden für Englisch entwickelt. Ergebnisse für andere Sprachen sind nicht zuverlässig.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Gib einen englischen Text ein',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid-Klassenstufe',
+            'sentences' => 'Sätze',
+            'words' => 'Wörter',
+            'syllables' => 'Silben',
+            'words_per_sentence' => 'Wörter pro Satz',
+            'syllables_per_word' => 'Silben pro Wort',
+            'very_easy' => 'Sehr leicht',
+            'easy' => 'Leicht',
+            'fairly_easy' => 'Ziemlich leicht',
+            'standard' => 'Verständliches Englisch',
+            'fairly_difficult' => 'Ziemlich schwer',
+            'difficult' => 'Schwer',
+            'very_difficult' => 'Sehr schwer',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Zufallsfarben-Generator',
+        'title' => 'Zufallsfarben-Generator – HEX, RGB & HSL',
+        'description' => 'Erzeuge zufällige Farben als HEX, RGB oder HSL – aus allen Farben oder nur in Pastell-, kräftigen oder dunklen Tönen.',
+        'faq' => [
+            [
+                'question' => 'Wie werden die Farben ausgewählt?',
+                'answer' => 'Farbton, Sättigung und Helligkeit werden zufällig innerhalb des Bereichs des gewählten Tons bestimmt.',
+            ],
+            [
+                'question' => 'Kann ich eine einzelne Farbe kopieren?',
+                'answer' => 'Ja. Klicke auf ein Farbfeld, um seinen Wert zu kopieren.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generator für einprägsame Passwörter',
+        'title' => 'Generator für einprägsame Passwörter – zufällige Passphrasen',
+        'description' => 'Erstelle sichere Passwörter aus zufälligen Wörtern, die sich leicht merken und eintippen lassen.',
+        'faq' => [
+            [
+                'question' => 'Sind diese Passwörter sicher?',
+                'answer' => 'Ja, wenn sie lang genug sind. Jedes Wort bringt etwa 8,8 Bit Zufall; 5 Wörter mit einer Zahl ergeben etwa 51 Bit. Verwende für wichtige Konten 6 oder mehr Wörter.',
+            ],
+            [
+                'question' => 'Werden die Passwörter irgendwohin gesendet?',
+                'answer' => 'Nein. Sie werden in deinem Browser mit dessen sicherem Zufallszahlengenerator erzeugt.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Jedes Passwort hat etwa :bits Bit Zufall.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Benutzernamen-Generator',
+        'title' => 'Zufälliger Benutzernamen-Generator für Games & Twitch',
+        'description' => 'Erzeuge einzigartige Benutzernamen für Games, Twitch, Social Media oder Testkonten.',
+        'faq' => [
+            [
+                'question' => 'Wie entstehen die Namen?',
+                'answer' => 'Ein zufälliges Adjektiv und ein Substantiv werden kombiniert, optional mit einer Zahl, damit sie einzigartiger werden.',
+            ],
+            [
+                'question' => 'Sind diese Namen noch frei?',
+                'answer' => 'Sie sind zufällig, also prüfe es auf der Website, auf der du sie verwenden willst.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Ja-oder-Nein-Generator',
+        'title' => 'Ja-oder-Nein-Generator – zufällige Entscheidungshilfe',
+        'description' => 'Kannst du dich nicht entscheiden? Erhalte eine zufällige Antwort mit Ja oder Nein, optional auch „Vielleicht“.',
+        'faq' => [
+            [
+                'question' => 'Ist die Antwort wirklich zufällig?',
+                'answer' => 'Ja. Jede Antwort ist gleich wahrscheinlich und wird mit dem sicheren Zufallszahlengenerator deines Browsers gewählt.',
+            ],
+            [
+                'question' => 'Kann er auch „Vielleicht“ sagen?',
+                'answer' => 'Ja. Aktiviere „Vielleicht“ einbeziehen.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ja',
+            'no' => 'Nein',
+            'maybe' => 'Vielleicht',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Wahrheit-oder-Pflicht-Generator',
+        'title' => 'Wahrheit-oder-Pflicht-Generator – zufällige Fragen & Aufgaben',
+        'description' => 'Erhalte zufällige Wahrheitsfragen und Pflichtaufgaben für Partys und Spieleabende. Familienfreundlich.',
+        'faq' => [
+            [
+                'question' => 'Sind die Fragen familienfreundlich?',
+                'answer' => 'Ja. Alle Fragen und Aufgaben eignen sich für Freunde und Familie.',
+            ],
+            [
+                'question' => 'In welcher Sprache sind die Fragen und Aufgaben?',
+                'answer' => 'Die Fragen und Aufgaben sind auf Englisch.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Wahrheit',
+            'dare' => 'Pflicht',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Zufälliger Zungenbrecher',
+        'title' => 'Zufallsgenerator für Zungenbrecher',
+        'description' => 'Erhalte einen zufälligen klassischen englischen Zungenbrecher, um die Aussprache zu üben oder Freunde herauszufordern.',
+        'faq' => [
+            [
+                'question' => 'Wie verwende ich sie?',
+                'answer' => 'Sprich jeden dreimal hintereinander, jedes Mal schneller. Sie eignen sich prima als Sprechübung und zum Aufwärmen vor Vorträgen.',
+            ],
+            [
+                'question' => 'In welcher Sprache sind sie?',
+                'answer' => 'Es sind klassische englische Zungenbrecher.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Zufälliger Sprichwort-Generator',
+        'title' => 'Zufälliger Sprichwort-Generator – englische Sprichwörter',
+        'description' => 'Erhalte ein zufälliges traditionelles englisches Sprichwort als Inspiration, Lebensweisheit oder Schreibanregung.',
+        'faq' => [
+            [
+                'question' => 'Woher stammen die Sprichwörter?',
+                'answer' => 'Es sind bekannte traditionelle englische Redensarten.',
+            ],
+            [
+                'question' => 'Kann ich ein weiteres bekommen?',
+                'answer' => 'Ja. Klicke auf „Generieren“, um ein neues Sprichwort zu erhalten.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Zufälliger Quizfragen-Generator',
+        'title' => 'Zufällige Quizfragen mit Antworten',
+        'description' => 'Erhalte zufällige Allgemeinwissen-Quizfragen mit Antworten für Quiz- und Spieleabende.',
+        'faq' => [
+            [
+                'question' => 'Welche Themen werden abgedeckt?',
+                'answer' => 'Wissenschaft, Geografie, Natur, der menschliche Körper, Zahlen und mehr.',
+            ],
+            [
+                'question' => 'In welcher Sprache sind die Fragen?',
+                'answer' => 'Die Fragen sind auf Englisch.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Frage',
+            'answer' => 'Antwort',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Zufallswort-Generator',
+        'title' => 'Zufallswort-Generator – Substantive, französische & spanische Wörter',
+        'description' => 'Erhalte zufällige englische Substantive, Adjektive oder Verben oder französische und spanische Wörter mit ihrer Bedeutung.',
+        'faq' => [
+            [
+                'question' => 'Wofür kann ich zufällige Wörter verwenden?',
+                'answer' => 'Für Zeichenanregungen, Schreibideen, Wortspiele, Namen und zum Sprachenlernen.',
+            ],
+            [
+                'question' => 'Haben die französischen und spanischen Wörter Übersetzungen?',
+                'answer' => 'Ja. Bei jedem Wort steht die englische Bedeutung in Klammern.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Zufälliger japanischer Namensgenerator',
+        'title' => 'Zufälliger japanischer Namensgenerator mit Kanji',
+        'description' => 'Erhalte zufällige japanische Namen in Kanji mit ihrer Lesung in Romaji, basierend auf gängigen Familien- und Vornamen.',
+        'faq' => [
+            [
+                'question' => 'Sind das echte japanische Namen?',
+                'answer' => 'Ja. Sie kombinieren gängige japanische Familiennamen mit beliebten Vornamen.',
+            ],
+            [
+                'question' => 'Warum steht der Familienname zuerst?',
+                'answer' => 'Im Japanischen steht der Familienname vorne. Das Romaji in Klammern verwendet die im Englischen übliche Reihenfolge mit dem Vornamen zuerst.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasy-Namensgenerator',
+        'title' => 'Fantasy-Namensgenerator – Namen für Zwerge, Zauberer, Vampire & D&D',
+        'description' => 'Erstelle Namen für Fantasy-Figuren: Elfen, Zwerge, Zauberer, Vampire, Drachenblütige, Tieflinge, Götter und mehr.',
+        'faq' => [
+            [
+                'question' => 'Sind die Namen einzigartig?',
+                'answer' => 'Sie werden aus Silben und Titeln zusammengesetzt, daher erhältst du viele neue Kombinationen.',
+            ],
+            [
+                'question' => 'Darf ich sie in meinem Spiel oder Buch verwenden?',
+                'answer' => 'Ja. Die Namen werden generiert, du kannst sie also beliebig verwenden.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Ortsnamen-Generator',
+        'title' => 'Namensgenerator für Fantasy-Städte, Königreiche & Schulen',
+        'description' => 'Erzeuge Namen für Städte, Königreiche, Wahrzeichen, Zauberschulen und Schulen sowie Ideen für Schauplätze von Geschichten.',
+        'faq' => [
+            [
+                'question' => 'Was ist ein Schauplatz?',
+                'answer' => 'Eine einzeilige Idee, wo eine Geschichte spielt, etwa eine schwebende Stadt, in der es seit hundert Jahren nicht geregnet hat.',
+            ],
+            [
+                'question' => 'Darf ich die Namen in meinem Spiel oder Buch verwenden?',
+                'answer' => 'Ja. Sie werden generiert, du kannst sie also beliebig verwenden.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Buchtitel-Generator',
+        'title' => 'Buchtitel-Generator – Fantasy, Krimi, Liebesroman & Sci-Fi',
+        'description' => 'Finde Ideen für Buchtitel für Fantasy, Krimis, Liebesromane, Science-Fiction und Thriller.',
+        'faq' => [
+            [
+                'question' => 'Sind das Titel echter Bücher?',
+                'answer' => 'Nein. Sie entstehen aus Vorlagen, ein kurzer Titel kann aber zufällig mit einem existierenden Buch übereinstimmen.',
+            ],
+            [
+                'question' => 'Kann ich ein Genre wählen?',
+                'answer' => 'Ja, oder wähle Beliebig für eine Mischung.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Halloween-Kostüm-Generator',
+        'title' => 'Zufälliger Generator für Halloween-Kostümideen',
+        'description' => 'Erhalte zufällige Ideen für Halloween-Kostüme für eine Person oder eine ganze Gruppe.',
+        'faq' => [
+            [
+                'question' => 'Welche Art von Ideen gibt es?',
+                'answer' => 'Eine besondere Note plus eine klassische Figur, etwa ein Disco-Vampir oder eine verschlafene Mumie.',
+            ],
+            [
+                'question' => 'Gibt es auch Gruppenkostüme?',
+                'answer' => 'Ja. Aktiviere Gruppenkostüm für Ideen für Freunde und Familien.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Zufallsgenerator für Sportarten',
+        'title' => 'Zufälliger Sportarten-Generator',
+        'description' => 'Wähle zufällige Sportarten für Spiele, den Sportunterricht, Zeichenideen oder um etwas Neues auszuprobieren.',
+        'faq' => [
+            [
+                'question' => 'Wie viele Sportarten gibt es?',
+                'answer' => 'Mehr als 60, von Bogenschießen bis Yoga.',
+            ],
+            [
+                'question' => 'Kann ohne Wiederholungen gewählt werden?',
+                'answer' => 'Ja. In einer Liste kommt keine Sportart doppelt vor.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Längen-Umrechner',
+        'title' => 'Längen umrechnen: Meter, Fuß, Zoll, Meilen & mehr',
+        'description' => 'Rechne metrische und imperiale Längen um: Millimeter, Zentimeter, Meter, Kilometer, Zoll, Fuß, Yards, Meilen und Seemeilen.',
+        'faq' => [
+            [
+                'question' => 'Wie viele Zentimeter hat ein Zoll?',
+                'answer' => 'Genau 2,54. Ein Zoll ist seit 1959 als 25,4 mm definiert.',
+            ],
+            [
+                'question' => 'Kann ich Einheiten in einer Liste mischen?',
+                'answer' => 'Ja. Schreibe eine Einheit hinter eine Zahl, etwa 6 ft oder 12 in, dann wird diese Zeile aus dieser Einheit umgerechnet.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und Zieleinheit',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Gewichts-Umrechner',
+        'title' => 'Gewicht umrechnen: Kilogramm, Pfund, Unzen, Stones & mehr',
+        'description' => 'Rechne Gewicht und Masse um zwischen Gramm, Kilogramm, Tonnen, Unzen, Pfund, Stones, US- und UK-Tons sowie Karat.',
+        'faq' => [
+            [
+                'question' => 'Wie viele Pfund hat ein Kilogramm?',
+                'answer' => 'Etwa 2,2046. Ein Pfund entspricht genau 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Was ist der Unterschied zwischen einer US-Tonne und einer britischen Tonne?',
+                'answer' => 'Eine US-Tonne (Short Ton) hat 2.000 lb, etwa 907 kg. Eine britische Tonne (Long Ton) hat 2.240 lb, etwa 1.016 kg. Eine metrische Tonne hat 1.000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und Zieleinheit',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Volumen-Umrechner',
+        'title' => 'Volumen umrechnen: Liter, Gallonen, Cups, Flüssigunzen und mehr',
+        'description' => 'Rechne Flüssigkeits- und Küchenmaße zwischen Millilitern, Litern, Kubikmetern, Teelöffeln, Esslöffeln, Cups, Pints, Quarts sowie US- und britischen Gallonen um.',
+        'faq' => [
+            [
+                'question' => 'Sind US- und britische Gallonen gleich?',
+                'answer' => 'Nein. Eine US-Gallone hat etwa 3,785 l, eine britische (imperiale) Gallone etwa 4,546 l. Auch Pints und Flüssigunzen unterscheiden sich, also wähle die richtige Einheit.',
+            ],
+            [
+                'question' => 'Welcher Cup wird verwendet?',
+                'answer' => 'Der US-Cup (US customary cup), 1/16 einer US-Gallone, etwa 236,6 ml.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und Zieleinheit',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Flächen-Umrechner',
+        'title' => 'Flächen umrechnen: Quadratmeter, Quadratfuß, Acres, Hektar und mehr',
+        'description' => 'Rechne Flächen zwischen Quadratmillimetern, -zentimetern, -metern und -kilometern, Hektar, Quadratzoll, -fuß, -yards und -meilen sowie Acres um.',
+        'faq' => [
+            [
+                'question' => 'Wie viele Quadratfuß hat ein Quadratmeter?',
+                'answer' => 'Etwa 10,764.',
+            ],
+            [
+                'question' => 'Wie groß ist ein Acre?',
+                'answer' => '43.560 Quadratfuß, etwa 4.047 m² oder 0,405 Hektar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und Zieleinheit',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Zeit-Umrechner',
+        'title' => 'Zeiteinheiten umrechnen: Sekunden, Minuten, Stunden, Tage, Jahre und mehr',
+        'description' => 'Rechne Zeitspannen zwischen Nanosekunden, Millisekunden, Sekunden, Minuten, Stunden, Tagen, Wochen, Monaten, Jahren, Jahrzehnten und Jahrhunderten um.',
+        'faq' => [
+            [
+                'question' => 'Wie lang ist hier ein Monat oder ein Jahr?',
+                'answer' => 'Ein durchschnittliches gregorianisches Jahr mit 365,2425 Tagen und ein Monat als ein Zwölftel davon, also etwa 30,44 Tage. Für exakte Kalenderzeiträume nutze Tage.',
+            ],
+            [
+                'question' => 'Kann ich einen Zeitstempel in ein Datum umwandeln?',
+                'answer' => 'Dafür gibt es den Unix-Timestamp-Umrechner. Dieses Tool rechnet Zeitspannen um.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und Zieleinheit',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Temperatur-Umrechner',
+        'title' => 'Temperatur umrechnen: Celsius, Fahrenheit, Kelvin und Rankine',
+        'description' => 'Rechne Temperaturen zwischen Celsius, Fahrenheit, Kelvin und Rankine um.',
+        'faq' => [
+            [
+                'question' => 'Wie lautet die Formel für Celsius in Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Zum Beispiel entsprechen 20 °C 68 °F.',
+            ],
+            [
+                'question' => 'Kann ich negative Temperaturen umrechnen?',
+                'answer' => 'Ja. Gib ein Minuszeichen ein, etwa -40. Bei -40 treffen sich die Celsius- und die Fahrenheit-Skala.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und die Zieleinheit',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Geschwindigkeit umrechnen',
+        'title' => 'Geschwindigkeit umrechnen: km/h, mph, m/s, Knoten & Mach',
+        'description' => 'Rechne Geschwindigkeiten zwischen Metern pro Sekunde, Kilometern pro Stunde, Meilen pro Stunde, Knoten, Fuß pro Sekunde und Mach um.',
+        'faq' => [
+            [
+                'question' => 'Wie rechne ich km/h in mph um?',
+                'answer' => 'Teile durch 1,609344. Zum Beispiel entsprechen 100 km/h etwa 62,14 mph.',
+            ],
+            [
+                'question' => 'Welcher Geschwindigkeit entspricht hier Mach 1?',
+                'answer' => '343 m/s, die Schallgeschwindigkeit in trockener Luft bei 20 °C. Der tatsächliche Wert hängt von Temperatur und Höhe ab.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und die Zieleinheit',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Speichergrößen umrechnen',
+        'title' => 'Speichergrößen umrechnen: Bytes, KB, MB, GB, TB & GiB',
+        'description' => 'Rechne Datei- und Festplattengrößen zwischen Bits, Bytes, Kilobytes, Megabytes, Gigabytes und Terabytes sowie den binären Einheiten KiB, MiB, GiB und TiB um.',
+        'faq' => [
+            [
+                'question' => 'Warum zeigt meine 1-TB-Festplatte nur etwa 931 GB an?',
+                'answer' => 'Festplattenhersteller verwenden dezimale Einheiten (1 TB = 10¹² Bytes), viele Systeme zeigen dagegen binäre Einheiten an (1 TiB = 2⁴⁰ Bytes). 1 TB sind etwa 0,909 TiB, angezeigt als „931 GB“.',
+            ],
+            [
+                'question' => 'Was ist der Unterschied zwischen b und B?',
+                'answer' => 'Ein kleines b steht für ein Bit, ein großes B für ein Byte, also 8 Bits. Netzwerkgeschwindigkeiten werden meist in Bits angegeben.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Keine Zahl: :value',
+            'invalid_unit' => 'Unbekannte Einheit: :value',
+            'unknown_unit' => 'Wähle die Ausgangs- und die Zieleinheit',
+        ],
+    ],
+];

@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter və Validator Onlayn',
+        'description' => 'JSON-u formatlayın, yoxlayın, sıxın və çeşidləyin. Xətalar dəqiq sətir və sütunu göstərir.',
+        'faq' => [
+            [
+                'question' => 'JSON-um serverə göndərilir?',
+                'answer' => 'Xeyr. Formatlaşdırma və yoxlama tamamilə brauzerinizdə həyata keçirilir.',
+            ],
+            [
+                'question' => 'JSON-u da sıxmaq olar?',
+                'answer' => 'Bəli. Bütün boşluqları silmək üçün Rejim bölməsində Sıxmaq seçin.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış JSON',
+            'location' => 'sətir :line, sütun :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Onlayn - JSON-a ağac kimi baxın',
+        'description' => 'JSON-a yığılan ağac şəklində baxın. Açarları və dəyərləri axtarın və istənilən düyünün yolunu kopyalayın.',
+        'faq' => [
+            [
+                'question' => 'JSON-um serverə göndərilir?',
+                'answer' => 'Xeyr. JSON tamamilə brauzerinizdə emal olunur və ağac şəklində göstərilir.',
+            ],
+            [
+                'question' => 'Dəyərin yolunu necə əldə edə bilərəm?',
+                'answer' => 'Ağacda istənilən sətirə klikləyin. Onun yolu, məsələn $.users[0].name, ağacın altında onu kopyalamaq üçün düymə ilə görünəcək.',
+            ],
+            [
+                'question' => 'Böyük fayllar aça bilirmi?',
+                'answer' => 'Bəli. Əvvəlcə yalnız ilk səviyyələr göstərilir, daha dərin səviyyələr isə açdığınız zaman yaradılır, buna görə böyük sənədlər sürətli qalır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış JSON',
+            'location' => 'sətir :line, sütun :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter və Beautifier Onlayn',
+        'description' => 'XML-i seçdiyiniz girintilərlə gözəl formada göstərin və yoxlayın.',
+        'faq' => [
+            [
+                'question' => 'XML-imi yoxlayır?',
+                'answer' => 'Bəli. Brauzerinizin XML təhlilçisi sənədi yoxlayır və ilk xətanı göstərir.',
+            ],
+            [
+                'question' => 'Şərhlər və CDATA saxlanılırmı?',
+                'answer' => 'Bəli. Şərhlər, CDATA bölmələri və emal təlimatları olduğu kimi saxlanılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter və Beautifier Onlayn',
+        'description' => 'MySQL, PostgreSQL, SQLite, SQL Server və Oracle üçün SQL sorğularını formatlayın.',
+        'faq' => [
+            [
+                'question' => 'Hansı SQL dialektləri dəstəklənir?',
+                'answer' => 'Standart SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) və Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Sorğumu işə salır?',
+                'answer' => 'Xeyr. Sorğu yalnız brauzerinizdə yenidən formatlanır və heç vaxt icra olunmur.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL formatlaşdırıla bilmədi',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Onlayn',
+        'description' => 'Sıxılmış və ya qarışıq HTML, CSS və JavaScript kodunu gözəl formaya salın.',
+        'faq' => [
+            [
+                'question' => 'Kodu sıxılmadan açmaq olarmı?',
+                'answer' => 'Bəli. Sıxılmış kodu yapışdırın, o, oxunaqlı sətirlərə düzgün girintilənmiş şəkildə çevriləcək.',
+            ],
+            [
+                'question' => 'Bu, kodumun işləməsini dəyişirmi?',
+                'answer' => 'Xeyr. Yalnız boşluqlar və sətir sonları dəyişir.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON, YAML, XML və CSV Çevirici',
+        'title' => 'JSON-u YAML, XML, CSV və ya TOML formatına onlayn çevirin',
+        'description' => 'Məlumatları JSON, YAML, XML, CSV və TOML formatları arasında istənilən istiqamətdə çevirin.',
+        'faq' => [
+            [
+                'question' => 'İç-içə obyektlər CSV-yə necə yazılır?',
+                'answer' => 'Hər sətir obyekt olmalıdır. İç-içə dəyərlər öz xanasında JSON mətni kimi yazılır.',
+            ],
+            [
+                'question' => 'XML necə JSON-a xəritələnir?',
+                'answer' => 'Atributlar @ ilə başlayan açarlara çevrilir, təkrarlanan elementlər massivlərə çevrilir, qarışıq mətn isə #text açarına yazılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Yanlış giriş',
+            'xml_unsupported' => 'XML girişi üçün DOMParser dəstəkləyən brauzer lazımdır.',
+            'csv_needs_rows' => 'CSV çıxışı obyektlər siyahısı tələb edir, məsələn [{"id": 1}].',
+            'row' => 'sətir :row',
+            'toml_needs_table' => 'TOML çıxışı yuxarı səviyyədə JSON obyekti tələb edir, məsələn {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown-dan HTML-ə',
+        'title' => 'Canlı önizləmə ilə Markdown-dan HTML çeviricisi',
+        'description' => 'GitHub üslubunda Markdown-u HTML-ə çevirin və nəticəni önizləyin.',
+        'faq' => [
+            [
+                'question' => 'Hansı Markdown növü istifadə olunur?',
+                'answer' => 'Cədvəllər, tapşırıq siyahıları və kod blokları daxil olmaqla GitHub üslubunda Markdown.',
+            ],
+            [
+                'question' => 'Önizləmə təhlükəsizdirmi?',
+                'answer' => 'Bəli. Önizləmə skriptlərin işləyə bilmədiyi təcrid olunmuş mühitdə göstərilir.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML-dən Markdown-a',
+        'title' => 'HTML-dən Markdown çeviricisi onlayn',
+        'description' => 'HTML-ni brauzerinizdə təmiz CommonMark və ya GitHub üslubunda Markdown-a çevirin.',
+        'faq' => [
+            [
+                'question' => 'CommonMark ilə GFM arasında fərq nədir?',
+                'answer' => 'CommonMark ciddi Markdown standartıdır. GitHub Flavored Markdown bunun əsasında cədvəllər, üstüxətli mətn və tapşırıq siyahıları əlavə edir. CommonMark rejimində cədvəllər və üstüxətli mətn CommonMark-ın icazə verdiyi kimi HTML şəklində saxlanılır.',
+            ],
+            [
+                'question' => 'Skriptlər və üslublar çevrilirmi?',
+                'answer' => 'Xeyr. Script, style və form elementləri silinir, çünki Markdown-da onların ekvivalenti yoxdur.',
+            ],
+            [
+                'question' => 'Markdown-u yenidən HTML-ə çevirmək olarmı?',
+                'answer' => 'Bəli. Markdown-dan HTML-ə çeviricidən istifadə edin, o, həm də canlı önizləmə göstərir.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix Timestamp Çeviricisi',
+        'title' => 'Unix Timestamp-dən tarixə çevirici',
+        'description' => 'Unix timestamp-ləri tarixlərə, tarixləri isə timestamp-lərə UTC və yerli saat qurşağınızda çevirin.',
+        'faq' => [
+            [
+                'question' => 'Saniyələrmi, yoxsa millisaniyələrmi?',
+                'answer' => 'Hər ikisi. 12 və daha çox rəqəmli ədədlər millisaniyə kimi oxunur.',
+            ],
+            [
+                'question' => 'Hansı tarix formatlarını daxil edə bilərəm?',
+                'answer' => '2026-01-31T09:00:00Z kimi ISO 8601 formatı və ən çox işlənən digər tarix formatları.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Unix timestamp və ya tarix daxil edin.',
+            'unix_seconds' => 'Unix saniyələri',
+            'unix_milliseconds' => 'Unix millisaniyələri',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Yerli (:zone)',
+            'relative' => 'Nisbi',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Rəng çeviricisi',
+        'title' => 'Rəng çeviricisi: HEX, RGB, HSL və OKLCH',
+        'description' => 'HEX, RGB, HSL və OKLCH rəng modelləri arasında şəffaflığı saxlamaqla rənglərin çevrilməsi.',
+        'faq' => [
+            [
+                'question' => 'Hansı giriş formatları işləyir?',
+                'answer' => 'HEX (#rgb, #rrggbb, şəffaflıqla), müasir və vergüllü sintaksisdə rgb(), hsl() və oklch().',
+            ],
+            [
+                'question' => 'OKLCH nədir?',
+                'answer' => 'Bu, bərabər dəyişikliklərin gözə bərabər fərqli göründüyü rəng fəzasıdır. Bütün müasir brauzerlər tərəfindən dəstəklənir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tanınmayan rəng. HEX, rgb(), hsl() və ya oklch() istifadə edin.',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Hərf çeviricisi',
+        'title' => 'Hərf çeviricisi: camelCase, snake_case, kebab-case',
+        'description' => 'Mətni camelCase, PascalCase, snake_case, kebab-case, Title Case və digər formatlara çevirin.',
+        'faq' => [
+            [
+                'question' => 'Eyni anda bir neçə sətri çevirmək olarmı?',
+                'answer' => 'Bəli. Hər sətir ayrıca çevrilir.',
+            ],
+            [
+                'question' => 'Abreviaturalar düzgün emal olunur?',
+                'answer' => 'Bəli. "getUserByID" və "HTTPResponse" düzgün sözlərə ayrılır.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 kodlaşdırma və deşifrə',
+        'title' => 'Base64 kodlayıcı və deşifrə alətləri onlayn',
+        'description' => 'Mətni Base64-ə kodlaşdırın və ya Base64-ü mətnə çevirin, tam UTF-8 dəstəyi ilə.',
+        'faq' => [
+            [
+                'question' => 'URL-təhlükəsiz Base64 nədir?',
+                'answer' => 'O, + və / əvəzinə - və _ istifadə edir və = doldurmasını çıxarır, beləliklə URL-lərə uyğun gəlir.',
+            ],
+            [
+                'question' => 'Emoji və aksentli hərfləri dəstəkləyirmi?',
+                'answer' => 'Bəli. Mətn əvvəlcə UTF-8 formatında kodlaşdırılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış Base64 və ya nəticə UTF-8 mətni deyil.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL kodlaşdırma və deşifrə',
+        'title' => 'URL kodlayıcı və deşifrə alətləri onlayn',
+        'description' => 'URL-ləri və sorğu sətri dəyərlərini faiz kodlaşdırması ilə kodlaşdırın və ya deşifrə edin.',
+        'faq' => [
+            [
+                'question' => 'URL komponenti yoxsa tam URL?',
+                'answer' => 'URL komponenti / ? & = kimi simvolları da kodlaşdırır. Tam URL isə onları saxlayır ki, URL işləməyə davam etsin.',
+            ],
+            [
+                'question' => '+ boşluq kimi deşifrə olunurmu?',
+                'answer' => 'Bəli, URL komponenti deşifrə edilərkən, məsələn HTML forma məlumatlarında.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Sətir :line-də yanlış faiz kodlaşdırması.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT deşifrəedici',
+        'title' => 'JWT deşifrəedici: JSON Web Token iddialarını oxuyun',
+        'description' => 'JSON Web Token-i deşifrə edərək onun başlığını, yükünü və bitmə müddətini oxuyun.',
+        'faq' => [
+            [
+                'question' => 'Tokeni bu saytda yapışdırmaq təhlükəsizdirmi?',
+                'answer' => 'Token yalnız brauzerinizdə deşifrə edilir. Yenə də canlı istehsal token-lərini paylaşmaqdan çəkinin.',
+            ],
+            [
+                'question' => 'Imzanı yoxlayır?',
+                'answer' => 'Xeyr. Yoxlama üçün gizli açar və ya ictimai açar lazımdır, onlar heç vaxt serverinizi tərk etməməlidir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT üç hissədən ibarətdir, onlar nöqtə ilə ayrılır.',
+            'invalid_part' => ':part deşifrə edilə bilmədi.',
+            'header' => 'Başlıq',
+            'payload' => 'Yük',
+            'claims' => 'Vaxt iddiaları',
+            'issued_at' => 'Yaradılma vaxtı',
+            'not_before' => 'Bundan əvvəl deyil',
+            'expires_at' => 'Bitmə vaxtı',
+            'expired' => 'müddəti bitib',
+            'not_expired' => 'hələ etibarlıdır',
+            'signature_note' => 'İmza yoxlanılmayıb: yoxlama üçün gizli açar və ya ictimai açar lazımdır.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID və ULID generatoru',
+        'title' => 'UUID v4, UUID v7 və ULID generatoru',
+        'description' => 'Təsadüfi UUID v4, vaxta görə sıralanan UUID v7 və ULID dəyərlərini kütləvi şəkildə yaradın.',
+        'faq' => [
+            [
+                'question' => 'Hansı versiyanı istifadə etməliyəm?',
+                'answer' => 'UUID v7 və ULID yaradılma vaxtına görə sıralanır, bu da verilənlər bazası açarları üçün uyğundur. UUID v4 tamamilə təsadüfidir.',
+            ],
+            [
+                'question' => 'Kifayət qədər təsadüfidirmi?',
+                'answer' => 'Bəli. Onlar brauzerinizin kriptoqrafik cəhətdən təhlükəsiz təsadüfi generatorundan istifadə edir.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hash generatoru',
+        'title' => 'MD5, SHA-1, SHA-256 və SHA-512 hash generatoru',
+        'description' => 'İstənilən mətnin MD5, SHA-1, SHA-256, SHA-384 və SHA-512 hash-lərini yaradın.',
+        'faq' => [
+            [
+                'question' => 'Bununla parolları hash edə bilərəmmi?',
+                'answer' => 'Parolları sadə hash şəklində saxlamayın. Əvəzinə serverinizdə bcrypt və ya Argon2 istifadə edin.',
+            ],
+            [
+                'question' => 'MD5 hələ də təhlükəsizdirmi?',
+                'answer' => 'Yalnız yoxlama məbləğləri üçün. MD5 və SHA-1 təhlükəsizlik məqsədləri üçün zəifdir.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA hash-ləri təhlükəsiz (HTTPS) bağlantı tələb edir. Bu səhifəni HTTPS üzərindən açın.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Söz və simvol sayğacı',
+        'title' => 'Onlayn söz sayğacı və simvol sayğacı',
+        'description' => 'İstənilən dildə sözləri, simvolları, cümlələri, abzasları və oxunma müddətini sayın.',
+        'faq' => [
+            [
+                'question' => 'Yapon və ya Çin sözlərini sayırmı?',
+                'answer' => 'Bəli. Sözlər brauzerinizin dil nəzərə alan mətn bölücüsü ilə tapılır.',
+            ],
+            [
+                'question' => 'Oxunma müddəti necə hesablanır?',
+                'answer' => 'Dəqiqədə 200 söz sürətilə, yuvarlaqlaşdırılmış şəkildə.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Sözlər',
+            'characters' => 'Simvollar',
+            'characters_no_spaces' => 'Boşluqsuz simvollar',
+            'sentences' => 'Cümlələr',
+            'paragraphs' => 'Abzaslar',
+            'lines' => 'Sətirlər',
+            'reading_time' => 'Oxuma vaxtı',
+            'minutes' => ':count dəq',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML Viewer',
+        'title' => 'XML Baxıcı onlayn - XML-i ağac şəklində araşdırın',
+        'description' => 'XML-i daralıb-genişlənən ağac şəklində, atributlar, axtarış və düyün yolları ilə baxın. Həmçinin formatlayır və yoxlayır.',
+        'faq' => [
+            [
+                'question' => 'XML-im serverə göndərilir?',
+                'answer' => 'Xeyr. XML brauzerinizdə emal olunur və ağac şəklində göstərilir.',
+            ],
+            [
+                'question' => 'Atributlar necə göstərilir?',
+                'answer' => 'Atributlar @ ilə başlayan açarlar kimi görünür, məsələn @id. Alt elementlərlə qarışmış mətn #text kimi görünür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML Viewer',
+        'title' => 'HTML Baxıcı onlayn - HTML-ə baxın və gözəlləşdirin',
+        'description' => 'HTML kodunu yapışdırın, necə göründüyünü görün və təmiz girintilərlə formatlanmış halını alın. Skriptlər bloklanır, buna görə önizləmə təhlükəsizdir.',
+        'faq' => [
+            [
+                'question' => 'HTML-imdəki JavaScript işləyirmi?',
+                'answer' => 'Xeyr. Önizləmə skriptləri söndürülmüş təcrid olunmuş çərçivədir, buna görə yapışdırılmış kod işləyə və bu səhifəyə çata bilməz.',
+            ],
+            [
+                'question' => 'HTML-im yüklənirmi?',
+                'answer' => 'Xeyr. Formatlama və önizləmə hər ikisi brauzerinizdə baş verir.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS Validator',
+        'title' => 'CSS Validator onlayn - CSS-də xətaları yoxlayın',
+        'description' => 'Naməlum xassələri, yanlış dəyərləri, səhv seçiciləri və bağlanmamış mötərizələri sətir nömrələri ilə tapın.',
+        'faq' => [
+            [
+                'question' => 'Yoxlayıcı nəyin düzgün olduğuna necə qərar verir?',
+                'answer' => 'O, brauzerinizin CSS mühərrikindən soruşur. Brauzerinizin dəstəkləmədiyi xassə və ya dəyər bildirilir, buna görə nəticələr müasir brauzerlərə əsaslanır.',
+            ],
+            [
+                'question' => 'Satıcı prefiksli xassə niyə işarələnir?',
+                'answer' => '-moz- kimi prefikslər yalnız bir brauzerdə işləyir. Cari brauzeriniz onu tanımırsa, hələ də lazım olub-olmadığını yoxlaya bilməyiniz üçün siyahıya salınır.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz CSS-i yoxlaya bilmir.',
+            'missing_colon' => '"xassə: dəyər" gözlənilirdi, lakin ":text" tapıldı',
+            'empty_value' => '":property" üçün dəyər yoxdur',
+            'unknown_property' => 'Naməlum xassə ":property"',
+            'unknown_vendor_property' => 'Satıcı prefiksli ":property" xassəsi bu brauzer tərəfindən dəstəklənmir',
+            'invalid_value' => '":property" xassəsi üçün yanlış dəyər: :value',
+            'unknown_at_rule' => 'Naməlum at-qayda :name',
+            'missing_selector' => 'Qaydanın seçicisi yoxdur',
+            'invalid_selector' => 'Yanlış seçici ":selector"',
+            'unexpected_brace' => 'Açıq blok olmadan gözlənilməz "}"',
+            'unexpected_text' => 'Gözlənilməz mətn ":text"',
+            'unclosed_block' => 'Burada açılmış blok heç vaxt bağlanmır',
+            'valid' => 'Xəta tapılmadı.',
+            'summary' => ':rules qayda və :declarations bəyan yoxlanıldı.',
+            'found' => 'Tapıldı: :count problem',
+            'line' => 'Sətir :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel-dən HTML cədvələ',
+        'title' => 'Onlayn Excel-dən HTML Cədvəl Çeviricisi',
+        'description' => 'Excel və ya Google Sheets-dən, yaxud CSV-dən xanaları yapışdırın və canlı önizləmə ilə təmiz HTML cədvəl alın.',
+        'faq' => [
+            [
+                'question' => 'Mən .xlsx faylı yükləyə bilərəmmi?',
+                'answer' => 'Birbaşa yox. Excel-də xanaları seçin, kopyalayın və buraya yapışdırın. CSV faylını da aça bilərsiniz.',
+            ],
+            [
+                'question' => 'HTML-də xüsusi simvollar kodlaşdırılırmı?',
+                'answer' => 'Bəli. Xanalarınızdakı < və & kimi simvollar kodlaşdırılır, buna görə cədvəl yapışdırdığınız məzmunu dəqiq göstərir.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Sətir tapılmadı',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Say Sistemi Çeviricisi',
+        'title' => 'Hex-dən Onluq, Onluqdan Hex və İkilik Çeviricisi',
+        'description' => 'Ədədləri onluq, onaltılıq, ikilik və səkkizlik say sistemləri arasında çevirin. Çox böyük və mənfi ədədləri də emal edir.',
+        'faq' => [
+            [
+                'question' => 'Yazdığım say hansı say sistemindədir, necə müəyyən edilir?',
+                'answer' => 'Prefiks istifadə edin: onaltılıq üçün 0x, ikilik üçün 0b, səkkizlik üçün 0o. Prefiks olmadan yalnız rəqəmlər onluq, A-F hərfləri isə onaltılıq sayılır. Həmçinin Haradan bölməsində say sistemini seçə bilərsiniz.',
+            ],
+            [
+                'question' => 'Ölçü məhdudiyyəti varmı?',
+                'answer' => 'Praktiki məhdudiyyət yoxdur. Ədədlər böyük tam ədədlər kimi emal olunur, buna görə hər rəqəm saxlanılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Düzgün ədəd deyil: :value',
+            'decimal' => 'Onluq',
+            'hex' => 'Onaltılıq',
+            'binary' => 'İkilik',
+            'octal' => 'Səkkizlik',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM-dən PX-ə Çevirici',
+        'title' => 'REM-dən PX-ə və PX-dən REM-ə Çevirici',
+        'description' => 'İstənilən baza şrift ölçüsü ilə rem-i px-ə və px-i rem-ə çevirin. Tək dəyərlər və bütün CSS blokları ilə işləyir.',
+        'faq' => [
+            [
+                'question' => 'Hansı baza şrift ölçüsünü istifadə etməliyəm?',
+                'answer' => 'Brauzerlər defolt olaraq 16px istifadə edir, buna görə 1rem = 16px. Saytınızda html elementində başqa şrift ölçüsü təyin olunubsa, onu dəyişin.',
+            ],
+            [
+                'question' => 'CSS yapışdıra bilərəmmi?',
+                'answer' => 'Bəli. Mətndəki hər rem dəyəri (və ya tərs çevirmədə px dəyəri) çevrilir, qalan hissə isə olduğu kimi saxlanılır.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Baza şrift ölçüsü 0-dan böyük olmalıdır',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Rəng Tonları Generatoru',
+        'title' => 'HEX-dən Rəng Tonları, Açıqlıqları və Qarışıqları Generatoru',
+        'description' => 'İstənilən HEX, RGB və ya HSL rəngin 10% addımlarla açıq, tünd və boz tonlarını yaradın. Nümunəyə klikləyib rəngi kopyalayın.',
+        'faq' => [
+            [
+                'question' => 'Açıq ton, tünd ton və boz ton arasında fərq nədir?',
+                'answer' => 'Açıq ton rənginə ağ, tünd ton rənginə qara, boz ton isə boz əlavə edir. Hər sətir öz rənginizdən 10% addımlarla təmiz qarışığa qədər gedir.',
+            ],
+            [
+                'question' => 'Hansı rəng formatlarını daxil edə bilərəm?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() və oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Düzgün rəng deyil. #3b82f6, rgb(59 130 246) və ya hsl(217 91% 60%) cəhd edin.',
+            'tints' => 'Açıq tonlar',
+            'shades' => 'Tünd tonlar',
+            'tones' => 'Tonlar',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Şəkildən Base64-ə',
+        'title' => 'Onlayn Şəkildən Base64 Çeviricisi',
+        'description' => 'Şəkli Base64 data URL, CSS fon, HTML img teqi və ya Markdown formatına çevirin. Oflayn işləyir.',
+        'faq' => [
+            [
+                'question' => 'Şəklim yüklənirmi?',
+                'answer' => 'Yox. Fayl brauzeriniz tərəfindən oxunur və heç vaxt cihazınızdan çıxmır.',
+            ],
+            [
+                'question' => 'Şəkli nə zaman Base64 ilə daxili etməliyəm?',
+                'answer' => 'Kiçik ikonlar və şəkillər üçün, sorğu sayını azaltmaq məqsədilə. Base64 faylın ölçüsündən təxminən üçdəbir böyükdür, ona görə böyük şəkillər üçün normal fayllardan istifadə etməyə davam edin.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu faylı şəkil kimi oxumaq mümkün olmadı',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64-dən Şəkilə',
+        'title' => 'Onlayn Base64-dən Şəkil Dekoderi',
+        'description' => 'Base64 və ya data URL yapışdırın, şəklin önizləməsinə baxın, ölçüsünü görün və fayl kimi yükləyin.',
+        'faq' => [
+            [
+                'question' => 'data:image/... prefiksi lazımdır?',
+                'answer' => 'Yox. Sadə Base64 də işləyir. Şəkil növü faylın ilk baytlarına görə müəyyən edilir.',
+            ],
+            [
+                'question' => 'Hansı formatlar dəstəklənir?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO və AVIF, yalnız brauzeriniz onları göstərə bildiyi halda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu etibarlı Base64 deyil',
+            'not_image' => 'Bu Base64 brauzerinizin göstərə biləcəyi şəkil ehtiva etmir',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'İkilikdən Mətnə',
+        'title' => 'Onlayn İkilik-dən Mətnə və ASCII Çeviricisi',
+        'description' => 'İkilik, hex, oktal və ya onluq ASCII kodlarını mətnə və geriyə çevirin. UTF-8 və emoji dəstəklənir.',
+        'faq' => [
+            [
+                'question' => 'Onluq formatı nə edir?',
+                'answer' => 'O, simvol kodlarını oxuyur və yazır, məsələn, "Hi" üçün 72 105. Bunlar ingilis mətni üçün ASCII kodlarıdır, digər hər şey üçün isə Unicode kod nöqtələridir.',
+            ],
+            [
+                'question' => 'Baytlar arasında boşluq lazımdır?',
+                'answer' => 'Yox. 0100100001101001 kimi uzun ardıcıllıq avtomatik olaraq 8 bitlik baytlara bölünür.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" bu format üçün etibarlı deyil',
+            'byte_range' => '":token" bir bayt (255) həddindən böyükdür',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Mətni Şifrələ və Deşifrə Et',
+        'title' => 'Onlayn AES-256 ilə Mətni Şifrələyin və Deşifrə Edin',
+        'description' => 'Mətni parol ilə AES-256-GCM istifadə edərək şifrələyin, sonra eyni parol ilə deşifrə edin.',
+        'faq' => [
+            [
+                'question' => 'Şifrələmə nə qədər güclüdür?',
+                'answer' => 'Bu, AES-256-GCM istifadə edir. Açar parolunuzdan PBKDF2-SHA-256 ilə və 250 000 təkrarla, təsadüfi duz əlavə edilərək yaradılır, buna görə ən çox uzun parol vacibdir.',
+            ],
+            [
+                'question' => 'Nə üçün nəticə hər dəfə fərqlidir?',
+                'answer' => 'Hər dəfə yeni təsadüfi duz və IV istifadə olunur, buna görə eyni mətn heç vaxt eyni nəticəyə şifrələnmir. Nəticələrin hər hansı biri deşifrə olunur.',
+            ],
+            [
+                'question' => 'Digər alətlərin yaratdığı mətni deşifrə edə bilərəmmi?',
+                'answer' => 'Yalnız bu alətin yaratdığı mətni. Digər alətlər fərqli formatlar istifadə edir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz burada şifrələməni dəstəkləmir. Təhlükəsiz (https) səhifədən istifadə edin.',
+            'password_required' => 'Parol daxil edin',
+            'invalid' => 'Bu, bu alətlə şifrələnmiş mətn deyil',
+            'wrong_password' => 'Yanlış parol və ya mətn dəyişdirilib',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Təsadüfi Emoji Generatoru',
+        'title' => 'Təsadüfi Emoji Generatoru - Təsadüfi Emojilər Seçin',
+        'description' => 'Bütün kateqoriyalardan və ya yalnız simvollar, heyvanlar, yeməklər, bayraqlar və digərlərindən təsadüfi emojilər əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Seçimlər həqiqətən təsadüfidir?',
+                'answer' => 'Bəli. Onlar brauzerinizin təhlükəsiz təsadüfi ədəd generatorundan istifadə edir.',
+            ],
+            [
+                'question' => 'Niyə bəzi emojilər fərqli görünür?',
+                'answer' => 'Hər sistem emojiləri öz şriftiylə göstərir, buna görə Apple, Android və Windows-da onlar bir qədər fərqli görünür.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Rəqəmi Sözlə Yazmaq',
+        'title' => 'Onlayn Rəqəmi Sözə Çevirmə Aləti',
+        'description' => 'İngilis, ispan, vyetnam və ya yapon dilində rəqəmləri, o cümlədən onluq kəsrləri sözlə yazın.',
+        'faq' => [
+            [
+                'question' => 'Bu, nə qədər böyük ədədi yaza bilər?',
+                'answer' => '30 rəqəmə qədər, istənilən sayda onluq kəsrlə.',
+            ],
+            [
+                'question' => 'Onluq kəsrlər necə oxunur?',
+                'answer' => 'Onluq nöqtədən sonra rəqəm-rəqəm, məsələn, 3.14 üçün "üç nöqtə bir dörd".',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'too_large' => 'Ədədlərdə ən çox :digits rəqəm ola bilər',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML Validatoru',
+        'title' => 'Onlayn TOML Validatoru - TOML Sintaksisini Yoxlayın',
+        'description' => 'Cargo.toml və ya pyproject.toml kimi TOML fayllarını sintaksis xətalarına görə dəqiq sətir və sütun göstəricisi ilə yoxlayın.',
+        'faq' => [
+            [
+                'question' => 'Hansı TOML versiyası dəstəklənir?',
+                'answer' => 'TOML 1.0, yəni Cargo, Poetry, uv və əksər digər alətlərin istifadə etdiyi hazırkı versiya.',
+            ],
+            [
+                'question' => 'Faylım yüklənirmi?',
+                'answer' => 'Yox. Fayl brauzerinizdə təhlil edilir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış TOML',
+            'location' => 'sətir :line, sütun :column',
+            'valid' => 'Düzgün TOML.',
+            'summary' => ':tables cədvəl və :keys açar.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript Validatoru',
+        'title' => 'Onlayn JavaScript Validatoru - JS Sintaksisini Yoxlayın',
+        'description' => 'JavaScript sintaksis xətalarını dəqiq sətir və sütun göstəricisi ilə tapın. Kodunuz yalnız təhlil edilir, heç vaxt işə salınmır.',
+        'faq' => [
+            [
+                'question' => 'Kodum işləyirmi?',
+                'answer' => 'Yox. Kod yalnız acorn təhlilçisi ilə təhlil edilir, buna görə içindəki heç nə icra edilmir.',
+            ],
+            [
+                'question' => 'Səhvləri və ya üslubu yoxlayırmı?',
+                'answer' => 'Yox. Yalnız sintaksisi yoxlayır: mötərizələr, vergüllər, açar sözlər və s. Bug və üslub problemlərini ESLint kimi linter tapır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış JavaScript',
+            'location' => 'sətir :line, sütun :column',
+            'valid' => 'Sintaksis xətası tapılmadı.',
+            'summary' => ':statements üst səviyyəli ifadə ilə :type kimi təhlil edildi.',
+            'module' => 'modul',
+            'script' => 'skript',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier və Formatlayıcı Onlayn',
+        'description' => 'Ardıcıl girintilər və boşluqlarla Lua kodunu formatlayın. Məşhur Lua formatlayıcısı olan StyLua-dan istifadə edir.',
+        'faq' => [
+            [
+                'question' => 'Hansı Lua versiyaları dəstəklənir?',
+                'answer' => 'Lua 5.1-dən 5.4-ə qədər və Luau (Roblox).',
+            ],
+            [
+                'question' => 'Kodum yüklənirmi?',
+                'answer' => 'Xeyr. StyLua WebAssembly kimi brauzerinizdə işləyir, buna görə kodunuz cihazınızda qalır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Lua formatlanmadı',
+            'location' => 'sətir :line, sütun :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON-dan JSONL Çeviricisi',
+        'title' => 'JSON-dan JSONL (JSON Lines) Çeviricisi Onlayn',
+        'description' => 'JSON massivini hər sətirdə bir obyekt olmaqla JSON Lines-a çevirin və ya JSONL-i yenidən JSON massivinə çevirin.',
+        'faq' => [
+            [
+                'question' => 'JSONL nədir?',
+                'answer' => 'JSON Lines hər sətirdə bir JSON dəyəri olan mətn formatıdır. Sətir-sətir oxuna bildiyi üçün loglarda, data ixraclarında və maşın öyrənməsi datasetlərində istifadə olunur.',
+            ],
+            [
+                'question' => 'JSON massiv deyilsə necə olacaq?',
+                'answer' => 'Tək obyekt tək sətirə çevrilir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış JSON',
+            'location' => 'sətir :line, sütun :column',
+            'invalid_line' => 'sətir :line-da yanlış JSON',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML-dan JSON Çeviricisi',
+        'title' => 'TOML-dan JSON Çeviricisi Onlayn',
+        'description' => 'TOML konfiqurasiya fayllarını JSON-a çevirin. Cədvəllər, cədvəl massivləri və tarixlər dəstəklənir.',
+        'faq' => [
+            [
+                'question' => 'TOML tarixləri necə çevrilir?',
+                'answer' => 'Tarix və vaxtlar ISO 8601 sətirlərinə çevrilir, çünki JSON-da tarix tipi yoxdur.',
+            ],
+            [
+                'question' => 'Faylım yüklənirmi?',
+                'answer' => 'Xeyr. Çevrilmə brauzerinizdə həyata keçirilir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış TOML',
+            'location' => 'sətir :line, sütun :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON-dan TOML Çeviricisi',
+        'title' => 'JSON-dan TOML Çeviricisi Onlayn',
+        'description' => 'Konfiqurasiya faylları üçün JSON-u TOML-a çevirin. İç-içə obyektlər cədvələ çevrilir.',
+        'faq' => [
+            [
+                'question' => 'null dəyərlərinə nə olur?',
+                'answer' => 'TOML-da null yoxdur, buna görə null dəyərli açarlar çıxarılır.',
+            ],
+            [
+                'question' => 'JSON niyə obyekt olmalıdır?',
+                'answer' => 'TOML sənədi həmişə açarlar cədvəlidir, ona görə JSON-un yuxarı səviyyəsi massiv və ya tək dəyər yox, obyekt olmalıdır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış JSON',
+            'location' => 'sətir :line, sütun :column',
+            'needs_object' => 'Yuxarı səviyyə JSON obyekti olmalıdır, məsələn {"name": "app"}.',
+            'cannot_convert' => 'TOML-a çevrilə bilmir',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML-dən JSX Çeviricisi',
+        'title' => 'React üçün HTML-dən JSX-ə Çevirici',
+        'description' => 'React üçün HTML-i JSX-ə çevirin: className, htmlFor, style obyektləri, camelCase atributları və özü-bağlanan teqlər.',
+        'faq' => [
+            [
+                'question' => 'Nə dəyişir?',
+                'answer' => 'class className olur, for htmlFor olur, daxili üslublar obyektə çevrilir, tabindex kimi atributlar camelCase olur, boş teqlər özü-bağlanan edilir və şərhlər JSX şərhinə çevrilir.',
+            ],
+            [
+                'question' => 'HTML işləyir?',
+                'answer' => 'Yox. HTML qeyri-aktiv şablonda təhlil edilir, ona görə skriptlər və hadisə işləyiciləri heç vaxt işə düşmür.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown Cədvəl Generatoru',
+        'title' => 'Excel və ya CSV-dən Markdown Cədvəl Generatoru',
+        'description' => 'Excel, Google Sheets və ya CSV-dən xanaları yapışdırın və səliqəli düzülmüş Markdown cədvəli alın.',
+        'faq' => [
+            [
+                'question' => 'Cədvəl harada işləyir?',
+                'answer' => 'GitHub, GitLab, Notion, Obsidian və GitHub-flavored Markdown cədvəllərini dəstəkləyən hər yerdə.',
+            ],
+            [
+                'question' => 'Xanalarımdakı | simvolu necədir?',
+                'answer' => 'Cədvəli pozmamaq üçün \\| şəklində escape edilir.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Sətr tapılmadı',
+            'column' => 'Sütun :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX Cədvəl Generatoru',
+        'title' => 'Excel və ya CSV-dən LaTeX Cədvəl Generatoru',
+        'description' => 'Elektron cədvəldən və ya CSV-dən xanaları yapışdırın və xüsusi simvolları escape edilmiş LaTeX tabular alın.',
+        'faq' => [
+            [
+                'question' => 'Xüsusi simvollar necə işlənir?',
+                'answer' => 'Bəli. Cədvəlin kompilyasiya olunması üçün &, %, $, # və _ kimi simvollar escape edilir.',
+            ],
+            [
+                'question' => 'Kənarlıqları silə bilərəm?',
+                'answer' => 'Bəli. Başlığın altında bir xətti olan təmiz cədvəl üçün Borders seçimini söndürün.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Sətr tapılmadı',
+            'caption' => 'Cədvəl başlığı',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Düymlərdən Pikselə Çevirici',
+        'title' => 'Düymlərdən Piksellərə (və Piksellərdən Düymlərə) Çevirici',
+        'description' => 'Düymləri istənilən DPI-də piksellərə və geriyə çevirin: ekranlar, çap və şəkil ölçüləri üçün.',
+        'faq' => [
+            [
+                'question' => 'Hansı DPI istifadə etməliyəm?',
+                'answer' => 'CSS və əksər ekranlar üçün 96, köhnə Mac-lər və bəzi dizayn alətləri üçün 72, çap üçün isə 300.',
+            ],
+            [
+                'question' => 'Çox dəyər çevirə bilərəm?',
+                'answer' => 'Bəli. Hər sətirdə bir dəyər daxil edin.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI 0-dan böyük olmalıdır',
+            'invalid' => 'Ədəd deyil: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Roman Rəqəmi Çeviricisi',
+        'title' => 'Tatu üçün Roman Rəqəmi və Tarix Çeviricisi',
+        'description' => 'Ədədləri Roman rəqəmlərinə və geriyə çevirin, tarixləri tatu və qravüralar üçün Roman rəqəmlərinə çevirin.',
+        'faq' => [
+            [
+                'question' => 'Tarixi Roman rəqəmləri ilə necə yazmaq olar?',
+                'answer' => 'Nöqtə, slash və ya tire ilə daxil edin, məsələn 12.25.2020. Hər hissə çevrilir və ayırıcılar saxlanılır: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Ən böyük ədəd hansıdır?',
+                'answer' => '3999 (MMMCMXCIX), standart Roman rəqəmlərində ən böyük ədəd.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value diapazondan kənardadır. Roma rəqəmləri 1-dən 3999-a qədərdir.',
+            'invalid' => 'Ədəd və ya Roma rəqəmi deyil: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Videonun Oxutma Sürəti Hesablayıcısı',
+        'title' => 'Videolar və Podkastlar üçün Oxutma Sürəti Hesablayıcısı',
+        'description' => 'Video, kurs və ya podkastın 1.25×, 1.5×, 2× və ya istənilən digər sürətdə nə qədər çəkəcəyini öyrənin.',
+        'faq' => [
+            [
+                'question' => 'Hansı vaxt formatlarını daxil edə bilərəm?',
+                'answer' => '1:23:45, 23:45, saniyə ilə ifadə olunmuş ədəd və ya 1s 20d 30san.',
+            ],
+            [
+                'question' => 'Oynatma siyahısını toplaya bilərəm?',
+                'answer' => 'Hər sətrə bir müddət yazın, hər birini yeni sürətdə görmək üçün.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Müddət deyil: :value',
+            'saves' => 'qənaət edir :time',
+            'adds' => 'əlavə edir :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Çoxsətirli Mətn',
+        'title' => 'JSON Çoxsətirli Mətn Çeviricisi - Mətni JSON üçün Escape Edin',
+        'description' => 'Çoxsətirli mətni \\n və escape edilmiş dırnaqlarla JSON sətrinə çevirin, və ya JSON sətrini yenidən mətnə çevirin.',
+        'faq' => [
+            [
+                'question' => 'Niyə JSON sətirləri bir neçə sətirə bölünə bilməz?',
+                'answer' => 'JSON sətrlərində xam sətir sonları icazə verilmir. Onlar \\n kimi, dırnaqlar isə \\" kimi yazılmalıdır.',
+            ],
+            [
+                'question' => 'Geri çevirə bilərəmmi?',
+                'answer' => 'Bəli. JSON sətrini yenidən adi mətnə çevirmək üçün Decode seçin və ya Swap düyməsinə basın.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bu etibarlı JSON sətri deyil',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Çoxsətirli Mətni Tək Sətirə Çevirmə',
+        'title' => 'Çoxsətirli Mətni Tək Sətirə Çevirici - Sətirləri Onlayn Birləşdirin',
+        'description' => 'Çoxlu sətirləri boşluq, vergül və ya istənilən ayırıcı ilə bir sətirdə birləşdirin.',
+        'faq' => [
+            [
+                'question' => 'Vergüllə ayrılmış siyahı yarada bilərəmmi?',
+                'answer' => 'Bəli. Ayırıcı kimi Comma və ya Comma + boşluq seçin.',
+            ],
+            [
+                'question' => 'Sətirləri kəsmək nə edir?',
+                'answer' => 'Hər sətrin əvvəlindəki və sonundakı boşluqları silir və boş sətirləri çıxarır.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Kiçik Mətn Generatoru',
+        'title' => 'Kiçik Mətn Generatoru - ᴋɪᴄɪᴋ Mətn, Üst və Alt İndeks',
+        'description' => 'Kiçik hərflərlə, üst və alt indeks hərflərlə istədiyiniz yerə yapışdıra biləcəyiniz kiçik mətn yaradın.',
+        'faq' => [
+            [
+                'question' => 'Niyə bəzi hərflər normal qalır?',
+                'answer' => 'Unicode-da hər hərfin kiçik variantı yoxdur, xüsusilə alt indekslər üçün. Həmin hərflər olduğu kimi saxlanılır.',
+            ],
+            [
+                'question' => 'Bunu haradan istifadə edə bilərəm?',
+                'answer' => 'Sosial media profillərində, istifadəçi adlarında, söhbətlərdə və sənədlərdə. Bu, şrift deyil, adi Unicode mətnidir.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kiçik böyük hərflər',
+            'superscript' => 'Üst indeks',
+            'subscript' => 'Alt indeks',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Şaquli Mətn Generatoru',
+        'title' => 'Şaquli Mətn Generatoru - Mətni Yuxarıdan Aşağıya Yazın',
+        'description' => 'Mətni şaquli, yuxarıdan aşağıya yazın. Hər sətir soldan sağa və ya sağdan sola sütun olur.',
+        'faq' => [
+            [
+                'question' => 'Bir neçə sütun necə yaradıram?',
+                'answer' => 'Hər sütunu ayrı giriş sətrinə yazın.',
+            ],
+            [
+                'question' => 'Yapon və Çin dilləri ilə işləyir?',
+                'answer' => 'Bəli. Ənənəvi şaquli düzülüş üçün "Sağdan sola" seçin.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch Text Generator',
+        'title' => 'Glitch Text Generator - Qorxulu Zalgo mətni',
+        'description' => 'Mətni birləşdirilmiş Unicode işarələri ilə qorxulu glitch (Zalgo) mətninə çevirin. İstədiyiniz yerə kopyalayıb yapışdırın.',
+        'faq' => [
+            [
+                'question' => 'Glitch mətni necə işləyir?',
+                'answer' => 'Hər hərfin üstünə, içinə və altına Unicode birləşdirici işarələr əlavə olunur. Onlar yığılır və yaxınlıqdakı sətirlərə keçir.',
+            ],
+            [
+                'question' => 'Hər yerdə görünəcək?',
+                'answer' => 'Əksər tətbiqlər onu göstərir, lakin bəzi saytlar birləşdirici işarələri məhdudlaşdırır və ya silir. Ən yaxşı nəticə üçün "Aşağı intensivlik" seçin.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Oxunaqlılıq balı',
+        'title' => 'Flesch-Kincaid Təhsil Səviyyəsi və Oxunaqlılıq Kalkulyatoru',
+        'description' => 'İngilis mətninin Flesch Reading Ease balını və Flesch-Kincaid təhsil səviyyəsini əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Yaxşı bal hansıdır?',
+                'answer' => 'Ümumi oxucular üçün Reading Ease 60 və ya daha yüksək, yaxud təhsil səviyyəsi 8 və ya daha aşağı olmasına çalışın.',
+            ],
+            [
+                'question' => 'Digər dillərdə işləyir?',
+                'answer' => 'Düsturlar ingilis dili üçün hazırlanıb. Digər dillər üçün nəticələr etibarlı deyil.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Bir az ingilis mətni daxil edin',
+            'reading_ease' => 'Flesch oxunma asanlığı',
+            'grade_level' => 'Flesch-Kincaid təhsil səviyyəsi',
+            'sentences' => 'Cümlələr',
+            'words' => 'Sözlər',
+            'syllables' => 'Hecalar',
+            'words_per_sentence' => 'Cümlədə sözlər',
+            'syllables_per_word' => 'Sözdə hecalar',
+            'very_easy' => 'Çox asan',
+            'easy' => 'Asan',
+            'fairly_easy' => 'Kifayət qədər asan',
+            'standard' => 'Sadə ingilis dili',
+            'fairly_difficult' => 'Kifayət qədər çətin',
+            'difficult' => 'Çətin',
+            'very_difficult' => 'Çox çətin',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Random Color Generator',
+        'title' => 'Random Color Generator - HEX, RGB və HSL',
+        'description' => 'HEX, RGB və ya HSL formatında təsadüfi rənglər yaradın; istənilən rəngdən və ya yalnız pastel, parlaq və ya tünd tonlardan.',
+        'faq' => [
+            [
+                'question' => 'Rənglər necə seçilir?',
+                'answer' => 'Tonu seçdiyiniz diapazon daxilində rəng tonu, doyma və parlaqlıq təsadüfi seçilir.',
+            ],
+            [
+                'question' => 'Bir rəngi kopyalaya bilərəmmi?',
+                'answer' => 'Bəli. Nümunə rənginə klikləyərək onun dəyərini kopyalayın.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Təsadüfi Parol Generatoru',
+        'title' => 'Yadda Qalan Parol Generatoru - Təsadüfi Parol İfadələri',
+        'description' => 'Asanlıqla yadda qalan və yazılan təsadüfi sözlərdən ibarət güclü parollar yaradın.',
+        'faq' => [
+            [
+                'question' => 'Bu parollar təhlükəsizdirmi?',
+                'answer' => 'Bəli, kifayət qədər uzun olduqda. Hər söz təxminən 8,8 bit təsadüfilik əlavə edir; rəqəmlə birlikdə 5 söz təxminən 51 bit verir. Vacib hesablar üçün 6 və ya daha çox söz istifadə edin.',
+            ],
+            [
+                'question' => 'Parollar hara isə göndərilirmi?',
+                'answer' => 'Xeyr. Onlar brauzerinizdə, onun təhlükəsiz təsadüfi ədəd generatoru ilə yaradılır.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Hər parolda təxminən :bits bit təsadüfilik var.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'İstifadəçi Adı Generatoru',
+        'title' => 'Oyunlar və Twitch üçün Təsadüfi İstifadəçi Adı Generatoru',
+        'description' => 'Oyunlar, Twitch, sosial şəbəkələr və ya test hesabları üçün unikal istifadəçi adları yaradın.',
+        'faq' => [
+            [
+                'question' => 'Adlar necə yaradılır?',
+                'answer' => 'Təsadüfi bir sifət və isim birləşdirilir, daha unikal olması üçün isə istəyə görə bir rəqəm əlavə olunur.',
+            ],
+            [
+                'question' => 'Bu adlar mövcuddurmu?',
+                'answer' => 'Onlar təsadüfi yaradılır, ona görə istifadə etmək istədiyiniz saytda yoxlayın.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Bəli və ya Xeyr Generatoru',
+        'title' => 'Bəli və ya Xeyr Generatoru - Təsadüfi Qərar Verici',
+        'description' => 'Qərar verə bilmirsiniz? "Bəlkə" seçimi ilə təsadüfi bəli və ya xeyr cavabı alın.',
+        'faq' => [
+            [
+                'question' => 'Cavab həqiqətən təsadüfidir?',
+                'answer' => 'Bəli. Hər cavabın ehtimalı eynidir və brauzerinizin təhlükəsiz təsadüfi ədəd generatoru ilə seçilir.',
+            ],
+            [
+                'question' => 'Bəlkə deyə bilərmi?',
+                'answer' => 'Bəli. "Bəlkə" seçimini aktiv edin.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Bəli',
+            'no' => 'Xeyr',
+            'maybe' => 'Bəlkə',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Həqiqət və ya Cəza Generatoru',
+        'title' => 'Həqiqət və ya Cəza Generatoru - Təsadüfi Suallar və Cəzalar',
+        'description' => 'Partilər və oyun gecələri üçün təsadüfi həqiqət sualları və cəzalar əldə edin. Ailə üçün uyğundur.',
+        'faq' => [
+            [
+                'question' => 'Suallar ailə üçün uyğundurmu?',
+                'answer' => 'Bəli. Bütün suallar və cəzalar dostlar və ailə üçün uyğundur.',
+            ],
+            [
+                'question' => 'Suallar hansı dildədir?',
+                'answer' => 'Suallar və cəzalar ingilis dilindədir.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Həqiqət',
+            'dare' => 'Cəza',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Təsadüfi Dil Əyiləşdirici',
+        'title' => 'Təsadüfi Dil Əyiləşdirici Generatoru',
+        'description' => 'Tələffüzü məşq etmək və ya dostlarınızı çətinləşdirmək üçün təsadüfi klassik ingilis dili əyiləşdiricisi əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Onlardan necə istifadə etməliyəm?',
+                'answer' => 'Hər birini üç dəfə deyin, hər dəfə daha sürətli. Nitq məşqləri və çıxışlardan əvvəl qızışmaq üçün əla vasitədir.',
+            ],
+            [
+                'question' => 'Onlar hansı dildədir?',
+                'answer' => 'Bunlar klassik ingilis dilində dil bükmə (tongue twister) cümlələridir.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Təsadüfi Atalar Sözü Generatoru',
+        'title' => 'Təsadüfi Atalar Sözü Generatoru - İngilis Atalar Sözləri',
+        'description' => 'İlham, dərs və ya yazı mövzusu üçün təsadüfi ənənəvi ingilis atalar sözü əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Atalar sözləri haradan gəlir?',
+                'answer' => 'Bunlar yaxşı tanınan ənənəvi ingilis deyimləridir.',
+            ],
+            [
+                'question' => 'Başqa bir atalar sözü ala bilərəmmi?',
+                'answer' => 'Bəli. Yeni atalar sözü üçün Yarat düyməsini basın.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Təsadüfi Viktorina Sualları Generatoru',
+        'title' => 'Cavabları ilə təsadüfi viktorina sualları',
+        'description' => 'Viktorinalar və oyun gecələri üçün cavabları ilə təsadüfi ümumi bilik viktorina sualları əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Hansı mövzular əhatə olunub?',
+                'answer' => 'Elm, coğrafiya, təbiət, insan bədəni, rəqəmlər və daha çox.',
+            ],
+            [
+                'question' => 'Suallar hansı dildədir?',
+                'answer' => 'Suallar ingilis dilindədir.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Sual',
+            'answer' => 'Cavab',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Təsadüfi Söz Generatoru',
+        'title' => 'Təsadüfi Söz Generatoru - İsimlər, Fransız və İspan Sözləri',
+        'description' => 'İngilis dilində təsadüfi isim, sifət və ya feil, yaxud fransız və ispan sözləri mənaları ilə əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Təsadüfi sözlərdən nə üçün istifadə edə bilərəm?',
+                'answer' => 'Rəsm mövzuları, yazı ideyaları, söz oyunları, adlar və dil təcrübəsi üçün.',
+            ],
+            [
+                'question' => 'Fransız və ispan sözlərinin tərcüməsi varmı?',
+                'answer' => 'Bəli. Hər sözün ingilis dilindəki mənası mötərizədə göstərilir.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Təsadüfi Yapon Adı Generatoru',
+        'title' => 'Kanji ilə Təsadüfi Yapon Adı Generatoru',
+        'description' => 'Ümumi soyad və adlardan istifadə edərək, kanji yazılışlı və romaji oxunuşlu təsadüfi yapon adları əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Bunlar həqiqi yapon adlarıdır?',
+                'answer' => 'Bəli. Onlar məşhur yapon soyadları ilə populyar adları birləşdirir.',
+            ],
+            [
+                'question' => 'Soyad niyə birinci gəlir?',
+                'answer' => 'Yapon dilində soyad birinci gəlir. Mötərizədəki romaji isə ingilis dilində yaygın olan ad-soyad sırasını istifadə edir.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantaziya Adı Generatoru',
+        'title' => 'Fantaziya Adı Generatoru - Cırtdan, Sehrbaz, Vampir və D&D Adları',
+        'description' => 'Elflər, cırtdanlar, sehrbazlar, vampirlər, dragonborn, tieflinglər, tanrılar və daha çoxu kimi fantaziya personajları üçün adlar yaradın.',
+        'faq' => [
+            [
+                'question' => 'Adlar unikaldırmı?',
+                'answer' => 'Onlar hecalar və titullardan yaranır, buna görə çoxlu yeni kombinasiyalar əldə edirsiniz.',
+            ],
+            [
+                'question' => 'Adlardan oyunumda və ya kitabımda istifadə edə bilərəmmi?',
+                'answer' => 'Bəli. Adlar generasiya olunur, ona görə onlardan istədiyiniz kimi istifadə edin.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Yer Adı Generatoru',
+        'title' => 'Fantaziya Şəhər, Krallıq və Məktəb Adı Generatoru',
+        'description' => 'Hekayə üçün şəhərlər, krallıqlar, məşhur yerlər, sehr məktəbləri və məktəblər üçün adlar, həmçinin hekayə məkanı ideyaları yaradın.',
+        'faq' => [
+            [
+                'question' => 'Hekayə məkanı nədir?',
+                'answer' => 'Hekayənin baş verdiyi yer barədə bir cümləlik ideya, məsələn, yüz ildir yağış yağmayan uçan şəhər.',
+            ],
+            [
+                'question' => 'Adları oyunumda və ya kitabımda istifadə edə bilərəm?',
+                'answer' => 'Bəli. Adlar avtomatik yaradılıb, ona görə onları istədiyiniz kimi istifadə edə bilərsiniz.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Kitab Adı Generatoru',
+        'title' => 'Kitab Adı Generatoru - Fantastika, Detektiv, Romantika və Elmi Fantastika',
+        'description' => 'Fantastika, detektiv, romantika, elmi fantastika və triller hekayələri üçün kitab adı ideyaları əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Bu adlar real kitabların adlarıdır?',
+                'answer' => 'Xeyr. Onlar şablonlar əsasında yaradılıb, lakin qısa bir ad təsadüfən mövcud kitabın adı ilə üst-üstə düşə bilər.',
+            ],
+            [
+                'question' => 'Janr seçə bilərəm?',
+                'answer' => 'Bəli, və ya qarışıq üçün Hər hansı seçin.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Halloween Kostyum Generatoru',
+        'title' => 'Təsadüfi Halloween Kostyum Ideyası Generatoru',
+        'description' => 'Bir nəfər və ya bütöv bir qrup üçün təsadüfi Halloween kostyum ideyaları əldə edin.',
+        'faq' => [
+            [
+                'question' => 'Hansı növ ideyalar verir?',
+                'answer' => 'Bir fərqli dəyişiklik və klassik personaj, məsələn, diskotek vampiri və ya yuxulu mumiya.',
+            ],
+            [
+                'question' => 'Qrup kostyumları var?',
+                'answer' => 'Bəli. Dostlar və ailələr üçün ideyalar üçün Qrup kostyumu seçimini aktivləşdirin.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Təsadüfi İdman Generatoru',
+        'title' => 'Təsadüfi İdman Növü Generatoru',
+        'description' => 'Oyunlar, idman dərsləri, rəsm mövzuları və ya yeni bir şey sınamaq üçün təsadüfi idman növləri seçin.',
+        'faq' => [
+            [
+                'question' => 'Neçə idman növü var?',
+                'answer' => '60-dan çox, oxatmadan yogaya qədər.',
+            ],
+            [
+                'question' => 'Təkrarsız seçə bilirmi?',
+                'answer' => 'Bəli. Hər siyahıda idman növü heç vaxt təkrarlanmır.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Uzunluq Çeviricisi',
+        'title' => 'Uzunluq Çeviricisi: Metr, Fut, Düym, Mil və Digərləri',
+        'description' => 'Metrik və imperial uzunluqlar arasında çevirin: millimetr, santimetr, metr, kilometr, düym, fut, yard, mil və dəniz mili.',
+        'faq' => [
+            [
+                'question' => 'Bir düymdə neçə santimetr var?',
+                'answer' => 'Dəqiq 2.54. Düym 1959-cu ildən bəri 25.4 mm kimi təyin edilib.',
+            ],
+            [
+                'question' => 'Bir siyahıda vahidləri qarışdıra bilərəm?',
+                'answer' => 'Bəli. Ədədin sonuna vahid əlavə edin, məsələn, 6 ft və ya 12 in, və həmin sətir həmin vahiddən çevriləcək.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum vahid: :value',
+            'unknown_unit' => 'Çevriləcək və çevriləcək vahidi seçin',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Çəki Çeviricisi',
+        'title' => 'Çəki Çeviricisi: Kiloqram, Funt, Unsiya, Stoun və Digərləri',
+        'description' => 'Çəki və kütləni qram, kiloqram, ton, unsiya, funt, stoun, ABŞ və Böyük Britaniya tonları və karat arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'Bir kilogramda neçə funt var?',
+                'answer' => 'Təxminən 2.2046. Bir funt dəqiq olaraq 0.45359237 kq-dır.',
+            ],
+            [
+                'question' => 'ABŞ tonu ilə Britaniya tonu arasında fərq nədir?',
+                'answer' => 'ABŞ (qısa) tonu 2,000 funt, təxminən 907 kq-dır. Britaniya (uzun) tonu 2,240 funt, təxminən 1,016 kq-dır. Metrik tonna isə 1,000 kq-dır.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum ölçü vahidi: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına çevriləcəyini seçin',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Həcm Çeviricisi',
+        'title' => 'Həcm Çeviricisi: Litr, Qallon, Stəkan, Maye Unsiya və daha çox',
+        'description' => 'Maye və mətbəx həcmlərini millilitr, litr, kub metr, çay qaşığı, xörək qaşığı, stəkan, pint, kvart və ABŞ və ya Britaniya qallonları arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'ABŞ və Britaniya qallonları eynidirmi?',
+                'answer' => 'Xeyr. ABŞ qallonu təxminən 3.785 L, Britaniya (imperator) qallonu isə təxminən 4.546 L-dir. Pint və maye unsiyalar da fərqlənir, ona görə düzgününü seçin.',
+            ],
+            [
+                'question' => 'Hansı stəkan istifadə olunur?',
+                'answer' => 'ABŞ adi stəkanı, ABŞ qallonunun 1/16 hissəsi, təxminən 236.6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum ölçü vahidi: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına çevriləcəyini seçin',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Sahə Çeviricisi',
+        'title' => 'Sahə Çeviricisi: Kvadrat Metr, Kvadrat Fut, Akr, Hektar və daha çox',
+        'description' => 'Sahəni kvadrat millimetr, santimetr, metr və kilometr, hektar, kvadrat dyum, fut, yard və mil, həmçinin akr arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'Bir kvadrat metrdə neçə kvadrat fut var?',
+                'answer' => 'Təxminən 10.764.',
+            ],
+            [
+                'question' => 'Bir akr nə qədərdir?',
+                'answer' => '43,560 kvadrat fut, təxminən 4,047 m² və ya 0.405 hektar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum ölçü vahidi: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına çevriləcəyini seçin',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Zaman Çeviricisi',
+        'title' => 'Zaman Vahidi Çeviricisi: Saniyə, Dəqiqə, Saat, Gün, İl və daha çox',
+        'description' => 'Müddətləri nanosaniyə, millisaniyə, saniyə, dəqiqə, saat, gün, həftə, ay, il, onillik və əsrlər arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'Burada bir ay və ya il nə qədər uzunluqdadır?',
+                'answer' => 'Orta Qriqorian ili 365.2425 gün, bir ay isə bunun on ikidə biri, təxminən 30.44 gündür. Dəqiq təqvim müddətləri üçün günlərdən istifadə edin.',
+            ],
+            [
+                'question' => 'Vaxt damğasını tarixə çevirə bilərəmmi?',
+                'answer' => 'Bunun üçün Unix Vaxt Damğası Çeviricisindən istifadə edin. Bu alət vaxt müddətlərini çevirir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum ölçü vahidi: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına çevriləcəyini seçin',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Temperatur Çeviricisi',
+        'title' => 'Temperatur Çeviricisi: Selsi, Farenheyt, Kelvin və Rankin',
+        'description' => 'Temperaturları Selsi, Farenheyt, Kelvin və Rankin arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'Selsidən Farenheytə çevirmənin düsturu nədir?',
+                'answer' => '°F = °C × 9/5 + 32. Məsələn, 20 °C = 68 °F.',
+            ],
+            [
+                'question' => 'Mənfi temperaturları çevirmək olarmı?',
+                'answer' => 'Bəli. Mənfi işarəsini daxil edin, məsələn, -40. -40 dərəcədə Selsi və Farenheyt şkalaları üst-üstə düşür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum vahid: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına keçəcəyinizi seçin',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Sürət çeviricisi',
+        'title' => 'Sürət çeviricisi: km/saat, mil/saat, m/s, dəniz mili və Mach',
+        'description' => 'Sürəti saniyədə metr, saatda kilometr, saatda mil, dəniz mili, saniyədə fut və Mach vahidləri arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'km/saat-ı mil/saata necə çevirmək olar?',
+                'answer' => '1,609344-ə bölün. Məsələn, 100 km/saat təxminən 62,14 mil/saata bərabərdir.',
+            ],
+            [
+                'question' => 'Burada Mach 1 hansı sürətə bərabərdir?',
+                'answer' => '343 m/s, 20 °C-də quru havada səsin sürətidir. Real qiymət temperatur və yüksəklikdən asılı olaraq dəyişir.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum vahid: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına keçəcəyinizi seçin',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Məlumat yaddaşı çeviricisi',
+        'title' => 'Məlumat yaddaşı çeviricisi: Bayt, KB, MB, GB, TB və GiB',
+        'description' => 'Fayl və disk ölçülərini bit, bayt, kilobayt, meqabayt, qiqabayt və terabayt arasında, həmçinin onların ikili variantları KiB, MiB, GiB və TiB arasında çevirin.',
+        'faq' => [
+            [
+                'question' => 'Niyə 1 TB-lıq diskiniz təxminən 931 GB göstərir?',
+                'answer' => 'Disk istehsalçıları onluq vahidlərdən istifadə edir (1 TB = 10¹² bayt), bir çox sistemlər isə ikili vahidləri göstərir (1 TiB = 2⁴⁰ bayt). 1 TB təxminən 0,909 TiB-dir və "931 GB" kimi göstərilir.',
+            ],
+            [
+                'question' => 'b və B arasında fərq nədir?',
+                'answer' => 'Kiçik b hərfi bit, böyük B hərfi isə 8 bitdən ibarət olan bayt deməkdir. Şəbəkə sürətləri adətən bitlərlə ölçülür.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ədəd deyil: :value',
+            'invalid_unit' => 'Naməlum vahid: :value',
+            'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına keçəcəyinizi seçin',
+        ],
+    ],
+];

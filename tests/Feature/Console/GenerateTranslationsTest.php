@@ -125,6 +125,21 @@ it('rejects a translation that drops a placeholder and reports it after retrying
     Sleep::assertSequence([Sleep::for(5)->seconds(), Sleep::for(10)->seconds()]);
 });
 
+it('accepts a plural with a different number of forms than English', function () {
+    File::put("{$this->root}/lang/vi.json", json_encode([':count tool|:count tools' => ':count công cụ']));
+    fakeClaude(fn (array $body): string => str_replace(
+        'FR :count tool|:count tools',
+        '{1} :count инструмент|[2,4] :count инструмента|[5,*] :count инструментов',
+        frenchReply($body),
+    ));
+
+    $this->artisan('translations:generate', ['locale' => ['ru'], '--only' => 'strings'])->assertSuccessful();
+
+    expect(File::json("{$this->root}/lang/ru.json"))->toBe([
+        ':count tool|:count tools' => '{1} :count инструмент|[2,4] :count инструмента|[5,*] :count инструментов',
+    ]);
+});
+
 it('rejects a content page whose markup changed', function () {
     fakeClaude(fn (array $body): string => str_replace('<x-tool-example :tool="$tool" />', '', frenchReply($body)));
 

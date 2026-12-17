@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Validator Online',
+        'description' => 'JSON opmaken, valideren, minifiëren en sorteren. Fouten tonen de exacte regel en kolom.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn JSON naar een server verzonden?',
+                'answer' => 'Nee. Opmaken en valideren gebeuren volledig in je browser.',
+            ],
+            [
+                'question' => 'Kan ik JSON ook minifiëren?',
+                'answer' => 'Ja. Zet Modus op Minify om alle witruimte te verwijderen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige JSON',
+            'location' => 'regel :line, kolom :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - JSON als boomstructuur bekijken',
+        'description' => 'Bekijk JSON als een inklapbare boomstructuur. Zoek naar sleutels en waarden en kopieer het pad van elk knooppunt.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn JSON naar een server verzonden?',
+                'answer' => 'Nee. De JSON wordt volledig in je browser verwerkt en als boomstructuur getekend.',
+            ],
+            [
+                'question' => 'Hoe krijg ik het pad naar een waarde?',
+                'answer' => 'Klik op een rij in de boomstructuur. Het pad, zoals $.users[0].name, verschijnt onder de boom met een knop om het te kopiëren.',
+            ],
+            [
+                'question' => 'Kan het grote bestanden openen?',
+                'answer' => 'Ja. Eerst worden alleen de bovenste niveaus getekend. Diepere niveaus worden getekend zodra je ze opent, zodat grote documenten snel blijven.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige JSON',
+            'location' => 'regel :line, kolom :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier Online',
+        'description' => 'XML met de gekozen inspringing netjes opmaken en valideren.',
+        'faq' => [
+            [
+                'question' => 'Valideert het mijn XML?',
+                'answer' => 'Ja. De XML-parser van je browser controleert het document en meldt de eerste fout.',
+            ],
+            [
+                'question' => 'Blijven opmerkingen en CDATA behouden?',
+                'answer' => 'Ja. Opmerkingen, CDATA-secties en verwerkingsinstructies blijven ongewijzigd behouden.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier Online',
+        'description' => 'SQL-query\'s opmaken voor MySQL, PostgreSQL, SQLite, SQL Server en Oracle.',
+        'faq' => [
+            [
+                'question' => 'Welke SQL-dialecten worden ondersteund?',
+                'answer' => 'Standaard SQL, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) en Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Wordt mijn query uitgevoerd?',
+                'answer' => 'Nee. De query wordt alleen in je browser opnieuw opgemaakt en nooit uitgevoerd.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'SQL kon niet worden opgemaakt',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML-, CSS- & JS-beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Online',
+        'description' => 'Maak geminificeerde of rommelige HTML-, CSS- en JavaScript-code leesbaar.',
+        'faq' => [
+            [
+                'question' => 'Kan het gecomprimeerde code weer leesbaar maken?',
+                'answer' => 'Ja. Plak geminificeerde code en deze wordt opnieuw ingesprongen in leesbare regels.',
+            ],
+            [
+                'question' => 'Verandert het de werking van mijn code?',
+                'answer' => 'Nee. Alleen witruimte en regeleindes veranderen.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON-, YAML-, XML- & CSV-converter',
+        'title' => 'JSON naar YAML, XML, CSV of TOML converteren online',
+        'description' => 'Converteer gegevens tussen JSON, YAML, XML, CSV en TOML in elke richting.',
+        'faq' => [
+            [
+                'question' => 'Hoe worden geneste objecten naar CSV geschreven?',
+                'answer' => 'Elke rij moet een object zijn. Geneste waarden worden als JSON-tekst in hun cel geschreven.',
+            ],
+            [
+                'question' => 'Hoe wordt XML naar JSON omgezet?',
+                'answer' => 'Attributen worden sleutels die beginnen met @, herhaalde elementen worden arrays en gemengde tekst komt in #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Ongeldige invoer',
+            'xml_unsupported' => 'XML-invoer vereist een browser met DOMParser.',
+            'csv_needs_rows' => 'CSV-uitvoer vereist een lijst met objecten, bijvoorbeeld [{"id": 1}].',
+            'row' => 'rij :row',
+            'toml_needs_table' => 'TOML-uitvoer vereist een JSON-object op het hoogste niveau, bijvoorbeeld {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown naar HTML',
+        'title' => 'Markdown naar HTML-converter met live voorbeeld',
+        'description' => 'Converteer GitHub-flavored Markdown naar HTML en bekijk het resultaat in een voorbeeld.',
+        'faq' => [
+            [
+                'question' => 'Welke Markdown-variant wordt gebruikt?',
+                'answer' => 'GitHub-flavored Markdown, inclusief tabellen, takenlijsten en codeblokken met backticks.',
+            ],
+            [
+                'question' => 'Is het voorbeeld veilig?',
+                'answer' => 'Ja. Het voorbeeld wordt getoond in een sandbox waarin scripts niet kunnen worden uitgevoerd.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML naar Markdown',
+        'title' => 'HTML naar Markdown-converter online',
+        'description' => 'Converteer HTML naar schone CommonMark- of GitHub-flavored Markdown in je browser.',
+        'faq' => [
+            [
+                'question' => 'Wat is het verschil tussen CommonMark en GFM?',
+                'answer' => 'CommonMark is de strikte Markdown-standaard. GitHub Flavored Markdown bouwt daarop voort met tabellen, doorhalingen en takenlijsten. In de CommonMark-modus blijven tabellen en doorhalingen behouden als HTML, wat CommonMark toestaat.',
+            ],
+            [
+                'question' => 'Worden scripts en stijlen omgezet?',
+                'answer' => 'Nee. Script-, stijl- en formulierelementen worden verwijderd, omdat Markdown er geen equivalent voor heeft.',
+            ],
+            [
+                'question' => 'Kan ik Markdown terug naar HTML converteren?',
+                'answer' => 'Ja. Gebruik de Markdown naar HTML-converter, die ook een live voorbeeld toont.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix-timestampconverter',
+        'title' => 'Unix-timestamp naar datum-converter',
+        'description' => 'Converteer Unix-timestamps naar datums en datums naar timestamps, in UTC en in jouw tijdzone.',
+        'faq' => [
+            [
+                'question' => 'Seconden of milliseconden?',
+                'answer' => 'Beide. Getallen met 12 of meer cijfers worden als milliseconden gelezen.',
+            ],
+            [
+                'question' => 'Welke datumnotaties kan ik invoeren?',
+                'answer' => 'ISO 8601, zoals 2026-01-31T09:00:00Z, en de meeste gangbare datumnotaties.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Voer een Unix-timestamp of een datum in.',
+            'unix_seconds' => 'Unix-seconden',
+            'unix_milliseconds' => 'Unix-milliseconden',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Lokaal (:zone)',
+            'relative' => 'Relatief',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Kleurconverter',
+        'title' => 'Kleurconverter: HEX, RGB, HSL en OKLCH',
+        'description' => 'Converteer kleuren tussen HEX, RGB, HSL en OKLCH, met transparantie.',
+        'faq' => [
+            [
+                'question' => 'Welke invoerformaten werken?',
+                'answer' => 'HEX (#rgb, #rrggbb, met alfa), rgb(), hsl() en oklch() in de moderne of de kommasyntaxis.',
+            ],
+            [
+                'question' => 'Wat is OKLCH?',
+                'answer' => 'Een kleurruimte waarin gelijke veranderingen voor het oog even groot lijken. Het wordt door alle moderne browsers ondersteund.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kleur niet herkend. Gebruik HEX, rgb(), hsl() of oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Hoofdletterconverter',
+        'title' => 'Hoofdletterconverter: camelCase, snake_case, kebab-case',
+        'description' => 'Converteer tekst naar camelCase, PascalCase, snake_case, kebab-case, Title Case en meer.',
+        'faq' => [
+            [
+                'question' => 'Kan ik meerdere regels tegelijk converteren?',
+                'answer' => 'Ja. Elke regel wordt afzonderlijk geconverteerd.',
+            ],
+            [
+                'question' => 'Worden afkortingen herkend?',
+                'answer' => 'Ja. "getUserByID" en "HTTPResponse" worden in de juiste woorden gesplitst.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 coderen en decoderen',
+        'title' => 'Base64-encoder en -decoder online',
+        'description' => 'Codeer tekst naar Base64 of decodeer Base64 naar tekst, met volledige UTF-8-ondersteuning.',
+        'faq' => [
+            [
+                'question' => 'Wat is URL-veilige Base64?',
+                'answer' => 'Het gebruikt - en _ in plaats van + en / en laat de =-opvulling weg, zodat het in URL\'s past.',
+            ],
+            [
+                'question' => 'Werkt het met emoji en accenten?',
+                'answer' => 'Ja. Tekst wordt eerst als UTF-8 gecodeerd.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige Base64, of het resultaat is geen UTF-8-tekst.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL coderen en decoderen',
+        'title' => 'URL-encoder en -decoder online',
+        'description' => 'Codeer URL\'s en queryreekswaarden met procentcodering of decodeer ze.',
+        'faq' => [
+            [
+                'question' => 'Onderdeel van een URL of volledige URL?',
+                'answer' => 'Onderdeel van een URL codeert ook tekens zoals / ? & =. Een volledige URL behoudt ze, zodat de URL nog werkt.',
+            ],
+            [
+                'question' => 'Wordt + gedecodeerd als spatie?',
+                'answer' => 'Ja, bij het decoderen van een URL-onderdeel, zoals bij gegevens uit HTML-formulieren.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige procentcodering op regel :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT-decoder',
+        'title' => 'JWT-decoder: lees JSON Web Token-claims',
+        'description' => 'Decodeer een JSON Web Token om de header, payload en vervaldatum te lezen.',
+        'faq' => [
+            [
+                'question' => 'Is het veilig om hier een token te plakken?',
+                'answer' => 'De token wordt alleen in je browser gedecodeerd. Deel echter geen live productietokens.',
+            ],
+            [
+                'question' => 'Controleert het de handtekening?',
+                'answer' => 'Nee. Verifiëren vereist het geheim of de publieke sleutel, en die mogen nooit je server verlaten.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Een JWT bestaat uit drie delen, gescheiden door punten.',
+            'invalid_part' => 'Kon de :part niet decoderen.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Tijdclaims',
+            'issued_at' => 'Uitgegeven op',
+            'not_before' => 'Niet geldig vóór',
+            'expires_at' => 'Verloopt op',
+            'expired' => 'verlopen',
+            'not_expired' => 'nog geldig',
+            'signature_note' => 'Handtekening niet geverifieerd: verificatie vereist het geheim of de publieke sleutel.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID & ULID-generator',
+        'title' => 'UUID v4-, UUID v7- & ULID-generator',
+        'description' => 'Genereer in bulk willekeurige UUID v4-waarden, op tijd gesorteerde UUID v7-waarden en ULID-waarden.',
+        'faq' => [
+            [
+                'question' => 'Welke versie moet ik gebruiken?',
+                'answer' => 'UUID v7 en ULID sorteren op aanmaaktijd, wat geschikt is voor databasesleutels. UUID v4 is volledig willekeurig.',
+            ],
+            [
+                'question' => 'Zijn ze willekeurig genoeg?',
+                'answer' => 'Ja. Ze gebruiken de cryptografisch veilige willekeurige generator van je browser.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Hashgenerator',
+        'title' => 'MD5, SHA-1, SHA-256 & SHA-512 hashgenerator',
+        'description' => 'Genereer MD5-, SHA-1-, SHA-256-, SHA-384- en SHA-512-hashes van elke tekst.',
+        'faq' => [
+            [
+                'question' => 'Kan ik hiermee wachtwoorden hashen?',
+                'answer' => 'Sla wachtwoorden niet op als eenvoudige hashes. Gebruik in plaats daarvan bcrypt of Argon2 op je server.',
+            ],
+            [
+                'question' => 'Is MD5 nog veilig?',
+                'answer' => 'Alleen voor controlesommen. MD5 en SHA-1 zijn voor beveiligingsdoeleinden niet meer veilig.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA-hashes vereisen een beveiligde (HTTPS-)verbinding. Open deze pagina via HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Woord- & tekentellers',
+        'title' => 'Woordteller & tekenteller online',
+        'description' => 'Tel woorden, tekens, zinnen, alinea\'s en leestijd in elke taal.',
+        'faq' => [
+            [
+                'question' => 'Telt het Japanse of Chinese woorden?',
+                'answer' => 'Ja. Woorden worden gevonden met de taalbewuste tekstsegmentatie van je browser.',
+            ],
+            [
+                'question' => 'Hoe wordt de leestijd berekend?',
+                'answer' => 'Bij 200 woorden per minuut, naar boven afgerond.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Woorden',
+            'characters' => 'Tekens',
+            'characters_no_spaces' => 'Tekens zonder spaties',
+            'sentences' => 'Zinnen',
+            'paragraphs' => 'Alinea\'s',
+            'lines' => 'Regels',
+            'reading_time' => 'Leestijd',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML-viewer',
+        'title' => 'XML-viewer online - Verken XML als boomstructuur',
+        'description' => 'Bekijk XML als inklapbare boomstructuur met attributen, zoekfunctie en knooppaden. Kan ook opmaken en valideren.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn XML naar een server gestuurd?',
+                'answer' => 'Nee. De XML wordt in je browser verwerkt en als boomstructuur weergegeven.',
+            ],
+            [
+                'question' => 'Hoe worden attributen weergegeven?',
+                'answer' => 'Attributen verschijnen als sleutels die beginnen met @, zoals @id. Tekst die samen met kindelementen voorkomt, verschijnt als #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML-viewer',
+        'title' => 'HTML-viewer online - Voorbeeld bekijken en HTML opmaken',
+        'description' => 'Plak HTML om het weergegeven te zien en netjes ingesprongen te maken. Scripts worden geblokkeerd, dus het voorbeeld is veilig.',
+        'faq' => [
+            [
+                'question' => 'Wordt JavaScript in mijn HTML uitgevoerd?',
+                'answer' => 'Nee. Het voorbeeld is een afgeschermd frame waarin scripts zijn uitgeschakeld, zodat geplakte code niet kan worden uitgevoerd of deze pagina kan bereiken.',
+            ],
+            [
+                'question' => 'Wordt mijn HTML geüpload?',
+                'answer' => 'Nee. Het opmaken en het voorbeeld gebeuren allebei in je browser.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS-validator',
+        'title' => 'CSS-validator online - Controleer CSS op fouten',
+        'description' => 'Vind onbekende eigenschappen, ongeldige waarden, foutieve selectors en niet-gesloten accolades, met regelnummers.',
+        'faq' => [
+            [
+                'question' => 'Hoe bepaalt de validator wat geldig is?',
+                'answer' => 'Die vraagt het aan de CSS-engine van je browser. Een eigenschap of waarde die je browser niet ondersteunt, wordt gemeld, dus de resultaten volgen moderne browsers.',
+            ],
+            [
+                'question' => 'Waarom wordt een eigenschap met een leverancierprefix gemarkeerd?',
+                'answer' => 'Prefixen zoals -moz- werken maar in één browser. Als je huidige browser ze niet kent, worden ze vermeld zodat je kunt controleren of ze nog nodig zijn.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Je browser kan CSS niet controleren.',
+            'missing_colon' => 'Verwacht "eigenschap: waarde", maar ":text" gevonden',
+            'empty_value' => '":property" heeft geen waarde',
+            'unknown_property' => 'Onbekende eigenschap ":property"',
+            'unknown_vendor_property' => 'Eigenschap ":property" met leverancierprefix wordt niet ondersteund door deze browser',
+            'invalid_value' => 'Ongeldige waarde voor ":property": :value',
+            'unknown_at_rule' => 'Onbekende at-regel :name',
+            'missing_selector' => 'Een regel mist zijn selector',
+            'invalid_selector' => 'Ongeldige selector ":selector"',
+            'unexpected_brace' => 'Onverwachte "}" zonder open blok',
+            'unexpected_text' => 'Onverwachte tekst ":text"',
+            'unclosed_block' => 'Het hier geopende blok wordt nooit gesloten',
+            'valid' => 'Geen fouten gevonden.',
+            'summary' => ':rules regels en :declarations declaraties gecontroleerd.',
+            'found' => ':count problemen gevonden',
+            'line' => 'Regel :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel naar HTML-tabel',
+        'title' => 'Excel naar HTML-tabel converter online',
+        'description' => 'Plak cellen uit Excel of Google Spreadsheets, of CSV, en krijg een nette HTML-tabel met live voorbeeld.',
+        'faq' => [
+            [
+                'question' => 'Kan ik een .xlsx-bestand uploaden?',
+                'answer' => 'Niet rechtstreeks. Selecteer de cellen in Excel, kopieer ze en plak ze hier. Je kunt ook een CSV-bestand openen.',
+            ],
+            [
+                'question' => 'Worden de HTML-tekens ge-escaped?',
+                'answer' => 'Ja. Tekens zoals < en & in je cellen worden ge-escaped, zodat de tabel precies toont wat je hebt geplakt.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Geen rijen gevonden',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Getallenstelsel-omzetter',
+        'title' => 'Hex naar decimaal, decimaal naar hex & binair omzetten',
+        'description' => 'Zet getallen om tussen decimaal, hexadecimaal, binair en octaal. Werkt met zeer grote en negatieve getallen.',
+        'faq' => [
+            [
+                'question' => 'Hoe weet het welk stelsel ik heb ingetypt?',
+                'answer' => 'Gebruik een voorvoegsel: 0x voor hex, 0b voor binair, 0o voor octaal. Zonder voorvoegsel betekent alleen cijfers decimaal en betekenen de letters A-F hexadecimaal. Je kunt het stelsel ook kiezen bij Van.',
+            ],
+            [
+                'question' => 'Is er een limiet voor de grootte?',
+                'answer' => 'Geen praktische limiet. Getallen worden verwerkt als grote gehele getallen, dus elk cijfer blijft behouden.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen geldig getal: :value',
+            'decimal' => 'Decimaal',
+            'hex' => 'Hexadecimaal',
+            'binary' => 'Binair',
+            'octal' => 'Octaal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM naar PX-omzetter',
+        'title' => 'REM naar PX & PX naar REM omzetter',
+        'description' => 'Zet rem om naar px en px naar rem met elk basislettertype. Werkt met losse waarden en volledige CSS-blokken.',
+        'faq' => [
+            [
+                'question' => 'Welke basislettergrootte moet ik gebruiken?',
+                'answer' => 'Browsers gebruiken standaard 16px, dus 1rem = 16px. Pas dit aan als je site op het html-element een andere lettergrootte instelt.',
+            ],
+            [
+                'question' => 'Kan ik CSS plakken?',
+                'answer' => 'Ja. Elke rem-waarde (of px-waarde, bij omgekeerde omzetting) in de tekst wordt omgezet en de rest blijft behouden.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'De basislettergrootte moet groter zijn dan 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Kleurtinten-generator',
+        'title' => 'Kleurtinten, tinten & tonen generator op basis van HEX',
+        'description' => 'Maak tinten, schaduwen en tonen van elke HEX-, RGB- of HSL-kleur in stappen van 10%. Klik op een staal om het te kopiëren.',
+        'faq' => [
+            [
+                'question' => 'Wat is het verschil tussen tinten, schaduwen en tonen?',
+                'answer' => 'Een tint voegt wit toe, een schaduw voegt zwart toe en een toon voegt grijs toe. Elke rij loopt van je kleur naar de pure mix in stappen van 10%.',
+            ],
+            [
+                'question' => 'Welke kleurformaten kan ik invoeren?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() en oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen geldige kleur. Probeer #3b82f6, rgb(59 130 246) of hsl(217 91% 60%).',
+            'tints' => 'Tinten',
+            'shades' => 'Schaduwen',
+            'tones' => 'Tonen',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Afbeelding naar Base64',
+        'title' => 'Afbeelding naar Base64-converter online',
+        'description' => 'Zet een afbeelding om in een Base64 data-URL, CSS-achtergrond, HTML img-tag of Markdown. Werkt offline.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn afbeelding geüpload?',
+                'answer' => 'Nee. Het bestand wordt door uw browser gelezen en verlaat nooit uw apparaat.',
+            ],
+            [
+                'question' => 'Wanneer moet ik een afbeelding inline als Base64 opnemen?',
+                'answer' => 'Voor kleine iconen en afbeeldingen, om een verzoek te besparen. Base64 is ongeveer een derde groter dan het bestand, dus gebruik voor grote afbeeldingen gewoon bestanden.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Dit bestand kon niet als afbeelding worden gelezen',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 naar afbeelding',
+        'title' => 'Base64 naar afbeelding-decoder online',
+        'description' => 'Plak Base64 of een data-URL om de afbeelding te bekijken, de grootte te zien en als bestand te downloaden.',
+        'faq' => [
+            [
+                'question' => 'Heb ik het voorvoegsel data:image/... nodig?',
+                'answer' => 'Nee. Gewone Base64 werkt ook. Het afbeeldingstype wordt herkend aan de eerste bytes van het bestand.',
+            ],
+            [
+                'question' => 'Welke formaten worden ondersteund?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO en AVIF, zolang uw browser ze kan weergeven.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Dit is geen geldige Base64',
+            'not_image' => 'Deze Base64 bevat geen afbeelding die uw browser kan tonen',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binair naar tekst',
+        'title' => 'Binair naar tekst & ASCII-converter online',
+        'description' => 'Zet binaire, hexadecimale, octale of decimale ASCII-codes om naar tekst en terug. Ondersteunt UTF-8 en emoji.',
+        'faq' => [
+            [
+                'question' => 'Wat doet het decimale formaat?',
+                'answer' => 'Het leest en schrijft tekencodes, zoals 72 105 voor "Hi". Dit zijn de ASCII-codes voor Engelse tekst en Unicode-codepunten voor al het andere.',
+            ],
+            [
+                'question' => 'Heb ik spaties tussen bytes nodig?',
+                'answer' => 'Nee. Een lange reeks zoals 0100100001101001 wordt automatisch opgesplitst in bytes van 8 bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" is niet geldig voor dit formaat',
+            'byte_range' => '":token" is groter dan één byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Tekst versleutelen & ontsleutelen',
+        'title' => 'Tekst versleutelen en ontsleutelen online met AES-256',
+        'description' => 'Versleutel tekst met een wachtwoord via AES-256-GCM en ontsleutel deze daarna met hetzelfde wachtwoord.',
+        'faq' => [
+            [
+                'question' => 'Hoe sterk is de versleuteling?',
+                'answer' => 'Er wordt AES-256-GCM gebruikt. De sleutel wordt gemaakt van uw wachtwoord met PBKDF2-SHA-256, 250.000 rondes en een willekeurige salt, dus een lang wachtwoord is het belangrijkst.',
+            ],
+            [
+                'question' => 'Waarom is de uitvoer elke keer anders?',
+                'answer' => 'Elke keer wordt een nieuwe willekeurige salt en IV gebruikt, dus dezelfde tekst wordt nooit hetzelfde versleuteld. Elk van de resultaten kan worden ontsleuteld.',
+            ],
+            [
+                'question' => 'Kan ik tekst ontsleutelen die met andere tools is gemaakt?',
+                'answer' => 'Alleen tekst die met deze tool is gemaakt. Andere tools gebruiken andere formaten.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Uw browser ondersteunt hier geen versleuteling. Gebruik een beveiligde (https) pagina.',
+            'password_required' => 'Voer een wachtwoord in',
+            'invalid' => 'Dit is geen tekst die met deze tool is versleuteld',
+            'wrong_password' => 'Verkeerd wachtwoord, of de tekst is gewijzigd',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Willekeurige emoji-generator',
+        'title' => 'Willekeurige emoji-generator - Willekeurige emoji\'s kiezen',
+        'description' => 'Krijg willekeurige emoji\'s uit alle categorieën of alleen gezichten, dieren, eten, vlaggen en meer.',
+        'faq' => [
+            [
+                'question' => 'Zijn de keuzes echt willekeurig?',
+                'answer' => 'Ja. Ze gebruiken de veilige generator voor willekeurige getallen van je browser.',
+            ],
+            [
+                'question' => 'Waarom zien sommige emoji\'s er anders uit?',
+                'answer' => 'Elk systeem tekent emoji\'s met een eigen lettertype, dus ze zien er op Apple, Android en Windows iets anders uit.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Getal naar woorden',
+        'title' => 'Getal naar woorden omzetter online',
+        'description' => 'Schrijf getallen uit in woorden in het Engels, Spaans, Vietnamees of Japans, inclusief decimalen.',
+        'faq' => [
+            [
+                'question' => 'Hoe groot mag het getal zijn?',
+                'answer' => 'Tot 30 cijfers, met een willekeurig aantal decimalen.',
+            ],
+            [
+                'question' => 'Hoe worden decimalen uitgesproken?',
+                'answer' => 'Cijfer voor cijfer na de komma, zoals "three point one four" voor 3,14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'too_large' => 'Getallen mogen maximaal :digits cijfers hebben',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML-validator',
+        'title' => 'TOML-validator online - TOML-syntaxis controleren',
+        'description' => 'Controleer TOML-bestanden zoals Cargo.toml of pyproject.toml op syntaxisfouten, met de exacte regel en kolom.',
+        'faq' => [
+            [
+                'question' => 'Welke TOML-versie wordt ondersteund?',
+                'answer' => 'TOML 1.0, de huidige versie die door Cargo, Poetry, uv en de meeste andere tools wordt gebruikt.',
+            ],
+            [
+                'question' => 'Wordt mijn bestand geüpload?',
+                'answer' => 'Nee. Het bestand wordt in je browser verwerkt.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige TOML',
+            'location' => 'regel :line, kolom :column',
+            'valid' => 'Geldige TOML.',
+            'summary' => ':tables tabellen en :keys sleutels.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript-validator',
+        'title' => 'JavaScript-validator online - JS-syntaxis controleren',
+        'description' => 'Vind syntaxisfouten in JavaScript met de exacte regel en kolom. Je code wordt alleen ontleed, nooit uitgevoerd.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn code uitgevoerd?',
+                'answer' => 'Nee. Er wordt alleen naar gekeken met de acorn-parser, dus er wordt niets uitgevoerd.',
+            ],
+            [
+                'question' => 'Controleert het op bugs of stijl?',
+                'answer' => 'Nee. Er wordt alleen syntaxis gecontroleerd: haakjes, komma\'s, sleutelwoorden enzovoort. Een linter zoals ESLint vindt bugs en stijlproblemen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldig JavaScript',
+            'location' => 'regel :line, kolom :column',
+            'valid' => 'Geen syntaxisfouten gevonden.',
+            'summary' => 'Ontleed als :type met :statements statements op het hoogste niveau.',
+            'module' => 'een module',
+            'script' => 'een script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier & Formatter Online',
+        'description' => 'Formatteer Lua-code met consistente inspringing en spatiëring. Gebruikt StyLua, de populaire Lua-formatter.',
+        'faq' => [
+            [
+                'question' => 'Welke Lua-versies worden ondersteund?',
+                'answer' => 'Lua 5.1 tot en met 5.4 en Luau (Roblox).',
+            ],
+            [
+                'question' => 'Wordt mijn code geüpload?',
+                'answer' => 'Nee. StyLua draait in je browser als WebAssembly, dus de code blijft op je apparaat.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Kon Lua niet formatteren',
+            'location' => 'regel :line, kolom :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON naar JSONL-converter',
+        'title' => 'JSON naar JSONL (JSON Lines) converter online',
+        'description' => 'Zet een JSON-array om in JSON Lines, met één object per regel, of zet JSONL terug om in een JSON-array.',
+        'faq' => [
+            [
+                'question' => 'Wat is JSONL?',
+                'answer' => 'JSON Lines is een tekstformaat met één JSON-waarde per regel. Het wordt gebruikt voor logbestanden, gegevensexports en machine learning-datasets, omdat het regel voor regel gelezen kan worden.',
+            ],
+            [
+                'question' => 'Wat als mijn JSON geen array is?',
+                'answer' => 'Een enkel object wordt één regel.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige JSON',
+            'location' => 'regel :line, kolom :column',
+            'invalid_line' => 'Ongeldige JSON op regel :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML naar JSON-converter',
+        'title' => 'TOML naar JSON-converter online',
+        'description' => 'Zet TOML-configuratiebestanden om naar JSON. Tabellen, arrays van tabellen en datums worden allemaal ondersteund.',
+        'faq' => [
+            [
+                'question' => 'Hoe worden TOML-datums omgezet?',
+                'answer' => 'Datums en tijden worden ISO 8601-tekenreeksen, omdat JSON geen datumtype kent.',
+            ],
+            [
+                'question' => 'Wordt mijn bestand geüpload?',
+                'answer' => 'Nee. De conversie wordt in je browser uitgevoerd.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige TOML',
+            'location' => 'regel :line, kolom :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON naar TOML-converter',
+        'title' => 'JSON naar TOML-converter online',
+        'description' => 'Zet JSON om naar TOML voor configuratiebestanden. Geneste objecten worden tabellen.',
+        'faq' => [
+            [
+                'question' => 'Wat gebeurt er met null-waarden?',
+                'answer' => 'TOML kent geen null, dus sleutels met null-waarden worden weggelaten.',
+            ],
+            [
+                'question' => 'Waarom moet de JSON een object zijn?',
+                'answer' => 'Een TOML-document is altijd een tabel met sleutels, dus het hoogste niveau van de JSON moet een object zijn, geen array of een enkele waarde.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige JSON',
+            'location' => 'regel :line, kolom :column',
+            'needs_object' => 'Het hoogste niveau moet een JSON-object zijn, bijvoorbeeld {"name": "app"}.',
+            'cannot_convert' => 'Kan niet naar TOML converteren',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML naar JSX-converter',
+        'title' => 'HTML naar JSX-converter voor React',
+        'description' => 'HTML omzetten naar JSX voor React: className, htmlFor, style-objecten, camelCase-attributen en zelfsluitende tags.',
+        'faq' => [
+            [
+                'question' => 'Wat past het aan?',
+                'answer' => 'class wordt className, for wordt htmlFor, inline stijlen worden objecten, attributen zoals tabindex worden camelCase, lege tags worden zelfsluitend en commentaar wordt JSX-commentaar.',
+            ],
+            [
+                'question' => 'Wordt de HTML uitgevoerd?',
+                'answer' => 'Nee. De HTML wordt geparseerd in een inerte template, dus scripts en event handlers worden nooit uitgevoerd.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown-tabelgenerator',
+        'title' => 'Markdown-tabelgenerator van Excel of CSV',
+        'description' => 'Plak cellen uit Excel, Google Sheets of CSV en krijg een netjes uitgelijnde Markdown-tabel.',
+        'faq' => [
+            [
+                'question' => 'Waar werkt de tabel?',
+                'answer' => 'Op GitHub, GitLab, Notion, Obsidian en overal waar Markdown-tabellen in GitHub-stijl worden ondersteund.',
+            ],
+            [
+                'question' => 'Wat gebeurt er met het |-teken in mijn cellen?',
+                'answer' => 'Het wordt ge-escaped als \\| zodat het de tabel niet breekt.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Geen rijen gevonden',
+            'column' => 'Kolom :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX-tabelgenerator',
+        'title' => 'LaTeX-tabelgenerator van Excel of CSV',
+        'description' => 'Plak cellen uit een spreadsheet of CSV en krijg een LaTeX-tabular, met speciale tekens ge-escaped.',
+        'faq' => [
+            [
+                'question' => 'Worden speciale tekens verwerkt?',
+                'answer' => 'Ja. Tekens zoals &, %, $, # en _ worden ge-escaped zodat de tabel compileert.',
+            ],
+            [
+                'question' => 'Kan ik de randen verwijderen?',
+                'answer' => 'Ja. Schakel Randen uit voor een strakke tabel met één lijn onder de koptekst.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Geen rijen gevonden',
+            'caption' => 'Tabelbijschrift',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Inches naar pixels-converter',
+        'title' => 'Inches naar pixels (en pixels naar inches) converter',
+        'description' => 'Zet inches om naar pixels en terug bij elke DPI, voor schermen, print en afbeeldingsformaten.',
+        'faq' => [
+            [
+                'question' => 'Welke DPI moet ik gebruiken?',
+                'answer' => '96 voor CSS en de meeste schermen, 72 voor oudere Mac-computers en sommige ontwerptools, en 300 voor print.',
+            ],
+            [
+                'question' => 'Kan ik veel waarden omzetten?',
+                'answer' => 'Ja. Voer per regel één waarde in.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI moet groter zijn dan 0',
+            'invalid' => 'Geen getal: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Romeinse cijfers-converter',
+        'title' => 'Romeinse cijfers-converter en datumconverter voor tattoos',
+        'description' => 'Zet getallen om naar Romeinse cijfers en terug, en zet datums om in Romeinse cijfers voor tattoos en graveringen.',
+        'faq' => [
+            [
+                'question' => 'Hoe schrijf ik een datum in Romeinse cijfers?',
+                'answer' => 'Voer die in met punten, schuine strepen of streepjes, zoals 12.25.2020. Elk deel wordt omgezet en de scheidingstekens blijven behouden: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Wat is het grootste getal?',
+                'answer' => '3999 (MMMCMXCIX), het grootste getal in standaard Romeinse cijfers.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value valt buiten het bereik. Romeinse cijfers lopen van 1 tot en met 3999.',
+            'invalid' => 'Geen getal of Romeins cijfer: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Afspeelsnelheid Calculator',
+        'title' => 'Afspeelsnelheid Calculator voor Video\'s & Podcasts',
+        'description' => 'Ontdek hoe lang een video, cursus of podcast duurt bij 1,25×, 1,5×, 2× of een andere snelheid.',
+        'faq' => [
+            [
+                'question' => 'Welke tijdnotaties kan ik invoeren?',
+                'answer' => '1:23:45, 23:45, een aantal seconden of 1u 20m 30s.',
+            ],
+            [
+                'question' => 'Kan ik een afspeellijst optellen?',
+                'answer' => 'Voer per regel één duur in om elke duur bij de nieuwe snelheid te zien.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen duur: :value',
+            'saves' => 'bespaart :time',
+            'adds' => 'voegt :time toe',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON Multiline String',
+        'title' => 'JSON Multiline String Converter - Tekst escapen voor JSON',
+        'description' => 'Zet tekst met meerdere regels om in een JSON-string met \\n en ge-escapete aanhalingstekens, of zet een JSON-string terug in tekst.',
+        'faq' => [
+            [
+                'question' => 'Waarom mogen JSON-strings geen regeleinden bevatten?',
+                'answer' => 'JSON staat geen letterlijke regeleinden in strings toe. Die moeten worden geschreven als \\n, en aanhalingstekens als \\".',
+            ],
+            [
+                'question' => 'Kan ik het ook omzetten naar tekst?',
+                'answer' => 'Ja. Kies Decoderen of druk op Wisselen om een JSON-string terug om te zetten naar gewone tekst.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Dit is geen geldige JSON-string',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Meerdere regels naar één regel',
+        'title' => 'Meerdere regels naar één regel converter - Regels online samenvoegen',
+        'description' => 'Voeg meerdere regels samen tot één regel met een spatie, komma of een ander scheidingsteken.',
+        'faq' => [
+            [
+                'question' => 'Kan ik een door komma\'s gescheiden lijst maken?',
+                'answer' => 'Ja. Kies Komma of Komma + spatie als scheidingsteken.',
+            ],
+            [
+                'question' => 'Wat doet Regels trimmen?',
+                'answer' => 'Het verwijdert spaties aan het begin en einde van elke regel en haalt lege regels weg.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Kleine Tekst Generator',
+        'title' => 'Kleine Tekst Generator - ᴛɪɴʏ Tekst, Superscript & Subscript',
+        'description' => 'Maak kleine tekst met kleine hoofdletters en superscript- en subscriptletters die je overal kunt plakken.',
+        'faq' => [
+            [
+                'question' => 'Waarom blijven sommige letters normaal?',
+                'answer' => 'Unicode heeft niet voor elke letter een kleine versie, vooral niet in subscript. Die letters blijven zoals ze zijn.',
+            ],
+            [
+                'question' => 'Waar kan ik het gebruiken?',
+                'answer' => 'In bio\'s op sociale media, gebruikersnamen, chats en documenten. Het is gewone Unicode-tekst, geen lettertype.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kleine hoofdletters',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Verticale Tekst Generator',
+        'title' => 'Verticale Tekst Generator - Schrijf Tekst van Boven naar Beneden',
+        'description' => 'Schrijf tekst verticaal, van boven naar beneden. Elke regel wordt een kolom, van links naar rechts of van rechts naar links.',
+        'faq' => [
+            [
+                'question' => 'Hoe maak ik meerdere kolommen?',
+                'answer' => 'Schrijf elke kolom op een eigen invoerregel.',
+            ],
+            [
+                'question' => 'Werkt het ook met Japans en Chinees?',
+                'answer' => 'Ja. Kies Van rechts naar links voor de traditionele verticale opmaak.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Glitch Text Generator',
+        'title' => 'Glitch Text Generator - Griezelige Zalgo-tekst',
+        'description' => 'Zet tekst om in griezelige glitchtekst (Zalgo) met gestapelde Unicode-tekens. Kopieer en plak hem overal.',
+        'faq' => [
+            [
+                'question' => 'Hoe werkt glitchtekst?',
+                'answer' => 'Unicode-combineertekens worden boven, door en onder elke letter geplaatst. Ze stapelen zich op en lopen over in de regels eromheen.',
+            ],
+            [
+                'question' => 'Wordt het overal goed weergegeven?',
+                'answer' => 'De meeste apps tonen het goed, maar sommige sites beperken of verwijderen combineertekens. Gebruik Lage intensiteit voor de beste resultaten.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Leesbaarheidsscore',
+        'title' => 'Flesch-Kincaid Leeftijdsniveau & Leesbaarheidscalculator',
+        'description' => 'Bereken de Flesch Reading Ease-score en het Flesch-Kincaid-leesniveau van Engelse tekst.',
+        'faq' => [
+            [
+                'question' => 'Wat is een goede score?',
+                'answer' => 'Voor algemene lezers geldt een Reading Ease van 60 of hoger, of een leesniveau van 8 of lager.',
+            ],
+            [
+                'question' => 'Werkt het ook in andere talen?',
+                'answer' => 'De formules zijn gemaakt voor Engels. Resultaten voor andere talen zijn niet betrouwbaar.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Voer wat Engelse tekst in',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid-leesniveau',
+            'sentences' => 'Zinnen',
+            'words' => 'Woorden',
+            'syllables' => 'Lettergrepen',
+            'words_per_sentence' => 'Woorden per zin',
+            'syllables_per_word' => 'Lettergrepen per woord',
+            'very_easy' => 'Zeer makkelijk',
+            'easy' => 'Makkelijk',
+            'fairly_easy' => 'Redelijk makkelijk',
+            'standard' => 'Gewoon Engels',
+            'fairly_difficult' => 'Redelijk moeilijk',
+            'difficult' => 'Moeilijk',
+            'very_difficult' => 'Zeer moeilijk',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Willekeurige kleurgenerator',
+        'title' => 'Willekeurige kleurgenerator - HEX, RGB & HSL',
+        'description' => 'Genereer willekeurige kleuren als HEX, RGB of HSL, uit elke kleur of alleen pastel-, felle of donkere tinten.',
+        'faq' => [
+            [
+                'question' => 'Hoe worden kleuren gekozen?',
+                'answer' => 'Tint, verzadiging en helderheid worden willekeurig gekozen binnen het bereik van de tint die je kiest.',
+            ],
+            [
+                'question' => 'Kan ik één kleur kopiëren?',
+                'answer' => 'Ja. Klik op een staaltje om de waarde ervan te kopiëren.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generator voor onthoudbare wachtwoorden',
+        'title' => 'Generator voor onthoudbare wachtwoorden - Willekeurige wachtwoordzinnen',
+        'description' => 'Maak sterke wachtwoorden van willekeurige woorden die makkelijk te onthouden en te typen zijn.',
+        'faq' => [
+            [
+                'question' => 'Zijn deze wachtwoorden veilig?',
+                'answer' => 'Ja, als ze lang genoeg zijn. Elk woord voegt ongeveer 8,8 bits willekeur toe; 5 woorden met een getal geven ongeveer 51 bits. Gebruik 6 of meer woorden voor belangrijke accounts.',
+            ],
+            [
+                'question' => 'Worden de wachtwoorden ergens naartoe gestuurd?',
+                'answer' => 'Nee. Ze worden in je browser gemaakt met de veilige generator voor willekeurige getallen van je browser.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Elk wachtwoord heeft ongeveer :bits bits willekeur.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Gebruikersnaam-generator',
+        'title' => 'Generator voor willekeurige gebruikersnamen voor games & Twitch',
+        'description' => 'Genereer unieke gebruikersnamen voor games, Twitch, sociale media of testaccounts.',
+        'faq' => [
+            [
+                'question' => 'Hoe worden de namen gemaakt?',
+                'answer' => 'Er worden willekeurig een bijvoeglijk naamwoord en een zelfstandig naamwoord gecombineerd, met eventueel een getal om ze unieker te maken.',
+            ],
+            [
+                'question' => 'Zijn deze namen beschikbaar?',
+                'answer' => 'Ze zijn willekeurig, dus controleer dit op de site die je wilt gebruiken.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Ja-of-nee-generator',
+        'title' => 'Ja-of-nee-generator - Willekeurige beslisser',
+        'description' => 'Kun je niet beslissen? Krijg een willekeurig antwoord ja of nee, met "misschien" als optie.',
+        'faq' => [
+            [
+                'question' => 'Is het antwoord echt willekeurig?',
+                'answer' => 'Ja. Elk antwoord heeft dezelfde kans, gekozen met de veilige generator voor willekeurige getallen van je browser.',
+            ],
+            [
+                'question' => 'Kan het misschien zeggen?',
+                'answer' => 'Ja. Zet "Misschien" aan.',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ja',
+            'no' => 'Nee',
+            'maybe' => 'Misschien',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Waarheid of durf-generator',
+        'title' => 'Waarheid of durf-generator - Willekeurige vragen & uitdagingen',
+        'description' => 'Krijg willekeurige waarheidsvragen en durfopdrachten voor feestjes en spelavonden. Geschikt voor het hele gezin.',
+        'faq' => [
+            [
+                'question' => 'Zijn de vragen geschikt voor het hele gezin?',
+                'answer' => 'Ja. Alle vragen en opdrachten zijn geschikt voor vrienden en familie.',
+            ],
+            [
+                'question' => 'In welke taal zijn de opdrachten?',
+                'answer' => 'De vragen en opdrachten zijn in het Engels.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Waarheid',
+            'dare' => 'Durf',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Willekeurige tongbreker',
+        'title' => 'Generator voor willekeurige tongbrekers',
+        'description' => 'Krijg een willekeurige klassieke Engelse tongbreker om je uitspraak te oefenen of vrienden uit te dagen.',
+        'faq' => [
+            [
+                'question' => 'Hoe moet ik ze gebruiken?',
+                'answer' => 'Zeg elke tongbreker drie keer, telkens sneller. Ze zijn geweldig om spraak te oefenen en op te warmen voor presentaties.',
+            ],
+            [
+                'question' => 'In welke taal zijn ze?',
+                'answer' => 'Dit zijn klassieke Engelse tongbrekers.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Willekeurige spreuk-generator',
+        'title' => 'Willekeurige spreuk-generator - Engelse spreekwoorden',
+        'description' => 'Krijg een willekeurig traditioneel Engels spreekwoord als inspiratie, les of schrijfopdracht.',
+        'faq' => [
+            [
+                'question' => 'Waar komen de spreekwoorden vandaan?',
+                'answer' => 'Het zijn bekende traditionele Engelse gezegden.',
+            ],
+            [
+                'question' => 'Kan ik er nog een krijgen?',
+                'answer' => 'Ja. Klik op Genereren voor een nieuw spreekwoord.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Willekeurige quiz-generator',
+        'title' => 'Willekeurige quizvragen met antwoorden',
+        'description' => 'Krijg willekeurige algemene kennisvragen met antwoorden voor quizzen en spelavonden.',
+        'faq' => [
+            [
+                'question' => 'Welke onderwerpen komen aan bod?',
+                'answer' => 'Wetenschap, aardrijkskunde, natuur, het menselijk lichaam, getallen en meer.',
+            ],
+            [
+                'question' => 'In welke taal zijn de vragen?',
+                'answer' => 'De vragen zijn in het Engels.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Vraag',
+            'answer' => 'Antwoord',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Willekeurige woord-generator',
+        'title' => 'Willekeurige woord-generator - zelfstandige naamwoorden, Franse en Spaanse woorden',
+        'description' => 'Krijg willekeurige Engelse zelfstandige naamwoorden, bijvoeglijke naamwoorden of werkwoorden, of Franse en Spaanse woorden met hun betekenis.',
+        'faq' => [
+            [
+                'question' => 'Waarvoor kan ik willekeurige woorden gebruiken?',
+                'answer' => 'Voor tekenopdrachten, schrijfideeën, woordspellen, namen en taaloefening.',
+            ],
+            [
+                'question' => 'Hebben de Franse en Spaanse woorden vertalingen?',
+                'answer' => 'Ja. Elk woord toont zijn Engelse betekenis tussen haakjes.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Willekeurige Japanse naam-generator',
+        'title' => 'Willekeurige Japanse naam-generator met kanji',
+        'description' => 'Krijg willekeurige Japanse namen in kanji met hun romaji-uitspraak, gebaseerd op veelvoorkomende familie- en voornamen.',
+        'faq' => [
+            [
+                'question' => 'Zijn dit echte Japanse namen?',
+                'answer' => 'Ja. Ze combineren veelvoorkomende Japanse familienamen en populaire voornamen.',
+            ],
+            [
+                'question' => 'Waarom staat de achternaam eerst?',
+                'answer' => 'In het Japans komt de achternaam eerst. De romaji tussen haakjes volgt de volgorde met voornaam eerst, die gebruikelijk is in het Engels.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Fantasy naam-generator',
+        'title' => 'Fantasy naam-generator - dwerg, tovenaar, vampier en D&D-namen',
+        'description' => 'Maak namen voor fantasypersonages: elfen, dwergen, tovenaars, vampiers, dragonborn, tieflings, goden en meer.',
+        'faq' => [
+            [
+                'question' => 'Zijn de namen uniek?',
+                'answer' => 'Ze zijn opgebouwd uit lettergrepen en titels, dus je krijgt veel nieuwe combinaties.',
+            ],
+            [
+                'question' => 'Kan ik ze gebruiken in mijn spel of boek?',
+                'answer' => 'Ja. De namen worden gegenereerd, dus gebruik ze zoals je wilt.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Plaatsnaam-generator',
+        'title' => 'Fantasy namen-generator voor steden, koninkrijken en scholen',
+        'description' => 'Genereer namen voor steden, koninkrijken, bezienswaardigheden, magische scholen en scholen, plus ideeën voor verhaallocaties.',
+        'faq' => [
+            [
+                'question' => 'Wat is een verhaallocatie?',
+                'answer' => 'Een idee in één zin over waar een verhaal zich afspeelt, zoals een zwevende stad waar al honderd jaar geen regen is gevallen.',
+            ],
+            [
+                'question' => 'Kan ik de namen gebruiken in mijn game of boek?',
+                'answer' => 'Ja. De namen zijn gegenereerd, dus je kunt ze gebruiken zoals je wilt.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Boektitel Generator',
+        'title' => 'Boektitel Generator - Fantasy, Mystery, Romance & Sciencefiction',
+        'description' => 'Krijg ideeën voor boektitels voor fantasy-, mystery-, romance-, sciencefiction- en thrillerverhalen.',
+        'faq' => [
+            [
+                'question' => 'Zijn dit titels van echte boeken?',
+                'answer' => 'Nee. Ze zijn gemaakt met sjablonen, al kan een korte titel toevallig overeenkomen met een bestaand boek.',
+            ],
+            [
+                'question' => 'Kan ik een genre kiezen?',
+                'answer' => 'Ja, of kies Alle voor een mix.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Halloween Kostuum Generator',
+        'title' => 'Willekeurige Halloween Kostuumidee Generator',
+        'description' => 'Krijg willekeurige Halloween-kostuumideeën voor één persoon of een hele groep.',
+        'faq' => [
+            [
+                'question' => 'Wat voor soort ideeën geeft het?',
+                'answer' => 'Een twist plus een klassiek personage, zoals een disco-vampier of een slaperige mummie.',
+            ],
+            [
+                'question' => 'Heeft het groepskostuums?',
+                'answer' => 'Ja. Zet Groepskostuum aan voor ideeën voor vrienden en gezinnen.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Willekeurige Sportgenerator',
+        'title' => 'Willekeurige Sportgenerator',
+        'description' => 'Kies willekeurige sporten voor spelletjes, gymlessen, tekenopdrachten of om iets nieuws te proberen.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel sporten zijn er?',
+                'answer' => 'Meer dan 60, van boogschieten tot yoga.',
+            ],
+            [
+                'question' => 'Kan het kiezen zonder herhalingen?',
+                'answer' => 'Ja. Elke lijst herhaalt nooit een sport.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Lengteomrekenaar',
+        'title' => 'Lengteomrekenaar: Meters, Voet, Inches, Mijlen & meer',
+        'description' => 'Reken metrische en imperiale lengtes om: millimeters, centimeters, meters, kilometers, inches, voet, yards, mijlen en zeemijlen.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel centimeter zit er in een inch?',
+                'answer' => 'Precies 2,54. Een inch is sinds 1959 gedefinieerd als 25,4 mm.',
+            ],
+            [
+                'question' => 'Kan ik eenheden door elkaar gebruiken in één lijst?',
+                'answer' => 'Ja. Voeg een eenheid toe na een getal, zoals 6 ft of 12 in, en die regel wordt omgerekend vanaf die eenheid.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Gewichtsomrekenaar',
+        'title' => 'Gewichtsomrekenaar: Kilogram, Pond, Ons, Stone & meer',
+        'description' => 'Reken gewicht en massa om tussen gram, kilogram, ton, ons, pond, stone, Amerikaanse en Britse ton en karaat.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel pond zit er in een kilogram?',
+                'answer' => 'Ongeveer 2,2046. Een pond is precies 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Wat is het verschil tussen een Amerikaanse ton en een Britse ton?',
+                'answer' => 'Een Amerikaanse (short) ton is 2.000 lb, ongeveer 907 kg. Een Britse (long) ton is 2.240 lb, ongeveer 1.016 kg. Een metrieke ton is 1.000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Volume-omrekenaar',
+        'title' => 'Volume-omrekenaar: liters, gallons, koppen, fluid ounces en meer',
+        'description' => 'Reken vloeibare en keukenvolumes om tussen milliliters, liters, kubieke meters, theelepels, eetlepels, koppen, pints, quarts en Amerikaanse of Britse gallons.',
+        'faq' => [
+            [
+                'question' => 'Zijn Amerikaanse en Britse gallons hetzelfde?',
+                'answer' => 'Nee. Een Amerikaanse gallon is ongeveer 3,785 L en een Britse (imperial) gallon ongeveer 4,546 L. Ook pints en fluid ounces verschillen, dus kies de juiste.',
+            ],
+            [
+                'question' => 'Welke kop wordt gebruikt?',
+                'answer' => 'De Amerikaanse customary cup, 1/16 van een Amerikaanse gallon, ongeveer 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Oppervlakte-omrekenaar',
+        'title' => 'Oppervlakte-omrekenaar: vierkante meters, vierkante voet, acres, hectares en meer',
+        'description' => 'Reken oppervlakte om tussen vierkante millimeters, centimeters, meters en kilometers, hectare, vierkante inches, voet, yard en mijl, en acres.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel vierkante voet zitten er in een vierkante meter?',
+                'answer' => 'Ongeveer 10,764.',
+            ],
+            [
+                'question' => 'Hoe groot is een acre?',
+                'answer' => '43.560 vierkante voet, ongeveer 4.047 m² of 0,405 hectare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Tijdomrekenaar',
+        'title' => 'Tijdseenheid-omrekenaar: seconden, minuten, uren, dagen, jaren en meer',
+        'description' => 'Reken tijdsduren om tussen nanoseconden, milliseconden, seconden, minuten, uren, dagen, weken, maanden, jaren, decennia en eeuwen.',
+        'faq' => [
+            [
+                'question' => 'Hoe lang is een maand of een jaar hier?',
+                'answer' => 'Een gemiddeld Gregoriaans jaar van 365,2425 dagen, en een maand is een twaalfde daarvan, ongeveer 30,44 dagen. Gebruik dagen voor exacte kalenderperiodes.',
+            ],
+            [
+                'question' => 'Kan ik een timestamp omzetten naar een datum?',
+                'answer' => 'Gebruik daarvoor de Unix Timestamp-omrekenaar. Deze tool rekent tijdsduren om.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Temperatuuromrekenaar',
+        'title' => 'Temperatuuromrekenaar: Celsius, Fahrenheit, Kelvin en Rankine',
+        'description' => 'Reken temperaturen om tussen Celsius, Fahrenheit, Kelvin en Rankine.',
+        'faq' => [
+            [
+                'question' => 'Wat is de formule voor Celsius naar Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Bijvoorbeeld: 20 °C is 68 °F.',
+            ],
+            [
+                'question' => 'Kan ik negatieve temperaturen omrekenen?',
+                'answer' => 'Ja. Typ een minteken, zoals -40. Bij -40 komen de Celsius- en Fahrenheitschaal samen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Snelheidsomrekenaar',
+        'title' => 'Snelheidsomrekenaar: km/u, mph, m/s, knopen & Mach',
+        'description' => 'Reken snelheid om tussen meter per seconde, kilometer per uur, mijl per uur, knopen, voet per seconde en Mach.',
+        'faq' => [
+            [
+                'question' => 'Hoe reken ik km/u om naar mph?',
+                'answer' => 'Deel door 1,609344. Bijvoorbeeld: 100 km/u is ongeveer 62,14 mph.',
+            ],
+            [
+                'question' => 'Welke snelheid is Mach 1 hier?',
+                'answer' => '343 m/s, de geluidssnelheid in droge lucht bij 20 °C. De werkelijke waarde verandert met temperatuur en hoogte.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Gegevensopslagomrekenaar',
+        'title' => 'Gegevensopslagomrekenaar: bytes, KB, MB, GB, TB & GiB',
+        'description' => 'Reken bestands- en schijfgroottes om tussen bits, bytes, kilobytes, megabytes, gigabytes en terabytes, en hun binaire varianten KiB, MiB, GiB en TiB.',
+        'faq' => [
+            [
+                'question' => 'Waarom toont mijn schijf van 1 TB ongeveer 931 GB?',
+                'answer' => 'Schijffabrikanten gebruiken decimale eenheden (1 TB = 10¹² bytes) en veel systemen tonen binaire eenheden (1 TiB = 2⁴⁰ bytes). 1 TB is ongeveer 0,909 TiB, wat wordt weergegeven als "931 GB".',
+            ],
+            [
+                'question' => 'Wat is het verschil tussen b en B?',
+                'answer' => 'Een kleine b is een bit en een hoofdletter B is een byte, wat gelijk is aan 8 bits. Netwerksnelheden worden meestal in bits uitgedrukt.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geen getal: :value',
+            'invalid_unit' => 'Onbekende eenheid: :value',
+            'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
+        ],
+    ],
+];

@@ -2,75 +2,146 @@
 
 return [
     'mode' => 'Chế độ',
+
     'indent' => 'Thụt lề',
+
     'sort_keys' => 'Sắp xếp khóa',
+
     'dialect' => 'Phương ngữ',
+
     'keyword_case' => 'Từ khóa',
+
     'language' => 'Ngôn ngữ',
+
     'from' => 'Từ',
+
     'to' => 'Sang',
+
     'case' => 'Kiểu chữ',
+
     'url_safe' => 'An toàn cho URL',
+
     'scope' => 'Mã hóa',
+
     'version' => 'Loại',
+
     'count' => 'Số lượng',
+
     'uppercase' => 'Chữ hoa',
 
     'flavor' => 'Kiểu',
 
     'header' => 'Dòng đầu là tiêu đề',
+
     'base' => 'Cỡ chữ gốc (px)',
+
     'password' => 'Mật khẩu',
+
     'category' => 'Danh mục',
+
     'format' => 'Định dạng',
 
     'wrap_quotes' => 'Bọc trong dấu nháy',
+
     'component' => 'Bọc trong component',
+
     'align' => 'Căn lề',
+
     'borders' => 'Viền',
+
     'dpi' => 'DPI',
+
     'speed' => 'Tốc độ',
+
     'source_type' => 'Loại mã',
+
     'quotes' => 'Dấu nháy',
+
     'separator' => 'Dấu phân cách',
+
     'trim_lines' => 'Cắt khoảng trắng',
+
     'direction' => 'Hướng cột',
+
     'intensity' => 'Mức độ',
+
     'tone' => 'Tông màu',
+
     'words' => 'Số từ',
+
     'capitalize' => 'Viết hoa chữ đầu',
+
     'add_number' => 'Thêm số',
+
     'include_maybe' => 'Thêm "Có thể"',
+
     'type' => 'Loại',
+
     'word_type' => 'Loại từ',
+
     'gender' => 'Giới tính',
+
     'style' => 'Phong cách',
+
     'place' => 'Địa điểm',
+
     'genre' => 'Thể loại',
+
     'group' => 'Hóa trang nhóm',
 
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
-        '2' => '2 dấu cách',
-        '4' => '4 dấu cách',
+        2 => '2 dấu cách',
+        4 => '4 dấu cách',
         'tab' => 'Tab',
         'sql' => 'SQL chuẩn',
+        'mysql' => 'MySQL',
+        'postgresql' => 'PostgreSQL',
+        'sqlite' => 'SQLite',
+        'transactsql' => 'SQL Server',
+        'plsql' => 'Oracle PL/SQL',
         'upper' => 'CHỮ HOA',
         'lower' => 'chữ thường',
         'preserve' => 'Giữ nguyên',
+        'html' => 'HTML',
+        'css' => 'CSS',
+        'javascript' => 'JavaScript',
+        'json' => 'JSON',
+        'yaml' => 'YAML',
+        'xml' => 'XML',
+        'csv' => 'CSV',
+        'toml' => 'TOML',
+        'camel' => 'camelCase',
+        'pascal' => 'PascalCase',
+        'snake' => 'snake_case',
+        'kebab' => 'kebab-case',
+        'constant' => 'CONSTANT_CASE',
         'title' => 'Viết Hoa Mỗi Từ',
         'sentence' => 'Viết hoa đầu câu',
         'encode' => 'Mã hóa',
         'decode' => 'Giải mã',
         'component' => 'Thành phần URL',
         'full' => 'URL đầy đủ',
+        'v4' => 'UUID v4',
+        'v7' => 'UUID v7',
+        'ulid' => 'ULID',
+        'gfm' => 'GitHub Flavored (GFM)',
+        'commonmark' => 'CommonMark',
         'auto' => 'Tự nhận diện',
+        'en' => 'Tiếng Anh',
+        'es' => 'Tiếng Tây Ban Nha',
+        'vi' => 'Tiếng Việt',
+        'ja' => 'Tiếng Nhật',
         'decimal' => 'Thập phân',
         'hex' => 'Thập lục phân',
         'binary' => 'Nhị phân',
         'octal' => 'Bát phân',
+        'rem_to_px' => 'REM → PX',
+        'px_to_rem' => 'PX → REM',
+        'data_url' => 'Data URL',
         'base64' => 'Chỉ Base64',
+        'markdown' => 'Markdown',
         'encrypt' => 'Mã hóa',
         'decrypt' => 'Giải mã',
         'all' => 'Tất cả',
@@ -83,11 +154,15 @@ return [
         'objects' => 'Đồ vật',
         'symbols' => 'Ký hiệu',
         'flags' => 'Cờ',
+        'to_jsonl' => 'JSON → JSONL',
+        'to_json' => 'JSONL → JSON',
         'left' => 'Trái',
         'center' => 'Giữa',
         'right' => 'Phải',
         'in_to_px' => 'Inch → Pixel',
         'px_to_in' => 'Pixel → Inch',
+        'module' => 'Module',
+        'script' => 'Script',
         'double' => 'Nháy kép "',
         'single' => 'Nháy đơn \'',
         'space' => 'Dấu cách',
@@ -100,6 +175,9 @@ return [
         'low' => 'Nhẹ',
         'medium' => 'Vừa',
         'high' => 'Mạnh',
+        'hex_color' => 'HEX',
+        'rgb' => 'RGB',
+        'hsl' => 'HSL',
         'any' => 'Bất kỳ',
         'pastel' => 'Pastel',
         'vivid' => 'Rực rỡ',

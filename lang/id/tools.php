@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'Formatter JSON',
+        'title' => 'Formatter & Validator JSON Online',
+        'description' => 'Format, validasi, minify, dan urutkan JSON. Error menunjukkan baris dan kolom yang tepat.',
+        'faq' => [
+            [
+                'question' => 'Apakah JSON saya dikirim ke server?',
+                'answer' => 'Tidak. Pemformatan dan validasi berjalan sepenuhnya di browser Anda.',
+            ],
+            [
+                'question' => 'Bisakah saya juga minify JSON?',
+                'answer' => 'Bisa. Atur Mode ke Minify untuk menghapus semua spasi.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak valid',
+            'location' => 'baris :line, kolom :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Online - Jelajahi JSON sebagai Tree',
+        'description' => 'Lihat JSON sebagai tree yang bisa dilipat. Cari key dan value, lalu salin path dari node mana pun.',
+        'faq' => [
+            [
+                'question' => 'Apakah JSON saya dikirim ke server?',
+                'answer' => 'Tidak. JSON diurai dan ditampilkan sebagai tree sepenuhnya di browser Anda.',
+            ],
+            [
+                'question' => 'Bagaimana cara mendapatkan path ke sebuah value?',
+                'answer' => 'Klik baris mana pun di tree. Path-nya, misalnya $.users[0].name, akan muncul di bawah tree beserta tombol untuk menyalinnya.',
+            ],
+            [
+                'question' => 'Bisakah membuka file besar?',
+                'answer' => 'Bisa. Awalnya hanya level teratas yang ditampilkan, dan level yang lebih dalam ditampilkan saat Anda membukanya, sehingga dokumen besar tetap cepat.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak valid',
+            'location' => 'baris :line, kolom :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'Formatter XML',
+        'title' => 'Formatter & Beautifier XML Online',
+        'description' => 'Rapikan dan validasi XML dengan indentasi pilihan Anda.',
+        'faq' => [
+            [
+                'question' => 'Apakah alat ini memvalidasi XML saya?',
+                'answer' => 'Ya. Parser XML browser Anda memeriksa dokumen dan melaporkan error pertama.',
+            ],
+            [
+                'question' => 'Apakah komentar dan CDATA tetap dipertahankan?',
+                'answer' => 'Ya. Komentar, bagian CDATA, dan processing instruction dipertahankan apa adanya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML tidak valid',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'Formatter SQL',
+        'title' => 'Formatter & Beautifier SQL Online',
+        'description' => 'Format query SQL untuk MySQL, PostgreSQL, SQLite, SQL Server, dan Oracle.',
+        'faq' => [
+            [
+                'question' => 'Dialek SQL apa saja yang didukung?',
+                'answer' => 'SQL standar, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL), dan Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Apakah query saya dijalankan?',
+                'answer' => 'Tidak. Query hanya diformat ulang di browser Anda dan tidak pernah dijalankan.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tidak dapat memformat SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'Beautifier HTML, CSS & JS',
+        'title' => 'Beautifier HTML, CSS & JavaScript Online',
+        'description' => 'Rapikan kode HTML, CSS, dan JavaScript yang di-minify atau berantakan.',
+        'faq' => [
+            [
+                'question' => 'Bisakah alat ini mengembalikan kode yang di-minify?',
+                'answer' => 'Ya. Tempel kode yang sudah di-minify dan kode akan diindentasi ulang menjadi baris-baris yang mudah dibaca.',
+            ],
+            [
+                'question' => 'Apakah ini mengubah cara kerja kode saya?',
+                'answer' => 'Tidak. Hanya spasi dan jeda baris yang berubah.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Konverter JSON, YAML, XML & CSV',
+        'title' => 'Konversi JSON ke YAML, XML, CSV, atau TOML Online',
+        'description' => 'Konversi data antara JSON, YAML, XML, CSV, dan TOML ke arah mana pun.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana objek bertingkat ditulis ke CSV?',
+                'answer' => 'Setiap baris harus berupa objek. Nilai bertingkat ditulis sebagai teks JSON di dalam selnya.',
+            ],
+            [
+                'question' => 'Bagaimana XML dipetakan ke JSON?',
+                'answer' => 'Atribut menjadi kunci yang diawali @, elemen yang berulang menjadi array, dan teks campuran dimasukkan ke #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Input tidak valid',
+            'xml_unsupported' => 'Input XML memerlukan browser yang mendukung DOMParser.',
+            'csv_needs_rows' => 'Output CSV memerlukan daftar objek, misalnya [{"id": 1}].',
+            'row' => 'baris :row',
+            'toml_needs_table' => 'Output TOML memerlukan objek JSON di tingkat teratas, misalnya {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown ke HTML',
+        'title' => 'Konverter Markdown ke HTML dengan Pratinjau Langsung',
+        'description' => 'Konversi Markdown versi GitHub ke HTML dan lihat pratinjau hasilnya.',
+        'faq' => [
+            [
+                'question' => 'Versi Markdown apa yang digunakan?',
+                'answer' => 'GitHub Flavored Markdown, termasuk tabel, daftar tugas, dan blok kode berpagar.',
+            ],
+            [
+                'question' => 'Apakah pratinjaunya aman?',
+                'answer' => 'Ya. Pratinjau ditampilkan dalam sandbox sehingga skrip tidak dapat berjalan.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML ke Markdown',
+        'title' => 'Konverter HTML ke Markdown Online',
+        'description' => 'Konversi HTML menjadi CommonMark atau GitHub Flavored Markdown yang rapi langsung di browser Anda.',
+        'faq' => [
+            [
+                'question' => 'Apa perbedaan antara CommonMark dan GFM?',
+                'answer' => 'CommonMark adalah standar Markdown yang ketat. GitHub Flavored Markdown dibangun di atasnya dengan tambahan tabel, coretan, dan daftar tugas. Dalam mode CommonMark, tabel dan coretan dipertahankan sebagai HTML, yang memang diizinkan oleh CommonMark.',
+            ],
+            [
+                'question' => 'Apakah skrip dan style ikut dikonversi?',
+                'answer' => 'Tidak. Elemen script, style, dan form dihapus karena Markdown tidak memiliki padanannya.',
+            ],
+            [
+                'question' => 'Bisakah saya mengonversi Markdown kembali ke HTML?',
+                'answer' => 'Bisa. Gunakan konverter Markdown ke HTML, yang juga menampilkan pratinjau langsung.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Konverter Unix Timestamp',
+        'title' => 'Konverter Unix Timestamp ke Tanggal',
+        'description' => 'Konversi Unix timestamp ke tanggal dan tanggal ke timestamp, dalam UTC dan zona waktu Anda.',
+        'faq' => [
+            [
+                'question' => 'Detik atau milidetik?',
+                'answer' => 'Keduanya. Angka dengan 12 digit atau lebih dibaca sebagai milidetik.',
+            ],
+            [
+                'question' => 'Format tanggal apa saja yang bisa saya masukkan?',
+                'answer' => 'ISO 8601 seperti 2026-01-31T09:00:00Z, serta sebagian besar format tanggal umum.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Masukkan Unix timestamp atau tanggal.',
+            'unix_seconds' => 'Detik Unix',
+            'unix_milliseconds' => 'Milidetik Unix',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Lokal (:zone)',
+            'relative' => 'Relatif',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Konverter Warna',
+        'title' => 'Konverter Warna: HEX, RGB, HSL & OKLCH',
+        'description' => 'Konversi warna antara HEX, RGB, HSL, dan OKLCH, lengkap dengan transparansi.',
+        'faq' => [
+            [
+                'question' => 'Format input apa saja yang didukung?',
+                'answer' => 'HEX (#rgb, #rrggbb, dengan alpha), rgb(), hsl(), dan oklch() dalam sintaks modern maupun sintaks koma.',
+            ],
+            [
+                'question' => 'Apa itu OKLCH?',
+                'answer' => 'Ruang warna di mana perubahan yang sama terlihat sama berbedanya di mata. Didukung oleh semua browser modern.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Warna tidak dikenali. Gunakan HEX, rgb(), hsl(), atau oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Konverter Huruf',
+        'title' => 'Konverter Huruf: camelCase, snake_case, kebab-case',
+        'description' => 'Ubah teks menjadi camelCase, PascalCase, snake_case, kebab-case, Title Case, dan lainnya.',
+        'faq' => [
+            [
+                'question' => 'Bisakah saya mengonversi banyak baris sekaligus?',
+                'answer' => 'Ya. Setiap baris dikonversi secara terpisah.',
+            ],
+            [
+                'question' => 'Apakah akronim ditangani?',
+                'answer' => 'Ya. "getUserByID" dan "HTTPResponse" dipecah menjadi kata-kata yang tepat.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Encode & Decode Base64',
+        'title' => 'Encoder & Decoder Base64 Online',
+        'description' => 'Encode teks ke Base64 atau decode Base64 ke teks, dengan dukungan penuh UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Apa itu Base64 aman-URL?',
+                'answer' => 'Menggunakan - dan _ sebagai pengganti + dan /, serta menghapus padding =, sehingga cocok untuk URL.',
+            ],
+            [
+                'question' => 'Apakah mendukung emoji dan huruf beraksen?',
+                'answer' => 'Ya. Teks di-encode sebagai UTF-8 terlebih dahulu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 tidak valid, atau hasilnya bukan teks UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'Encode & Decode URL',
+        'title' => 'Encoder & Decoder URL Online',
+        'description' => 'Lakukan percent-encoding atau decode pada URL dan nilai query string.',
+        'faq' => [
+            [
+                'question' => 'Komponen URL atau URL lengkap?',
+                'answer' => 'Komponen URL juga meng-encode karakter seperti / ? & =. URL lengkap mempertahankannya agar URL tetap berfungsi.',
+            ],
+            [
+                'question' => 'Apakah + di-decode sebagai spasi?',
+                'answer' => 'Ya, saat men-decode komponen URL, seperti pada data formulir HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Percent-encoding tidak valid pada baris :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'Decoder JWT',
+        'title' => 'Decoder JWT: Baca Klaim JSON Web Token',
+        'description' => 'Decode JSON Web Token untuk membaca header, payload, dan masa berlakunya.',
+        'faq' => [
+            [
+                'question' => 'Apakah aman menempelkan token di sini?',
+                'answer' => 'Token hanya didekode di browser Anda. Meski begitu, hindari membagikan token produksi yang masih aktif.',
+            ],
+            [
+                'question' => 'Apakah alat ini memverifikasi tanda tangan?',
+                'answer' => 'Tidak. Verifikasi memerlukan secret atau kunci publik, yang tidak boleh keluar dari server Anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT terdiri dari tiga bagian yang dipisahkan oleh titik.',
+            'invalid_part' => 'Tidak dapat mendekode :part.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Klaim waktu',
+            'issued_at' => 'Diterbitkan pada',
+            'not_before' => 'Tidak berlaku sebelum',
+            'expires_at' => 'Kedaluwarsa pada',
+            'expired' => 'kedaluwarsa',
+            'not_expired' => 'masih berlaku',
+            'signature_note' => 'Tanda tangan tidak diverifikasi: verifikasi memerlukan secret atau kunci publik.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Generator UUID & ULID',
+        'title' => 'Generator UUID v4, UUID v7 & ULID',
+        'description' => 'Buat nilai UUID v4 acak, UUID v7 berurutan waktu, dan ULID secara massal.',
+        'faq' => [
+            [
+                'question' => 'Versi mana yang sebaiknya saya gunakan?',
+                'answer' => 'UUID v7 dan ULID terurut berdasarkan waktu pembuatan, cocok untuk kunci database. UUID v4 sepenuhnya acak.',
+            ],
+            [
+                'question' => 'Apakah hasilnya cukup acak?',
+                'answer' => 'Ya. Alat ini menggunakan generator angka acak yang aman secara kriptografis dari browser Anda.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Generator Hash',
+        'title' => 'Generator Hash MD5, SHA-1, SHA-256 & SHA-512',
+        'description' => 'Buat hash MD5, SHA-1, SHA-256, SHA-384, dan SHA-512 dari teks apa pun.',
+        'faq' => [
+            [
+                'question' => 'Bisakah saya meng-hash kata sandi dengan alat ini?',
+                'answer' => 'Jangan simpan kata sandi sebagai hash biasa. Gunakan bcrypt atau Argon2 di server Anda.',
+            ],
+            [
+                'question' => 'Apakah MD5 masih aman?',
+                'answer' => 'Hanya untuk checksum. MD5 dan SHA-1 sudah tidak aman untuk keperluan keamanan.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hash SHA memerlukan koneksi aman (HTTPS). Buka halaman ini melalui HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Penghitung Kata & Karakter',
+        'title' => 'Penghitung Kata & Penghitung Karakter Online',
+        'description' => 'Hitung kata, karakter, kalimat, paragraf, dan waktu baca dalam bahasa apa pun.',
+        'faq' => [
+            [
+                'question' => 'Apakah alat ini bisa menghitung kata bahasa Jepang atau Mandarin?',
+                'answer' => 'Ya. Kata dideteksi dengan pemisah teks berbasis bahasa dari browser Anda.',
+            ],
+            [
+                'question' => 'Bagaimana waktu baca dihitung?',
+                'answer' => 'Dengan kecepatan 200 kata per menit, dibulatkan ke atas.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Kata',
+            'characters' => 'Karakter',
+            'characters_no_spaces' => 'Karakter tanpa spasi',
+            'sentences' => 'Kalimat',
+            'paragraphs' => 'Paragraf',
+            'lines' => 'Baris',
+            'reading_time' => 'Waktu baca',
+            'minutes' => ':count menit',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Penampil XML',
+        'title' => 'Penampil XML Online - Jelajahi XML sebagai Pohon',
+        'description' => 'Lihat XML sebagai pohon yang bisa diciutkan, lengkap dengan atribut, pencarian, dan jalur node. Juga bisa memformat dan memvalidasi.',
+        'faq' => [
+            [
+                'question' => 'Apakah XML saya dikirim ke server?',
+                'answer' => 'Tidak. XML diurai dan ditampilkan sebagai pohon di browser Anda.',
+            ],
+            [
+                'question' => 'Bagaimana atribut ditampilkan?',
+                'answer' => 'Atribut muncul sebagai kunci yang diawali @, misalnya @id. Teks yang bercampur dengan elemen anak muncul sebagai #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML tidak valid',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Penampil HTML',
+        'title' => 'Penampil HTML Online - Pratinjau & Rapikan HTML',
+        'description' => 'Tempel HTML untuk melihat hasil render-nya dan mendapatkan indentasi yang rapi. Skrip diblokir, jadi pratinjau aman.',
+        'faq' => [
+            [
+                'question' => 'Apakah JavaScript di HTML saya dijalankan?',
+                'answer' => 'Tidak. Pratinjau berada di frame sandbox dengan skrip dinonaktifkan, sehingga kode yang ditempel tidak bisa berjalan atau mengakses halaman ini.',
+            ],
+            [
+                'question' => 'Apakah HTML saya diunggah?',
+                'answer' => 'Tidak. Pemformatan dan pratinjau sama-sama berlangsung di browser Anda.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Validator CSS',
+        'title' => 'Validator CSS Online - Cek Error pada CSS',
+        'description' => 'Temukan properti tak dikenal, nilai tidak valid, selector yang salah, dan kurung kurawal yang tidak ditutup, lengkap dengan nomor baris.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana validator menentukan apa yang valid?',
+                'answer' => 'Validator bertanya pada mesin CSS browser Anda. Properti atau nilai yang tidak didukung browser Anda akan dilaporkan, sehingga hasilnya mengikuti browser modern.',
+            ],
+            [
+                'question' => 'Mengapa properti dengan prefiks vendor ditandai?',
+                'answer' => 'Prefiks seperti -moz- hanya berfungsi di satu browser. Jika browser Anda saat ini tidak mengenalinya, properti itu dicantumkan agar Anda bisa memeriksa apakah masih diperlukan.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak dapat memeriksa CSS.',
+            'missing_colon' => 'Seharusnya "properti: nilai" tetapi ditemukan ":text"',
+            'empty_value' => '":property" tidak memiliki nilai',
+            'unknown_property' => 'Properti tidak dikenal ":property"',
+            'unknown_vendor_property' => 'Properti dengan prefiks vendor ":property" tidak didukung oleh browser ini',
+            'invalid_value' => 'Nilai tidak valid untuk ":property": :value',
+            'unknown_at_rule' => 'At-rule tidak dikenal :name',
+            'missing_selector' => 'Sebuah aturan tidak memiliki selector',
+            'invalid_selector' => 'Selector tidak valid ":selector"',
+            'unexpected_brace' => '"}" tak terduga tanpa blok yang terbuka',
+            'unexpected_text' => 'Teks tak terduga ":text"',
+            'unclosed_block' => 'Blok yang dibuka di sini tidak pernah ditutup',
+            'valid' => 'Tidak ada error ditemukan.',
+            'summary' => ':rules aturan dan :declarations deklarasi telah diperiksa.',
+            'found' => 'Ditemukan :count masalah',
+            'line' => 'Baris :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel ke Tabel HTML',
+        'title' => 'Konverter Excel ke Tabel HTML Online',
+        'description' => 'Tempel sel dari Excel atau Google Sheets, atau CSV, lalu dapatkan tabel HTML yang rapi dengan pratinjau langsung.',
+        'faq' => [
+            [
+                'question' => 'Bisakah saya mengunggah file .xlsx?',
+                'answer' => 'Tidak secara langsung. Pilih sel di Excel, salin, lalu tempel di sini. Anda juga bisa membuka file CSV.',
+            ],
+            [
+                'question' => 'Apakah HTML-nya di-escape?',
+                'answer' => 'Ya. Karakter seperti < dan & di sel Anda di-escape, sehingga tabel menampilkan persis apa yang Anda tempel.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tidak ada baris ditemukan',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Konverter Basis Bilangan',
+        'title' => 'Konverter Hex ke Desimal, Desimal ke Hex & Biner',
+        'description' => 'Konversi bilangan antara desimal, heksadesimal, biner, dan oktal. Mendukung bilangan yang sangat besar dan negatif.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana alat ini tahu basis yang saya ketik?',
+                'answer' => 'Gunakan awalan: 0x untuk hex, 0b untuk biner, 0o untuk oktal. Tanpa awalan, hanya angka berarti desimal dan huruf A-F berarti hex. Anda juga bisa memilih basis di Dari.',
+            ],
+            [
+                'question' => 'Apakah ada batas ukuran?',
+                'answer' => 'Praktis tidak ada batas. Bilangan diproses sebagai bilangan bulat besar, sehingga setiap digit tetap utuh.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan bilangan yang valid: :value',
+            'decimal' => 'Desimal',
+            'hex' => 'Heksadesimal',
+            'binary' => 'Biner',
+            'octal' => 'Oktal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Konverter REM ke PX',
+        'title' => 'Konverter REM ke PX & PX ke REM',
+        'description' => 'Konversi rem ke px dan px ke rem dengan ukuran font dasar apa pun. Berfungsi untuk satu nilai maupun seluruh blok CSS.',
+        'faq' => [
+            [
+                'question' => 'Ukuran font dasar berapa yang sebaiknya saya gunakan?',
+                'answer' => 'Browser menggunakan 16px secara default, jadi 1rem = 16px. Ubah jika situs Anda menetapkan ukuran font berbeda pada elemen html.',
+            ],
+            [
+                'question' => 'Bisakah saya menempelkan CSS?',
+                'answer' => 'Ya. Setiap nilai rem (atau nilai px, saat mengonversi ke arah sebaliknya) dalam teks akan dikonversi dan sisanya tetap dipertahankan.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Ukuran font dasar harus lebih besar dari 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Generator Gradasi Warna',
+        'title' => 'Generator Shade, Tint & Tone Warna dari HEX',
+        'description' => 'Buat tint, shade, dan tone dari warna HEX, RGB, atau HSL apa pun dengan langkah 10%. Klik contoh warna untuk menyalinnya.',
+        'faq' => [
+            [
+                'question' => 'Apa perbedaan antara tint, shade, dan tone?',
+                'answer' => 'Tint menambahkan putih, shade menambahkan hitam, dan tone menambahkan abu-abu. Setiap baris bergerak dari warna Anda ke campuran murni dengan langkah 10%.',
+            ],
+            [
+                'question' => 'Format warna apa saja yang bisa saya masukkan?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl(), dan oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan warna yang valid. Coba #3b82f6, rgb(59 130 246) atau hsl(217 91% 60%).',
+            'tints' => 'Tint',
+            'shades' => 'Shade',
+            'tones' => 'Tone',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Gambar ke Base64',
+        'title' => 'Konverter Gambar ke Base64 Online',
+        'description' => 'Ubah gambar menjadi data URL Base64, latar belakang CSS, tag img HTML, atau Markdown. Bisa dipakai offline.',
+        'faq' => [
+            [
+                'question' => 'Apakah gambar saya diunggah?',
+                'answer' => 'Tidak. File dibaca oleh browser Anda dan tidak pernah meninggalkan perangkat Anda.',
+            ],
+            [
+                'question' => 'Kapan sebaiknya gambar disematkan sebagai Base64?',
+                'answer' => 'Untuk ikon dan gambar kecil, agar menghemat satu request. Base64 sekitar sepertiga lebih besar dari file aslinya, jadi tetap gunakan file biasa untuk gambar besar.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'File ini tidak dapat dibaca sebagai gambar',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 ke Gambar',
+        'title' => 'Dekoder Base64 ke Gambar Online',
+        'description' => 'Tempel Base64 atau data URL untuk melihat pratinjau gambar, mengetahui ukurannya, dan mengunduhnya sebagai file.',
+        'faq' => [
+            [
+                'question' => 'Apakah saya perlu awalan data:image/...?',
+                'answer' => 'Tidak. Base64 biasa juga bisa. Jenis gambar dideteksi dari byte pertama file.',
+            ],
+            [
+                'question' => 'Format apa saja yang didukung?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO, dan AVIF, selama browser Anda dapat menampilkannya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ini bukan Base64 yang valid',
+            'not_image' => 'Base64 ini tidak berisi gambar yang dapat ditampilkan browser Anda',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Biner ke Teks',
+        'title' => 'Konverter Biner ke Teks & ASCII Online',
+        'description' => 'Ubah kode ASCII biner, heksadesimal, oktal, atau desimal menjadi teks dan sebaliknya. Mendukung UTF-8 dan emoji.',
+        'faq' => [
+            [
+                'question' => 'Apa fungsi format Desimal?',
+                'answer' => 'Format ini membaca dan menulis kode karakter, misalnya 72 105 untuk "Hi". Kode ini adalah kode ASCII untuk teks bahasa Inggris dan code point Unicode untuk karakter lainnya.',
+            ],
+            [
+                'question' => 'Apakah perlu spasi di antara byte?',
+                'answer' => 'Tidak. Deretan panjang seperti 0100100001101001 otomatis dipecah menjadi byte 8-bit.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" tidak valid untuk format ini',
+            'byte_range' => '":token" lebih besar dari satu byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Enkripsi & Dekripsi Teks',
+        'title' => 'Enkripsi dan Dekripsi Teks Online dengan AES-256',
+        'description' => 'Enkripsi teks dengan kata sandi menggunakan AES-256-GCM, lalu dekripsi dengan kata sandi yang sama.',
+        'faq' => [
+            [
+                'question' => 'Seberapa kuat enkripsinya?',
+                'answer' => 'Alat ini menggunakan AES-256-GCM. Kuncinya dibuat dari kata sandi Anda dengan PBKDF2-SHA-256, 250.000 putaran, dan salt acak, jadi kata sandi yang panjang adalah yang paling penting.',
+            ],
+            [
+                'question' => 'Mengapa hasilnya berbeda setiap kali?',
+                'answer' => 'Salt dan IV acak yang baru digunakan setiap kali, sehingga teks yang sama tidak pernah menghasilkan enkripsi yang sama. Semua hasil tersebut tetap bisa didekripsi.',
+            ],
+            [
+                'question' => 'Bisakah saya mendekripsi teks dari alat lain?',
+                'answer' => 'Hanya teks yang dibuat oleh alat ini. Alat lain menggunakan format yang berbeda.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak mendukung enkripsi di sini. Gunakan halaman aman (https).',
+            'password_required' => 'Masukkan kata sandi',
+            'invalid' => 'Ini bukan teks yang dienkripsi oleh alat ini',
+            'wrong_password' => 'Kata sandi salah, atau teksnya telah diubah',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Generator Emoji Acak',
+        'title' => 'Generator Emoji Acak - Pilih Emoji Secara Acak',
+        'description' => 'Dapatkan emoji acak dari semua kategori atau hanya smiley, hewan, makanan, bendera, dan lainnya.',
+        'faq' => [
+            [
+                'question' => 'Apakah pilihannya benar-benar acak?',
+                'answer' => 'Ya. Pilihan dibuat dengan generator angka acak aman dari browser Anda.',
+            ],
+            [
+                'question' => 'Mengapa beberapa emoji terlihat berbeda?',
+                'answer' => 'Setiap sistem menampilkan emoji dengan fonnya sendiri, sehingga tampilannya sedikit berbeda di Apple, Android, dan Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Angka ke Kata',
+        'title' => 'Konverter Angka ke Kata Online',
+        'description' => 'Ubah angka menjadi kata (terbilang) dalam bahasa Inggris, Spanyol, Vietnam, atau Jepang, termasuk desimal.',
+        'faq' => [
+            [
+                'question' => 'Seberapa besar angka yang bisa diubah?',
+                'answer' => 'Hingga 30 digit, dengan jumlah desimal berapa pun.',
+            ],
+            [
+                'question' => 'Bagaimana desimal dibaca?',
+                'answer' => 'Digit demi digit setelah titik desimal, misalnya "three point one four" untuk 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'too_large' => 'Angka maksimal terdiri dari :digits digit',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Validator TOML',
+        'title' => 'Validator TOML Online - Periksa Sintaks TOML',
+        'description' => 'Periksa file TOML seperti Cargo.toml atau pyproject.toml dari kesalahan sintaks, lengkap dengan baris dan kolom yang tepat.',
+        'faq' => [
+            [
+                'question' => 'Versi TOML mana yang didukung?',
+                'answer' => 'TOML 1.0, versi terkini yang digunakan oleh Cargo, Poetry, uv, dan sebagian besar alat lainnya.',
+            ],
+            [
+                'question' => 'Apakah file saya diunggah?',
+                'answer' => 'Tidak. File diurai di browser Anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML tidak valid',
+            'location' => 'baris :line, kolom :column',
+            'valid' => 'TOML valid.',
+            'summary' => ':tables tabel dan :keys kunci.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Validator JavaScript',
+        'title' => 'Validator JavaScript Online - Periksa Sintaks JS',
+        'description' => 'Temukan kesalahan sintaks JavaScript beserta baris dan kolom yang tepat. Kode Anda hanya diurai, tidak pernah dijalankan.',
+        'faq' => [
+            [
+                'question' => 'Apakah kode saya dijalankan?',
+                'answer' => 'Tidak. Kode hanya diurai dengan parser acorn, sehingga tidak ada yang dieksekusi.',
+            ],
+            [
+                'question' => 'Apakah alat ini memeriksa bug atau gaya penulisan?',
+                'answer' => 'Tidak. Alat ini hanya memeriksa sintaks: kurung, koma, kata kunci, dan sebagainya. Linter seperti ESLint dapat menemukan bug dan masalah gaya penulisan.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript tidak valid',
+            'location' => 'baris :line, kolom :column',
+            'valid' => 'Tidak ditemukan kesalahan sintaks.',
+            'summary' => 'Diurai sebagai :type dengan :statements pernyataan tingkat atas.',
+            'module' => 'modul',
+            'script' => 'skrip',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua Beautifier',
+        'title' => 'Lua Beautifier & Formatter Online',
+        'description' => 'Rapikan kode Lua dengan indentasi dan spasi yang konsisten. Menggunakan StyLua, formatter Lua yang populer.',
+        'faq' => [
+            [
+                'question' => 'Versi Lua mana saja yang didukung?',
+                'answer' => 'Lua 5.1 hingga 5.4 dan Luau (Roblox).',
+            ],
+            [
+                'question' => 'Apakah kode saya diunggah?',
+                'answer' => 'Tidak. StyLua berjalan di browser Anda sebagai WebAssembly, jadi kode tetap berada di perangkat Anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Tidak dapat memformat Lua',
+            'location' => 'baris :line, kolom :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Konverter JSON ke JSONL',
+        'title' => 'Konverter JSON ke JSONL (JSON Lines) Online',
+        'description' => 'Ubah array JSON menjadi JSON Lines, satu objek per baris, atau ubah JSONL kembali menjadi array JSON.',
+        'faq' => [
+            [
+                'question' => 'Apa itu JSONL?',
+                'answer' => 'JSON Lines adalah format teks dengan satu nilai JSON per baris. Format ini digunakan untuk log, ekspor data, dan dataset machine learning karena dapat dibaca baris demi baris.',
+            ],
+            [
+                'question' => 'Bagaimana jika JSON saya bukan array?',
+                'answer' => 'Satu objek akan menjadi satu baris.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak valid',
+            'location' => 'baris :line, kolom :column',
+            'invalid_line' => 'JSON tidak valid pada baris :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Konverter TOML ke JSON',
+        'title' => 'Konverter TOML ke JSON Online',
+        'description' => 'Konversi file konfigurasi TOML ke JSON. Tabel, array tabel, dan tanggal semuanya didukung.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana tanggal TOML dikonversi?',
+                'answer' => 'Tanggal dan waktu menjadi string ISO 8601, karena JSON tidak memiliki tipe tanggal.',
+            ],
+            [
+                'question' => 'Apakah file saya diunggah?',
+                'answer' => 'Tidak. Konversi berjalan di browser Anda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML tidak valid',
+            'location' => 'baris :line, kolom :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Konverter JSON ke TOML',
+        'title' => 'Konverter JSON ke TOML Online',
+        'description' => 'Konversi JSON ke TOML untuk file konfigurasi. Objek bersarang menjadi tabel.',
+        'faq' => [
+            [
+                'question' => 'Apa yang terjadi pada nilai null?',
+                'answer' => 'TOML tidak memiliki null, jadi kunci dengan nilai null akan dihilangkan.',
+            ],
+            [
+                'question' => 'Mengapa JSON harus berupa objek?',
+                'answer' => 'Dokumen TOML selalu berupa tabel kunci, jadi tingkat teratas JSON harus berupa objek, bukan array atau nilai tunggal.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON tidak valid',
+            'location' => 'baris :line, kolom :column',
+            'needs_object' => 'Tingkat teratas harus berupa objek JSON, misalnya {"name": "app"}.',
+            'cannot_convert' => 'Tidak dapat dikonversi ke TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Konverter HTML ke JSX',
+        'title' => 'Konverter HTML ke JSX untuk React',
+        'description' => 'Ubah HTML menjadi JSX untuk React: className, htmlFor, objek style, atribut camelCase, dan tag self-closing.',
+        'faq' => [
+            [
+                'question' => 'Apa saja yang diubah?',
+                'answer' => 'class menjadi className, for menjadi htmlFor, style inline menjadi objek, atribut seperti tabindex menjadi camelCase, tag void ditutup sendiri (self-closing), dan komentar menjadi komentar JSX.',
+            ],
+            [
+                'question' => 'Apakah HTML-nya dijalankan?',
+                'answer' => 'Tidak. HTML diurai di dalam template inert, sehingga skrip dan event handler tidak pernah dijalankan.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Generator Tabel Markdown',
+        'title' => 'Generator Tabel Markdown dari Excel atau CSV',
+        'description' => 'Tempel sel dari Excel, Google Sheets, atau CSV dan dapatkan tabel Markdown yang rapi.',
+        'faq' => [
+            [
+                'question' => 'Di mana tabel ini bisa digunakan?',
+                'answer' => 'Di GitHub, GitLab, Notion, Obsidian, dan di mana saja yang mendukung tabel Markdown versi GitHub (GitHub-flavored Markdown).',
+            ],
+            [
+                'question' => 'Bagaimana dengan karakter | di dalam sel?',
+                'answer' => 'Karakter tersebut di-escape menjadi \\| agar tidak merusak tabel.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tidak ada baris yang ditemukan',
+            'column' => 'Kolom :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Generator Tabel LaTeX',
+        'title' => 'Generator Tabel LaTeX dari Excel atau CSV',
+        'description' => 'Tempel sel dari spreadsheet atau CSV dan dapatkan tabular LaTeX, dengan karakter khusus yang sudah di-escape.',
+        'faq' => [
+            [
+                'question' => 'Apakah karakter khusus ditangani?',
+                'answer' => 'Ya. Karakter seperti &, %, $, # dan _ di-escape agar tabel dapat dikompilasi.',
+            ],
+            [
+                'question' => 'Bisakah saya menghapus garis tepi?',
+                'answer' => 'Ya. Matikan Garis Tepi untuk tabel yang bersih dengan satu garis di bawah header.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tidak ada baris yang ditemukan',
+            'caption' => 'Keterangan tabel',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Konverter Inci ke Piksel',
+        'title' => 'Konverter Inci ke Piksel (dan Piksel ke Inci)',
+        'description' => 'Ubah inci ke piksel dan sebaliknya dengan DPI berapa pun, untuk layar, cetak, dan ukuran gambar.',
+        'faq' => [
+            [
+                'question' => 'DPI berapa yang sebaiknya saya gunakan?',
+                'answer' => '96 untuk CSS dan sebagian besar layar, 72 untuk Mac lama dan beberapa aplikasi desain, serta 300 untuk cetak.',
+            ],
+            [
+                'question' => 'Bisakah saya mengonversi banyak nilai sekaligus?',
+                'answer' => 'Ya. Masukkan satu nilai per baris.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI harus lebih besar dari 0',
+            'invalid' => 'Bukan angka: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Konverter Angka Romawi',
+        'title' => 'Konverter Angka Romawi & Konverter Tanggal untuk Tato',
+        'description' => 'Ubah angka menjadi angka Romawi dan sebaliknya, serta ubah tanggal menjadi angka Romawi untuk tato dan ukiran.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menulis tanggal dalam angka Romawi?',
+                'answer' => 'Masukkan dengan titik, garis miring, atau tanda hubung, misalnya 12.25.2020. Setiap bagian dikonversi dan pemisahnya dipertahankan: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Berapa angka terbesarnya?',
+                'answer' => '3999 (MMMCMXCIX), angka terbesar dalam angka Romawi standar.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value di luar jangkauan. Angka Romawi berkisar dari 1 hingga 3999.',
+            'invalid' => 'Bukan angka atau angka Romawi: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Kalkulator Kecepatan Putar',
+        'title' => 'Kalkulator Kecepatan Putar untuk Video & Podcast',
+        'description' => 'Cari tahu berapa lama durasi video, kursus, atau podcast pada kecepatan 1,25×, 1,5×, 2×, atau kecepatan lainnya.',
+        'faq' => [
+            [
+                'question' => 'Format waktu apa saja yang bisa saya masukkan?',
+                'answer' => '1:23:45, 23:45, jumlah detik, atau 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Bisakah saya menjumlahkan durasi playlist?',
+                'answer' => 'Masukkan satu durasi per baris untuk melihat masing-masing durasi pada kecepatan baru.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan durasi: :value',
+            'saves' => 'hemat :time',
+            'adds' => 'tambah :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'String Multibaris JSON',
+        'title' => 'Konverter String Multibaris JSON - Escape Teks untuk JSON',
+        'description' => 'Ubah teks multibaris menjadi string JSON dengan \\n dan tanda kutip yang di-escape, atau ubah kembali string JSON menjadi teks.',
+        'faq' => [
+            [
+                'question' => 'Mengapa string JSON tidak bisa terdiri dari beberapa baris?',
+                'answer' => 'JSON tidak mengizinkan baris baru mentah di dalam string. Baris baru harus ditulis sebagai \\n, dan tanda kutip sebagai \\".',
+            ],
+            [
+                'question' => 'Bisakah saya mengubahnya kembali?',
+                'answer' => 'Bisa. Pilih Decode, atau tekan Tukar, untuk mengubah string JSON kembali menjadi teks biasa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ini bukan string JSON yang valid',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Multibaris ke Satu Baris',
+        'title' => 'Konverter Multibaris ke Satu Baris - Gabungkan Baris Online',
+        'description' => 'Gabungkan beberapa baris menjadi satu baris dengan spasi, koma, atau pemisah apa pun.',
+        'faq' => [
+            [
+                'question' => 'Bisakah saya membuat daftar yang dipisahkan koma?',
+                'answer' => 'Bisa. Pilih Koma atau Koma + spasi sebagai pemisah.',
+            ],
+            [
+                'question' => 'Apa fungsi Rapikan baris?',
+                'answer' => 'Fitur ini menghapus spasi di awal dan akhir setiap baris serta membuang baris kosong.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Generator Teks Kecil',
+        'title' => 'Generator Teks Kecil - Teks ᴋᴇᴄɪʟ, Superscript & Subscript',
+        'description' => 'Buat teks kecil dengan huruf kapital kecil, superscript, dan subscript yang bisa ditempel di mana saja.',
+        'faq' => [
+            [
+                'question' => 'Mengapa beberapa huruf tetap normal?',
+                'answer' => 'Unicode tidak memiliki versi kecil untuk setiap huruf, terutama untuk subscript. Huruf-huruf tersebut dibiarkan apa adanya.',
+            ],
+            [
+                'question' => 'Di mana saya bisa menggunakannya?',
+                'answer' => 'Di bio media sosial, nama pengguna, chat, dan dokumen. Ini adalah teks Unicode biasa, bukan font.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Kapital kecil',
+            'superscript' => 'Superscript',
+            'subscript' => 'Subscript',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Generator Teks Vertikal',
+        'title' => 'Generator Teks Vertikal - Tulis Teks dari Atas ke Bawah',
+        'description' => 'Tulis teks secara vertikal, dari atas ke bawah. Setiap baris menjadi satu kolom, dari kiri ke kanan atau kanan ke kiri.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara membuat beberapa kolom?',
+                'answer' => 'Tulis setiap kolom di baris input tersendiri.',
+            ],
+            [
+                'question' => 'Apakah bisa digunakan untuk bahasa Jepang dan Mandarin?',
+                'answer' => 'Ya. Pilih Kanan ke kiri untuk tata letak vertikal tradisional.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Generator Teks Glitch',
+        'title' => 'Generator Teks Glitch - Teks Zalgo Seram',
+        'description' => 'Ubah teks menjadi teks glitch (Zalgo) yang seram dengan tanda Unicode bertumpuk. Salin dan tempel di mana saja.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara kerja teks glitch?',
+                'answer' => 'Tanda gabung (combining mark) Unicode ditambahkan di atas, di tengah, dan di bawah setiap huruf. Tanda-tanda ini bertumpuk dan meluber ke baris di sekitarnya.',
+            ],
+            [
+                'question' => 'Apakah akan tampil di mana saja?',
+                'answer' => 'Sebagian besar aplikasi menampilkannya, tetapi beberapa situs membatasi atau menghapus tanda gabung. Gunakan intensitas Rendah untuk hasil terbaik.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Skor Keterbacaan',
+        'title' => 'Kalkulator Flesch-Kincaid Grade Level & Keterbacaan',
+        'description' => 'Dapatkan skor Flesch Reading Ease dan Flesch-Kincaid Grade Level untuk teks bahasa Inggris.',
+        'faq' => [
+            [
+                'question' => 'Berapa skor yang bagus?',
+                'answer' => 'Untuk pembaca umum, targetkan Reading Ease 60 atau lebih, atau grade level 8 atau kurang.',
+            ],
+            [
+                'question' => 'Apakah bisa digunakan untuk bahasa lain?',
+                'answer' => 'Rumusnya dibuat untuk bahasa Inggris. Hasil untuk bahasa lain tidak dapat diandalkan.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Masukkan teks bahasa Inggris',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid Grade Level',
+            'sentences' => 'Kalimat',
+            'words' => 'Kata',
+            'syllables' => 'Suku kata',
+            'words_per_sentence' => 'Kata per kalimat',
+            'syllables_per_word' => 'Suku kata per kata',
+            'very_easy' => 'Sangat mudah',
+            'easy' => 'Mudah',
+            'fairly_easy' => 'Cukup mudah',
+            'standard' => 'Bahasa Inggris sederhana',
+            'fairly_difficult' => 'Cukup sulit',
+            'difficult' => 'Sulit',
+            'very_difficult' => 'Sangat sulit',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Generator Warna Acak',
+        'title' => 'Generator Warna Acak - HEX, RGB & HSL',
+        'description' => 'Buat warna acak dalam format HEX, RGB, atau HSL, dari warna apa saja atau hanya nada pastel, cerah, atau gelap.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana warna dipilih?',
+                'answer' => 'Hue, saturasi, dan kecerahan dipilih secara acak dalam rentang nada yang Anda pilih.',
+            ],
+            [
+                'question' => 'Bisakah saya menyalin satu warna?',
+                'answer' => 'Ya. Klik contoh warna untuk menyalin nilainya.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Generator Kata Sandi Mudah Diingat',
+        'title' => 'Generator Kata Sandi Mudah Diingat - Frasa Sandi Acak',
+        'description' => 'Buat kata sandi kuat dari kata-kata acak yang mudah diingat dan diketik.',
+        'faq' => [
+            [
+                'question' => 'Apakah kata sandi ini aman?',
+                'answer' => 'Ya, jika cukup panjang. Setiap kata menambah sekitar 8,8 bit keacakan; 5 kata dengan angka menghasilkan sekitar 51 bit. Gunakan 6 kata atau lebih untuk akun penting.',
+            ],
+            [
+                'question' => 'Apakah kata sandi dikirim ke suatu tempat?',
+                'answer' => 'Tidak. Kata sandi dibuat di browser Anda dengan generator angka acak yang aman.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Setiap kata sandi memiliki sekitar :bits bit keacakan.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Generator Username',
+        'title' => 'Generator Username Acak untuk Game & Twitch',
+        'description' => 'Buat username unik untuk game, Twitch, media sosial, atau akun uji coba.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana nama dibuat?',
+                'answer' => 'Kata sifat dan kata benda acak digabungkan, dengan angka opsional agar lebih unik.',
+            ],
+            [
+                'question' => 'Apakah nama-nama ini tersedia?',
+                'answer' => 'Nama-nama ini acak, jadi periksa di situs yang ingin Anda gunakan.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Generator Ya atau Tidak',
+        'title' => 'Generator Ya atau Tidak - Penentu Keputusan Acak',
+        'description' => 'Bingung memutuskan? Dapatkan jawaban ya atau tidak secara acak, dengan opsi "mungkin".',
+        'faq' => [
+            [
+                'question' => 'Apakah jawabannya benar-benar acak?',
+                'answer' => 'Ya. Setiap jawaban memiliki peluang yang sama, dipilih dengan generator angka acak yang aman di browser Anda.',
+            ],
+            [
+                'question' => 'Bisakah menjawab mungkin?',
+                'answer' => 'Ya. Aktifkan Sertakan "Mungkin".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ya',
+            'no' => 'Tidak',
+            'maybe' => 'Mungkin',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Generator Truth or Dare',
+        'title' => 'Generator Truth or Dare - Pertanyaan & Tantangan Acak',
+        'description' => 'Dapatkan pertanyaan truth dan tantangan dare acak untuk pesta dan malam permainan. Ramah keluarga.',
+        'faq' => [
+            [
+                'question' => 'Apakah pertanyaannya ramah keluarga?',
+                'answer' => 'Ya. Semua pertanyaan dan tantangan cocok untuk teman dan keluarga.',
+            ],
+            [
+                'question' => 'Dalam bahasa apa pertanyaannya?',
+                'answer' => 'Pertanyaan dan tantangannya dalam bahasa Inggris.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Truth',
+            'dare' => 'Dare',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Tongue Twister Acak',
+        'title' => 'Generator Tongue Twister Acak',
+        'description' => 'Dapatkan tongue twister klasik bahasa Inggris secara acak untuk melatih pelafalan atau menantang teman.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menggunakannya?',
+                'answer' => 'Ucapkan masing-masing tiga kali, makin cepat setiap kali. Sangat cocok untuk latihan berbicara dan pemanasan sebelum presentasi.',
+            ],
+            [
+                'question' => 'Dalam bahasa apa tongue twister ini?',
+                'answer' => 'Ini adalah tongue twister (plesetan lidah) klasik dalam bahasa Inggris.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Generator Peribahasa Acak',
+        'title' => 'Generator Peribahasa Acak - Peribahasa Inggris',
+        'description' => 'Dapatkan peribahasa tradisional Inggris secara acak untuk inspirasi, pelajaran, atau ide menulis.',
+        'faq' => [
+            [
+                'question' => 'Dari mana asal peribahasa ini?',
+                'answer' => 'Ini adalah ungkapan tradisional Inggris yang terkenal.',
+            ],
+            [
+                'question' => 'Bisakah saya mendapatkan yang lain?',
+                'answer' => 'Ya. Klik Buat untuk peribahasa baru.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Generator Trivia Acak',
+        'title' => 'Pertanyaan Trivia Acak beserta Jawabannya',
+        'description' => 'Dapatkan pertanyaan trivia pengetahuan umum secara acak beserta jawabannya untuk kuis dan malam permainan.',
+        'faq' => [
+            [
+                'question' => 'Topik apa saja yang dicakup?',
+                'answer' => 'Sains, geografi, alam, tubuh manusia, angka, dan lainnya.',
+            ],
+            [
+                'question' => 'Pertanyaannya dalam bahasa apa?',
+                'answer' => 'Pertanyaannya dalam bahasa Inggris.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Pertanyaan',
+            'answer' => 'Jawaban',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Generator Kata Acak',
+        'title' => 'Generator Kata Acak - Kata Benda, Kata Prancis & Spanyol',
+        'description' => 'Dapatkan kata benda, kata sifat, atau kata kerja bahasa Inggris secara acak, atau kata bahasa Prancis dan Spanyol beserta artinya.',
+        'faq' => [
+            [
+                'question' => 'Untuk apa kata acak bisa digunakan?',
+                'answer' => 'Ide menggambar, ide menulis, permainan kata, nama, dan latihan bahasa.',
+            ],
+            [
+                'question' => 'Apakah kata bahasa Prancis dan Spanyol disertai terjemahan?',
+                'answer' => 'Ya. Setiap kata menampilkan artinya dalam bahasa Inggris di dalam kurung.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Generator Nama Jepang Acak',
+        'title' => 'Generator Nama Jepang Acak dengan Kanji',
+        'description' => 'Dapatkan nama Jepang acak dalam kanji beserta bacaan romaji-nya, menggunakan nama keluarga dan nama depan yang umum.',
+        'faq' => [
+            [
+                'question' => 'Apakah ini nama Jepang asli?',
+                'answer' => 'Ya. Nama-nama ini menggabungkan nama keluarga Jepang yang umum dan nama depan yang populer.',
+            ],
+            [
+                'question' => 'Mengapa nama keluarga ditulis di depan?',
+                'answer' => 'Dalam bahasa Jepang, nama keluarga ditulis lebih dulu. Romaji di dalam kurung memakai urutan nama depan lebih dulu seperti yang umum dalam bahasa Inggris.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Generator Nama Fantasi',
+        'title' => 'Generator Nama Fantasi - Nama Kurcaci, Penyihir, Vampir & D&D',
+        'description' => 'Buat nama untuk karakter fantasi: elf, kurcaci, penyihir, vampir, dragonborn, tiefling, dewa, dan lainnya.',
+        'faq' => [
+            [
+                'question' => 'Apakah namanya unik?',
+                'answer' => 'Nama dibentuk dari suku kata dan gelar, jadi Anda mendapatkan banyak kombinasi baru.',
+            ],
+            [
+                'question' => 'Bisakah saya menggunakannya di game atau buku saya?',
+                'answer' => 'Ya. Nama-nama ini dibuat secara otomatis, jadi silakan gunakan sesuka Anda.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Generator Nama Tempat',
+        'title' => 'Generator Nama Kota, Kerajaan & Sekolah Fantasi',
+        'description' => 'Buat nama kota, kerajaan, tempat terkenal, sekolah sihir dan sekolah, serta ide latar cerita.',
+        'faq' => [
+            [
+                'question' => 'Apa itu latar cerita?',
+                'answer' => 'Ide satu kalimat tentang tempat terjadinya cerita, misalnya kota terapung yang sudah seratus tahun tidak turun hujan.',
+            ],
+            [
+                'question' => 'Bolehkah saya memakai nama-nama ini di game atau buku saya?',
+                'answer' => 'Ya. Nama-nama ini dibuat secara otomatis, jadi silakan gunakan sesuka Anda.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Generator Judul Buku',
+        'title' => 'Generator Judul Buku - Fantasi, Misteri, Romansa & Fiksi Ilmiah',
+        'description' => 'Dapatkan ide judul buku untuk cerita fantasi, misteri, romansa, fiksi ilmiah, dan thriller.',
+        'faq' => [
+            [
+                'question' => 'Apakah ini judul buku sungguhan?',
+                'answer' => 'Bukan. Judul dibuat dari templat, meskipun judul pendek bisa saja kebetulan sama dengan buku yang sudah ada.',
+            ],
+            [
+                'question' => 'Bisakah saya memilih genre?',
+                'answer' => 'Ya, atau pilih Apa saja untuk campuran.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Generator Kostum Halloween',
+        'title' => 'Generator Ide Kostum Halloween Acak',
+        'description' => 'Dapatkan ide kostum Halloween acak untuk satu orang atau satu kelompok.',
+        'faq' => [
+            [
+                'question' => 'Ide seperti apa yang diberikan?',
+                'answer' => 'Sentuhan unik ditambah karakter klasik, misalnya vampir disko atau mumi mengantuk.',
+            ],
+            [
+                'question' => 'Apakah ada kostum kelompok?',
+                'answer' => 'Ya. Aktifkan Kostum kelompok untuk ide bagi teman dan keluarga.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Generator Olahraga Acak',
+        'title' => 'Generator Olahraga Acak',
+        'description' => 'Pilih olahraga acak untuk permainan, pelajaran olahraga, ide menggambar, atau mencoba hal baru.',
+        'faq' => [
+            [
+                'question' => 'Ada berapa jenis olahraga?',
+                'answer' => 'Lebih dari 60, dari panahan hingga yoga.',
+            ],
+            [
+                'question' => 'Bisakah memilih tanpa pengulangan?',
+                'answer' => 'Ya. Setiap daftar tidak pernah mengulang olahraga yang sama.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Konverter Panjang',
+        'title' => 'Konverter Panjang: Meter, Kaki, Inci, Mil & Lainnya',
+        'description' => 'Konversi satuan panjang metrik dan imperial: milimeter, sentimeter, meter, kilometer, inci, kaki, yard, mil, dan mil laut.',
+        'faq' => [
+            [
+                'question' => 'Berapa sentimeter dalam satu inci?',
+                'answer' => 'Tepat 2,54. Satu inci didefinisikan sebagai 25,4 mm sejak 1959.',
+            ],
+            [
+                'question' => 'Bisakah saya mencampur satuan dalam satu daftar?',
+                'answer' => 'Ya. Tambahkan satuan setelah angka, seperti 6 ft atau 12 in, dan baris itu akan dikonversi dari satuan tersebut.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Konverter Berat',
+        'title' => 'Konverter Berat: Kilogram, Pon, Ons, Stone & Lainnya',
+        'description' => 'Konversi berat dan massa antara gram, kilogram, ton, ons, pon, stone, ton AS dan Inggris, serta karat.',
+        'faq' => [
+            [
+                'question' => 'Berapa pon dalam satu kilogram?',
+                'answer' => 'Sekitar 2,2046. Satu pon tepat 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Apa perbedaan ton AS dan ton Inggris?',
+                'answer' => 'Ton AS (short ton) adalah 2.000 lb, sekitar 907 kg. Ton Inggris (long ton) adalah 2.240 lb, sekitar 1.016 kg. Ton metrik adalah 1.000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Konverter Volume',
+        'title' => 'Konverter Volume: Liter, Galon, Cangkir, Ons Cairan & Lainnya',
+        'description' => 'Konversi volume cairan dan takaran masak antara mililiter, liter, meter kubik, sendok teh, sendok makan, cangkir, pint, quart, serta galon AS atau Inggris.',
+        'faq' => [
+            [
+                'question' => 'Apakah galon AS dan galon Inggris sama?',
+                'answer' => 'Tidak. Satu galon AS sekitar 3,785 L, sedangkan satu galon Inggris (imperial) sekitar 4,546 L. Pint dan ons cairan juga berbeda, jadi pilih yang tepat.',
+            ],
+            [
+                'question' => 'Cangkir mana yang digunakan?',
+                'answer' => 'Cangkir standar AS (US customary cup), 1/16 galon AS, sekitar 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Konverter Luas',
+        'title' => 'Konverter Luas: Meter Persegi, Kaki Persegi, Acre, Hektare & Lainnya',
+        'description' => 'Konversi luas antara milimeter, sentimeter, meter, dan kilometer persegi, hektare, inci, kaki, yard, dan mil persegi, serta acre.',
+        'faq' => [
+            [
+                'question' => 'Berapa kaki persegi dalam satu meter persegi?',
+                'answer' => 'Sekitar 10,764.',
+            ],
+            [
+                'question' => 'Seberapa luas satu acre?',
+                'answer' => '43.560 kaki persegi, sekitar 4.047 m² atau 0,405 hektare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Konverter Waktu',
+        'title' => 'Konverter Satuan Waktu: Detik, Menit, Jam, Hari, Tahun & Lainnya',
+        'description' => 'Konversi durasi antara nanodetik, milidetik, detik, menit, jam, hari, minggu, bulan, tahun, dekade, dan abad.',
+        'faq' => [
+            [
+                'question' => 'Berapa lama satu bulan atau satu tahun di sini?',
+                'answer' => 'Satu tahun Gregorian rata-rata 365,2425 hari, dan satu bulan adalah seperdua belasnya, sekitar 30,44 hari. Gunakan hari untuk rentang kalender yang tepat.',
+            ],
+            [
+                'question' => 'Bisakah saya mengonversi timestamp ke tanggal?',
+                'answer' => 'Gunakan Unix Timestamp Converter untuk itu. Alat ini mengonversi lamanya waktu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Konverter Suhu',
+        'title' => 'Konverter Suhu: Celsius, Fahrenheit, Kelvin & Rankine',
+        'description' => 'Konversi suhu antara Celsius, Fahrenheit, Kelvin, dan Rankine.',
+        'faq' => [
+            [
+                'question' => 'Apa rumus Celsius ke Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Contohnya, 20 °C sama dengan 68 °F.',
+            ],
+            [
+                'question' => 'Bisakah saya mengonversi suhu negatif?',
+                'answer' => 'Bisa. Masukkan tanda minus, misalnya -40. Pada -40, skala Celsius dan Fahrenheit bertemu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Konversi Kecepatan',
+        'title' => 'Konversi Kecepatan: km/h, mph, m/s, Knot & Mach',
+        'description' => 'Konversi kecepatan antara meter per detik, kilometer per jam, mil per jam, knot, kaki per detik, dan Mach.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara mengonversi km/h ke mph?',
+                'answer' => 'Bagi dengan 1,609344. Contohnya, 100 km/h kira-kira sama dengan 62,14 mph.',
+            ],
+            [
+                'question' => 'Berapa kecepatan Mach 1 di sini?',
+                'answer' => '343 m/s, yaitu kecepatan suara di udara kering pada suhu 20 °C. Nilai sebenarnya berubah tergantung suhu dan ketinggian.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Konversi Ukuran Data',
+        'title' => 'Konversi Ukuran Data: Byte, KB, MB, GB, TB & GiB',
+        'description' => 'Konversi ukuran file dan disk antara bit, byte, kilobyte, megabyte, gigabyte, dan terabyte, serta versi binernya KiB, MiB, GiB, dan TiB.',
+        'faq' => [
+            [
+                'question' => 'Mengapa drive 1 TB saya hanya terbaca sekitar 931 GB?',
+                'answer' => 'Produsen drive menggunakan satuan desimal (1 TB = 10¹² byte), sedangkan banyak sistem menampilkan satuan biner (1 TiB = 2⁴⁰ byte). 1 TB kira-kira sama dengan 0,909 TiB, yang ditampilkan sebagai "931 GB".',
+            ],
+            [
+                'question' => 'Apa perbedaan antara b dan B?',
+                'answer' => 'Huruf b kecil berarti bit, sedangkan huruf B besar berarti byte, yaitu 8 bit. Kecepatan jaringan biasanya dinyatakan dalam bit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Bukan angka: :value',
+            'invalid_unit' => 'Satuan tidak dikenal: :value',
+            'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
+        ],
+    ],
+];

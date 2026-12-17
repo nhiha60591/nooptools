@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => '포맷터 및 검증기',
+        'description' => 'JSON, XML, HTML, CSS, SQL, TOML, JavaScript, Lua를 포맷하고, 보고, 검증하세요.',
+    ],
+
+    'converters' => [
+        'name' => '변환기',
+        'description' => '데이터 형식, 표, 색상, 숫자, 텍스트 대소문자를 변환하세요.',
+    ],
+
+    'units' => [
+        'name' => '단위 변환기',
+        'description' => '길이, 무게, 부피, 넓이, 시간, 온도, 속도, 데이터 크기, 타임스탬프, CSS 단위를 변환하세요.',
+    ],
+
+    'encoders' => [
+        'name' => '인코더 및 디코더',
+        'description' => 'Base64, 이미지, URL, 이진수, JWT, JSON 문자열을 인코딩, 디코딩, 암호화하세요.',
+    ],
+
+    'generators' => [
+        'name' => '생성기',
+        'description' => 'UUID, 해시, 비밀번호, 사용자 이름, 색상을 생성하세요.',
+    ],
+
+    'text' => [
+        'name' => '텍스트 도구',
+        'description' => '단어 수를 세고, 가독성을 확인하고, 숫자를 글자로 바꾸고, 텍스트 스타일을 다듬으세요.',
+    ],
+
+    'fun' => [
+        'name' => '재미있는 생성기',
+        'description' => '무작위 이름, 단어, 상식 퀴즈, 속담, 도전 과제 등 게임과 이야기에 쓸 아이디어를 생성하세요.',
+    ],
+];

@@ -1,0 +1,38 @@
+<?php
+
+return [
+    'formatters' => [
+        'name' => 'Masu tsarawa & masu tabbatarwa',
+        'description' => 'Tsara, duba da tabbatar da JSON, XML, HTML, CSS, SQL, TOML, JavaScript da Lua.',
+    ],
+
+    'converters' => [
+        'name' => 'Masu canzawa',
+        'description' => 'Canza tsarin bayanai, teburori, launuka, lambobi da salon rubutu.',
+    ],
+
+    'units' => [
+        'name' => 'Masu canza ma\'auni',
+        'description' => 'Canza tsawo, nauyi, girma, fili, lokaci, zafin jiki, gudu, girman bayanai, timestamps da raka\'o\'in CSS.',
+    ],
+
+    'encoders' => [
+        'name' => 'Masu rufawa & masu buɗewa',
+        'description' => 'Rufa, buɗe da ɓoye: Base64, hotuna, URLs, binary, JWTs da kirtani na JSON.',
+    ],
+
+    'generators' => [
+        'name' => 'Masu samarwa',
+        'description' => 'Samar da UUIDs, hashes, kalmomin sirri, sunayen masu amfani da launuka.',
+    ],
+
+    'text' => [
+        'name' => 'Kayan aikin rubutu',
+        'description' => 'Ƙidaya kalmomi, duba sauƙin karatu, rubuta lambobi da kuma salo rubutu.',
+    ],
+
+    'fun' => [
+        'name' => 'Samarwa don nishaɗi',
+        'description' => 'Sunayen bazata, kalmomi, tambayoyi masu ban sha\'awa, karin magana, kalubale da sauran ra\'ayoyi don wasanni da labarai.',
+    ],
+];

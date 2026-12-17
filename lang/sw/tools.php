@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON Formatter',
+        'title' => 'JSON Formatter & Validator Mtandaoni',
+        'description' => 'Panga, thibitisha, punguza nafasi na upange JSON. Hitilafu huonyesha mstari na safu kamili.',
+        'faq' => [
+            [
+                'question' => 'Je, JSON yangu hutumwa kwenye seva?',
+                'answer' => 'Hapana. Kupanga na kuthibitisha hufanyika kikamilifu kwenye kivinjari chako.',
+            ],
+            [
+                'question' => 'Je, naweza kupunguza JSON pia?',
+                'answer' => 'Ndiyo. Weka Hali (Mode) kuwa Minify ili kuondoa nafasi zote.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON si sahihi',
+            'location' => 'mstari :line, safu :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON Viewer',
+        'title' => 'JSON Viewer Mtandaoni - Chunguza JSON kama Mti',
+        'description' => 'Tazama JSON kama mti unaokunjika. Tafuta funguo na thamani, na nakili njia ya nodi yoyote.',
+        'faq' => [
+            [
+                'question' => 'Je, JSON yangu hutumwa kwenye seva?',
+                'answer' => 'Hapana. JSON huchambuliwa na kuchorwa kama mti kikamilifu kwenye kivinjari chako.',
+            ],
+            [
+                'question' => 'Nawezaje kupata njia ya thamani?',
+                'answer' => 'Bofya safu yoyote kwenye mti. Njia yake, kama $.users[0].name, itaonekana chini ya mti pamoja na kitufe cha kuinakili.',
+            ],
+            [
+                'question' => 'Je, inaweza kufungua faili kubwa?',
+                'answer' => 'Ndiyo. Viwango vya kwanza tu huchorwa mwanzoni, na viwango vya ndani zaidi huchorwa unapovifungua, hivyo hati kubwa zinabaki haraka.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON si sahihi',
+            'location' => 'mstari :line, safu :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML Formatter',
+        'title' => 'XML Formatter & Beautifier Mtandaoni',
+        'description' => 'Panga na thibitisha XML kwa nafasi ya kujongeza (indentation) unayochagua.',
+        'faq' => [
+            [
+                'question' => 'Je, inathibitisha XML yangu?',
+                'answer' => 'Ndiyo. Kichanganuzi cha XML cha kivinjari chako hukagua hati na kuripoti hitilafu ya kwanza.',
+            ],
+            [
+                'question' => 'Je, maoni na CDATA huhifadhiwa?',
+                'answer' => 'Ndiyo. Maoni, sehemu za CDATA na maagizo ya uchakataji huhifadhiwa jinsi yalivyo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML si sahihi',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL Formatter',
+        'title' => 'SQL Formatter & Beautifier Mtandaoni',
+        'description' => 'Panga maswali ya SQL kwa MySQL, PostgreSQL, SQLite, SQL Server na Oracle.',
+        'faq' => [
+            [
+                'question' => 'Ni lahaja gani za SQL zinazotumika?',
+                'answer' => 'SQL ya kawaida, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) na Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Je, inaendesha swali langu?',
+                'answer' => 'Hapana. Swali hupangwa upya kwenye kivinjari chako tu, na halitekelezwi kamwe.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Imeshindwa kupanga SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML, CSS & JS Beautifier',
+        'title' => 'HTML, CSS & JavaScript Beautifier Mtandaoni',
+        'description' => 'Panga msimbo wa HTML, CSS na JavaScript uliofupishwa au usiopangwa vizuri.',
+        'faq' => [
+            [
+                'question' => 'Je, inaweza kufungua msimbo uliofupishwa?',
+                'answer' => 'Ndiyo. Bandika msimbo uliopunguzwa na utapangwa upya kuwa mistari inayosomeka.',
+            ],
+            [
+                'question' => 'Je, inabadilisha jinsi msimbo wangu unavyofanya kazi?',
+                'answer' => 'Hapana. Ni nafasi tupu na mivunjo ya mistari pekee inayobadilika.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Kigeuzi cha JSON, YAML, XML na CSV',
+        'title' => 'Geuza JSON kuwa YAML, XML, CSV au TOML Mtandaoni',
+        'description' => 'Geuza data kati ya JSON, YAML, XML, CSV na TOML kwa mwelekeo wowote.',
+        'faq' => [
+            [
+                'question' => 'Vitu vilivyo ndani ya vitu vingine vinaandikwaje kwenye CSV?',
+                'answer' => 'Kila safu lazima iwe kitu. Thamani zilizo ndani zinaandikwa kama maandishi ya JSON kwenye seli yake.',
+            ],
+            [
+                'question' => 'XML inapangwaje kuwa JSON?',
+                'answer' => 'Sifa hugeuka kuwa funguo zinazoanza na @, vipengele vinavyojirudia hugeuka kuwa safu, na maandishi mchanganyiko huwekwa kwenye #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Ingizo si sahihi',
+            'xml_unsupported' => 'Ingizo la XML linahitaji kivinjari chenye DOMParser.',
+            'csv_needs_rows' => 'Matokeo ya CSV yanahitaji orodha ya vitu, kwa mfano [{"id": 1}].',
+            'row' => 'safu :row',
+            'toml_needs_table' => 'Matokeo ya TOML yanahitaji kitu cha JSON katika ngazi ya juu, kwa mfano {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown kuwa HTML',
+        'title' => 'Kigeuzi cha Markdown kuwa HTML chenye Onyesho la Moja kwa Moja',
+        'description' => 'Geuza Markdown ya mtindo wa GitHub kuwa HTML na uhakiki matokeo.',
+        'faq' => [
+            [
+                'question' => 'Ni mtindo upi wa Markdown unatumika?',
+                'answer' => 'Markdown ya mtindo wa GitHub, ikijumuisha jedwali, orodha za kazi na vizuizi vya msimbo vilivyofungwa.',
+            ],
+            [
+                'question' => 'Je, onyesho la kukagua ni salama?',
+                'answer' => 'Ndiyo. Onyesho linaonyeshwa kwenye sanduku la usalama ambapo hati haziwezi kuendeshwa.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML kuwa Markdown',
+        'title' => 'Kigeuzi cha HTML kuwa Markdown Mtandaoni',
+        'description' => 'Geuza HTML kuwa Markdown safi ya CommonMark au ya mtindo wa GitHub kwenye kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Kuna tofauti gani kati ya CommonMark na GFM?',
+                'answer' => 'CommonMark ndicho kiwango kikali cha Markdown. GitHub Flavored Markdown inakijenga juu yake kwa jedwali, mstari wa kupitisha na orodha za kazi. Katika hali ya CommonMark, jedwali na mstari wa kupitisha huhifadhiwa kama HTML, jambo ambalo CommonMark inaruhusu.',
+            ],
+            [
+                'question' => 'Je, hati na mitindo hubadilishwa?',
+                'answer' => 'Hapana. Vipengele vya hati, mtindo na fomu huondolewa, kwa sababu Markdown haina kitu sawa nazo.',
+            ],
+            [
+                'question' => 'Je, naweza kurudisha Markdown kuwa HTML?',
+                'answer' => 'Ndiyo. Tumia kigeuzi cha Markdown kuwa HTML, ambacho pia kinaonyesha onyesho la moja kwa moja.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Kigeuzi cha Muhuri wa Wakati wa Unix',
+        'title' => 'Kigeuzi cha Muhuri wa Wakati wa Unix kuwa Tarehe',
+        'description' => 'Geuza mihuri ya wakati ya Unix kuwa tarehe na tarehe kuwa mihuri ya wakati, kwa UTC na eneo lako la saa.',
+        'faq' => [
+            [
+                'question' => 'Sekunde au milisekunde?',
+                'answer' => 'Zote mbili. Nambari zenye tarakimu 12 au zaidi husomwa kama milisekunde.',
+            ],
+            [
+                'question' => 'Ni miundo gani ya tarehe ninaweza kuingiza?',
+                'answer' => 'ISO 8601 kama 2026-01-31T09:00:00Z, na miundo mingi ya kawaida ya tarehe.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Weka muhuri wa wakati wa Unix au tarehe.',
+            'unix_seconds' => 'Sekunde za Unix',
+            'unix_milliseconds' => 'Milisekunde za Unix',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Eneo la karibu (:zone)',
+            'relative' => 'Jamaa',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Kigeuzi cha Rangi',
+        'title' => 'Kigeuzi cha Rangi: HEX, RGB, HSL & OKLCH',
+        'description' => 'Geuza rangi kati ya HEX, RGB, HSL na OKLCH, pamoja na uwazi.',
+        'faq' => [
+            [
+                'question' => 'Ni miundo gani ya ingizo inayofanya kazi?',
+                'answer' => 'HEX (#rgb, #rrggbb, pamoja na alpha), rgb(), hsl() na oklch() katika sintaksia ya kisasa au ya koma.',
+            ],
+            [
+                'question' => 'OKLCH ni nini?',
+                'answer' => 'Ni nafasi ya rangi ambapo mabadiliko sawa yanaonekana tofauti kwa usawa kwa jicho. Inaungwa mkono na vivinjari vyote vya kisasa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Rangi isiyotambulika. Tumia HEX, rgb(), hsl() au oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Kigeuzi cha Herufi',
+        'title' => 'Kigeuzi cha Herufi: camelCase, snake_case, kebab-case',
+        'description' => 'Geuza maandishi kuwa camelCase, PascalCase, snake_case, kebab-case, Title Case na mengineyo.',
+        'faq' => [
+            [
+                'question' => 'Je, ninaweza kugeuza mistari mingi kwa wakati mmoja?',
+                'answer' => 'Ndiyo. Kila mstari unageuzwa kivyake.',
+            ],
+            [
+                'question' => 'Je, vifupisho vinashughulikiwa?',
+                'answer' => 'Ndiyo. "getUserByID" na "HTTPResponse" hugawanywa kuwa maneno sahihi.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Simba na Fungua Base64',
+        'title' => 'Kisimbaji na Kifungua Base64 Mtandaoni',
+        'description' => 'Simba maandishi kuwa Base64 au fungua Base64 kuwa maandishi, pamoja na usaidizi kamili wa UTF-8.',
+        'faq' => [
+            [
+                'question' => 'Base64 salama kwa URL ni nini?',
+                'answer' => 'Hutumia - na _ badala ya + na /, na huondoa padding ya =, hivyo inafaa kutumika kwenye URL.',
+            ],
+            [
+                'question' => 'Je, inaunga mkono emoji na herufi zenye lafudhi?',
+                'answer' => 'Ndiyo. Maandishi husimbwa kwanza kuwa UTF-8.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 si sahihi, au matokeo si maandishi ya UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'Simba na Fungua URL',
+        'title' => 'Kisimbaji na Kifungua URL Mtandaoni',
+        'description' => 'Simba au fungua URL na thamani za kamba ya hoja kwa asilimia.',
+        'faq' => [
+            [
+                'question' => 'Kipengele cha URL au URL kamili?',
+                'answer' => 'Kipengele cha URL pia husimba herufi kama / ? & =. URL kamili huziacha ili URL iendelee kufanya kazi.',
+            ],
+            [
+                'question' => 'Je, + hufasiriwa kuwa nafasi?',
+                'answer' => 'Ndiyo, wakati wa kufungua kipengele cha URL, kama ilivyo kwenye data ya fomu ya HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Usimbaji wa asilimia si sahihi kwenye mstari :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'Kifungua JWT',
+        'title' => 'Kifungua JWT: Soma Madai ya JSON Web Token',
+        'description' => 'Fungua JSON Web Token ili usome kichwa, mzigo na tarehe ya kuisha kwake.',
+        'faq' => [
+            [
+                'question' => 'Je, ni salama kubandika token hapa?',
+                'answer' => 'Tokeni inasimbuliwa kwenye kivinjari chako pekee. Hata hivyo, epuka kushiriki tokeni halisi za uzalishaji.',
+            ],
+            [
+                'question' => 'Je, inathibitisha sahihi (signature)?',
+                'answer' => 'Hapana. Kuthibitisha kunahitaji siri au ufunguo wa umma, ambao haupaswi kamwe kutoka kwenye seva yako.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT ina sehemu tatu zilizotenganishwa kwa nukta.',
+            'invalid_part' => 'Imeshindwa kusimbua :part.',
+            'header' => 'Kichwa',
+            'payload' => 'Mzigo (Payload)',
+            'claims' => 'Muda wa madai',
+            'issued_at' => 'Imetolewa mnamo',
+            'not_before' => 'Si halali kabla ya',
+            'expires_at' => 'Inaisha mnamo',
+            'expired' => 'imeisha muda',
+            'not_expired' => 'bado ni halali',
+            'signature_note' => 'Sahihi haijathibitishwa: kuthibitisha kunahitaji siri au ufunguo wa umma.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Kizalishaji cha UUID & ULID',
+        'title' => 'Kizalishaji cha UUID v4, UUID v7 & ULID',
+        'description' => 'Zalisha thamani nasibu za UUID v4, UUID v7 zilizopangwa kwa muda, na ULID kwa wingi.',
+        'faq' => [
+            [
+                'question' => 'Ni toleo gani nitumie?',
+                'answer' => 'UUID v7 na ULID hupangwa kwa muda wa kuundwa, jambo linalofaa kwa funguo za hifadhidata. UUID v4 ni nasibu kabisa.',
+            ],
+            [
+                'question' => 'Je, ni nasibu vya kutosha?',
+                'answer' => 'Ndiyo. Hutumia kizalishaji nasibu salama kwa usimbaji cha kivinjari chako.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Kizalishaji cha Hash',
+        'title' => 'Kizalishaji cha MD5, SHA-1, SHA-256 & SHA-512 Hash',
+        'description' => 'Zalisha hashi za MD5, SHA-1, SHA-256, SHA-384 na SHA-512 za maandishi yoyote.',
+        'faq' => [
+            [
+                'question' => 'Je, naweza kuhash manenosiri kwa hiki?',
+                'answer' => 'Usihifadhi manenosiri kama hashi tupu. Badala yake, tumia bcrypt au Argon2 kwenye seva yako.',
+            ],
+            [
+                'question' => 'Je, MD5 bado ni salama?',
+                'answer' => 'Kwa hundi (checksum) pekee. MD5 na SHA-1 zimevunjwa kwa matumizi ya usalama.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hashi za SHA zinahitaji muunganisho salama (HTTPS). Fungua ukurasa huu kupitia HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Kihesabu cha Maneno & Herufi',
+        'title' => 'Kihesabu cha Maneno & Herufi Mtandaoni',
+        'description' => 'Hesabu maneno, herufi, sentensi, aya na muda wa kusoma kwa lugha yoyote.',
+        'faq' => [
+            [
+                'question' => 'Je, inahesabu maneno ya Kijapani au Kichina?',
+                'answer' => 'Ndiyo. Maneno hutambuliwa kwa kigawanyaji cha maandishi kinachozingatia lugha cha kivinjari chako.',
+            ],
+            [
+                'question' => 'Muda wa kusoma unahesabiwaje?',
+                'answer' => 'Kwa maneno 200 kwa dakika, yakizungushwa kwenda juu.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Maneno',
+            'characters' => 'Herufi',
+            'characters_no_spaces' => 'Herufi bila nafasi',
+            'sentences' => 'Sentensi',
+            'paragraphs' => 'Aya',
+            'lines' => 'Mistari',
+            'reading_time' => 'Muda wa kusoma',
+            'minutes' => 'dakika :count',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Kitazamaji cha XML',
+        'title' => 'Kitazamaji cha XML Mtandaoni - Chunguza XML kama Mti',
+        'description' => 'Tazama XML kama mti unaoweza kukunjwa wenye sifa, utafutaji na njia za nodi. Pia hupanga na kuthibitisha.',
+        'faq' => [
+            [
+                'question' => 'Je, XML yangu inatumwa kwenye seva?',
+                'answer' => 'Hapana. XML huchanganuliwa na kuchorwa kama mti katika kivinjari chako.',
+            ],
+            [
+                'question' => 'Sifa zinaonyeshwa vipi?',
+                'answer' => 'Sifa huonekana kama funguo zinazoanza na @, kama vile @id. Maandishi yaliyochanganywa na vipengele vya watoto huonekana kama #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML si sahihi',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Kitazamaji cha HTML',
+        'title' => 'Kitazamaji cha HTML Mtandaoni - Hakiki na Panga HTML',
+        'description' => 'Bandika HTML ili kuona jinsi inavyoonyeshwa na kupata mpangilio nadhifu. Scripts zimezuiwa, kwa hiyo hakiki ni salama.',
+        'faq' => [
+            [
+                'question' => 'Je, JavaScript katika HTML yangu inaendeshwa?',
+                'answer' => 'Hapana. Hakiki ni fremu iliyotengwa yenye scripts zimezimwa, hivyo msimbo uliobandikwa hauwezi kuendeshwa wala kufikia ukurasa huu.',
+            ],
+            [
+                'question' => 'Je, HTML yangu inapakiwa?',
+                'answer' => 'Hapana. Upangaji na hakiki zote hufanyika kwenye kivinjari chako.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Kikagua CSS',
+        'title' => 'Kikagua CSS Mtandaoni - Angalia CSS kwa Hitilafu',
+        'description' => 'Tafuta sifa zisizojulikana, thamani batili, vichagua vibaya na mabano yasiyofungwa, pamoja na namba za mistari.',
+        'faq' => [
+            [
+                'question' => 'Kikagua kinaamuaje kipi ni sahihi?',
+                'answer' => 'Kinauliza injini ya CSS ya kivinjari chako. Sifa au thamani ambayo kivinjari chako hakiungi mkono huripotiwa, kwa hiyo matokeo yanafuata vivinjari vya kisasa.',
+            ],
+            [
+                'question' => 'Kwa nini sifa yenye kiambishi cha mtengenezaji inaalamishwa?',
+                'answer' => 'Viambishi kama -moz- hufanya kazi katika kivinjari kimoja tu. Ikiwa kivinjari chako cha sasa hakikijui, kinaorodheshwa ili uweze kuangalia kama bado kinahitajika.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiwezi kukagua CSS.',
+            'missing_colon' => 'Ilitarajiwa "property: value" lakini ":text" imepatikana',
+            'empty_value' => '":property" haina thamani',
+            'unknown_property' => 'Sifa isiyojulikana ":property"',
+            'unknown_vendor_property' => 'Sifa yenye kiambishi cha mtengenezaji ":property" haiungwi mkono na kivinjari hiki',
+            'invalid_value' => 'Thamani batili ya ":property": :value',
+            'unknown_at_rule' => 'Kanuni ya at-rule isiyojulikana :name',
+            'missing_selector' => 'Kanuni haina kichagua chake',
+            'invalid_selector' => 'Kichagua batili ":selector"',
+            'unexpected_brace' => '"}" isiyotarajiwa bila block iliyofunguliwa',
+            'unexpected_text' => 'Maandishi yasiyotarajiwa ":text"',
+            'unclosed_block' => 'Block iliyofunguliwa hapa haifungwi kamwe',
+            'valid' => 'Hakuna hitilafu zilizopatikana.',
+            'summary' => ':rules kanuni na :declarations sifa zimekaguliwa.',
+            'found' => 'Umepata matatizo :count',
+            'line' => 'Mstari :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel hadi Jedwali la HTML',
+        'title' => 'Kibadilishaji cha Excel hadi Jedwali la HTML Mtandaoni',
+        'description' => 'Bandika seli kutoka Excel au Google Sheets, au CSV, upate jedwali safi la HTML lenye onyesho la moja kwa moja.',
+        'faq' => [
+            [
+                'question' => 'Je, naweza kupakia faili la .xlsx?',
+                'answer' => 'Moja kwa moja, hapana. Chagua seli kwenye Excel, zinakili kisha uzibandike hapa. Unaweza pia kufungua faili la CSV.',
+            ],
+            [
+                'question' => 'Je, HTML inafanyiwa escape?',
+                'answer' => 'Ndiyo. Herufi kama < na & kwenye seli zako zinafanyiwa escape, hivyo jedwali linaonyesha hasa ulichobandika.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Hakuna safu zilizopatikana',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Kibadilishaji cha Mfumo wa Namba',
+        'title' => 'Kibadilishaji cha Hex hadi Decimal, Decimal hadi Hex na Binary',
+        'description' => 'Badilisha namba kati ya decimal, hexadecimal, binary na octal. Inashughulikia namba kubwa sana na hasi.',
+        'faq' => [
+            [
+                'question' => 'Inajuaje msingi nilioandika?',
+                'answer' => 'Tumia kiambishi: 0x kwa hex, 0b kwa binary, 0o kwa octal. Bila kiambishi, tarakimu pekee maana yake ni decimal na herufi A-F maana yake ni hex. Unaweza pia kuchagua msingi kwenye From.',
+            ],
+            [
+                'question' => 'Je, kuna kikomo cha ukubwa?',
+                'answer' => 'Hakuna kikomo cha vitendo. Namba zinashughulikiwa kama integer kubwa, hivyo kila tarakimu inahifadhiwa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si namba halali: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binary',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Kibadilishaji cha REM hadi PX',
+        'title' => 'Kibadilishaji cha REM hadi PX na PX hadi REM',
+        'description' => 'Badilisha rem kuwa px na px kuwa rem kwa ukubwa wowote wa fonti ya msingi. Inafanya kazi kwa thamani moja na kwa vizuizi vyote vya CSS.',
+        'faq' => [
+            [
+                'question' => 'Ukubwa gani wa fonti ya msingi nitumie?',
+                'answer' => 'Vivinjari hutumia 16px kwa chaguo-msingi, hivyo 1rem = 16px. Badilisha ikiwa tovuti yako imeweka ukubwa tofauti wa fonti kwenye kipengele cha html.',
+            ],
+            [
+                'question' => 'Naweza kubandika CSS?',
+                'answer' => 'Ndiyo. Kila thamani ya rem (au thamani ya px, unapobadilisha upande mwingine) kwenye maandishi inabadilishwa na sehemu nyingine inabaki vile vile.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'Ukubwa wa fonti ya msingi lazima uwe mkubwa kuliko 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Kibadilishaji cha Vivuli vya Rangi',
+        'title' => 'Vivuli, Tints na Tones vya Rangi kutoka HEX',
+        'description' => 'Tengeneza tints, shades na tones za rangi yoyote ya HEX, RGB au HSL kwa hatua za 10%. Bofya sampuli ili kuinakili.',
+        'faq' => [
+            [
+                'question' => 'Kuna tofauti gani kati ya tints, shades na tones?',
+                'answer' => 'Tint huongeza nyeupe, shade huongeza nyeusi na tone huongeza kijivu. Kila safu inaanza na rangi yako na kufikia mchanganyiko safi kwa hatua za 10%.',
+            ],
+            [
+                'question' => 'Ni miundo gani ya rangi naweza kuingiza?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() na oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si rangi halali. Jaribu #3b82f6, rgb(59 130 246) au hsl(217 91% 60%).',
+            'tints' => 'Tints',
+            'shades' => 'Shades',
+            'tones' => 'Rangi',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Picha kuwa Base64',
+        'title' => 'Kigeuzi cha Picha kuwa Base64 Mtandaoni',
+        'description' => 'Geuza picha kuwa data URL ya Base64, mandharinyuma ya CSS, lebo ya HTML img au Markdown. Inafanya kazi bila mtandao.',
+        'faq' => [
+            [
+                'question' => 'Je, picha yangu inapakiwa?',
+                'answer' => 'Hapana. Faili inasomwa na kivinjari chako na haitoki kwenye kifaa chako kamwe.',
+            ],
+            [
+                'question' => 'Ni lini ninapaswa kuweka picha ndani kama Base64?',
+                'answer' => 'Kwa aikoni na picha ndogo, ili kupunguza maombi. Base64 ni kubwa kwa takriban theluthi moja kuliko faili, kwa hivyo endelea kutumia faili za kawaida kwa picha kubwa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Haikuweza kusoma faili hii kama picha',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 kuwa Picha',
+        'title' => 'Kifafanuzi cha Base64 kuwa Picha Mtandaoni',
+        'description' => 'Bandika Base64 au data URL ili kuona picha, kuona ukubwa wake na kuipakua kama faili.',
+        'faq' => [
+            [
+                'question' => 'Je, ninahitaji kiambishi awali cha data:image/...?',
+                'answer' => 'Hapana. Base64 tupu pia inafanya kazi. Aina ya picha inatambuliwa kutoka baiti za kwanza za faili.',
+            ],
+            [
+                'question' => 'Ni miundo gani inaungwa mkono?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO na AVIF, mradi kivinjari chako kinaweza kuzionyesha.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hii si Base64 halali',
+            'not_image' => 'Base64 hii haina picha ambayo kivinjari chako kinaweza kuonyesha',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binary kuwa Maandishi',
+        'title' => 'Kigeuzi cha Binary kuwa Maandishi & ASCII Mtandaoni',
+        'description' => 'Geuza misimbo ya ASCII ya binary, hex, octal au decimal kuwa maandishi na kurudi tena. Inaunga mkono UTF-8 na emoji.',
+        'faq' => [
+            [
+                'question' => 'Muundo wa Decimal unafanya nini?',
+                'answer' => 'Unasoma na kuandika misimbo ya herufi, kama 72 105 kwa "Hi". Hii ni misimbo ya ASCII kwa maandishi ya Kiingereza na pointi za Unicode kwa kila kitu kingine.',
+            ],
+            [
+                'question' => 'Je, ninahitaji nafasi kati ya baiti?',
+                'answer' => 'Hapana. Mfuatano mrefu kama 0100100001101001 hugawanywa kiotomatiki katika baiti za biti 8.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" si halali kwa muundo huu',
+            'byte_range' => '":token" ni kubwa kuliko baiti moja (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Simba & Fumbua Maandishi',
+        'title' => 'Simba na Fumbua Maandishi Mtandaoni kwa AES-256',
+        'description' => 'Simba maandishi kwa nenosiri kwa kutumia AES-256-GCM, kisha yafumbue kwa nenosiri hilo hilo.',
+        'faq' => [
+            [
+                'question' => 'Usimbaji fiche una nguvu kiasi gani?',
+                'answer' => 'Unatumia AES-256-GCM. Ufunguo unatengenezwa kutoka nenosiri lako kwa PBKDF2-SHA-256 yenye raundi 250,000 na chumvi ya nasibu, kwa hivyo nenosiri refu ndilo muhimu zaidi.',
+            ],
+            [
+                'question' => 'Kwa nini matokeo ni tofauti kila wakati?',
+                'answer' => 'Chumvi mpya ya nasibu na IV hutumika kila wakati, kwa hivyo maandishi yale yale hayasimbwi kuwa matokeo yale yale kamwe. Matokeo yoyote yanafumbuliwa.',
+            ],
+            [
+                'question' => 'Je, ninaweza kufumbua maandishi yaliyotengenezwa na zana nyingine?',
+                'answer' => 'Maandishi yaliyotengenezwa na zana hii pekee. Zana nyingine hutumia miundo tofauti.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiungi mkono usimbaji fiche hapa. Tumia ukurasa salama (https).',
+            'password_required' => 'Weka nenosiri',
+            'invalid' => 'Hiki si maandishi yaliyosimbwa na zana hii',
+            'wrong_password' => 'Nenosiri si sahihi, au maandishi yamebadilishwa',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Jenereta ya Emoji Nasibu',
+        'title' => 'Jenereta ya Emoji Nasibu - Chagua Emoji Nasibu',
+        'description' => 'Pata emoji nasibu kutoka kategoria zote au kutoka kwa uso za hisia, wanyama, chakula, bendera na zaidi tu.',
+        'faq' => [
+            [
+                'question' => 'Je, uchaguzi huu ni wa nasibu kweli?',
+                'answer' => 'Ndiyo. Zinatumia jenereta salama ya nambari nasibu ya kivinjari chako.',
+            ],
+            [
+                'question' => 'Kwa nini emoji zingine zinaonekana tofauti?',
+                'answer' => 'Kila mfumo huchora emoji kwa fonti yake, kwa hiyo zinaonekana tofauti kidogo kwenye Apple, Android na Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Nambari kuwa Maneno',
+        'title' => 'Kigeuzi cha Nambari kuwa Maneno Mtandaoni',
+        'description' => 'Andika nambari kwa maneno kwa Kiingereza, Kihispania, Kivietinamu au Kijapani, pamoja na desimali.',
+        'faq' => [
+            [
+                'question' => 'Nambari kubwa kiasi gani inaweza kuandikwa?',
+                'answer' => 'Hadi tarakimu 30, na idadi yoyote ya desimali.',
+            ],
+            [
+                'question' => 'Desimali husomwaje?',
+                'answer' => 'Tarakimu moja moja baada ya nukta ya desimali, kwa mfano "tatu nukta moja nne" kwa 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si nambari: :value',
+            'too_large' => 'Nambari zinaweza kuwa na tarakimu zisizozidi :digits',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Kithibitishaji cha TOML',
+        'title' => 'Kithibitishaji cha TOML Mtandaoni - Kagua Sintaksia ya TOML',
+        'description' => 'Kagua faili za TOML kama Cargo.toml au pyproject.toml kwa makosa ya sintaksia, ukionyesha mstari na safu kamili.',
+        'faq' => [
+            [
+                'question' => 'Ni toleo gani la TOML linalotumika?',
+                'answer' => 'TOML 1.0, toleo la sasa linalotumiwa na Cargo, Poetry, uv na zana nyingi nyingine.',
+            ],
+            [
+                'question' => 'Je, faili langu linapakiwa?',
+                'answer' => 'Hapana. Faili inachanganuliwa kwenye kivinjari chako.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML si sahihi',
+            'location' => 'mstari :line, safu :column',
+            'valid' => 'TOML ni sahihi.',
+            'summary' => ':tables jedwali na :keys funguo.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Kithibitishaji cha JavaScript',
+        'title' => 'Kithibitishaji cha JavaScript Mtandaoni - Kagua Sintaksia ya JS',
+        'description' => 'Tafuta makosa ya sintaksia ya JavaScript kwa mstari na safu kamili. Msimbo wako unachanganuliwa tu, haukimbizwi kamwe.',
+        'faq' => [
+            [
+                'question' => 'Je, msimbo wangu unaendeshwa?',
+                'answer' => 'Hapana. Unachanganuliwa tu kwa kichanganuzi cha acorn, kwa hiyo hakuna kinachotekelezwa.',
+            ],
+            [
+                'question' => 'Je, inakagua hitilafu au mtindo?',
+                'answer' => 'Hapana. Inakagua sintaksia tu: mabano, koma, maneno muhimu na mengineyo. Zana kama ESLint hupata hitilafu na masuala ya mtindo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript si sahihi',
+            'location' => 'mstari :line, safu :column',
+            'valid' => 'Hakuna makosa ya sintaksia yaliyopatikana.',
+            'summary' => 'Imechanganuliwa kama :type yenye taarifa :statements za kiwango cha juu.',
+            'module' => 'moduli',
+            'script' => 'hati',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Kiboresha Lua',
+        'title' => 'Kiboresha na Kipangaji cha Lua Mtandaoni',
+        'description' => 'Panga msimbo wa Lua kwa mpangilio thabiti wa kuingiza mistari na nafasi. Unatumia StyLua, kipangaji maarufu cha Lua.',
+        'faq' => [
+            [
+                'question' => 'Ni toleo gani za Lua zinazotumika?',
+                'answer' => 'Lua 5.1 hadi 5.4 na Luau (Roblox).',
+            ],
+            [
+                'question' => 'Je, msimbo wangu unapakiwa?',
+                'answer' => 'Hapana. StyLua hufanya kazi kwenye kivinjari chako kama WebAssembly, kwa hiyo msimbo unabaki kwenye kifaa chako.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Imeshindwa kupanga Lua',
+            'location' => 'mstari :line, safu :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Kigeuzi cha JSON hadi JSONL',
+        'title' => 'Kigeuzi cha JSON hadi JSONL (JSON Lines) Mtandaoni',
+        'description' => 'Geuza safu ya JSON kuwa JSON Lines, kitu kimoja kwa kila mstari, au geuza JSONL kurudi kuwa safu ya JSON.',
+        'faq' => [
+            [
+                'question' => 'JSONL ni nini?',
+                'answer' => 'JSON Lines ni muundo wa maandishi wenye thamani moja ya JSON kwa kila mstari. Hutumiwa kwa kumbukumbu za matukio, mauzo ya data na seti za data za ujifunzaji wa mashine kwa sababu inaweza kusomwa mstari kwa mstari.',
+            ],
+            [
+                'question' => 'Je, JSON yangu isipokuwa safu?',
+                'answer' => 'Kitu kimoja kinakuwa mstari mmoja.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON si sahihi',
+            'location' => 'mstari :line, safu :column',
+            'invalid_line' => 'JSON si sahihi kwenye mstari :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Kigeuzi cha TOML hadi JSON',
+        'title' => 'Kigeuzi cha TOML hadi JSON Mtandaoni',
+        'description' => 'Geuza faili za usanidi za TOML kuwa JSON. Jedwali, safu za jedwali na tarehe vyote vinatumika.',
+        'faq' => [
+            [
+                'question' => 'Tarehe za TOML zinageuzwaje?',
+                'answer' => 'Tarehe na nyakati hugeuzwa kuwa mifuatano ya ISO 8601, kwa sababu JSON haina aina ya tarehe.',
+            ],
+            [
+                'question' => 'Je, faili yangu inapakiwa?',
+                'answer' => 'Hapana. Ugeuzaji unafanyika kwenye kivinjari chako.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML si sahihi',
+            'location' => 'mstari :line, safu :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Kigeuzi cha JSON hadi TOML',
+        'title' => 'Kigeuzi cha JSON hadi TOML Mtandaoni',
+        'description' => 'Geuza JSON kuwa TOML kwa faili za usanidi. Vitu vilivyoingizwa ndani vinakuwa jedwali.',
+        'faq' => [
+            [
+                'question' => 'Thamani za null zinaathiriwaje?',
+                'answer' => 'TOML haina null, kwa hiyo funguo zenye thamani za null zinaachwa nje.',
+            ],
+            [
+                'question' => 'Kwa nini JSON lazima iwe kitu?',
+                'answer' => 'Hati ya TOML daima ni jedwali la funguo, kwa hiyo ngazi ya juu ya JSON lazima iwe kitu, si safu wala thamani moja.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON si sahihi',
+            'location' => 'mstari :line, safu :column',
+            'needs_object' => 'Ngazi ya juu lazima iwe kitu cha JSON, kwa mfano {"name": "app"}.',
+            'cannot_convert' => 'Haiwezi kugeuzwa kuwa TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Kigeuzi cha HTML hadi JSX',
+        'title' => 'Kigeuzi cha HTML kuwa JSX kwa React',
+        'description' => 'Geuza HTML kuwa JSX kwa React: className, htmlFor, vitu vya style, sifa za camelCase na lebo zinazojifunga.',
+        'faq' => [
+            [
+                'question' => 'Inabadilisha nini?',
+                'answer' => 'class inakuwa className, for inakuwa htmlFor, style za ndani zinakuwa vitu, sifa kama tabindex zinakuwa camelCase, lebo tupu zinajifunga na maoni yanakuwa maoni ya JSX.',
+            ],
+            [
+                'question' => 'Je, HTML inaendeshwa?',
+                'answer' => 'Hapana. Inachambuliwa katika kiolezo tulivu, kwa hiyo hati na vidhibiti vya matukio havitekelezwi kamwe.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Kitengeneza Jedwali la Markdown',
+        'title' => 'Kitengeneza Jedwali la Markdown kutoka Excel au CSV',
+        'description' => 'Bandika seli kutoka Excel, Google Sheets au CSV upate jedwali la Markdown lililopangwa vizuri.',
+        'faq' => [
+            [
+                'question' => 'Jedwali linafanya kazi wapi?',
+                'answer' => 'Kwenye GitHub, GitLab, Notion, Obsidian na popote panapounga mkono majedwali ya Markdown ya mtindo wa GitHub.',
+            ],
+            [
+                'question' => 'Vipi kuhusu herufi | kwenye seli zangu?',
+                'answer' => 'Inatolewa kama \\| ili isivunje jedwali.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Hakuna safu zilizopatikana',
+            'column' => 'Safu :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Kitengeneza Jedwali la LaTeX',
+        'title' => 'Kitengeneza Jedwali la LaTeX kutoka Excel au CSV',
+        'description' => 'Bandika seli kutoka lahajedwali au CSV upate tabular ya LaTeX, herufi maalum zikiwa zimetolewa.',
+        'faq' => [
+            [
+                'question' => 'Herufi maalum zinashughulikiwa?',
+                'answer' => 'Ndiyo. Herufi kama &, %, $, # na _ zinatolewa ili jedwali likusanywe bila hitilafu.',
+            ],
+            [
+                'question' => 'Naweza kuondoa mipaka?',
+                'answer' => 'Ndiyo. Zima Borders upate jedwali safi lenye mstari mmoja chini ya kichwa.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Hakuna safu zilizopatikana',
+            'caption' => 'Maelezo ya jedwali',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Kigeuzi cha Inchi kuwa Pikseli',
+        'title' => 'Kigeuzi cha Inchi kuwa Pikseli (na Pikseli kuwa Inchi)',
+        'description' => 'Geuza inchi kuwa pikseli na kurudi, kwa DPI yoyote, kwa skrini, uchapishaji na ukubwa wa picha.',
+        'faq' => [
+            [
+                'question' => 'DPI gani nitumie?',
+                'answer' => '96 kwa CSS na skrini nyingi, 72 kwa Mac za zamani na baadhi ya zana za usanifu, na 300 kwa uchapishaji.',
+            ],
+            [
+                'question' => 'Naweza kubadilisha thamani nyingi?',
+                'answer' => 'Ndiyo. Weka thamani moja kwa kila mstari.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI lazima iwe kubwa kuliko 0',
+            'invalid' => 'Si nambari: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Kigeuzi cha Nambari za Kirumi',
+        'title' => 'Kigeuzi cha Nambari za Kirumi na Tarehe kwa Tattoo',
+        'description' => 'Geuza nambari kuwa nambari za Kirumi na kurudi, na geuza tarehe kuwa nambari za Kirumi kwa tattoo na michoro ya kuchonga.',
+        'faq' => [
+            [
+                'question' => 'Naandikaje tarehe kwa nambari za Kirumi?',
+                'answer' => 'Iandike kwa nukta, mistari ya kuteleza au mistari ya kati, kama 12.25.2020. Kila sehemu inabadilishwa na vitenganishi vinabaki: XII.XXV.MMXX.',
+            ],
+            [
+                'question' => 'Nambari kubwa zaidi ni ipi?',
+                'answer' => '3999 (MMMCMXCIX), nambari kubwa zaidi katika nambari za Kirumi za kawaida.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value iko nje ya kiwango. Nambari za Kirumi ni kuanzia 1 hadi 3999.',
+            'invalid' => 'Si nambari wala nambari ya Kirumi: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Kikokotoo cha Kasi ya Uchezaji',
+        'title' => 'Kikokotoo cha Kasi ya Uchezaji kwa Video na Podikasti',
+        'description' => 'Jua video, kozi au podikasti itachukua muda gani kwa 1.25×, 1.5×, 2× au kasi nyingine yoyote.',
+        'faq' => [
+            [
+                'question' => 'Ninaweza kuweka muundo gani wa muda?',
+                'answer' => '1:23:45, 23:45, idadi ya sekunde, au 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Je, ninaweza kujumlisha orodha ya nyimbo?',
+                'answer' => 'Weka muda mmoja kwa kila mstari ili kuona kila mmoja kwa kasi mpya.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hii si muda: :value',
+            'saves' => 'huokoa :time',
+            'adds' => 'huongeza :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'Mfuatano wa Mistari Mingi wa JSON',
+        'title' => 'Kibadilishaji cha Mfuatano wa Mistari Mingi wa JSON - Ficha Maandishi kwa JSON',
+        'description' => 'Geuza maandishi ya mistari mingi kuwa mfuatano wa JSON wenye \\n na alama za nukuu zilizofichwa, au geuza mfuatano wa JSON kurudi kuwa maandishi.',
+        'faq' => [
+            [
+                'question' => 'Kwa nini mifuatano ya JSON haiwezi kuenea kwenye mistari mingi?',
+                'answer' => 'JSON hairuhusu mapumziko ya mstari ghafi ndani ya mifuatano. Yanapaswa kuandikwa kama \\n, na nukuu kama \\".',
+            ],
+            [
+                'question' => 'Je, ninaweza kubadilisha kurudi?',
+                'answer' => 'Ndiyo. Chagua Decode, au bonyeza Swap, ili kugeuza mfuatano wa JSON kurudi kuwa maandishi ya kawaida.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Hii si mfuatano halali wa JSON',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Mistari Mingi hadi Mstari Mmoja',
+        'title' => 'Kibadilishaji cha Mistari Mingi hadi Mstari Mmoja - Unganisha Mistari Mtandaoni',
+        'description' => 'Unganisha mistari mingi kuwa mstari mmoja kwa nafasi, koma au kitenganishi chochote.',
+        'faq' => [
+            [
+                'question' => 'Je, ninaweza kutengeneza orodha iliyotenganishwa kwa koma?',
+                'answer' => 'Ndiyo. Chagua Comma au Comma + space kama kitenganishi.',
+            ],
+            [
+                'question' => 'Trim lines hufanya nini?',
+                'answer' => 'Huondoa nafasi mwanzoni na mwishoni mwa kila mstari na kuondoa mistari tupu.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Kitengenezaji cha Maandishi Madogo',
+        'title' => 'Kitengenezaji cha Maandishi Madogo - ᴛɪɴʏ Text, Superscript & Subscript',
+        'description' => 'Tengeneza maandishi madogo kwa herufi ndogo za mtaji, za juu na za chini unazoweza kubandika popote.',
+        'faq' => [
+            [
+                'question' => 'Kwa nini herufi zingine zinabaki za kawaida?',
+                'answer' => 'Unicode haina toleo dogo la kila herufi, hasa kwa herufi za chini. Herufi hizo zinabaki kama zilivyo.',
+            ],
+            [
+                'question' => 'Ninaweza kuitumia wapi?',
+                'answer' => 'Kwenye wasifu wa mitandao ya kijamii, majina ya watumiaji, gumzo na hati. Ni maandishi ya kawaida ya Unicode, si fonti.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Herufi ndogo za mtaji',
+            'superscript' => 'Juu ya mstari (Superscript)',
+            'subscript' => 'Chini ya mstari (Subscript)',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Kitengenezaji cha Maandishi Wima',
+        'title' => 'Kitengenezaji cha Maandishi Wima - Andika Maandishi Kutoka Juu hadi Chini',
+        'description' => 'Andika maandishi kwa wima, kutoka juu hadi chini. Kila mstari unakuwa safu, kutoka kushoto kwenda kulia au kulia kwenda kushoto.',
+        'faq' => [
+            [
+                'question' => 'Ninawezaje kutengeneza safu kadhaa?',
+                'answer' => 'Andika kila safu kwenye mstari wake wa kuingiza.',
+            ],
+            [
+                'question' => 'Je, inafanya kazi na Kijapani na Kichina?',
+                'answer' => 'Ndiyo. Chagua Kulia kwenda kushoto kwa mpangilio wa jadi wa wima.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Kizalishi cha Maandishi ya Glitch',
+        'title' => 'Kizalishi cha Maandishi ya Glitch - Maandishi ya Zalgo ya Kutisha',
+        'description' => 'Geuza maandishi kuwa maandishi ya glitch (Zalgo) ya kutisha yenye alama za Unicode zilizorundikwa. Nakili na ubandike popote.',
+        'faq' => [
+            [
+                'question' => 'Maandishi ya glitch hufanya kazi vipi?',
+                'answer' => 'Alama za kuunganisha za Unicode huongezwa juu, katikati na chini ya kila herufi. Hujirundika na kufurika kwenye mistari iliyo karibu.',
+            ],
+            [
+                'question' => 'Je, yataonekana kila mahali?',
+                'answer' => 'Programu nyingi huyaonyesha, lakini baadhi ya tovuti huzuia au huondoa alama za kuunganisha. Tumia Ukubwa wa chini kwa matokeo bora.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Alama ya Usomaji',
+        'title' => 'Kikokotoo cha Flesch-Kincaid cha Kiwango cha Darasa na Usomaji',
+        'description' => 'Pata alama ya Flesch Reading Ease na kiwango cha darasa cha Flesch-Kincaid cha maandishi ya Kiingereza.',
+        'faq' => [
+            [
+                'question' => 'Alama nzuri ni ipi?',
+                'answer' => 'Kwa wasomaji wa kawaida, lenga Reading Ease ya 60 au zaidi, au kiwango cha darasa cha 8 au chini.',
+            ],
+            [
+                'question' => 'Je, inafanya kazi kwa lugha nyingine?',
+                'answer' => 'Fomula hizi zilitengenezwa kwa Kiingereza. Matokeo kwa lugha nyingine si ya kuaminika.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Weka maandishi fulani ya Kiingereza',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Flesch-Kincaid Grade Level',
+            'sentences' => 'Sentensi',
+            'words' => 'Maneno',
+            'syllables' => 'Silabi',
+            'words_per_sentence' => 'Maneno kwa sentensi',
+            'syllables_per_word' => 'Silabi kwa neno',
+            'very_easy' => 'Rahisi sana',
+            'easy' => 'Rahisi',
+            'fairly_easy' => 'Rahisi kiasi',
+            'standard' => 'Kiingereza cha kawaida',
+            'fairly_difficult' => 'Ngumu kiasi',
+            'difficult' => 'Ngumu',
+            'very_difficult' => 'Ngumu sana',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Kizalishi cha Rangi Nasibu',
+        'title' => 'Kizalishi cha Rangi Nasibu - HEX, RGB na HSL',
+        'description' => 'Tengeneza rangi nasibu kama HEX, RGB au HSL, kutoka rangi yoyote au tani laini, angavu au nyeusi tu.',
+        'faq' => [
+            [
+                'question' => 'Rangi huchaguliwaje?',
+                'answer' => 'Hue, kueneza na mwangaza huchaguliwa kwa nasibu ndani ya kiwango cha tani unayochagua.',
+            ],
+            [
+                'question' => 'Je, ninaweza kunakili rangi moja?',
+                'answer' => 'Ndiyo. Bofya sampuli ya rangi ili kunakili thamani yake.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Kitengeneza Nenosiri Linalokumbukwa',
+        'title' => 'Kitengeneza Nenosiri Linalokumbukwa - Misemo ya Siri Nasibu',
+        'description' => 'Tengeneza nenosiri imara lililoundwa kwa maneno nasibu ambayo ni rahisi kukumbuka na kuandika.',
+        'faq' => [
+            [
+                'question' => 'Je, manenosiri haya ni salama?',
+                'answer' => 'Ndiyo, yakiwa marefu vya kutosha. Kila neno huongeza takriban biti 8.8 za nasibu; maneno 5 pamoja na namba hutoa takriban biti 51. Tumia maneno 6 au zaidi kwa akaunti muhimu.',
+            ],
+            [
+                'question' => 'Je, manenosiri hutumwa popote?',
+                'answer' => 'Hapana. Yametengenezwa ndani ya kivinjari chako kwa kutumia kitengeneza namba nasibu salama cha kivinjari hicho.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Kila nenosiri lina takriban biti :bits za nasibu.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Kitengeneza Jina la Mtumiaji',
+        'title' => 'Kitengeneza Majina ya Mtumiaji Nasibu kwa Michezo na Twitch',
+        'description' => 'Tengeneza majina ya kipekee ya mtumiaji kwa michezo, Twitch, mitandao ya kijamii au akaunti za majaribio.',
+        'faq' => [
+            [
+                'question' => 'Majina yanatengenezwaje?',
+                'answer' => 'Kivumishi na nomino nasibu huunganishwa, pamoja na namba ya hiari ili kuyafanya yawe ya kipekee zaidi.',
+            ],
+            [
+                'question' => 'Je, majina haya yanapatikana?',
+                'answer' => 'Ni nasibu, kwa hiyo hakikisha kwenye tovuti unayotaka kuitumia.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Kitengeneza Ndiyo au Hapana',
+        'title' => 'Kitengeneza Ndiyo au Hapana - Kifaa Nasibu cha Kufanya Maamuzi',
+        'description' => 'Huwezi kuamua? Pata jibu nasibu la ndiyo au hapana, pamoja na "labda" kama chaguo.',
+        'faq' => [
+            [
+                'question' => 'Je, jibu ni la nasibu kweli?',
+                'answer' => 'Ndiyo. Kila jibu lina uwezekano sawa, lililochaguliwa kwa kitengeneza namba nasibu salama cha kivinjari chako.',
+            ],
+            [
+                'question' => 'Je, linaweza kusema labda?',
+                'answer' => 'Ndiyo. Washa chaguo la "Labda".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Ndiyo',
+            'no' => 'Hapana',
+            'maybe' => 'Labda',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Kitengeneza Kweli au Changamoto',
+        'title' => 'Kitengeneza Kweli au Changamoto - Maswali Nasibu na Changamoto',
+        'description' => 'Pata maswali ya kweli nasibu na changamoto kwa sherehe na usiku wa michezo. Yanafaa kwa familia.',
+        'faq' => [
+            [
+                'question' => 'Je, maswali yanafaa kwa familia?',
+                'answer' => 'Ndiyo. Maswali na changamoto zote zinafaa marafiki na familia.',
+            ],
+            [
+                'question' => 'Maswali yako katika lugha gani?',
+                'answer' => 'Maswali na changamoto ziko kwa Kiingereza.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Kweli',
+            'dare' => 'Changamoto',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Kizungumzi Nasibu cha Maneno Magumu',
+        'title' => 'Kitengeneza Kizungumzi Nasibu cha Maneno Magumu',
+        'description' => 'Pata kizungumzi nasibu cha kawaida cha Kiingereza ili kufanya mazoezi ya matamshi au kuwapa changamoto marafiki.',
+        'faq' => [
+            [
+                'question' => 'Ninapaswa kuvitumiaje?',
+                'answer' => 'Sema kila kimoja mara tatu, kwa kasi zaidi kila mara. Ni vizuri sana kwa mazoezi ya kuongea na kujiandaa kabla ya mazungumzo.',
+            ],
+            [
+                'question' => 'Viko katika lugha gani?',
+                'answer' => 'Hizi ni vitendawili vya Kiingereza vya kawaida.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Kitengeneza Methali Nasibu',
+        'title' => 'Kitengeneza Methali Nasibu - Methali za Kiingereza',
+        'description' => 'Pata methali ya jadi ya Kiingereza kwa ajili ya msukumo, mafunzo au mada za uandishi.',
+        'faq' => [
+            [
+                'question' => 'Methali zinatoka wapi?',
+                'answer' => 'Ni misemo ya jadi ya Kiingereza inayojulikana sana.',
+            ],
+            [
+                'question' => 'Naweza kupata nyingine?',
+                'answer' => 'Ndiyo. Bofya Tengeneza ili upate methali mpya.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Kitengeneza Maswali ya Kubahatisha Nasibu',
+        'title' => 'Maswali ya Kubahatisha Nasibu yenye Majibu',
+        'description' => 'Pata maswali ya kubahatisha ya maarifa ya jumla yenye majibu kwa ajili ya mashindano ya maswali na usiku wa michezo.',
+        'faq' => [
+            [
+                'question' => 'Ni mada zipi zinazoshughulikiwa?',
+                'answer' => 'Sayansi, jiografia, mazingira asilia, mwili wa binadamu, namba na mengine mengi.',
+            ],
+            [
+                'question' => 'Maswali yako katika lugha gani?',
+                'answer' => 'Maswali yako katika Kiingereza.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Swali',
+            'answer' => 'Jibu',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Kitengeneza Maneno Nasibu',
+        'title' => 'Kitengeneza Maneno Nasibu - Nomino, Maneno ya Kifaransa na Kihispania',
+        'description' => 'Pata nomino, vivumishi au vitenzi vya Kiingereza nasibu, au maneno ya Kifaransa na Kihispania pamoja na maana yake.',
+        'faq' => [
+            [
+                'question' => 'Ninaweza kutumia maneno nasibu kwa ajili ya nini?',
+                'answer' => 'Michoro ya msukumo, mawazo ya uandishi, michezo ya maneno, majina na mazoezi ya lugha.',
+            ],
+            [
+                'question' => 'Je, maneno ya Kifaransa na Kihispania yana tafsiri?',
+                'answer' => 'Ndiyo. Kila neno linaonyesha maana yake ya Kiingereza kwenye mabano.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Kitengeneza Majina ya Kijapani Nasibu',
+        'title' => 'Kitengeneza Majina ya Kijapani Nasibu yenye Kanji',
+        'description' => 'Pata majina ya Kijapani nasibu katika kanji pamoja na matamshi yake ya romaji, kwa kutumia majina ya ukoo na majina ya kawaida ya watu.',
+        'faq' => [
+            [
+                'question' => 'Je, haya ni majina halisi ya Kijapani?',
+                'answer' => 'Ndiyo. Yanachanganya majina ya kawaida ya ukoo ya Kijapani na majina maarufu ya watu.',
+            ],
+            [
+                'question' => 'Kwa nini jina la ukoo linakuja kwanza?',
+                'answer' => 'Kwa Kijapani jina la ukoo huja kwanza. Romaji iliyo kwenye mabano inatumia mpangilio wa jina la kwanza kisha la ukoo, unaotumika sana katika Kiingereza.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Kitengeneza Majina ya Hadithi',
+        'title' => 'Kitengeneza Majina ya Hadithi - Kibete, Mchawi, Vampaya na Majina ya D&D',
+        'description' => 'Tengeneza majina ya wahusika wa hadithi: elfu, vibete, wachawi, vampaya, dragonborn, tieflings, miungu na mengine mengi.',
+        'faq' => [
+            [
+                'question' => 'Je, majina ni ya kipekee?',
+                'answer' => 'Yametengenezwa kutoka silabi na vyeo, hivyo unapata michanganyiko mingi mipya.',
+            ],
+            [
+                'question' => 'Naweza kuyatumia katika mchezo wangu au kitabu changu?',
+                'answer' => 'Ndiyo. Majina haya yametengenezwa kwa mashine, hivyo yatumie upendavyo.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Kitengeneza Majina ya Mahali',
+        'title' => 'Kitengeneza Majina ya Miji, Falme na Shule za Hadithi',
+        'description' => 'Tengeneza majina ya miji, falme, alama muhimu, shule za uchawi na shule, pamoja na mawazo ya mahali pa hadithi.',
+        'faq' => [
+            [
+                'question' => 'Mahali pa hadithi ni nini?',
+                'answer' => 'Wazo la sentensi moja kuhusu mahali hadithi inapofanyika, kama jiji linaloelea angani ambalo halijanyesha mvua kwa miaka mia moja.',
+            ],
+            [
+                'question' => 'Je, ninaweza kutumia majina haya kwenye mchezo au kitabu changu?',
+                'answer' => 'Ndiyo. Yametengenezwa na kompyuta, kwa hiyo unaweza kuyatumia upendavyo.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Mtengenezaji wa Jina la Kitabu',
+        'title' => 'Mtengenezaji wa Jina la Kitabu - Ndoto, Fumbo, Mapenzi na Sayansi-Hadithi',
+        'description' => 'Pata mawazo ya majina ya vitabu kwa hadithi za ndoto, fumbo, mapenzi, sayansi-hadithi na msisimko.',
+        'faq' => [
+            [
+                'question' => 'Je, haya ni majina ya vitabu halisi?',
+                'answer' => 'Hapana. Yametengenezwa kwa violezo, ingawa jina fupi linaweza kufanana na kitabu kilichopo.',
+            ],
+            [
+                'question' => 'Je, ninaweza kuchagua aina ya hadithi?',
+                'answer' => 'Ndiyo, au chagua Yoyote kwa mchanganyiko.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Mtengenezaji wa Mavazi ya Halloween',
+        'title' => 'Mtengenezaji wa Wazo la Mavazi ya Halloween kwa Nasibu',
+        'description' => 'Pata mawazo ya nasibu ya mavazi ya Halloween kwa mtu mmoja au kikundi kizima.',
+        'faq' => [
+            [
+                'question' => 'Inatoa mawazo ya aina gani?',
+                'answer' => 'Mabadiliko kidogo pamoja na mhusika wa kawaida, kama vampire wa disko au mummy mwenye usingizi.',
+            ],
+            [
+                'question' => 'Je, kuna mavazi ya kikundi?',
+                'answer' => 'Ndiyo. Washa Mavazi ya kikundi upate mawazo ya marafiki na familia.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Mtengenezaji wa Michezo kwa Nasibu',
+        'title' => 'Mtengenezaji wa Mchezo kwa Nasibu',
+        'description' => 'Chagua michezo kwa nasibu kwa ajili ya michezo, masomo ya elimu ya mwili, michoro au kujaribu kitu kipya.',
+        'faq' => [
+            [
+                'question' => 'Kuna michezo mingapi?',
+                'answer' => 'Zaidi ya 60, kuanzia upinde hadi yoga.',
+            ],
+            [
+                'question' => 'Je, inaweza kuchagua bila kurudia?',
+                'answer' => 'Ndiyo. Kila orodha hairudii mchezo wowote.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Kibadilishaji cha Urefu',
+        'title' => 'Kibadilishaji cha Urefu: Mita, Futi, Inchi, Maili na Zaidi',
+        'description' => 'Badilisha kati ya vipimo vya metriki na vya Kiingereza: milimita, sentimita, mita, kilomita, inchi, futi, yadi, maili na maili za baharini.',
+        'faq' => [
+            [
+                'question' => 'Kuna sentimita ngapi kwenye inchi moja?',
+                'answer' => 'Hasa 2.54. Inchi imefafanuliwa kuwa 25.4 mm tangu mwaka 1959.',
+            ],
+            [
+                'question' => 'Je, ninaweza kuchanganya vipimo kwenye orodha moja?',
+                'answer' => 'Ndiyo. Weka kipimo baada ya namba, kama 6 ft au 12 in, na mstari huo utabadilishwa kutoka kipimo hicho.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si namba: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Kibadilishaji cha Uzito',
+        'title' => 'Kibadilishaji cha Uzito: Kilogramu, Paundi, Aunsi, Stone na Zaidi',
+        'description' => 'Badilisha uzito na wingi kati ya gramu, kilogramu, tani, aunsi, paundi, stone, tani za Marekani na Uingereza, na karati.',
+        'faq' => [
+            [
+                'question' => 'Kuna paundi ngapi kwenye kilogramu moja?',
+                'answer' => 'Takriban 2.2046. Pauni moja ni sawa kabisa na kilo 0.45359237.',
+            ],
+            [
+                'question' => 'Kuna tofauti gani kati ya tani ya Marekani na tani ya Uingereza?',
+                'answer' => 'Tani fupi ya Marekani (US) ni pauni 2,000, takriban kilo 907. Tani ndefu ya Uingereza (UK) ni pauni 2,240, takriban kilo 1,016. Tani ya metriki ni kilo 1,000.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si nambari: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Kibadilishaji cha Ujazo',
+        'title' => 'Kibadilishaji cha Ujazo: Lita, Galoni, Kikombe, Wakia za Majimaji na Zaidi',
+        'description' => 'Badilisha ujazo wa vimiminika na vipimo vya kupikia kati ya mililita, lita, mita za ujazo, kijiko cha chai, kijiko cha chakula, kikombe, pinti, kwati na galoni za Marekani au Uingereza.',
+        'faq' => [
+            [
+                'question' => 'Je, galoni za Marekani na Uingereza ni sawa?',
+                'answer' => 'Hapana. Galoni moja ya Marekani ni takriban lita 3.785 na galoni moja ya Uingereza (imperial) ni takriban lita 4.546. Pinti na wakia za majimaji pia hutofautiana, kwa hiyo chagua kipimo sahihi.',
+            ],
+            [
+                'question' => 'Kikombe kipi kinatumika?',
+                'answer' => 'Kikombe cha kawaida cha Marekani, sehemu 1/16 ya galoni moja ya Marekani, takriban mililita 236.6.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si nambari: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Kibadilishaji cha Eneo',
+        'title' => 'Kibadilishaji cha Eneo: Mita za Mraba, Futi za Mraba, Ekari, Hekta na Zaidi',
+        'description' => 'Badilisha eneo kati ya milimita za mraba, sentimita, mita na kilomita, hekta, inchi za mraba, futi, yadi, maili na ekari.',
+        'faq' => [
+            [
+                'question' => 'Futi za mraba ngapi ziko kwenye mita moja ya mraba?',
+                'answer' => 'Takriban 10.764.',
+            ],
+            [
+                'question' => 'Ekari moja ni kubwa kiasi gani?',
+                'answer' => 'Futi za mraba 43,560, takriban mita za mraba 4,047 au hekta 0.405.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si nambari: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Kibadilishaji cha Muda',
+        'title' => 'Kibadilishaji cha Vipimo vya Muda: Sekunde, Dakika, Saa, Siku, Miaka na Zaidi',
+        'description' => 'Badilisha muda kati ya nanosekunde, milisekunde, sekunde, dakika, saa, siku, wiki, miezi, miaka, miongo na karne.',
+        'faq' => [
+            [
+                'question' => 'Mwezi au mwaka hapa huchukua muda gani?',
+                'answer' => 'Mwaka wa wastani wa Gregori ni siku 365.2425, na mwezi ni sehemu moja ya kumi na mbili ya hiyo, takriban siku 30.44. Tumia siku kwa vipindi halisi vya kalenda.',
+            ],
+            [
+                'question' => 'Je, naweza kubadilisha muhuri wa muda kuwa tarehe?',
+                'answer' => 'Tumia Kibadilishaji cha Muhuri wa Muda wa Unix kwa kazi hiyo. Zana hii hubadilisha vipimo vya muda.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si nambari: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Kibadilishaji cha Joto',
+        'title' => 'Kibadilishaji cha Joto: Selsiasi, Fahrenheit, Kelvin na Rankine',
+        'description' => 'Badilisha joto kati ya selsiasi, fahrenheit, kelvin na rankine.',
+        'faq' => [
+            [
+                'question' => 'Fomula ya kubadilisha selsiasi kuwa fahrenheit ni ipi?',
+                'answer' => '°F = °C × 9/5 + 32. Kwa mfano, 20 °C ni sawa na 68 °F.',
+            ],
+            [
+                'question' => 'Je, ninaweza kubadilisha halijoto hasi?',
+                'answer' => 'Ndiyo. Weka alama ya kutoa, kama -40. Kwa -40, kipimo cha Selsiasi na Fahrenheit hukutana.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si namba: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Kibadilishaji Kasi',
+        'title' => 'Kibadilishaji Kasi: km/h, mph, m/s, Knots na Mach',
+        'description' => 'Badilisha kasi kati ya mita kwa sekunde, kilomita kwa saa, maili kwa saa, knots, futi kwa sekunde na Mach.',
+        'faq' => [
+            [
+                'question' => 'Nabadilishaje km/h kuwa mph?',
+                'answer' => 'Gawanya kwa 1.609344. Kwa mfano, 100 km/h ni takriban 62.14 mph.',
+            ],
+            [
+                'question' => 'Mach 1 hapa ni kasi gani?',
+                'answer' => '343 m/s, kasi ya sauti katika hewa kavu kwa 20 °C. Thamani halisi hubadilika kulingana na joto na urefu kutoka usawa wa bahari.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si namba: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Kibadilishaji Hifadhi ya Data',
+        'title' => 'Kibadilishaji Hifadhi ya Data: Bytes, KB, MB, GB, TB na GiB',
+        'description' => 'Badilisha ukubwa wa faili na diski kati ya bits, bytes, kilobytes, megabytes, gigabytes na terabytes, pamoja na matoleo yake ya binary KiB, MiB, GiB na TiB.',
+        'faq' => [
+            [
+                'question' => 'Kwa nini diski yangu ya 1 TB inaonyesha takriban 931 GB?',
+                'answer' => 'Watengenezaji wa diski hutumia vipimo vya desimali (1 TB = 10¹² bytes) na mifumo mingi huonyesha vipimo vya binary (1 TiB = 2⁴⁰ bytes). 1 TB ni takriban 0.909 TiB, ambayo huonyeshwa kama "931 GB".',
+            ],
+            [
+                'question' => 'Tofauti kati ya b na B ni nini?',
+                'answer' => 'Herufi ndogo b ni bit na herufi kubwa B ni byte, ambayo ni bits 8. Kasi za mtandao kwa kawaida hupimwa kwa bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Si namba: :value',
+            'invalid_unit' => 'Kipimo kisichojulikana: :value',
+            'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
+        ],
+    ],
+];

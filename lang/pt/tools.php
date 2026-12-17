@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'Formatador de JSON',
+        'title' => 'Formatador e Validador de JSON Online',
+        'description' => 'Formate, valide, minifique e ordene JSON. Os erros mostram a linha e a coluna exatas.',
+        'faq' => [
+            [
+                'question' => 'Meu JSON é enviado para um servidor?',
+                'answer' => 'Não. A formatação e a validação são feitas inteiramente no seu navegador.',
+            ],
+            [
+                'question' => 'Também posso minificar JSON?',
+                'answer' => 'Sim. Defina o Modo como Minificar para remover todos os espaços em branco.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON inválido',
+            'location' => 'linha :line, coluna :column',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'Visualizador de JSON',
+        'title' => 'Visualizador de JSON Online - Explore JSON em Árvore',
+        'description' => 'Visualize JSON como uma árvore recolhível. Pesquise chaves e valores e copie o caminho de qualquer nó.',
+        'faq' => [
+            [
+                'question' => 'Meu JSON é enviado para um servidor?',
+                'answer' => 'Não. O JSON é analisado e exibido como árvore inteiramente no seu navegador.',
+            ],
+            [
+                'question' => 'Como obtenho o caminho de um valor?',
+                'answer' => 'Clique em qualquer linha da árvore. O caminho, como $.users[0].name, aparece abaixo da árvore com um botão para copiá-lo.',
+            ],
+            [
+                'question' => 'Ele abre arquivos grandes?',
+                'answer' => 'Sim. Apenas os primeiros níveis são exibidos de início, e os níveis mais profundos são exibidos quando você os abre, então documentos grandes continuam rápidos.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON inválido',
+            'location' => 'linha :line, coluna :column',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'Formatador de XML',
+        'title' => 'Formatador e Embelezador de XML Online',
+        'description' => 'Formate e valide XML com a indentação que preferir.',
+        'faq' => [
+            [
+                'question' => 'Ele valida meu XML?',
+                'answer' => 'Sim. O analisador de XML do seu navegador verifica o documento e informa o primeiro erro.',
+            ],
+            [
+                'question' => 'Comentários e CDATA são mantidos?',
+                'answer' => 'Sim. Comentários, seções CDATA e instruções de processamento são mantidos como estão.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML inválido',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'Formatador de SQL',
+        'title' => 'Formatador e Embelezador de SQL Online',
+        'description' => 'Formate consultas SQL para MySQL, PostgreSQL, SQLite, SQL Server e Oracle.',
+        'faq' => [
+            [
+                'question' => 'Quais dialetos SQL são suportados?',
+                'answer' => 'SQL padrão, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) e Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Ele executa minha consulta?',
+                'answer' => 'Não. A consulta é apenas reformatada no seu navegador e nunca é executada.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não foi possível formatar o SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'Embelezador de HTML, CSS e JS',
+        'title' => 'Embelezador de HTML, CSS e JavaScript Online',
+        'description' => 'Embeleze código HTML, CSS e JavaScript minificado ou bagunçado.',
+        'faq' => [
+            [
+                'question' => 'Ele consegue desminificar código?',
+                'answer' => 'Sim. Cole o código minificado e ele será reindentado em linhas legíveis.',
+            ],
+            [
+                'question' => 'Isso altera o funcionamento do meu código?',
+                'answer' => 'Não. Só os espaços em branco e as quebras de linha mudam.',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'Conversor de JSON, YAML, XML e CSV',
+        'title' => 'Converter JSON para YAML, XML, CSV ou TOML online',
+        'description' => 'Converta dados entre JSON, YAML, XML, CSV e TOML em qualquer direção.',
+        'faq' => [
+            [
+                'question' => 'Como os objetos aninhados são gravados no CSV?',
+                'answer' => 'Cada linha deve ser um objeto. Valores aninhados são gravados como texto JSON na respectiva célula.',
+            ],
+            [
+                'question' => 'Como o XML é mapeado para JSON?',
+                'answer' => 'Atributos viram chaves iniciadas com @, elementos repetidos viram arrays e texto misto vai para #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => 'Entrada inválida',
+            'xml_unsupported' => 'A entrada em XML requer um navegador com DOMParser.',
+            'csv_needs_rows' => 'A saída em CSV requer uma lista de objetos, por exemplo [{"id": 1}].',
+            'row' => 'linha :row',
+            'toml_needs_table' => 'A saída em TOML requer um objeto JSON no nível superior, por exemplo {"name": "app"}.',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown para HTML',
+        'title' => 'Conversor de Markdown para HTML com pré-visualização ao vivo',
+        'description' => 'Converta Markdown no estilo GitHub para HTML e visualize o resultado.',
+        'faq' => [
+            [
+                'question' => 'Qual variante de Markdown é usada?',
+                'answer' => 'GitHub Flavored Markdown, incluindo tabelas, listas de tarefas e blocos de código delimitados.',
+            ],
+            [
+                'question' => 'A pré-visualização é segura?',
+                'answer' => 'Sim. A pré-visualização é exibida em um sandbox onde scripts não podem ser executados.',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML para Markdown',
+        'title' => 'Conversor de HTML para Markdown online',
+        'description' => 'Converta HTML em Markdown limpo no padrão CommonMark ou GitHub Flavored Markdown no seu navegador.',
+        'faq' => [
+            [
+                'question' => 'Qual é a diferença entre CommonMark e GFM?',
+                'answer' => 'CommonMark é o padrão estrito do Markdown. O GitHub Flavored Markdown se baseia nele e adiciona tabelas, tachado e listas de tarefas. No modo CommonMark, tabelas e tachado são mantidos como HTML, o que o CommonMark permite.',
+            ],
+            [
+                'question' => 'Scripts e estilos são convertidos?',
+                'answer' => 'Não. Elementos de script, estilo e formulário são removidos, pois o Markdown não tem equivalente para eles.',
+            ],
+            [
+                'question' => 'Posso converter Markdown de volta para HTML?',
+                'answer' => 'Sim. Use o conversor de Markdown para HTML, que também mostra uma pré-visualização ao vivo.',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Conversor de timestamp Unix',
+        'title' => 'Conversor de timestamp Unix para data',
+        'description' => 'Converta timestamps Unix em datas e datas em timestamps, em UTC e no seu fuso horário.',
+        'faq' => [
+            [
+                'question' => 'Segundos ou milissegundos?',
+                'answer' => 'Ambos. Números com 12 ou mais dígitos são lidos como milissegundos.',
+            ],
+            [
+                'question' => 'Quais formatos de data posso inserir?',
+                'answer' => 'ISO 8601, como 2026-01-31T09:00:00Z, e a maioria dos formatos de data comuns.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Insira um timestamp Unix ou uma data.',
+            'unix_seconds' => 'Segundos Unix',
+            'unix_milliseconds' => 'Unix em milissegundos',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => 'Local (:zone)',
+            'relative' => 'Relativo',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => 'Conversor de Cores',
+        'title' => 'Conversor de Cores: HEX, RGB, HSL e OKLCH',
+        'description' => 'Converta cores entre HEX, RGB, HSL e OKLCH, com transparência.',
+        'faq' => [
+            [
+                'question' => 'Quais formatos de entrada são aceitos?',
+                'answer' => 'HEX (#rgb, #rrggbb, com alfa), rgb(), hsl() e oklch() na sintaxe moderna ou com vírgulas.',
+            ],
+            [
+                'question' => 'O que é OKLCH?',
+                'answer' => 'Um espaço de cores em que mudanças iguais parecem igualmente diferentes aos olhos. É compatível com todos os navegadores modernos.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Cor não reconhecida. Use HEX, rgb(), hsl() ou oklch().',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => 'Conversor de Maiúsculas e Minúsculas',
+        'title' => 'Conversor de Maiúsculas e Minúsculas: camelCase, snake_case, kebab-case',
+        'description' => 'Converta texto para camelCase, PascalCase, snake_case, kebab-case, Title Case e mais.',
+        'faq' => [
+            [
+                'question' => 'Posso converter várias linhas de uma vez?',
+                'answer' => 'Sim. Cada linha é convertida separadamente.',
+            ],
+            [
+                'question' => 'Siglas são tratadas corretamente?',
+                'answer' => 'Sim. "getUserByID" e "HTTPResponse" são divididos nas palavras certas.',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Codificar e Decodificar Base64',
+        'title' => 'Codificador e Decodificador Base64 Online',
+        'description' => 'Codifique texto em Base64 ou decodifique Base64 para texto, com suporte completo a UTF-8.',
+        'faq' => [
+            [
+                'question' => 'O que é Base64 seguro para URL?',
+                'answer' => 'Usa - e _ no lugar de + e / e remove o preenchimento =, para caber em URLs.',
+            ],
+            [
+                'question' => 'Suporta emojis e acentos?',
+                'answer' => 'Sim. O texto é codificado em UTF-8 primeiro.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 inválido, ou o resultado não é texto UTF-8.',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'Codificar e Decodificar URL',
+        'title' => 'Codificador e Decodificador de URL Online',
+        'description' => 'Codifique ou decodifique URLs e valores de query string com codificação percentual.',
+        'faq' => [
+            [
+                'question' => 'Componente de URL ou URL completa?',
+                'answer' => 'Componente de URL também codifica caracteres como / ? & =. URL completa os mantém para que a URL continue funcionando.',
+            ],
+            [
+                'question' => 'O + é decodificado como espaço?',
+                'answer' => 'Sim, ao decodificar um componente de URL, como em dados de formulários HTML.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Codificação percentual inválida na linha :line.',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'Decodificador JWT',
+        'title' => 'Decodificador JWT: Leia as Claims do JSON Web Token',
+        'description' => 'Decodifique um JSON Web Token para ler o header, o payload e a expiração.',
+        'faq' => [
+            [
+                'question' => 'É seguro colar um token aqui?',
+                'answer' => 'O token é decodificado apenas no seu navegador. Mesmo assim, evite compartilhar tokens ativos de produção.',
+            ],
+            [
+                'question' => 'Ele verifica a assinatura?',
+                'answer' => 'Não. A verificação exige a chave secreta ou a chave pública, que nunca devem sair do seu servidor.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Um JWT tem três partes separadas por pontos.',
+            'invalid_part' => 'Não foi possível decodificar o :part.',
+            'header' => 'Header',
+            'payload' => 'Payload',
+            'claims' => 'Claims de tempo',
+            'issued_at' => 'Emitido em',
+            'not_before' => 'Não antes de',
+            'expires_at' => 'Expira em',
+            'expired' => 'expirado',
+            'not_expired' => 'ainda válido',
+            'signature_note' => 'Assinatura não verificada: a verificação exige a chave secreta ou a chave pública.',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'Gerador de UUID e ULID',
+        'title' => 'Gerador de UUID v4, UUID v7 e ULID',
+        'description' => 'Gere em massa valores UUID v4 aleatórios, UUID v7 ordenados por tempo e ULID.',
+        'faq' => [
+            [
+                'question' => 'Qual versão devo usar?',
+                'answer' => 'UUID v7 e ULID são ordenados pela data de criação, o que é ideal para chaves de banco de dados. O UUID v4 é totalmente aleatório.',
+            ],
+            [
+                'question' => 'Eles são aleatórios o suficiente?',
+                'answer' => 'Sim. Eles usam o gerador de números aleatórios criptograficamente seguro do seu navegador.',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => 'Gerador de Hash',
+        'title' => 'Gerador de Hash MD5, SHA-1, SHA-256 e SHA-512',
+        'description' => 'Gere hashes MD5, SHA-1, SHA-256, SHA-384 e SHA-512 de qualquer texto.',
+        'faq' => [
+            [
+                'question' => 'Posso gerar hash de senhas com isto?',
+                'answer' => 'Não armazene senhas como hashes simples. Em vez disso, use bcrypt ou Argon2 no seu servidor.',
+            ],
+            [
+                'question' => 'O MD5 ainda é seguro?',
+                'answer' => 'Apenas para checksums. MD5 e SHA-1 estão quebrados para fins de segurança.',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'Hashes SHA exigem uma conexão segura (HTTPS). Abra esta página via HTTPS.',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => 'Contador de Palavras e Caracteres',
+        'title' => 'Contador de Palavras e Contador de Caracteres Online',
+        'description' => 'Conte palavras, caracteres, frases, parágrafos e tempo de leitura em qualquer idioma.',
+        'faq' => [
+            [
+                'question' => 'Ele conta palavras em japonês ou chinês?',
+                'answer' => 'Sim. As palavras são identificadas pelo segmentador de texto do seu navegador, que reconhece o idioma.',
+            ],
+            [
+                'question' => 'Como o tempo de leitura é calculado?',
+                'answer' => 'Com base em 200 palavras por minuto, arredondado para cima.',
+            ],
+        ],
+        'labels' => [
+            'words' => 'Palavras',
+            'characters' => 'Caracteres',
+            'characters_no_spaces' => 'Caracteres sem espaços',
+            'sentences' => 'Frases',
+            'paragraphs' => 'Parágrafos',
+            'lines' => 'Linhas',
+            'reading_time' => 'Tempo de leitura',
+            'minutes' => ':count min',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'Visualizador de XML',
+        'title' => 'Visualizador de XML Online - Explore XML em Árvore',
+        'description' => 'Veja XML como uma árvore recolhível, com atributos, busca e caminhos dos nós. Também formata e valida.',
+        'faq' => [
+            [
+                'question' => 'Meu XML é enviado para um servidor?',
+                'answer' => 'Não. O XML é analisado e exibido como árvore no seu navegador.',
+            ],
+            [
+                'question' => 'Como os atributos são exibidos?',
+                'answer' => 'Os atributos aparecem como chaves que começam com @, como @id. Texto misturado com elementos filhos aparece como #text.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'XML inválido',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'Visualizador de HTML',
+        'title' => 'Visualizador de HTML Online - Visualize e Formate HTML',
+        'description' => 'Cole HTML para vê-lo renderizado e com indentação organizada. Scripts são bloqueados, então a visualização é segura.',
+        'faq' => [
+            [
+                'question' => 'O JavaScript do meu HTML é executado?',
+                'answer' => 'Não. A visualização é um frame isolado (sandbox) com scripts desativados, então o código colado não pode ser executado nem acessar esta página.',
+            ],
+            [
+                'question' => 'Meu HTML é enviado para algum lugar?',
+                'answer' => 'Não. A formatação e a visualização acontecem no seu navegador.',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'Validador de CSS',
+        'title' => 'Validador de CSS Online - Verifique Erros no CSS',
+        'description' => 'Encontre propriedades desconhecidas, valores inválidos, seletores incorretos e chaves não fechadas, com números de linha.',
+        'faq' => [
+            [
+                'question' => 'Como o validador decide o que é válido?',
+                'answer' => 'Ele consulta o mecanismo de CSS do seu navegador. Uma propriedade ou valor que seu navegador não suporta é apontado, então os resultados seguem os navegadores modernos.',
+            ],
+            [
+                'question' => 'Por que uma propriedade com prefixo de fornecedor é sinalizada?',
+                'answer' => 'Prefixos como -moz- só funcionam em um navegador. Se o seu navegador atual não os reconhece, a propriedade é listada para que você verifique se ainda é necessária.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Seu navegador não consegue verificar CSS.',
+            'missing_colon' => 'Esperado "propriedade: valor", mas foi encontrado ":text"',
+            'empty_value' => '":property" não tem valor',
+            'unknown_property' => 'Propriedade desconhecida ":property"',
+            'unknown_vendor_property' => 'A propriedade com prefixo de fornecedor ":property" não é suportada por este navegador',
+            'invalid_value' => 'Valor inválido para ":property": :value',
+            'unknown_at_rule' => 'At-rule desconhecida :name',
+            'missing_selector' => 'Uma regra está sem seletor',
+            'invalid_selector' => 'Seletor inválido ":selector"',
+            'unexpected_brace' => '"}" inesperado sem bloco aberto',
+            'unexpected_text' => 'Texto inesperado ":text"',
+            'unclosed_block' => 'O bloco aberto aqui nunca é fechado',
+            'valid' => 'Nenhum erro encontrado.',
+            'summary' => ':rules regras e :declarations declarações verificadas.',
+            'found' => 'Foram encontrados :count problemas',
+            'line' => 'Linha :line',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel para tabela HTML',
+        'title' => 'Conversor de Excel para tabela HTML online',
+        'description' => 'Cole células do Excel ou do Google Sheets, ou CSV, e obtenha uma tabela HTML limpa com pré-visualização ao vivo.',
+        'faq' => [
+            [
+                'question' => 'Posso enviar um arquivo .xlsx?',
+                'answer' => 'Não diretamente. Selecione as células no Excel, copie e cole aqui. Você também pode abrir um arquivo CSV.',
+            ],
+            [
+                'question' => 'O HTML é escapado?',
+                'answer' => 'Sim. Caracteres como < e & nas suas células são escapados, então a tabela mostra exatamente o que você colou.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nenhuma linha encontrada',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => 'Conversor de bases numéricas',
+        'title' => 'Conversor de hexadecimal para decimal, decimal para hexadecimal e binário',
+        'description' => 'Converta números entre decimal, hexadecimal, binário e octal. Funciona com números muito grandes e negativos.',
+        'faq' => [
+            [
+                'question' => 'Como ele sabe qual base eu digitei?',
+                'answer' => 'Use um prefixo: 0x para hexadecimal, 0b para binário, 0o para octal. Sem prefixo, apenas dígitos significam decimal e letras de A a F significam hexadecimal. Você também pode escolher a base em De.',
+            ],
+            [
+                'question' => 'Existe limite de tamanho?',
+                'answer' => 'Não há limite prático. Os números são tratados como inteiros grandes, então todos os dígitos são mantidos.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Número inválido: :value',
+            'decimal' => 'Decimal',
+            'hex' => 'Hexadecimal',
+            'binary' => 'Binário',
+            'octal' => 'Octal',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'Conversor de REM para PX',
+        'title' => 'Conversor de REM para PX e de PX para REM',
+        'description' => 'Converta rem para px e px para rem com qualquer tamanho de fonte base. Funciona com valores individuais e blocos inteiros de CSS.',
+        'faq' => [
+            [
+                'question' => 'Qual tamanho de fonte base devo usar?',
+                'answer' => 'Os navegadores usam 16px por padrão, então 1rem = 16px. Altere se o seu site definir outro tamanho de fonte no elemento html.',
+            ],
+            [
+                'question' => 'Posso colar CSS?',
+                'answer' => 'Sim. Todos os valores em rem (ou em px, ao converter no sentido inverso) no texto são convertidos e o resto é mantido.',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => 'O tamanho de fonte base deve ser maior que 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => 'Gerador de tons de cores',
+        'title' => 'Gerador de tons, matizes claros e escuros de cores a partir de HEX',
+        'description' => 'Crie tons claros, escuros e acinzentados de qualquer cor HEX, RGB ou HSL em passos de 10%. Clique em uma amostra para copiá-la.',
+        'faq' => [
+            [
+                'question' => 'Qual é a diferença entre tons claros, escuros e acinzentados?',
+                'answer' => 'Um tom claro adiciona branco, um tom escuro adiciona preto e um tom acinzentado adiciona cinza. Cada linha vai da sua cor até a mistura pura em passos de 10%.',
+            ],
+            [
+                'question' => 'Quais formatos de cor posso inserir?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() e oklch().',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Cor inválida. Tente #3b82f6, rgb(59 130 246) ou hsl(217 91% 60%).',
+            'tints' => 'Tons claros',
+            'shades' => 'Tons escuros',
+            'tones' => 'Tons',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => 'Imagem para Base64',
+        'title' => 'Conversor de imagem para Base64 online',
+        'description' => 'Transforme uma imagem em data URL Base64, background CSS, tag img HTML ou Markdown. Funciona offline.',
+        'faq' => [
+            [
+                'question' => 'Minha imagem é enviada para algum servidor?',
+                'answer' => 'Não. O arquivo é lido pelo seu navegador e nunca sai do seu dispositivo.',
+            ],
+            [
+                'question' => 'Quando devo incorporar uma imagem em Base64?',
+                'answer' => 'Para ícones e imagens pequenas, para economizar uma requisição. O Base64 fica cerca de um terço maior que o arquivo, então continue usando arquivos normais para imagens grandes.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não foi possível ler este arquivo como imagem',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 para imagem',
+        'title' => 'Decodificador de Base64 para imagem online',
+        'description' => 'Cole Base64 ou uma data URL para visualizar a imagem, ver o tamanho dela e baixá-la como arquivo.',
+        'faq' => [
+            [
+                'question' => 'Preciso do prefixo data:image/...?',
+                'answer' => 'Não. Base64 puro também funciona. O tipo da imagem é detectado pelos primeiros bytes do arquivo.',
+            ],
+            [
+                'question' => 'Quais formatos são compatíveis?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO e AVIF, desde que seu navegador consiga exibi-los.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Este não é um Base64 válido',
+            'not_image' => 'Este Base64 não contém uma imagem que seu navegador consiga exibir',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => 'Binário para texto',
+        'title' => 'Conversor de binário para texto e ASCII online',
+        'description' => 'Converta códigos ASCII em binário, hexadecimal, octal ou decimal para texto e vice-versa. Suporta UTF-8 e emojis.',
+        'faq' => [
+            [
+                'question' => 'O que o formato Decimal faz?',
+                'answer' => 'Ele lê e escreve códigos de caracteres, como 72 105 para "Hi". São os códigos ASCII para texto em inglês e code points Unicode para todo o resto.',
+            ],
+            [
+                'question' => 'Preciso de espaços entre os bytes?',
+                'answer' => 'Não. Uma sequência longa como 0100100001101001 é dividida automaticamente em bytes de 8 bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '":token" não é válido para este formato',
+            'byte_range' => '":token" é maior que um byte (255)',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => 'Criptografar e descriptografar texto',
+        'title' => 'Criptografar e descriptografar texto online com AES-256',
+        'description' => 'Criptografe texto com uma senha usando AES-256-GCM e depois descriptografe com a mesma senha.',
+        'faq' => [
+            [
+                'question' => 'Quão forte é a criptografia?',
+                'answer' => 'Ela usa AES-256-GCM. A chave é gerada a partir da sua senha com PBKDF2-SHA-256, 250.000 iterações e um salt aleatório, então uma senha longa é o que mais importa.',
+            ],
+            [
+                'question' => 'Por que o resultado é diferente a cada vez?',
+                'answer' => 'Um novo salt e IV aleatórios são usados a cada vez, então o mesmo texto nunca gera o mesmo resultado criptografado. Qualquer um dos resultados pode ser descriptografado.',
+            ],
+            [
+                'question' => 'Posso descriptografar texto gerado por outras ferramentas?',
+                'answer' => 'Apenas texto gerado por esta ferramenta. Outras ferramentas usam formatos diferentes.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Seu navegador não suporta criptografia aqui. Use uma página segura (https).',
+            'password_required' => 'Digite uma senha',
+            'invalid' => 'Este não é um texto criptografado por esta ferramenta',
+            'wrong_password' => 'Senha incorreta ou o texto foi alterado',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => 'Gerador de Emojis Aleatórios',
+        'title' => 'Gerador de Emojis Aleatórios - Escolha Emojis Aleatórios',
+        'description' => 'Gere emojis aleatórios de todas as categorias ou só de carinhas, animais, comidas, bandeiras e muito mais.',
+        'faq' => [
+            [
+                'question' => 'Os emojis são realmente aleatórios?',
+                'answer' => 'Sim. Eles usam o gerador de números aleatórios seguro do seu navegador.',
+            ],
+            [
+                'question' => 'Por que alguns emojis aparecem diferentes?',
+                'answer' => 'Cada sistema desenha os emojis com sua própria fonte, por isso eles ficam um pouco diferentes no Apple, Android e Windows.',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => 'Número por Extenso',
+        'title' => 'Conversor de Número por Extenso Online',
+        'description' => 'Escreva números por extenso em inglês, espanhol, vietnamita ou japonês, incluindo decimais.',
+        'faq' => [
+            [
+                'question' => 'Qual o tamanho máximo do número?',
+                'answer' => 'Até 30 dígitos, com qualquer quantidade de casas decimais.',
+            ],
+            [
+                'question' => 'Como os decimais são lidos?',
+                'answer' => 'Dígito por dígito após o separador decimal, como "three point one four" para 3.14.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'too_large' => 'Os números podem ter no máximo :digits dígitos',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'Validador de TOML',
+        'title' => 'Validador de TOML Online - Verifique a Sintaxe TOML',
+        'description' => 'Verifique arquivos TOML como Cargo.toml ou pyproject.toml em busca de erros de sintaxe, com a linha e a coluna exatas.',
+        'faq' => [
+            [
+                'question' => 'Qual versão do TOML é suportada?',
+                'answer' => 'TOML 1.0, a versão atual usada pelo Cargo, Poetry, uv e pela maioria das outras ferramentas.',
+            ],
+            [
+                'question' => 'Meu arquivo é enviado para algum servidor?',
+                'answer' => 'Não. O arquivo é analisado no seu navegador.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML inválido',
+            'location' => 'linha :line, coluna :column',
+            'valid' => 'TOML válido.',
+            'summary' => ':tables tabelas e :keys chaves.',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'Validador de JavaScript',
+        'title' => 'Validador de JavaScript Online - Verifique a Sintaxe JS',
+        'description' => 'Encontre erros de sintaxe em JavaScript com a linha e a coluna exatas. Seu código é apenas analisado, nunca executado.',
+        'faq' => [
+            [
+                'question' => 'Meu código é executado?',
+                'answer' => 'Não. Ele é apenas analisado com o parser acorn, então nada nele é executado.',
+            ],
+            [
+                'question' => 'Ele verifica bugs ou estilo?',
+                'answer' => 'Não. Ele verifica apenas a sintaxe: chaves, vírgulas, palavras-chave e assim por diante. Um linter como o ESLint encontra bugs e problemas de estilo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JavaScript inválido',
+            'location' => 'linha :line, coluna :column',
+            'valid' => 'Nenhum erro de sintaxe encontrado.',
+            'summary' => 'Analisado como :type com :statements instruções de nível superior.',
+            'module' => 'um módulo',
+            'script' => 'um script',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Formatador de Lua',
+        'title' => 'Formatador e Embelezador de Lua Online',
+        'description' => 'Formate código Lua com indentação e espaçamento consistentes. Usa o StyLua, o popular formatador de Lua.',
+        'faq' => [
+            [
+                'question' => 'Quais versões do Lua são compatíveis?',
+                'answer' => 'Lua 5.1 a 5.4 e Luau (Roblox).',
+            ],
+            [
+                'question' => 'Meu código é enviado para algum servidor?',
+                'answer' => 'Não. O StyLua roda no seu navegador como WebAssembly, então o código fica no seu dispositivo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não foi possível formatar o Lua',
+            'location' => 'linha :line, coluna :column',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'Conversor de JSON para JSONL',
+        'title' => 'Conversor de JSON para JSONL (JSON Lines) Online',
+        'description' => 'Transforme um array JSON em JSON Lines, um objeto por linha, ou converta JSONL de volta em um array JSON.',
+        'faq' => [
+            [
+                'question' => 'O que é JSONL?',
+                'answer' => 'JSON Lines é um formato de texto com um valor JSON por linha. É usado em logs, exportações de dados e datasets de machine learning porque pode ser lido linha por linha.',
+            ],
+            [
+                'question' => 'E se meu JSON não for um array?',
+                'answer' => 'Um único objeto vira uma única linha.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON inválido',
+            'location' => 'linha :line, coluna :column',
+            'invalid_line' => 'JSON inválido na linha :line',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'Conversor de TOML para JSON',
+        'title' => 'Conversor de TOML para JSON Online',
+        'description' => 'Converta arquivos de configuração TOML para JSON. Tabelas, arrays de tabelas e datas são todos suportados.',
+        'faq' => [
+            [
+                'question' => 'Como as datas do TOML são convertidas?',
+                'answer' => 'Datas e horas viram strings ISO 8601, porque o JSON não tem tipo de data.',
+            ],
+            [
+                'question' => 'Meu arquivo é enviado para algum servidor?',
+                'answer' => 'Não. A conversão é feita no seu navegador.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'TOML inválido',
+            'location' => 'linha :line, coluna :column',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'Conversor de JSON para TOML',
+        'title' => 'Conversor de JSON para TOML Online',
+        'description' => 'Converta JSON para TOML para arquivos de configuração. Objetos aninhados viram tabelas.',
+        'faq' => [
+            [
+                'question' => 'O que acontece com os valores null?',
+                'answer' => 'O TOML não tem null, então chaves com valores null são omitidas.',
+            ],
+            [
+                'question' => 'Por que o JSON precisa ser um objeto?',
+                'answer' => 'Um documento TOML é sempre uma tabela de chaves, então o nível superior do JSON precisa ser um objeto, e não um array ou um valor único.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JSON inválido',
+            'location' => 'linha :line, coluna :column',
+            'needs_object' => 'O nível superior precisa ser um objeto JSON, por exemplo {"name": "app"}.',
+            'cannot_convert' => 'Não foi possível converter para TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'Conversor de HTML para JSX',
+        'title' => 'Conversor de HTML para JSX para React',
+        'description' => 'Converta HTML em JSX para React: className, htmlFor, objetos de estilo, atributos em camelCase e tags autofechadas.',
+        'faq' => [
+            [
+                'question' => 'O que é alterado?',
+                'answer' => 'class vira className, for vira htmlFor, estilos inline viram objetos, atributos como tabindex passam para camelCase, tags vazias são autofechadas e comentários viram comentários JSX.',
+            ],
+            [
+                'question' => 'O HTML é executado?',
+                'answer' => 'Não. Ele é analisado em um template inerte, então scripts e manipuladores de eventos nunca são executados.',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Gerador de Tabelas Markdown',
+        'title' => 'Gerador de Tabelas Markdown a partir de Excel ou CSV',
+        'description' => 'Cole células do Excel, Google Sheets ou CSV e obtenha uma tabela Markdown bem alinhada.',
+        'faq' => [
+            [
+                'question' => 'Onde a tabela funciona?',
+                'answer' => 'No GitHub, GitLab, Notion, Obsidian e em qualquer lugar que suporte tabelas Markdown no estilo GitHub.',
+            ],
+            [
+                'question' => 'E o caractere | nas minhas células?',
+                'answer' => 'Ele é escapado como \\| para não quebrar a tabela.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nenhuma linha encontrada',
+            'column' => 'Coluna :number',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'Gerador de Tabelas LaTeX',
+        'title' => 'Gerador de Tabelas LaTeX a partir de Excel ou CSV',
+        'description' => 'Cole células de uma planilha ou CSV e obtenha um tabular LaTeX, com caracteres especiais escapados.',
+        'faq' => [
+            [
+                'question' => 'Os caracteres especiais são tratados?',
+                'answer' => 'Sim. Caracteres como &, %, $, # e _ são escapados para que a tabela compile.',
+            ],
+            [
+                'question' => 'Posso remover as bordas?',
+                'answer' => 'Sim. Desative Bordas para uma tabela limpa com uma linha abaixo do cabeçalho.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Nenhuma linha encontrada',
+            'caption' => 'Legenda da tabela',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => 'Conversor de Polegadas para Pixels',
+        'title' => 'Conversor de Polegadas para Pixels (e Pixels para Polegadas)',
+        'description' => 'Converta polegadas em pixels e vice-versa com qualquer DPI, para telas, impressão e tamanhos de imagem.',
+        'faq' => [
+            [
+                'question' => 'Qual DPI devo usar?',
+                'answer' => '96 para CSS e a maioria das telas, 72 para Macs antigos e algumas ferramentas de design, e 300 para impressão.',
+            ],
+            [
+                'question' => 'Posso converter vários valores?',
+                'answer' => 'Sim. Digite um valor por linha.',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'O DPI deve ser maior que 0',
+            'invalid' => 'Não é um número: :value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => 'Conversor de Números Romanos',
+        'title' => 'Conversor de Números Romanos e de Datas para Tatuagens',
+        'description' => 'Converta números em algarismos romanos e vice-versa, e transforme datas em números romanos para tatuagens e gravações.',
+        'faq' => [
+            [
+                'question' => 'Como escrevo uma data em números romanos?',
+                'answer' => 'Digite-a com pontos, barras ou hifens, como 25.12.2020. Cada parte é convertida e os separadores são mantidos: XXV.XII.MMXX.',
+            ],
+            [
+                'question' => 'Qual é o maior número?',
+                'answer' => '3999 (MMMCMXCIX), o maior número em algarismos romanos padrão.',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value está fora do intervalo. Os algarismos romanos vão de 1 a 3999.',
+            'invalid' => 'Não é um número nem um algarismo romano: :value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => 'Calculadora de Velocidade de Reprodução',
+        'title' => 'Calculadora de Velocidade de Reprodução para Vídeos e Podcasts',
+        'description' => 'Descubra quanto tempo dura um vídeo, curso ou podcast em 1,25×, 1,5×, 2× ou qualquer outra velocidade.',
+        'faq' => [
+            [
+                'question' => 'Quais formatos de tempo posso digitar?',
+                'answer' => '1:23:45, 23:45, um número de segundos ou 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Posso somar uma playlist?',
+                'answer' => 'Digite uma duração por linha para ver cada uma na nova velocidade.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é uma duração: :value',
+            'saves' => 'economiza :time',
+            'adds' => 'acrescenta :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'String JSON Multilinha',
+        'title' => 'Conversor de String JSON Multilinha - Escapar Texto para JSON',
+        'description' => 'Transforme texto com várias linhas em uma string JSON com \\n e aspas escapadas, ou transforme uma string JSON de volta em texto.',
+        'faq' => [
+            [
+                'question' => 'Por que strings JSON não podem ter várias linhas?',
+                'answer' => 'O JSON não permite quebras de linha literais em strings. Elas devem ser escritas como \\n, e as aspas como \\".',
+            ],
+            [
+                'question' => 'Posso converter de volta?',
+                'answer' => 'Sim. Escolha Decodificar ou clique em Inverter para transformar uma string JSON de volta em texto normal.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Esta não é uma string JSON válida',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => 'Várias Linhas para Uma Linha',
+        'title' => 'Conversor de Várias Linhas para Uma Linha - Juntar Linhas Online',
+        'description' => 'Junte várias linhas em uma só com espaço, vírgula ou qualquer separador.',
+        'faq' => [
+            [
+                'question' => 'Posso criar uma lista separada por vírgulas?',
+                'answer' => 'Sim. Escolha Vírgula ou Vírgula + espaço como separador.',
+            ],
+            [
+                'question' => 'O que faz a opção Aparar linhas?',
+                'answer' => 'Ela remove os espaços no início e no fim de cada linha e descarta as linhas em branco.',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => 'Gerador de Letras Pequenas',
+        'title' => 'Gerador de Letras Pequenas - Texto ᴍɪɴúsᴄᴜʟᴏ, Sobrescrito e Subscrito',
+        'description' => 'Crie letras pequenas com versaletes, sobrescrito e subscrito para colar em qualquer lugar.',
+        'faq' => [
+            [
+                'question' => 'Por que algumas letras continuam normais?',
+                'answer' => 'O Unicode não tem uma versão pequena de todas as letras, principalmente em subscrito. Essas letras são mantidas como estão.',
+            ],
+            [
+                'question' => 'Onde posso usar?',
+                'answer' => 'Em bios de redes sociais, nomes de usuário, chats e documentos. É texto Unicode simples, não uma fonte.',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => 'Versalete',
+            'superscript' => 'Sobrescrito',
+            'subscript' => 'Subscrito',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => 'Gerador de Texto Vertical',
+        'title' => 'Gerador de Texto Vertical - Escreva de Cima para Baixo',
+        'description' => 'Escreva texto na vertical, de cima para baixo. Cada linha vira uma coluna, da esquerda para a direita ou da direita para a esquerda.',
+        'faq' => [
+            [
+                'question' => 'Como faço várias colunas?',
+                'answer' => 'Escreva cada coluna em uma linha separada da entrada.',
+            ],
+            [
+                'question' => 'Funciona com japonês e chinês?',
+                'answer' => 'Sim. Escolha Da direita para a esquerda para o layout vertical tradicional.',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => 'Gerador de Texto Glitch',
+        'title' => 'Gerador de Texto Glitch - Texto Zalgo Assustador',
+        'description' => 'Transforme texto em texto glitch (Zalgo) assustador com marcas Unicode empilhadas. Copie e cole em qualquer lugar.',
+        'faq' => [
+            [
+                'question' => 'Como funciona o texto glitch?',
+                'answer' => 'Marcas combinantes Unicode são adicionadas acima, através e abaixo de cada letra. Elas se empilham e invadem as linhas vizinhas.',
+            ],
+            [
+                'question' => 'Ele aparece em todo lugar?',
+                'answer' => 'A maioria dos apps exibe, mas alguns sites limitam ou removem marcas combinantes. Use a intensidade Baixa para melhores resultados.',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => 'Índice de Legibilidade',
+        'title' => 'Calculadora de Legibilidade e Nível Escolar Flesch-Kincaid',
+        'description' => 'Obtenha o índice Flesch Reading Ease e o nível escolar Flesch-Kincaid de textos em inglês.',
+        'faq' => [
+            [
+                'question' => 'O que é um bom índice?',
+                'answer' => 'Para o público em geral, busque um Reading Ease de 60 ou mais, ou um nível escolar de 8 ou menos.',
+            ],
+            [
+                'question' => 'Funciona em outros idiomas?',
+                'answer' => 'As fórmulas foram criadas para o inglês. Os resultados para outros idiomas não são confiáveis.',
+            ],
+        ],
+        'labels' => [
+            'no_words' => 'Digite algum texto em inglês',
+            'reading_ease' => 'Flesch Reading Ease',
+            'grade_level' => 'Nível Escolar Flesch-Kincaid',
+            'sentences' => 'Frases',
+            'words' => 'Palavras',
+            'syllables' => 'Sílabas',
+            'words_per_sentence' => 'Palavras por frase',
+            'syllables_per_word' => 'Sílabas por palavra',
+            'very_easy' => 'Muito fácil',
+            'easy' => 'Fácil',
+            'fairly_easy' => 'Razoavelmente fácil',
+            'standard' => 'Linguagem simples',
+            'fairly_difficult' => 'Razoavelmente difícil',
+            'difficult' => 'Difícil',
+            'very_difficult' => 'Muito difícil',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => 'Gerador de Cores Aleatórias',
+        'title' => 'Gerador de Cores Aleatórias - HEX, RGB e HSL',
+        'description' => 'Gere cores aleatórias em HEX, RGB ou HSL, de qualquer cor ou só em tons pastel, vivos ou escuros.',
+        'faq' => [
+            [
+                'question' => 'Como as cores são escolhidas?',
+                'answer' => 'Matiz, saturação e luminosidade são escolhidas aleatoriamente dentro da faixa do tom selecionado.',
+            ],
+            [
+                'question' => 'Posso copiar uma cor?',
+                'answer' => 'Sim. Clique em uma amostra para copiar o valor dela.',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => 'Gerador de senhas fáceis de lembrar',
+        'title' => 'Gerador de senhas fáceis de lembrar - Frases-senha aleatórias',
+        'description' => 'Crie senhas fortes formadas por palavras aleatórias, fáceis de lembrar e de digitar.',
+        'faq' => [
+            [
+                'question' => 'Essas senhas são seguras?',
+                'answer' => 'Sim, quando são longas o suficiente. Cada palavra adiciona cerca de 8,8 bits de aleatoriedade; 5 palavras com um número dão cerca de 51 bits. Use 6 ou mais palavras para contas importantes.',
+            ],
+            [
+                'question' => 'As senhas são enviadas para algum lugar?',
+                'answer' => 'Não. Elas são criadas no seu navegador com o gerador seguro de números aleatórios dele.',
+            ],
+        ],
+        'labels' => [
+            'strength' => 'Cada senha tem cerca de :bits bits de aleatoriedade.',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => 'Gerador de nomes de usuário',
+        'title' => 'Gerador de nomes de usuário aleatórios para jogos e Twitch',
+        'description' => 'Gere nomes de usuário únicos para jogos, Twitch, redes sociais ou contas de teste.',
+        'faq' => [
+            [
+                'question' => 'Como os nomes são criados?',
+                'answer' => 'Um adjetivo e um substantivo aleatórios são combinados, com um número opcional para deixá-los mais únicos.',
+            ],
+            [
+                'question' => 'Esses nomes estão disponíveis?',
+                'answer' => 'Eles são aleatórios, então verifique no site em que você quer usá-los.',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Gerador de sim ou não',
+        'title' => 'Gerador de sim ou não - Decisão aleatória',
+        'description' => 'Não consegue decidir? Receba uma resposta aleatória de sim ou não, com "talvez" como opção.',
+        'faq' => [
+            [
+                'question' => 'A resposta é realmente aleatória?',
+                'answer' => 'Sim. Todas as respostas têm a mesma chance e são escolhidas com o gerador seguro de números aleatórios do seu navegador.',
+            ],
+            [
+                'question' => 'Ele pode responder talvez?',
+                'answer' => 'Sim. Ative Incluir "Talvez".',
+            ],
+        ],
+        'labels' => [
+            'yes' => 'Sim',
+            'no' => 'Não',
+            'maybe' => 'Talvez',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => 'Gerador de verdade ou desafio',
+        'title' => 'Gerador de verdade ou desafio - Perguntas e desafios aleatórios',
+        'description' => 'Receba perguntas de verdade e desafios aleatórios para festas e noites de jogos. Para toda a família.',
+        'faq' => [
+            [
+                'question' => 'As perguntas são adequadas para toda a família?',
+                'answer' => 'Sim. Todas as perguntas e desafios são adequados para amigos e família.',
+            ],
+            [
+                'question' => 'Em qual idioma estão as perguntas?',
+                'answer' => 'As perguntas e os desafios estão em inglês.',
+            ],
+        ],
+        'labels' => [
+            'truth' => 'Verdade',
+            'dare' => 'Desafio',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => 'Trava-língua aleatório',
+        'title' => 'Gerador de trava-línguas aleatórios',
+        'description' => 'Receba um trava-língua clássico aleatório em inglês para praticar a pronúncia ou desafiar os amigos.',
+        'faq' => [
+            [
+                'question' => 'Como devo usá-los?',
+                'answer' => 'Diga cada um três vezes, mais rápido a cada vez. Eles são ótimos para treinar a fala e se aquecer antes de apresentações.',
+            ],
+            [
+                'question' => 'Em qual idioma eles estão?',
+                'answer' => 'São trava-línguas clássicos em inglês.',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => 'Gerador de Provérbios Aleatórios',
+        'title' => 'Gerador de Provérbios Aleatórios - Provérbios em Inglês',
+        'description' => 'Receba um provérbio tradicional inglês aleatório para se inspirar, tirar lições ou usar como ideia de escrita.',
+        'faq' => [
+            [
+                'question' => 'De onde vêm os provérbios?',
+                'answer' => 'São ditados tradicionais ingleses bem conhecidos.',
+            ],
+            [
+                'question' => 'Posso gerar outro?',
+                'answer' => 'Sim. Clique em Gerar para receber um novo provérbio.',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => 'Gerador de Perguntas de Conhecimentos Gerais',
+        'title' => 'Perguntas Aleatórias de Conhecimentos Gerais com Respostas',
+        'description' => 'Receba perguntas aleatórias de conhecimentos gerais com respostas para quizzes e noites de jogos.',
+        'faq' => [
+            [
+                'question' => 'Quais temas são abordados?',
+                'answer' => 'Ciência, geografia, natureza, corpo humano, números e muito mais.',
+            ],
+            [
+                'question' => 'Em que idioma estão as perguntas?',
+                'answer' => 'As perguntas estão em inglês.',
+            ],
+        ],
+        'labels' => [
+            'question' => 'Pergunta',
+            'answer' => 'Resposta',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => 'Gerador de Palavras Aleatórias',
+        'title' => 'Gerador de Palavras Aleatórias - Substantivos e Palavras em Francês e Espanhol',
+        'description' => 'Receba substantivos, adjetivos ou verbos aleatórios em inglês, ou palavras em francês e espanhol com o significado.',
+        'faq' => [
+            [
+                'question' => 'Para que posso usar palavras aleatórias?',
+                'answer' => 'Temas para desenhar, ideias de escrita, jogos de palavras, nomes e prática de idiomas.',
+            ],
+            [
+                'question' => 'As palavras em francês e espanhol têm tradução?',
+                'answer' => 'Sim. Cada uma mostra o significado em inglês entre parênteses.',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => 'Gerador de Nomes Japoneses Aleatórios',
+        'title' => 'Gerador de Nomes Japoneses Aleatórios com Kanji',
+        'description' => 'Receba nomes japoneses aleatórios em kanji com a leitura em romaji, usando sobrenomes e nomes próprios comuns.',
+        'faq' => [
+            [
+                'question' => 'Esses nomes japoneses são reais?',
+                'answer' => 'Sim. Eles combinam sobrenomes japoneses comuns e nomes próprios populares.',
+            ],
+            [
+                'question' => 'Por que o sobrenome vem primeiro?',
+                'answer' => 'Em japonês, o sobrenome vem primeiro. O romaji entre parênteses usa a ordem com o nome próprio primeiro, comum em inglês.',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => 'Gerador de Nomes de Fantasia',
+        'title' => 'Gerador de Nomes de Fantasia - Nomes de Anão, Mago, Vampiro e D&D',
+        'description' => 'Crie nomes para personagens de fantasia: elfos, anões, magos, vampiros, draconatos, tieflings, deuses e muito mais.',
+        'faq' => [
+            [
+                'question' => 'Os nomes são únicos?',
+                'answer' => 'Eles são formados a partir de sílabas e títulos, então você obtém muitas combinações novas.',
+            ],
+            [
+                'question' => 'Posso usá-los no meu jogo ou livro?',
+                'answer' => 'Sim. Os nomes são gerados, então use-os como quiser.',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => 'Gerador de Nomes de Lugares',
+        'title' => 'Gerador de Nomes de Cidades, Reinos e Escolas de Fantasia',
+        'description' => 'Gere nomes para cidades, reinos, pontos de referência, escolas de magia e escolas, além de ideias de cenários para histórias.',
+        'faq' => [
+            [
+                'question' => 'O que é um cenário de história?',
+                'answer' => 'Uma ideia de uma linha sobre onde a história acontece, como uma cidade flutuante onde não chove há cem anos.',
+            ],
+            [
+                'question' => 'Posso usar os nomes no meu jogo ou livro?',
+                'answer' => 'Sim. Eles são gerados automaticamente, então use como quiser.',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => 'Gerador de Títulos de Livros',
+        'title' => 'Gerador de Títulos de Livros - Fantasia, Mistério, Romance e Ficção Científica',
+        'description' => 'Receba ideias de títulos de livros para histórias de fantasia, mistério, romance, ficção científica e suspense.',
+        'faq' => [
+            [
+                'question' => 'Esses títulos são de livros reais?',
+                'answer' => 'Não. Eles são criados a partir de modelos, embora um título curto possa coincidir com o de um livro existente.',
+            ],
+            [
+                'question' => 'Posso escolher um gênero?',
+                'answer' => 'Sim, ou escolha Qualquer para uma mistura.',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => 'Gerador de Fantasias de Halloween',
+        'title' => 'Gerador Aleatório de Ideias de Fantasias de Halloween',
+        'description' => 'Receba ideias aleatórias de fantasias de Halloween para uma pessoa ou um grupo inteiro.',
+        'faq' => [
+            [
+                'question' => 'Que tipo de ideias ele dá?',
+                'answer' => 'Um toque diferente mais um personagem clássico, como um vampiro disco ou uma múmia sonolenta.',
+            ],
+            [
+                'question' => 'Ele tem fantasias para grupos?',
+                'answer' => 'Sim. Ative Fantasia em grupo para ideias para amigos e famílias.',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => 'Gerador Aleatório de Esportes',
+        'title' => 'Gerador de Esporte Aleatório',
+        'description' => 'Sorteie esportes aleatórios para jogos, aulas de educação física, desafios de desenho ou para experimentar algo novo.',
+        'faq' => [
+            [
+                'question' => 'Quantos esportes existem?',
+                'answer' => 'Mais de 60, do arco e flecha à ioga.',
+            ],
+            [
+                'question' => 'Ele pode sortear sem repetir?',
+                'answer' => 'Sim. Cada lista nunca repete um esporte.',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => 'Conversor de Comprimento',
+        'title' => 'Conversor de Comprimento: Metros, Pés, Polegadas, Milhas e Mais',
+        'description' => 'Converta entre medidas de comprimento métricas e imperiais: milímetros, centímetros, metros, quilômetros, polegadas, pés, jardas, milhas e milhas náuticas.',
+        'faq' => [
+            [
+                'question' => 'Quantos centímetros tem uma polegada?',
+                'answer' => 'Exatamente 2,54. Uma polegada é definida como 25,4 mm desde 1959.',
+            ],
+            [
+                'question' => 'Posso misturar unidades em uma lista?',
+                'answer' => 'Sim. Adicione uma unidade depois do número, como 6 ft ou 12 in, e essa linha será convertida a partir dessa unidade.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => 'Conversor de Peso',
+        'title' => 'Conversor de Peso: Quilogramas, Libras, Onças, Stones e Mais',
+        'description' => 'Converta peso e massa entre gramas, quilogramas, toneladas, onças, libras, stones, toneladas americanas e britânicas e quilates.',
+        'faq' => [
+            [
+                'question' => 'Quantas libras tem um quilograma?',
+                'answer' => 'Cerca de 2,2046. Uma libra equivale a exatamente 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Qual é a diferença entre a tonelada americana e a britânica?',
+                'answer' => 'A tonelada americana (curta) tem 2.000 lb, cerca de 907 kg. A tonelada britânica (longa) tem 2.240 lb, cerca de 1.016 kg. A tonelada métrica tem 1.000 kg.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => 'Conversor de Volume',
+        'title' => 'Conversor de Volume: Litros, Galões, Xícaras, Onças Fluidas e Mais',
+        'description' => 'Converta volumes de líquidos e de culinária entre mililitros, litros, metros cúbicos, colheres de chá, colheres de sopa, xícaras, pints, quarts e galões americanos ou britânicos.',
+        'faq' => [
+            [
+                'question' => 'Os galões americano e britânico são iguais?',
+                'answer' => 'Não. Um galão americano tem cerca de 3,785 L e um galão britânico (imperial) tem cerca de 4,546 L. Pints e onças fluidas também diferem, então escolha a unidade certa.',
+            ],
+            [
+                'question' => 'Qual xícara é usada?',
+                'answer' => 'A xícara do sistema americano, 1/16 de galão americano, cerca de 236,6 mL.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => 'Conversor de Área',
+        'title' => 'Conversor de Área: Metros Quadrados, Pés Quadrados, Acres, Hectares e Mais',
+        'description' => 'Converta áreas entre milímetros, centímetros, metros e quilômetros quadrados, hectares, polegadas, pés, jardas e milhas quadradas, e acres.',
+        'faq' => [
+            [
+                'question' => 'Quantos pés quadrados há em um metro quadrado?',
+                'answer' => 'Cerca de 10,764.',
+            ],
+            [
+                'question' => 'Qual é o tamanho de um acre?',
+                'answer' => '43.560 pés quadrados, cerca de 4.047 m² ou 0,405 hectare.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => 'Conversor de Tempo',
+        'title' => 'Conversor de Unidades de Tempo: Segundos, Minutos, Horas, Dias, Anos e Mais',
+        'description' => 'Converta durações entre nanossegundos, milissegundos, segundos, minutos, horas, dias, semanas, meses, anos, décadas e séculos.',
+        'faq' => [
+            [
+                'question' => 'Quanto dura um mês ou um ano aqui?',
+                'answer' => 'Um ano gregoriano médio de 365,2425 dias, e um mês de um doze avos disso, cerca de 30,44 dias. Use dias para períodos exatos do calendário.',
+            ],
+            [
+                'question' => 'Posso converter um timestamp em data?',
+                'answer' => 'Para isso, use o Conversor de Unix Timestamp. Esta ferramenta converte intervalos de tempo.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => 'Conversor de Temperatura',
+        'title' => 'Conversor de Temperatura: Celsius, Fahrenheit, Kelvin e Rankine',
+        'description' => 'Converta temperaturas entre Celsius, Fahrenheit, Kelvin e Rankine.',
+        'faq' => [
+            [
+                'question' => 'Qual é a fórmula para converter Celsius em Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Por exemplo, 20 °C equivalem a 68 °F.',
+            ],
+            [
+                'question' => 'Posso converter temperaturas negativas?',
+                'answer' => 'Sim. Digite um sinal de menos, como -40. Em -40 as escalas Celsius e Fahrenheit se encontram.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => 'Conversor de Velocidade',
+        'title' => 'Conversor de Velocidade: km/h, mph, m/s, Nós e Mach',
+        'description' => 'Converta velocidade entre metros por segundo, quilômetros por hora, milhas por hora, nós, pés por segundo e Mach.',
+        'faq' => [
+            [
+                'question' => 'Como converter km/h em mph?',
+                'answer' => 'Divida por 1,609344. Por exemplo, 100 km/h equivalem a cerca de 62,14 mph.',
+            ],
+            [
+                'question' => 'Qual velocidade corresponde a Mach 1 aqui?',
+                'answer' => '343 m/s, a velocidade do som no ar seco a 20 °C. O valor real varia com a temperatura e a altitude.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => 'Conversor de Armazenamento de Dados',
+        'title' => 'Conversor de Armazenamento de Dados: Bytes, KB, MB, GB, TB e GiB',
+        'description' => 'Converta tamanhos de arquivos e discos entre bits, bytes, kilobytes, megabytes, gigabytes e terabytes, e suas versões binárias KiB, MiB, GiB e TiB.',
+        'faq' => [
+            [
+                'question' => 'Por que meu HD de 1 TB mostra cerca de 931 GB?',
+                'answer' => 'Os fabricantes usam unidades decimais (1 TB = 10¹² bytes) e muitos sistemas mostram unidades binárias (1 TiB = 2⁴⁰ bytes). 1 TB equivale a cerca de 0,909 TiB, exibido como "931 GB".',
+            ],
+            [
+                'question' => 'Qual é a diferença entre b e B?',
+                'answer' => 'O b minúsculo é um bit e o B maiúsculo é um byte, que tem 8 bits. Velocidades de rede costumam ser dadas em bits.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Não é um número: :value',
+            'invalid_unit' => 'Unidade desconhecida: :value',
+            'unknown_unit' => 'Escolha as unidades de origem e de destino',
+        ],
+    ],
+];

@@ -48,7 +48,7 @@ it('returns 404 for an unknown tool', function () {
 });
 
 it('returns 404 for an unsupported locale', function () {
-    $this->get('/fr/json-formatter')->assertNotFound();
+    $this->get('/zu/json-formatter')->assertNotFound();
 });
 
 it('remembers the visited locale in a cookie', function () {

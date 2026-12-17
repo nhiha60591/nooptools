@@ -22,7 +22,7 @@ describe('redirectToLocale', function () {
     });
 
     it('falls back to the first supported locale when nothing matches', function () {
-        $this->get('/', ['Accept-Language' => 'de-DE'])
+        $this->get('/', ['Accept-Language' => 'zu-ZA'])
             ->assertRedirect('/en');
     });
 });
@@ -85,7 +85,7 @@ describe('sitemap', function () {
     });
 
     it('returns not found for an unsupported locale sitemap', function () {
-        $this->get('/sitemaps/de.xml')->assertNotFound();
+        $this->get('/sitemaps/zu.xml')->assertNotFound();
     });
 });
 

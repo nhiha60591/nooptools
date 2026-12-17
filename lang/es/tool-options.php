@@ -2,75 +2,146 @@
 
 return [
     'mode' => 'Modo',
+
     'indent' => 'Sangría',
+
     'sort_keys' => 'Ordenar claves',
+
     'dialect' => 'Dialecto',
+
     'keyword_case' => 'Palabras clave',
+
     'language' => 'Lenguaje',
+
     'from' => 'De',
+
     'to' => 'A',
+
     'case' => 'Formato',
+
     'url_safe' => 'Seguro para URL',
+
     'scope' => 'Codificar',
+
     'version' => 'Tipo',
+
     'count' => 'Cantidad',
+
     'uppercase' => 'Mayúsculas',
 
     'flavor' => 'Variante',
 
     'header' => 'Primera fila como encabezado',
+
     'base' => 'Tamaño base (px)',
+
     'password' => 'Contraseña',
+
     'category' => 'Categoría',
+
     'format' => 'Formato',
 
     'wrap_quotes' => 'Entre comillas',
+
     'component' => 'Envolver en componente',
+
     'align' => 'Alineación',
+
     'borders' => 'Bordes',
+
     'dpi' => 'PPP',
+
     'speed' => 'Velocidad',
+
     'source_type' => 'Tipo de código',
+
     'quotes' => 'Comillas',
+
     'separator' => 'Separador',
+
     'trim_lines' => 'Recortar líneas',
+
     'direction' => 'Columnas',
+
     'intensity' => 'Intensidad',
+
     'tone' => 'Tono',
+
     'words' => 'Palabras',
+
     'capitalize' => 'Mayúscula inicial',
+
     'add_number' => 'Añadir número',
+
     'include_maybe' => 'Incluir "Quizás"',
+
     'type' => 'Tipo',
+
     'word_type' => 'Tipo de palabra',
+
     'gender' => 'Género',
+
     'style' => 'Estilo',
+
     'place' => 'Lugar',
+
     'genre' => 'Género literario',
+
     'group' => 'Disfraz de grupo',
 
     'choices' => [
         'format' => 'Formatear',
         'minify' => 'Minificar',
-        '2' => '2 espacios',
-        '4' => '4 espacios',
+        2 => '2 espacios',
+        4 => '4 espacios',
         'tab' => 'Tabulador',
         'sql' => 'SQL estándar',
+        'mysql' => 'MySQL',
+        'postgresql' => 'PostgreSQL',
+        'sqlite' => 'SQLite',
+        'transactsql' => 'SQL Server',
+        'plsql' => 'Oracle PL/SQL',
         'upper' => 'MAYÚSCULAS',
         'lower' => 'minúsculas',
         'preserve' => 'Sin cambios',
+        'html' => 'HTML',
+        'css' => 'CSS',
+        'javascript' => 'JavaScript',
+        'json' => 'JSON',
+        'yaml' => 'YAML',
+        'xml' => 'XML',
+        'csv' => 'CSV',
+        'toml' => 'TOML',
+        'camel' => 'camelCase',
+        'pascal' => 'PascalCase',
+        'snake' => 'snake_case',
+        'kebab' => 'kebab-case',
+        'constant' => 'CONSTANT_CASE',
         'title' => 'Tipo Título',
         'sentence' => 'Tipo oración',
         'encode' => 'Codificar',
         'decode' => 'Decodificar',
         'component' => 'Componente de URL',
         'full' => 'URL completa',
+        'v4' => 'UUID v4',
+        'v7' => 'UUID v7',
+        'ulid' => 'ULID',
+        'gfm' => 'GitHub Flavored (GFM)',
+        'commonmark' => 'CommonMark',
         'auto' => 'Detectar',
+        'en' => 'English',
+        'es' => 'Español',
+        'vi' => 'Tiếng Việt',
+        'ja' => '日本語',
         'decimal' => 'Decimal',
         'hex' => 'Hexadecimal',
         'binary' => 'Binario',
         'octal' => 'Octal',
+        'rem_to_px' => 'REM → PX',
+        'px_to_rem' => 'PX → REM',
+        'data_url' => 'Data URL',
         'base64' => 'Solo Base64',
+        'markdown' => 'Markdown',
         'encrypt' => 'Cifrar',
         'decrypt' => 'Descifrar',
         'all' => 'Todos',
@@ -83,12 +154,15 @@ return [
         'objects' => 'Objetos',
         'symbols' => 'Símbolos',
         'flags' => 'Banderas',
+        'to_jsonl' => 'JSON → JSONL',
+        'to_json' => 'JSONL → JSON',
         'left' => 'Izquierda',
         'center' => 'Centro',
         'right' => 'Derecha',
         'in_to_px' => 'Pulgadas → Píxeles',
         'px_to_in' => 'Píxeles → Pulgadas',
         'module' => 'Módulo',
+        'script' => 'Script',
         'double' => 'Dobles "',
         'single' => 'Simples \'',
         'space' => 'Espacio',
@@ -101,6 +175,9 @@ return [
         'low' => 'Baja',
         'medium' => 'Media',
         'high' => 'Alta',
+        'hex_color' => 'HEX',
+        'rgb' => 'RGB',
+        'hsl' => 'HSL',
         'any' => 'Cualquiera',
         'pastel' => 'Pastel',
         'vivid' => 'Vivo',

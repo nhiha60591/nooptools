@@ -334,14 +334,15 @@ class GenerateTranslations extends Command
     }
 
     /**
-     * Laravel placeholders such as :count, sorted.
+     * The distinct Laravel placeholders such as :count, sorted. Distinct, because a plural
+     * string repeats them once per form and languages have different numbers of forms.
      *
      * @return list<string>
      */
     private function placeholders(string $text): array
     {
         preg_match_all('/(?<![\w:]):[a-z_]+/i', $text, $matches);
-        $placeholders = $matches[0];
+        $placeholders = array_values(array_unique($matches[0]));
         sort($placeholders);
 
         return $placeholders;
