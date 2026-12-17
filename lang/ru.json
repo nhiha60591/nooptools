@@ -38,5 +38,19 @@
     "Swap": "Поменять местами",
     "Download": "Скачать",
     "Copy": "Копировать",
-    "Copied!": "Скопировано!"
+    "Copied!": "Скопировано!",
+    "Loading…": "Загрузка…",
+    "Preview": "Предпросмотр",
+    "Runs in your browser. Your data is never sent to our servers.": "Работает в вашем браузере. Ваши данные никогда не отправляются на наши серверы.",
+    "Frequently asked questions": "Часто задаваемые вопросы",
+    "Related tools": "Похожие инструменты",
+    "Runs 100% in your browser": "Работает на 100% в вашем браузере",
+    "No sign-up": "Регистрация не нужна",
+    ":count tool|:count tools": ":count инструмент|:count инструмента|:count инструментов",
+    "No tools match your search.": "Ни один инструмент не соответствует вашему запросу.",
+    "to navigate": "для навигации",
+    "to open": "чтобы открыть",
+    "Private": "Приватно",
+    "Instant": "Мгновенно",
+    "Free": "Бесплатно"
 }

@@ -38,5 +38,19 @@
     "Swap": "Prohodit",
     "Download": "Stáhnout",
     "Copy": "Kopírovat",
-    "Copied!": "Zkopírováno!"
+    "Copied!": "Zkopírováno!",
+    "Loading…": "Načítání…",
+    "Preview": "Náhled",
+    "Runs in your browser. Your data is never sent to our servers.": "Běží ve vašem prohlížeči. Vaše data nikdy neodesíláme na naše servery.",
+    "Frequently asked questions": "Často kladené otázky",
+    "Related tools": "Související nástroje",
+    "Runs 100% in your browser": "Běží na 100 % ve vašem prohlížeči",
+    "No sign-up": "Bez registrace",
+    ":count tool|:count tools": ":count nástroj|:count nástroje|:count nástrojů",
+    "No tools match your search.": "Vašemu hledání neodpovídají žádné nástroje.",
+    "to navigate": "pro pohyb",
+    "to open": "pro otevření",
+    "Private": "Soukromé",
+    "Instant": "Okamžité",
+    "Free": "Zdarma"
 }

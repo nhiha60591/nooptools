@@ -17,7 +17,11 @@
 
 return [
 
-    'enabled' => ['en', 'vi', 'es', 'ja', 'fr'],
+    'enabled' => [
+        'en', 'zh-cn', 'hi', 'es', 'fr', 'ar', 'bn', 'pt', 'ur', 'id', 'de', 'ja', 'mr', 'te', 'tr',
+        'ta', 'vi', 'ko', 'fa', 'it', 'th', 'gu', 'sw', 'fil', 'kn', 'ml', 'pa', 'my', 'am', 'nl',
+        'ro', 'ms', 'az', 'el', 'hu', 'sv', 'he', 'si', 'km', 'bg',
+    ],
 
     'catalog' => [
         'en' => ['name' => 'English', 'english' => 'English', 'hreflang' => 'en', 'og_locale' => 'en_US', 'dir' => 'ltr'],

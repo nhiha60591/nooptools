@@ -38,5 +38,19 @@
     "Swap": "Поміняти місцями",
     "Download": "Завантажити",
     "Copy": "Копіювати",
-    "Copied!": "Скопійовано!"
+    "Copied!": "Скопійовано!",
+    "Loading…": "Завантаження…",
+    "Preview": "Попередній перегляд",
+    "Runs in your browser. Your data is never sent to our servers.": "Працює у вашому браузері. Ваші дані ніколи не надсилаються на наші сервери.",
+    "Frequently asked questions": "Часті запитання",
+    "Related tools": "Схожі інструменти",
+    "Runs 100% in your browser": "Працює на 100% у вашому браузері",
+    "No sign-up": "Без реєстрації",
+    ":count tool|:count tools": ":count інструмент|:count інструменти|:count інструментів",
+    "No tools match your search.": "Жоден інструмент не відповідає вашому запиту.",
+    "to navigate": "для навігації",
+    "to open": "щоб відкрити",
+    "Private": "Приватно",
+    "Instant": "Миттєво",
+    "Free": "Безкоштовно"
 }

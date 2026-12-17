@@ -38,5 +38,19 @@
     "Swap": "Замени",
     "Download": "Преузми",
     "Copy": "Копирај",
-    "Copied!": "Копирано!"
+    "Copied!": "Копирано!",
+    "Loading…": "Учитавање…",
+    "Preview": "Преглед",
+    "Runs in your browser. Your data is never sent to our servers.": "Ради у вашем прегледачу. Ваши подаци се никада не шаљу на наше сервере.",
+    "Frequently asked questions": "Често постављана питања",
+    "Related tools": "Сродни алати",
+    "Runs 100% in your browser": "Ради 100% у вашем прегледачу",
+    "No sign-up": "Без регистрације",
+    ":count tool|:count tools": ":count алат|:count алата|:count алата",
+    "No tools match your search.": "Нема алата који одговарају вашој претрази.",
+    "to navigate": "за кретање",
+    "to open": "за отварање",
+    "Private": "Приватно",
+    "Instant": "Тренутно",
+    "Free": "Бесплатно"
 }

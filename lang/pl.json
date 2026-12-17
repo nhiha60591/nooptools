@@ -38,5 +38,19 @@
     "Swap": "Zamień",
     "Download": "Pobierz",
     "Copy": "Kopiuj",
-    "Copied!": "Skopiowano!"
+    "Copied!": "Skopiowano!",
+    "Loading…": "Ładowanie…",
+    "Preview": "Podgląd",
+    "Runs in your browser. Your data is never sent to our servers.": "Działa w Twojej przeglądarce. Twoje dane nigdy nie są wysyłane na nasze serwery.",
+    "Frequently asked questions": "Najczęściej zadawane pytania",
+    "Related tools": "Powiązane narzędzia",
+    "Runs 100% in your browser": "Działa w 100% w Twojej przeglądarce",
+    "No sign-up": "Bez rejestracji",
+    ":count tool|:count tools": ":count narzędzie|:count narzędzia|:count narzędzi",
+    "No tools match your search.": "Żadne narzędzia nie pasują do Twojego wyszukiwania.",
+    "to navigate": "aby przejść",
+    "to open": "aby otworzyć",
+    "Private": "Prywatne",
+    "Instant": "Natychmiastowe",
+    "Free": "Darmowe"
 }

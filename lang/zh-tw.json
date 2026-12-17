@@ -38,5 +38,19 @@
     "Swap": "交換",
     "Download": "下載",
     "Copy": "複製",
-    "Copied!": "已複製！"
+    "Copied!": "已複製！",
+    "Loading…": "載入中…",
+    "Preview": "預覽",
+    "Runs in your browser. Your data is never sent to our servers.": "在您的瀏覽器中執行，您的資料絕不會傳送到我們的伺服器。",
+    "Frequently asked questions": "常見問題",
+    "Related tools": "相關工具",
+    "Runs 100% in your browser": "100% 在您的瀏覽器中執行",
+    "No sign-up": "免註冊",
+    ":count tool|:count tools": ":count 個工具",
+    "No tools match your search.": "沒有符合您搜尋的工具。",
+    "to navigate": "切換",
+    "to open": "開啟",
+    "Private": "隱私",
+    "Instant": "即時",
+    "Free": "免費"
 }
