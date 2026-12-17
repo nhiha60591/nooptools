@@ -62,5 +62,10 @@
     "This page is available in English only.": "यह पेज केवल अंग्रेज़ी में उपलब्ध है।",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "हम यह जानने के लिए एनालिटिक्स कुकीज़ का उपयोग करते हैं कि कौन-से टूल उपयोगी हैं। आप टूल में जो भी दर्ज करते हैं, वह कभी आपके ब्राउज़र से बाहर नहीं जाता।",
     "Accept": "स्वीकार करें",
-    "Decline": "अस्वीकार करें"
+    "Decline": "अस्वीकार करें",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "कौन बनाता है :app और क्यों: मुफ़्त, तेज़ ब्राउज़र टूल जो आपका डेटा निजी रखते हैं।",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "सवालों, बग रिपोर्ट, अनुवाद सुधार या टूल के सुझावों के लिए :app टीम से संपर्क करें।",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app आपके डेटा को कैसे संभालता है: टूल आपके ब्राउज़र में चलते हैं, और हम केवल वही जानकारी लेते हैं जो साइट चलाने और बेहतर बनाने के लिए ज़रूरी है।",
+    "The terms for using :app and its free online tools.": ":app और इसके मुफ़्त ऑनलाइन टूल के उपयोग की शर्तें।",
+    "Last updated: :date": "अंतिम अपडेट: :date"
 }

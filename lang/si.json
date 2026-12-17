@@ -62,5 +62,10 @@
     "This page is available in English only.": "මෙම පිටුව ඉංග්‍රීසියෙන් පමණක් ලබා ගත හැක.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "ප්‍රයෝජනවත් මෙවලම් මොනවාදැයි දැන ගැනීමට අපි විශ්ලේෂණ කුකී භාවිත කරමු. ඔබ මෙවලම්වලට ඇතුළත් කරන දේ කිසි විටෙකත් ඔබේ බ්‍රවුසරයෙන් පිටතට නොයයි.",
     "Accept": "පිළිගන්න",
-    "Decline": "ප්‍රතික්ෂේප කරන්න"
+    "Decline": "ප්‍රතික්ෂේප කරන්න",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app සාදන්නේ කවුද සහ ඇයි: ඔබේ දත්ත පෞද්ගලිකව තබන නොමිලේ, වේගවත් බ්‍රව්සර් මෙවලම්.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ප්‍රශ්න, දෝෂ වාර්තා, පරිවර්තන නිවැරදි කිරීම් හෝ මෙවලම් අදහස් සඳහා :app කණ්ඩායම අමතන්න.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app ඔබේ දත්ත හසුරුවන්නේ කෙසේද: මෙවලම් ඔබේ බ්‍රව්සරයේ ක්‍රියා කරයි, අපි රැස් කරන්නේ අඩවිය ක්‍රියාත්මක කිරීමට සහ වැඩිදියුණු කිරීමට අවශ්‍ය දේ පමණි.",
+    "The terms for using :app and its free online tools.": ":app සහ එහි නොමිලේ ඇති මාර්ගගත මෙවලම් භාවිත කිරීමේ නියමයන්.",
+    "Last updated: :date": "අවසන් වරට යාවත්කාලීන කළේ: :date"
 }

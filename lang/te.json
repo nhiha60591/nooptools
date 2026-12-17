@@ -62,5 +62,10 @@
     "This page is available in English only.": "ఈ పేజీ ఆంగ్లంలో మాత్రమే అందుబాటులో ఉంది.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "ఏ టూల్స్ ఉపయోగకరంగా ఉన్నాయో తెలుసుకోవడానికి మేము అనలిటిక్స్ కుకీలను ఉపయోగిస్తాము. మీరు టూల్స్‌లో నమోదు చేసేది ఎప్పటికీ మీ బ్రౌజర్‌ను దాటి వెళ్లదు.",
     "Accept": "అంగీకరించు",
-    "Decline": "తిరస్కరించు"
+    "Decline": "తిరస్కరించు",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app ని ఎవరు తయారు చేస్తారు, ఎందుకు: మీ డేటాను గోప్యంగా ఉంచే ఉచిత, వేగవంతమైన బ్రౌజర్ టూల్స్.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ప్రశ్నలు, బగ్ నివేదికలు, అనువాద సవరణలు లేదా టూల్ ఆలోచనల కోసం :app బృందాన్ని సంప్రదించండి.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app మీ డేటాను ఎలా నిర్వహిస్తుంది: టూల్స్ మీ బ్రౌజర్‌లో నడుస్తాయి, సైట్‌ను నడపడానికి, మెరుగుపరచడానికి అవసరమైనది మాత్రమే మేము సేకరిస్తాము.",
+    "The terms for using :app and its free online tools.": ":app మరియు దాని ఉచిత ఆన్‌లైన్ టూల్స్ వినియోగ నిబంధనలు.",
+    "Last updated: :date": "చివరిగా నవీకరించబడింది: :date"
 }

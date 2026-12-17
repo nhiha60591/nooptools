@@ -62,5 +62,10 @@
     "This page is available in English only.": "ይህ ገጽ በእንግሊዝኛ ብቻ ይገኛል።",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "የትኞቹ መሣሪያዎች ጠቃሚ እንደሆኑ ለማወቅ የትንታኔ ኩኪዎችን እንጠቀማለን። በመሣሪያዎቹ ውስጥ የሚያስገቡት ነገር ከአሳሽዎ በፍጹም አይወጣም።",
     "Accept": "ተቀበል",
-    "Decline": "አትቀበል"
+    "Decline": "አትቀበል",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":appን ማን ይሠራዋል፣ ለምንስ: ውሂብዎን ግላዊ የሚያደርጉ ነፃ እና ፈጣን የአሳሽ መሣሪያዎች።",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ለጥያቄዎች፣ የስህተት ሪፖርቶች፣ የትርጉም እርማቶች ወይም የመሣሪያ ሀሳቦች የ:app ቡድንን ያግኙ።",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app ውሂብዎን እንዴት እንደሚይዝ: መሣሪያዎቹ በአሳሽዎ ውስጥ ይሠራሉ፣ እኛም ጣቢያውን ለማስኬድና ለማሻሻል የሚያስፈልገውን ብቻ እንሰበስባለን።",
+    "The terms for using :app and its free online tools.": ":appን እና ነፃ የመስመር ላይ መሣሪያዎቹን የመጠቀሚያ ውሎች።",
+    "Last updated: :date": "ለመጨረሻ ጊዜ የተዘመነው: :date"
 }

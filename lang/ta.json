@@ -62,5 +62,10 @@
     "This page is available in English only.": "இந்தப் பக்கம் ஆங்கிலத்தில் மட்டுமே கிடைக்கிறது.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "எந்தக் கருவிகள் பயனுள்ளவை என்பதை அறிய பகுப்பாய்வு குக்கீகளைப் பயன்படுத்துகிறோம். கருவிகளில் நீங்கள் உள்ளிடுவது உங்கள் உலாவியை விட்டு ஒருபோதும் வெளியேறாது.",
     "Accept": "ஏற்கிறேன்",
-    "Decline": "மறுக்கிறேன்"
+    "Decline": "மறுக்கிறேன்",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app-ஐ உருவாக்குவது யார், ஏன்: உங்கள் தரவைத் தனிப்பட்டதாக வைத்திருக்கும் இலவச, வேகமான உலாவி கருவிகள்.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "கேள்விகள், பிழை அறிக்கைகள், மொழிபெயர்ப்புத் திருத்தங்கள் அல்லது கருவி யோசனைகளுக்கு :app குழுவைத் தொடர்புகொள்ளுங்கள்.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app உங்கள் தரவை எவ்வாறு கையாள்கிறது: கருவிகள் உங்கள் உலாவியில் இயங்குகின்றன, தளத்தை இயக்கவும் மேம்படுத்தவும் தேவையானதை மட்டுமே நாங்கள் சேகரிக்கிறோம்.",
+    "The terms for using :app and its free online tools.": ":app மற்றும் அதன் இலவச ஆன்லைன் கருவிகளைப் பயன்படுத்துவதற்கான விதிமுறைகள்.",
+    "Last updated: :date": "கடைசியாகப் புதுப்பிக்கப்பட்டது: :date"
 }

@@ -62,5 +62,10 @@
     "This page is available in English only.": "ಈ ಪುಟ ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಮಾತ್ರ ಲಭ್ಯವಿದೆ.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "ಯಾವ ಟೂಲ್‌ಗಳು ಉಪಯುಕ್ತವಾಗಿವೆ ಎಂದು ತಿಳಿಯಲು ನಾವು ಅನಾಲಿಟಿಕ್ಸ್ ಕುಕೀಗಳನ್ನು ಬಳಸುತ್ತೇವೆ. ಟೂಲ್‌ಗಳಲ್ಲಿ ನೀವು ನಮೂದಿಸುವುದು ಎಂದಿಗೂ ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಿಂದ ಹೊರಗೆ ಹೋಗುವುದಿಲ್ಲ.",
     "Accept": "ಒಪ್ಪಿಕೊಳ್ಳಿ",
-    "Decline": "ನಿರಾಕರಿಸಿ"
+    "Decline": "ನಿರಾಕರಿಸಿ",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app ಅನ್ನು ಯಾರು ಮಾಡುತ್ತಾರೆ ಮತ್ತು ಏಕೆ: ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಖಾಸಗಿಯಾಗಿಡುವ ಉಚಿತ, ವೇಗದ ಬ್ರೌಸರ್ ಉಪಕರಣಗಳು.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ಪ್ರಶ್ನೆಗಳು, ದೋಷ ವರದಿಗಳು, ಅನುವಾದ ತಿದ್ದುಪಡಿಗಳು ಅಥವಾ ಉಪಕರಣದ ಆಲೋಚನೆಗಳಿಗಾಗಿ :app ತಂಡವನ್ನು ಸಂಪರ್ಕಿಸಿ.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app ನಿಮ್ಮ ಡೇಟಾವನ್ನು ಹೇಗೆ ನಿರ್ವಹಿಸುತ್ತದೆ: ಉಪಕರಣಗಳು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲಿ ಚಲಿಸುತ್ತವೆ, ಮತ್ತು ಸೈಟ್ ನಡೆಸಲು ಹಾಗೂ ಸುಧಾರಿಸಲು ಅಗತ್ಯವಿರುವುದನ್ನು ಮಾತ್ರ ನಾವು ಸಂಗ್ರಹಿಸುತ್ತೇವೆ.",
+    "The terms for using :app and its free online tools.": ":app ಮತ್ತು ಅದರ ಉಚಿತ ಆನ್‌ಲೈನ್ ಉಪಕರಣಗಳ ಬಳಕೆಯ ನಿಯಮಗಳು.",
+    "Last updated: :date": "ಕೊನೆಯದಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ: :date"
 }

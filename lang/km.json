@@ -62,5 +62,10 @@
     "This page is available in English only.": "ទំព័រនេះមានតែជាភាសាអង់គ្លេសប៉ុណ្ណោះ។",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "យើងប្រើខូគីវិភាគ ដើម្បីដឹងថាឧបករណ៍ណាខ្លះមានប្រយោជន៍។ អ្វីដែលអ្នកបញ្ចូលក្នុងឧបករណ៍ មិនដែលចេញពីកម្មវិធីរុករករបស់អ្នកឡើយ។",
     "Accept": "ទទួលយក",
-    "Decline": "បដិសេធ"
+    "Decline": "បដិសេធ",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "អ្នកណាបង្កើត :app និងហេតុអ្វី៖ ឧបករណ៍កម្មវិធីរុករកឥតគិតថ្លៃ និងរហ័ស ដែលរក្សាទិន្នន័យរបស់អ្នកជាឯកជន។",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ទាក់ទងក្រុម :app សម្រាប់សំណួរ របាយការណ៍កំហុស ការកែការបកប្រែ ឬគំនិតឧបករណ៍ថ្មី។",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "របៀបដែល :app គ្រប់គ្រងទិន្នន័យរបស់អ្នក៖ ឧបករណ៍ដំណើរការក្នុងកម្មវិធីរុករករបស់អ្នក ហើយយើងប្រមូលតែអ្វីដែលចាំបាច់ដើម្បីដំណើរការ និងកែលម្អគេហទំព័រប៉ុណ្ណោះ។",
+    "The terms for using :app and its free online tools.": "លក្ខខណ្ឌសម្រាប់ការប្រើប្រាស់ :app និងឧបករណ៍អនឡាញឥតគិតថ្លៃរបស់វា។",
+    "Last updated: :date": "ធ្វើបច្ចុប្បន្នភាពចុងក្រោយ៖ :date"
 }

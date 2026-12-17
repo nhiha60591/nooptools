@@ -62,5 +62,10 @@
     "This page is available in English only.": "এই পেজটি শুধু ইংরেজিতে পাওয়া যায়।",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "কোন টুলগুলো কাজের তা জানতে আমরা অ্যানালিটিক্স কুকি ব্যবহার করি। টুলে আপনি যা লেখেন তা কখনো আপনার ব্রাউজারের বাইরে যায় না।",
     "Accept": "গ্রহণ করুন",
-    "Decline": "প্রত্যাখ্যান করুন"
+    "Decline": "প্রত্যাখ্যান করুন",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app কারা তৈরি করে এবং কেন: বিনামূল্যের, দ্রুত ব্রাউজার টুল যা আপনার ডেটা ব্যক্তিগত রাখে।",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "প্রশ্ন, বাগ রিপোর্ট, অনুবাদ সংশোধন বা টুলের আইডিয়া নিয়ে :app টিমের সাথে যোগাযোগ করুন।",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app আপনার ডেটা কীভাবে পরিচালনা করে: টুলগুলো আপনার ব্রাউজারে চলে, এবং সাইট চালানো ও উন্নত করার জন্য যা প্রয়োজন শুধু তাই আমরা সংগ্রহ করি।",
+    "The terms for using :app and its free online tools.": ":app এবং এর বিনামূল্যের অনলাইন টুল ব্যবহারের শর্তাবলী।",
+    "Last updated: :date": "সর্বশেষ আপডেট: :date"
 }
