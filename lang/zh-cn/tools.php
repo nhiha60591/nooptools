@@ -1,0 +1,1412 @@
+<?php
+
+return [
+    'json-formatter' => [
+        'name' => 'JSON 格式化工具',
+        'title' => 'JSON 在线格式化与校验工具',
+        'description' => '格式化、校验、压缩 JSON 并对其排序。出错时会显示具体的行号和列号。',
+        'faq' => [
+            [
+                'question' => '我的 JSON 会被发送到服务器吗？',
+                'answer' => '不会。格式化和校验完全在你的浏览器中进行。',
+            ],
+            [
+                'question' => '也可以压缩 JSON 吗？',
+                'answer' => '可以。将“模式”设为“压缩”即可去除所有空白字符。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 JSON',
+            'location' => '第 :line 行，第 :column 列',
+        ],
+    ],
+
+    'json-viewer' => [
+        'name' => 'JSON 查看器',
+        'title' => 'JSON 在线查看器 - 以树形结构浏览 JSON',
+        'description' => '以可折叠的树形结构查看 JSON。可搜索键和值，并复制任意节点的路径。',
+        'faq' => [
+            [
+                'question' => '我的 JSON 会被发送到服务器吗？',
+                'answer' => '不会。JSON 的解析和树形结构的绘制完全在你的浏览器中进行。',
+            ],
+            [
+                'question' => '如何获取某个值的路径？',
+                'answer' => '点击树中的任意一行，其路径（如 $.users[0].name）会显示在树的下方，并附有复制按钮。',
+            ],
+            [
+                'question' => '能打开大文件吗？',
+                'answer' => '可以。初始只绘制前几层，更深的层级在你展开时才绘制，因此大文档也能保持流畅。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 JSON',
+            'location' => '第 :line 行，第 :column 列',
+        ],
+    ],
+
+    'xml-formatter' => [
+        'name' => 'XML 格式化工具',
+        'title' => 'XML 在线格式化与美化工具',
+        'description' => '美化并校验 XML，缩进方式可自选。',
+        'faq' => [
+            [
+                'question' => '会校验我的 XML 吗？',
+                'answer' => '会。浏览器自带的 XML 解析器会检查文档，并报告第一个错误。',
+            ],
+            [
+                'question' => '注释和 CDATA 会保留吗？',
+                'answer' => '会。注释、CDATA 区段和处理指令都会原样保留。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 XML',
+        ],
+    ],
+
+    'sql-formatter' => [
+        'name' => 'SQL 格式化工具',
+        'title' => 'SQL 在线格式化与美化工具',
+        'description' => '格式化 MySQL、PostgreSQL、SQLite、SQL Server 和 Oracle 的 SQL 查询语句。',
+        'faq' => [
+            [
+                'question' => '支持哪些 SQL 方言？',
+                'answer' => '标准 SQL、MySQL、PostgreSQL、SQLite、SQL Server (T-SQL) 和 Oracle PL/SQL。',
+            ],
+            [
+                'question' => '会执行我的查询吗？',
+                'answer' => '不会。查询语句仅在你的浏览器中重新格式化，绝不会被执行。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无法格式化 SQL',
+        ],
+    ],
+
+    'code-beautifier' => [
+        'name' => 'HTML、CSS 和 JS 美化工具',
+        'title' => 'HTML、CSS 和 JavaScript 在线美化工具',
+        'description' => '美化经过压缩或杂乱的 HTML、CSS 和 JavaScript 代码。',
+        'faq' => [
+            [
+                'question' => '能还原压缩过的代码吗？',
+                'answer' => '可以。粘贴压缩后的代码，即可重新缩进为易读的多行格式。',
+            ],
+            [
+                'question' => '会改变代码的运行方式吗？',
+                'answer' => '不会。只会改变空白和换行。',
+            ],
+        ],
+    ],
+
+    'data-converter' => [
+        'name' => 'JSON、YAML、XML 和 CSV 转换器',
+        'title' => '在线将 JSON 转换为 YAML、XML、CSV 或 TOML',
+        'description' => '在 JSON、YAML、XML、CSV 和 TOML 之间任意互相转换数据。',
+        'faq' => [
+            [
+                'question' => '嵌套对象如何写入 CSV？',
+                'answer' => '每一行必须是一个对象。嵌套的值会以 JSON 文本形式写入对应单元格。',
+            ],
+            [
+                'question' => 'XML 如何映射为 JSON？',
+                'answer' => '属性会变成以 @ 开头的键，重复的元素会变成数组，混合文本会放入 #text。',
+            ],
+        ],
+        'labels' => [
+            'invalid_input' => '输入无效',
+            'xml_unsupported' => 'XML 输入需要支持 DOMParser 的浏览器。',
+            'csv_needs_rows' => 'CSV 输出需要一个对象列表，例如 [{"id": 1}]。',
+            'row' => '第 :row 行',
+            'toml_needs_table' => 'TOML 输出需要顶层为 JSON 对象，例如 {"name": "app"}。',
+        ],
+    ],
+
+    'markdown-to-html' => [
+        'name' => 'Markdown 转 HTML',
+        'title' => 'Markdown 转 HTML 转换器（实时预览）',
+        'description' => '将 GitHub 风格的 Markdown 转换为 HTML 并预览效果。',
+        'faq' => [
+            [
+                'question' => '使用哪种 Markdown 风格？',
+                'answer' => 'GitHub 风格的 Markdown，支持表格、任务列表和围栏代码块。',
+            ],
+            [
+                'question' => '预览安全吗？',
+                'answer' => '安全。预览显示在沙箱中，脚本无法运行。',
+            ],
+        ],
+    ],
+
+    'html-to-markdown' => [
+        'name' => 'HTML 转 Markdown',
+        'title' => '在线 HTML 转 Markdown 转换器',
+        'description' => '在浏览器中将 HTML 转换为简洁的 CommonMark 或 GitHub 风格 Markdown。',
+        'faq' => [
+            [
+                'question' => 'CommonMark 和 GFM 有什么区别？',
+                'answer' => 'CommonMark 是严格的 Markdown 标准。GitHub 风格 Markdown 在其基础上增加了表格、删除线和任务列表。在 CommonMark 模式下，表格和删除线会保留为 HTML，这是 CommonMark 允许的。',
+            ],
+            [
+                'question' => '脚本和样式会被转换吗？',
+                'answer' => '不会。脚本、样式和表单元素会被移除，因为 Markdown 中没有对应的语法。',
+            ],
+            [
+                'question' => '可以把 Markdown 转回 HTML 吗？',
+                'answer' => '可以。请使用 Markdown 转 HTML 转换器，它还提供实时预览。',
+            ],
+        ],
+    ],
+
+    'timestamp-converter' => [
+        'name' => 'Unix 时间戳转换器',
+        'title' => 'Unix 时间戳转日期转换器',
+        'description' => '将 Unix 时间戳转换为日期，或将日期转换为时间戳，支持 UTC 和你所在的时区。',
+        'faq' => [
+            [
+                'question' => '秒还是毫秒？',
+                'answer' => '都支持。12 位及以上的数字会按毫秒处理。',
+            ],
+            [
+                'question' => '可以输入哪些日期格式？',
+                'answer' => 'ISO 8601（如 2026-01-31T09:00:00Z）以及大多数常见日期格式。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '请输入 Unix 时间戳或日期。',
+            'unix_seconds' => 'Unix 秒',
+            'unix_milliseconds' => 'Unix 毫秒',
+            'iso' => 'ISO 8601',
+            'utc' => 'UTC',
+            'local' => '本地时间（:zone）',
+            'relative' => '相对时间',
+        ],
+    ],
+
+    'color-converter' => [
+        'name' => '颜色转换器',
+        'title' => '颜色转换器：HEX、RGB、HSL 和 OKLCH',
+        'description' => '在 HEX、RGB、HSL 和 OKLCH 之间转换颜色，支持透明度。',
+        'faq' => [
+            [
+                'question' => '支持哪些输入格式？',
+                'answer' => 'HEX（#rgb、#rrggbb，可带透明度）、rgb()、hsl() 和 oklch()，支持现代语法或逗号分隔语法。',
+            ],
+            [
+                'question' => '什么是 OKLCH？',
+                'answer' => '一种色彩空间，数值变化相同时，人眼感知到的差异也相同。所有现代浏览器都支持它。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无法识别的颜色。请使用 HEX、rgb()、hsl() 或 oklch()。',
+        ],
+    ],
+
+    'case-converter' => [
+        'name' => '大小写转换器',
+        'title' => '大小写转换器：camelCase、snake_case、kebab-case',
+        'description' => '将文本转换为 camelCase、PascalCase、snake_case、kebab-case、Title Case 等格式。',
+        'faq' => [
+            [
+                'question' => '可以一次转换多行吗？',
+                'answer' => '可以。每一行都会单独转换。',
+            ],
+            [
+                'question' => '能正确处理缩写词吗？',
+                'answer' => '能。“getUserByID”和“HTTPResponse”都会被拆分成正确的单词。',
+            ],
+        ],
+    ],
+
+    'base64' => [
+        'name' => 'Base64 编码和解码',
+        'title' => 'Base64 在线编码解码工具',
+        'description' => '将文本编码为 Base64，或将 Base64 解码为文本，完整支持 UTF-8。',
+        'faq' => [
+            [
+                'question' => '什么是 URL 安全的 Base64？',
+                'answer' => '它用 - 和 _ 代替 + 和 /，并去掉 = 填充，因此可以直接用在 URL 中。',
+            ],
+            [
+                'question' => '支持 emoji 和带重音的字符吗？',
+                'answer' => '支持。文本会先编码为 UTF-8。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Base64 无效，或结果不是 UTF-8 文本。',
+        ],
+    ],
+
+    'url-encoder' => [
+        'name' => 'URL 编码和解码',
+        'title' => 'URL 在线编码解码工具',
+        'description' => '对 URL 和查询字符串参数值进行百分号编码或解码。',
+        'faq' => [
+            [
+                'question' => 'URL 组件还是完整 URL？',
+                'answer' => 'URL 组件模式还会编码 / ? & = 等字符。完整 URL 模式会保留这些字符，确保 URL 仍然可用。',
+            ],
+            [
+                'question' => '+ 会被解码为空格吗？',
+                'answer' => '会，在解码 URL 组件时会这样处理，与 HTML 表单数据一致。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '第 :line 行的百分号编码无效。',
+        ],
+    ],
+
+    'jwt-decoder' => [
+        'name' => 'JWT 解码器',
+        'title' => 'JWT 解码器：读取 JSON Web Token 声明',
+        'description' => '解码 JSON Web Token，查看其头部、载荷和过期时间。',
+        'faq' => [
+            [
+                'question' => '在这里粘贴令牌安全吗？',
+                'answer' => '令牌仅在你的浏览器中解码。不过，仍应避免分享线上生产环境的令牌。',
+            ],
+            [
+                'question' => '会验证签名吗？',
+                'answer' => '不会。验证签名需要密钥或公钥，而这些绝不应离开你的服务器。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'JWT 由三部分组成，以点号分隔。',
+            'invalid_part' => '无法解码 :part。',
+            'header' => '头部（Header）',
+            'payload' => '载荷（Payload）',
+            'claims' => '时间声明',
+            'issued_at' => '签发时间',
+            'not_before' => '生效时间',
+            'expires_at' => '过期时间',
+            'expired' => '已过期',
+            'not_expired' => '仍有效',
+            'signature_note' => '未验证签名：验证需要密钥或公钥。',
+        ],
+    ],
+
+    'uuid-generator' => [
+        'name' => 'UUID 和 ULID 生成器',
+        'title' => 'UUID v4、UUID v7 和 ULID 在线生成器',
+        'description' => '批量生成随机 UUID v4、按时间排序的 UUID v7 和 ULID。',
+        'faq' => [
+            [
+                'question' => '应该使用哪个版本？',
+                'answer' => 'UUID v7 和 ULID 按创建时间排序，适合用作数据库主键。UUID v4 则完全随机。',
+            ],
+            [
+                'question' => '随机性够吗？',
+                'answer' => '够。它们使用浏览器自带的密码学安全随机数生成器。',
+            ],
+        ],
+    ],
+
+    'hash-generator' => [
+        'name' => '哈希生成器',
+        'title' => 'MD5、SHA-1、SHA-256 和 SHA-512 哈希生成器',
+        'description' => '为任意文本生成 MD5、SHA-1、SHA-256、SHA-384 和 SHA-512 哈希值。',
+        'faq' => [
+            [
+                'question' => '可以用它来哈希密码吗？',
+                'answer' => '不要以普通哈希的形式存储密码，请在服务器上使用 bcrypt 或 Argon2。',
+            ],
+            [
+                'question' => 'MD5 还安全吗？',
+                'answer' => '仅适用于校验和。MD5 和 SHA-1 用于安全场景已被攻破。',
+            ],
+        ],
+        'labels' => [
+            'needs_https' => 'SHA 哈希需要安全（HTTPS）连接，请通过 HTTPS 打开本页面。',
+        ],
+    ],
+
+    'word-counter' => [
+        'name' => '字数和字符统计',
+        'title' => '在线字数统计和字符统计工具',
+        'description' => '统计任意语言文本的字数、字符数、句子数、段落数和阅读时间。',
+        'faq' => [
+            [
+                'question' => '能统计日文或中文的词数吗？',
+                'answer' => '能。词语由浏览器内置的语言感知文本分词器识别。',
+            ],
+            [
+                'question' => '阅读时间是怎么计算的？',
+                'answer' => '按每分钟 200 词计算，向上取整。',
+            ],
+        ],
+        'labels' => [
+            'words' => '字数',
+            'characters' => '字符数',
+            'characters_no_spaces' => '字符数（不含空格）',
+            'sentences' => '句子数',
+            'paragraphs' => '段落数',
+            'lines' => '行数',
+            'reading_time' => '阅读时间',
+            'minutes' => ':count 分钟',
+        ],
+    ],
+
+    'xml-viewer' => [
+        'name' => 'XML 查看器',
+        'title' => 'XML 在线查看器 - 以树形结构浏览 XML',
+        'description' => '以可折叠的树形结构查看 XML，支持属性显示、搜索和节点路径，还能格式化和校验。',
+        'faq' => [
+            [
+                'question' => '我的 XML 会发送到服务器吗？',
+                'answer' => '不会。XML 在你的浏览器中解析并绘制成树形结构。',
+            ],
+            [
+                'question' => '属性是如何显示的？',
+                'answer' => '属性显示为以 @ 开头的键，例如 @id。与子元素混排的文本显示为 #text。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 XML',
+        ],
+    ],
+
+    'html-viewer' => [
+        'name' => 'HTML 查看器',
+        'title' => 'HTML 在线查看器 - 预览和美化 HTML',
+        'description' => '粘贴 HTML 即可查看渲染效果，并获得整齐缩进的代码。脚本会被拦截，预览十分安全。',
+        'faq' => [
+            [
+                'question' => 'HTML 中的 JavaScript 会运行吗？',
+                'answer' => '不会。预览在禁用脚本的沙盒框架中进行，粘贴的代码无法运行，也无法访问本页面。',
+            ],
+            [
+                'question' => '我的 HTML 会被上传吗？',
+                'answer' => '不会。格式化和预览都在你的浏览器中完成。',
+            ],
+        ],
+    ],
+
+    'css-validator' => [
+        'name' => 'CSS 校验器',
+        'title' => 'CSS 在线校验 - 检查 CSS 错误',
+        'description' => '查找未知属性、无效值、错误的选择器和未闭合的大括号，并标出行号。',
+        'faq' => [
+            [
+                'question' => '校验器如何判断是否有效？',
+                'answer' => '它会调用你浏览器的 CSS 引擎。浏览器不支持的属性或值都会被报告，因此结果与现代浏览器保持一致。',
+            ],
+            [
+                'question' => '为什么带厂商前缀的属性会被标记？',
+                'answer' => '-moz- 之类的前缀只在某一种浏览器中有效。如果当前浏览器不认识它，就会被列出，方便你确认是否仍然需要。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '你的浏览器无法检查 CSS。',
+            'missing_colon' => '应为“属性: 值”，但发现“:text”',
+            'empty_value' => '“:property”没有值',
+            'unknown_property' => '未知属性“:property”',
+            'unknown_vendor_property' => '此浏览器不支持带厂商前缀的属性“:property”',
+            'invalid_value' => '“:property”的值无效：:value',
+            'unknown_at_rule' => '未知的 @ 规则 :name',
+            'missing_selector' => '规则缺少选择器',
+            'invalid_selector' => '无效的选择器“:selector”',
+            'unexpected_brace' => '意外的“}”，没有未闭合的代码块',
+            'unexpected_text' => '意外的文本“:text”',
+            'unclosed_block' => '此处开始的代码块未闭合',
+            'valid' => '未发现错误。',
+            'summary' => '已检查 :rules 条规则和 :declarations 条声明。',
+            'found' => '发现 :count 个问题',
+            'line' => '第 :line 行',
+        ],
+    ],
+
+    'excel-to-html' => [
+        'name' => 'Excel 转 HTML 表格',
+        'title' => '在线 Excel 转 HTML 表格工具',
+        'description' => '粘贴 Excel 或 Google Sheets 中的单元格，或 CSV 数据，即可生成简洁的 HTML 表格，并实时预览。',
+        'faq' => [
+            [
+                'question' => '可以上传 .xlsx 文件吗？',
+                'answer' => '不能直接上传。请在 Excel 中选中单元格，复制后粘贴到这里。你也可以打开 CSV 文件。',
+            ],
+            [
+                'question' => 'HTML 会被转义吗？',
+                'answer' => '会。单元格中的 < 和 & 等字符都会被转义，因此表格显示的内容与你粘贴的完全一致。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '未找到任何行',
+        ],
+    ],
+
+    'number-base-converter' => [
+        'name' => '进制转换器',
+        'title' => '十六进制转十进制、十进制转十六进制及二进制转换器',
+        'description' => '在十进制、十六进制、二进制和八进制之间转换数字。支持超大数和负数。',
+        'faq' => [
+            [
+                'question' => '它怎么知道我输入的是哪种进制？',
+                'answer' => '使用前缀：0x 表示十六进制，0b 表示二进制，0o 表示八进制。没有前缀时，纯数字视为十进制，含字母 A-F 则视为十六进制。你也可以在“源进制”中选择进制。',
+            ],
+            [
+                'question' => '有大小限制吗？',
+                'answer' => '基本没有限制。数字按大整数处理，每一位都会保留。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的数字：:value',
+            'decimal' => '十进制',
+            'hex' => '十六进制',
+            'binary' => '二进制',
+            'octal' => '八进制',
+        ],
+    ],
+
+    'rem-to-px' => [
+        'name' => 'REM 转 PX 转换器',
+        'title' => 'REM 转 PX 及 PX 转 REM 转换器',
+        'description' => '使用任意基准字号在 rem 和 px 之间互相转换。支持单个数值和整段 CSS 代码。',
+        'faq' => [
+            [
+                'question' => '应该使用多大的基准字号？',
+                'answer' => '浏览器默认字号为 16px，因此 1rem = 16px。如果你的网站在 html 元素上设置了其他字号，请相应修改。',
+            ],
+            [
+                'question' => '可以粘贴 CSS 吗？',
+                'answer' => '可以。文本中的所有 rem 值（反向转换时则为 px 值）都会被转换，其余内容保持不变。',
+            ],
+        ],
+        'labels' => [
+            'invalid_base' => '基准字号必须大于 0',
+        ],
+    ],
+
+    'color-shades' => [
+        'name' => '颜色深浅生成器',
+        'title' => '根据 HEX 生成颜色的浅色、深色和灰调',
+        'description' => '以 10% 为步长，生成任意 HEX、RGB 或 HSL 颜色的浅色、深色和灰调。点击色块即可复制。',
+        'faq' => [
+            [
+                'question' => '浅色、深色和灰调有什么区别？',
+                'answer' => '浅色是加入白色，深色是加入黑色，灰调是加入灰色。每一行都从你的颜色开始，以 10% 为步长过渡到纯混合色。',
+            ],
+            [
+                'question' => '可以输入哪些颜色格式？',
+                'answer' => 'HEX（#3b82f6）、rgb()、hsl() 和 oklch()。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的颜色。请尝试 #3b82f6、rgb(59 130 246) 或 hsl(217 91% 60%)。',
+            'tints' => '浅色',
+            'shades' => '深色',
+            'tones' => '色调',
+        ],
+    ],
+
+    'image-to-base64' => [
+        'name' => '图片转 Base64',
+        'title' => '图片转 Base64 在线转换工具',
+        'description' => '将图片转换为 Base64 data URL、CSS 背景、HTML img 标签或 Markdown。可离线使用。',
+        'faq' => [
+            [
+                'question' => '我的图片会被上传吗？',
+                'answer' => '不会。文件由浏览器读取，始终不会离开你的设备。',
+            ],
+            [
+                'question' => '什么时候适合把图片内联为 Base64？',
+                'answer' => '适合小图标和小图片，可以减少一次请求。Base64 比原文件大约大三分之一，所以大图片还是建议使用普通文件。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无法将此文件读取为图片',
+        ],
+    ],
+
+    'base64-to-image' => [
+        'name' => 'Base64 转图片',
+        'title' => 'Base64 转图片在线解码工具',
+        'description' => '粘贴 Base64 或 data URL，即可预览图片、查看尺寸并下载为文件。',
+        'faq' => [
+            [
+                'question' => '需要 data:image/... 前缀吗？',
+                'answer' => '不需要。纯 Base64 也可以，图片类型会根据文件开头的字节自动识别。',
+            ],
+            [
+                'question' => '支持哪些格式？',
+                'answer' => 'PNG、JPEG、GIF、WebP、SVG、BMP、ICO 和 AVIF，只要你的浏览器能显示即可。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '这不是有效的 Base64',
+            'not_image' => '此 Base64 不包含浏览器可显示的图片',
+        ],
+    ],
+
+    'binary-to-text' => [
+        'name' => '二进制转文本',
+        'title' => '二进制转文本及 ASCII 在线转换工具',
+        'description' => '将二进制、十六进制、八进制或十进制 ASCII 码与文本互相转换。支持 UTF-8 和表情符号。',
+        'faq' => [
+            [
+                'question' => '十进制格式有什么作用？',
+                'answer' => '它读写字符编码，例如“Hi”对应 72 105。英文文本使用 ASCII 码，其他字符使用 Unicode 码位。',
+            ],
+            [
+                'question' => '字节之间需要空格吗？',
+                'answer' => '不需要。像 0100100001101001 这样的长串会自动拆分为 8 位字节。',
+            ],
+        ],
+        'labels' => [
+            'invalid_token' => '“:token”在此格式下无效',
+            'byte_range' => '“:token”超出了一个字节的范围（255）',
+        ],
+    ],
+
+    'encrypt-decrypt' => [
+        'name' => '文本加密解密',
+        'title' => 'AES-256 在线文本加密解密',
+        'description' => '使用 AES-256-GCM 通过密码加密文本，再用同一密码解密。',
+        'faq' => [
+            [
+                'question' => '加密强度如何？',
+                'answer' => '采用 AES-256-GCM。密钥由你的密码经 PBKDF2-SHA-256 进行 250,000 轮运算并加随机盐生成，因此使用长密码最为重要。',
+            ],
+            [
+                'question' => '为什么每次输出都不一样？',
+                'answer' => '每次都会使用新的随机盐和 IV，所以相同文本永远不会加密出相同结果。任何一个结果都能解密。',
+            ],
+            [
+                'question' => '可以解密其他工具生成的文本吗？',
+                'answer' => '只能解密本工具生成的文本。其他工具使用的格式不同。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '你的浏览器在此处不支持加密，请使用安全（https）页面。',
+            'password_required' => '请输入密码',
+            'invalid' => '这不是本工具加密的文本',
+            'wrong_password' => '密码错误，或文本已被修改',
+        ],
+    ],
+
+    'random-emoji-generator' => [
+        'name' => '随机表情生成器',
+        'title' => '随机表情生成器 - 随机挑选 Emoji 表情',
+        'description' => '从全部分类中随机获取 Emoji 表情，也可以只选笑脸、动物、食物、旗帜等分类。',
+        'faq' => [
+            [
+                'question' => '结果真的是随机的吗？',
+                'answer' => '是的。它使用浏览器内置的安全随机数生成器。',
+            ],
+            [
+                'question' => '为什么有些表情看起来不一样？',
+                'answer' => '每个系统都用自己的字体绘制表情，所以在 Apple、Android 和 Windows 上看起来会略有不同。',
+            ],
+        ],
+    ],
+
+    'number-to-words' => [
+        'name' => '数字转文字',
+        'title' => '数字转文字在线转换器',
+        'description' => '将数字拼写为英语、西班牙语、越南语或日语文字，支持小数。',
+        'faq' => [
+            [
+                'question' => '最多能转换多大的数字？',
+                'answer' => '最多 30 位数字，小数位数不限。',
+            ],
+            [
+                'question' => '小数怎么读？',
+                'answer' => '小数点后逐位读出，例如 3.14 读作“three point one four”。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是数字：:value',
+            'too_large' => '数字最多只能有 :digits 位',
+        ],
+    ],
+
+    'toml-validator' => [
+        'name' => 'TOML 校验器',
+        'title' => 'TOML 在线校验 - 检查 TOML 语法',
+        'description' => '检查 Cargo.toml、pyproject.toml 等 TOML 文件的语法错误，并精确定位到行和列。',
+        'faq' => [
+            [
+                'question' => '支持哪个 TOML 版本？',
+                'answer' => 'TOML 1.0，即 Cargo、Poetry、uv 及大多数其他工具使用的当前版本。',
+            ],
+            [
+                'question' => '我的文件会被上传吗？',
+                'answer' => '不会。文件在你的浏览器中解析。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 TOML',
+            'location' => '第 :line 行，第 :column 列',
+            'valid' => '有效的 TOML。',
+            'summary' => ':tables 个表，:keys 个键。',
+        ],
+    ],
+
+    'javascript-validator' => [
+        'name' => 'JavaScript 校验器',
+        'title' => 'JavaScript 在线校验 - 检查 JS 语法',
+        'description' => '查找 JavaScript 语法错误，精确定位到行和列。代码只会被解析，绝不会被执行。',
+        'faq' => [
+            [
+                'question' => '我的代码会被运行吗？',
+                'answer' => '不会。代码仅由 acorn 解析器解析，其中的任何内容都不会被执行。',
+            ],
+            [
+                'question' => '它会检查 bug 或代码风格吗？',
+                'answer' => '不会。它只检查语法：括号、逗号、关键字等。要查找 bug 和风格问题，请使用 ESLint 等 linter 工具。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 JavaScript',
+            'location' => '第 :line 行，第 :column 列',
+            'valid' => '未发现语法错误。',
+            'summary' => '已按:type解析，包含 :statements 条顶层语句。',
+            'module' => '模块',
+            'script' => '脚本',
+        ],
+    ],
+
+    'lua-beautifier' => [
+        'name' => 'Lua 代码美化工具',
+        'title' => 'Lua 代码美化与格式化在线工具',
+        'description' => '使用统一的缩进和空格格式化 Lua 代码。基于流行的 Lua 格式化工具 StyLua。',
+        'faq' => [
+            [
+                'question' => '支持哪些 Lua 版本？',
+                'answer' => '支持 Lua 5.1 至 5.4 以及 Luau（Roblox）。',
+            ],
+            [
+                'question' => '我的代码会被上传吗？',
+                'answer' => '不会。StyLua 以 WebAssembly 形式在浏览器中运行，代码始终保留在你的设备上。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无法格式化 Lua',
+            'location' => '第 :line 行，第 :column 列',
+        ],
+    ],
+
+    'json-to-jsonl' => [
+        'name' => 'JSON 转 JSONL 工具',
+        'title' => 'JSON 转 JSONL（JSON Lines）在线转换工具',
+        'description' => '将 JSON 数组转换为 JSON Lines（每行一个对象），也可以将 JSONL 转回 JSON 数组。',
+        'faq' => [
+            [
+                'question' => '什么是 JSONL？',
+                'answer' => 'JSON Lines 是一种每行一个 JSON 值的文本格式。由于可以逐行读取，它常用于日志、数据导出和机器学习数据集。',
+            ],
+            [
+                'question' => '如果我的 JSON 不是数组怎么办？',
+                'answer' => '单个对象会转换为单独一行。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 JSON',
+            'location' => '第 :line 行，第 :column 列',
+            'invalid_line' => '第 :line 行的 JSON 无效',
+        ],
+    ],
+
+    'toml-to-json' => [
+        'name' => 'TOML 转 JSON 工具',
+        'title' => 'TOML 转 JSON 在线转换工具',
+        'description' => '将 TOML 配置文件转换为 JSON。支持表、表数组和日期。',
+        'faq' => [
+            [
+                'question' => 'TOML 日期如何转换？',
+                'answer' => '由于 JSON 没有日期类型，日期和时间会转换为 ISO 8601 字符串。',
+            ],
+            [
+                'question' => '我的文件会被上传吗？',
+                'answer' => '不会。转换在你的浏览器中完成。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 TOML',
+            'location' => '第 :line 行，第 :column 列',
+        ],
+    ],
+
+    'json-to-toml' => [
+        'name' => 'JSON 转 TOML 工具',
+        'title' => 'JSON 转 TOML 在线转换工具',
+        'description' => '将 JSON 转换为 TOML，用于配置文件。嵌套对象会转换为表。',
+        'faq' => [
+            [
+                'question' => 'null 值会怎样处理？',
+                'answer' => 'TOML 没有 null，因此值为 null 的键会被省略。',
+            ],
+            [
+                'question' => '为什么 JSON 必须是对象？',
+                'answer' => 'TOML 文档始终是一个由键组成的表，因此 JSON 的顶层必须是对象，而不能是数组或单个值。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '无效的 JSON',
+            'location' => '第 :line 行，第 :column 列',
+            'needs_object' => '顶层必须是 JSON 对象，例如 {"name": "app"}。',
+            'cannot_convert' => '无法转换为 TOML',
+        ],
+    ],
+
+    'html-to-jsx' => [
+        'name' => 'HTML 转 JSX 工具',
+        'title' => 'React 专用 HTML 转 JSX 工具',
+        'description' => '将 HTML 转换为 React 可用的 JSX：className、htmlFor、style 对象、camelCase 属性和自闭合标签。',
+        'faq' => [
+            [
+                'question' => '会做哪些转换？',
+                'answer' => 'class 变为 className，for 变为 htmlFor，内联样式变为对象，tabindex 等属性变为 camelCase，空元素标签自动闭合，注释变为 JSX 注释。',
+            ],
+            [
+                'question' => 'HTML 会被执行吗？',
+                'answer' => '不会。HTML 在惰性模板中解析，脚本和事件处理程序都不会运行。',
+            ],
+        ],
+    ],
+
+    'markdown-table-generator' => [
+        'name' => 'Markdown 表格生成器',
+        'title' => 'Markdown 表格生成器（支持 Excel 或 CSV）',
+        'description' => '粘贴 Excel、Google Sheets 或 CSV 中的单元格，即可生成整齐对齐的 Markdown 表格。',
+        'faq' => [
+            [
+                'question' => '生成的表格可以在哪里使用？',
+                'answer' => 'GitHub、GitLab、Notion、Obsidian 以及所有支持 GitHub 风格 Markdown 表格的地方。',
+            ],
+            [
+                'question' => '单元格里的 | 字符怎么办？',
+                'answer' => '会被转义为 \\|，不会破坏表格结构。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '未找到任何行',
+            'column' => '第 :number 列',
+        ],
+    ],
+
+    'latex-table-generator' => [
+        'name' => 'LaTeX 表格生成器',
+        'title' => 'LaTeX 表格生成器（支持 Excel 或 CSV）',
+        'description' => '粘贴电子表格或 CSV 中的单元格，即可生成 LaTeX tabular 表格，并自动转义特殊字符。',
+        'faq' => [
+            [
+                'question' => '会处理特殊字符吗？',
+                'answer' => '会。&、%、$、# 和 _ 等字符都会被转义，确保表格能正常编译。',
+            ],
+            [
+                'question' => '可以去掉边框吗？',
+                'answer' => '可以。关闭“边框”即可得到简洁的表格，仅在表头下方保留一条线。',
+            ],
+        ],
+        'labels' => [
+            'empty' => '未找到任何行',
+            'caption' => '表格标题',
+        ],
+    ],
+
+    'inches-to-pixels' => [
+        'name' => '英寸转像素工具',
+        'title' => '英寸转像素（及像素转英寸）工具',
+        'description' => '按任意 DPI 在英寸和像素之间互相换算，适用于屏幕、打印和图片尺寸。',
+        'faq' => [
+            [
+                'question' => '应该使用多少 DPI？',
+                'answer' => 'CSS 和大多数屏幕用 96，旧款 Mac 和部分设计工具用 72，打印用 300。',
+            ],
+            [
+                'question' => '可以一次换算多个数值吗？',
+                'answer' => '可以。每行输入一个数值即可。',
+            ],
+        ],
+        'labels' => [
+            'invalid_dpi' => 'DPI 必须大于 0',
+            'invalid' => '不是有效数字：:value',
+        ],
+    ],
+
+    'roman-numeral-converter' => [
+        'name' => '罗马数字转换器',
+        'title' => '罗马数字转换器及纹身日期转换',
+        'description' => '将数字与罗马数字互相转换，还能把日期转换为罗马数字，用于纹身和刻字。',
+        'faq' => [
+            [
+                'question' => '如何用罗马数字写日期？',
+                'answer' => '用点、斜杠或短横线分隔输入，例如 12.25.2020。每一部分都会被转换，分隔符保持不变：XII.XXV.MMXX。',
+            ],
+            [
+                'question' => '最大能转换多大的数字？',
+                'answer' => '3999（MMMCMXCIX），这是标准罗马数字能表示的最大数。',
+            ],
+        ],
+        'labels' => [
+            'range' => ':value 超出范围。罗马数字的范围是 1 到 3999。',
+            'invalid' => '不是有效的数字或罗马数字：:value',
+        ],
+    ],
+
+    'playback-speed-calculator' => [
+        'name' => '播放速度计算器',
+        'title' => '视频和播客播放速度计算器',
+        'description' => '计算视频、课程或播客以 1.25×、1.5×、2× 或任意倍速播放所需的时长。',
+        'faq' => [
+            [
+                'question' => '可以输入哪些时间格式？',
+                'answer' => '1:23:45、23:45、秒数，或 1h 20m 30s。',
+            ],
+            [
+                'question' => '可以计算整个播放列表吗？',
+                'answer' => '每行输入一个时长，即可查看每项在新倍速下的时长。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效的时长：:value',
+            'saves' => '节省 :time',
+            'adds' => '增加 :time',
+        ],
+    ],
+
+    'json-multiline-string' => [
+        'name' => 'JSON 多行字符串',
+        'title' => 'JSON 多行字符串转换器 - 为 JSON 转义文本',
+        'description' => '将多行文本转换为带 \\n 和转义引号的 JSON 字符串，或将 JSON 字符串还原为文本。',
+        'faq' => [
+            [
+                'question' => '为什么 JSON 字符串不能跨行？',
+                'answer' => 'JSON 不允许字符串中出现原始换行符，必须写成 \\n，引号则需写成 \\"。',
+            ],
+            [
+                'question' => '可以反向转换吗？',
+                'answer' => '可以。选择“解码”或点击“交换”，即可将 JSON 字符串还原为普通文本。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '这不是有效的 JSON 字符串',
+        ],
+    ],
+
+    'multiline-to-single-line' => [
+        'name' => '多行转单行',
+        'title' => '多行转单行工具 - 在线合并多行文本',
+        'description' => '用空格、逗号或任意分隔符将多行文本合并为一行。',
+        'faq' => [
+            [
+                'question' => '可以生成逗号分隔的列表吗？',
+                'answer' => '可以。选择“逗号”或“逗号 + 空格”作为分隔符即可。',
+            ],
+            [
+                'question' => '“去除首尾空格”有什么作用？',
+                'answer' => '它会删除每行开头和结尾的空格，并去掉空行。',
+            ],
+        ],
+    ],
+
+    'small-text-generator' => [
+        'name' => '小字生成器',
+        'title' => '小字生成器 - ᴛɪɴʏ 小字、上标和下标',
+        'description' => '生成小型大写字母、上标和下标小字，可粘贴到任何地方。',
+        'faq' => [
+            [
+                'question' => '为什么有些字母保持原样？',
+                'answer' => 'Unicode 并没有为每个字母提供小字版本，下标尤其如此。这些字母会保持不变。',
+            ],
+            [
+                'question' => '可以在哪里使用？',
+                'answer' => '社交媒体简介、用户名、聊天和文档中都可以使用。它是纯 Unicode 文本，而不是字体。',
+            ],
+        ],
+        'labels' => [
+            'small_caps' => '小型大写字母',
+            'superscript' => '上标',
+            'subscript' => '下标',
+        ],
+    ],
+
+    'vertical-text-generator' => [
+        'name' => '竖排文字生成器',
+        'title' => '竖排文字生成器 - 从上到下书写文字',
+        'description' => '将文字竖排，从上到下书写。每行变为一列，可从左到右或从右到左排列。',
+        'faq' => [
+            [
+                'question' => '如何生成多列？',
+                'answer' => '每一列单独写在一行输入中即可。',
+            ],
+            [
+                'question' => '支持日文和中文吗？',
+                'answer' => '支持。选择“从右到左”即可得到传统的竖排版式。',
+            ],
+        ],
+    ],
+
+    'glitch-text-generator' => [
+        'name' => '故障文字生成器',
+        'title' => '故障文字生成器 - 诡异 Zalgo 文字',
+        'description' => '用叠加的 Unicode 符号把文字变成诡异的故障（Zalgo）文字，可复制粘贴到任何地方。',
+        'faq' => [
+            [
+                'question' => '故障文字的原理是什么？',
+                'answer' => '在每个字母的上方、中间和下方添加 Unicode 组合符号，它们会层层叠加并溢出到相邻的行。',
+            ],
+            [
+                'question' => '在哪里都能正常显示吗？',
+                'answer' => '大多数应用都能显示，但有些网站会限制或删除组合符号。使用“低”强度效果最好。',
+            ],
+        ],
+    ],
+
+    'readability-score' => [
+        'name' => '可读性评分',
+        'title' => 'Flesch-Kincaid 年级水平与可读性计算器',
+        'description' => '计算英文文本的 Flesch 阅读难易度分数和 Flesch-Kincaid 年级水平。',
+        'faq' => [
+            [
+                'question' => '多少分算好？',
+                'answer' => '面向普通读者时，建议阅读难易度达到 60 分以上，或年级水平在 8 级以下。',
+            ],
+            [
+                'question' => '支持其他语言吗？',
+                'answer' => '这些公式是为英文设计的，其他语言的结果并不可靠。',
+            ],
+        ],
+        'labels' => [
+            'no_words' => '请输入一些英文文本',
+            'reading_ease' => 'Flesch 阅读难易度',
+            'grade_level' => 'Flesch-Kincaid 年级水平',
+            'sentences' => '句子数',
+            'words' => '单词数',
+            'syllables' => '音节数',
+            'words_per_sentence' => '每句单词数',
+            'syllables_per_word' => '每词音节数',
+            'very_easy' => '非常容易',
+            'easy' => '容易',
+            'fairly_easy' => '较容易',
+            'standard' => '通俗英语',
+            'fairly_difficult' => '较难',
+            'difficult' => '难',
+            'very_difficult' => '非常难',
+        ],
+    ],
+
+    'random-color-generator' => [
+        'name' => '随机颜色生成器',
+        'title' => '随机颜色生成器 - HEX、RGB 和 HSL',
+        'description' => '随机生成 HEX、RGB 或 HSL 格式的颜色，可选任意颜色，或仅限柔和、鲜艳、深色色调。',
+        'faq' => [
+            [
+                'question' => '颜色是如何选取的？',
+                'answer' => '在你所选色调的范围内，随机选取色相、饱和度和亮度。',
+            ],
+            [
+                'question' => '可以复制单个颜色吗？',
+                'answer' => '可以。点击色块即可复制其颜色值。',
+            ],
+        ],
+    ],
+
+    'memorable-password-generator' => [
+        'name' => '易记密码生成器',
+        'title' => '易记密码生成器 - 随机密码短语',
+        'description' => '用随机单词组成高强度密码，好记又好输入。',
+        'faq' => [
+            [
+                'question' => '这些密码安全吗？',
+                'answer' => '足够长时就安全。每个单词约增加 8.8 位随机性；5 个单词加一个数字约有 51 位。重要账号建议使用 6 个或更多单词。',
+            ],
+            [
+                'question' => '密码会被发送到别处吗？',
+                'answer' => '不会。密码在你的浏览器中使用其安全随机数生成器生成。',
+            ],
+        ],
+        'labels' => [
+            'strength' => '每个密码约有 :bits 位随机性。',
+        ],
+    ],
+
+    'username-generator' => [
+        'name' => '用户名生成器',
+        'title' => '随机用户名生成器 - 游戏和 Twitch 昵称',
+        'description' => '为游戏、Twitch、社交媒体或测试账号生成独特的用户名。',
+        'faq' => [
+            [
+                'question' => '用户名是怎么生成的？',
+                'answer' => '随机组合一个形容词和一个名词，还可选择加上数字，让名字更独特。',
+            ],
+            [
+                'question' => '这些用户名可以注册吗？',
+                'answer' => '用户名是随机生成的，请到你要使用的网站上确认是否可用。',
+            ],
+        ],
+    ],
+
+    'yes-or-no-generator' => [
+        'name' => 'Yes or No 生成器',
+        'title' => 'Yes or No 生成器 - 随机帮你做决定',
+        'description' => '拿不定主意？随机得到“是”或“否”的答案，还可加入“也许”选项。',
+        'faq' => [
+            [
+                'question' => '答案真的是随机的吗？',
+                'answer' => '是的。每个答案出现的概率相同，由浏览器的安全随机数生成器选出。',
+            ],
+            [
+                'question' => '能回答“也许”吗？',
+                'answer' => '可以。开启“包含‘也许’”即可。',
+            ],
+        ],
+        'labels' => [
+            'yes' => '是',
+            'no' => '否',
+            'maybe' => '也许',
+        ],
+    ],
+
+    'truth-or-dare-generator' => [
+        'name' => '真心话大冒险生成器',
+        'title' => '真心话大冒险生成器 - 随机问题和挑战',
+        'description' => '随机生成真心话问题和大冒险挑战，适合聚会和游戏之夜，老少皆宜。',
+        'faq' => [
+            [
+                'question' => '问题适合全家一起玩吗？',
+                'answer' => '适合。所有问题和挑战都适合朋友和家人一起玩。',
+            ],
+            [
+                'question' => '题目是什么语言的？',
+                'answer' => '真心话问题和大冒险挑战均为英文。',
+            ],
+        ],
+        'labels' => [
+            'truth' => '真心话',
+            'dare' => '大冒险',
+        ],
+    ],
+
+    'random-tongue-twister' => [
+        'name' => '随机绕口令',
+        'title' => '随机绕口令生成器',
+        'description' => '随机获取一条经典英文绕口令，练习发音或考考朋友。',
+        'faq' => [
+            [
+                'question' => '怎么使用这些绕口令？',
+                'answer' => '每条念三遍，一遍比一遍快。非常适合练习口语，或在演讲前热身。',
+            ],
+            [
+                'question' => '绕口令是什么语言的？',
+                'answer' => '它们都是经典的英语绕口令。',
+            ],
+        ],
+    ],
+
+    'random-proverb-generator' => [
+        'name' => '随机谚语生成器',
+        'title' => '随机谚语生成器 - 英语谚语',
+        'description' => '随机获取一条传统英语谚语，可用于激发灵感、学习道理或作为写作素材。',
+        'faq' => [
+            [
+                'question' => '这些谚语出自哪里？',
+                'answer' => '它们都是广为人知的传统英语俗语。',
+            ],
+            [
+                'question' => '可以再换一条吗？',
+                'answer' => '可以。点击“生成”即可获得一条新谚语。',
+            ],
+        ],
+    ],
+
+    'random-trivia-generator' => [
+        'name' => '随机冷知识问答生成器',
+        'title' => '随机冷知识问答题（附答案）',
+        'description' => '随机获取常识类冷知识问答题及答案，适合知识竞赛和游戏之夜。',
+        'faq' => [
+            [
+                'question' => '涵盖哪些主题？',
+                'answer' => '科学、地理、自然、人体、数字等。',
+            ],
+            [
+                'question' => '题目是什么语言的？',
+                'answer' => '题目为英文。',
+            ],
+        ],
+        'labels' => [
+            'question' => '问题',
+            'answer' => '答案',
+        ],
+    ],
+
+    'random-word-generator' => [
+        'name' => '随机单词生成器',
+        'title' => '随机单词生成器 - 名词、法语和西班牙语单词',
+        'description' => '随机获取英语名词、形容词或动词，或者带释义的法语和西班牙语单词。',
+        'faq' => [
+            [
+                'question' => '随机单词可以用来做什么？',
+                'answer' => '绘画题材、写作灵感、文字游戏、起名以及语言练习。',
+            ],
+            [
+                'question' => '法语和西班牙语单词有翻译吗？',
+                'answer' => '有。每个单词都会在括号中显示其英文释义。',
+            ],
+        ],
+    ],
+
+    'random-japanese-name-generator' => [
+        'name' => '随机日本名字生成器',
+        'title' => '随机日本名字生成器（含汉字）',
+        'description' => '随机生成日本名字，以汉字显示并附罗马字读音，采用常见的姓氏和名字。',
+        'faq' => [
+            [
+                'question' => '这些是真实的日本名字吗？',
+                'answer' => '是的。它们由常见的日本姓氏和热门名字组合而成。',
+            ],
+            [
+                'question' => '为什么姓氏在前？',
+                'answer' => '日语中姓氏在前。括号中的罗马字采用英语中常见的名在前、姓在后的顺序。',
+            ],
+        ],
+    ],
+
+    'fantasy-name-generator' => [
+        'name' => '奇幻名字生成器',
+        'title' => '奇幻名字生成器 - 矮人、巫师、吸血鬼和 D&D 名字',
+        'description' => '为奇幻角色起名：精灵、矮人、巫师、吸血鬼、龙裔、提夫林、神祇等。',
+        'faq' => [
+            [
+                'question' => '这些名字是独一无二的吗？',
+                'answer' => '名字由音节和称号组合而成，因此能得到大量新组合。',
+            ],
+            [
+                'question' => '可以在我的游戏或书中使用吗？',
+                'answer' => '可以。这些名字是生成的，你可以随意使用。',
+            ],
+        ],
+    ],
+
+    'place-name-generator' => [
+        'name' => '地名生成器',
+        'title' => '奇幻城镇、王国和学校名字生成器',
+        'description' => '为城镇、王国、地标、魔法学院和学校生成名称，还能提供故事背景创意。',
+        'faq' => [
+            [
+                'question' => '什么是故事背景？',
+                'answer' => '用一句话描述故事发生的地点，例如一座百年未曾下雨的浮空之城。',
+            ],
+            [
+                'question' => '我可以在自己的游戏或书中使用这些名字吗？',
+                'answer' => '可以。这些名字都是随机生成的，随你使用。',
+            ],
+        ],
+    ],
+
+    'book-title-generator' => [
+        'name' => '书名生成器',
+        'title' => '书名生成器 - 奇幻、悬疑、爱情和科幻',
+        'description' => '为奇幻、悬疑、爱情、科幻和惊悚故事获取书名灵感。',
+        'faq' => [
+            [
+                'question' => '这些是真实存在的书名吗？',
+                'answer' => '不是。它们由模板生成，不过较短的书名可能会碰巧与现有图书重名。',
+            ],
+            [
+                'question' => '可以选择题材吗？',
+                'answer' => '可以，也可以选择“任意”来混合生成。',
+            ],
+        ],
+    ],
+
+    'halloween-costume-generator' => [
+        'name' => '万圣节服装生成器',
+        'title' => '随机万圣节装扮创意生成器',
+        'description' => '为个人或整个团体随机获取万圣节装扮创意。',
+        'faq' => [
+            [
+                'question' => '它会给出什么样的创意？',
+                'answer' => '一个特别设定加上一个经典角色，例如迪斯科吸血鬼或犯困的木乃伊。',
+            ],
+            [
+                'question' => '有团体装扮吗？',
+                'answer' => '有。开启“团体装扮”即可获得适合朋友和家人的创意。',
+            ],
+        ],
+    ],
+
+    'random-sports-generator' => [
+        'name' => '随机运动生成器',
+        'title' => '随机运动生成器',
+        'description' => '随机挑选运动项目，可用于游戏、体育课、绘画题材或尝试新事物。',
+        'faq' => [
+            [
+                'question' => '一共有多少种运动？',
+                'answer' => '60 多种，从射箭到瑜伽应有尽有。',
+            ],
+            [
+                'question' => '可以不重复地挑选吗？',
+                'answer' => '可以。每个列表中的运动项目都不会重复。',
+            ],
+        ],
+    ],
+
+    'length-converter' => [
+        'name' => '长度换算器',
+        'title' => '长度换算器：米、英尺、英寸、英里等',
+        'description' => '在公制和英制长度单位之间换算：毫米、厘米、米、千米、英寸、英尺、码、英里和海里。',
+        'faq' => [
+            [
+                'question' => '1 英寸等于多少厘米？',
+                'answer' => '正好 2.54 厘米。自 1959 年起，1 英寸被定义为 25.4 mm。',
+            ],
+            [
+                'question' => '可以在一个列表中混用单位吗？',
+                'answer' => '可以。在数字后加上单位，例如 6 ft 或 12 in，该行就会按这个单位进行换算。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要换算的源单位和目标单位',
+        ],
+    ],
+
+    'weight-converter' => [
+        'name' => '重量换算器',
+        'title' => '重量换算器：千克、磅、盎司、英石等',
+        'description' => '在克、千克、吨、盎司、磅、英石、美吨、英吨和克拉之间换算重量和质量。',
+        'faq' => [
+            [
+                'question' => '1 千克等于多少磅？',
+                'answer' => '约 2.2046。1 磅正好等于 0.45359237 千克。',
+            ],
+            [
+                'question' => '美吨和英吨有什么区别？',
+                'answer' => '1 美吨（短吨）为 2,000 磅，约 907 千克。1 英吨（长吨）为 2,240 磅，约 1,016 千克。1 公吨为 1,000 千克。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要转换的源单位和目标单位',
+        ],
+    ],
+
+    'volume-converter' => [
+        'name' => '体积换算器',
+        'title' => '体积换算器：升、加仑、杯、液量盎司等',
+        'description' => '在毫升、升、立方米、茶匙、汤匙、杯、品脱、夸脱以及美制或英制加仑之间换算液体和烹饪用量。',
+        'faq' => [
+            [
+                'question' => '美制加仑和英制加仑一样吗？',
+                'answer' => '不一样。1 美制加仑约为 3.785 升，1 英制加仑约为 4.546 升。品脱和液量盎司也有区别，请选择正确的单位。',
+            ],
+            [
+                'question' => '使用的是哪种杯？',
+                'answer' => '美制常用杯，即 1/16 美制加仑，约 236.6 毫升。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要转换的源单位和目标单位',
+        ],
+    ],
+
+    'area-converter' => [
+        'name' => '面积换算器',
+        'title' => '面积换算器：平方米、平方英尺、英亩、公顷等',
+        'description' => '在平方毫米、平方厘米、平方米、平方千米、公顷、平方英寸、平方英尺、平方码、平方英里和英亩之间换算面积。',
+        'faq' => [
+            [
+                'question' => '1 平方米等于多少平方英尺？',
+                'answer' => '约 10.764。',
+            ],
+            [
+                'question' => '1 英亩有多大？',
+                'answer' => '43,560 平方英尺，约 4,047 m² 或 0.405 公顷。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要转换的源单位和目标单位',
+        ],
+    ],
+
+    'time-converter' => [
+        'name' => '时间换算器',
+        'title' => '时间单位换算器：秒、分钟、小时、天、年等',
+        'description' => '在纳秒、毫秒、秒、分钟、小时、天、周、月、年、十年和世纪之间换算时长。',
+        'faq' => [
+            [
+                'question' => '这里的一个月或一年是多长？',
+                'answer' => '一年按公历平均年 365.2425 天计算，一个月为其十二分之一，约 30.44 天。如需精确的日历跨度，请使用天数。',
+            ],
+            [
+                'question' => '可以把时间戳转换成日期吗？',
+                'answer' => '请使用 Unix 时间戳转换器。本工具用于换算时间长度。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要转换的源单位和目标单位',
+        ],
+    ],
+
+    'temperature-converter' => [
+        'name' => '温度换算器',
+        'title' => '温度换算器：摄氏度、华氏度、开尔文和兰氏度',
+        'description' => '在摄氏度、华氏度、开尔文和兰氏度之间换算温度。',
+        'faq' => [
+            [
+                'question' => '摄氏度转华氏度的公式是什么？',
+                'answer' => '°F = °C × 9/5 + 32。例如，20 °C 等于 68 °F。',
+            ],
+            [
+                'question' => '可以换算负温度吗？',
+                'answer' => '可以。输入负号即可，例如 -40。在 -40 度时，摄氏度和华氏度的数值相同。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要换算的原单位和目标单位',
+        ],
+    ],
+
+    'speed-converter' => [
+        'name' => '速度换算器',
+        'title' => '速度换算器：km/h、mph、m/s、节和马赫',
+        'description' => '在米每秒、千米每小时、英里每小时、节、英尺每秒和马赫之间换算速度。',
+        'faq' => [
+            [
+                'question' => '如何将 km/h 换算为 mph？',
+                'answer' => '除以 1.609344 即可。例如，100 km/h 约等于 62.14 mph。',
+            ],
+            [
+                'question' => '这里的 1 马赫是多少速度？',
+                'answer' => '343 m/s，即 20 °C 干燥空气中的声速。实际数值会随温度和海拔而变化。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要换算的原单位和目标单位',
+        ],
+    ],
+
+    'data-storage-converter' => [
+        'name' => '数据存储单位换算器',
+        'title' => '数据存储单位换算器：字节、KB、MB、GB、TB 和 GiB',
+        'description' => '在比特、字节、千字节、兆字节、吉字节和太字节，以及对应的二进制单位 KiB、MiB、GiB 和 TiB 之间换算文件和磁盘大小。',
+        'faq' => [
+            [
+                'question' => '为什么我的 1 TB 硬盘只显示约 931 GB？',
+                'answer' => '硬盘厂商使用十进制单位（1 TB = 10¹² 字节），而许多系统显示的是二进制单位（1 TiB = 2⁴⁰ 字节）。1 TB 约等于 0.909 TiB，因此显示为“931 GB”。',
+            ],
+            [
+                'question' => 'b 和 B 有什么区别？',
+                'answer' => '小写 b 表示比特（bit），大写 B 表示字节（byte），1 字节等于 8 比特。网速通常以比特为单位。',
+            ],
+        ],
+        'labels' => [
+            'invalid' => '不是有效数字：:value',
+            'invalid_unit' => '未知单位：:value',
+            'unknown_unit' => '请选择要换算的原单位和目标单位',
+        ],
+    ],
+];

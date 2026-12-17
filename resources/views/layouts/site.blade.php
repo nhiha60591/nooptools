@@ -115,7 +115,7 @@
                             <span class="max-lg:hidden">{{ $locales[$currentLocale]['name'] }}</span>
                         </flux:button>
 
-                        <flux:navmenu>
+                        <flux:navmenu class="max-h-[70vh] overflow-y-auto">
                             @foreach ($locales as $locale => $details)
                                 <flux:navmenu.item
                                     :href="$alternates[$locale] ?? route('site.home', ['locale' => $locale])"
@@ -181,7 +181,7 @@
 
                 <nav class="md:col-span-3" aria-labelledby="footer-languages">
                     <h2 id="footer-languages" class="text-xs font-semibold tracking-wider text-zinc-400 uppercase dark:text-zinc-500">{{ __('Languages') }}</h2>
-                    <ul class="mt-4 space-y-2.5 text-sm">
+                    <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
                         @foreach ($locales as $locale => $details)
                             <li>
                                 <a

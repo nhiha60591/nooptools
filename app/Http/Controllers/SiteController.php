@@ -25,7 +25,7 @@ class SiteController extends Controller
 
         $locale = is_string($remembered) && Locales::isSupported($remembered)
             ? $remembered
-            : $request->getPreferredLanguage($supported);
+            : Locales::fromIdentifier((string) $request->getPreferredLanguage($supported));
 
         return redirect()->route('site.home', ['locale' => $locale ?? $supported[0]]);
     }

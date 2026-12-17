@@ -14,6 +14,13 @@ describe('redirectToLocale', function () {
             ->assertRedirect('/es');
     });
 
+    it('redirects to a supported regional locale', function () {
+        config(['app.supported_locales.zh-cn' => config('locales.catalog.zh-cn')]);
+
+        $this->get('/', ['Accept-Language' => 'zh-CN,zh;q=0.9'])
+            ->assertRedirect('/zh-cn');
+    });
+
     it('falls back to the first supported locale when nothing matches', function () {
         $this->get('/', ['Accept-Language' => 'de-DE'])
             ->assertRedirect('/en');

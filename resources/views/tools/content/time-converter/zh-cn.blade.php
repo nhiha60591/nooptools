@@ -1,0 +1,22 @@
+{{-- time-converter page content (zh-cn). Plain HTML is styled by .tool-prose; $tool is available. --}}
+
+<h2>换算时间单位</h2>
+<p>1.5 小时等于多少分钟？一年有多少秒？从纳秒到世纪，各种时长都能换算。</p>
+
+<h2>它能做什么？</h2>
+<ul>
+    <li>月和年按格里高利历平均年（365.2425 天）计算。</li>
+    <li>一次换算多个数值，每行一个。</li>
+    <li>在数字后加上单位，例如 <code>3 d</code>，即可让该行从这个单位换算。</li>
+    <li>选择<em>所有单位</em>，可查看某个数值在每种单位下的结果。</li>
+</ul>
+
+<h2>使用方法</h2>
+<ol>
+    <li>选择源单位和目标单位。</li>
+    <li>输入数值，每行一个。</li>
+    <li>复制结果，或点击“互换”反向换算。</li>
+</ol>
+
+<h2>示例</h2>
+<x-tool-example :tool="$tool" />

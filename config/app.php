@@ -89,17 +89,20 @@ return [
     | Supported Locales
     |--------------------------------------------------------------------------
     |
-    | Locales served under the /{locale} URL prefix of the public site. The
-    | first entry is the default when no browser preference matches.
+    | Locales served under the /{locale} URL prefix of the public site, taken
+    | from config/locales.php "enabled". The first entry is the default when
+    | no browser preference matches.
     |
     */
 
-    'supported_locales' => [
-        'en' => ['name' => 'English', 'hreflang' => 'en', 'og_locale' => 'en_US', 'dir' => 'ltr'],
-        'vi' => ['name' => 'Tiếng Việt', 'hreflang' => 'vi', 'og_locale' => 'vi_VN', 'dir' => 'ltr'],
-        'es' => ['name' => 'Español', 'hreflang' => 'es', 'og_locale' => 'es_ES', 'dir' => 'ltr'],
-        'ja' => ['name' => '日本語', 'hreflang' => 'ja', 'og_locale' => 'ja_JP', 'dir' => 'ltr'],
-    ],
+    'supported_locales' => (static function (): array {
+        $locales = require __DIR__.'/locales.php';
+
+        return array_map(
+            fn (string $code): array => array_diff_key($locales['catalog'][$code], ['english' => true]),
+            array_combine($locales['enabled'], $locales['enabled']),
+        );
+    })(),
 
     /*
     |--------------------------------------------------------------------------
