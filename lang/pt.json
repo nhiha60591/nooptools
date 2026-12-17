@@ -52,5 +52,19 @@
     "to open": "para abrir",
     "Private": "Privado",
     "Instant": "Instantâneo",
-    "Free": "Grátis"
+    "Free": "Grátis",
+    "About": "Sobre",
+    "Contact": "Contato",
+    "Privacy Policy": "Política de Privacidade",
+    "Terms of Use": "Termos de Uso",
+    "Company": "Empresa",
+    "Cookie settings": "Configurações de cookies",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Usamos cookies de análise para saber quais ferramentas são úteis. O que você digita nas ferramentas nunca sai do seu navegador.",
+    "Accept": "Aceitar",
+    "Decline": "Recusar",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Quem faz o :app e por quê: ferramentas gratuitas e rápidas no navegador que mantêm seus dados privados.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Fale com a equipe do :app sobre dúvidas, erros, correções de tradução ou ideias de ferramentas.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Como o :app trata seus dados: as ferramentas funcionam no seu navegador e coletamos só o necessário para manter e melhorar o site.",
+    "The terms for using :app and its free online tools.": "Os termos para usar o :app e suas ferramentas online gratuitas.",
+    "Last updated: :date": "Última atualização: :date"
 }

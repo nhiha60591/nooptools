@@ -52,5 +52,15 @@
     "Paste data on the left to see it as a tree.": "डेटा को ट्री के रूप में देखने के लिए उसे बाईं ओर पेस्ट करें।",
     "Click a node to see its path": "किसी नोड का पाथ देखने के लिए उस पर क्लिक करें",
     "Copy path": "पाथ कॉपी करें",
-    "Drop an image here or click to choose one": "इमेज को यहाँ छोड़ें या चुनने के लिए क्लिक करें"
+    "Drop an image here or click to choose one": "इमेज को यहाँ छोड़ें या चुनने के लिए क्लिक करें",
+    "About": "हमारे बारे में",
+    "Contact": "संपर्क",
+    "Privacy Policy": "गोपनीयता नीति",
+    "Terms of Use": "उपयोग की शर्तें",
+    "Company": "कंपनी",
+    "Cookie settings": "कुकी सेटिंग्स",
+    "This page is available in English only.": "यह पेज केवल अंग्रेज़ी में उपलब्ध है।",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "हम यह जानने के लिए एनालिटिक्स कुकीज़ का उपयोग करते हैं कि कौन-से टूल उपयोगी हैं। आप टूल में जो भी दर्ज करते हैं, वह कभी आपके ब्राउज़र से बाहर नहीं जाता।",
+    "Accept": "स्वीकार करें",
+    "Decline": "अस्वीकार करें"
 }

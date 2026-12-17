@@ -52,5 +52,15 @@
     "to open": "ለመክፈት",
     "Private": "የግል",
     "Instant": "ፈጣን",
-    "Free": "ነጻ"
+    "Free": "ነጻ",
+    "About": "ስለ እኛ",
+    "Contact": "ያግኙን",
+    "Privacy Policy": "የግላዊነት መመሪያ",
+    "Terms of Use": "የአጠቃቀም ውሎች",
+    "Company": "ድርጅት",
+    "Cookie settings": "የኩኪ ቅንብሮች",
+    "This page is available in English only.": "ይህ ገጽ በእንግሊዝኛ ብቻ ይገኛል።",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "የትኞቹ መሣሪያዎች ጠቃሚ እንደሆኑ ለማወቅ የትንታኔ ኩኪዎችን እንጠቀማለን። በመሣሪያዎቹ ውስጥ የሚያስገቡት ነገር ከአሳሽዎ በፍጹም አይወጣም።",
+    "Accept": "ተቀበል",
+    "Decline": "አትቀበል"
 }

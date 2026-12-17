@@ -52,5 +52,19 @@
     "to open": "للفتح",
     "Private": "خاصة",
     "Instant": "فورية",
-    "Free": "مجانية"
+    "Free": "مجانية",
+    "About": "من نحن",
+    "Contact": "اتصل بنا",
+    "Privacy Policy": "سياسة الخصوصية",
+    "Terms of Use": "شروط الاستخدام",
+    "Company": "الشركة",
+    "Cookie settings": "إعدادات ملفات تعريف الارتباط",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "نستخدم ملفات تعريف الارتباط للتحليلات لمعرفة الأدوات المفيدة. ما تُدخله في الأدوات لا يغادر متصفحك أبدًا.",
+    "Accept": "قبول",
+    "Decline": "رفض",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "من يصنع :app ولماذا: أدوات مجانية وسريعة في المتصفح تحافظ على خصوصية بياناتك.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "تواصل مع فريق :app للأسئلة أو الإبلاغ عن الأخطاء أو تصحيح الترجمة أو اقتراح أدوات جديدة.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "كيف يتعامل :app مع بياناتك: تعمل الأدوات في متصفحك، ولا نجمع إلا ما يلزم لتشغيل الموقع وتحسينه.",
+    "The terms for using :app and its free online tools.": "شروط استخدام :app وأدواته المجانية عبر الإنترنت.",
+    "Last updated: :date": "آخر تحديث: :date"
 }

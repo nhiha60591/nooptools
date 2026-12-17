@@ -52,5 +52,19 @@
     "Paste data on the left to see it as a tree.": "左側にデータを貼り付けるとツリーで表示されます。",
     "Click a node to see its path": "ノードをクリックするとパスを表示します",
     "Copy path": "パスをコピー",
-    "Drop an image here or click to choose one": "画像をここにドロップするか、クリックして選択"
+    "Drop an image here or click to choose one": "画像をここにドロップするか、クリックして選択",
+    "About": "概要",
+    "Contact": "お問い合わせ",
+    "Privacy Policy": "プライバシーポリシー",
+    "Terms of Use": "利用規約",
+    "Company": "運営",
+    "Cookie settings": "Cookie 設定",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "どのツールが役立っているかを把握するため、分析用の Cookie を使用しています。ツールに入力した内容がブラウザの外に送信されることはありません。",
+    "Accept": "同意する",
+    "Decline": "拒否する",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app を作っているのは誰か、そしてその理由：データを守る、無料で高速なブラウザツール。",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ご質問、不具合の報告、翻訳の修正、ツールのアイデアは :app チームまでお寄せください。",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app でのデータの扱い：ツールはブラウザ内で動作し、サイトの運営と改善に必要な情報だけを収集します。",
+    "The terms for using :app and its free online tools.": ":app と無料オンラインツールの利用規約。",
+    "Last updated: :date": "最終更新日：:date"
 }

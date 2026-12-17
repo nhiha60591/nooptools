@@ -87,6 +87,10 @@ class SiteController extends Controller
             ))
             ->merge($this->registry->tools()->keys()->map(
                 fn (string $slug): array => LocalizedUrls::for('tools.show', ['tool' => $slug]),
+            ))
+            ->merge(array_map(
+                fn (string $routeName): array => LocalizedUrls::for($routeName),
+                PageController::PAGES,
             ));
 
         return response()

@@ -52,5 +52,19 @@
     "Paste data on the left to see it as a tree.": "Pega los datos a la izquierda para verlos como árbol.",
     "Click a node to see its path": "Haz clic en un nodo para ver su ruta",
     "Copy path": "Copiar ruta",
-    "Drop an image here or click to choose one": "Suelta una imagen aquí o haz clic para elegirla"
+    "Drop an image here or click to choose one": "Suelta una imagen aquí o haz clic para elegirla",
+    "About": "Acerca de",
+    "Contact": "Contacto",
+    "Privacy Policy": "Política de privacidad",
+    "Terms of Use": "Términos de uso",
+    "Company": "Empresa",
+    "Cookie settings": "Configuración de cookies",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Usamos cookies de análisis para saber qué herramientas son útiles. Lo que introduces en las herramientas nunca sale de tu navegador.",
+    "Accept": "Aceptar",
+    "Decline": "Rechazar",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Quién crea :app y por qué: herramientas gratuitas y rápidas en el navegador que mantienen tus datos en privado.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Contacta con el equipo de :app para preguntas, errores, correcciones de traducción o ideas de herramientas.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Cómo trata :app tus datos: las herramientas funcionan en tu navegador y solo recopilamos lo necesario para mantener y mejorar el sitio.",
+    "The terms for using :app and its free online tools.": "Las condiciones para usar :app y sus herramientas online gratuitas.",
+    "Last updated: :date": "Última actualización: :date"
 }

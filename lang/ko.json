@@ -52,5 +52,19 @@
     "to open": "열기",
     "Private": "비공개",
     "Instant": "즉시",
-    "Free": "무료"
+    "Free": "무료",
+    "About": "소개",
+    "Contact": "문의",
+    "Privacy Policy": "개인정보 처리방침",
+    "Terms of Use": "이용약관",
+    "Company": "회사",
+    "Cookie settings": "쿠키 설정",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "어떤 도구가 유용한지 파악하기 위해 분석 쿠키를 사용합니다. 도구에 입력한 내용은 절대 브라우저 밖으로 나가지 않습니다.",
+    "Accept": "동의",
+    "Decline": "거부",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app를 누가, 왜 만드는지: 데이터를 비공개로 지켜 주는 무료·고속 브라우저 도구.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "질문, 버그 신고, 번역 수정, 도구 아이디어가 있다면 :app 팀에 문의하세요.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app의 데이터 처리 방식: 도구는 브라우저에서 실행되며, 사이트 운영과 개선에 필요한 정보만 수집합니다.",
+    "The terms for using :app and its free online tools.": ":app 및 무료 온라인 도구 이용약관.",
+    "Last updated: :date": "최종 업데이트: :date"
 }

@@ -52,5 +52,19 @@
     "Paste data on the left to see it as a tree.": "Dán dữ liệu vào bên trái để xem dạng cây.",
     "Click a node to see its path": "Bấm vào một nút để xem đường dẫn",
     "Copy path": "Sao chép đường dẫn",
-    "Drop an image here or click to choose one": "Thả ảnh vào đây hoặc bấm để chọn"
+    "Drop an image here or click to choose one": "Thả ảnh vào đây hoặc bấm để chọn",
+    "About": "Giới thiệu",
+    "Contact": "Liên hệ",
+    "Privacy Policy": "Chính sách quyền riêng tư",
+    "Terms of Use": "Điều khoản sử dụng",
+    "Company": "Công ty",
+    "Cookie settings": "Cài đặt cookie",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Chúng tôi dùng cookie phân tích để biết công cụ nào hữu ích. Nội dung bạn nhập vào công cụ không bao giờ rời khỏi trình duyệt của bạn.",
+    "Accept": "Chấp nhận",
+    "Decline": "Từ chối",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Ai làm ra :app và vì sao: công cụ trên trình duyệt miễn phí, nhanh và giữ dữ liệu của bạn riêng tư.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Liên hệ đội ngũ :app khi có câu hỏi, báo lỗi, góp ý bản dịch hoặc ý tưởng công cụ mới.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Cách :app xử lý dữ liệu của bạn: công cụ chạy trong trình duyệt và chúng tôi chỉ thu thập những gì cần để vận hành và cải thiện trang web.",
+    "The terms for using :app and its free online tools.": "Điều khoản sử dụng :app và các công cụ trực tuyến miễn phí của chúng tôi.",
+    "Last updated: :date": "Cập nhật lần cuối: :date"
 }

@@ -52,5 +52,19 @@
     "to open": "för att öppna",
     "Private": "Privat",
     "Instant": "Omedelbart",
-    "Free": "Gratis"
+    "Free": "Gratis",
+    "About": "Om oss",
+    "Contact": "Kontakt",
+    "Privacy Policy": "Integritetspolicy",
+    "Terms of Use": "Användarvillkor",
+    "Company": "Företag",
+    "Cookie settings": "Cookie-inställningar",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Vi använder analyscookies för att se vilka verktyg som är användbara. Det du skriver i verktygen lämnar aldrig din webbläsare.",
+    "Accept": "Godkänn",
+    "Decline": "Avböj",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Vem som gör :app och varför: gratis, snabba webbläsarverktyg som håller dina data privata.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Kontakta :app-teamet med frågor, buggrapporter, översättningsrättelser eller idéer på verktyg.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Hur :app hanterar dina data: verktygen körs i din webbläsare och vi samlar bara in det som behövs för att driva och förbättra webbplatsen.",
+    "The terms for using :app and its free online tools.": "Villkoren för att använda :app och dess gratis onlineverktyg.",
+    "Last updated: :date": "Senast uppdaterad: :date"
 }

@@ -324,10 +324,46 @@ function formatBytes(bytes) {
     return bytes < 1024 * 1024 ? `${(bytes / 1024).toFixed(1)} KB` : `${(bytes / 1024 / 1024).toFixed(1)} MB`;
 }
 
+/** localStorage key holding the visitor's analytics choice; read before Tag Manager loads in partials/consent-defaults. */
+const CONSENT_STORAGE_KEY = 'cookie-consent';
+
+/**
+ * Cookie banner: open until the visitor accepts or declines analytics cookies,
+ * then passes the choice to Google Consent Mode and remembers it.
+ */
+function cookieConsent() {
+    return {
+        open: false,
+
+        init() {
+            try {
+                this.open = localStorage.getItem(CONSENT_STORAGE_KEY) === null;
+            } catch {
+                this.open = true;
+            }
+        },
+
+        /** @param {boolean} granted */
+        choose(granted) {
+            const consent = granted ? 'granted' : 'denied';
+
+            try {
+                localStorage.setItem(CONSENT_STORAGE_KEY, consent);
+            } catch {
+                /* Storage can be blocked; the choice still applies to this page view. */
+            }
+
+            window.gtag?.('consent', 'update', { analytics_storage: consent });
+            this.open = false;
+        },
+    };
+}
+
 document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolWorkspace', toolWorkspace);
     window.Alpine.data('toolSearch', toolSearch);
     window.Alpine.data('toolPalette', toolPalette);
+    window.Alpine.data('cookieConsent', cookieConsent);
     window.Alpine.magic('stats', () => textStats);
     window.Alpine.magic('bytes', () => formatBytes);
 });

@@ -52,5 +52,19 @@
     "to open": "за отваряне",
     "Private": "Поверително",
     "Instant": "Мигновено",
-    "Free": "Безплатно"
+    "Free": "Безплатно",
+    "About": "За нас",
+    "Contact": "Контакт",
+    "Privacy Policy": "Политика за поверителност",
+    "Terms of Use": "Условия за ползване",
+    "Company": "Компания",
+    "Cookie settings": "Настройки за бисквитки",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Използваме аналитични бисквитки, за да видим кои инструменти са полезни. Това, което въвеждате в инструментите, никога не напуска браузъра ви.",
+    "Accept": "Приемам",
+    "Decline": "Отказвам",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Кой прави :app и защо: безплатни, бързи инструменти в браузъра, които пазят данните ви поверителни.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Свържете се с екипа на :app за въпроси, доклади за грешки, корекции на преводи или идеи за инструменти.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Как :app обработва данните ви: инструментите работят в браузъра ви, а ние събираме само необходимото за работата и подобряването на сайта.",
+    "The terms for using :app and its free online tools.": "Условията за ползване на :app и безплатните му онлайн инструменти.",
+    "Last updated: :date": "Последна актуализация: :date"
 }

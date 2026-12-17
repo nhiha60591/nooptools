@@ -52,5 +52,19 @@
     "to open": "para magbukas",
     "Private": "Pribado",
     "Instant": "Agad",
-    "Free": "Libre"
+    "Free": "Libre",
+    "About": "Tungkol sa amin",
+    "Contact": "Makipag-ugnayan",
+    "Privacy Policy": "Patakaran sa Privacy",
+    "Terms of Use": "Mga Tuntunin ng Paggamit",
+    "Company": "Kumpanya",
+    "Cookie settings": "Mga setting ng cookie",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Gumagamit kami ng analytics cookies para malaman kung aling mga tool ang kapaki-pakinabang. Hindi kailanman lumalabas sa iyong browser ang inilalagay mo sa mga tool.",
+    "Accept": "Tanggapin",
+    "Decline": "Tanggihan",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Sino ang gumagawa ng :app at bakit: libre at mabibilis na tool sa browser na pinananatiling pribado ang iyong data.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Makipag-ugnayan sa team ng :app para sa mga tanong, ulat ng bug, pagwawasto ng salin o ideya ng tool.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Paano pinangangasiwaan ng :app ang iyong data: tumatakbo ang mga tool sa iyong browser, at kinokolekta lang namin ang kailangan para patakbuhin at pagandahin ang site.",
+    "The terms for using :app and its free online tools.": "Ang mga tuntunin sa paggamit ng :app at ng mga libreng online tool nito.",
+    "Last updated: :date": "Huling na-update: :date"
 }

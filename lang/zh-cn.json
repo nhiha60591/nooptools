@@ -52,5 +52,19 @@
     "Paste data on the left to see it as a tree.": "在左侧粘贴数据，即可以树状结构查看。",
     "Click a node to see its path": "点击节点查看其路径",
     "Copy path": "复制路径",
-    "Drop an image here or click to choose one": "将图片拖放到此处，或点击选择图片"
+    "Drop an image here or click to choose one": "将图片拖放到此处，或点击选择图片",
+    "About": "关于",
+    "Contact": "联系我们",
+    "Privacy Policy": "隐私政策",
+    "Terms of Use": "使用条款",
+    "Company": "公司",
+    "Cookie settings": "Cookie 设置",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "我们使用 Cookie 进行统计分析，以了解哪些工具有用。你在工具中输入的内容绝不会离开你的浏览器。",
+    "Accept": "接受",
+    "Decline": "拒绝",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": ":app 是谁做的、为什么做：免费、快速、保护数据隐私的浏览器工具。",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "如有问题、错误反馈、翻译修正或工具建议，请联系 :app 团队。",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app 如何处理你的数据：工具在你的浏览器中运行，我们只收集运行和改进网站所必需的信息。",
+    "The terms for using :app and its free online tools.": "使用 :app 及其免费在线工具的条款。",
+    "Last updated: :date": "最后更新：:date"
 }

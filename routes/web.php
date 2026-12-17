@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\PageController;
 use App\Http\Controllers\SiteController;
 use App\Http\Controllers\ToolController;
 use App\Http\Middleware\SetLocale;
@@ -21,6 +22,11 @@ Route::prefix('{locale}')
         $registry = app(ToolRegistry::class);
 
         Route::get('/', [SiteController::class, 'index'])->name('site.home');
+
+        Route::get('about', [PageController::class, 'about'])->name('site.about');
+        Route::get('contact', [PageController::class, 'contact'])->name('site.contact');
+        Route::get('privacy', [PageController::class, 'privacy'])->name('site.privacy');
+        Route::get('terms', [PageController::class, 'terms'])->name('site.terms');
 
         Route::get('{category}', [SiteController::class, 'category'])
             ->whereIn('category', $registry->categories()->keys()->all())

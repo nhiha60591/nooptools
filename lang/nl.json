@@ -52,5 +52,19 @@
     "to open": "om te openen",
     "Private": "Privé",
     "Instant": "Direct",
-    "Free": "Gratis"
+    "Free": "Gratis",
+    "About": "Over ons",
+    "Contact": "Contact",
+    "Privacy Policy": "Privacybeleid",
+    "Terms of Use": "Gebruiksvoorwaarden",
+    "Company": "Bedrijf",
+    "Cookie settings": "Cookie-instellingen",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "We gebruiken analytische cookies om te zien welke tools nuttig zijn. Wat je in de tools invoert, verlaat nooit je browser.",
+    "Accept": "Accepteren",
+    "Decline": "Weigeren",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Wie :app maakt en waarom: gratis, snelle browsertools die je gegevens privé houden.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Neem contact op met het :app-team voor vragen, bugs, vertaalcorrecties of ideeën voor tools.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Hoe :app met je gegevens omgaat: de tools draaien in je browser en we verzamelen alleen wat nodig is om de site te laten werken en te verbeteren.",
+    "The terms for using :app and its free online tools.": "De voorwaarden voor het gebruik van :app en zijn gratis online tools.",
+    "Last updated: :date": "Laatst bijgewerkt: :date"
 }

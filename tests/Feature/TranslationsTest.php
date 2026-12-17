@@ -63,3 +63,11 @@ it('gives a tool with page content a content view in every supported locale', fu
         }
     }
 });
+
+it('gives every company page a content view in every supported locale', function () {
+    foreach (['about', 'contact', 'privacy', 'terms'] as $page) {
+        foreach (array_keys(config('app.supported_locales')) as $locale) {
+            expect(resource_path("views/site/pages/{$page}/{$locale}.blade.php"))->toBeFile("Missing {$locale} content view for the [{$page}] page");
+        }
+    }
+});

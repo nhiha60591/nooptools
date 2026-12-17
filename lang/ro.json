@@ -52,5 +52,19 @@
     "to open": "pentru a deschide",
     "Private": "Privat",
     "Instant": "Instant",
-    "Free": "Gratuit"
+    "Free": "Gratuit",
+    "About": "Despre noi",
+    "Contact": "Contact",
+    "Privacy Policy": "Politica de confidențialitate",
+    "Terms of Use": "Termeni de utilizare",
+    "Company": "Companie",
+    "Cookie settings": "Setări cookie",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Folosim cookie-uri de analiză pentru a vedea ce instrumente sunt utile. Ce introduci în instrumente nu părăsește niciodată browserul tău.",
+    "Accept": "Accept",
+    "Decline": "Refuz",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "Cine face :app și de ce: instrumente gratuite și rapide în browser care îți păstrează datele private.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Contactează echipa :app pentru întrebări, raportări de erori, corecturi de traducere sau idei de instrumente.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Cum tratează :app datele tale: instrumentele rulează în browser, iar noi colectăm doar ce este necesar pentru a funcționa și a îmbunătăți site-ul.",
+    "The terms for using :app and its free online tools.": "Termenii de utilizare pentru :app și instrumentele sale online gratuite.",
+    "Last updated: :date": "Ultima actualizare: :date"
 }

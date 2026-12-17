@@ -52,5 +52,15 @@
     "to open": "திறக்க",
     "Private": "தனிப்பட்டது",
     "Instant": "உடனடி",
-    "Free": "இலவசம்"
+    "Free": "இலவசம்",
+    "About": "எங்களைப் பற்றி",
+    "Contact": "தொடர்புக்கு",
+    "Privacy Policy": "தனியுரிமைக் கொள்கை",
+    "Terms of Use": "பயன்பாட்டு விதிமுறைகள்",
+    "Company": "நிறுவனம்",
+    "Cookie settings": "குக்கீ அமைப்புகள்",
+    "This page is available in English only.": "இந்தப் பக்கம் ஆங்கிலத்தில் மட்டுமே கிடைக்கிறது.",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "எந்தக் கருவிகள் பயனுள்ளவை என்பதை அறிய பகுப்பாய்வு குக்கீகளைப் பயன்படுத்துகிறோம். கருவிகளில் நீங்கள் உள்ளிடுவது உங்கள் உலாவியை விட்டு ஒருபோதும் வெளியேறாது.",
+    "Accept": "ஏற்கிறேன்",
+    "Decline": "மறுக்கிறேன்"
 }

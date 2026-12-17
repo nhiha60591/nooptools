@@ -15,6 +15,7 @@
 <html lang="{{ $locales[$currentLocale]['hreflang'] }}" dir="{{ $locales[$currentLocale]['dir'] }}">
     <head>
         <meta charset="utf-8" />
+        @include('partials.consent-defaults')
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
         <title>{{ $title }}</title>
@@ -151,7 +152,7 @@
 
         <footer class="mt-24 border-t border-zinc-200/80 bg-zinc-50/60 dark:border-zinc-800 dark:bg-zinc-900/40">
             <div class="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-12 lg:px-8">
-                <div class="md:col-span-5">
+                <div class="md:col-span-6">
                     <a href="{{ route('site.home') }}" class="inline-flex items-center gap-2.5">
                         <x-app-logo-icon class="size-8" />
                         <span class="text-[15px] font-semibold tracking-tight">{{ config('app.name') }}</span>
@@ -168,7 +169,7 @@
                     </p>
                 </div>
 
-                <nav class="md:col-span-4" aria-labelledby="footer-categories">
+                <nav class="md:col-span-3" aria-labelledby="footer-categories">
                     <h2 id="footer-categories" class="text-xs font-semibold tracking-wider text-zinc-400 uppercase dark:text-zinc-500">{{ __('Categories') }}</h2>
                     <ul class="mt-4 space-y-2.5 text-sm">
                         @foreach ($categories as $category)
@@ -179,41 +180,58 @@
                     </ul>
                 </nav>
 
-                <nav class="md:col-span-3" aria-labelledby="footer-languages">
-                    <h2 id="footer-languages" class="text-xs font-semibold tracking-wider text-zinc-400 uppercase dark:text-zinc-500">{{ __('Languages') }}</h2>
-                    <ul class="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
-                        @foreach ($locales as $locale => $details)
+                <nav class="md:col-span-3" aria-labelledby="footer-company">
+                    <h2 id="footer-company" class="text-xs font-semibold tracking-wider text-zinc-400 uppercase dark:text-zinc-500">{{ __('Company') }}</h2>
+                    <ul class="mt-4 space-y-2.5 text-sm">
+                        @foreach ([
+                            'site.about' => __('About'),
+                            'site.contact' => __('Contact'),
+                            'site.privacy' => __('Privacy Policy'),
+                            'site.terms' => __('Terms of Use'),
+                        ] as $routeName => $label)
                             <li>
-                                <a
-                                    href="{{ $alternates[$locale] ?? route('site.home', ['locale' => $locale]) }}"
-                                    lang="{{ $details['hreflang'] }}"
-                                    @class([
-                                        'transition hover:text-indigo-600 dark:hover:text-indigo-400',
-                                        'font-medium text-zinc-900 dark:text-white' => $locale === $currentLocale,
-                                        'text-zinc-600 dark:text-zinc-300' => $locale !== $currentLocale,
-                                    ])
-                                >{{ $details['name'] }}</a>
+                                <a href="{{ route($routeName) }}" class="text-zinc-600 transition hover:text-indigo-600 dark:text-zinc-300 dark:hover:text-indigo-400">{{ $label }}</a>
                             </li>
                         @endforeach
+                        <li>
+                            <button type="button" x-data x-on:click="$dispatch('cookie-consent:open')" class="cursor-pointer text-zinc-600 transition hover:text-indigo-600 dark:text-zinc-300 dark:hover:text-indigo-400">{{ __('Cookie settings') }}</button>
+                        </li>
                     </ul>
                 </nav>
             </div>
 
             <div class="border-t border-zinc-200/80 dark:border-zinc-800">
-                <p class="mx-auto max-w-7xl px-4 py-6 text-xs text-zinc-400 sm:px-6 lg:px-8 dark:text-zinc-500">
-                    &copy; {{ now()->year }} {{ config('app.name') }}
-                </p>
+                <div class="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-4 sm:px-6 lg:px-8">
+                    <p class="text-xs text-zinc-400 dark:text-zinc-500">
+                        &copy; {{ now()->year }} {{ config('app.name') }}
+                    </p>
+
+                    <flux:dropdown position="top" align="end">
+                        <flux:button variant="ghost" size="sm" icon="language" icon:trailing="chevron-up" :aria-label="__('Language')" data-test="footer-language-switcher">
+                            {{ $locales[$currentLocale]['name'] }}
+                        </flux:button>
+
+                        <flux:navmenu class="max-h-[60vh] overflow-y-auto">
+                            @foreach ($locales as $locale => $details)
+                                <flux:navmenu.item
+                                    :href="$alternates[$locale] ?? route('site.home', ['locale' => $locale])"
+                                    lang="{{ $details['hreflang'] }}"
+                                    hreflang="{{ $details['hreflang'] }}"
+                                    :icon:trailing="$locale === $currentLocale ? 'check' : null"
+                                >
+                                    {{ $details['name'] }}
+                                </flux:navmenu.item>
+                            @endforeach
+                        </flux:navmenu>
+                    </flux:dropdown>
+                </div>
             </div>
         </footer>
 
         <x-tool-palette />
+        <x-cookie-consent />
 
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K3VMSWD"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-        </script>
 
         @livewireScripts
         @fluxScripts

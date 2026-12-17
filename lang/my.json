@@ -52,5 +52,15 @@
     "to open": "ဖွင့်ရန်",
     "Private": "သီးသန့်",
     "Instant": "ချက်ချင်း",
-    "Free": "အခမဲ့"
+    "Free": "အခမဲ့",
+    "About": "ကျွန်ုပ်တို့အကြောင်း",
+    "Contact": "ဆက်သွယ်ရန်",
+    "Privacy Policy": "ကိုယ်ရေးအချက်အလက်မူဝါဒ",
+    "Terms of Use": "အသုံးပြုမှုစည်းမျဉ်းများ",
+    "Company": "ကုမ္ပဏီ",
+    "Cookie settings": "ကွတ်ကီး ဆက်တင်များ",
+    "This page is available in English only.": "ဤစာမျက်နှာကို အင်္ဂလိပ်ဘာသာဖြင့်သာ ရရှိနိုင်သည်။",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "မည်သည့်ကိရိယာများ အသုံးဝင်သည်ကို သိရှိရန် ခွဲခြမ်းစိတ်ဖြာမှု ကွတ်ကီးများကို အသုံးပြုပါသည်။ ကိရိယာများတွင် သင်ထည့်သွင်းသည့်အရာများသည် သင့်ဘရောက်ဆာမှ ဘယ်တော့မှ ထွက်မသွားပါ။",
+    "Accept": "လက်ခံမည်",
+    "Decline": "ငြင်းပယ်မည်"
 }

@@ -52,5 +52,15 @@
     "to open": "খুলতে",
     "Private": "ব্যক্তিগত",
     "Instant": "তাৎক্ষণিক",
-    "Free": "বিনামূল্যে"
+    "Free": "বিনামূল্যে",
+    "About": "আমাদের সম্পর্কে",
+    "Contact": "যোগাযোগ",
+    "Privacy Policy": "গোপনীয়তা নীতি",
+    "Terms of Use": "ব্যবহারের শর্তাবলী",
+    "Company": "প্রতিষ্ঠান",
+    "Cookie settings": "কুকি সেটিংস",
+    "This page is available in English only.": "এই পেজটি শুধু ইংরেজিতে পাওয়া যায়।",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "কোন টুলগুলো কাজের তা জানতে আমরা অ্যানালিটিক্স কুকি ব্যবহার করি। টুলে আপনি যা লেখেন তা কখনো আপনার ব্রাউজারের বাইরে যায় না।",
+    "Accept": "গ্রহণ করুন",
+    "Decline": "প্রত্যাখ্যান করুন"
 }

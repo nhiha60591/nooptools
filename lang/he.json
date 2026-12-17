@@ -52,5 +52,19 @@
     "to open": "לפתיחה",
     "Private": "פרטי",
     "Instant": "מיידי",
-    "Free": "חינם"
+    "Free": "חינם",
+    "About": "אודות",
+    "Contact": "צור קשר",
+    "Privacy Policy": "מדיניות פרטיות",
+    "Terms of Use": "תנאי שימוש",
+    "Company": "החברה",
+    "Cookie settings": "הגדרות עוגיות",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "אנו משתמשים בעוגיות ניתוח כדי לדעת אילו כלים שימושיים. מה שאתם מזינים בכלים לעולם אינו יוצא מהדפדפן שלכם.",
+    "Accept": "אישור",
+    "Decline": "דחייה",
+    "Who makes :app and why: free, fast browser tools that keep your data private.": "מי עומד מאחורי :app ולמה: כלים חינמיים ומהירים בדפדפן ששומרים על פרטיות הנתונים שלכם.",
+    "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "צרו קשר עם צוות :app בשאלות, דיווחי באגים, תיקוני תרגום או רעיונות לכלים.",
+    "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "איך :app מטפל בנתונים שלכם: הכלים פועלים בדפדפן שלכם, ואנחנו אוספים רק את מה שנדרש להפעלת האתר ולשיפורו.",
+    "The terms for using :app and its free online tools.": "תנאי השימוש ב-:app ובכלים המקוונים החינמיים שלו.",
+    "Last updated: :date": "עודכן לאחרונה: :date"
 }

@@ -52,5 +52,15 @@
     "to open": "തുറക്കാൻ",
     "Private": "സ്വകാര്യം",
     "Instant": "തൽക്ഷണം",
-    "Free": "സൗജന്യം"
+    "Free": "സൗജന്യം",
+    "About": "ഞങ്ങളെക്കുറിച്ച്",
+    "Contact": "ബന്ധപ്പെടുക",
+    "Privacy Policy": "സ്വകാര്യതാ നയം",
+    "Terms of Use": "ഉപയോഗ നിബന്ധനകൾ",
+    "Company": "കമ്പനി",
+    "Cookie settings": "കുക്കി ക്രമീകരണങ്ങൾ",
+    "This page is available in English only.": "ഈ പേജ് ഇംഗ്ലീഷിൽ മാത്രമേ ലഭ്യമാകൂ.",
+    "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "ഏതൊക്കെ ടൂളുകൾ ഉപകാരപ്രദമാണെന്ന് അറിയാൻ ഞങ്ങൾ അനലിറ്റിക്സ് കുക്കികൾ ഉപയോഗിക്കുന്നു. ടൂളുകളിൽ നിങ്ങൾ നൽകുന്നത് ഒരിക്കലും നിങ്ങളുടെ ബ്രൗസറിന് പുറത്ത് പോകില്ല.",
+    "Accept": "അംഗീകരിക്കുക",
+    "Decline": "നിരസിക്കുക"
 }
