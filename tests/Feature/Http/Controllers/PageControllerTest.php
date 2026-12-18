@@ -40,8 +40,17 @@ it('lists company pages in every locale sitemap', function () {
         ->assertSee('hreflang="en" href="'.url('/en/privacy').'"', escape: false);
 });
 
-it('sets Consent Mode defaults before loading Google Tag Manager', function () {
+it('sets Consent Mode defaults before loading Google Tag Manager in production', function () {
+    app()->detectEnvironment(fn (): string => 'production');
+
     $html = $this->get('/en')->getContent();
 
-    expect(strpos($html, "gtag('consent', 'default'"))->toBeLessThan(strpos($html, 'googletagmanager.com/gtm.js'));
+    expect($html)->toContain('googletagmanager.com/gtm.js')
+        ->and(strpos($html, "gtag('consent', 'default'"))->toBeLessThan(strpos($html, 'googletagmanager.com/gtm.js'));
+});
+
+it('does not load Google Tag Manager outside production', function () {
+    $this->get('/en')
+        ->assertOk()
+        ->assertDontSee('googletagmanager.com/gtm.js', escape: false);
 });
