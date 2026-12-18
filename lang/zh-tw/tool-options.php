@@ -105,6 +105,12 @@ return [
 
     'international' => '國際',
 
+    'digits' => '位數',
+
+    'period' => '週期（秒）',
+
+    'algorithm' => '演算法',
+
     'choices' => [
         'format' => '格式',
         'minify' => '壓縮',
@@ -336,5 +342,8 @@ return [
         'from_price' => '由售價計算毛利率',
         'from_margin' => '由毛利率計算售價',
         'from_markup' => '由加成率計算售價',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

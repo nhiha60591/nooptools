@@ -105,6 +105,12 @@ return [
 
     'international' => 'بین‌المللی',
 
+    'digits' => 'تعداد ارقام',
+
+    'period' => 'دوره (ثانیه)',
+
+    'algorithm' => 'الگوریتم',
+
     'choices' => [
         'format' => 'قالب',
         'minify' => 'فشرده‌سازی',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'حاشیه سود از قیمت',
         'from_margin' => 'قیمت از حاشیه سود',
         'from_markup' => 'قیمت از درصد افزایش قیمت',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -105,6 +105,12 @@ return [
 
     'international' => '해외 결제',
 
+    'digits' => '자릿수',
+
+    'period' => '주기(초)',
+
+    'algorithm' => '알고리즘',
+
     'choices' => [
         'format' => '형식',
         'minify' => '압축',
@@ -336,5 +342,8 @@ return [
         'from_price' => '판매가 기준 마진',
         'from_margin' => '마진 기준 판매가',
         'from_markup' => '마크업 기준 판매가',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

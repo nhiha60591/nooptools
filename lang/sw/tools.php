@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Kijenzi cha Msimbo wa 2FA',
+        'title' => 'Kijenzi cha Msimbo wa 2FA - Pata Misimbo ya 2FA kutoka kwa Ufunguo wa Siri (TOTP)',
+        'description' => 'Bandika ufunguo wa siri wa 2FA au kiungo cha otpauth:// kisha upate msimbo wa sasa wa tarakimu 6 wa uthibitishaji wa hatua mbili. Misimbo hutengenezwa kwenye kivinjari chako na husasishwa kiotomatiki.',
+        'faq' => [
+            [
+                'question' => 'Je, siri yangu ya 2FA hutumwa mahali popote?',
+                'answer' => 'Hapana. Misimbo hukokotolewa kwenye kivinjari chako kwa kutumia Web Crypto API. Siri yako haitumwi kamwe kwenye seva zetu wala kuhifadhiwa.',
+            ],
+            [
+                'question' => 'Ninaweza kupata wapi ufunguo wangu wa siri wa 2FA?',
+                'answer' => 'Unapowasha uthibitishaji wa hatua mbili, tovuti nyingi huonyesha msimbo wa QR pamoja na kiungo cha "huwezi kuuskani?" kinachoonyesha ufunguo, yaani mfuatano wa herufi A–Z na tarakimu 2–7.',
+            ],
+            [
+                'question' => 'Kwa nini msimbo wangu unakataliwa?',
+                'answer' => 'Misimbo hutegemea muda, kwa hiyo hakikisha saa ya kifaa chako ni sahihi. Pia kagua tarakimu, kipindi na algoriti ikiwa tovuti inatumia mipangilio isiyo ya kawaida.',
+            ],
+            [
+                'question' => 'Je, naweza kuitumia kwa akaunti kadhaa?',
+                'answer' => 'Ndiyo. Weka kila siri au kiungo cha otpauth:// kwenye mstari wake ili uone misimbo yote kwa wakati mmoja.',
+            ],
+            [
+                'question' => 'Je, nitumie hii badala ya programu ya uthibitishaji?',
+                'answer' => 'Itumie kujaribu siri, kusanidi akaunti au kupata msimbo wakati simu yako haipo karibu. Kwa kuingia kila siku, hifadhi siri zako kwenye programu ya uthibitishaji au kidhibiti cha nenosiri.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Bandika ufunguo wa siri wa 2FA au kiungo cha otpauth:// upande wa kushoto ili kuona msimbo wake.',
+            'next' => 'Ifuatayo:',
+            'refreshes' => 'Msimbo mpya baada ya sekunde :seconds',
+            'invalid_secret' => 'Siri ya 2FA si halali: :value. Tumia herufi A–Z na tarakimu 2–7.',
+            'invalid_uri' => 'Kiungo hiki cha otpauth:// hakikuweza kusomwa.',
+            'hotp_unsupported' => 'Misimbo inayotegemea muda pekee (otpauth://totp) ndiyo inayotumika.',
+            'needs_https' => 'Kivinjari chako kinaruhusu zana hii kwenye ukurasa salama (https) pekee.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nambari kuwa Maneno',
         'title' => 'Kigeuzi cha Nambari kuwa Maneno Mtandaoni',

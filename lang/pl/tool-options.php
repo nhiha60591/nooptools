@@ -105,6 +105,12 @@ return [
 
     'international' => 'Międzynarodowa',
 
+    'digits' => 'Liczba cyfr',
+
+    'period' => 'Okres (w sekundach)',
+
+    'algorithm' => 'Algorytm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikuj',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Marża z ceny',
         'from_margin' => 'Cena z marży',
         'from_markup' => 'Cena z narzutu',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

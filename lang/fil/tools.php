@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA Code Generator',
+        'title' => '2FA Code Generator - Kumuha ng 2FA Code mula sa Secret Key (TOTP)',
+        'description' => 'I-paste ang 2FA secret key o otpauth:// link at makuha ang kasalukuyang 6-digit na two-factor code. Ginagawa ang mga code sa iyong browser at kusang nagre-refresh.',
+        'faq' => [
+            [
+                'question' => 'Ipinapadala ba kahit saan ang 2FA secret ko?',
+                'answer' => 'Hindi. Kinakalkula ang mga code sa iyong browser gamit ang Web Crypto API. Hindi ipinapadala sa aming mga server o sine-save ang iyong secret.',
+            ],
+            [
+                'question' => 'Saan ko makikita ang 2FA secret key ko?',
+                'answer' => 'Kapag in-on mo ang two-factor authentication, karamihan ng mga site ay nagpapakita ng QR code na may link na "Hindi ma-scan?" na naglalantad ng key, isang string ng mga letrang A–Z at mga digit na 2–7.',
+            ],
+            [
+                'question' => 'Bakit tinatanggihan ang code ko?',
+                'answer' => 'Nakadepende sa oras ang mga code, kaya tiyaking tama ang orasan ng iyong device. Tingnan din ang mga digit, period at algorithm kung gumagamit ang site ng hindi karaniwang setting.',
+            ],
+            [
+                'question' => 'Magagamit ko ba ito para sa maraming account?',
+                'answer' => 'Oo. Ilagay ang bawat secret o otpauth:// link sa sarili nitong linya para makita ang lahat ng code nang sabay-sabay.',
+            ],
+            [
+                'question' => 'Dapat ko bang gamitin ito sa halip na authenticator app?',
+                'answer' => 'Gamitin ito para subukan ang isang secret, mag-set up ng account o kumuha ng code kapag wala sa iyo ang telepono mo. Para sa pang-araw-araw na pag-login, itago ang iyong mga secret sa authenticator app o password manager.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'I-paste ang 2FA secret key o otpauth:// link sa kaliwa para makita ang code nito.',
+            'next' => 'Susunod:',
+            'refreshes' => 'Bagong code sa loob ng :seconds segundo',
+            'invalid_secret' => 'Hindi valid na 2FA secret: :value. Gumamit ng mga letrang A–Z at mga digit na 2–7.',
+            'invalid_uri' => 'Hindi mabasa ang otpauth:// link na ito.',
+            'hotp_unsupported' => 'Mga time-based (otpauth://totp) na code lang ang suportado.',
+            'needs_https' => 'Pinapayagan lang ng iyong browser ang tool na ito sa secure (https) na page.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Number to Words',
         'title' => 'Number to Words Converter Online',

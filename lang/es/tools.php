@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generador de códigos 2FA',
+        'title' => 'Generador de códigos 2FA - Obtén códigos 2FA a partir de una clave secreta (TOTP)',
+        'description' => 'Pega una clave secreta 2FA o un enlace otpauth:// y obtén el código actual de verificación en dos pasos de 6 dígitos. Los códigos se generan en tu navegador y se actualizan automáticamente.',
+        'faq' => [
+            [
+                'question' => '¿Se envía mi secreto 2FA a algún sitio?',
+                'answer' => 'No. Los códigos se calculan en tu navegador con la API Web Crypto. Tu secreto nunca se envía a nuestros servidores ni se almacena.',
+            ],
+            [
+                'question' => '¿Dónde encuentro mi clave secreta 2FA?',
+                'answer' => 'Al activar la autenticación en dos pasos, la mayoría de los sitios muestran un código QR con un enlace del tipo «¿No puedes escanearlo?» que revela la clave, una cadena de letras A–Z y dígitos 2–7.',
+            ],
+            [
+                'question' => '¿Por qué se rechaza mi código?',
+                'answer' => 'Los códigos dependen de la hora, así que comprueba que el reloj de tu dispositivo sea correcto. Revisa también los dígitos, el periodo y el algoritmo si el sitio usa ajustes no estándar.',
+            ],
+            [
+                'question' => '¿Puedo usarlo para varias cuentas?',
+                'answer' => 'Sí. Pon cada secreto o enlace otpauth:// en su propia línea para ver todos los códigos a la vez.',
+            ],
+            [
+                'question' => '¿Debería usarlo en lugar de una aplicación de autenticación?',
+                'answer' => 'Úsalo para probar un secreto, configurar una cuenta u obtener un código cuando no tengas el teléfono a mano. Para los inicios de sesión diarios, guarda tus secretos en una aplicación de autenticación o en un gestor de contraseñas.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Pega a la izquierda una clave secreta 2FA o un enlace otpauth:// para ver su código.',
+            'next' => 'Siguiente:',
+            'refreshes' => 'Nuevo código en :seconds segundos',
+            'invalid_secret' => 'No es un secreto 2FA válido: :value. Usa letras A–Z y dígitos 2–7.',
+            'invalid_uri' => 'No se ha podido leer este enlace otpauth://.',
+            'hotp_unsupported' => 'Solo se admiten códigos basados en tiempo (otpauth://totp).',
+            'needs_https' => 'Tu navegador solo permite esta herramienta en una página segura (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Números a letras',
         'title' => 'Convertidor de números a letras en línea',

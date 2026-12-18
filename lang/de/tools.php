@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA-Code-Generator',
+        'title' => '2FA-Code-Generator – 2FA-Codes aus einem geheimen Schlüssel erzeugen (TOTP)',
+        'description' => 'Füge einen geheimen 2FA-Schlüssel oder otpauth://-Link ein und erhalte den aktuellen 6-stelligen Zwei-Faktor-Code. Die Codes werden in deinem Browser erzeugt und automatisch aktualisiert.',
+        'faq' => [
+            [
+                'question' => 'Wird mein 2FA-Geheimnis irgendwohin gesendet?',
+                'answer' => 'Nein. Die Codes werden in deinem Browser mit der Web Crypto API berechnet. Dein Geheimnis wird weder an unsere Server gesendet noch gespeichert.',
+            ],
+            [
+                'question' => 'Wo finde ich meinen geheimen 2FA-Schlüssel?',
+                'answer' => 'Wenn du die Zwei-Faktor-Authentifizierung aktivierst, zeigen die meisten Websites einen QR-Code mit einem Link wie „Du kannst ihn nicht scannen?“ an, der den Schlüssel anzeigt – eine Zeichenfolge aus Buchstaben A–Z und Ziffern 2–7.',
+            ],
+            [
+                'question' => 'Warum wird mein Code abgelehnt?',
+                'answer' => 'Die Codes hängen von der Uhrzeit ab. Prüfe daher, ob die Uhr deines Geräts korrekt eingestellt ist. Prüfe außerdem Stellenanzahl, Zeitintervall und Algorithmus, falls die Website nicht standardmäßige Einstellungen verwendet.',
+            ],
+            [
+                'question' => 'Kann ich es für mehrere Konten verwenden?',
+                'answer' => 'Ja. Gib jedes Geheimnis oder jeden otpauth://-Link in eine eigene Zeile ein, um alle Codes gleichzeitig zu sehen.',
+            ],
+            [
+                'question' => 'Sollte ich das anstelle einer Authenticator-App verwenden?',
+                'answer' => 'Nutze es, um ein Geheimnis zu testen, ein Konto einzurichten oder einen Code zu erhalten, wenn du dein Handy nicht griffbereit hast. Für tägliche Anmeldungen solltest du deine Geheimnisse in einer Authenticator-App oder einem Passwortmanager aufbewahren.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Füge links einen geheimen 2FA-Schlüssel oder otpauth://-Link ein, um den Code zu sehen.',
+            'next' => 'Nächster:',
+            'refreshes' => 'Neuer Code in :seconds Sekunden',
+            'invalid_secret' => 'Kein gültiges 2FA-Geheimnis: :value. Verwende Buchstaben A–Z und Ziffern 2–7.',
+            'invalid_uri' => 'Dieser otpauth://-Link konnte nicht gelesen werden.',
+            'hotp_unsupported' => 'Es werden nur zeitbasierte Codes (otpauth://totp) unterstützt.',
+            'needs_https' => 'Dein Browser erlaubt dieses Tool nur auf einer sicheren Seite (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Zahl in Worte',
         'title' => 'Zahlen in Worte umwandeln – online',

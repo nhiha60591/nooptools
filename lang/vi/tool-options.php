@@ -105,6 +105,12 @@ return [
 
     'international' => 'Quốc tế',
 
+    'digits' => 'Số chữ số',
+
+    'period' => 'Chu kỳ (giây)',
+
+    'algorithm' => 'Thuật toán',
+
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Biên lợi nhuận từ giá bán',
         'from_margin' => 'Giá bán từ biên lợi nhuận',
         'from_markup' => 'Giá bán từ tỷ lệ markup',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

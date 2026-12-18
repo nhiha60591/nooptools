@@ -105,6 +105,12 @@ return [
 
     'international' => 'आंतरराष्ट्रीय',
 
+    'digits' => 'अंक',
+
+    'period' => 'कालावधी (सेकंद)',
+
+    'algorithm' => 'अल्गोरिदम',
+
     'choices' => [
         'format' => 'फॉरमॅट',
         'minify' => 'मिनिफाय',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'किमतीवरून मार्जिन',
         'from_margin' => 'मार्जिनवरून किंमत',
         'from_markup' => 'मार्कअपवरून किंमत',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

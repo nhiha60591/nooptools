@@ -138,3 +138,12 @@ it('draws a calculator worked example like the calculator, with numbers in the p
         ->assertSee('14,70')
         ->assertSee('−12,00');
 });
+
+it('shows 2FA codes as cards with a countdown instead of an output text area', function () {
+    $this->get('/en/2fa-code-generator')
+        ->assertOk()
+        ->assertSee('role="timer"', escape: false)
+        ->assertSee('x-text="item.display"', escape: false)
+        ->assertSee('Paste a 2FA secret key or otpauth:// link on the left to see its code.')
+        ->assertDontSee('x-model="output"', escape: false);
+});

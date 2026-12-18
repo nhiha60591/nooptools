@@ -105,6 +105,12 @@ return [
 
     'international' => 'Internasional',
 
+    'digits' => 'Digit',
+
+    'period' => 'Periode (detik)',
+
+    'algorithm' => 'Algoritma',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minify',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Margin dari harga',
         'from_margin' => 'Harga dari margin',
         'from_markup' => 'Harga dari markup',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -308,6 +308,48 @@
                                 </flux:button>
                             </div>
                         </div>
+                    @elseif ($tool->preview === 'totp')
+                        {{-- Time-based codes: one card per secret with the code, a countdown ring and the next code; "output" holds the plain codes for Copy and Download. --}}
+                        <div id="tool-output" class="flex min-h-80 flex-1 flex-col gap-3 overflow-auto p-4 lg:min-h-[28rem]" aria-describedby="tool-status">
+                            <p x-show="! preview && ! error && ! loading" class="m-auto max-w-xs text-center text-sm text-zinc-400 dark:text-zinc-500">{{ $tool->labels()['empty'] ?? '' }}</p>
+                            <template x-for="(item, index) in preview?.items ?? []" x-bind:key="index">
+                                <div class="flex items-center gap-4 rounded-xl border border-zinc-200/80 bg-white p-4 shadow-xs dark:border-zinc-800 dark:bg-zinc-900" x-data="{ copied: false }">
+                                    <div class="relative size-12 shrink-0" role="timer" x-bind:aria-label="{{ \Illuminate\Support\Js::from($tool->labels()['refreshes'] ?? '') }}.replace(':seconds', item.remaining)">
+                                        <svg viewBox="0 0 40 40" class="size-12 -rotate-90" aria-hidden="true">
+                                            <circle cx="20" cy="20" r="17" fill="none" stroke-width="3" class="stroke-zinc-200 dark:stroke-zinc-700" />
+                                            <circle
+                                                cx="20"
+                                                cy="20"
+                                                r="17"
+                                                fill="none"
+                                                stroke-width="3"
+                                                stroke-linecap="round"
+                                                stroke-dasharray="106.8"
+                                                class="transition-[stroke-dashoffset] duration-1000 ease-linear"
+                                                x-bind:class="item.remaining <= 5 ? 'stroke-red-500' : 'stroke-indigo-500'"
+                                                x-bind:stroke-dashoffset="106.8 * (1 - item.remaining / item.period)"
+                                            />
+                                        </svg>
+                                        <span class="absolute inset-0 flex items-center justify-center text-xs font-semibold tabular-nums" x-bind:class="item.remaining <= 5 ? 'text-red-600 dark:text-red-400' : 'text-zinc-600 dark:text-zinc-300'" x-text="item.remaining"></span>
+                                    </div>
+                                    <div class="min-w-0 flex-1">
+                                        <p class="truncate text-xs font-medium text-zinc-500 dark:text-zinc-400" x-text="item.label"></p>
+                                        <p class="font-mono text-3xl font-semibold tracking-[0.15em] text-zinc-900 tabular-nums dark:text-white" x-text="item.display"></p>
+                                        <p class="text-xs text-zinc-400 tabular-nums dark:text-zinc-500">
+                                            {{ $tool->labels()['next'] ?? '' }} <span class="font-mono" x-text="item.next"></span>
+                                        </p>
+                                    </div>
+                                    <flux:button
+                                        size="sm"
+                                        variant="ghost"
+                                        icon="clipboard-document"
+                                        x-on:click="navigator.clipboard.writeText(item.code); copied = true; setTimeout(() => (copied = false), 1500)"
+                                    >
+                                        <span x-text="copied ? {{ \Illuminate\Support\Js::from(__('Copied!')) }} : {{ \Illuminate\Support\Js::from(__('Copy')) }}"></span>
+                                    </flux:button>
+                                </div>
+                            </template>
+                        </div>
                     @else
                         <textarea
                             id="tool-output"

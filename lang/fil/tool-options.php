@@ -105,6 +105,12 @@ return [
 
     'international' => 'Internasyonal',
 
+    'digits' => 'Mga digit',
+
+    'period' => 'Panahon (segundo)',
+
+    'algorithm' => 'Algorithm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Paikliitin',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Margin mula sa presyo',
         'from_margin' => 'Presyo mula sa margin',
         'from_markup' => 'Presyo mula sa markup',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

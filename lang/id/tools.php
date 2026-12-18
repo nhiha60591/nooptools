@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generator Kode 2FA',
+        'title' => 'Generator Kode 2FA - Dapatkan Kode 2FA dari Kunci Rahasia (TOTP)',
+        'description' => 'Tempel kunci rahasia 2FA atau tautan otpauth:// dan dapatkan kode dua faktor 6 digit saat ini. Kode dibuat di browser Anda dan diperbarui secara otomatis.',
+        'faq' => [
+            [
+                'question' => 'Apakah kunci rahasia 2FA saya dikirim ke suatu tempat?',
+                'answer' => 'Tidak. Kode dihitung di browser Anda dengan Web Crypto API. Kunci rahasia Anda tidak pernah dikirim ke server kami maupun disimpan.',
+            ],
+            [
+                'question' => 'Di mana saya bisa menemukan kunci rahasia 2FA?',
+                'answer' => 'Saat Anda mengaktifkan autentikasi dua faktor, sebagian besar situs menampilkan kode QR dengan tautan "tidak bisa memindai?" yang menampilkan kuncinya, yaitu rangkaian huruf A–Z dan angka 2–7.',
+            ],
+            [
+                'question' => 'Mengapa kode saya ditolak?',
+                'answer' => 'Kode bergantung pada waktu, jadi pastikan jam perangkat Anda sudah benar. Periksa juga jumlah digit, periode, dan algoritma jika situs memakai pengaturan non-standar.',
+            ],
+            [
+                'question' => 'Bisakah dipakai untuk beberapa akun?',
+                'answer' => 'Bisa. Letakkan setiap kunci rahasia atau tautan otpauth:// pada barisnya sendiri untuk melihat semua kode sekaligus.',
+            ],
+            [
+                'question' => 'Apakah sebaiknya saya memakai ini sebagai pengganti aplikasi autentikator?',
+                'answer' => 'Gunakan untuk menguji kunci rahasia, menyiapkan akun, atau mendapatkan kode saat ponsel tidak ada di dekat Anda. Untuk login sehari-hari, simpan kunci rahasia Anda di aplikasi autentikator atau pengelola kata sandi.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tempel kunci rahasia 2FA atau tautan otpauth:// di sebelah kiri untuk melihat kodenya.',
+            'next' => 'Berikutnya:',
+            'refreshes' => 'Kode baru dalam :seconds detik',
+            'invalid_secret' => 'Kunci rahasia 2FA tidak valid: :value. Gunakan huruf A–Z dan angka 2–7.',
+            'invalid_uri' => 'Tautan otpauth:// ini tidak dapat dibaca.',
+            'hotp_unsupported' => 'Hanya kode berbasis waktu (otpauth://totp) yang didukung.',
+            'needs_https' => 'Browser Anda hanya mengizinkan alat ini di halaman aman (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Angka ke Kata',
         'title' => 'Konverter Angka ke Kata Online',

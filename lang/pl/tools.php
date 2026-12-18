@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generator kodów 2FA',
+        'title' => 'Generator kodów 2FA – uzyskaj kody 2FA z klucza tajnego (TOTP)',
+        'description' => 'Wklej klucz tajny 2FA lub link otpauth:// i otrzymaj aktualny 6-cyfrowy kod uwierzytelniania dwuskładnikowego. Kody są generowane w przeglądarce i odświeżają się automatycznie.',
+        'faq' => [
+            [
+                'question' => 'Czy mój klucz tajny 2FA jest dokądś wysyłany?',
+                'answer' => 'Nie. Kody są obliczane w Twojej przeglądarce za pomocą interfejsu Web Crypto API. Twój klucz tajny nigdy nie jest wysyłany na nasze serwery ani przechowywany.',
+            ],
+            [
+                'question' => 'Gdzie znajdę swój klucz tajny 2FA?',
+                'answer' => 'Po włączeniu uwierzytelniania dwuskładnikowego większość serwisów pokazuje kod QR oraz link w stylu „Nie możesz zeskanować?”, który ujawnia klucz – ciąg liter A–Z i cyfr 2–7.',
+            ],
+            [
+                'question' => 'Dlaczego mój kod jest odrzucany?',
+                'answer' => 'Kody zależą od czasu, więc sprawdź, czy zegar w urządzeniu jest ustawiony poprawnie. Jeśli serwis używa niestandardowych ustawień, sprawdź też liczbę cyfr, okres ważności i algorytm.',
+            ],
+            [
+                'question' => 'Czy mogę używać go dla kilku kont?',
+                'answer' => 'Tak. Wpisz każdy klucz tajny lub link otpauth:// w osobnej linii, aby zobaczyć wszystkie kody naraz.',
+            ],
+            [
+                'question' => 'Czy powinienem używać tego zamiast aplikacji uwierzytelniającej?',
+                'answer' => 'Użyj go do przetestowania klucza, skonfigurowania konta lub uzyskania kodu, gdy nie masz pod ręką telefonu. Do codziennego logowania przechowuj klucze w aplikacji uwierzytelniającej lub menedżerze haseł.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Wklej po lewej klucz tajny 2FA lub link otpauth://, aby zobaczyć jego kod.',
+            'next' => 'Następny:',
+            'refreshes' => 'Nowy kod za :seconds s',
+            'invalid_secret' => 'Nieprawidłowy klucz tajny 2FA: :value. Użyj liter A–Z i cyfr 2–7.',
+            'invalid_uri' => 'Nie udało się odczytać tego linku otpauth://.',
+            'hotp_unsupported' => 'Obsługiwane są tylko kody czasowe (otpauth://totp).',
+            'needs_https' => 'Twoja przeglądarka zezwala na to narzędzie tylko na stronie zabezpieczonej (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Liczba słownie',
         'title' => 'Konwerter liczb na słowa online',

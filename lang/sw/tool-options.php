@@ -105,6 +105,12 @@ return [
 
     'international' => 'Kimataifa',
 
+    'digits' => 'Tarakimu',
+
+    'period' => 'Kipindi (sekunde)',
+
+    'algorithm' => 'Algoriti',
+
     'choices' => [
         'format' => 'Muundo',
         'minify' => 'Punguza ukubwa',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Faida kutoka bei',
         'from_margin' => 'Bei kutoka faida',
         'from_markup' => 'Bei kutoka asilimia ya nyongeza',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

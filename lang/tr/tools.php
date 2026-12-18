@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA Kod Üretici',
+        'title' => '2FA Kod Üretici - Gizli Anahtardan 2FA Kodu Alın (TOTP)',
+        'description' => 'Bir 2FA gizli anahtarını veya otpauth:// bağlantısını yapıştırın, geçerli 6 haneli iki adımlı doğrulama kodunu alın. Kodlar tarayıcınızda üretilir ve otomatik olarak yenilenir.',
+        'faq' => [
+            [
+                'question' => '2FA gizli anahtarım bir yere gönderiliyor mu?',
+                'answer' => 'Hayır. Kodlar tarayıcınızda Web Crypto API ile hesaplanır. Gizli anahtarınız sunucularımıza gönderilmez ve saklanmaz.',
+            ],
+            [
+                'question' => '2FA gizli anahtarımı nerede bulabilirim?',
+                'answer' => 'İki adımlı doğrulamayı açtığınızda çoğu site bir QR kodu ve anahtarı gösteren "Taranamıyor mu?" bağlantısı sunar. Anahtar, A–Z harflerinden ve 2–7 rakamlarından oluşan bir dizedir.',
+            ],
+            [
+                'question' => 'Kodum neden reddediliyor?',
+                'answer' => 'Kodlar zamana bağlıdır, bu yüzden cihazınızın saatinin doğru olduğundan emin olun. Site standart dışı ayarlar kullanıyorsa hane sayısını, süreyi ve algoritmayı da kontrol edin.',
+            ],
+            [
+                'question' => 'Birden fazla hesap için kullanabilir miyim?',
+                'answer' => 'Evet. Tüm kodları aynı anda görmek için her gizli anahtarı veya otpauth:// bağlantısını ayrı bir satıra yazın.',
+            ],
+            [
+                'question' => 'Bunu kimlik doğrulama uygulaması yerine kullanmalı mıyım?',
+                'answer' => 'Bir gizli anahtarı test etmek, hesap kurmak veya telefonunuz yanınızda olmadığında kod almak için kullanın. Günlük girişlerde gizli anahtarlarınızı bir kimlik doğrulama uygulamasında veya parola yöneticisinde saklayın.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kodu görmek için soldaki alana bir 2FA gizli anahtarı veya otpauth:// bağlantısı yapıştırın.',
+            'next' => 'Sonraki:',
+            'refreshes' => 'Yeni kod :seconds saniye içinde',
+            'invalid_secret' => 'Geçerli bir 2FA gizli anahtarı değil: :value. A–Z harflerini ve 2–7 rakamlarını kullanın.',
+            'invalid_uri' => 'Bu otpauth:// bağlantısı okunamadı.',
+            'hotp_unsupported' => 'Yalnızca zamana dayalı (otpauth://totp) kodlar desteklenir.',
+            'needs_https' => 'Tarayıcınız bu aracı yalnızca güvenli (https) bir sayfada çalıştırmaya izin verir.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Sayıyı Yazıya Çevir',
         'title' => 'Çevrimiçi Sayıyı Yazıya Çevirme Aracı',

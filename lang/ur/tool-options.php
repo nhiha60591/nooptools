@@ -105,6 +105,12 @@ return [
 
     'international' => 'بین الاقوامی',
 
+    'digits' => 'ہندسے',
+
+    'period' => 'مدت (سیکنڈ)',
+
+    'algorithm' => 'الگورتھم',
+
     'choices' => [
         'format' => 'فارمیٹ',
         'minify' => 'منیفائی',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'قیمت سے منافع کا مارجن',
         'from_margin' => 'مارجن سے قیمت',
         'from_markup' => 'مارک اپ سے قیمت',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

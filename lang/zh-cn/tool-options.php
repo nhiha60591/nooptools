@@ -105,6 +105,12 @@ return [
 
     'international' => '国际',
 
+    'digits' => '位数',
+
+    'period' => '周期(秒)',
+
+    'algorithm' => '算法',
+
     'choices' => [
         'format' => '格式化',
         'minify' => '压缩',
@@ -336,5 +342,8 @@ return [
         'from_price' => '根据价格计算利润率',
         'from_margin' => '根据利润率计算价格',
         'from_markup' => '根据加价率计算价格',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

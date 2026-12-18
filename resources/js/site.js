@@ -8,6 +8,7 @@
  *   extension(options) -> file extension for downloads (optional)
  *   renderPreview(element, preview) -> draws the preview into [data-tool-preview] (optional)
  *   downloadBlob(output, options) -> { blob, extension } to download instead of the output text (optional)
+ *   refreshEvery -> milliseconds between automatic re-runs while there is input, for time-based output (optional)
  */
 const toolModules = import.meta.glob('./tools/*.js');
 
@@ -75,6 +76,14 @@ function toolWorkspace(config) {
 
             if (!config.hasInput) {
                 this.run();
+            }
+
+            if (this.module.refreshEvery) {
+                setInterval(() => {
+                    if (this.input.trim() !== '' && !document.hidden) {
+                        this.run();
+                    }
+                }, this.module.refreshEvery);
             }
         },
 

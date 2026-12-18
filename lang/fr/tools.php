@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Générateur de codes 2FA',
+        'title' => 'Générateur de codes 2FA - Obtenir des codes 2FA à partir d\'une clé secrète (TOTP)',
+        'description' => 'Collez une clé secrète 2FA ou un lien otpauth:// et obtenez le code à 6 chiffres actuel de la double authentification. Les codes sont générés dans votre navigateur et s\'actualisent automatiquement.',
+        'faq' => [
+            [
+                'question' => 'Ma clé secrète 2FA est-elle envoyée quelque part ?',
+                'answer' => 'Non. Les codes sont calculés dans votre navigateur avec l\'API Web Crypto. Votre clé secrète n\'est jamais envoyée à nos serveurs ni stockée.',
+            ],
+            [
+                'question' => 'Où trouver ma clé secrète 2FA ?',
+                'answer' => 'Lorsque vous activez l\'authentification à deux facteurs, la plupart des sites affichent un QR code accompagné d\'un lien « Impossible de scanner ? » qui révèle la clé, une chaîne de lettres A–Z et de chiffres 2–7.',
+            ],
+            [
+                'question' => 'Pourquoi mon code est-il refusé ?',
+                'answer' => 'Les codes dépendent de l\'heure : vérifiez que l\'horloge de votre appareil est correcte. Vérifiez aussi le nombre de chiffres, la période et l\'algorithme si le site utilise des paramètres non standard.',
+            ],
+            [
+                'question' => 'Puis-je l\'utiliser pour plusieurs comptes ?',
+                'answer' => 'Oui. Placez chaque clé secrète ou lien otpauth:// sur sa propre ligne pour voir tous les codes en même temps.',
+            ],
+            [
+                'question' => 'Dois-je l\'utiliser à la place d\'une application d\'authentification ?',
+                'answer' => 'Utilisez-le pour tester une clé secrète, configurer un compte ou obtenir un code quand votre téléphone n\'est pas à portée de main. Pour vos connexions quotidiennes, conservez vos clés dans une application d\'authentification ou un gestionnaire de mots de passe.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Collez une clé secrète 2FA ou un lien otpauth:// à gauche pour afficher son code.',
+            'next' => 'Suivant :',
+            'refreshes' => 'Nouveau code dans :seconds secondes',
+            'invalid_secret' => 'Clé secrète 2FA non valide : :value. Utilisez des lettres A–Z et des chiffres 2–7.',
+            'invalid_uri' => 'Ce lien otpauth:// n\'a pas pu être lu.',
+            'hotp_unsupported' => 'Seuls les codes basés sur le temps (otpauth://totp) sont pris en charge.',
+            'needs_https' => 'Votre navigateur n\'autorise cet outil que sur une page sécurisée (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nombre en lettres',
         'title' => 'Convertir un nombre en lettres en ligne',

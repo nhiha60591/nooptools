@@ -105,6 +105,12 @@ return [
 
     'international' => 'అంతర్జాతీయ',
 
+    'digits' => 'అంకెలు',
+
+    'period' => 'వ్యవధి (సెకన్లు)',
+
+    'algorithm' => 'అల్గోరిథం',
+
     'choices' => [
         'format' => 'ఫార్మాట్',
         'minify' => 'మినిఫై',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'ధర నుండి మార్జిన్',
         'from_margin' => 'మార్జిన్ నుండి ధర',
         'from_markup' => 'మార్కప్ నుండి ధర',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

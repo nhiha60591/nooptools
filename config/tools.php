@@ -374,6 +374,17 @@ return [
             ],
         ],
 
+        '2fa-code-generator' => [
+            'category' => 'generators',
+            'preview' => 'totp',
+            'options' => [
+                'digits' => ['type' => 'select', 'choices' => ['6', '7', '8'], 'default' => '6'],
+                'period' => ['type' => 'number', 'min' => 1, 'max' => 300, 'default' => 30],
+                'algorithm' => ['type' => 'select', 'choices' => ['sha1', 'sha256', 'sha512'], 'default' => 'sha1'],
+            ],
+            'sample' => "JBSWY3DPEHPK3PXP\notpauth://totp/Example:ada@example.com?secret=KRSXG5CTMVRXEZLUKN2XAZLSKNSWG4TFOQ&issuer=Example",
+        ],
+
         'number-to-words' => [
             'category' => 'text',
             'options' => [

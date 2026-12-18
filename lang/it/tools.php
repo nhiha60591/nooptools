@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generatore di codici 2FA',
+        'title' => 'Generatore di codici 2FA - Ottieni codici 2FA da una chiave segreta (TOTP)',
+        'description' => 'Incolla una chiave segreta 2FA o un link otpauth:// e ottieni il codice a due fattori attuale di 6 cifre. I codici vengono generati nel tuo browser e si aggiornano automaticamente.',
+        'faq' => [
+            [
+                'question' => 'Il mio segreto 2FA viene inviato da qualche parte?',
+                'answer' => 'No. I codici vengono calcolati nel tuo browser con la Web Crypto API. Il tuo segreto non viene mai inviato ai nostri server né salvato.',
+            ],
+            [
+                'question' => 'Dove trovo la mia chiave segreta 2FA?',
+                'answer' => 'Quando attivi l\'autenticazione a due fattori, la maggior parte dei siti mostra un codice QR con un link tipo "Non riesci a scansionarlo?" che rivela la chiave, una stringa di lettere A–Z e cifre 2–7.',
+            ],
+            [
+                'question' => 'Perché il mio codice viene rifiutato?',
+                'answer' => 'I codici dipendono dall\'ora, quindi controlla che l\'orologio del tuo dispositivo sia corretto. Verifica anche cifre, periodo e algoritmo se il sito usa impostazioni non standard.',
+            ],
+            [
+                'question' => 'Posso usarlo per più account?',
+                'answer' => 'Sì. Inserisci ogni segreto o link otpauth:// su una riga separata per vedere tutti i codici contemporaneamente.',
+            ],
+            [
+                'question' => 'Devo usarlo al posto di un\'app di autenticazione?',
+                'answer' => 'Usalo per testare un segreto, configurare un account o ottenere un codice quando non hai il telefono a portata di mano. Per gli accessi di ogni giorno, conserva i tuoi segreti in un\'app di autenticazione o in un gestore di password.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Incolla a sinistra una chiave segreta 2FA o un link otpauth:// per vedere il relativo codice.',
+            'next' => 'Prossimo:',
+            'refreshes' => 'Nuovo codice tra :seconds secondi',
+            'invalid_secret' => 'Segreto 2FA non valido: :value. Usa lettere A–Z e cifre 2–7.',
+            'invalid_uri' => 'Impossibile leggere questo link otpauth://.',
+            'hotp_unsupported' => 'Sono supportati solo i codici basati sul tempo (otpauth://totp).',
+            'needs_https' => 'Il tuo browser consente di usare questo strumento solo su una pagina sicura (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numeri in lettere',
         'title' => 'Convertitore da numeri a lettere online',

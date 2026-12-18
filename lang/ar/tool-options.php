@@ -105,6 +105,12 @@ return [
 
     'international' => 'دولي',
 
+    'digits' => 'عدد الأرقام',
+
+    'period' => 'المدة (بالثواني)',
+
+    'algorithm' => 'الخوارزمية',
+
     'choices' => [
         'format' => 'تنسيق',
         'minify' => 'تصغير',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'الهامش من السعر',
         'from_margin' => 'السعر من الهامش',
         'from_markup' => 'السعر من نسبة الربح المضافة',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Trình tạo mã 2FA',
+        'title' => 'Trình tạo mã 2FA - Lấy mã 2FA từ khóa bí mật (TOTP)',
+        'description' => 'Dán khóa bí mật 2FA hoặc liên kết otpauth:// để nhận mã xác thực hai yếu tố 6 chữ số hiện tại. Mã được tạo ngay trong trình duyệt của bạn và tự động làm mới.',
+        'faq' => [
+            [
+                'question' => 'Khóa bí mật 2FA của tôi có bị gửi đi đâu không?',
+                'answer' => 'Không. Mã được tính toán ngay trong trình duyệt của bạn bằng Web Crypto API. Khóa bí mật của bạn không bao giờ được gửi đến máy chủ của chúng tôi hay được lưu lại.',
+            ],
+            [
+                'question' => 'Tôi tìm khóa bí mật 2FA ở đâu?',
+                'answer' => 'Khi bật xác thực hai yếu tố, hầu hết các trang web sẽ hiển thị mã QR kèm liên kết "không quét được?" để hiện khóa, là một chuỗi gồm chữ cái A–Z và chữ số 2–7.',
+            ],
+            [
+                'question' => 'Tại sao mã của tôi bị từ chối?',
+                'answer' => 'Mã phụ thuộc vào thời gian, vì vậy hãy kiểm tra xem đồng hồ trên thiết bị của bạn có chính xác không. Nếu trang web dùng thiết lập không chuẩn, hãy kiểm tra thêm số chữ số, chu kỳ và thuật toán.',
+            ],
+            [
+                'question' => 'Tôi có thể dùng cho nhiều tài khoản không?',
+                'answer' => 'Có. Hãy đặt mỗi khóa bí mật hoặc liên kết otpauth:// trên một dòng riêng để xem tất cả mã cùng lúc.',
+            ],
+            [
+                'question' => 'Tôi có nên dùng công cụ này thay cho ứng dụng xác thực không?',
+                'answer' => 'Hãy dùng để kiểm tra khóa bí mật, thiết lập tài khoản hoặc lấy mã khi bạn không có điện thoại bên cạnh. Với việc đăng nhập hằng ngày, hãy lưu khóa bí mật trong ứng dụng xác thực hoặc trình quản lý mật khẩu.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Dán khóa bí mật 2FA hoặc liên kết otpauth:// vào bên trái để xem mã.',
+            'next' => 'Tiếp theo:',
+            'refreshes' => 'Mã mới sau :seconds giây',
+            'invalid_secret' => 'Khóa bí mật 2FA không hợp lệ: :value. Hãy dùng chữ cái A–Z và chữ số 2–7.',
+            'invalid_uri' => 'Không thể đọc liên kết otpauth:// này.',
+            'hotp_unsupported' => 'Chỉ hỗ trợ mã dựa trên thời gian (otpauth://totp).',
+            'needs_https' => 'Trình duyệt của bạn chỉ cho phép dùng công cụ này trên trang bảo mật (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Đọc số thành chữ',
         'title' => 'Chuyển số thành chữ trực tuyến',

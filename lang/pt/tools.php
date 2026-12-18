@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Gerador de código 2FA',
+        'title' => 'Gerador de código 2FA - Obtenha códigos 2FA a partir de uma chave secreta (TOTP)',
+        'description' => 'Cole uma chave secreta 2FA ou um link otpauth:// e obtenha o código atual de verificação em duas etapas com 6 dígitos. Os códigos são gerados no seu navegador e atualizados automaticamente.',
+        'faq' => [
+            [
+                'question' => 'Minha chave secreta 2FA é enviada para algum lugar?',
+                'answer' => 'Não. Os códigos são calculados no seu navegador com a Web Crypto API. Sua chave secreta nunca é enviada aos nossos servidores nem armazenada.',
+            ],
+            [
+                'question' => 'Onde encontro minha chave secreta 2FA?',
+                'answer' => 'Ao ativar a autenticação em duas etapas, a maioria dos sites mostra um QR code com um link "não consegue escanear?" que revela a chave, uma sequência de letras de A a Z e dígitos de 2 a 7.',
+            ],
+            [
+                'question' => 'Por que meu código é recusado?',
+                'answer' => 'Os códigos dependem do horário, então verifique se o relógio do seu dispositivo está correto. Verifique também os dígitos, o período e o algoritmo caso o site use configurações fora do padrão.',
+            ],
+            [
+                'question' => 'Posso usar para várias contas?',
+                'answer' => 'Sim. Coloque cada chave secreta ou link otpauth:// em uma linha separada para ver todos os códigos de uma vez.',
+            ],
+            [
+                'question' => 'Devo usar isto em vez de um aplicativo autenticador?',
+                'answer' => 'Use para testar uma chave secreta, configurar uma conta ou obter um código quando o celular não estiver por perto. Para logins do dia a dia, mantenha suas chaves em um aplicativo autenticador ou gerenciador de senhas.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Cole uma chave secreta 2FA ou um link otpauth:// à esquerda para ver o código.',
+            'next' => 'Próximo:',
+            'refreshes' => 'Novo código em :seconds segundos',
+            'invalid_secret' => 'Chave secreta 2FA inválida: :value. Use letras de A a Z e dígitos de 2 a 7.',
+            'invalid_uri' => 'Não foi possível ler este link otpauth://.',
+            'hotp_unsupported' => 'Somente códigos baseados em tempo (otpauth://totp) são compatíveis.',
+            'needs_https' => 'Seu navegador só permite esta ferramenta em uma página segura (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Número por Extenso',
         'title' => 'Conversor de Número por Extenso Online',

@@ -105,6 +105,12 @@ return [
 
     'international' => 'Uluslararası',
 
+    'digits' => 'Basamak sayısı',
+
+    'period' => 'Periyot (saniye)',
+
+    'algorithm' => 'Algoritma',
+
     'choices' => [
         'format' => 'Biçim',
         'minify' => 'Küçült',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Fiyattan kâr marjı',
         'from_margin' => 'Kâr marjından fiyat',
         'from_markup' => 'Maliyet üzerine eklemeden fiyat',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

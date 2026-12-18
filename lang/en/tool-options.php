@@ -63,6 +63,9 @@ return [
     'promoted_rate' => 'Promoted ad rate (%)',
     'fee_type' => 'Payment type',
     'international' => 'International',
+    'digits' => 'Digits',
+    'period' => 'Period (seconds)',
+    'algorithm' => 'Algorithm',
 
     'choices' => [
         'format' => 'Format',
@@ -295,5 +298,8 @@ return [
         'from_price' => 'Margin from price',
         'from_margin' => 'Price from margin',
         'from_markup' => 'Price from markup',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

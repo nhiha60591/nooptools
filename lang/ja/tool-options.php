@@ -105,6 +105,12 @@ return [
 
     'international' => '海外',
 
+    'digits' => '桁数',
+
+    'period' => '有効期間(秒)',
+
+    'algorithm' => 'アルゴリズム',
+
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
@@ -336,5 +342,8 @@ return [
         'from_price' => '価格から利益率を計算',
         'from_margin' => '利益率から価格を計算',
         'from_markup' => 'マークアップ率から価格を計算',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

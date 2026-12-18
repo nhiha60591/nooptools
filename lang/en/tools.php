@@ -427,6 +427,28 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA Code Generator',
+        'title' => '2FA Code Generator - Get 2FA Codes from a Secret Key (TOTP)',
+        'description' => 'Paste a 2FA secret key or otpauth:// link and get the current 6-digit two-factor code. Codes are made in your browser and refresh automatically.',
+        'faq' => [
+            ['question' => 'Is my 2FA secret sent anywhere?', 'answer' => 'No. The codes are calculated in your browser with the Web Crypto API. Your secret is never sent to our servers or stored.'],
+            ['question' => 'Where do I find my 2FA secret key?', 'answer' => 'When you turn on two-factor authentication, most sites show a QR code with a "can\'t scan it?" link that reveals the key, a string of letters A–Z and digits 2–7.'],
+            ['question' => 'Why is my code rejected?', 'answer' => 'Codes depend on the time, so check that your device clock is correct. Also check the digits, period and algorithm if the site uses non-standard settings.'],
+            ['question' => 'Can I use it for several accounts?', 'answer' => 'Yes. Put each secret or otpauth:// link on its own line to see all codes at once.'],
+            ['question' => 'Should I use this instead of an authenticator app?', 'answer' => 'Use it to test a secret, set up an account or get a code when your phone is not at hand. For daily logins, keep your secrets in an authenticator app or password manager.'],
+        ],
+        'labels' => [
+            'empty' => 'Paste a 2FA secret key or otpauth:// link on the left to see its code.',
+            'next' => 'Next:',
+            'refreshes' => 'New code in :seconds seconds',
+            'invalid_secret' => 'Not a valid 2FA secret: :value. Use letters A–Z and digits 2–7.',
+            'invalid_uri' => 'This otpauth:// link could not be read.',
+            'hotp_unsupported' => 'Only time-based (otpauth://totp) codes are supported.',
+            'needs_https' => 'Your browser only allows this tool on a secure (https) page.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Number to Words',
         'title' => 'Number to Words Converter Online',
