@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Çevirmək üçün hansı vahiddən və hansına keçəcəyinizi seçin',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy Komissiya Kalkulyatoru',
+        'title' => 'Etsy Komissiya Kalkulyatoru - Etsy Komissiyaları, Mənfəət və Zərərsizlik Qiyməti',
+        'description' => 'Etsy-də elan, əməliyyat, ödəniş emalı və Offsite Ads komissiyalarını hesablayın, hər satışdan əldə etdiyiniz mənfəəti və marjanı görün.',
+        'faq' => [
+            [
+                'question' => 'Etsy hər satış üçün hansı komissiyaları tutur?',
+                'answer' => '0,20 $ elan haqqı, məhsulun qiymətindən və çatdırılmadan 6,5% əməliyyat komissiyası və ödəniş emalı komissiyası (ABŞ-də 3% + 0,25 $). Reklam satışı gətirdikdə Offsite Ads 12% və ya 15% əlavə edir.',
+            ],
+            [
+                'question' => 'Xərclərim kimi nəyi daxil etməliyəm?',
+                'answer' => 'Məhsulun sizə başa gəldiyi hər şeyi: materialları, qablaşdırmanı və ödədiyiniz poçt xərcini. Tətbiq olunmursa, çatdırılma və ya xərcləri 0 buraxın.',
+            ],
+            [
+                'question' => 'Zərərsizlik qiyməti nədir?',
+                'answer' => 'Satışın bütün Etsy komissiyalarını və xərclərinizi ödədiyi ən aşağı məhsul qiymətidir, yəni mənfəətiniz sıfırdır.',
+            ],
+            [
+                'question' => 'Komissiyalar həmişə dəqiq olur?',
+                'answer' => 'Onlar Etsy-nin açıqladığı standart tariflərə əsaslanır. Bəzi ölkələrdə tənzimləyici əməliyyat haqqı və ya valyuta konvertasiya haqqı əlavə olunur, satış vergisi isə daxil deyil, ona görə yekun məbləği Etsy ödəniş hesabınızda yoxlayın.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Məhsulun qiyməti',
+            'shipping' => 'Tutulan çatdırılma haqqı',
+            'costs' => 'Xərcləriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sifarişin cəmi',
+            'total_fees' => 'Ümumi komissiyalar',
+            'of_order' => 'Sifarişin :percent',
+            'costs' => 'Xərcləriniz',
+            'profit' => 'Mənfəət',
+            'margin' => 'Marja',
+            'break_even' => 'Zərərsizlik qiyməti',
+            'break_even_hint' => 'Zərər etməmək üçün ən aşağı qiymət',
+            'listing_fee' => 'Elan haqqı',
+            'transaction_fee' => 'Əməliyyat komissiyası',
+            'processing_fee' => 'Ödəniş emalı',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify Komissiya Kalkulyatoru',
+        'title' => 'Shopify Komissiya Kalkulyatoru - Əməliyyat Komissiyaları və Hər Sifarişdən Mənfəət',
+        'description' => 'Basic, Grow və Advanced planlarında Shopify Payments kart komissiyalarını və üçüncü tərəf əməliyyat komissiyalarını hesablayın, hər sifarişdən mənfəətinizi görün.',
+        'faq' => [
+            [
+                'question' => 'Shopify hər satışdan nə qədər tutur?',
+                'answer' => 'ABŞ-də Shopify Payments ilə onlayn kart ödənişləri Basic planında 2,9% + 0,30 $, Grow planında 2,7% + 0,30 $, Advanced planında isə 2,5% + 0,30 $ təşkil edir.',
+            ],
+            [
+                'question' => 'Üçüncü tərəf əməliyyat komissiyası nədir?',
+                'answer' => 'PayPal kimi başqa ödəniş provayderindən istifadə etsəniz, provayderin öz komissiyasına əlavə olaraq Shopify Basic planında 2%, Grow planında 1%, Advanced planında 0,6% tutur.',
+            ],
+            [
+                'question' => 'Aylıq plan qiyməti daxildir?',
+                'answer' => 'Xeyr. Kalkulyator hər sifarişdəki komissiyaları göstərir. Plan üzrə hər sifarişə düşən xərci görmək üçün aylıq plan qiymətini sifarişlərin sayına bölün.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Məhsulun qiyməti',
+            'shipping' => 'Tutulan çatdırılma haqqı',
+            'costs' => 'Xərcləriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sifarişin cəmi',
+            'total_fees' => 'Ümumi komissiyalar',
+            'of_order' => 'Sifarişin :percent',
+            'costs' => 'Xərcləriniz',
+            'profit' => 'Mənfəət',
+            'margin' => 'Marja',
+            'break_even' => 'Zərərsizlik qiyməti',
+            'break_even_hint' => 'Zərər etmədən ən aşağı qiymət',
+            'card_fee' => 'Kart komissiyası',
+            'third_party_fee' => 'Üçüncü tərəf komissiyası',
+            'paypal_fee' => 'PayPal komissiyası',
+            'gateway_note' => 'Ödəniş provayderinizin öz komissiyaları daxil deyil.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay Komissiya Kalkulyatoru',
+        'title' => 'eBay Komissiya Kalkulyatoru - Yekun Dəyər Komissiyası və Mənfəət',
+        'description' => 'eBay yekun dəyər komissiyalarını, sifariş başına komissiyanı və Promoted Listings xərclərini hesablayın, mənfəətinizi və zərərsizlik qiymətini görün.',
+        'faq' => [
+            [
+                'question' => 'eBay yekun dəyər komissiyası nə qədərdir?',
+                'answer' => 'ABŞ-da əksər kateqoriyalar üçün alıcının ödədiyi ümumi məbləğin 7 500 $-a qədər olan hissəsinə 13,6%, ondan yuxarı hissəsinə isə 2,35% təşkil edir. Bəzi kateqoriyalarda başqa tariflər var, ona görə tarifi dəyişə bilərsiniz.',
+            ],
+            [
+                'question' => 'Sifariş başına komissiya nədir?',
+                'answer' => '10 $ və ya daha az olan sifarişlər üçün 0,30 $, daha böyük sifarişlər üçün 0,40 $.',
+            ],
+            [
+                'question' => 'Promoted Listings necə hesablanır?',
+                'answer' => 'Reklam tarifinizi daxil edin. Kalkulyator onu sifarişin ümumi məbləğindən tutur, irəli çəkilən satış da məhz belə hesablanır.',
+            ],
+            [
+                'question' => 'Satış vergisi daxildirmi?',
+                'answer' => 'Xeyr. eBay yığdığı satış vergisindən də yekun dəyər komissiyası tutur, ona görə real komissiyanız bir qədər yüksək ola bilər.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Məhsulun qiyməti',
+            'shipping' => 'Tutulan çatdırılma haqqı',
+            'costs' => 'Xərcləriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sifarişin ümumi məbləği',
+            'total_fees' => 'Ümumi komissiyalar',
+            'of_order' => 'Sifarişin :percent',
+            'costs' => 'Xərcləriniz',
+            'profit' => 'Mənfəət',
+            'margin' => 'Marja',
+            'break_even' => 'Zərərsizlik qiyməti',
+            'break_even_hint' => 'Zərər etmədən ən aşağı qiymət',
+            'final_value_fee' => 'Yekun dəyər komissiyası',
+            'per_order_fee' => 'Sifariş başına komissiya',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal Komissiya Kalkulyatoru',
+        'title' => 'PayPal Komissiya Kalkulyatoru - Komissiyalar və nə qədər tələb etməli',
+        'description' => 'PayPal-ın ödənişdən nə qədər tutduğunu və komissiyalardan sonra dəqiq məbləği almaq üçün nə qədər tələb etməli olduğunuzu görün.',
+        'faq' => [
+            [
+                'question' => 'PayPal nə qədər komissiya tutur?',
+                'answer' => 'ABŞ-da PayPal Checkout ödənişləri 3,49% + 0,49 $, kart ödənişləri 2,99% + 0,49 $, mal və xidmət ödənişləri isə 2,99% təşkil edir. Beynəlxalq ödənişlərə 1,5% əlavə olunur.',
+            ],
+            [
+                'question' => 'Dəqiq məbləği necə ala bilərəm?',
+                'answer' => '"Tələb ediləcək məbləğ" seçimini seçin və almaq istədiyiniz məbləği daxil edin. Kalkulyator komissiyalar çıxıldıqdan sonra həmin məbləği almaq üçün tələb etməli olduğunuz məbləği tapır.',
+            ],
+            [
+                'question' => 'Hansı ödəniş növünü seçməliyəm?',
+                'answer' => 'PayPal Checkout saytınızdakı PayPal düyməsi vasitəsilə ödənişlər üçün, kartla ödəniş PayPal üzərindən ödənilən kartlar üçün, mallar və xidmətlər isə PayPal hesabından sizə göndərilən ödənişlər üçündür.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Ödəniş məbləği',
+            'target' => 'Almaq istədiyiniz məbləğ',
+        ],
+        'labels' => [
+            'payment' => 'Ödəniş',
+            'fee' => 'PayPal komissiyası',
+            'you_receive' => 'Siz alırsınız',
+            'request' => 'Tələb ediləcək məbləğ',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Mənfəət marjası kalkulyatoru',
+        'title' => 'Mənfəət marjası kalkulyatoru - Marja, əlavə qiymət və satış qiyməti',
+        'description' => 'Maya dəyəri və qiymətdən mənfəəti, marjanı və əlavə qiyməti hesablayın və ya hədəf marja və ya əlavə qiymət üçün satış qiymətini tapın.',
+        'faq' => [
+            [
+                'question' => 'Marja ilə əlavə qiymət (markup) arasında fərq nədir?',
+                'answer' => 'Marja mənfəətin satış qiymətindəki payıdır. Əlavə qiymət (markup) isə mənfəətin maya dəyərindəki payıdır. 40 $-a başa gələn və 100 $-a satılan məhsulun marjası 60%, əlavə qiyməti isə 150%-dir.',
+            ],
+            [
+                'question' => 'Hədəf marja üçün qiyməti necə tapa bilərəm?',
+                'answer' => '"Marjadan qiymət" seçimini seçin, maya dəyərini və istədiyiniz marjanı daxil edin. Qiymət = maya dəyəri ÷ (1 − marja) düsturu ilə hesablanır.',
+            ],
+            [
+                'question' => 'Marja niyə 100% ola bilməz?',
+                'answer' => '100% marja məhsulun maya dəyərinin sıfır olması deməkdir, buna görə real maya dəyərindən heç bir qiymətlə ona çatmaq mümkün deyil.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Maya dəyəri',
+            'price' => 'Satış qiyməti',
+            'margin' => 'Hədəf marja',
+            'markup' => 'Hədəf əlavə qiymət',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marja 100%-dən az olmalıdır',
+            'cost' => 'Maya dəyəri',
+            'price' => 'Qiymət',
+            'profit' => 'Mənfəət',
+            'margin' => 'Marja',
+            'markup' => 'Əlavə qiymət',
+        ],
+    ],
 ];

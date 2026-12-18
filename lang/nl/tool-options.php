@@ -89,6 +89,22 @@ return [
 
     'group' => 'Groepskostuum',
 
+    'region' => 'Land van de webshop',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'Abonnement',
+
+    'payments' => 'Betalingen',
+
+    'fee_rate' => 'Final value fee (%)',
+
+    'promoted_rate' => 'Tarief gepromote advertentie (%)',
+
+    'fee_type' => 'Betaaltype',
+
+    'international' => 'Internationaal',
+
     'choices' => [
         'format' => 'Opmaak',
         'minify' => 'Minificeren',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibytes (TiB)',
         'pib' => 'Pebibytes (PiB)',
         'all_units' => 'Alle eenheden',
+        'united_states' => 'Verenigde Staten',
+        'canada' => 'Canada',
+        'united_kingdom' => 'Verenigd Koninkrijk',
+        'european_union' => 'Europese Unie',
+        'australia' => 'Australië',
+        'no_ads' => 'Niet via een advertentie',
+        'ads_15' => 'Via een advertentie (15%)',
+        'ads_12' => 'Via een advertentie (12%, shops met $10k+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Andere aanbieder',
+        'fees_from_amount' => 'Kosten over bedrag',
+        'amount_to_request' => 'Aan te vragen bedrag',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Kaartbetaling',
+        'goods_services' => 'Goederen en diensten',
+        'from_price' => 'Marge uit prijs',
+        'from_margin' => 'Prijs uit marge',
+        'from_markup' => 'Prijs uit opslag',
     ],
 ];

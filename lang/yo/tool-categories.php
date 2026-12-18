@@ -35,4 +35,9 @@ return [
         'name' => 'Àwọn olùpilẹ̀ṣẹ̀ ìdárayá',
         'description' => 'Orúkọ, ọ̀rọ̀, ìmọ̀ kékeré, òwe, ìpènijà àti àwọn èrò mìíràn fún eré àti ìtàn lásán.',
     ],
+
+    'sellers' => [
+        'name' => 'Àwọn ẹ̀rọ ìṣírò fún àwọn olùtajà',
+        'description' => 'Ṣírò owó ìdíyelé Etsy, Shopify, eBay àti PayPal, èrè, ìpín èrè (margin) àti markup fún títà ọjà lórí ayélujára.',
+    ],
 ];

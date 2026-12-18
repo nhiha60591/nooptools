@@ -89,6 +89,22 @@ return [
 
     'group' => 'Групни костим',
 
+    'region' => 'Земља продавнице',
+
+    'offsite_ads' => 'Ванмрежни огласи (Offsite Ads)',
+
+    'plan' => 'План',
+
+    'payments' => 'Плаћања',
+
+    'fee_rate' => 'Накнада на крајњу вредност (%)',
+
+    'promoted_rate' => 'Стопа промовисаног огласа (%)',
+
+    'fee_type' => 'Врста плаћања',
+
+    'international' => 'Међународно',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Минификуј',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Тебибајтови (TiB)',
         'pib' => 'Пебибајтови (PiB)',
         'all_units' => 'Све јединице',
+        'united_states' => 'Сједињене Америчке Државе',
+        'canada' => 'Канада',
+        'united_kingdom' => 'Уједињено Краљевство',
+        'european_union' => 'Европска унија',
+        'australia' => 'Аустралија',
+        'no_ads' => 'Не из огласа',
+        'ads_15' => 'Из огласа (15%)',
+        'ads_12' => 'Из огласа (12%, продавнице са преко 10 хиљада $)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Други провајдер',
+        'fees_from_amount' => 'Накнада на износ',
+        'amount_to_request' => 'Износ за наплату',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Плаћање картицом',
+        'goods_services' => 'Роба и услуге',
+        'from_price' => 'Маржа из цене',
+        'from_margin' => 'Цена из марже',
+        'from_markup' => 'Цена из маркапа',
     ],
 ];

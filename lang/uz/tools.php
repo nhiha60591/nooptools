@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'O‘zgartirish uchun birlikni tanlang',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy komissiya kalkulyatori',
+        'title' => 'Etsy komissiya kalkulyatori - Etsy komissiyalari, foyda va zararsizlik narxi',
+        'description' => 'Etsy\'dagi e\'lon, tranzaksiya, to\'lovni qayta ishlash va Offsite Ads komissiyalarini hisoblang hamda har bir sotuvdan olinadigan foyda va marjani ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'Etsy har bir sotuv uchun qanday komissiyalar oladi?',
+                'answer' => 'E\'lon uchun $0,20 komissiya, mahsulot narxi va yetkazib berish haqidan 6,5% tranzaksiya komissiyasi hamda to\'lovni qayta ishlash komissiyasi, u AQShda 3% + $0,25. Reklama sotuv keltirganda Offsite Ads yana 12% yoki 15% qo\'shadi.',
+            ],
+            [
+                'question' => 'Xarajatlarim sifatida nimani kiritishim kerak?',
+                'answer' => 'Mahsulot sizga qancha tushsa, hammasini: materiallar, qadoqlash va o\'zingiz to\'laydigan pochta xarajatlarini. Yetkazib berish yoki xarajatlar to\'g\'ri kelmasa, ularni 0 qoldiring.',
+            ],
+            [
+                'question' => 'Zararsizlik narxi nima?',
+                'answer' => 'Sotuv barcha Etsy komissiyalari va xarajatlaringizni qoplaydigan eng past mahsulot narxi, ya\'ni foydangiz nolga teng bo\'ladi.',
+            ],
+            [
+                'question' => 'Komissiyalar doim aniq bo\'ladimi?',
+                'answer' => 'Ular Etsy e\'lon qilgan standart stavkalarga asoslanadi. Ba\'zi mamlakatlarda tartibga soluvchi operatsion yig\'im yoki valyuta konvertatsiyasi yig\'imi qo\'shiladi, sotuv solig\'i esa kiritilmagan, shuning uchun yakuniy summani Etsy to\'lov hisobingizda tekshiring.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Mahsulot narxi',
+            'shipping' => 'Olinadigan yetkazib berish haqi',
+            'costs' => 'Sizning xarajatlaringiz',
+        ],
+        'labels' => [
+            'order_total' => 'Buyurtma jami',
+            'total_fees' => 'Jami komissiyalar',
+            'of_order' => 'Buyurtmaning :percent qismi',
+            'costs' => 'Sizning xarajatlaringiz',
+            'profit' => 'Foyda',
+            'margin' => 'Marja',
+            'break_even' => 'Zararsizlik narxi',
+            'break_even_hint' => 'Zarar qilmaydigan eng past narx',
+            'listing_fee' => 'E\'lon komissiyasi',
+            'transaction_fee' => 'Tranzaksiya komissiyasi',
+            'processing_fee' => 'To\'lovni qayta ishlash',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify komissiya kalkulyatori',
+        'title' => 'Shopify komissiya kalkulyatori - tranzaksiya komissiyalari va har bir buyurtmadan foyda',
+        'description' => 'Basic, Grow va Advanced tariflarida Shopify Payments karta komissiyalari hamda uchinchi tomon tranzaksiya komissiyalarini hisoblang va har bir buyurtmadan foydangizni ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'Shopify har bir sotuvdan qancha oladi?',
+                'answer' => 'AQShda Shopify Payments bilan onlayn karta to\'lovlari Basic\'da 2,9% + $0,30, Grow\'da 2,7% + $0,30 va Advanced\'da 2,5% + $0,30 turadi.',
+            ],
+            [
+                'question' => 'Uchinchi tomon tranzaksiya komissiyasi nima?',
+                'answer' => 'Agar PayPal kabi boshqa to\'lov provayderidan foydalansangiz, Shopify provayderning o\'z komissiyasidan tashqari Basic\'da 2%, Grow\'da 1% va Advanced\'da 0,6% oladi.',
+            ],
+            [
+                'question' => 'Oylik tarif narxi kiritilganmi?',
+                'answer' => 'Yo\'q. Kalkulyator har bir buyurtmadagi komissiyalarni ko\'rsatadi. Tarifning har bir buyurtmaga tushadigan narxini bilish uchun oylik tarif narxini buyurtmalar soniga bo\'ling.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Mahsulot narxi',
+            'shipping' => 'Olinadigan yetkazib berish haqi',
+            'costs' => 'Sizning xarajatlaringiz',
+        ],
+        'labels' => [
+            'order_total' => 'Buyurtma jami',
+            'total_fees' => 'Jami komissiyalar',
+            'of_order' => 'Buyurtmaning :percent qismi',
+            'costs' => 'Sizning xarajatlaringiz',
+            'profit' => 'Foyda',
+            'margin' => 'Marja',
+            'break_even' => 'Zararsizlik narxi',
+            'break_even_hint' => 'Zarar ko\'rmaslik uchun eng past narx',
+            'card_fee' => 'Karta komissiyasi',
+            'third_party_fee' => 'Uchinchi tomon komissiyasi',
+            'paypal_fee' => 'PayPal komissiyasi',
+            'gateway_note' => 'To\'lov provayderingizning o\'z komissiyalari kiritilmagan.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay komissiya kalkulyatori',
+        'title' => 'eBay komissiya kalkulyatori - yakuniy qiymat komissiyasi va foyda',
+        'description' => 'eBay yakuniy qiymat komissiyalarini, buyurtma boshiga komissiyani va Promoted Listings xarajatlarini hisoblang, foyda va zararsizlik narxini ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'eBay yakuniy qiymat komissiyasi qancha?',
+                'answer' => 'AQShdagi aksariyat toifalar uchun u xaridor to\'laydigan umumiy summaning 7 500 dollargacha bo\'lgan qismidan 13,6%, undan oshgan qismidan 2,35% ni tashkil qiladi. Ba\'zi toifalarda boshqa stavkalar qo\'llanadi, shuning uchun stavkani o\'zgartirishingiz mumkin.',
+            ],
+            [
+                'question' => 'Buyurtma boshiga komissiya nima?',
+                'answer' => '10 dollar va undan kam buyurtmalar uchun 0,30 dollar, kattaroq buyurtmalar uchun 0,40 dollar.',
+            ],
+            [
+                'question' => 'Promoted Listings qanday hisobga olinadi?',
+                'answer' => 'Reklama stavkangizni kiriting. Kalkulyator uni buyurtma umumiy summasidan oladi, reklama qilingan savdo aynan shunday hisoblanadi.',
+            ],
+            [
+                'question' => 'Sotuv solig\'i kiritilganmi?',
+                'answer' => 'Yo\'q. eBay yig\'adigan sotuv solig\'idan ham yakuniy qiymat komissiyasini oladi, shuning uchun haqiqiy komissiyangiz sal yuqoriroq bo\'lishi mumkin.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Mahsulot narxi',
+            'shipping' => 'Olinadigan yetkazib berish narxi',
+            'costs' => 'Sizning xarajatlaringiz',
+        ],
+        'labels' => [
+            'order_total' => 'Buyurtma jami',
+            'total_fees' => 'Jami komissiyalar',
+            'of_order' => 'Buyurtmaning :percent qismi',
+            'costs' => 'Sizning xarajatlaringiz',
+            'profit' => 'Foyda',
+            'margin' => 'Marja',
+            'break_even' => 'Zararsizlik narxi',
+            'break_even_hint' => 'Zarar ko\'rmaslik uchun eng past narx',
+            'final_value_fee' => 'Yakuniy qiymat komissiyasi',
+            'per_order_fee' => 'Buyurtma boshiga komissiya',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal komissiya kalkulyatori',
+        'title' => 'PayPal komissiya kalkulyatori - komissiyalar va qancha so\'rash kerak',
+        'description' => 'PayPal to\'lovdan qancha ushlab qolishini yoki komissiyalardan keyin aniq summani olish uchun qancha so\'rash kerakligini ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'PayPal qancha komissiya oladi?',
+                'answer' => 'AQShda PayPal Checkout to\'lovlari 3,49% + 0,49 dollar, karta to\'lovlari 2,99% + 0,49 dollar, tovar va xizmatlar uchun to\'lovlar 2,99% turadi. Xalqaro to\'lovlarga 1,5% qo\'shiladi.',
+            ],
+            [
+                'question' => 'Aniq summani qanday qabul qilib olaman?',
+                'answer' => '"So\'raladigan summa" ni tanlang va olmoqchi bo\'lgan summangizni kiriting. Kalkulyator komissiyalar chegirilgandan keyin aynan shu summani olishingiz uchun qancha so\'rash kerakligini topadi.',
+            ],
+            [
+                'question' => 'Qaysi to\'lov turini tanlashim kerak?',
+                'answer' => 'Veb-saytingizdagi PayPal tugmasi orqali to\'lovlar uchun PayPal Checkout, PayPal orqali to\'lanadigan kartalar uchun karta orqali to\'lov, PayPal hisobidan sizga yuborilgan to\'lovlar uchun esa tovarlar va xizmatlar to\'lovini tanlang.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'To\'lov summasi',
+            'target' => 'Olmoqchi bo\'lgan summangiz',
+        ],
+        'labels' => [
+            'payment' => 'To\'lov',
+            'fee' => 'PayPal komissiyasi',
+            'you_receive' => 'Siz olasiz',
+            'request' => 'So\'raladigan summa',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Foyda marjasi kalkulyatori',
+        'title' => 'Foyda marjasi kalkulyatori - marja, ustama va sotuv narxi',
+        'description' => 'Tannarx va narxdan foyda, marja va ustamani hisoblang yoki maqsadli marja yoki ustama uchun sotuv narxini toping.',
+        'faq' => [
+            [
+                'question' => 'Marja va ustama o\'rtasida qanday farq bor?',
+                'answer' => 'Marja - foydaning sotuv narxidagi ulushi. Ustama - foydaning tannarxdagi ulushi. Tannarxi $40 bo\'lgan va $100 ga sotilgan mahsulotning marjasi 60%, ustamasi esa 150% bo\'ladi.',
+            ],
+            [
+                'question' => 'Maqsadli marja uchun narxni qanday topaman?',
+                'answer' => '"Marjadan narx" ni tanlang va tannarx hamda kerakli marjani kiriting. Narx = tannarx ÷ (1 − marja).',
+            ],
+            [
+                'question' => 'Nega marja 100% bo\'lishi mumkin emas?',
+                'answer' => '100% marja mahsulotning tannarxi nolga teng ekanini bildiradi, shuning uchun real tannarxdan boshlab hech qanday narx unga yetkaza olmaydi.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Tannarx',
+            'price' => 'Sotuv narxi',
+            'margin' => 'Maqsadli marja',
+            'markup' => 'Maqsadli ustama',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marja 100% dan kam bo\'lishi kerak',
+            'cost' => 'Tannarx',
+            'price' => 'Narx',
+            'profit' => 'Foyda',
+            'margin' => 'Marja',
+            'markup' => 'Ustama',
+        ],
+    ],
 ];

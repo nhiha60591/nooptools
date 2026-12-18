@@ -89,6 +89,22 @@ return [
 
     'group' => 'समूह पोशाक',
 
+    'region' => 'पसलको देश',
+
+    'offsite_ads' => 'अफसाइट विज्ञापनहरू',
+
+    'plan' => 'योजना',
+
+    'payments' => 'भुक्तानीहरू',
+
+    'fee_rate' => 'अन्तिम मूल्य शुल्क (%)',
+
+    'promoted_rate' => 'प्रमोटेड विज्ञापन दर (%)',
+
+    'fee_type' => 'भुक्तानीको प्रकार',
+
+    'international' => 'अन्तर्राष्ट्रिय',
+
     'choices' => [
         'format' => 'ढाँचा',
         'minify' => 'छोटो बनाउनुहोस्',
@@ -298,5 +314,27 @@ return [
         'tib' => 'टेबिबाइट (TiB)',
         'pib' => 'पेबिबाइट (PiB)',
         'all_units' => 'सबै एकाइहरू',
+        'united_states' => 'संयुक्त राज्य अमेरिका',
+        'canada' => 'क्यानडा',
+        'united_kingdom' => 'संयुक्त अधिराज्य',
+        'european_union' => 'युरोपेली संघ',
+        'australia' => 'अस्ट्रेलिया',
+        'no_ads' => 'विज्ञापनबाट होइन',
+        'ads_15' => 'विज्ञापनबाट (१५%)',
+        'ads_12' => 'विज्ञापनबाट (१२%, $१०k+ का पसलहरू)',
+        'basic' => 'बेसिक',
+        'grow' => 'ग्रो',
+        'advanced' => 'एडभान्स्ड',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'अन्य प्रदायक',
+        'fees_from_amount' => 'रकममा शुल्क',
+        'amount_to_request' => 'अनुरोध गर्नुपर्ने रकम',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'कार्ड भुक्तानी',
+        'goods_services' => 'सामान तथा सेवाहरू',
+        'from_price' => 'मूल्यबाट मार्जिन',
+        'from_margin' => 'मार्जिनबाट मूल्य',
+        'from_markup' => 'मार्कअपबाट मूल्य',
     ],
 ];

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Qrup kostyumu',
 
+    'region' => 'Mağaza ölkəsi',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'Plan',
+
+    'payments' => 'Ödənişlər',
+
+    'fee_rate' => 'Yekun satış haqqı (%)',
+
+    'promoted_rate' => 'Təşviq olunan reklam dərəcəsi (%)',
+
+    'fee_type' => 'Ödəniş növü',
+
+    'international' => 'Beynəlxalq',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Sıxılmış',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibaytlar (TiB)',
         'pib' => 'Pebibaytlar (PiB)',
         'all_units' => 'Bütün vahidlər',
+        'united_states' => 'ABŞ',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Birləşmiş Krallıq',
+        'european_union' => 'Avropa İttifaqı',
+        'australia' => 'Avstraliya',
+        'no_ads' => 'Reklamdan deyil',
+        'ads_15' => 'Reklamdan (15%)',
+        'ads_12' => 'Reklamdan (12%, $10k+ mağazalar)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Digər provayder',
+        'fees_from_amount' => 'Məbləğdən komissiya',
+        'amount_to_request' => 'Tələb olunacaq məbləğ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Kartla ödəniş',
+        'goods_services' => 'Mal və xidmətlər',
+        'from_price' => 'Qiymətdən marja',
+        'from_margin' => 'Marjadan qiymət',
+        'from_markup' => 'Əlavə haqdan qiymət',
     ],
 ];

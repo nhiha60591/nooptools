@@ -89,6 +89,22 @@ return [
 
     'group' => 'සමූහ වේශ නිර්මාණය',
 
+    'region' => 'වෙළඳසැල පිහිටි රට',
+
+    'offsite_ads' => 'අඩවියෙන් පිටත දැන්වීම්',
+
+    'plan' => 'සැලැස්ම',
+
+    'payments' => 'ගෙවීම්',
+
+    'fee_rate' => 'අවසාන වටිනාකම් ගාස්තුව (%)',
+
+    'promoted_rate' => 'ප්‍රවර්ධිත දැන්වීම් ගාස්තුව (%)',
+
+    'fee_type' => 'ගෙවීම් වර්ගය',
+
+    'international' => 'ජාත්‍යන්තර',
+
     'choices' => [
         'format' => 'ආකෘතිය',
         'minify' => 'කුඩා කරන්න',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ටෙබිබයිට (TiB)',
         'pib' => 'පෙබිබයිට (PiB)',
         'all_units' => 'සියලු ඒකක',
+        'united_states' => 'එක්සත් ජනපදය',
+        'canada' => 'කැනඩාව',
+        'united_kingdom' => 'එක්සත් රාජධානිය',
+        'european_union' => 'යුරෝපීය සංගමය',
+        'australia' => 'ඕස්ට්‍රේලියාව',
+        'no_ads' => 'දැන්වීමකින් නොවේ',
+        'ads_15' => 'දැන්වීමකින් (15%)',
+        'ads_12' => 'දැන්වීමකින් (12%, $10k+ වෙළඳසැල්)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'වෙනත් සපයන්නා',
+        'fees_from_amount' => 'මුදල මත ගාස්තුව',
+        'amount_to_request' => 'ඉල්ලිය යුතු මුදල',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'කාඩ්පත් ගෙවීම',
+        'goods_services' => 'භාණ්ඩ සහ සේවා',
+        'from_price' => 'මිලෙන් ලාභ ආන්තිකය',
+        'from_margin' => 'ලාභ ආන්තිකයෙන් මිල',
+        'from_markup' => 'මාක්අප් එකෙන් මිල',
     ],
 ];

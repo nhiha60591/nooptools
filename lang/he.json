@@ -59,6 +59,7 @@
     "Terms of Use": "תנאי שימוש",
     "Company": "החברה",
     "Cookie settings": "הגדרות עוגיות",
+    "This page is available in English only.": "דף זה זמין באנגלית בלבד.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "אנו משתמשים בעוגיות ניתוח כדי לדעת אילו כלים שימושיים. מה שאתם מזינים בכלים לעולם אינו יוצא מהדפדפן שלכם.",
     "Accept": "אישור",
     "Decline": "דחייה",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "צרו קשר עם צוות :app בשאלות, דיווחי באגים, תיקוני תרגום או רעיונות לכלים.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "איך :app מטפל בנתונים שלכם: הכלים פועלים בדפדפן שלכם, ואנחנו אוספים רק את מה שנדרש להפעלת האתר ולשיפורו.",
     "The terms for using :app and its free online tools.": "תנאי השימוש ב-:app ובכלים המקוונים החינמיים שלו.",
-    "Last updated: :date": "עודכן לאחרונה: :date"
+    "Last updated: :date": "עודכן לאחרונה: :date",
+    "Your numbers": "המספרים שלך",
+    "Reset": "איפוס",
+    "Settings": "הגדרות",
+    "Result": "תוצאה",
+    "Where the money goes": "לאן הכסף הולך",
+    "Breakdown": "פירוט"
 }

@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Välj en enhet att omvandla från och till',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy-avgiftskalkylator',
+        'title' => 'Etsy-avgiftskalkylator – Etsy-avgifter, vinst och break even-pris',
+        'description' => 'Beräkna Etsys avgifter för annonsering, transaktioner, betalhantering och Offsite Ads, och se din vinst och marginal på varje försäljning.',
+        'faq' => [
+            [
+                'question' => 'Vilka avgifter tar Etsy per försäljning?',
+                'answer' => 'En listningsavgift på 0,20 $, en transaktionsavgift på 6,5 % på varupriset plus frakt, samt en betalhanteringsavgift, som i USA är 3 % + 0,25 $. Offsite Ads lägger till 12 % eller 15 % när en annons ger försäljningen.',
+            ],
+            [
+                'question' => 'Vad ska jag ange som mina kostnader?',
+                'answer' => 'Allt som varan kostar dig: material, förpackning och den porto du betalar. Lämna frakt eller kostnader på 0 om de inte är aktuella.',
+            ],
+            [
+                'question' => 'Vad är break even-priset?',
+                'answer' => 'Det lägsta varupris där försäljningen täcker alla Etsy-avgifter och dina kostnader, så att din vinst blir noll.',
+            ],
+            [
+                'question' => 'Är avgifterna alltid exakta?',
+                'answer' => 'De följer Etsys publicerade standardavgifter. Vissa länder lägger till en regulatorisk driftavgift eller valutaväxlingsavgift, och moms ingår inte, så kontrollera ditt Etsy-betalkonto för det slutliga beloppet.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Varupris',
+            'shipping' => 'Debiterad frakt',
+            'costs' => 'Dina kostnader',
+        ],
+        'labels' => [
+            'order_total' => 'Ordersumma',
+            'total_fees' => 'Totala avgifter',
+            'of_order' => ':percent av ordern',
+            'costs' => 'Dina kostnader',
+            'profit' => 'Vinst',
+            'margin' => 'Marginal',
+            'break_even' => 'Break even-pris',
+            'break_even_hint' => 'Lägsta pris utan förlust',
+            'listing_fee' => 'Listningsavgift',
+            'transaction_fee' => 'Transaktionsavgift',
+            'processing_fee' => 'Betalhantering',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify-avgiftskalkylator',
+        'title' => 'Shopify-avgiftskalkylator – transaktionsavgifter och vinst per order',
+        'description' => 'Beräkna kortavgifter för Shopify Payments och transaktionsavgifter för tredjepartsleverantörer på planerna Basic, Grow och Advanced, och se din vinst per order.',
+        'faq' => [
+            [
+                'question' => 'Hur mycket tar Shopify per försäljning?',
+                'answer' => 'Med Shopify Payments i USA kostar onlinekortbetalningar 2,9 % + 0,30 $ på Basic, 2,7 % + 0,30 $ på Grow och 2,5 % + 0,30 $ på Advanced.',
+            ],
+            [
+                'question' => 'Vad är transaktionsavgiften för tredjepartsleverantörer?',
+                'answer' => 'Om du använder en annan betalleverantör som PayPal tar Shopify 2 % på Basic, 1 % på Grow och 0,6 % på Advanced, utöver leverantörens egen avgift.',
+            ],
+            [
+                'question' => 'Ingår månadspriset för planen?',
+                'answer' => 'Nej. Kalkylatorn visar avgifterna på varje order. Dela månadspriset för din plan med ditt antal ordrar för att se kostnaden per order.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Varupris',
+            'shipping' => 'Debiterad frakt',
+            'costs' => 'Dina kostnader',
+        ],
+        'labels' => [
+            'order_total' => 'Ordersumma',
+            'total_fees' => 'Totala avgifter',
+            'of_order' => ':percent av beställningen',
+            'costs' => 'Dina kostnader',
+            'profit' => 'Vinst',
+            'margin' => 'Marginal',
+            'break_even' => 'Break even-pris',
+            'break_even_hint' => 'Lägsta pris utan förlust',
+            'card_fee' => 'Kortavgift',
+            'third_party_fee' => 'Avgift från tredje part',
+            'paypal_fee' => 'PayPal-avgift',
+            'gateway_note' => 'Din betalningsleverantörs egna avgifter ingår inte.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay-avgiftskalkylator',
+        'title' => 'eBay-avgiftskalkylator – slutvärdesavgifter och vinst',
+        'description' => 'Beräkna eBays slutvärdesavgifter, avgiften per beställning och kostnader för Promoted Listings, och se din vinst och ditt break even-pris.',
+        'faq' => [
+            [
+                'question' => 'Hur hög är eBays slutvärdesavgift?',
+                'answer' => 'För de flesta kategorier i USA är den 13,6 % av det totala belopp som köparen betalar, upp till 7 500 USD, och 2,35 % över det. Vissa kategorier har andra procentsatser, så du kan ändra satsen.',
+            ],
+            [
+                'question' => 'Vad är avgiften per beställning?',
+                'answer' => '0,30 USD för beställningar på 10 USD eller mindre och 0,40 USD för större beställningar.',
+            ],
+            [
+                'question' => 'Hur räknas Promoted Listings?',
+                'answer' => 'Ange din annonssats. Kalkylatorn tar ut den på beställningens totalbelopp, vilket är hur en annonserad försäljning faktureras.',
+            ],
+            [
+                'question' => 'Ingår moms?',
+                'answer' => 'Nej. eBay tar också ut slutvärdesavgiften på den försäljningsskatt som eBay samlar in, så din faktiska avgift kan vara något högre.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelpris',
+            'shipping' => 'Debiterad frakt',
+            'costs' => 'Dina kostnader',
+        ],
+        'labels' => [
+            'order_total' => 'Beställningens totalbelopp',
+            'total_fees' => 'Totala avgifter',
+            'of_order' => ':percent av beställningen',
+            'costs' => 'Dina kostnader',
+            'profit' => 'Vinst',
+            'margin' => 'Marginal',
+            'break_even' => 'Break even-pris',
+            'break_even_hint' => 'Lägsta pris utan förlust',
+            'final_value_fee' => 'Slutvärdesavgift',
+            'per_order_fee' => 'Avgift per beställning',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal-avgiftskalkylator',
+        'title' => 'PayPal-avgiftskalkylator – avgifter och hur mycket du ska begära',
+        'description' => 'Se hur mycket PayPal tar av en betalning, eller hur mycket du ska begära för att få ett exakt belopp efter avgifter.',
+        'faq' => [
+            [
+                'question' => 'Hur mycket tar PayPal i avgift?',
+                'answer' => 'I USA kostar betalningar via PayPal Checkout 3,49 % + 0,49 USD, kortbetalningar 2,99 % + 0,49 USD och betalningar för varor och tjänster 2,99 %. Internationella betalningar lägger på 1,5 %.',
+            ],
+            [
+                'question' => 'Hur får jag ett exakt belopp?',
+                'answer' => 'Välj "Belopp att begära" och ange vad du vill få. Kalkylatorn räknar ut vilket belopp du ska begära för att få det efter avgifter.',
+            ],
+            [
+                'question' => 'Vilken betalningstyp ska jag välja?',
+                'answer' => 'PayPal Checkout för betalningar via en PayPal-knapp på din webbplats, kortbetalning för kort som betalas via PayPal, och varor och tjänster för betalningar som skickas till dig från ett PayPal-konto.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Betalningsbelopp',
+            'target' => 'Belopp du vill få',
+        ],
+        'labels' => [
+            'payment' => 'Betalning',
+            'fee' => 'PayPal-avgift',
+            'you_receive' => 'Du får',
+            'request' => 'Belopp att begära',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Vinstmarginalkalkylator',
+        'title' => 'Vinstmarginalkalkylator - marginal, pålägg och försäljningspris',
+        'description' => 'Beräkna vinst, marginal och pålägg utifrån kostnad och pris, eller ta fram försäljningspriset för en målmarginal eller ett målpålägg.',
+        'faq' => [
+            [
+                'question' => 'Vad är skillnaden mellan marginal och pålägg?',
+                'answer' => 'Marginal är vinsten som andel av försäljningspriset. Pålägg är vinsten som andel av kostnaden. En vara som kostar 40 USD och säljs för 100 USD har 60 % marginal och 150 % pålägg.',
+            ],
+            [
+                'question' => 'Hur tar jag fram priset för en målmarginal?',
+                'answer' => 'Välj "Pris från marginal" och ange kostnaden och den marginal du vill ha. Priset är kostnad ÷ (1 − marginal).',
+            ],
+            [
+                'question' => 'Varför kan marginalen inte vara 100 %?',
+                'answer' => 'En marginal på 100 % betyder att varan inte kostar något, så inget pris kan nå dit utifrån en verklig kostnad.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Kostnad',
+            'price' => 'Försäljningspris',
+            'margin' => 'Målmarginal',
+            'markup' => 'Målpålägg',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marginalen måste vara under 100 %',
+            'cost' => 'Kostnad',
+            'price' => 'Pris',
+            'profit' => 'Vinst',
+            'margin' => 'Marginal',
+            'markup' => 'Pålägg',
+        ],
+    ],
 ];

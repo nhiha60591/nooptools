@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Pilih unit untuk ditukar daripada dan kepada',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Kalkulator Yuran Etsy',
+        'title' => 'Kalkulator Yuran Etsy - Yuran Etsy, Keuntungan & Harga Pulang Modal',
+        'description' => 'Kira yuran penyenaraian, transaksi, pemprosesan pembayaran dan Offsite Ads Etsy, serta lihat keuntungan dan margin anda bagi setiap jualan.',
+        'faq' => [
+            [
+                'question' => 'Apakah yuran yang dikenakan Etsy bagi setiap jualan?',
+                'answer' => 'Yuran penyenaraian $0.20, yuran transaksi 6.5% ke atas harga item ditambah penghantaran, dan yuran pemprosesan pembayaran, iaitu 3% + $0.25 di AS. Offsite Ads menambah 12% atau 15% apabila iklan membawa jualan.',
+            ],
+            [
+                'question' => 'Apakah yang perlu saya masukkan sebagai kos saya?',
+                'answer' => 'Semua yang item itu kosongkan kepada anda: bahan, pembungkusan dan pos yang anda bayar. Biarkan penghantaran atau kos pada 0 jika tidak berkenaan.',
+            ],
+            [
+                'question' => 'Apakah harga pulang modal?',
+                'answer' => 'Harga item terendah yang mana jualan menampung semua yuran Etsy dan kos anda, jadi keuntungan anda ialah sifar.',
+            ],
+            [
+                'question' => 'Adakah yuran sentiasa tepat?',
+                'answer' => 'Yuran mengikut kadar standard yang diterbitkan oleh Etsy. Sesetengah negara menambah yuran operasi kawal selia atau yuran penukaran mata wang, dan cukai jualan tidak termasuk, jadi semak akaun pembayaran Etsy anda untuk jumlah akhir.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga item',
+            'shipping' => 'Penghantaran yang dicaj',
+            'costs' => 'Kos anda',
+        ],
+        'labels' => [
+            'order_total' => 'Jumlah pesanan',
+            'total_fees' => 'Jumlah yuran',
+            'of_order' => ':percent daripada pesanan',
+            'costs' => 'Kos anda',
+            'profit' => 'Keuntungan',
+            'margin' => 'Margin',
+            'break_even' => 'Harga pulang modal',
+            'break_even_hint' => 'Harga terendah tanpa kerugian',
+            'listing_fee' => 'Yuran penyenaraian',
+            'transaction_fee' => 'Yuran transaksi',
+            'processing_fee' => 'Pemprosesan pembayaran',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Kalkulator Yuran Shopify',
+        'title' => 'Kalkulator Yuran Shopify - Yuran Transaksi & Keuntungan Setiap Pesanan',
+        'description' => 'Kira yuran kad Shopify Payments dan yuran transaksi pihak ketiga pada pelan Basic, Grow dan Advanced, serta lihat keuntungan anda bagi setiap pesanan.',
+        'faq' => [
+            [
+                'question' => 'Berapakah yang Shopify ambil bagi setiap jualan?',
+                'answer' => 'Dengan Shopify Payments di AS, bayaran kad dalam talian berharga 2.9% + $0.30 pada Basic, 2.7% + $0.30 pada Grow dan 2.5% + $0.30 pada Advanced.',
+            ],
+            [
+                'question' => 'Apakah yuran transaksi pihak ketiga?',
+                'answer' => 'Jika anda menggunakan penyedia pembayaran lain seperti PayPal, Shopify mengenakan 2% pada Basic, 1% pada Grow dan 0.6% pada Advanced, selain yuran penyedia itu sendiri.',
+            ],
+            [
+                'question' => 'Adakah harga pelan bulanan termasuk?',
+                'answer' => 'Tidak. Kalkulator ini menunjukkan yuran bagi setiap pesanan. Bahagikan harga pelan bulanan anda dengan bilangan pesanan anda untuk melihat kosnya bagi setiap pesanan.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga item',
+            'shipping' => 'Penghantaran yang dicaj',
+            'costs' => 'Kos anda',
+        ],
+        'labels' => [
+            'order_total' => 'Jumlah pesanan',
+            'total_fees' => 'Jumlah yuran',
+            'of_order' => ':percent daripada pesanan',
+            'costs' => 'Kos anda',
+            'profit' => 'Keuntungan',
+            'margin' => 'Margin',
+            'break_even' => 'Harga pulang modal',
+            'break_even_hint' => 'Harga terendah tanpa kerugian',
+            'card_fee' => 'Yuran kad',
+            'third_party_fee' => 'Yuran pihak ketiga',
+            'paypal_fee' => 'Yuran PayPal',
+            'gateway_note' => 'Yuran penyedia pembayaran anda sendiri tidak termasuk.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Kalkulator Yuran eBay',
+        'title' => 'Kalkulator Yuran eBay - Yuran Nilai Akhir & Keuntungan',
+        'description' => 'Kira yuran nilai akhir eBay, yuran setiap pesanan dan kos Promoted Listings, serta lihat keuntungan dan harga pulang modal anda.',
+        'faq' => [
+            [
+                'question' => 'Berapakah yuran nilai akhir eBay?',
+                'answer' => 'Bagi kebanyakan kategori di AS, ia ialah 13.6% daripada jumlah yang dibayar pembeli, sehingga $7,500, dan 2.35% bagi jumlah melebihi itu. Sesetengah kategori menggunakan kadar lain, jadi anda boleh menukar kadar tersebut.',
+            ],
+            [
+                'question' => 'Apakah yuran setiap pesanan?',
+                'answer' => '$0.30 untuk pesanan $10 atau kurang dan $0.40 untuk pesanan yang lebih besar.',
+            ],
+            [
+                'question' => 'Bagaimanakah Promoted Listings dikira?',
+                'answer' => 'Masukkan kadar iklan anda. Kalkulator ini mengenakannya pada jumlah pesanan, iaitu cara jualan yang dipromosikan dibilkan.',
+            ],
+            [
+                'question' => 'Adakah cukai jualan disertakan?',
+                'answer' => 'Tidak. eBay turut mengenakan yuran nilai akhir ke atas cukai jualan yang dikutipnya, jadi yuran sebenar anda mungkin sedikit lebih tinggi.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga item',
+            'shipping' => 'Penghantaran yang dikenakan',
+            'costs' => 'Kos anda',
+        ],
+        'labels' => [
+            'order_total' => 'Jumlah pesanan',
+            'total_fees' => 'Jumlah yuran',
+            'of_order' => ':percent daripada pesanan',
+            'costs' => 'Kos anda',
+            'profit' => 'Keuntungan',
+            'margin' => 'Margin',
+            'break_even' => 'Harga pulang modal',
+            'break_even_hint' => 'Harga terendah tanpa kerugian',
+            'final_value_fee' => 'Yuran nilai akhir',
+            'per_order_fee' => 'Yuran setiap pesanan',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Kalkulator Yuran PayPal',
+        'title' => 'Kalkulator Yuran PayPal - Yuran & Berapa Perlu Diminta',
+        'description' => 'Lihat berapa banyak PayPal ambil daripada sesuatu pembayaran, atau berapa perlu diminta supaya anda menerima jumlah tepat selepas yuran.',
+        'faq' => [
+            [
+                'question' => 'Berapakah caj PayPal?',
+                'answer' => 'Di AS, pembayaran PayPal Checkout berharga 3.49% + $0.49, pembayaran kad 2.99% + $0.49 dan pembayaran barangan dan perkhidmatan 2.99%. Pembayaran antarabangsa menambah 1.5%.',
+            ],
+            [
+                'question' => 'Bagaimana saya boleh menerima jumlah yang tepat?',
+                'answer' => 'Pilih "Jumlah untuk diminta" dan masukkan jumlah yang anda mahu terima. Kalkulator ini akan mencari jumlah yang perlu diminta supaya anda mendapat jumlah tersebut selepas yuran ditolak.',
+            ],
+            [
+                'question' => 'Jenis pembayaran yang manakah patut saya pilih?',
+                'answer' => 'PayPal Checkout untuk pembayaran melalui butang PayPal di laman web anda, pembayaran kad untuk kad yang dibayar melalui PayPal, dan barangan dan perkhidmatan untuk pembayaran yang dihantar kepada anda dari akaun PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Jumlah pembayaran',
+            'target' => 'Jumlah yang anda mahu terima',
+        ],
+        'labels' => [
+            'payment' => 'Pembayaran',
+            'fee' => 'Yuran PayPal',
+            'you_receive' => 'Anda menerima',
+            'request' => 'Jumlah untuk diminta',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kalkulator Margin Keuntungan',
+        'title' => 'Kalkulator Margin Keuntungan - Margin, Markup & Harga Jualan',
+        'description' => 'Kira keuntungan, margin dan markup daripada kos dan harga, atau cari harga jualan untuk sasaran margin atau markup.',
+        'faq' => [
+            [
+                'question' => 'Apakah perbezaan antara margin dan markup?',
+                'answer' => 'Margin ialah keuntungan sebagai peratusan daripada harga jualan. Markup ialah keuntungan sebagai peratusan daripada kos. Barang berkos $40 yang dijual dengan harga $100 mempunyai margin 60% dan markup 150%.',
+            ],
+            [
+                'question' => 'Bagaimana untuk mencari harga bagi sasaran margin?',
+                'answer' => 'Pilih "Harga daripada margin" dan masukkan kos serta margin yang anda mahu. Harganya ialah kos ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Mengapa margin tidak boleh 100%?',
+                'answer' => 'Margin 100% bermakna barang itu tidak berkos apa-apa, jadi tiada harga yang boleh mencapainya daripada kos sebenar.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Kos',
+            'price' => 'Harga jualan',
+            'margin' => 'Sasaran margin',
+            'markup' => 'Sasaran markup',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Margin mestilah di bawah 100%',
+            'cost' => 'Kos',
+            'price' => 'Harga',
+            'profit' => 'Keuntungan',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];

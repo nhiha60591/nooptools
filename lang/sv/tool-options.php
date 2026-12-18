@@ -89,6 +89,22 @@ return [
 
     'group' => 'Gruppkostym',
 
+    'region' => 'Butikens land',
+
+    'offsite_ads' => 'Annonser utanför plattformen',
+
+    'plan' => 'Abonnemang',
+
+    'payments' => 'Betalningar',
+
+    'fee_rate' => 'Slutvärdesavgift (%)',
+
+    'promoted_rate' => 'Avgift för marknadsförd annons (%)',
+
+    'fee_type' => 'Betalningstyp',
+
+    'international' => 'Internationell',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifiera',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibyte (TiB)',
         'pib' => 'Pebibyte (PiB)',
         'all_units' => 'Alla enheter',
+        'united_states' => 'USA',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Storbritannien',
+        'european_union' => 'Europeiska unionen',
+        'australia' => 'Australien',
+        'no_ads' => 'Inte från en annons',
+        'ads_15' => 'Från en annons (15 %)',
+        'ads_12' => 'Från en annons (12 %, butiker med över 10 000 USD)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Annan leverantör',
+        'fees_from_amount' => 'Avgift på beloppet',
+        'amount_to_request' => 'Belopp att begära',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Kortbetalning',
+        'goods_services' => 'Varor och tjänster',
+        'from_price' => 'Marginal från pris',
+        'from_margin' => 'Pris från marginal',
+        'from_markup' => 'Pris från pålägg',
     ],
 ];

@@ -89,6 +89,22 @@ return [
 
     'group' => 'အုပ်စုဝတ်စုံ',
 
+    'region' => 'ဆိုင်တည်ရှိသည့် နိုင်ငံ',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'အစီအစဉ်',
+
+    'payments' => 'ငွေပေးချေမှုများ',
+
+    'fee_rate' => 'နောက်ဆုံးတန်ဖိုးကြေး (%)',
+
+    'promoted_rate' => 'မြှင့်တင်ကြော်ငြာ နှုန်းထား (%)',
+
+    'fee_type' => 'ငွေပေးချေမှု အမျိုးအစား',
+
+    'international' => 'နိုင်ငံတကာ',
+
     'choices' => [
         'format' => 'ဖော်မတ်',
         'minify' => 'ချုံ့ရန်',
@@ -298,5 +314,27 @@ return [
         'tib' => 'တေဗီဘိုက် (TiB)',
         'pib' => 'ပေဗီဘိုက် (PiB)',
         'all_units' => 'ယူနစ်အားလုံး',
+        'united_states' => 'အမေရိကန်ပြည်ထောင်စု',
+        'canada' => 'ကနေဒါ',
+        'united_kingdom' => 'ယူနိုက်တက်ကင်းဒမ်း',
+        'european_union' => 'ဥရောပသမဂ္ဂ',
+        'australia' => 'ဩစတြေးလျ',
+        'no_ads' => 'ကြော်ငြာမှ မဟုတ်ပါ',
+        'ads_15' => 'ကြော်ငြာမှ (၁၅%)',
+        'ads_12' => 'ကြော်ငြာမှ (၁၂%၊ $10k+ ရောင်းချသော ဆိုင်များ)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'အခြား ဝန်ဆောင်မှုပေးသူ',
+        'fees_from_amount' => 'ပမာဏပေါ်ရှိ ကြေး',
+        'amount_to_request' => 'တောင်းခံရမည့် ပမာဏ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'ကတ်ဖြင့် ငွေပေးချေမှု',
+        'goods_services' => 'ကုန်ပစ္စည်းနှင့် ဝန်ဆောင်မှု',
+        'from_price' => 'ဈေးနှုန်းမှ အမြတ်ကွာဟချက်',
+        'from_margin' => 'အမြတ်ကွာဟချက်မှ ဈေးနှုန်း',
+        'from_markup' => 'Markup မှ ဈေးနှုန်း',
     ],
 ];

@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "မေးခွန်းများ၊ ချို့ယွင်းချက် အစီရင်ခံစာများ၊ ဘာသာပြန် ပြင်ဆင်ချက်များ သို့မဟုတ် ကိရိယာ အကြံဉာဏ်များအတွက် :app အဖွဲ့ကို ဆက်သွယ်ပါ။",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app က သင့်ဒေတာကို မည်သို့ ကိုင်တွယ်သလဲ- ကိရိယာများသည် သင့်ဘရောက်ဆာထဲတွင် အလုပ်လုပ်ပြီး ဆိုက်ကို လည်ပတ်ရန်နှင့် တိုးတက်စေရန် လိုအပ်သည်များကိုသာ ကျွန်ုပ်တို့ စုဆောင်းပါသည်။",
     "The terms for using :app and its free online tools.": ":app နှင့် ၎င်း၏ အခမဲ့ အွန်လိုင်း ကိရိယာများကို အသုံးပြုရန် စည်းမျဉ်းများ။",
-    "Last updated: :date": "နောက်ဆုံး အပ်ဒိတ်- :date"
+    "Last updated: :date": "နောက်ဆုံး အပ်ဒိတ်- :date",
+    "Your numbers": "သင့်ကိန်းဂဏန်းများ",
+    "Reset": "ပြန်လည်သတ်မှတ်ရန်",
+    "Settings": "ဆက်တင်များ",
+    "Result": "ရလဒ်",
+    "Where the money goes": "ငွေကြေးသုံးစွဲမှု",
+    "Breakdown": "အသေးစိတ်ခွဲခြမ်းစိတ်ဖြာချက်"
 }

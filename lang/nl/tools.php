@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Kies een eenheid om van en naar om te rekenen',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy-kostencalculator',
+        'title' => 'Etsy-kostencalculator - Etsy-kosten, winst en break-evenprijs',
+        'description' => 'Bereken de Etsy-kosten voor advertenties, transacties, betalingsverwerking en Offsite Ads, en zie je winst en marge bij elke verkoop.',
+        'faq' => [
+            [
+                'question' => 'Welke kosten rekent Etsy per verkoop?',
+                'answer' => 'Een advertentiekost van $0,20, een transactiekost van 6,5% over de artikelprijs plus verzendkosten en een betalingsverwerkingskost, die in de VS 3% + $0,25 bedraagt. Offsite Ads voegen 12% of 15% toe wanneer een advertentie de verkoop oplevert.',
+            ],
+            [
+                'question' => 'Wat moet ik invullen als kosten?',
+                'answer' => 'Alles wat het artikel je kost: materialen, verpakking en de verzendkosten die je betaalt. Laat verzendkosten of kosten op 0 staan als ze niet van toepassing zijn.',
+            ],
+            [
+                'question' => 'Wat is de break-evenprijs?',
+                'answer' => 'De laagste artikelprijs waarbij de verkoop alle Etsy-kosten en jouw kosten dekt, zodat je winst nul is.',
+            ],
+            [
+                'question' => 'Zijn de kosten altijd exact?',
+                'answer' => 'Ze volgen de gepubliceerde standaardtarieven van Etsy. In sommige landen komen er een regelgevende bedrijfskost of een valutaomrekeningskost bij en omzetbelasting is niet inbegrepen. Controleer daarom je Etsy-betaalrekening voor het uiteindelijke bedrag.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelprijs',
+            'shipping' => 'Verzendkosten in rekening gebracht',
+            'costs' => 'Jouw kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Ordertotaal',
+            'total_fees' => 'Totale kosten',
+            'of_order' => 'Je :percent van de bestelling',
+            'costs' => 'Jouw kosten',
+            'profit' => 'Winst',
+            'margin' => 'Marge',
+            'break_even' => 'Break-evenprijs',
+            'break_even_hint' => 'Laagste prijs zonder verlies',
+            'listing_fee' => 'Advertentiekosten',
+            'transaction_fee' => 'Transactiekosten',
+            'processing_fee' => 'Betalingsverwerking',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify-kostencalculator',
+        'title' => 'Shopify-kostencalculator - Transactiekosten en winst per bestelling',
+        'description' => 'Bereken de kaartkosten van Shopify Payments en transactiekosten van derden voor de abonnementen Basic, Grow en Advanced, en zie je winst per bestelling.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel houdt Shopify per verkoop in?',
+                'answer' => 'Met Shopify Payments in de VS kosten online kaartbetalingen 2,9% + $0,30 bij Basic, 2,7% + $0,30 bij Grow en 2,5% + $0,30 bij Advanced.',
+            ],
+            [
+                'question' => 'Wat zijn de transactiekosten van derden?',
+                'answer' => 'Als je een andere betaalprovider gebruikt, zoals PayPal, rekent Shopify 2% bij Basic, 1% bij Grow en 0,6% bij Advanced, bovenop de eigen kosten van de provider.',
+            ],
+            [
+                'question' => 'Is de maandprijs van het abonnement inbegrepen?',
+                'answer' => 'Nee. De calculator toont de kosten per bestelling. Deel de maandprijs van je abonnement door je aantal bestellingen om de kosten per bestelling te zien.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelprijs',
+            'shipping' => 'Verzendkosten in rekening gebracht',
+            'costs' => 'Jouw kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Ordertotaal',
+            'total_fees' => 'Totale kosten',
+            'of_order' => ':percent van de bestelling',
+            'costs' => 'Jouw kosten',
+            'profit' => 'Winst',
+            'margin' => 'Marge',
+            'break_even' => 'Break-evenprijs',
+            'break_even_hint' => 'Laagste prijs zonder verlies',
+            'card_fee' => 'Kaartkosten',
+            'third_party_fee' => 'Kosten van derden',
+            'paypal_fee' => 'PayPal-kosten',
+            'gateway_note' => 'De eigen kosten van je betaalprovider zijn niet inbegrepen.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay-kostencalculator',
+        'title' => 'eBay-kostencalculator - Final value fees en winst',
+        'description' => 'Bereken de eBay final value fees, de kosten per bestelling en de kosten van Promoted Listings, en zie je winst en break-evenprijs.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel bedraagt de eBay final value fee?',
+                'answer' => 'Voor de meeste categorieën in de VS is dat 13,6% van het totaalbedrag dat de koper betaalt, tot $7.500, en 2,35% daarboven. Sommige categorieën hanteren andere tarieven, dus je kunt het percentage aanpassen.',
+            ],
+            [
+                'question' => 'Wat zijn de kosten per bestelling?',
+                'answer' => '$0,30 voor bestellingen van $10 of minder en $0,40 voor grotere bestellingen.',
+            ],
+            [
+                'question' => 'Hoe worden Promoted Listings meegerekend?',
+                'answer' => 'Vul je advertentietarief in. De calculator rekent dit over het totaalbedrag van de bestelling, zoals een gepromote verkoop ook wordt gefactureerd.',
+            ],
+            [
+                'question' => 'Is omzetbelasting inbegrepen?',
+                'answer' => 'Nee. eBay berekent de final value fee ook over de omzetbelasting die het int, dus je werkelijke kosten kunnen iets hoger uitvallen.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelprijs',
+            'shipping' => 'Berekende verzendkosten',
+            'costs' => 'Jouw kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Totaal bestelling',
+            'total_fees' => 'Totale kosten',
+            'of_order' => 'Percentage van de bestelling: :percent',
+            'costs' => 'Jouw kosten',
+            'profit' => 'Winst',
+            'margin' => 'Marge',
+            'break_even' => 'Break-evenprijs',
+            'break_even_hint' => 'Laagste prijs zonder verlies',
+            'final_value_fee' => 'Final value fee',
+            'per_order_fee' => 'Kosten per bestelling',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal-kostencalculator',
+        'title' => 'PayPal-kostencalculator - Kosten en welk bedrag je moet vragen',
+        'description' => 'Bekijk hoeveel PayPal van een betaling afhoudt, of welk bedrag je moet aanvragen om na aftrek van kosten een exact bedrag te ontvangen.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel rekent PayPal?',
+                'answer' => 'In de VS kosten PayPal Checkout-betalingen 3,49% + $0,49, kaartbetalingen 2,99% + $0,49 en betalingen voor goederen en diensten 2,99%. Bij internationale betalingen komt daar 1,5% bij.',
+            ],
+            [
+                'question' => 'Hoe ontvang ik een exact bedrag?',
+                'answer' => 'Kies "Bedrag om te vragen" en voer in wat je wilt ontvangen. De calculator berekent welk bedrag je moet vragen, zodat je na aftrek van de kosten precies dat bedrag krijgt.',
+            ],
+            [
+                'question' => 'Welk betaaltype moet ik kiezen?',
+                'answer' => 'PayPal Checkout voor betalingen via een PayPal-knop op je website, kaartbetaling voor kaarten die via PayPal worden betaald, en goederen en diensten voor betalingen die vanaf een PayPal-account naar jou worden verstuurd.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Betaalbedrag',
+            'target' => 'Bedrag dat je wilt ontvangen',
+        ],
+        'labels' => [
+            'payment' => 'Betaling',
+            'fee' => 'PayPal-kosten',
+            'you_receive' => 'Je ontvangt',
+            'request' => 'Bedrag om te vragen',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Winstmargecalculator',
+        'title' => 'Winstmargecalculator - Marge, opslag & verkoopprijs',
+        'description' => 'Bereken winst, marge en opslag op basis van kostprijs en verkoopprijs, of bepaal de verkoopprijs voor een gewenste marge of opslag.',
+        'faq' => [
+            [
+                'question' => 'Wat is het verschil tussen marge en opslag?',
+                'answer' => 'Marge is de winst als percentage van de verkoopprijs. Opslag is de winst als percentage van de kostprijs. Een artikel van $40 dat voor $100 wordt verkocht, heeft een marge van 60% en een opslag van 150%.',
+            ],
+            [
+                'question' => 'Hoe bereken ik de prijs voor een gewenste marge?',
+                'answer' => 'Kies "Prijs op basis van marge" en voer de kostprijs en de gewenste marge in. De prijs is kostprijs ÷ (1 − marge).',
+            ],
+            [
+                'question' => 'Waarom kan de marge niet 100% zijn?',
+                'answer' => 'Een marge van 100% betekent dat het artikel niets kost, dus met een echte kostprijs kun je die met geen enkele prijs bereiken.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Kostprijs',
+            'price' => 'Verkoopprijs',
+            'margin' => 'Gewenste marge',
+            'markup' => 'Gewenste opslag',
+        ],
+        'labels' => [
+            'margin_too_high' => 'De marge moet lager zijn dan 100%',
+            'cost' => 'Kostprijs',
+            'price' => 'Prijs',
+            'profit' => 'Winst',
+            'margin' => 'Marge',
+            'markup' => 'Opslag',
+        ],
+    ],
 ];

@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Válasszon mértékegységet, amelyből és amelybe át szeretne váltani',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy díjkalkulátor',
+        'title' => 'Etsy díjkalkulátor - Etsy díjak, profit és nullszaldós ár',
+        'description' => 'Számold ki az Etsy listázási, tranzakciós, fizetésfeldolgozási és Offsite Ads díjait, és nézd meg a profitodat és a árrésedet minden eladásnál.',
+        'faq' => [
+            [
+                'question' => 'Milyen díjakat számít fel az Etsy eladásonként?',
+                'answer' => '0,20 USD listázási díjat, a termék árának és a szállítási költségnek 6,5%-os tranzakciós díját, valamint fizetésfeldolgozási díjat, ami az USA-ban 3% + 0,25 USD. Az Offsite Ads további 12% vagy 15%, ha egy hirdetés hozza az eladást.',
+            ],
+            [
+                'question' => 'Mit adjak meg költségként?',
+                'answer' => 'Mindent, amibe a termék neked kerül: alapanyagok, csomagolás és a általad fizetett postaköltség. Ha a szállítás vagy a költségek nem relevánsak, hagyd 0-n.',
+            ],
+            [
+                'question' => 'Mi a nullszaldós ár?',
+                'answer' => 'A legalacsonyabb termékár, amelynél az eladás fedezi az összes Etsy díjat és a költségeidet, vagyis a profitod nulla.',
+            ],
+            [
+                'question' => 'Mindig pontosak a díjak?',
+                'answer' => 'Az Etsy közzétett alapdíjait követik. Egyes országokban szabályozói működési díj vagy valutaváltási díj is felmerülhet, az általános forgalmi adó pedig nincs benne, ezért a végső összeget ellenőrizd az Etsy fizetési fiókodban.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Termék ára',
+            'shipping' => 'Felszámított szállítási díj',
+            'costs' => 'Költségeid',
+        ],
+        'labels' => [
+            'order_total' => 'Rendelés összesen',
+            'total_fees' => 'Összes díj',
+            'of_order' => 'a rendelés :percent-a',
+            'costs' => 'Költségeid',
+            'profit' => 'Profit',
+            'margin' => 'Árrés',
+            'break_even' => 'Nullszaldós ár',
+            'break_even_hint' => 'Legalacsonyabb ár veszteség nélkül',
+            'listing_fee' => 'Listázási díj',
+            'transaction_fee' => 'Tranzakciós díj',
+            'processing_fee' => 'Fizetésfeldolgozás',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify díjkalkulátor',
+        'title' => 'Shopify díjkalkulátor - tranzakciós díjak és profit rendelésenként',
+        'description' => 'Számold ki a Shopify Payments kártyadíjait és a harmadik fél tranzakciós díjait a Basic, Grow és Advanced csomagoknál, és nézd meg a profitodat rendelésenként.',
+        'faq' => [
+            [
+                'question' => 'Mennyit vesz le a Shopify eladásonként?',
+                'answer' => 'A Shopify Payments használatával az USA-ban az online kártyás fizetés díja Basic csomagnál 2,9% + 0,30 USD, Grow csomagnál 2,7% + 0,30 USD, Advanced csomagnál 2,5% + 0,30 USD.',
+            ],
+            [
+                'question' => 'Mi az a harmadik fél tranzakciós díja?',
+                'answer' => 'Ha másik fizetési szolgáltatót használsz, például a PayPalt, a Shopify Basic csomagnál 2%-ot, Grow csomagnál 1%-ot, Advanced csomagnál 0,6%-ot számít fel a szolgáltató saját díja mellett.',
+            ],
+            [
+                'question' => 'Benne van a havi csomagdíj?',
+                'answer' => 'Nem. A kalkulátor az egyes rendelésekre jutó díjakat mutatja. Told el a havi csomagdíjat a rendeléseid számával, hogy megkapd a rendelésenkénti költségét.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Termék ára',
+            'shipping' => 'Felszámított szállítási díj',
+            'costs' => 'Költségeid',
+        ],
+        'labels' => [
+            'order_total' => 'Rendelés összesen',
+            'total_fees' => 'Összes díj',
+            'of_order' => 'A rendelés :percent-a',
+            'costs' => 'Saját költségei',
+            'profit' => 'Profit',
+            'margin' => 'Árrés',
+            'break_even' => 'Nullszaldós ár',
+            'break_even_hint' => 'A legalacsonyabb veszteségmentes ár',
+            'card_fee' => 'Kártyadíj',
+            'third_party_fee' => 'Harmadik fél díja',
+            'paypal_fee' => 'PayPal-díj',
+            'gateway_note' => 'A fizetési szolgáltató saját díjait nem tartalmazza.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay díjkalkulátor',
+        'title' => 'eBay díjkalkulátor - Végső értékesítési díj és profit',
+        'description' => 'Számítsa ki az eBay végső értékesítési díját, a rendelésenkénti díjat és a Promoted Listings költségeit, és nézze meg a profitját és a nullszaldós árat.',
+        'faq' => [
+            [
+                'question' => 'Mennyi az eBay végső értékesítési díja?',
+                'answer' => 'Az Egyesült Államokban a legtöbb kategóriában a vevő által fizetett végösszeg 13,6%-a 7500 dollárig, efölött pedig 2,35%. Egyes kategóriák más díjat használnak, ezért a százalék módosítható.',
+            ],
+            [
+                'question' => 'Mi az a rendelésenkénti díj?',
+                'answer' => '10 dollár vagy az alatti rendelésnél 0,30 dollár, nagyobb rendelésnél 0,40 dollár.',
+            ],
+            [
+                'question' => 'Hogyan számít a Promoted Listings?',
+                'answer' => 'Adja meg a hirdetési díjat. A kalkulátor a rendelés végösszege után számolja fel, mert a promótált eladásokat így számlázzák.',
+            ],
+            [
+                'question' => 'Az értékesítési adó benne van?',
+                'answer' => 'Nem. Az eBay a beszedett értékesítési adó után is felszámolja a végső értékesítési díjat, ezért a tényleges díj kicsit magasabb lehet.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Termék ára',
+            'shipping' => 'Felszámolt szállítási díj',
+            'costs' => 'Saját költségei',
+        ],
+        'labels' => [
+            'order_total' => 'Rendelés végösszege',
+            'total_fees' => 'Összes díj',
+            'of_order' => 'A rendelés :percent-a',
+            'costs' => 'Saját költségei',
+            'profit' => 'Profit',
+            'margin' => 'Árrés',
+            'break_even' => 'Nullszaldós ár',
+            'break_even_hint' => 'A legalacsonyabb veszteségmentes ár',
+            'final_value_fee' => 'Végső értékesítési díj',
+            'per_order_fee' => 'Rendelésenkénti díj',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal díjkalkulátor',
+        'title' => 'PayPal díjkalkulátor - Díjak és mekkora összeget kérjen',
+        'description' => 'Nézze meg, mennyit von le a PayPal egy fizetésből, vagy mekkora összeget kérjen, hogy a díjak után pontosan a kívánt összeget kapja meg.',
+        'faq' => [
+            [
+                'question' => 'Mennyibe kerül a PayPal?',
+                'answer' => 'Az Egyesült Államokban a PayPal Checkout fizetések díja 3,49% + 0,49 dollár, a kártyás fizetéseké 2,99% + 0,49 dollár, a termék- és szolgáltatásfizetéseké 2,99%. Nemzetközi fizetésnél további 1,5% jön hozzá.',
+            ],
+            [
+                'question' => 'Hogyan kaphatok pontos összeget?',
+                'answer' => 'Válassza a „Kérendő összeg” lehetőséget, és adja meg, mennyit szeretne kapni. A kalkulátor kiszámolja, mekkora összeget kell kérnie ahhoz, hogy a díjak levonása után pontosan ennyi érkezzen meg Önhöz.',
+            ],
+            [
+                'question' => 'Melyik fizetési típust válasszam?',
+                'answer' => 'PayPal Checkout a weboldalán lévő PayPal-gombbal történő fizetéshez, kártyás fizetés a PayPalon keresztül fizetett kártyás tranzakciókhoz, áruk és szolgáltatások pedig a PayPal-számláról Önnek küldött kifizetésekhez.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Fizetett összeg',
+            'target' => 'Fogadni kívánt összeg',
+        ],
+        'labels' => [
+            'payment' => 'Fizetés',
+            'fee' => 'PayPal-díj',
+            'you_receive' => 'Ennyit kap',
+            'request' => 'Kérendő összeg',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Haszonkulcs-kalkulátor',
+        'title' => 'Haszonkulcs-kalkulátor - árrés, árrésszázalék és eladási ár',
+        'description' => 'Számítsa ki a nyereséget, a árrést és a felárat a költségből és az árból, vagy határozza meg az eladási árat a kívánt árrés vagy felár alapján.',
+        'faq' => [
+            [
+                'question' => 'Mi a különbség az árrés és a felár (markup) között?',
+                'answer' => 'Az árrés a nyereség az eladási ár százalékában. A felár a nyereség a költség százalékában. Egy 40 dollárba kerülő, 100 dollárért eladott termék árrése 60%, felára 150%.',
+            ],
+            [
+                'question' => 'Hogyan számolhatom ki az árat a kívánt árrés alapján?',
+                'answer' => 'Válassza az „Ár az árrésből” lehetőséget, majd adja meg a költséget és a kívánt árrést. Az ár: költség ÷ (1 − árrés).',
+            ],
+            [
+                'question' => 'Miért nem lehet az árrés 100%?',
+                'answer' => 'A 100%-os árrés azt jelentené, hogy a termék semmibe sem kerül, ezért valós költség mellett semmilyen ár nem érheti el ezt.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Költség',
+            'price' => 'Eladási ár',
+            'margin' => 'Kívánt árrés',
+            'markup' => 'Kívánt felár',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Az árrésnek 100% alatt kell lennie',
+            'cost' => 'Költség',
+            'price' => 'Ár',
+            'profit' => 'Nyereség',
+            'margin' => 'Árrés',
+            'markup' => 'Felár',
+        ],
+    ],
 ];

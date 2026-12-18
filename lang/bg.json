@@ -59,6 +59,7 @@
     "Terms of Use": "Условия за ползване",
     "Company": "Компания",
     "Cookie settings": "Настройки за бисквитки",
+    "This page is available in English only.": "Тази страница е налична само на английски.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Използваме аналитични бисквитки, за да видим кои инструменти са полезни. Това, което въвеждате в инструментите, никога не напуска браузъра ви.",
     "Accept": "Приемам",
     "Decline": "Отказвам",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Свържете се с екипа на :app за въпроси, доклади за грешки, корекции на преводи или идеи за инструменти.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Как :app обработва данните ви: инструментите работят в браузъра ви, а ние събираме само необходимото за работата и подобряването на сайта.",
     "The terms for using :app and its free online tools.": "Условията за ползване на :app и безплатните му онлайн инструменти.",
-    "Last updated: :date": "Последна актуализация: :date"
+    "Last updated: :date": "Последна актуализация: :date",
+    "Your numbers": "Вашите числа",
+    "Reset": "Нулиране",
+    "Settings": "Настройки",
+    "Result": "Резултат",
+    "Where the money goes": "Накъде отиват парите",
+    "Breakdown": "Разбивка"
 }

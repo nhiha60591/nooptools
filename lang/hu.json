@@ -59,6 +59,7 @@
     "Terms of Use": "Felhasználási feltételek",
     "Company": "Cég",
     "Cookie settings": "Sütibeállítások",
+    "This page is available in English only.": "Ez az oldal csak angol nyelven érhető el.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Analitikai sütiket használunk, hogy lássuk, mely eszközök hasznosak. Amit az eszközökbe beír, soha nem hagyja el a böngészőjét.",
     "Accept": "Elfogadom",
     "Decline": "Elutasítom",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Lépj kapcsolatba a(z) :app csapatával kérdésekkel, hibajelentésekkel, fordítási javításokkal vagy eszközötletekkel.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Hogyan kezeli a(z) :app az adataidat: az eszközök a böngésződben futnak, és csak azt gyűjtjük, ami az oldal működéséhez és fejlesztéséhez szükséges.",
     "The terms for using :app and its free online tools.": "A(z) :app és ingyenes online eszközeinek felhasználási feltételei.",
-    "Last updated: :date": "Utolsó frissítés: :date"
+    "Last updated: :date": "Utolsó frissítés: :date",
+    "Your numbers": "Az Ön számai",
+    "Reset": "Visszaállítás",
+    "Settings": "Beállítások",
+    "Result": "Eredmény",
+    "Where the money goes": "Hová megy a pénz",
+    "Breakdown": "Részletezés"
 }

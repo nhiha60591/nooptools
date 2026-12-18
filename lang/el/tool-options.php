@@ -89,6 +89,22 @@ return [
 
     'group' => 'Ομαδική στολή',
 
+    'region' => 'Χώρα του καταστήματος',
+
+    'offsite_ads' => 'Διαφημίσεις εκτός πλατφόρμας (Offsite Ads)',
+
+    'plan' => 'Πλάνο',
+
+    'payments' => 'Πληρωμές',
+
+    'fee_rate' => 'Προμήθεια τελικής αξίας (%)',
+
+    'promoted_rate' => 'Ποσοστό προωθούμενης διαφήμισης (%)',
+
+    'fee_type' => 'Τύπος πληρωμής',
+
+    'international' => 'Διεθνής',
+
     'choices' => [
         'format' => 'Μορφή',
         'minify' => 'Συμπίεση',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Τεμπιμπάιτ (TiB)',
         'pib' => 'Πεμπιμπάιτ (PiB)',
         'all_units' => 'Όλες οι μονάδες',
+        'united_states' => 'Ηνωμένες Πολιτείες',
+        'canada' => 'Καναδάς',
+        'united_kingdom' => 'Ηνωμένο Βασίλειο',
+        'european_union' => 'Ευρωπαϊκή Ένωση',
+        'australia' => 'Αυστραλία',
+        'no_ads' => 'Όχι από διαφήμιση',
+        'ads_15' => 'Από διαφήμιση (15%)',
+        'ads_12' => 'Από διαφήμιση (12%, καταστήματα άνω των $10k)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Άλλος πάροχος',
+        'fees_from_amount' => 'Προμήθεια επί του ποσού',
+        'amount_to_request' => 'Ποσό προς χρέωση',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Πληρωμή με κάρτα',
+        'goods_services' => 'Αγαθά και υπηρεσίες',
+        'from_price' => 'Περιθώριο από την τιμή',
+        'from_margin' => 'Τιμή από το περιθώριο',
+        'from_markup' => 'Τιμή από το markup',
     ],
 ];

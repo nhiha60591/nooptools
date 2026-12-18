@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Yan ẹyọ láti yí padà láti àti sí',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Oníṣirò Owó Etsy',
+        'title' => 'Oníṣirò Owó Etsy - Owó Etsy, Èrè àti Iye Owó Ìdọ́gba',
+        'description' => 'Ṣírò owó ìkójọ ọjà, owó ìṣòwò, owó ìṣiṣẹ́ ìsanwó àti owó Offsite Ads ti Etsy, kí o sì wo èrè àti ìpín èrè rẹ lórí títà kọ̀ọ̀kan.',
+        'faq' => [
+            [
+                'question' => 'Àwọn owó wo ni Etsy ń gbà lórí títà kọ̀ọ̀kan?',
+                'answer' => 'Owó ìkójọ ọjà $0.20, owó ìṣòwò 6.5% lórí iye owó ọjà àti owó ìfiránṣẹ́, àti owó ìṣiṣẹ́ ìsanwó, èyí tí ó jẹ́ 3% + $0.25 ní US. Offsite Ads máa ń fi 12% tàbí 15% kún un nígbà tí ìpolówó bá mú títà wá.',
+            ],
+            [
+                'question' => 'Kí ni kí n fi sí ibi owó ìnáwó mi?',
+                'answer' => 'Gbogbo ohun tí ọjà náà ná ọ: ohun èlò, àpò ìdìpọ̀ àti owó ìfiránṣẹ́ tí o san. Fi ìfiránṣẹ́ tàbí owó ìnáwó sí 0 tí wọn kò bá kàn ọ́.',
+            ],
+            [
+                'question' => 'Kí ni iye owó ìdọ́gba (break-even)?',
+                'answer' => 'Iye owó ọjà tó kéré jù tí títà náà fi lè bo gbogbo owó Etsy àti ìnáwó rẹ, tí èrè rẹ sì jẹ́ òdo.',
+            ],
+            [
+                'question' => 'Ṣé àwọn owó náà máa ń péye nígbà gbogbo?',
+                'answer' => 'Wọ́n tẹ̀lé àwọn ìwọ̀n owó déédé tí Etsy tẹ̀ jáde. Àwọn orílẹ̀-èdè kan máa ń fi owó ìṣiṣẹ́ àbójútó òfin tàbí owó ìyípadà owó kún un, a kò sì fi owó orí títà kún un, nítorí náà ṣàyẹ̀wò àkọọ́lẹ̀ ìsanwó Etsy rẹ fún iye ìkẹyìn.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Iye owó ọjà',
+            'shipping' => 'Owó ìfiránṣẹ́ tí o gbà',
+            'costs' => 'Owó ìnáwó rẹ',
+        ],
+        'labels' => [
+            'order_total' => 'Àpapọ̀ ọrà',
+            'total_fees' => 'Àpapọ̀ owó',
+            'of_order' => 'Ìdá :percent ti ọrà náà',
+            'costs' => 'Owó ìnáwó rẹ',
+            'profit' => 'Èrè',
+            'margin' => 'Ìpín èrè',
+            'break_even' => 'Iye owó ìdọ́gba',
+            'break_even_hint' => 'Iye owó tó kéré jù láìsí àdánù',
+            'listing_fee' => 'Owó ìkójọ ọjà',
+            'transaction_fee' => 'Owó ìṣòwò',
+            'processing_fee' => 'Ìṣiṣẹ́ ìsanwó',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Oníṣirò Owó Shopify',
+        'title' => 'Oníṣirò Owó Shopify - Owó Ìṣòwò àti Èrè lórí Ọrà Kọ̀ọ̀kan',
+        'description' => 'Ṣírò owó káàdì Shopify Payments àti owó ìṣòwò ẹlẹ́kẹta lórí àwọn ètò Basic, Grow àti Advanced, kí o sì wo èrè rẹ lórí ọrà kọ̀ọ̀kan.',
+        'faq' => [
+            [
+                'question' => 'Èló ni Shopify ń gbà lórí títà kọ̀ọ̀kan?',
+                'answer' => 'Pẹ̀lú Shopify Payments ní US, ìsanwó káàdì lórí ayélujára jẹ́ 2.9% + $0.30 lórí Basic, 2.7% + $0.30 lórí Grow àti 2.5% + $0.30 lórí Advanced.',
+            ],
+            [
+                'question' => 'Kí ni owó ìṣòwò ẹlẹ́kẹta?',
+                'answer' => 'Tí o bá lo olùpèsè ìsanwó mìíràn bíi PayPal, Shopify ń gba 2% lórí Basic, 1% lórí Grow àti 0.6% lórí Advanced, lẹ́yìn owó olùpèsè náà.',
+            ],
+            [
+                'question' => 'Ṣé a fi owó ètò oṣooṣù kún un?',
+                'answer' => 'Rárá. Oníṣirò náà ń fi owó lórí ọrà kọ̀ọ̀kan hàn. Pín owó ètò oṣooṣù rẹ sórí iye ọrà rẹ láti mọ ohun tí ó ná lórí ọrà kan.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Iye owó ọjà',
+            'shipping' => 'Owó ìfiránṣẹ́ tí o gbà',
+            'costs' => 'Owó ìnáwó rẹ',
+        ],
+        'labels' => [
+            'order_total' => 'Àpapọ̀ ọrà',
+            'total_fees' => 'Àpapọ̀ owó',
+            'of_order' => ':percent ninu ọ̀rọ̀ àṣẹ náà',
+            'costs' => 'Àwọn ìnáwó rẹ',
+            'profit' => 'Èrè',
+            'margin' => 'Ìpín èrè',
+            'break_even' => 'Iye owó àìṣòfò',
+            'break_even_hint' => 'Iye owó tó kéré jù láìsí ìpàdánù',
+            'card_fee' => 'Owó káàdì',
+            'third_party_fee' => 'Owó ẹni-kẹta',
+            'paypal_fee' => 'Owó PayPal',
+            'gateway_note' => 'Owó tí olùpèsè ìsanwó rẹ fúnra rẹ̀ ń gbà kò sí nínú rẹ̀.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣírò Owó eBay',
+        'title' => 'Ẹ̀rọ Ìṣírò Owó eBay - Owó Iye Ìkẹyìn àti Èrè',
+        'description' => 'Ṣírò owó iye ìkẹyìn eBay, owó àṣẹ kọ̀ọ̀kan àti ìnáwó Promoted Listings, kí o sì wo èrè rẹ àti iye owó àìṣòfò.',
+        'faq' => [
+            [
+                'question' => 'Èló ni owó iye ìkẹyìn eBay?',
+                'answer' => 'Fún ọ̀pọ̀lọpọ̀ ẹ̀ka ní US, ó jẹ́ 13.6% ti àpapọ̀ tí olùrà san, títí dé $7,500, àti 2.35% lórí iye tó ju ìyẹn lọ. Àwọn ẹ̀ka kan ń lo ìpín mìíràn, nítorí náà o lè yí ìpín náà padà.',
+            ],
+            [
+                'question' => 'Kí ni owó àṣẹ kọ̀ọ̀kan?',
+                'answer' => '$0.30 fún àwọn àṣẹ tí wọ́n jẹ́ $10 tàbí kéré sí i, àti $0.40 fún àwọn àṣẹ tó tóbi jù bẹ́ẹ̀ lọ.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń ka Promoted Listings?',
+                'answer' => 'Tẹ ìpín ìpolówó rẹ sí i. Ẹ̀rọ ìṣírò náà ń gbà á lórí àpapọ̀ àṣẹ náà, bí a ṣe ń gba owó fún títà tí a polówó.',
+            ],
+            [
+                'question' => 'Ṣé owó orí títà wà nínú rẹ̀?',
+                'answer' => 'Rárá. eBay tún ń gba owó iye ìkẹyìn lórí owó orí títà tó bá kó jọ, nítorí náà owó gidi rẹ lè ga díẹ̀.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Iye owó ọjà',
+            'shipping' => 'Owó ìfiránṣẹ́ tí a gbà',
+            'costs' => 'Àwọn ìnáwó rẹ',
+        ],
+        'labels' => [
+            'order_total' => 'Àpapọ̀ àṣẹ',
+            'total_fees' => 'Àpapọ̀ owó',
+            'of_order' => 'Ìpín :percent ninu àṣẹ náà',
+            'costs' => 'Àwọn ìnáwó rẹ',
+            'profit' => 'Èrè',
+            'margin' => 'Ìpín èrè',
+            'break_even' => 'Iye owó àìṣòfò',
+            'break_even_hint' => 'Iye owó tó kéré jù láìsí ìpàdánù',
+            'final_value_fee' => 'Owó iye ìkẹyìn',
+            'per_order_fee' => 'Owó àṣẹ kọ̀ọ̀kan',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣírò Owó PayPal',
+        'title' => 'Ẹ̀rọ Ìṣírò Owó PayPal - Owó Ìgbà àti Iye Tí Ó Yẹ Kí O Béèrè',
+        'description' => 'Wo iye tí PayPal ń gbà lórí ìsanwó, tàbí iye tí o yẹ kí o béèrè kí o lè gba iye pàtó lẹ́yìn owó ìgbà.',
+        'faq' => [
+            [
+                'question' => 'Èló ni PayPal ń gbà?',
+                'answer' => 'Ní US, ìsanwó PayPal Checkout jẹ́ 3.49% + $0.49, ìsanwó káàdì jẹ́ 2.99% + $0.49, àti ìsanwó ọjà àti iṣẹ́ jẹ́ 2.99%. Ìsanwó àgbáyé máa ń fi 1.5% kún un.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè gba iye owó tó péye?',
+                'answer' => 'Yan "Iye tí a ó béèrè" kí o sì tẹ iye tí o fẹ́ gbà sínú rẹ̀. Ẹ̀rọ ìṣírò náà yóò wá iye tí o gbọ́dọ̀ béèrè fún kí o lè gba iye yẹn lẹ́yìn owó ìdásílẹ̀.',
+            ],
+            [
+                'question' => 'Irú ìsanwó wo ni kí n yàn?',
+                'answer' => 'PayPal Checkout fún ìsanwó nípasẹ̀ bọ́tìnnì PayPal lórí ojú òpó wẹ́ẹ̀bù rẹ, ìsanwó káàdì fún àwọn káàdì tí a san nípasẹ̀ PayPal, àti ọjà àti iṣẹ́ fún ìsanwó tí a fi ránṣẹ́ sí ọ láti àkántì PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Iye ìsanwó',
+            'target' => 'Iye tí o fẹ́ gbà',
+        ],
+        'labels' => [
+            'payment' => 'Ìsanwó',
+            'fee' => 'Owó ìdásílẹ̀ PayPal',
+            'you_receive' => 'O gbà',
+            'request' => 'Iye tí a ó béèrè',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣírò Ìpín Èrè',
+        'title' => 'Ẹ̀rọ Ìṣírò Ìpín Èrè - Margin, Markup àti Owó Títà',
+        'description' => 'Ṣírò èrè, margin àti markup láti owó ìdókòwò àti owó títà, tàbí wá owó títà fún margin tàbí markup tí o fẹ́.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ìyàtọ̀ láàrín margin àti markup?',
+                'answer' => 'Margin ni èrè gẹ́gẹ́ bí ìpín owó títà. Markup ni èrè gẹ́gẹ́ bí ìpín owó ìdókòwò. Ohun kan tó jẹ́ $40 tí a tà ní $100 ní margin 60% àti markup 150%.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè wá owó títà fún margin tí mo fẹ́?',
+                'answer' => 'Yan "Owó láti margin" kí o sì tẹ owó ìdókòwò àti margin tí o fẹ́ sínú rẹ̀. Owó títà jẹ́ owó ìdókòwò ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Kí ló dé tí margin kò fi lè jẹ́ 100%?',
+                'answer' => 'Margin 100% túmọ̀ sí pé ohun náà kò ná owó kankan, nítorí náà kò sí owó títà tó lè dé ibẹ̀ láti owó ìdókòwò gidi.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Owó ìdókòwò',
+            'price' => 'Owó títà',
+            'margin' => 'Margin tí o fẹ́',
+            'markup' => 'Markup tí o fẹ́',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Margin gbọ́dọ̀ wà lábẹ́ 100%',
+            'cost' => 'Owó ìdókòwò',
+            'price' => 'Owó',
+            'profit' => 'Èrè',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];

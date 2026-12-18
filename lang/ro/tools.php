@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Alegeți o unitate de convertit din și în',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Calculator taxe Etsy',
+        'title' => 'Calculator taxe Etsy - Taxe Etsy, profit și preț de prag de rentabilitate',
+        'description' => 'Calculează taxele Etsy pentru listare, tranzacție, procesarea plăților și Offsite Ads și vezi profitul și marja pentru fiecare vânzare.',
+        'faq' => [
+            [
+                'question' => 'Ce taxe percepe Etsy pentru fiecare vânzare?',
+                'answer' => 'O taxă de listare de 0,20 $, o taxă de tranzacție de 6,5% din prețul articolului plus transport și o taxă de procesare a plății, care în SUA este de 3% + 0,25 $. Offsite Ads adaugă 12% sau 15% atunci când vânzarea provine dintr-o reclamă.',
+            ],
+            [
+                'question' => 'Ce ar trebui să introduc ca fiind costurile mele?',
+                'answer' => 'Tot ce te costă articolul: materiale, ambalaj și transportul pe care îl plătești. Lasă transportul sau costurile la 0 dacă nu se aplică.',
+            ],
+            [
+                'question' => 'Ce este prețul de prag de rentabilitate?',
+                'answer' => 'Cel mai mic preț al articolului la care vânzarea acoperă toate taxele Etsy și costurile tale, astfel încât profitul să fie zero.',
+            ],
+            [
+                'question' => 'Sunt taxele întotdeauna exacte?',
+                'answer' => 'Respectă tarifele standard publicate de Etsy. Unele țări adaugă o taxă de operare reglementară sau o taxă de conversie valutară, iar taxa pe vânzări nu este inclusă, așa că verifică suma finală în contul tău de plăți Etsy.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prețul articolului',
+            'shipping' => 'Transport încasat',
+            'costs' => 'Costurile tale',
+        ],
+        'labels' => [
+            'order_total' => 'Total comandă',
+            'total_fees' => 'Total taxe',
+            'of_order' => ':percent din comandă',
+            'costs' => 'Costurile tale',
+            'profit' => 'Profit',
+            'margin' => 'Marjă',
+            'break_even' => 'Preț de prag de rentabilitate',
+            'break_even_hint' => 'Cel mai mic preț fără pierdere',
+            'listing_fee' => 'Taxă de listare',
+            'transaction_fee' => 'Taxă de tranzacție',
+            'processing_fee' => 'Procesarea plăților',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Calculator taxe Shopify',
+        'title' => 'Calculator taxe Shopify - Taxe de tranzacție și profit pe comandă',
+        'description' => 'Calculează taxele pentru cardurile Shopify Payments și taxele de tranzacție ale terților pentru planurile Basic, Grow și Advanced și vezi profitul pe comandă.',
+        'faq' => [
+            [
+                'question' => 'Cât reține Shopify la fiecare vânzare?',
+                'answer' => 'Cu Shopify Payments în SUA, plățile online cu cardul costă 2,9% + 0,30 $ pe Basic, 2,7% + 0,30 $ pe Grow și 2,5% + 0,30 $ pe Advanced.',
+            ],
+            [
+                'question' => 'Ce este taxa de tranzacție a terților?',
+                'answer' => 'Dacă folosești alt procesator de plăți, precum PayPal, Shopify percepe 2% pe Basic, 1% pe Grow și 0,6% pe Advanced, în plus față de taxa procesatorului.',
+            ],
+            [
+                'question' => 'Este inclus prețul lunar al planului?',
+                'answer' => 'Nu. Calculatorul arată taxele pentru fiecare comandă. Împarte prețul lunar al planului la numărul tău de comenzi pentru a vedea costul pe comandă.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prețul articolului',
+            'shipping' => 'Transport încasat',
+            'costs' => 'Costurile tale',
+        ],
+        'labels' => [
+            'order_total' => 'Total comandă',
+            'total_fees' => 'Total taxe',
+            'of_order' => ':percent din comandă',
+            'costs' => 'Costurile tale',
+            'profit' => 'Profit',
+            'margin' => 'Marjă',
+            'break_even' => 'Preț de echilibru (break-even)',
+            'break_even_hint' => 'Cel mai mic preț fără pierdere',
+            'card_fee' => 'Comision card',
+            'third_party_fee' => 'Comision terț',
+            'paypal_fee' => 'Comision PayPal',
+            'gateway_note' => 'Comisioanele proprii ale procesatorului tău de plăți nu sunt incluse.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Calculator comisioane eBay',
+        'title' => 'Calculator comisioane eBay - Comision la valoarea finală și profit',
+        'description' => 'Calculează comisioanele eBay la valoarea finală, comisionul per comandă și costurile Promoted Listings și vezi-ți profitul și prețul de echilibru.',
+        'faq' => [
+            [
+                'question' => 'Cât este comisionul eBay la valoarea finală?',
+                'answer' => 'Pentru majoritatea categoriilor din SUA este 13,6% din totalul plătit de cumpărător, până la 7.500 USD, și 2,35% peste această sumă. Unele categorii folosesc alte procente, așa că poți modifica procentul.',
+            ],
+            [
+                'question' => 'Ce este comisionul per comandă?',
+                'answer' => '0,30 USD pentru comenzile de 10 USD sau mai puțin și 0,40 USD pentru comenzile mai mari.',
+            ],
+            [
+                'question' => 'Cum se calculează Promoted Listings?',
+                'answer' => 'Introdu procentul reclamei tale. Calculatorul îl aplică la totalul comenzii, așa cum este facturată o vânzare promovată.',
+            ],
+            [
+                'question' => 'Este inclus impozitul pe vânzări?',
+                'answer' => 'Nu. eBay aplică comisionul la valoarea finală și asupra impozitului pe vânzări pe care îl colectează, deci comisionul tău real poate fi puțin mai mare.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prețul articolului',
+            'shipping' => 'Transport taxat',
+            'costs' => 'Costurile tale',
+        ],
+        'labels' => [
+            'order_total' => 'Total comandă',
+            'total_fees' => 'Total comisioane',
+            'of_order' => ':percent din comandă',
+            'costs' => 'Costurile tale',
+            'profit' => 'Profit',
+            'margin' => 'Marjă',
+            'break_even' => 'Preț de echilibru (break-even)',
+            'break_even_hint' => 'Cel mai mic preț fără pierdere',
+            'final_value_fee' => 'Comision la valoarea finală',
+            'per_order_fee' => 'Comision per comandă',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Calculator comisioane PayPal',
+        'title' => 'Calculator comisioane PayPal - Comisioane și cât să soliciți',
+        'description' => 'Vezi cât reține PayPal dintr-o plată sau cât să soliciți ca să primești o sumă exactă după comisioane.',
+        'faq' => [
+            [
+                'question' => 'Cât percepe PayPal?',
+                'answer' => 'În SUA, plățile PayPal Checkout costă 3,49% + 0,49 USD, plățile cu cardul 2,99% + 0,49 USD, iar plățile pentru bunuri și servicii 2,99%. Plățile internaționale adaugă 1,5%.',
+            ],
+            [
+                'question' => 'Cum primesc o sumă exactă?',
+                'answer' => 'Alege „Suma de solicitat” și introdu suma pe care vrei s-o primești. Calculatorul găsește suma pe care trebuie s-o ceri pentru ca, după comisioane, să primești exact această sumă.',
+            ],
+            [
+                'question' => 'Ce tip de plată ar trebui să aleg?',
+                'answer' => 'PayPal Checkout pentru plățile făcute printr-un buton PayPal de pe site-ul tău, plată cu cardul pentru cardurile plătite prin PayPal și bunuri și servicii pentru plățile trimise către tine dintr-un cont PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Suma plății',
+            'target' => 'Suma pe care vrei s-o primești',
+        ],
+        'labels' => [
+            'payment' => 'Plată',
+            'fee' => 'Comision PayPal',
+            'you_receive' => 'Primești',
+            'request' => 'Suma de solicitat',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calculator de marjă de profit',
+        'title' => 'Calculator de marjă de profit - marjă, adaos comercial și preț de vânzare',
+        'description' => 'Calculează profitul, marja și adaosul comercial pornind de la cost și preț sau află prețul de vânzare pentru o marjă sau un adaos țintă.',
+        'faq' => [
+            [
+                'question' => 'Care este diferența dintre marjă și adaos comercial?',
+                'answer' => 'Marja este profitul exprimat ca procent din prețul de vânzare. Adaosul comercial este profitul exprimat ca procent din cost. Un produs de 40 $ vândut cu 100 $ are o marjă de 60% și un adaos de 150%.',
+            ],
+            [
+                'question' => 'Cum aflu prețul pentru o marjă țintă?',
+                'answer' => 'Alege „Preț din marjă” și introdu costul și marja dorită. Prețul este cost ÷ (1 − marjă).',
+            ],
+            [
+                'question' => 'De ce marja nu poate fi 100%?',
+                'answer' => 'O marjă de 100% înseamnă că produsul nu costă nimic, deci niciun preț nu o poate atinge pornind de la un cost real.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Cost',
+            'price' => 'Preț de vânzare',
+            'margin' => 'Marjă țintă',
+            'markup' => 'Adaos țintă',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marja trebuie să fie sub 100%',
+            'cost' => 'Cost',
+            'price' => 'Preț',
+            'profit' => 'Profit',
+            'margin' => 'Marjă',
+            'markup' => 'Adaos',
+        ],
+    ],
 ];

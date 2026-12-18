@@ -59,6 +59,7 @@
     "Terms of Use": "Όροι χρήσης",
     "Company": "Εταιρεία",
     "Cookie settings": "Ρυθμίσεις cookie",
+    "This page is available in English only.": "Αυτή η σελίδα είναι διαθέσιμη μόνο στα Αγγλικά.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Χρησιμοποιούμε cookie ανάλυσης για να δούμε ποια εργαλεία είναι χρήσιμα. Ό,τι εισάγετε στα εργαλεία δεν φεύγει ποτέ από το πρόγραμμα περιήγησής σας.",
     "Accept": "Αποδοχή",
     "Decline": "Απόρριψη",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Επικοινωνήστε με την ομάδα του :app για ερωτήσεις, αναφορές σφαλμάτων, διορθώσεις μετάφρασης ή ιδέες για εργαλεία.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Πώς χειρίζεται το :app τα δεδομένα σας: τα εργαλεία εκτελούνται στο πρόγραμμα περιήγησής σας και συλλέγουμε μόνο ό,τι χρειάζεται για τη λειτουργία και τη βελτίωση του ιστότοπου.",
     "The terms for using :app and its free online tools.": "Οι όροι χρήσης του :app και των δωρεάν διαδικτυακών εργαλείων του.",
-    "Last updated: :date": "Τελευταία ενημέρωση: :date"
+    "Last updated: :date": "Τελευταία ενημέρωση: :date",
+    "Your numbers": "Οι αριθμοί σας",
+    "Reset": "Επαναφορά",
+    "Settings": "Ρυθμίσεις",
+    "Result": "Αποτέλεσμα",
+    "Where the money goes": "Πού πηγαίνουν τα χρήματα",
+    "Breakdown": "Ανάλυση"
 }

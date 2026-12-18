@@ -89,6 +89,22 @@ return [
 
     'group' => 'Csoportos jelmez',
 
+    'region' => 'Webshop országa',
+
+    'offsite_ads' => 'Külső hirdetések (Offsite Ads)',
+
+    'plan' => 'Csomag',
+
+    'payments' => 'Fizetések',
+
+    'fee_rate' => 'Végső értékesítési jutalék (%)',
+
+    'promoted_rate' => 'Kiemelt hirdetés díja (%)',
+
+    'fee_type' => 'Fizetési mód',
+
+    'international' => 'Nemzetközi',
+
     'choices' => [
         'format' => 'Formátum',
         'minify' => 'Tömörítés',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibájt (TiB)',
         'pib' => 'Pebibájt (PiB)',
         'all_units' => 'Minden mértékegység',
+        'united_states' => 'Egyesült Államok',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Egyesült Királyság',
+        'european_union' => 'Európai Unió',
+        'australia' => 'Ausztrália',
+        'no_ads' => 'Nem hirdetésből',
+        'ads_15' => 'Hirdetésből (15%)',
+        'ads_12' => 'Hirdetésből (12%, 10 ezer dollár feletti webshopok)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Más szolgáltató',
+        'fees_from_amount' => 'Jutalék az összegből',
+        'amount_to_request' => 'Kérendő összeg',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Kártyás fizetés',
+        'goods_services' => 'Áruk és szolgáltatások',
+        'from_price' => 'Árrés az árból',
+        'from_margin' => 'Ár az árrésből',
+        'from_markup' => 'Ár a felárból',
     ],
 ];

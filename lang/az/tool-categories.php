@@ -35,4 +35,9 @@ return [
         'name' => 'Əyləncəli generatorlar',
         'description' => 'Təsadüfi adlar, sözlər, maraqlı faktlar, atalar sözləri, çağırışlar və oyunlar və hekayələr üçün digər ideyalar.',
     ],
+
+    'sellers' => [
+        'name' => 'Satıcılar üçün kalkulyatorlar',
+        'description' => 'Onlayn satışlar üçün Etsy, Shopify, eBay və PayPal komissiyalarını, mənfəəti, marjanı və əlavə dəyər faizini (markup) hesablayın.',
+    ],
 ];

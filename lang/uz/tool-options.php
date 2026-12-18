@@ -89,6 +89,22 @@ return [
 
     'group' => 'Guruh kostyumi',
 
+    'region' => 'Do\'kon joylashgan davlat',
+
+    'offsite_ads' => 'Offsite Ads (sayt tashqarisidagi reklama)',
+
+    'plan' => 'Tarif',
+
+    'payments' => 'To\'lovlar',
+
+    'fee_rate' => 'Yakuniy qiymat komissiyasi (%)',
+
+    'promoted_rate' => 'Reklama orqali sotuv komissiyasi (%)',
+
+    'fee_type' => 'To\'lov turi',
+
+    'international' => 'Xalqaro',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikatsiya',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibaytlar (TiB)',
         'pib' => 'Pebibaytlar (PiB)',
         'all_units' => 'Barcha birliklar',
+        'united_states' => 'Amerika Qo\'shma Shtatlari',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Buyuk Britaniya',
+        'european_union' => 'Yevropa Ittifoqi',
+        'australia' => 'Avstraliya',
+        'no_ads' => 'Reklamadan emas',
+        'ads_15' => 'Reklamadan (15%)',
+        'ads_12' => 'Reklamadan (12%, $10 ming+ do\'konlar)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Boshqa provayder',
+        'fees_from_amount' => 'Summadan komissiya',
+        'amount_to_request' => 'So\'raladigan summa',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Karta orqali to\'lov',
+        'goods_services' => 'Tovarlar va xizmatlar',
+        'from_price' => 'Narxdan marja',
+        'from_margin' => 'Marjadan narx',
+        'from_markup' => 'Ustamadan narx',
     ],
 ];

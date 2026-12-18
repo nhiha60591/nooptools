@@ -59,6 +59,7 @@
     "Terms of Use": "İstifadə şərtləri",
     "Company": "Şirkət",
     "Cookie settings": "Kuki parametrləri",
+    "This page is available in English only.": "Bu səhifə yalnız ingilis dilində mövcuddur.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Hansı alətlərin faydalı olduğunu görmək üçün analitik kukilərdən istifadə edirik. Alətlərə daxil etdikləriniz heç vaxt brauzerinizdən çıxmır.",
     "Accept": "Qəbul et",
     "Decline": "İmtina et",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Suallar, xəta bildirişləri, tərcümə düzəlişləri və ya alət ideyaları üçün :app komandası ilə əlaqə saxlayın.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app məlumatlarınızla necə davranır: alətlər brauzerinizdə işləyir və biz yalnız saytın işləməsi və təkmilləşdirilməsi üçün lazım olanı toplayırıq.",
     "The terms for using :app and its free online tools.": ":app və onun pulsuz onlayn alətlərindən istifadə şərtləri.",
-    "Last updated: :date": "Son yenilənmə: :date"
+    "Last updated: :date": "Son yenilənmə: :date",
+    "Your numbers": "Sizin rəqəmləriniz",
+    "Reset": "Sıfırla",
+    "Settings": "Parametrlər",
+    "Result": "Nəticə",
+    "Where the money goes": "Pul hara gedir",
+    "Breakdown": "Təfərrüatlar"
 }

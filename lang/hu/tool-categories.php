@@ -35,4 +35,9 @@ return [
         'name' => 'Vicces generátorok',
         'description' => 'Véletlenszerű nevek, szavak, érdekességek, közmondások, kihívások és más ötletek játékokhoz és történetekhez.',
     ],
+
+    'sellers' => [
+        'name' => 'Eladói kalkulátorok',
+        'description' => 'Számold ki az Etsy, Shopify, eBay és PayPal díjakat, a nyereséget, a árrést és az árrésszázalékot online értékesítéshez.',
+    ],
 ];

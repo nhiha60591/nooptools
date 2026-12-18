@@ -35,4 +35,9 @@ return [
         'name' => 'Generatoare amuzante',
         'description' => 'Nume, cuvinte aleatorii, curiozități, proverbe, provocări și alte idei pentru jocuri și povești.',
     ],
+
+    'sellers' => [
+        'name' => 'Calculatoare pentru vânzători',
+        'description' => 'Calculează comisioanele Etsy, Shopify, eBay și PayPal, profitul, marja și adaosul comercial pentru vânzările online.',
+    ],
 ];

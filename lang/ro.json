@@ -59,6 +59,7 @@
     "Terms of Use": "Termeni de utilizare",
     "Company": "Companie",
     "Cookie settings": "Setări cookie",
+    "This page is available in English only.": "Această pagină este disponibilă doar în limba engleză.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Folosim cookie-uri de analiză pentru a vedea ce instrumente sunt utile. Ce introduci în instrumente nu părăsește niciodată browserul tău.",
     "Accept": "Accept",
     "Decline": "Refuz",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Contactează echipa :app pentru întrebări, raportări de erori, corecturi de traducere sau idei de instrumente.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Cum tratează :app datele tale: instrumentele rulează în browser, iar noi colectăm doar ce este necesar pentru a funcționa și a îmbunătăți site-ul.",
     "The terms for using :app and its free online tools.": "Termenii de utilizare pentru :app și instrumentele sale online gratuite.",
-    "Last updated: :date": "Ultima actualizare: :date"
+    "Last updated: :date": "Ultima actualizare: :date",
+    "Your numbers": "Numerele tale",
+    "Reset": "Resetează",
+    "Settings": "Setări",
+    "Result": "Rezultat",
+    "Where the money goes": "Unde se duc banii",
+    "Breakdown": "Detalii"
 }

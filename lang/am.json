@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ለጥያቄዎች፣ የስህተት ሪፖርቶች፣ የትርጉም እርማቶች ወይም የመሣሪያ ሀሳቦች የ:app ቡድንን ያግኙ።",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app ውሂብዎን እንዴት እንደሚይዝ: መሣሪያዎቹ በአሳሽዎ ውስጥ ይሠራሉ፣ እኛም ጣቢያውን ለማስኬድና ለማሻሻል የሚያስፈልገውን ብቻ እንሰበስባለን።",
     "The terms for using :app and its free online tools.": ":appን እና ነፃ የመስመር ላይ መሣሪያዎቹን የመጠቀሚያ ውሎች።",
-    "Last updated: :date": "ለመጨረሻ ጊዜ የተዘመነው: :date"
+    "Last updated: :date": "ለመጨረሻ ጊዜ የተዘመነው: :date",
+    "Your numbers": "የእርስዎ ቁጥሮች",
+    "Reset": "እንደገና አስጀምር",
+    "Settings": "ቅንብሮች",
+    "Result": "ውጤት",
+    "Where the money goes": "ገንዘቡ የሚሄደው የት ነው",
+    "Breakdown": "ዝርዝር ትንተና"
 }

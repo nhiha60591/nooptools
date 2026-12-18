@@ -89,6 +89,22 @@ return [
 
     'group' => 'Pakaian kumpulan',
 
+    'region' => 'Negara kedai',
+
+    'offsite_ads' => 'Iklan Luar Tapak (Offsite Ads)',
+
+    'plan' => 'Pelan',
+
+    'payments' => 'Pembayaran',
+
+    'fee_rate' => 'Yuran nilai akhir (%)',
+
+    'promoted_rate' => 'Kadar iklan dipromosikan (%)',
+
+    'fee_type' => 'Jenis pembayaran',
+
+    'international' => 'Antarabangsa',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Kecilkan',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibait (TiB)',
         'pib' => 'Pebibait (PiB)',
         'all_units' => 'Semua unit',
+        'united_states' => 'Amerika Syarikat',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'United Kingdom',
+        'european_union' => 'Kesatuan Eropah',
+        'australia' => 'Australia',
+        'no_ads' => 'Bukan dari iklan',
+        'ads_15' => 'Daripada iklan (15%)',
+        'ads_12' => 'Daripada iklan (12%, kedai $10k+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Penyedia lain',
+        'fees_from_amount' => 'Yuran atas jumlah',
+        'amount_to_request' => 'Jumlah untuk dipinta',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Pembayaran kad',
+        'goods_services' => 'Barangan & perkhidmatan',
+        'from_price' => 'Margin daripada harga',
+        'from_margin' => 'Harga daripada margin',
+        'from_markup' => 'Harga daripada kenaikan harga (markup)',
     ],
 ];

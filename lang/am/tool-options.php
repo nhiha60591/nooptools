@@ -89,6 +89,22 @@ return [
 
     'group' => 'የቡድን አለባበስ',
 
+    'region' => 'የሱቅ አገር',
+
+    'offsite_ads' => 'የውጭ ድር ጣቢያ ማስታወቂያዎች (Offsite Ads)',
+
+    'plan' => 'ፕላን',
+
+    'payments' => 'ክፍያዎች',
+
+    'fee_rate' => 'የመጨረሻ ዋጋ ክፍያ (%)',
+
+    'promoted_rate' => 'የሚተዋወቅ ማስታወቂያ ተመን (%)',
+
+    'fee_type' => 'የክፍያ ዓይነት',
+
+    'international' => 'ዓለም አቀፍ',
+
     'choices' => [
         'format' => 'ቅርጸት',
         'minify' => 'አሳንስ (ቦታ ቆጥብ)',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ቴቢባይት (TiB)',
         'pib' => 'ፔቢባይት (PiB)',
         'all_units' => 'ሁሉም ክፍሎች',
+        'united_states' => 'አሜሪካ',
+        'canada' => 'ካናዳ',
+        'united_kingdom' => 'እንግሊዝ',
+        'european_union' => 'የአውሮፓ ህብረት',
+        'australia' => 'አውስትራሊያ',
+        'no_ads' => 'ከማስታወቂያ ያልመጣ',
+        'ads_15' => 'ከማስታወቂያ የመጣ (15%)',
+        'ads_12' => 'ከማስታወቂያ የመጣ (12%፣ ከ$10k በላይ ሽያጭ ያላቸው ሱቆች)',
+        'basic' => 'መሠረታዊ',
+        'grow' => 'Grow',
+        'advanced' => 'የላቀ',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ሌላ አቅራቢ',
+        'fees_from_amount' => 'በመጠን ላይ ያለ ክፍያ',
+        'amount_to_request' => 'የሚጠየቅ መጠን',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'የካርድ ክፍያ',
+        'goods_services' => 'ዕቃዎችና አገልግሎቶች',
+        'from_price' => 'ከዋጋ የሚገኝ ትርፍ ህዳግ',
+        'from_margin' => 'ከትርፍ ህዳግ የሚገኝ ዋጋ',
+        'from_markup' => 'ከማርክአፕ የሚገኝ ዋጋ',
     ],
 ];

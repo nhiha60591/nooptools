@@ -35,4 +35,9 @@ return [
         'name' => 'Zábavné generátory',
         'description' => 'Náhodná jména, slova, zajímavosti, přísloví, výzvy a další nápady pro hry a příběhy.',
     ],
+
+    'sellers' => [
+        'name' => 'Kalkulačky pro prodejce',
+        'description' => 'Spočítejte poplatky Etsy, Shopify, eBay a PayPal, zisk, marži a přirážku pro online prodej.',
+    ],
 ];

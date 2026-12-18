@@ -89,6 +89,22 @@ return [
 
     'group' => 'Групов костюм',
 
+    'region' => 'Държава на магазина',
+
+    'offsite_ads' => 'Реклами извън платформата (Offsite Ads)',
+
+    'plan' => 'План',
+
+    'payments' => 'Плащания',
+
+    'fee_rate' => 'Такса върху крайната стойност (%)',
+
+    'promoted_rate' => 'Ставка за промотирана реклама (%)',
+
+    'fee_type' => 'Тип плащане',
+
+    'international' => 'Международно',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Минимизиране',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Тебибайтове (TiB)',
         'pib' => 'Пебибайтове (PiB)',
         'all_units' => 'Всички единици',
+        'united_states' => 'Съединени щати',
+        'canada' => 'Канада',
+        'united_kingdom' => 'Обединено кралство',
+        'european_union' => 'Европейски съюз',
+        'australia' => 'Австралия',
+        'no_ads' => 'Не от реклама',
+        'ads_15' => 'От реклама (15%)',
+        'ads_12' => 'От реклама (12%, магазини над 10 хил. долара)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Друг доставчик',
+        'fees_from_amount' => 'Такса върху сумата',
+        'amount_to_request' => 'Сума за искане',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Плащане с карта',
+        'goods_services' => 'Стоки и услуги',
+        'from_price' => 'Марж от цената',
+        'from_margin' => 'Цена от маржа',
+        'from_markup' => 'Цена от надценката',
     ],
 ];

@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Vyberte jednotku, ze které a do které chcete převádět',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Kalkulačka poplatků Etsy',
+        'title' => 'Kalkulačka poplatků Etsy - poplatky, zisk a bod zzvratu',
+        'description' => 'Spočítejte poplatky Etsy za založení nabídky, transakci, zpracování platby a Offsite Ads a zjistěte svůj zisk a marži z každého prodeje.',
+        'faq' => [
+            [
+                'question' => 'Jaké poplatky si Etsy účtuje za prodej?',
+                'answer' => 'Poplatek za založení nabídky 0,20 USD, transakční poplatek 6,5 % z ceny zboží plus poštovného a poplatek za zpracování platby, který v USA činí 3 % + 0,25 USD. Offsite Ads přidávají 12 % nebo 15 %, pokud prodej přivede reklama.',
+            ],
+            [
+                'question' => 'Co mám zadat jako své náklady?',
+                'answer' => 'Vše, co vás zboží stojí: materiál, obal a poštovné, které platíte vy. Pokud se vás poštovné nebo náklady netýkají, nechte 0.',
+            ],
+            [
+                'question' => 'Co je bod zvratu (cena bez ztráty)?',
+                'answer' => 'Nejnižší cena zboží, při které prodej pokryje všechny poplatky Etsy i vaše náklady, takže je váš zisk nulový.',
+            ],
+            [
+                'question' => 'Jsou poplatky vždy přesné?',
+                'answer' => 'Vycházejí ze zveřejněných standardních sazeb Etsy. Některé země přidávají regulatorní provozní poplatek nebo poplatek za převod měn a daň z prodeje není zahrnuta, proto konečnou částku ověřte ve svém platebním účtu Etsy.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena zboží',
+            'shipping' => 'Účtované poštovné',
+            'costs' => 'Vaše náklady',
+        ],
+        'labels' => [
+            'order_total' => 'Celkem za objednávku',
+            'total_fees' => 'Poplatky celkem',
+            'of_order' => ':percent objednávky',
+            'costs' => 'Vaše náklady',
+            'profit' => 'Zisk',
+            'margin' => 'Marže',
+            'break_even' => 'Bod zvratu',
+            'break_even_hint' => 'Nejnižší cena bez ztráty',
+            'listing_fee' => 'Poplatek za nabídku',
+            'transaction_fee' => 'Transakční poplatek',
+            'processing_fee' => 'Zpracování platby',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Kalkulačka poplatků Shopify',
+        'title' => 'Kalkulačka poplatků Shopify - transakční poplatky a zisk z objednávky',
+        'description' => 'Spočítejte poplatky za platby kartou přes Shopify Payments a transakční poplatky třetích stran v plánech Basic, Grow a Advanced a zjistěte svůj zisk z objednávky.',
+        'faq' => [
+            [
+                'question' => 'Kolik si Shopify bere z prodeje?',
+                'answer' => 'U Shopify Payments v USA stojí online platby kartou 2,9 % + 0,30 USD v plánu Basic, 2,7 % + 0,30 USD v plánu Grow a 2,5 % + 0,30 USD v plánu Advanced.',
+            ],
+            [
+                'question' => 'Co je transakční poplatek třetí strany?',
+                'answer' => 'Pokud používáte jiného poskytovatele plateb, například PayPal, Shopify si účtuje 2 % u plánu Basic, 1 % u plánu Grow a 0,6 % u plánu Advanced, a to navíc k poplatku samotného poskytovatele.',
+            ],
+            [
+                'question' => 'Je v ceně zahrnut měsíční poplatek za plán?',
+                'answer' => 'Ne. Kalkulačka ukazuje poplatky u každé objednávky. Vydělte měsíční cenu plánu počtem objednávek a zjistíte, kolik vás stojí na jednu objednávku.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena zboží',
+            'shipping' => 'Účtované poštovné',
+            'costs' => 'Vaše náklady',
+        ],
+        'labels' => [
+            'order_total' => 'Celkem za objednávku',
+            'total_fees' => 'Poplatky celkem',
+            'of_order' => ':percent objednávky',
+            'costs' => 'Vaše náklady',
+            'profit' => 'Zisk',
+            'margin' => 'Marže',
+            'break_even' => 'Bod zvratu (cena)',
+            'break_even_hint' => 'Nejnižší cena bez ztráty',
+            'card_fee' => 'Poplatek za kartu',
+            'third_party_fee' => 'Poplatek třetí strany',
+            'paypal_fee' => 'Poplatek PayPal',
+            'gateway_note' => 'Poplatky vašeho poskytovatele plateb nejsou zahrnuty.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Kalkulačka poplatků eBay',
+        'title' => 'Kalkulačka poplatků eBay – poplatky z konečné hodnoty a zisk',
+        'description' => 'Spočítejte poplatky eBay z konečné hodnoty, poplatek za objednávku a náklady na Promoted Listings a zjistěte svůj zisk a bod zvratu.',
+        'faq' => [
+            [
+                'question' => 'Jak vysoký je poplatek eBay z konečné hodnoty?',
+                'answer' => 'Ve většině kategorií v USA činí 13,6 % z celkové částky, kterou kupující zaplatí, až do 7 500 USD a nad tuto částku 2,35 %. Některé kategorie mají jiné sazby, proto můžete sazbu změnit.',
+            ],
+            [
+                'question' => 'Co je poplatek za objednávku?',
+                'answer' => '0,30 USD u objednávek do 10 USD a 0,40 USD u větších objednávek.',
+            ],
+            [
+                'question' => 'Jak se počítají Promoted Listings?',
+                'answer' => 'Zadejte svou sazbu za reklamu. Kalkulačka ji účtuje z celkové částky objednávky, tak se propagovaný prodej fakturuje.',
+            ],
+            [
+                'question' => 'Je zahrnuta daň z prodeje?',
+                'answer' => 'Ne. eBay účtuje poplatek z konečné hodnoty i z daně z prodeje, kterou vybírá, takže váš skutečný poplatek může být mírně vyšší.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena zboží',
+            'shipping' => 'Účtovaná doprava',
+            'costs' => 'Vaše náklady',
+        ],
+        'labels' => [
+            'order_total' => 'Celkem za objednávku',
+            'total_fees' => 'Poplatky celkem',
+            'of_order' => ':percent objednávky',
+            'costs' => 'Vaše náklady',
+            'profit' => 'Zisk',
+            'margin' => 'Marže',
+            'break_even' => 'Bod zvratu (cena)',
+            'break_even_hint' => 'Nejnižší cena bez ztráty',
+            'final_value_fee' => 'Poplatek z konečné hodnoty',
+            'per_order_fee' => 'Poplatek za objednávku',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Kalkulačka poplatků PayPal',
+        'title' => 'Kalkulačka poplatků PayPal – poplatky a kolik si říct',
+        'description' => 'Zjistěte, kolik PayPal z platby strhne, nebo kolik požadovat, abyste po odečtení poplatků dostali přesnou částku.',
+        'faq' => [
+            [
+                'question' => 'Kolik si PayPal účtuje?',
+                'answer' => 'V USA stojí platby přes PayPal Checkout 3,49 % + 0,49 USD, platby kartou 2,99 % + 0,49 USD a platby za zboží a služby 2,99 %. U mezinárodních plateb se připočítává 1,5 %.',
+            ],
+            [
+                'question' => 'Jak obdržím přesnou částku?',
+                'answer' => 'Vyberte „Částka k vyžádání“ a zadejte, kolik chcete obdržet. Kalkulačka zjistí, jakou částku máte požadovat, abyste po odečtení poplatků dostali přesně tolik.',
+            ],
+            [
+                'question' => 'Jaký typ platby mám zvolit?',
+                'answer' => 'PayPal Checkout pro platby přes tlačítko PayPal na vašem webu, platba kartou pro karty placené přes PayPal a zboží a služby pro platby odeslané z účtu PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Částka platby',
+            'target' => 'Částka, kterou chcete obdržet',
+        ],
+        'labels' => [
+            'payment' => 'Platba',
+            'fee' => 'Poplatek PayPal',
+            'you_receive' => 'Obdržíte',
+            'request' => 'Částka k vyžádání',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kalkulačka ziskové marže',
+        'title' => 'Kalkulačka ziskové marže - marže, přirážka a prodejní cena',
+        'description' => 'Vypočítejte zisk, marži a přirážku z nákladů a ceny, nebo zjistěte prodejní cenu pro cílovou marži či přirážku.',
+        'faq' => [
+            [
+                'question' => 'Jaký je rozdíl mezi marží a přirážkou?',
+                'answer' => 'Marže je zisk jako podíl z prodejní ceny. Přirážka je zisk jako podíl z nákladů. Zboží s nákladem 40 $ prodané za 100 $ má marži 60 % a přirážku 150 %.',
+            ],
+            [
+                'question' => 'Jak zjistím cenu pro cílovou marži?',
+                'answer' => 'Vyberte „Cena z marže“ a zadejte náklady a požadovanou marži. Cena je náklady ÷ (1 − marže).',
+            ],
+            [
+                'question' => 'Proč nemůže být marže 100 %?',
+                'answer' => 'Marže 100 % znamená, že zboží nestojí nic, takže jí z reálných nákladů nelze žádnou cenou dosáhnout.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Náklady',
+            'price' => 'Prodejní cena',
+            'margin' => 'Cílová marže',
+            'markup' => 'Cílová přirážka',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marže musí být nižší než 100 %',
+            'cost' => 'Náklady',
+            'price' => 'Cena',
+            'profit' => 'Zisk',
+            'margin' => 'Marže',
+            'markup' => 'Přirážka',
+        ],
+    ],
 ];

@@ -35,4 +35,9 @@ return [
         'name' => 'Leuke generators',
         'description' => 'Willekeurige namen, woorden, weetjes, spreekwoorden, uitdagingen en andere ideeën voor spelletjes en verhalen.',
     ],
+
+    'sellers' => [
+        'name' => 'Rekenmachines voor verkopers',
+        'description' => 'Bereken de kosten van Etsy, Shopify, eBay en PayPal, plus winst, marge en winstopslag voor online verkoop.',
+    ],
 ];

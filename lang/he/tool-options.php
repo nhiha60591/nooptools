@@ -89,6 +89,22 @@ return [
 
     'group' => 'תחפושת קבוצתית',
 
+    'region' => 'מדינת החנות',
+
+    'offsite_ads' => 'פרסומות מחוץ לאתר (Offsite Ads)',
+
+    'plan' => 'תוכנית',
+
+    'payments' => 'תשלומים',
+
+    'fee_rate' => 'עמלת ערך סופי (%)',
+
+    'promoted_rate' => 'תעריף מודעה מקודמת (%)',
+
+    'fee_type' => 'סוג תשלום',
+
+    'international' => 'בינלאומי',
+
     'choices' => [
         'format' => 'פורמט',
         'minify' => 'מזעור',
@@ -298,5 +314,27 @@ return [
         'tib' => 'טביבייטים (TiB)',
         'pib' => 'פביבייטים (PiB)',
         'all_units' => 'כל היחידות',
+        'united_states' => 'ארצות הברית',
+        'canada' => 'קנדה',
+        'united_kingdom' => 'בריטניה',
+        'european_union' => 'האיחוד האירופי',
+        'australia' => 'אוסטרליה',
+        'no_ads' => 'לא ממודעה',
+        'ads_15' => 'ממודעה (15%)',
+        'ads_12' => 'ממודעה (12%, חנויות מעל $10k)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ספק אחר',
+        'fees_from_amount' => 'עמלה מהסכום',
+        'amount_to_request' => 'סכום לבקשה',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'תשלום בכרטיס',
+        'goods_services' => 'סחורות ושירותים',
+        'from_price' => 'שולי רווח מהמחיר',
+        'from_margin' => 'מחיר משולי הרווח',
+        'from_markup' => 'מחיר מתוספת מחיר (markup)',
     ],
 ];

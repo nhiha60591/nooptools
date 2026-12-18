@@ -35,4 +35,9 @@ return [
         'name' => 'Qiziqarli generatorlar',
         'description' => 'O\'yinlar va hikoyalar uchun tasodifiy ismlar, so\'zlar, qiziqarli faktlar, maqollar, topshiriqlar va boshqa g\'oyalar.',
     ],
+
+    'sellers' => [
+        'name' => 'Sotuvchilar uchun kalkulyatorlar',
+        'description' => 'Onlayn savdo uchun Etsy, Shopify, eBay va PayPal komissiyalarini, foyda, marja va ustama narxni hisoblang.',
+    ],
 ];

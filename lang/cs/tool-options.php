@@ -89,6 +89,22 @@ return [
 
     'group' => 'Skupinový kostým',
 
+    'region' => 'Země obchodu',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'Tarif',
+
+    'payments' => 'Platby',
+
+    'fee_rate' => 'Provize z konečné hodnoty (%)',
+
+    'promoted_rate' => 'Sazba propagované reklamy (%)',
+
+    'fee_type' => 'Typ platby',
+
+    'international' => 'Mezinárodní',
+
     'choices' => [
         'format' => 'Formát',
         'minify' => 'Zmenšit (minify)',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibajty (TiB)',
         'pib' => 'Pebibajty (PiB)',
         'all_units' => 'Všechny jednotky',
+        'united_states' => 'Spojené státy',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Spojené království',
+        'european_union' => 'Evropská unie',
+        'australia' => 'Austrálie',
+        'no_ads' => 'Ne z reklamy',
+        'ads_15' => 'Z reklamy (15 %)',
+        'ads_12' => 'Z reklamy (12 %, obchody s obratem 10 tis. $+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Jiný poskytovatel',
+        'fees_from_amount' => 'Poplatek z částky',
+        'amount_to_request' => 'Částka k vyúčtování',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Platba kartou',
+        'goods_services' => 'Zboží a služby',
+        'from_price' => 'Marže z ceny',
+        'from_margin' => 'Cena z marže',
+        'from_markup' => 'Cena z přirážky',
     ],
 ];

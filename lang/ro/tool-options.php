@@ -89,6 +89,22 @@ return [
 
     'group' => 'Costum de grup',
 
+    'region' => 'Țara magazinului',
+
+    'offsite_ads' => 'Reclame externe (Offsite Ads)',
+
+    'plan' => 'Plan',
+
+    'payments' => 'Plăți',
+
+    'fee_rate' => 'Comision final pe valoare (%)',
+
+    'promoted_rate' => 'Tarif reclamă promovată (%)',
+
+    'fee_type' => 'Tip de plată',
+
+    'international' => 'Internațional',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifică',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebioctețí (TiB)',
         'pib' => 'Pebioctețí (PiB)',
         'all_units' => 'Toate unitățile',
+        'united_states' => 'Statele Unite',
+        'canada' => 'Canada',
+        'united_kingdom' => 'Regatul Unit',
+        'european_union' => 'Uniunea Europeană',
+        'australia' => 'Australia',
+        'no_ads' => 'Nu provine dintr-o reclamă',
+        'ads_15' => 'Dintr-o reclamă (15%)',
+        'ads_12' => 'Dintr-o reclamă (12%, magazine cu peste 10.000 USD)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Alt procesator de plăți',
+        'fees_from_amount' => 'Comision din sumă',
+        'amount_to_request' => 'Suma de solicitat',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Plată cu cardul',
+        'goods_services' => 'Bunuri și servicii',
+        'from_price' => 'Marjă din preț',
+        'from_margin' => 'Preț din marjă',
+        'from_markup' => 'Preț din adaos',
     ],
 ];

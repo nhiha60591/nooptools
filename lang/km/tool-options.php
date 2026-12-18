@@ -89,6 +89,22 @@ return [
 
     'group' => 'ឈុតក្រុម',
 
+    'region' => 'ប្រទេសរបស់ហាង',
+
+    'offsite_ads' => 'ពាណិជ្ជកម្មក្រៅគេហទំព័រ (Offsite Ads)',
+
+    'plan' => 'គម្រោង',
+
+    'payments' => 'ការទូទាត់',
+
+    'fee_rate' => 'ថ្លៃសេវាតម្លៃចុងក្រោយ (%)',
+
+    'promoted_rate' => 'អត្រាពាណិជ្ជកម្មផ្សព្វផ្សាយ (%)',
+
+    'fee_type' => 'ប្រភេទការទូទាត់',
+
+    'international' => 'អន្តរជាតិ',
+
     'choices' => [
         'format' => 'ទម្រង់',
         'minify' => 'បីបត់ (Minify)',
@@ -298,5 +314,27 @@ return [
         'tib' => 'តេប៊ីបៃ (TiB)',
         'pib' => 'ពេប៊ីបៃ (PiB)',
         'all_units' => 'គ្រប់ឯកតាទាំងអស់',
+        'united_states' => 'សហរដ្ឋអាមេរិក',
+        'canada' => 'កាណាដា',
+        'united_kingdom' => 'ចក្រភពអង់គ្លេស',
+        'european_union' => 'សហភាពអឺរ៉ុប',
+        'australia' => 'អូស្ត្រាលី',
+        'no_ads' => 'មិនមកពីពាណិជ្ជកម្ម',
+        'ads_15' => 'មកពីពាណិជ្ជកម្ម (15%)',
+        'ads_12' => 'មកពីពាណិជ្ជកម្ម (12%, ហាងលក់លើស $10k)',
+        'basic' => 'មូលដ្ឋាន',
+        'grow' => 'កំណើន',
+        'advanced' => 'កម្រិតខ្ពស់',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'អ្នកផ្តល់សេវាផ្សេងទៀត',
+        'fees_from_amount' => 'ថ្លៃសេវាលើចំនួនទឹកប្រាក់',
+        'amount_to_request' => 'ចំនួនទឹកប្រាក់ត្រូវស្នើសុំ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'ការទូទាត់ដោយកាត',
+        'goods_services' => 'ទំនិញ និងសេវា',
+        'from_price' => 'ប្រាក់ចំណេញពីតម្លៃ',
+        'from_margin' => 'តម្លៃពីប្រាក់ចំណេញ',
+        'from_markup' => 'តម្លៃពីការបូកថែម',
     ],
 ];

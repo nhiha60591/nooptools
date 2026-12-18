@@ -89,6 +89,22 @@ return [
 
     'group' => 'Aṣọ ẹgbẹ',
 
+    'region' => 'Orílẹ̀-èdè ṣọ́ọ̀bù',
+
+    'offsite_ads' => 'Àwọn Ìpolówó Lóde Ojú Òpó',
+
+    'plan' => 'Ètò',
+
+    'payments' => 'Àwọn Ìsanwó',
+
+    'fee_rate' => 'Owó ìkẹyìn lórí iye ọjà (%)',
+
+    'promoted_rate' => 'Iye owó ìpolówó tí a gbé lárugẹ (%)',
+
+    'fee_type' => 'Irú ìsanwó',
+
+    'international' => 'Ti Àgbáyé',
+
     'choices' => [
         'format' => 'Ọna kika',
         'minify' => 'Dín kù',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibytes (TiB)',
         'pib' => 'Pebibytes (PiB)',
         'all_units' => 'Gbogbo àwọn ẹyọ',
+        'united_states' => 'Orílẹ̀-èdè Amẹ́ríkà',
+        'canada' => 'Kánádà',
+        'united_kingdom' => 'Orílẹ̀-èdè Gẹ̀ẹ́sì',
+        'european_union' => 'Àjọ Ìlà-Oòrùn Yúróòpù',
+        'australia' => 'Ọsirélíà',
+        'no_ads' => 'Kì í ṣe láti ara ìpolówó',
+        'ads_15' => 'Láti ara ìpolówó (15%)',
+        'ads_12' => 'Láti ara ìpolówó (12%, àwọn ṣọ́ọ̀bù $10k+)',
+        'basic' => 'Ìpìlẹ̀',
+        'grow' => 'Dàgbà',
+        'advanced' => 'Gíga',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Olùpèsè mìíràn',
+        'fees_from_amount' => 'Owó ìdíyelé lórí iye owó',
+        'amount_to_request' => 'Iye owó tí a máa béèrè',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Ìsanwó pẹ̀lú káàdì',
+        'goods_services' => 'Ọjà àti iṣẹ́',
+        'from_price' => 'Ère láti iye owó ọjà',
+        'from_margin' => 'Iye owó láti ère',
+        'from_markup' => 'Iye owó láti ìfikún owó',
     ],
 ];

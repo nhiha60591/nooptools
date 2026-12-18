@@ -35,4 +35,9 @@ return [
         'name' => 'Roliga generatorer',
         'description' => 'Slumpmässiga namn, ord, kuriosa, ordspråk, utmaningar och andra idéer till spel och berättelser.',
     ],
+
+    'sellers' => [
+        'name' => 'Kalkylatorer för säljare',
+        'description' => 'Beräkna avgifter för Etsy, Shopify, eBay och PayPal samt vinst, marginal och påslag för försäljning online.',
+    ],
 ];
