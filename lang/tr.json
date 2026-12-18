@@ -59,6 +59,7 @@
     "Terms of Use": "Kullanım Koşulları",
     "Company": "Şirket",
     "Cookie settings": "Çerez ayarları",
+    "This page is available in English only.": "Bu sayfa yalnızca İngilizce olarak mevcuttur.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Hangi araçların faydalı olduğunu görmek için analiz çerezleri kullanıyoruz. Araçlara girdiğiniz hiçbir şey tarayıcınızdan dışarı çıkmaz.",
     "Accept": "Kabul et",
     "Decline": "Reddet",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Sorular, hata bildirimleri, çeviri düzeltmeleri veya araç fikirleri için :app ekibiyle iletişime geçin.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app verilerinizi nasıl işler: araçlar tarayıcınızda çalışır ve yalnızca siteyi çalıştırmak ve geliştirmek için gerekenleri toplarız.",
     "The terms for using :app and its free online tools.": ":app ve ücretsiz çevrimiçi araçlarının kullanım koşulları.",
-    "Last updated: :date": "Son güncelleme: :date"
+    "Last updated: :date": "Son güncelleme: :date",
+    "Your numbers": "Rakamlarınız",
+    "Reset": "Sıfırla",
+    "Settings": "Ayarlar",
+    "Result": "Sonuç",
+    "Where the money goes": "Paranın gittiği yerler",
+    "Breakdown": "Döküm"
 }

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Costume de groupe',
 
+    'region' => 'Pays de la boutique',
+
+    'offsite_ads' => 'Publicités hors site',
+
+    'plan' => 'Forfait',
+
+    'payments' => 'Paiements',
+
+    'fee_rate' => 'Frais de valeur finale (%)',
+
+    'promoted_rate' => 'Taux de publicité sponsorisée (%)',
+
+    'fee_type' => 'Type de paiement',
+
+    'international' => 'International',
+
     'choices' => [
         'format' => 'Formater',
         'minify' => 'Minifier',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tébioctets (TiB)',
         'pib' => 'Pébioctets (PiB)',
         'all_units' => 'Toutes les unités',
+        'united_states' => 'États-Unis',
+        'canada' => 'Canada',
+        'united_kingdom' => 'Royaume-Uni',
+        'european_union' => 'Union européenne',
+        'australia' => 'Australie',
+        'no_ads' => 'Ne provient pas d\'une publicité',
+        'ads_15' => 'Provient d\'une publicité (15 %)',
+        'ads_12' => 'Provient d\'une publicité (12 %, boutiques de plus de 10 k$)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Autre prestataire',
+        'fees_from_amount' => 'Frais sur le montant',
+        'amount_to_request' => 'Montant à demander',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Paiement par carte',
+        'goods_services' => 'Biens et services',
+        'from_price' => 'Marge à partir du prix',
+        'from_margin' => 'Prix à partir de la marge',
+        'from_markup' => 'Prix à partir du taux de majoration',
     ],
 ];

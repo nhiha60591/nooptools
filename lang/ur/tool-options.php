@@ -89,6 +89,22 @@ return [
 
     'group' => 'گروپ کاسٹیوم',
 
+    'region' => 'دکان کا ملک',
+
+    'offsite_ads' => 'آف سائٹ اشتہارات',
+
+    'plan' => 'پلان',
+
+    'payments' => 'ادائیگیاں',
+
+    'fee_rate' => 'حتمی ویلیو فیس (%)',
+
+    'promoted_rate' => 'پروموٹڈ اشتہار کی شرح (%)',
+
+    'fee_type' => 'ادائیگی کی قسم',
+
+    'international' => 'بین الاقوامی',
+
     'choices' => [
         'format' => 'فارمیٹ',
         'minify' => 'منیفائی',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ٹیبی بائٹس (TiB)',
         'pib' => 'پیبی بائٹس (PiB)',
         'all_units' => 'تمام اکائیاں',
+        'united_states' => 'ریاستہائے متحدہ',
+        'canada' => 'کینیڈا',
+        'united_kingdom' => 'برطانیہ',
+        'european_union' => 'یورپی یونین',
+        'australia' => 'آسٹریلیا',
+        'no_ads' => 'اشتہار سے نہیں',
+        'ads_15' => 'اشتہار سے (15%)',
+        'ads_12' => 'اشتہار سے (12%، $10k+ والی دکانیں)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'دوسرا فراہم کنندہ',
+        'fees_from_amount' => 'رقم پر فیس',
+        'amount_to_request' => 'درخواست کی جانے والی رقم',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'کارڈ سے ادائیگی',
+        'goods_services' => 'اشیا اور خدمات',
+        'from_price' => 'قیمت سے منافع کا مارجن',
+        'from_margin' => 'مارجن سے قیمت',
+        'from_markup' => 'مارک اپ سے قیمت',
     ],
 ];

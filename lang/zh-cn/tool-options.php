@@ -89,6 +89,22 @@ return [
 
     'group' => '团体服装',
 
+    'region' => '店铺所在国家/地区',
+
+    'offsite_ads' => '站外广告',
+
+    'plan' => '套餐',
+
+    'payments' => '支付',
+
+    'fee_rate' => '成交费(%)',
+
+    'promoted_rate' => '推广广告费率(%)',
+
+    'fee_type' => '支付类型',
+
+    'international' => '国际',
+
     'choices' => [
         'format' => '格式化',
         'minify' => '压缩',
@@ -298,5 +314,27 @@ return [
         'tib' => '太位二进制字节 (TiB)',
         'pib' => '拍位二进制字节 (PiB)',
         'all_units' => '所有单位',
+        'united_states' => '美国',
+        'canada' => '加拿大',
+        'united_kingdom' => '英国',
+        'european_union' => '欧盟',
+        'australia' => '澳大利亚',
+        'no_ads' => '非广告带来',
+        'ads_15' => '来自广告(15%)',
+        'ads_12' => '来自广告(12%,销售额 1 万美元以上的店铺)',
+        'basic' => '基础版',
+        'grow' => '成长版',
+        'advanced' => '高级版',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => '其他支付服务商',
+        'fees_from_amount' => '按金额计算手续费',
+        'amount_to_request' => '需收取的金额',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => '银行卡支付',
+        'goods_services' => '商品和服务',
+        'from_price' => '根据价格计算利润率',
+        'from_margin' => '根据利润率计算价格',
+        'from_markup' => '根据加价率计算价格',
     ],
 ];

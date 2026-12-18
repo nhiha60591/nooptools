@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Escolha as unidades de origem e de destino',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Calculadora de Taxas do Etsy',
+        'title' => 'Calculadora de Taxas do Etsy - Taxas, Lucro e Preço de Equilíbrio',
+        'description' => 'Calcule as taxas de listagem, de transação, de processamento de pagamento e de Offsite Ads do Etsy e veja seu lucro e sua margem em cada venda.',
+        'faq' => [
+            [
+                'question' => 'Quais taxas o Etsy cobra por venda?',
+                'answer' => 'Uma taxa de listagem de US$ 0,20, uma taxa de transação de 6,5% sobre o preço do item mais o frete e uma taxa de processamento de pagamento, que é de 3% + US$ 0,25 nos EUA. O Offsite Ads acrescenta 12% ou 15% quando um anúncio gera a venda.',
+            ],
+            [
+                'question' => 'O que devo informar como meus custos?',
+                'answer' => 'Tudo o que o item custa para você: materiais, embalagem e o frete que você paga. Deixe o frete ou os custos em 0 se não se aplicarem.',
+            ],
+            [
+                'question' => 'O que é o preço de equilíbrio?',
+                'answer' => 'O menor preço do item em que a venda cobre todas as taxas do Etsy e os seus custos, deixando o lucro em zero.',
+            ],
+            [
+                'question' => 'As taxas são sempre exatas?',
+                'answer' => 'Elas seguem as taxas padrão publicadas pelo Etsy. Alguns países acrescentam uma taxa operacional regulatória ou uma taxa de conversão de moeda, e o imposto sobre vendas não está incluído. Por isso, confira o valor final na sua conta de pagamentos do Etsy.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preço do item',
+            'shipping' => 'Frete cobrado',
+            'costs' => 'Seus custos',
+        ],
+        'labels' => [
+            'order_total' => 'Total do pedido',
+            'total_fees' => 'Total de taxas',
+            'of_order' => ':percent do pedido',
+            'costs' => 'Seus custos',
+            'profit' => 'Lucro',
+            'margin' => 'Margem',
+            'break_even' => 'Preço de equilíbrio',
+            'break_even_hint' => 'Menor preço sem prejuízo',
+            'listing_fee' => 'Taxa de listagem',
+            'transaction_fee' => 'Taxa de transação',
+            'processing_fee' => 'Processamento de pagamento',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Calculadora de Taxas da Shopify',
+        'title' => 'Calculadora de Taxas da Shopify - Taxas de Transação e Lucro por Pedido',
+        'description' => 'Calcule as taxas de cartão do Shopify Payments e as taxas de transação de terceiros nos planos Basic, Grow e Advanced e veja seu lucro por pedido.',
+        'faq' => [
+            [
+                'question' => 'Quanto a Shopify cobra por venda?',
+                'answer' => 'Com o Shopify Payments nos EUA, os pagamentos online com cartão custam 2,9% + US$ 0,30 no Basic, 2,7% + US$ 0,30 no Grow e 2,5% + US$ 0,30 no Advanced.',
+            ],
+            [
+                'question' => 'O que é a taxa de transação de terceiros?',
+                'answer' => 'Se você usa outro provedor de pagamento, como o PayPal, a Shopify cobra 2% no Basic, 1% no Grow e 0,6% no Advanced, além da taxa do próprio provedor.',
+            ],
+            [
+                'question' => 'O preço mensal do plano está incluído?',
+                'answer' => 'Não. A calculadora mostra as taxas de cada pedido. Divida o preço mensal do seu plano pelo número de pedidos para ver o custo dele por pedido.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preço do item',
+            'shipping' => 'Frete cobrado',
+            'costs' => 'Seus custos',
+        ],
+        'labels' => [
+            'order_total' => 'Total do pedido',
+            'total_fees' => 'Total de taxas',
+            'of_order' => ':percent do pedido',
+            'costs' => 'Seus custos',
+            'profit' => 'Lucro',
+            'margin' => 'Margem',
+            'break_even' => 'Preço de equilíbrio',
+            'break_even_hint' => 'Menor preço sem prejuízo',
+            'card_fee' => 'Taxa do cartão',
+            'third_party_fee' => 'Taxa de terceiros',
+            'paypal_fee' => 'Taxa do PayPal',
+            'gateway_note' => 'As taxas do seu provedor de pagamento não estão incluídas.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Calculadora de taxas do eBay',
+        'title' => 'Calculadora de taxas do eBay - Taxas de valor final e lucro',
+        'description' => 'Calcule as taxas de valor final do eBay, a taxa por pedido e os custos do Promoted Listings, e veja seu lucro e o preço de equilíbrio.',
+        'faq' => [
+            [
+                'question' => 'Qual é a taxa de valor final do eBay?',
+                'answer' => 'Para a maioria das categorias nos EUA, é de 13,6% do total pago pelo comprador, até US$ 7.500, e de 2,35% acima disso. Algumas categorias usam outras taxas, então você pode alterar a porcentagem.',
+            ],
+            [
+                'question' => 'O que é a taxa por pedido?',
+                'answer' => 'US$ 0,30 para pedidos de até US$ 10 e US$ 0,40 para pedidos maiores.',
+            ],
+            [
+                'question' => 'Como o Promoted Listings é calculado?',
+                'answer' => 'Informe a sua taxa de anúncio. A calculadora a aplica sobre o total do pedido, que é como uma venda promovida é cobrada.',
+            ],
+            [
+                'question' => 'O imposto sobre vendas está incluído?',
+                'answer' => 'Não. O eBay também cobra a taxa de valor final sobre o imposto sobre vendas que ele arrecada, então sua taxa real pode ser um pouco maior.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preço do item',
+            'shipping' => 'Frete cobrado',
+            'costs' => 'Seus custos',
+        ],
+        'labels' => [
+            'order_total' => 'Total do pedido',
+            'total_fees' => 'Total de taxas',
+            'of_order' => ':percent do pedido',
+            'costs' => 'Seus custos',
+            'profit' => 'Lucro',
+            'margin' => 'Margem',
+            'break_even' => 'Preço de equilíbrio',
+            'break_even_hint' => 'Menor preço sem prejuízo',
+            'final_value_fee' => 'Taxa de valor final',
+            'per_order_fee' => 'Taxa por pedido',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Calculadora de taxas do PayPal',
+        'title' => 'Calculadora de taxas do PayPal - Taxas e quanto cobrar',
+        'description' => 'Veja quanto o PayPal retém de um pagamento ou quanto solicitar para receber um valor exato depois das taxas.',
+        'faq' => [
+            [
+                'question' => 'Quanto o PayPal cobra?',
+                'answer' => 'Nos EUA, os pagamentos do PayPal Checkout custam 3,49% + US$ 0,49, os pagamentos com cartão 2,99% + US$ 0,49 e os pagamentos de bens e serviços 2,99%. Pagamentos internacionais acrescentam 1,5%.',
+            ],
+            [
+                'question' => 'Como recebo um valor exato?',
+                'answer' => 'Escolha "Valor a cobrar" e digite o valor que você quer receber. A calculadora encontra o valor a cobrar para que você receba esse montante depois das taxas.',
+            ],
+            [
+                'question' => 'Qual tipo de pagamento devo escolher?',
+                'answer' => 'PayPal Checkout para pagamentos feitos por um botão do PayPal no seu site, pagamento com cartão para cartões pagos pelo PayPal e produtos e serviços para pagamentos enviados a você a partir de uma conta PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Valor do pagamento',
+            'target' => 'Valor que você quer receber',
+        ],
+        'labels' => [
+            'payment' => 'Pagamento',
+            'fee' => 'Taxa do PayPal',
+            'you_receive' => 'Você recebe',
+            'request' => 'Valor a cobrar',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calculadora de Margem de Lucro',
+        'title' => 'Calculadora de Margem de Lucro - Margem, Markup e Preço de Venda',
+        'description' => 'Calcule lucro, margem e markup a partir do custo e do preço, ou encontre o preço de venda para uma margem ou markup desejado.',
+        'faq' => [
+            [
+                'question' => 'Qual é a diferença entre margem e markup?',
+                'answer' => 'A margem é o lucro como porcentagem do preço de venda. O markup é o lucro como porcentagem do custo. Um item de R$ 40 vendido por R$ 100 tem margem de 60% e markup de 150%.',
+            ],
+            [
+                'question' => 'Como encontro o preço para uma margem desejada?',
+                'answer' => 'Escolha "Preço a partir da margem" e informe o custo e a margem desejada. O preço é custo ÷ (1 − margem).',
+            ],
+            [
+                'question' => 'Por que a margem não pode ser 100%?',
+                'answer' => 'Uma margem de 100% significa que o item não custa nada, então nenhum preçoChegaria a ela a partir de um custo real.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Custo',
+            'price' => 'Preço de venda',
+            'margin' => 'Margem desejada',
+            'markup' => 'Markup desejado',
+        ],
+        'labels' => [
+            'margin_too_high' => 'A margem deve ser menor que 100%',
+            'cost' => 'Custo',
+            'price' => 'Preço',
+            'profit' => 'Lucro',
+            'margin' => 'Margem',
+            'markup' => 'Markup',
+        ],
+    ],
 ];

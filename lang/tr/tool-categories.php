@@ -35,4 +35,9 @@ return [
         'name' => 'Eğlence oluşturucuları',
         'description' => 'Oyunlar ve hikayeler için rastgele isimler, kelimeler, bilgi yarışması soruları, atasözleri, cesaret görevleri ve diğer fikirler.]',
     ],
+
+    'sellers' => [
+        'name' => 'Satıcı hesaplayıcıları',
+        'description' => 'Online satışlar için Etsy, Shopify, eBay ve PayPal komisyonlarını, kârı, kâr marjını ve kâr oranını (markup) hesaplayın.',
+    ],
 ];

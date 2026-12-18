@@ -89,6 +89,22 @@ return [
 
     'group' => 'ग्रुप पोशाख',
 
+    'region' => 'दुकानाचा देश',
+
+    'offsite_ads' => 'ऑफसाइट जाहिराती',
+
+    'plan' => 'प्लॅन',
+
+    'payments' => 'पेमेंट',
+
+    'fee_rate' => 'अंतिम मूल्य शुल्क (%)',
+
+    'promoted_rate' => 'प्रमोटेड जाहिरात दर (%)',
+
+    'fee_type' => 'पेमेंट प्रकार',
+
+    'international' => 'आंतरराष्ट्रीय',
+
     'choices' => [
         'format' => 'फॉरमॅट',
         'minify' => 'मिनिफाय',
@@ -298,5 +314,27 @@ return [
         'tib' => 'टेबिबाइट्स (TiB)',
         'pib' => 'पेबिबाइट्स (PiB)',
         'all_units' => 'सर्व एकके',
+        'united_states' => 'युनायटेड स्टेट्स',
+        'canada' => 'कॅनडा',
+        'united_kingdom' => 'युनायटेड किंगडम',
+        'european_union' => 'युरोपियन युनियन',
+        'australia' => 'ऑस्ट्रेलिया',
+        'no_ads' => 'जाहिरातीतून नाही',
+        'ads_15' => 'जाहिरातीतून (15%)',
+        'ads_12' => 'जाहिरातीतून (12%, $10k+ दुकाने)',
+        'basic' => 'बेसिक',
+        'grow' => 'ग्रो',
+        'advanced' => 'अ‍ॅडव्हान्स्ड',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'इतर प्रदाता',
+        'fees_from_amount' => 'रकमेवरील शुल्क',
+        'amount_to_request' => 'मागवायची रक्कम',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'कार्ड पेमेंट',
+        'goods_services' => 'वस्तू आणि सेवा',
+        'from_price' => 'किमतीवरून मार्जिन',
+        'from_margin' => 'मार्जिनवरून किंमत',
+        'from_markup' => 'मार्कअपवरून किंमत',
     ],
 ];

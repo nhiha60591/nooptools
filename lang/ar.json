@@ -59,6 +59,7 @@
     "Terms of Use": "شروط الاستخدام",
     "Company": "الشركة",
     "Cookie settings": "إعدادات ملفات تعريف الارتباط",
+    "This page is available in English only.": "هذه الصفحة متوفرة باللغة الإنجليزية فقط.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "نستخدم ملفات تعريف الارتباط للتحليلات لمعرفة الأدوات المفيدة. ما تُدخله في الأدوات لا يغادر متصفحك أبدًا.",
     "Accept": "قبول",
     "Decline": "رفض",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "تواصل مع فريق :app للأسئلة أو الإبلاغ عن الأخطاء أو تصحيح الترجمة أو اقتراح أدوات جديدة.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "كيف يتعامل :app مع بياناتك: تعمل الأدوات في متصفحك، ولا نجمع إلا ما يلزم لتشغيل الموقع وتحسينه.",
     "The terms for using :app and its free online tools.": "شروط استخدام :app وأدواته المجانية عبر الإنترنت.",
-    "Last updated: :date": "آخر تحديث: :date"
+    "Last updated: :date": "آخر تحديث: :date",
+    "Your numbers": "أرقامك",
+    "Reset": "إعادة ضبط",
+    "Settings": "الإعدادات",
+    "Result": "النتيجة",
+    "Where the money goes": "أين تذهب الأموال",
+    "Breakdown": "التفاصيل"
 }

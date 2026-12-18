@@ -8,14 +8,18 @@ use Illuminate\Support\Facades\View;
 /**
  * A single public tool, defined in config/tools.php.
  *
- * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text', default: string|int|bool, choices?: list<string>, min?: int, max?: int, secret?: bool}
+ * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool}
  * @phpstan-type ToolExample array{input: string, output: string}
+ * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
+ * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}
+ * @phpstan-type ToolField array{default: int|float, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent', when?: array<string, list<string>>}
  */
 final readonly class Tool
 {
     /**
      * @param  array<string, ToolOption>  $options
-     * @param  ToolExample|null  $example
+     * @param  ToolExample|CalculatorExample|null  $example
+     * @param  array<string, ToolField>  $fields
      */
     public function __construct(
         public string $slug,
@@ -27,14 +31,17 @@ final readonly class Tool
         public bool $isSwappable = false,
         public ?string $preview = null,
         public ?array $example = null,
+        public string $layout = 'workspace',
+        public array $fields = [],
     ) {}
 
     /**
      * Build a tool from its config/tools.php entry.
      *
      * "input" is true (text), false (no input, e.g. generators) or "image" (an image file read as a data URL).
+     * "layout" is "workspace" (input and output panes) or "calculator" (number fields and a result panel).
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image', swappable?: bool, preview?: string|null, example?: ToolExample|null}  $definition
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator', fields?: array<string, ToolField>}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -48,6 +55,8 @@ final readonly class Tool
             isSwappable: $definition['swappable'] ?? false,
             preview: $definition['preview'] ?? null,
             example: $definition['example'] ?? null,
+            layout: $definition['layout'] ?? 'workspace',
+            fields: $definition['fields'] ?? [],
         );
     }
 
@@ -102,6 +111,29 @@ final readonly class Tool
         return is_array($labels) ? $labels : [];
     }
 
+    public function isCalculator(): bool
+    {
+        return $this->layout === 'calculator';
+    }
+
+    /**
+     * Localized label of a calculator field (e.g. "Item price").
+     */
+    public function fieldLabel(string $key): string
+    {
+        return __("tools.{$this->slug}.fields.{$key}");
+    }
+
+    /**
+     * Default value of every calculator field, keyed by field name.
+     *
+     * @return array<string, int|float>
+     */
+    public function defaultFields(): array
+    {
+        return array_map(fn (array $field): int|float => $field['default'], $this->fields);
+    }
+
     public function optionLabel(string $key): string
     {
         return __("tool-options.{$key}");
@@ -117,10 +149,10 @@ final readonly class Tool
     /**
      * Default value of every option, keyed by option name.
      *
-     * @return array<string, string|int|bool>
+     * @return array<string, string|int|float|bool>
      */
     public function defaultOptions(): array
     {
-        return array_map(fn (array $option): string|int|bool => $option['default'], $this->options);
+        return array_map(fn (array $option): string|int|float|bool => $option['default'], $this->options);
     }
 }

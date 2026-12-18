@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "প্রশ্ন, বাগ রিপোর্ট, অনুবাদ সংশোধন বা টুলের আইডিয়া নিয়ে :app টিমের সাথে যোগাযোগ করুন।",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app আপনার ডেটা কীভাবে পরিচালনা করে: টুলগুলো আপনার ব্রাউজারে চলে, এবং সাইট চালানো ও উন্নত করার জন্য যা প্রয়োজন শুধু তাই আমরা সংগ্রহ করি।",
     "The terms for using :app and its free online tools.": ":app এবং এর বিনামূল্যের অনলাইন টুল ব্যবহারের শর্তাবলী।",
-    "Last updated: :date": "সর্বশেষ আপডেট: :date"
+    "Last updated: :date": "সর্বশেষ আপডেট: :date",
+    "Your numbers": "আপনার সংখ্যা",
+    "Reset": "রিসেট",
+    "Settings": "সেটিংস",
+    "Result": "ফলাফল",
+    "Where the money goes": "টাকা কোথায় যায়",
+    "Breakdown": "বিশদ বিবরণ"
 }

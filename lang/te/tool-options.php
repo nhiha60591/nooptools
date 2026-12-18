@@ -89,6 +89,22 @@ return [
 
     'group' => 'సమూహ వేషధారణ',
 
+    'region' => 'షాప్ దేశం',
+
+    'offsite_ads' => 'ఆఫ్‌సైట్ ప్రకటనలు',
+
+    'plan' => 'ప్లాన్',
+
+    'payments' => 'చెల్లింపులు',
+
+    'fee_rate' => 'తుది విలువ రుసుము (%)',
+
+    'promoted_rate' => 'ప్రమోటెడ్ ప్రకటన రేటు (%)',
+
+    'fee_type' => 'చెల్లింపు రకం',
+
+    'international' => 'అంతర్జాతీయ',
+
     'choices' => [
         'format' => 'ఫార్మాట్',
         'minify' => 'మినిఫై',
@@ -298,5 +314,27 @@ return [
         'tib' => 'టెబిబైట్లు (TiB)',
         'pib' => 'పెబిబైట్లు (PiB)',
         'all_units' => 'అన్ని యూనిట్లు',
+        'united_states' => 'యునైటెడ్ స్టేట్స్',
+        'canada' => 'కెనడా',
+        'united_kingdom' => 'యునైటెడ్ కింగ్‌డమ్',
+        'european_union' => 'యూరోపియన్ యూనియన్',
+        'australia' => 'ఆస్ట్రేలియా',
+        'no_ads' => 'ప్రకటన ద్వారా కాదు',
+        'ads_15' => 'ప్రకటన ద్వారా (15%)',
+        'ads_12' => 'ప్రకటన ద్వారా (12%, $10k+ షాప్‌లు)',
+        'basic' => 'బేసిక్',
+        'grow' => 'గ్రో',
+        'advanced' => 'అడ్వాన్స్‌డ్',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ఇతర ప్రొవైడర్',
+        'fees_from_amount' => 'మొత్తంపై రుసుము',
+        'amount_to_request' => 'అభ్యర్థించాల్సిన మొత్తం',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'కార్డ్ చెల్లింపు',
+        'goods_services' => 'వస్తువులు & సేవలు',
+        'from_price' => 'ధర నుండి మార్జిన్',
+        'from_margin' => 'మార్జిన్ నుండి ధర',
+        'from_markup' => 'మార్కప్ నుండి ధర',
     ],
 ];

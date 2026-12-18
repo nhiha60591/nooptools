@@ -35,4 +35,9 @@ return [
         'name' => 'Spaß-Generatoren',
         'description' => 'Zufällige Namen, Wörter, Quizfragen, Sprichwörter, Mutproben und weitere Ideen für Spiele und Geschichten.',
     ],
+
+    'sellers' => [
+        'name' => 'Rechner für Verkäufer',
+        'description' => 'Berechne Etsy-, Shopify-, eBay- und PayPal-Gebühren sowie Gewinn, Marge und Aufschlag für deine Online-Verkäufe.',
+    ],
 ];

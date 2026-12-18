@@ -89,6 +89,22 @@ return [
 
     'group' => 'Grup kostümü',
 
+    'region' => 'Mağaza ülkesi',
+
+    'offsite_ads' => 'Site Dışı Reklamlar',
+
+    'plan' => 'Plan',
+
+    'payments' => 'Ödemeler',
+
+    'fee_rate' => 'Nihai değer komisyonu (%)',
+
+    'promoted_rate' => 'Öne çıkarılan reklam oranı (%)',
+
+    'fee_type' => 'Ödeme türü',
+
+    'international' => 'Uluslararası',
+
     'choices' => [
         'format' => 'Biçim',
         'minify' => 'Küçült',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibayt (TiB)',
         'pib' => 'Pebibayt (PiB)',
         'all_units' => 'Tüm birimler',
+        'united_states' => 'Amerika Birleşik Devletleri',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Birleşik Krallık',
+        'european_union' => 'Avrupa Birliği',
+        'australia' => 'Avustralya',
+        'no_ads' => 'Reklamdan gelmeyen',
+        'ads_15' => 'Reklamdan gelen (%15)',
+        'ads_12' => 'Reklamdan gelen (%12, 10 bin $+ mağazalar)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Diğer sağlayıcı',
+        'fees_from_amount' => 'Tutar üzerinden komisyon',
+        'amount_to_request' => 'İstenecek tutar',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Kart ödemesi',
+        'goods_services' => 'Mal ve hizmetler',
+        'from_price' => 'Fiyattan kâr marjı',
+        'from_margin' => 'Kâr marjından fiyat',
+        'from_markup' => 'Maliyet üzerine eklemeden fiyat',
     ],
 ];

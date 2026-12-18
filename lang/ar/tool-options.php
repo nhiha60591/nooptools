@@ -89,6 +89,22 @@ return [
 
     'group' => 'زي جماعي',
 
+    'region' => 'بلد المتجر',
+
+    'offsite_ads' => 'إعلانات خارج الموقع',
+
+    'plan' => 'الخطة',
+
+    'payments' => 'المدفوعات',
+
+    'fee_rate' => 'رسوم القيمة النهائية (%)',
+
+    'promoted_rate' => 'نسبة الإعلان المروّج (%)',
+
+    'fee_type' => 'نوع الدفع',
+
+    'international' => 'دولي',
+
     'choices' => [
         'format' => 'تنسيق',
         'minify' => 'تصغير',
@@ -298,5 +314,27 @@ return [
         'tib' => 'تيبيبايت (TiB)',
         'pib' => 'بيبيبايت (PiB)',
         'all_units' => 'جميع الوحدات',
+        'united_states' => 'الولايات المتحدة',
+        'canada' => 'كندا',
+        'united_kingdom' => 'المملكة المتحدة',
+        'european_union' => 'الاتحاد الأوروبي',
+        'australia' => 'أستراليا',
+        'no_ads' => 'ليس من إعلان',
+        'ads_15' => 'من إعلان (15%)',
+        'ads_12' => 'من إعلان (12%، للمتاجر التي تتجاوز مبيعاتها 10 آلاف دولار)',
+        'basic' => 'الأساسية',
+        'grow' => 'النمو',
+        'advanced' => 'المتقدمة',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'مزود آخر',
+        'fees_from_amount' => 'الرسوم على المبلغ',
+        'amount_to_request' => 'المبلغ المطلوب',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'الدفع بالبطاقة',
+        'goods_services' => 'السلع والخدمات',
+        'from_price' => 'الهامش من السعر',
+        'from_margin' => 'السعر من الهامش',
+        'from_markup' => 'السعر من نسبة الربح المضافة',
     ],
 ];

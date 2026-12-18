@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Choisissez l\'unité de départ et l\'unité d\'arrivée',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Calculateur de frais Etsy',
+        'title' => 'Calculateur de frais Etsy - Frais Etsy, bénéfice et prix seuil de rentabilité',
+        'description' => 'Calculez les frais de mise en vente, de transaction, de traitement des paiements et de publicité hors site (Offsite Ads) d\'Etsy, et découvrez votre bénéfice et votre marge sur chaque vente.',
+        'faq' => [
+            [
+                'question' => 'Quels frais Etsy prélève-t-il par vente ?',
+                'answer' => 'Des frais de mise en vente de 0,20 $, des frais de transaction de 6,5 % sur le prix de l\'article plus la livraison, et des frais de traitement des paiements, qui sont de 3 % + 0,25 $ aux États-Unis. Offsite Ads ajoute 12 % ou 15 % lorsqu\'une publicité génère la vente.',
+            ],
+            [
+                'question' => 'Que dois-je indiquer comme coûts ?',
+                'answer' => 'Tout ce que l\'article vous coûte : matériaux, emballage et frais d\'affranchissement que vous payez. Laissez la livraison ou les coûts à 0 s\'ils ne s\'appliquent pas.',
+            ],
+            [
+                'question' => 'Qu\'est-ce que le prix seuil de rentabilité ?',
+                'answer' => 'Le prix d\'article le plus bas auquel la vente couvre tous les frais Etsy et vos coûts, de sorte que votre bénéfice est nul.',
+            ],
+            [
+                'question' => 'Les frais sont-ils toujours exacts ?',
+                'answer' => 'Ils suivent les tarifs standard publiés par Etsy. Certains pays ajoutent des frais de fonctionnement réglementaires ou des frais de conversion de devise, et la taxe de vente n\'est pas incluse : vérifiez donc votre compte de paiement Etsy pour connaître le montant final.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prix de l\'article',
+            'shipping' => 'Frais de livraison facturés',
+            'costs' => 'Vos coûts',
+        ],
+        'labels' => [
+            'order_total' => 'Total de la commande',
+            'total_fees' => 'Total des frais',
+            'of_order' => ':percent de la commande',
+            'costs' => 'Vos coûts',
+            'profit' => 'Bénéfice',
+            'margin' => 'Marge',
+            'break_even' => 'Prix seuil de rentabilité',
+            'break_even_hint' => 'Prix le plus bas sans perte',
+            'listing_fee' => 'Frais de mise en vente',
+            'transaction_fee' => 'Frais de transaction',
+            'processing_fee' => 'Traitement des paiements',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Calculateur de frais Shopify',
+        'title' => 'Calculateur de frais Shopify - Frais de transaction et bénéfice par commande',
+        'description' => 'Calculez les frais de carte Shopify Payments et les frais de transaction tiers sur les forfaits Basic, Grow et Advanced, et découvrez votre bénéfice par commande.',
+        'faq' => [
+            [
+                'question' => 'Combien Shopify prélève-t-il par vente ?',
+                'answer' => 'Avec Shopify Payments aux États-Unis, les paiements par carte en ligne coûtent 2,9 % + 0,30 $ sur Basic, 2,7 % + 0,30 $ sur Grow et 2,5 % + 0,30 $ sur Advanced.',
+            ],
+            [
+                'question' => 'Que sont les frais de transaction tiers ?',
+                'answer' => 'Si vous utilisez un autre prestataire de paiement comme PayPal, Shopify facture 2 % sur Basic, 1 % sur Grow et 0,6 % sur Advanced, en plus des frais propres au prestataire.',
+            ],
+            [
+                'question' => 'Le prix de l\'abonnement mensuel est-il inclus ?',
+                'answer' => 'Non. Le calculateur affiche les frais de chaque commande. Divisez le prix de votre abonnement mensuel par votre nombre de commandes pour connaître son coût par commande.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prix de l\'article',
+            'shipping' => 'Frais de livraison facturés',
+            'costs' => 'Vos coûts',
+        ],
+        'labels' => [
+            'order_total' => 'Total de la commande',
+            'total_fees' => 'Total des frais',
+            'of_order' => ':percent de la commande',
+            'costs' => 'Vos coûts',
+            'profit' => 'Bénéfice',
+            'margin' => 'Marge',
+            'break_even' => 'Prix seuil de rentabilité',
+            'break_even_hint' => 'Prix minimum pour ne pas perdre d\'argent',
+            'card_fee' => 'Frais de carte',
+            'third_party_fee' => 'Frais de tiers',
+            'paypal_fee' => 'Frais PayPal',
+            'gateway_note' => 'Les frais propres à votre prestataire de paiement ne sont pas inclus.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Calculateur de frais eBay',
+        'title' => 'Calculateur de frais eBay - Frais de valeur finale et bénéfice',
+        'description' => 'Calculez les frais de valeur finale eBay, les frais par commande et le coût des Promoted Listings, et découvrez votre bénéfice et votre prix seuil de rentabilité.',
+        'faq' => [
+            [
+                'question' => 'Combien coûtent les frais de valeur finale eBay ?',
+                'answer' => 'Pour la plupart des catégories aux États-Unis, ils s\'élèvent à 13,6 % du total payé par l\'acheteur jusqu\'à 7 500 $, puis à 2,35 % au-delà. Certaines catégories appliquent d\'autres taux, vous pouvez donc modifier le taux.',
+            ],
+            [
+                'question' => 'Qu\'est-ce que les frais par commande ?',
+                'answer' => '0,30 $ pour les commandes de 10 $ ou moins et 0,40 $ pour les commandes plus importantes.',
+            ],
+            [
+                'question' => 'Comment sont comptés les Promoted Listings ?',
+                'answer' => 'Saisissez votre taux publicitaire. Le calculateur l\'applique au total de la commande, ce qui correspond à la facturation d\'une vente promue.',
+            ],
+            [
+                'question' => 'La taxe de vente est-elle incluse ?',
+                'answer' => 'Non. eBay applique aussi les frais de valeur finale sur la taxe de vente qu\'il perçoit, vos frais réels peuvent donc être légèrement plus élevés.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prix de l\'article',
+            'shipping' => 'Frais de port facturés',
+            'costs' => 'Vos coûts',
+        ],
+        'labels' => [
+            'order_total' => 'Total de la commande',
+            'total_fees' => 'Total des frais',
+            'of_order' => ':percent de la commande',
+            'costs' => 'Vos coûts',
+            'profit' => 'Bénéfice',
+            'margin' => 'Marge',
+            'break_even' => 'Prix seuil de rentabilité',
+            'break_even_hint' => 'Prix minimum pour ne pas perdre d\'argent',
+            'final_value_fee' => 'Frais de valeur finale',
+            'per_order_fee' => 'Frais par commande',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Calculateur de frais PayPal',
+        'title' => 'Calculateur de frais PayPal - Frais et montant à demander',
+        'description' => 'Découvrez combien PayPal prélève sur un paiement, ou quel montant demander pour recevoir une somme exacte après frais.',
+        'faq' => [
+            [
+                'question' => 'Combien PayPal facture-t-il ?',
+                'answer' => 'Aux États-Unis, les paiements PayPal Checkout coûtent 3,49 % + 0,49 $, les paiements par carte 2,99 % + 0,49 $ et les paiements de biens et services 2,99 %. Les paiements internationaux ajoutent 1,5 %.',
+            ],
+            [
+                'question' => 'Comment recevoir un montant exact ?',
+                'answer' => 'Choisissez « Montant à demander » et saisissez la somme que vous souhaitez recevoir. Le calculateur détermine le montant à réclamer pour que vous receviez cette somme après déduction des frais.',
+            ],
+            [
+                'question' => 'Quel type de paiement dois-je choisir ?',
+                'answer' => 'PayPal Checkout pour les paiements via un bouton PayPal sur votre site, paiement par carte pour les cartes réglées via PayPal, et biens et services pour les paiements envoyés depuis un compte PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Montant du paiement',
+            'target' => 'Montant que vous souhaitez recevoir',
+        ],
+        'labels' => [
+            'payment' => 'Paiement',
+            'fee' => 'Frais PayPal',
+            'you_receive' => 'Vous recevez',
+            'request' => 'Montant à demander',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calculateur de marge bénéficiaire',
+        'title' => 'Calculateur de marge bénéficiaire - Marge, taux de marque et prix de vente',
+        'description' => 'Calculez le bénéfice, la marge et le taux de marque à partir du coût et du prix, ou trouvez le prix de vente pour une marge ou un taux de marque cible.',
+        'faq' => [
+            [
+                'question' => 'Quelle est la différence entre marge et taux de marque ?',
+                'answer' => 'La marge est le bénéfice exprimé en part du prix de vente. Le taux de marque (ou coefficient de majoration) est le bénéfice exprimé en part du coût. Un article à 40 $ vendu 100 $ a une marge de 60 % et une majoration de 150 %.',
+            ],
+            [
+                'question' => 'Comment trouver le prix pour une marge cible ?',
+                'answer' => 'Choisissez « Prix à partir de la marge » et saisissez le coût et la marge souhaitée. Le prix est égal à coût ÷ (1 − marge).',
+            ],
+            [
+                'question' => 'Pourquoi la marge ne peut-elle pas être de 100 % ?',
+                'answer' => 'Une marge de 100 % signifie que l\'article ne coûte rien : aucun prix ne peut donc l\'atteindre à partir d\'un coût réel.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Coût',
+            'price' => 'Prix de vente',
+            'margin' => 'Marge cible',
+            'markup' => 'Majoration cible',
+        ],
+        'labels' => [
+            'margin_too_high' => 'La marge doit être inférieure à 100 %',
+            'cost' => 'Coût',
+            'price' => 'Prix',
+            'profit' => 'Bénéfice',
+            'margin' => 'Marge',
+            'markup' => 'Majoration',
+        ],
+    ],
 ];

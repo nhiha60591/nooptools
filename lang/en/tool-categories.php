@@ -29,4 +29,8 @@ return [
         'name' => 'Fun generators',
         'description' => 'Random names, words, trivia, proverbs, dares and other ideas for games and stories.',
     ],
+    'sellers' => [
+        'name' => 'Seller calculators',
+        'description' => 'Calculate Etsy, Shopify, eBay and PayPal fees, profit, margin and markup for online sales.',
+    ],
 ];

@@ -59,6 +59,7 @@
     "Terms of Use": "Ketentuan Penggunaan",
     "Company": "Perusahaan",
     "Cookie settings": "Pengaturan cookie",
+    "This page is available in English only.": "Halaman ini hanya tersedia dalam bahasa Inggris.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Kami menggunakan cookie analitik untuk mengetahui alat mana yang berguna. Apa yang Anda masukkan ke alat tidak pernah meninggalkan browser Anda.",
     "Accept": "Terima",
     "Decline": "Tolak",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Hubungi tim :app untuk pertanyaan, laporan bug, perbaikan terjemahan, atau ide alat baru.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Cara :app menangani data Anda: alat berjalan di browser Anda, dan kami hanya mengumpulkan yang diperlukan untuk menjalankan dan meningkatkan situs.",
     "The terms for using :app and its free online tools.": "Ketentuan penggunaan :app dan alat online gratisnya.",
-    "Last updated: :date": "Terakhir diperbarui: :date"
+    "Last updated: :date": "Terakhir diperbarui: :date",
+    "Your numbers": "Angka Anda",
+    "Reset": "Reset",
+    "Settings": "Pengaturan",
+    "Result": "Hasil",
+    "Where the money goes": "Ke mana uang pergi",
+    "Breakdown": "Rincian"
 }

@@ -89,6 +89,22 @@ return [
 
     'group' => 'لباس گروهی',
 
+    'region' => 'کشور فروشگاه',
+
+    'offsite_ads' => 'تبلیغات خارج از سایت (Offsite Ads)',
+
+    'plan' => 'طرح',
+
+    'payments' => 'پرداخت‌ها',
+
+    'fee_rate' => 'کارمزد ارزش نهایی (٪)',
+
+    'promoted_rate' => 'نرخ تبلیغ پروموت‌شده (٪)',
+
+    'fee_type' => 'نوع پرداخت',
+
+    'international' => 'بین‌المللی',
+
     'choices' => [
         'format' => 'قالب',
         'minify' => 'فشرده‌سازی',
@@ -298,5 +314,27 @@ return [
         'tib' => 'تیبی‌بایت (TiB)',
         'pib' => 'پبی‌بایت (PiB)',
         'all_units' => 'همه واحدها',
+        'united_states' => 'ایالات متحده',
+        'canada' => 'کانادا',
+        'united_kingdom' => 'بریتانیا',
+        'european_union' => 'اتحادیه اروپا',
+        'australia' => 'استرالیا',
+        'no_ads' => 'نه از طریق تبلیغ',
+        'ads_15' => 'از طریق تبلیغ (۱۵٪)',
+        'ads_12' => 'از طریق تبلیغ (۱۲٪، فروشگاه‌های بالای ۱۰ هزار دلار)',
+        'basic' => 'پایه (Basic)',
+        'grow' => 'رشد (Grow)',
+        'advanced' => 'پیشرفته (Advanced)',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'درگاه یا ارائه‌دهنده دیگر',
+        'fees_from_amount' => 'کارمزد از مبلغ',
+        'amount_to_request' => 'مبلغ درخواستی',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'پرداخت با کارت',
+        'goods_services' => 'کالا و خدمات',
+        'from_price' => 'حاشیه سود از قیمت',
+        'from_margin' => 'قیمت از حاشیه سود',
+        'from_markup' => 'قیمت از درصد افزایش قیمت',
     ],
 ];

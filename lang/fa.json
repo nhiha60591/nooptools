@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "برای پرسش‌ها، گزارش اشکال، اصلاح ترجمه یا ایده‌های ابزار با تیم :app تماس بگیرید.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app چگونه با داده‌های شما رفتار می‌کند: ابزارها در مرورگر شما اجرا می‌شوند و ما فقط آنچه را برای اجرا و بهبود سایت لازم است جمع‌آوری می‌کنیم.",
     "The terms for using :app and its free online tools.": "شرایط استفاده از :app و ابزارهای آنلاین رایگان آن.",
-    "Last updated: :date": "آخرین به‌روزرسانی: :date"
+    "Last updated: :date": "آخرین به‌روزرسانی: :date",
+    "Your numbers": "اعداد شما",
+    "Reset": "بازنشانی",
+    "Settings": "تنظیمات",
+    "Result": "نتیجه",
+    "Where the money goes": "پولتان کجا خرج می‌شود",
+    "Breakdown": "جزئیات"
 }

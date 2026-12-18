@@ -35,4 +35,9 @@ return [
         'name' => 'Generatori divertenti',
         'description' => 'Nomi casuali, parole, curiosità, proverbi, sfide e altre idee per giochi e storie.',
     ],
+
+    'sellers' => [
+        'name' => 'Calcolatori per venditori',
+        'description' => 'Calcola commissioni di Etsy, Shopify, eBay e PayPal, profitto, margine e ricarico per le vendite online.',
+    ],
 ];

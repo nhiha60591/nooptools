@@ -35,4 +35,9 @@ return [
         'name' => 'Generator seru',
         'description' => 'Nama acak, kata, trivia, peribahasa, tantangan, dan ide lain untuk permainan dan cerita.',
     ],
+
+    'sellers' => [
+        'name' => 'Kalkulator penjual',
+        'description' => 'Hitung biaya Etsy, Shopify, eBay, dan PayPal, serta keuntungan, margin, dan markup untuk penjualan online.',
+    ],
 ];

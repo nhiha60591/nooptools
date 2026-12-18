@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => '请选择要换算的原单位和目标单位',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy 手续费计算器',
+        'title' => 'Etsy 手续费计算器 - Etsy 费用、利润与保本价格',
+        'description' => '计算 Etsy 刊登费、交易费、支付处理费和站外广告费，并查看每笔销售的利润和利润率。',
+        'faq' => [
+            [
+                'question' => 'Etsy 每笔销售收取哪些费用？',
+                'answer' => '每件商品 0.20 美元的刊登费，按商品价格加运费收取 6.5% 的交易费，以及支付处理费（美国为 3% + 0.25 美元）。当销售由站外广告带来时，还会加收 12% 或 15% 的站外广告费。',
+            ],
+            [
+                'question' => '我应该输入哪些成本？',
+                'answer' => '输入商品给你带来的全部成本：材料、包装以及你支付的邮费。如果不适用，运费或成本请保持为 0。',
+            ],
+            [
+                'question' => '什么是保本价格？',
+                'answer' => '指销售收入刚好能覆盖所有 Etsy 费用和你的成本的最低商品价格，此时利润为零。',
+            ],
+            [
+                'question' => '这些费用一定准确吗？',
+                'answer' => '计算依据 Etsy 公布的标准费率。部分国家还会加收监管运营费或货币兑换费，且不包含销售税，因此最终金额请以你的 Etsy 支付账户为准。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品价格',
+            'shipping' => '收取的运费',
+            'costs' => '你的成本',
+        ],
+        'labels' => [
+            'order_total' => '订单总额',
+            'total_fees' => '费用合计',
+            'of_order' => '占订单的 :percent',
+            'costs' => '你的成本',
+            'profit' => '利润',
+            'margin' => '利润率',
+            'break_even' => '保本价格',
+            'break_even_hint' => '不亏损的最低价格',
+            'listing_fee' => '刊登费',
+            'transaction_fee' => '交易费',
+            'processing_fee' => '支付处理费',
+            'offsite_ads_fee' => '站外广告',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify 手续费计算器',
+        'title' => 'Shopify 手续费计算器 - 每笔订单的交易费与利润',
+        'description' => '计算 Basic、Grow 和 Advanced 套餐下的 Shopify Payments 刷卡手续费和第三方交易费，并查看每笔订单的利润。',
+        'faq' => [
+            [
+                'question' => 'Shopify 每笔销售收取多少费用？',
+                'answer' => '在美国使用 Shopify Payments 时，线上刷卡付款的费用为：Basic 套餐 2.9% + 0.30 美元，Grow 套餐 2.7% + 0.30 美元，Advanced 套餐 2.5% + 0.30 美元。',
+            ],
+            [
+                'question' => '什么是第三方交易费？',
+                'answer' => '如果你使用 PayPal 等其他支付服务商，Shopify 会在服务商自身费用之外，另收 Basic 套餐 2%、Grow 套餐 1%、Advanced 套餐 0.6% 的费用。',
+            ],
+            [
+                'question' => '是否包含月度套餐费用？',
+                'answer' => '不包含。计算器显示的是每笔订单的费用。将月度套餐价格除以订单数量，即可得出每笔订单分摊的套餐成本。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品价格',
+            'shipping' => '收取的运费',
+            'costs' => '你的成本',
+        ],
+        'labels' => [
+            'order_total' => '订单总额',
+            'total_fees' => '费用合计',
+            'of_order' => '占订单的 :percent',
+            'costs' => '您的成本',
+            'profit' => '利润',
+            'margin' => '利润率',
+            'break_even' => '保本价格',
+            'break_even_hint' => '不亏本的最低价格',
+            'card_fee' => '银行卡手续费',
+            'third_party_fee' => '第三方手续费',
+            'paypal_fee' => 'PayPal 手续费',
+            'gateway_note' => '不包含您的支付服务商自身收取的费用。',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay 手续费计算器',
+        'title' => 'eBay 手续费计算器 - 成交费与利润',
+        'description' => '计算 eBay 成交费、每单费用和 Promoted Listings 推广费用,并查看您的利润和保本价格。',
+        'faq' => [
+            [
+                'question' => 'eBay 成交费是多少?',
+                'answer' => '在美国,大多数类目的成交费为买家支付总额的 13.6%(不超过 $7,500 的部分),超出部分为 2.35%。部分类目费率不同,因此您可以修改费率。',
+            ],
+            [
+                'question' => '什么是每单费用?',
+                'answer' => '订单金额 $10 及以下为 $0.30,高于 $10 的订单为 $0.40。',
+            ],
+            [
+                'question' => 'Promoted Listings 推广费如何计算?',
+                'answer' => '输入您的广告费率。计算器会按订单总额收取该费用,这也是推广订单的计费方式。',
+            ],
+            [
+                'question' => '是否包含销售税?',
+                'answer' => '不包含。eBay 也会对其代收的销售税收取成交费,因此您实际的费用可能略高。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品价格',
+            'shipping' => '收取的运费',
+            'costs' => '您的成本',
+        ],
+        'labels' => [
+            'order_total' => '订单总额',
+            'total_fees' => '费用合计',
+            'of_order' => '占订单的 :percent',
+            'costs' => '您的成本',
+            'profit' => '利润',
+            'margin' => '利润率',
+            'break_even' => '保本价格',
+            'break_even_hint' => '不亏本的最低价格',
+            'final_value_fee' => '成交费',
+            'per_order_fee' => '每单费用',
+            'promoted_fee' => 'Promoted Listings 推广费',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal 手续费计算器',
+        'title' => 'PayPal 手续费计算器 - 手续费与应收金额',
+        'description' => '查看 PayPal 从一笔付款中收取多少费用,或需要请求多少金额才能在扣费后准确收到所需金额。',
+        'faq' => [
+            [
+                'question' => 'PayPal 收费是多少?',
+                'answer' => '在美国,PayPal Checkout 付款费率为 3.49% + $0.49,银行卡付款为 2.99% + $0.49,商品和服务付款为 2.99%。国际付款另加 1.5%。',
+            ],
+            [
+                'question' => '如何准确收到指定金额?',
+                'answer' => '选择“需请求的金额”,然后输入您希望收到的金额。计算器会算出应收取的金额,这样扣除手续费后您恰好收到该金额。',
+            ],
+            [
+                'question' => '应该选择哪种付款类型?',
+                'answer' => 'PayPal Checkout 适用于通过您网站上的 PayPal 按钮付款;银行卡付款适用于通过 PayPal 支付的银行卡交易;商品和服务适用于从 PayPal 账户向您发送的付款。',
+            ],
+        ],
+        'fields' => [
+            'amount' => '付款金额',
+            'target' => '希望收到的金额',
+        ],
+        'labels' => [
+            'payment' => '付款',
+            'fee' => 'PayPal 手续费',
+            'you_receive' => '您收到',
+            'request' => '需请求的金额',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => '利润率计算器',
+        'title' => '利润率计算器 - 毛利率、加价率与售价',
+        'description' => '根据成本和售价计算利润、毛利率和加价率,或根据目标毛利率或加价率计算售价。',
+        'faq' => [
+            [
+                'question' => '毛利率和加价率有什么区别?',
+                'answer' => '毛利率是利润占售价的比例,加价率是利润占成本的比例。成本 $40、售价 $100 的商品,毛利率为 60%,加价率为 150%。',
+            ],
+            [
+                'question' => '如何根据目标毛利率计算售价?',
+                'answer' => '选择“按毛利率定价”,输入成本和期望的毛利率。售价 = 成本 ÷ (1 − 毛利率)。',
+            ],
+            [
+                'question' => '为什么毛利率不能是 100%?',
+                'answer' => '毛利率 100% 意味着商品没有成本,因此在实际成本下,任何售价都无法达到这一毛利率。',
+            ],
+        ],
+        'fields' => [
+            'cost' => '成本',
+            'price' => '售价',
+            'margin' => '目标毛利率',
+            'markup' => '目标加价率',
+        ],
+        'labels' => [
+            'margin_too_high' => '毛利率必须低于 100%',
+            'cost' => '成本',
+            'price' => '售价',
+            'profit' => '利润',
+            'margin' => '毛利率',
+            'markup' => '加价率',
+        ],
+    ],
 ];

@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Scegli un\'unità di partenza e una di arrivo',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Calcolatore commissioni Etsy',
+        'title' => 'Calcolatore commissioni Etsy - Commissioni, profitto e prezzo di pareggio',
+        'description' => 'Calcola le commissioni Etsy di inserzione, transazione, elaborazione dei pagamenti e Offsite Ads, e scopri profitto e margine di ogni vendita.',
+        'faq' => [
+            [
+                'question' => 'Quali commissioni addebita Etsy per ogni vendita?',
+                'answer' => 'Una commissione di inserzione di 0,20 $, una commissione di transazione del 6,5% sul prezzo dell\'articolo più la spedizione e una commissione di elaborazione del pagamento, pari al 3% + 0,25 $ negli Stati Uniti. Offsite Ads aggiunge il 12% o il 15% quando la vendita arriva da un annuncio.',
+            ],
+            [
+                'question' => 'Cosa devo inserire come costi?',
+                'answer' => 'Tutto ciò che l\'articolo ti costa: materiali, imballaggio e spese postali che paghi. Lascia spedizione o costi a 0 se non si applicano.',
+            ],
+            [
+                'question' => 'Che cos\'è il prezzo di pareggio?',
+                'answer' => 'Il prezzo minimo dell\'articolo al quale la vendita copre tutte le commissioni Etsy e i tuoi costi, quindi il profitto è pari a zero.',
+            ],
+            [
+                'question' => 'Le commissioni sono sempre esatte?',
+                'answer' => 'Seguono le tariffe standard pubblicate da Etsy. Alcuni paesi aggiungono una commissione operativa normativa o una commissione di conversione valuta e l\'IVA non è inclusa, quindi controlla il tuo conto di pagamento Etsy per l\'importo finale.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prezzo dell\'articolo',
+            'shipping' => 'Spedizione addebitata',
+            'costs' => 'I tuoi costi',
+        ],
+        'labels' => [
+            'order_total' => 'Totale ordine',
+            'total_fees' => 'Commissioni totali',
+            'of_order' => ':percent dell\'ordine',
+            'costs' => 'I tuoi costi',
+            'profit' => 'Profitto',
+            'margin' => 'Margine',
+            'break_even' => 'Prezzo di pareggio',
+            'break_even_hint' => 'Prezzo minimo senza perdite',
+            'listing_fee' => 'Commissione di inserzione',
+            'transaction_fee' => 'Commissione di transazione',
+            'processing_fee' => 'Elaborazione pagamento',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Calcolatore commissioni Shopify',
+        'title' => 'Calcolatore commissioni Shopify - Commissioni di transazione e profitto per ordine',
+        'description' => 'Calcola le commissioni sulle carte di Shopify Payments e le commissioni di transazione di terze parti nei piani Basic, Grow e Advanced, e scopri il profitto per ordine.',
+        'faq' => [
+            [
+                'question' => 'Quanto trattiene Shopify per ogni vendita?',
+                'answer' => 'Con Shopify Payments negli Stati Uniti, i pagamenti online con carta costano il 2,9% + 0,30 $ con Basic, il 2,7% + 0,30 $ con Grow e il 2,5% + 0,30 $ con Advanced.',
+            ],
+            [
+                'question' => 'Che cos\'è la commissione di transazione di terze parti?',
+                'answer' => 'Se usi un altro fornitore di pagamenti come PayPal, Shopify applica il 2% con Basic, l\'1% con Grow e lo 0,6% con Advanced, oltre alla commissione del fornitore.',
+            ],
+            [
+                'question' => 'Il prezzo del piano mensile è incluso?',
+                'answer' => 'No. Il calcolatore mostra le commissioni su ogni ordine. Dividi il prezzo del piano mensile per il numero di ordini per vedere quanto incide per ordine.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prezzo dell\'articolo',
+            'shipping' => 'Spedizione addebitata',
+            'costs' => 'I tuoi costi',
+        ],
+        'labels' => [
+            'order_total' => 'Totale ordine',
+            'total_fees' => 'Commissioni totali',
+            'of_order' => ':percent dell\'ordine',
+            'costs' => 'I tuoi costi',
+            'profit' => 'Profitto',
+            'margin' => 'Margine',
+            'break_even' => 'Prezzo di pareggio',
+            'break_even_hint' => 'Prezzo minimo senza perdite',
+            'card_fee' => 'Commissione carta',
+            'third_party_fee' => 'Commissione di terze parti',
+            'paypal_fee' => 'Commissione PayPal',
+            'gateway_note' => 'Le commissioni del tuo fornitore di pagamenti non sono incluse.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Calcolatore commissioni eBay',
+        'title' => 'Calcolatore commissioni eBay - Commissioni sul valore finale e profitto',
+        'description' => 'Calcola le commissioni sul valore finale di eBay, la commissione per ordine e i costi di Promoted Listings, e scopri il tuo profitto e il prezzo di pareggio.',
+        'faq' => [
+            [
+                'question' => 'Quanto è la commissione sul valore finale di eBay?',
+                'answer' => 'Per la maggior parte delle categorie negli Stati Uniti è il 13,6% del totale pagato dall\'acquirente, fino a 7.500 $, e il 2,35% oltre tale importo. Alcune categorie usano altre aliquote, quindi puoi modificare la percentuale.',
+            ],
+            [
+                'question' => 'Cos\'è la commissione per ordine?',
+                'answer' => '0,30 $ per ordini fino a 10 $ e 0,40 $ per ordini di importo superiore.',
+            ],
+            [
+                'question' => 'Come vengono conteggiate le Promoted Listings?',
+                'answer' => 'Inserisci la tua percentuale pubblicitaria. Il calcolatore la applica al totale dell\'ordine, che è il modo in cui viene fatturata una vendita promossa.',
+            ],
+            [
+                'question' => 'L\'imposta sulle vendite è inclusa?',
+                'answer' => 'No. eBay applica la commissione sul valore finale anche sull\'imposta sulle vendite che riscuote, quindi la commissione reale può essere leggermente più alta.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prezzo dell\'articolo',
+            'shipping' => 'Spedizione addebitata',
+            'costs' => 'I tuoi costi',
+        ],
+        'labels' => [
+            'order_total' => 'Totale ordine',
+            'total_fees' => 'Commissioni totali',
+            'of_order' => ':percent dell\'ordine',
+            'costs' => 'I tuoi costi',
+            'profit' => 'Profitto',
+            'margin' => 'Margine',
+            'break_even' => 'Prezzo di pareggio',
+            'break_even_hint' => 'Prezzo minimo senza perdite',
+            'final_value_fee' => 'Commissione sul valore finale',
+            'per_order_fee' => 'Commissione per ordine',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Calcolatore commissioni PayPal',
+        'title' => 'Calcolatore commissioni PayPal - Commissioni e quanto richiedere',
+        'description' => 'Scopri quanto trattiene PayPal da un pagamento, o quanto richiedere per ricevere un importo esatto al netto delle commissioni.',
+        'faq' => [
+            [
+                'question' => 'Quanto addebita PayPal?',
+                'answer' => 'Negli Stati Uniti, i pagamenti con PayPal Checkout costano il 3,49% + 0,49 $, i pagamenti con carta il 2,99% + 0,49 $ e i pagamenti per beni e servizi il 2,99%. I pagamenti internazionali aggiungono l\'1,5%.',
+            ],
+            [
+                'question' => 'Come faccio a ricevere un importo esatto?',
+                'answer' => 'Scegli "Importo da richiedere" e inserisci quanto vuoi ricevere. Il calcolatore trova l\'importo da richiedere per ottenere la cifra desiderata dopo le commissioni.',
+            ],
+            [
+                'question' => 'Quale tipo di pagamento devo scegliere?',
+                'answer' => 'PayPal Checkout per i pagamenti tramite un pulsante PayPal sul tuo sito web, pagamento con carta per le carte pagate tramite PayPal e beni e servizi per i pagamenti inviati a te da un conto PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Importo del pagamento',
+            'target' => 'Importo che vuoi ricevere',
+        ],
+        'labels' => [
+            'payment' => 'Pagamento',
+            'fee' => 'Commissione PayPal',
+            'you_receive' => 'Ricevi',
+            'request' => 'Importo da richiedere',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calcolatore del margine di profitto',
+        'title' => 'Calcolatore del margine di profitto - Margine, ricarico e prezzo di vendita',
+        'description' => 'Calcola profitto, margine e ricarico da costo e prezzo, oppure trova il prezzo di vendita per un margine o un ricarico desiderato.',
+        'faq' => [
+            [
+                'question' => 'Qual è la differenza tra margine e ricarico?',
+                'answer' => 'Il margine è il profitto in percentuale del prezzo di vendita. Il ricarico è il profitto in percentuale del costo. Un articolo da 40 $ venduto a 100 $ ha un margine del 60% e un ricarico del 150%.',
+            ],
+            [
+                'question' => 'Come trovo il prezzo per un margine desiderato?',
+                'answer' => 'Scegli "Prezzo da margine" e inserisci il costo e il margine che vuoi. Il prezzo è costo ÷ (1 − margine).',
+            ],
+            [
+                'question' => 'Perché il margine non può essere il 100%?',
+                'answer' => 'Un margine del 100% significa che l\'articolo non costa nulla, quindi nessun prezzo può raggiungerlo partendo da un costo reale.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Costo',
+            'price' => 'Prezzo di vendita',
+            'margin' => 'Margine desiderato',
+            'markup' => 'Ricarico desiderato',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Il margine deve essere inferiore al 100%',
+            'cost' => 'Costo',
+            'price' => 'Prezzo',
+            'profit' => 'Profitto',
+            'margin' => 'Margine',
+            'markup' => 'Ricarico',
+        ],
+    ],
 ];

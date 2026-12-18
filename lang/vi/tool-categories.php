@@ -5,28 +5,39 @@ return [
         'name' => 'Định dạng & kiểm tra',
         'description' => 'Định dạng, xem và kiểm tra JSON, XML, HTML, CSS, SQL, TOML, JavaScript và Lua.',
     ],
+
     'converters' => [
         'name' => 'Chuyển đổi',
         'description' => 'Chuyển đổi định dạng dữ liệu, bảng, màu, số và kiểu chữ.',
     ],
+
     'units' => [
         'name' => 'Chuyển đổi đơn vị',
         'description' => 'Chuyển đổi độ dài, khối lượng, thể tích, diện tích, thời gian, nhiệt độ, tốc độ, dung lượng, mốc thời gian và đơn vị CSS.',
     ],
+
     'encoders' => [
         'name' => 'Mã hóa & giải mã',
         'description' => 'Mã hóa, giải mã: Base64, ảnh, URL, nhị phân, JWT và chuỗi JSON.',
     ],
+
     'generators' => [
         'name' => 'Trình tạo',
         'description' => 'Tạo UUID, mã băm, mật khẩu, tên người dùng và màu sắc.',
     ],
+
     'text' => [
         'name' => 'Công cụ văn bản',
         'description' => 'Đếm từ, đo độ dễ đọc, đọc số thành chữ và tạo kiểu chữ.',
     ],
+
     'fun' => [
         'name' => 'Trình tạo vui',
         'description' => 'Tên, từ, câu đố, tục ngữ, thử thách ngẫu nhiên và ý tưởng cho trò chơi, truyện.',
+    ],
+
+    'sellers' => [
+        'name' => 'Công cụ tính toán cho người bán',
+        'description' => 'Tính phí Etsy, Shopify, eBay và PayPal, lợi nhuận, biên lợi nhuận và tỷ lệ markup cho bán hàng trực tuyến.',
     ],
 ];

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Групповой костюм',
 
+    'region' => 'Страна магазина',
+
+    'offsite_ads' => 'Внешняя реклама',
+
+    'plan' => 'Тариф',
+
+    'payments' => 'Платежи',
+
+    'fee_rate' => 'Комиссия за итоговую стоимость (%)',
+
+    'promoted_rate' => 'Ставка рекламного продвижения (%)',
+
+    'fee_type' => 'Тип платежа',
+
+    'international' => 'Международный',
+
     'choices' => [
         'format' => 'Форматировать',
         'minify' => 'Минифицировать',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Тебибайты (TiB)',
         'pib' => 'Пебибайты (PiB)',
         'all_units' => 'Все единицы',
+        'united_states' => 'США',
+        'canada' => 'Канада',
+        'united_kingdom' => 'Великобритания',
+        'european_union' => 'Европейский союз',
+        'australia' => 'Австралия',
+        'no_ads' => 'Не из рекламы',
+        'ads_15' => 'Из рекламы (15%)',
+        'ads_12' => 'Из рекламы (12%, магазины с оборотом от $10 тыс.)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Другой провайдер',
+        'fees_from_amount' => 'Комиссия от суммы',
+        'amount_to_request' => 'Сумма к запросу',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Оплата картой',
+        'goods_services' => 'Товары и услуги',
+        'from_price' => 'Маржа от цены',
+        'from_margin' => 'Цена от маржи',
+        'from_markup' => 'Цена от наценки',
     ],
 ];

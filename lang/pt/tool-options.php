@@ -89,6 +89,22 @@ return [
 
     'group' => 'Fantasia em grupo',
 
+    'region' => 'País da loja',
+
+    'offsite_ads' => 'Anúncios externos (Offsite Ads)',
+
+    'plan' => 'Plano',
+
+    'payments' => 'Pagamentos',
+
+    'fee_rate' => 'Taxa sobre o valor final (%)',
+
+    'promoted_rate' => 'Taxa de anúncio promovido (%)',
+
+    'fee_type' => 'Tipo de pagamento',
+
+    'international' => 'Internacional',
+
     'choices' => [
         'format' => 'Formatar',
         'minify' => 'Minificar',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibytes (TiB)',
         'pib' => 'Pebibytes (PiB)',
         'all_units' => 'Todas as unidades',
+        'united_states' => 'Estados Unidos',
+        'canada' => 'Canadá',
+        'united_kingdom' => 'Reino Unido',
+        'european_union' => 'União Europeia',
+        'australia' => 'Austrália',
+        'no_ads' => 'Não veio de um anúncio',
+        'ads_15' => 'Veio de um anúncio (15%)',
+        'ads_12' => 'Veio de um anúncio (12%, lojas com mais de US$ 10 mil)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Outro provedor',
+        'fees_from_amount' => 'Taxa sobre o valor',
+        'amount_to_request' => 'Valor a cobrar',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Pagamento com cartão',
+        'goods_services' => 'Bens e serviços',
+        'from_price' => 'Margem a partir do preço',
+        'from_margin' => 'Preço a partir da margem',
+        'from_markup' => 'Preço a partir do markup',
     ],
 ];

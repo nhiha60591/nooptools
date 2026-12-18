@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => '請選擇要換算的來源單位和目標單位',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy 手續費計算機',
+        'title' => 'Etsy 手續費計算機 - Etsy 費用、利潤與損益兩平價格',
+        'description' => '計算 Etsy 刊登費、交易手續費、付款處理費與站外廣告費，並查看每筆銷售的利潤與利潤率。',
+        'faq' => [
+            [
+                'question' => 'Etsy 每筆銷售會收取哪些費用？',
+                'answer' => '刊登費 $0.20、依商品價格加運費計算的 6.5% 交易手續費，以及付款處理費（美國為 3% + $0.25）。若訂單來自站外廣告，還會加收 12% 或 15% 的站外廣告費。',
+            ],
+            [
+                'question' => '我的成本該填什麼？',
+                'answer' => '填入該商品讓你花費的所有成本：材料、包裝，以及你支付的郵資。若不適用，運費或成本請維持為 0。',
+            ],
+            [
+                'question' => '什麼是損益兩平價格？',
+                'answer' => '指銷售收入剛好足以支付所有 Etsy 費用與你的成本、利潤為零的最低商品價格。',
+            ],
+            [
+                'question' => '這些費用一定準確嗎？',
+                'answer' => '計算依據為 Etsy 公布的標準費率。部分國家還會加收法規營運費或貨幣轉換費，且不含銷售稅，因此最終金額請以你的 Etsy 付款帳戶為準。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品價格',
+            'shipping' => '收取的運費',
+            'costs' => '你的成本',
+        ],
+        'labels' => [
+            'order_total' => '訂單總額',
+            'total_fees' => '費用總計',
+            'of_order' => '佔訂單的 :percent',
+            'costs' => '你的成本',
+            'profit' => '利潤',
+            'margin' => '利潤率',
+            'break_even' => '損益兩平價格',
+            'break_even_hint' => '不虧損的最低價格',
+            'listing_fee' => '刊登費',
+            'transaction_fee' => '交易手續費',
+            'processing_fee' => '付款處理費',
+            'offsite_ads_fee' => '站外廣告',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify 手續費計算機',
+        'title' => 'Shopify 手續費計算機 - 交易手續費與每筆訂單利潤',
+        'description' => '計算 Basic、Grow 與 Advanced 方案的 Shopify Payments 刷卡手續費與第三方交易手續費，並查看每筆訂單的利潤。',
+        'faq' => [
+            [
+                'question' => 'Shopify 每筆銷售會抽取多少費用？',
+                'answer' => '在美國使用 Shopify Payments 時，線上刷卡費用為 Basic 方案 2.9% + $0.30、Grow 方案 2.7% + $0.30、Advanced 方案 2.5% + $0.30。',
+            ],
+            [
+                'question' => '什麼是第三方交易手續費？',
+                'answer' => '若使用 PayPal 等其他付款服務商，除了該服務商自身的費用外，Shopify 還會收取 Basic 方案 2%、Grow 方案 1%、Advanced 方案 0.6% 的手續費。',
+            ],
+            [
+                'question' => '是否包含每月方案費用？',
+                'answer' => '不包含。本計算機顯示的是每筆訂單的費用。將每月方案費用除以訂單數量，即可得知每筆訂單分攤的成本。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品價格',
+            'shipping' => '收取的運費',
+            'costs' => '你的成本',
+        ],
+        'labels' => [
+            'order_total' => '訂單總額',
+            'total_fees' => '費用總計',
+            'of_order' => '佔訂單的 :percent',
+            'costs' => '您的成本',
+            'profit' => '利潤',
+            'margin' => '利潤率',
+            'break_even' => '損益平衡價格',
+            'break_even_hint' => '不虧損的最低價格',
+            'card_fee' => '信用卡手續費',
+            'third_party_fee' => '第三方手續費',
+            'paypal_fee' => 'PayPal 手續費',
+            'gateway_note' => '不包含您的付款服務供應商自行收取的費用。',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay 手續費計算機',
+        'title' => 'eBay 手續費計算機 - 成交手續費與利潤',
+        'description' => '計算 eBay 成交手續費、每筆訂單費用與 Promoted Listings 推廣費用,並查看您的利潤與損益平衡價格。',
+        'faq' => [
+            [
+                'question' => 'eBay 成交手續費是多少?',
+                'answer' => '在美國,大多數類別的費率為買家支付總額的 13.6%(最高 $7,500),超過的部分為 2.35%。部分類別適用其他費率,因此您可以自行調整費率。',
+            ],
+            [
+                'question' => '什麼是每筆訂單費用?',
+                'answer' => '訂單金額 $10 以下為 $0.30,超過則為 $0.40。',
+            ],
+            [
+                'question' => 'Promoted Listings 如何計算?',
+                'answer' => '請輸入您的廣告費率。計算機會依訂單總額收取,這正是推廣銷售的計費方式。',
+            ],
+            [
+                'question' => '是否包含銷售稅?',
+                'answer' => '不包含。eBay 也會對其代收的銷售稅收取成交手續費,因此您實際的費用可能會略高一些。',
+            ],
+        ],
+        'fields' => [
+            'price' => '商品價格',
+            'shipping' => '收取的運費',
+            'costs' => '您的成本',
+        ],
+        'labels' => [
+            'order_total' => '訂單總額',
+            'total_fees' => '總手續費',
+            'of_order' => '佔訂單的 :percent',
+            'costs' => '您的成本',
+            'profit' => '利潤',
+            'margin' => '利潤率',
+            'break_even' => '損益平衡價格',
+            'break_even_hint' => '不虧損的最低價格',
+            'final_value_fee' => '成交手續費',
+            'per_order_fee' => '每筆訂單費用',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal 手續費計算機',
+        'title' => 'PayPal 手續費計算機 - 手續費與應收金額',
+        'description' => '查看 PayPal 從一筆付款中收取多少費用,或計算要請款多少,才能在扣除手續費後收到確切金額。',
+        'faq' => [
+            [
+                'question' => 'PayPal 收費多少?',
+                'answer' => '在美國,PayPal Checkout 付款為 3.49% + $0.49,信用卡付款為 2.99% + $0.49,商品與服務付款為 2.99%。國際付款另加 1.5%。',
+            ],
+            [
+                'question' => '如何收到確切的金額?',
+                'answer' => '選擇「要求的金額」,並輸入您想收到的金額。計算機會算出應該請款的金額,讓您在扣除手續費後剛好收到該金額。',
+            ],
+            [
+                'question' => '我該選擇哪種付款類型?',
+                'answer' => 'PayPal Checkout 適用於透過您網站上的 PayPal 按鈕付款;信用卡付款適用於透過 PayPal 刷卡付款;商品與服務則適用於從 PayPal 帳戶付款給您的情況。',
+            ],
+        ],
+        'fields' => [
+            'amount' => '付款金額',
+            'target' => '您想收到的金額',
+        ],
+        'labels' => [
+            'payment' => '付款',
+            'fee' => 'PayPal 手續費',
+            'you_receive' => '您實收',
+            'request' => '要求的金額',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => '利潤率計算機',
+        'title' => '利潤率計算機 - 毛利率、加成率與售價',
+        'description' => '根據成本與售價計算利潤、毛利率和加成率,或根據目標毛利率或加成率算出售價。',
+        'faq' => [
+            [
+                'question' => '毛利率與加成率有什麼差別?',
+                'answer' => '毛利率是利潤佔售價的比例,加成率是利潤佔成本的比例。成本 $40 的商品以 $100 售出,毛利率為 60%,加成率為 150%。',
+            ],
+            [
+                'question' => '如何找出目標毛利率對應的售價?',
+                'answer' => '選擇「依毛利率計算售價」,並輸入成本和您想要的毛利率。售價 = 成本 ÷ (1 − 毛利率)。',
+            ],
+            [
+                'question' => '為什麼毛利率不能是 100%?',
+                'answer' => '毛利率 100% 代表商品沒有任何成本,因此以實際成本計算,任何售價都無法達到。',
+            ],
+        ],
+        'fields' => [
+            'cost' => '成本',
+            'price' => '售價',
+            'margin' => '目標毛利率',
+            'markup' => '目標加成率',
+        ],
+        'labels' => [
+            'margin_too_high' => '毛利率必須低於 100%',
+            'cost' => '成本',
+            'price' => '售價',
+            'profit' => '利潤',
+            'margin' => '毛利率',
+            'markup' => '加成率',
+        ],
+    ],
 ];

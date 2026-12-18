@@ -13,6 +13,7 @@
         'rose' => 'bg-rose-50 text-rose-600 ring-rose-200/70 dark:bg-rose-500/10 dark:text-rose-300 dark:ring-rose-400/20',
         'pink' => 'bg-pink-50 text-pink-600 ring-pink-200/70 dark:bg-pink-500/10 dark:text-pink-300 dark:ring-pink-400/20',
         'teal' => 'bg-teal-50 text-teal-600 ring-teal-200/70 dark:bg-teal-500/10 dark:text-teal-300 dark:ring-teal-400/20',
+        'orange' => 'bg-orange-50 text-orange-600 ring-orange-200/70 dark:bg-orange-500/10 dark:text-orange-300 dark:ring-orange-400/20',
         'zinc' => 'bg-zinc-100 text-zinc-600 ring-zinc-200/70 dark:bg-zinc-500/10 dark:text-zinc-300 dark:ring-zinc-400/20',
     ];
 

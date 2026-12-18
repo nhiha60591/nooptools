@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Wähle die Ausgangs- und die Zieleinheit',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy-Gebührenrechner',
+        'title' => 'Etsy-Gebührenrechner – Etsy-Gebühren, Gewinn & Break-even-Preis',
+        'description' => 'Berechne die Etsy-Gebühren für Einstellen, Transaktion, Zahlungsabwicklung und Offsite Ads und sieh bei jedem Verkauf deinen Gewinn und deine Marge.',
+        'faq' => [
+            [
+                'question' => 'Welche Gebühren erhebt Etsy pro Verkauf?',
+                'answer' => 'Eine Einstellgebühr von 0,20 $, eine Transaktionsgebühr von 6,5 % auf Artikelpreis plus Versand und eine Gebühr für die Zahlungsabwicklung, die in den USA 3 % + 0,25 $ beträgt. Offsite Ads kommen mit 12 % oder 15 % hinzu, wenn eine Anzeige den Verkauf bringt.',
+            ],
+            [
+                'question' => 'Was soll ich als Kosten eingeben?',
+                'answer' => 'Alles, was dich der Artikel kostet: Material, Verpackung und das Porto, das du bezahlst. Lass Versand oder Kosten bei 0, wenn sie nicht anfallen.',
+            ],
+            [
+                'question' => 'Was ist der Break-even-Preis?',
+                'answer' => 'Der niedrigste Artikelpreis, bei dem der Verkauf alle Etsy-Gebühren und deine Kosten deckt, sodass dein Gewinn null beträgt.',
+            ],
+            [
+                'question' => 'Sind die Gebühren immer exakt?',
+                'answer' => 'Sie folgen den veröffentlichten Standardsätzen von Etsy. In manchen Ländern kommen eine regulatorische Betriebsgebühr oder eine Währungsumrechnungsgebühr hinzu, und die Umsatzsteuer ist nicht enthalten. Prüfe daher den endgültigen Betrag in deinem Etsy-Zahlungskonto.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelpreis',
+            'shipping' => 'Berechneter Versand',
+            'costs' => 'Deine Kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Bestellsumme',
+            'total_fees' => 'Gesamtgebühren',
+            'of_order' => ':percent der Bestellung',
+            'costs' => 'Deine Kosten',
+            'profit' => 'Gewinn',
+            'margin' => 'Marge',
+            'break_even' => 'Break-even-Preis',
+            'break_even_hint' => 'Niedrigster Preis ohne Verlust',
+            'listing_fee' => 'Einstellgebühr',
+            'transaction_fee' => 'Transaktionsgebühr',
+            'processing_fee' => 'Zahlungsabwicklung',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify-Gebührenrechner',
+        'title' => 'Shopify-Gebührenrechner – Transaktionsgebühren & Gewinn pro Bestellung',
+        'description' => 'Berechne die Kartengebühren von Shopify Payments und die Transaktionsgebühren für Drittanbieter bei den Tarifen Basic, Grow und Advanced und sieh deinen Gewinn pro Bestellung.',
+        'faq' => [
+            [
+                'question' => 'Wie viel behält Shopify pro Verkauf ein?',
+                'answer' => 'Mit Shopify Payments in den USA kosten Online-Kartenzahlungen bei Basic 2,9 % + 0,30 $, bei Grow 2,7 % + 0,30 $ und bei Advanced 2,5 % + 0,30 $.',
+            ],
+            [
+                'question' => 'Was ist die Transaktionsgebühr für Drittanbieter?',
+                'answer' => 'Wenn du einen anderen Zahlungsanbieter wie PayPal nutzt, berechnet Shopify bei Basic 2 %, bei Grow 1 % und bei Advanced 0,6 % zusätzlich zur eigenen Gebühr des Anbieters.',
+            ],
+            [
+                'question' => 'Ist der monatliche Tarifpreis enthalten?',
+                'answer' => 'Nein. Der Rechner zeigt die Gebühren pro Bestellung. Teile deinen monatlichen Tarifpreis durch die Anzahl deiner Bestellungen, um die Kosten pro Bestellung zu sehen.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelpreis',
+            'shipping' => 'Berechneter Versand',
+            'costs' => 'Deine Kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Bestellsumme',
+            'total_fees' => 'Gesamtgebühren',
+            'of_order' => ':percent der Bestellung',
+            'costs' => 'Deine Kosten',
+            'profit' => 'Gewinn',
+            'margin' => 'Marge',
+            'break_even' => 'Break-even-Preis',
+            'break_even_hint' => 'Niedrigster Preis ohne Verlust',
+            'card_fee' => 'Kartengebühr',
+            'third_party_fee' => 'Gebühr von Drittanbietern',
+            'paypal_fee' => 'PayPal-Gebühr',
+            'gateway_note' => 'Die eigenen Gebühren deines Zahlungsanbieters sind nicht enthalten.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay-Gebührenrechner',
+        'title' => 'eBay-Gebührenrechner - Verkaufsprovision & Gewinn',
+        'description' => 'Berechne die eBay-Verkaufsprovision, die Gebühr pro Bestellung und die Kosten für Promoted Listings und sieh deinen Gewinn und den Break-even-Preis.',
+        'faq' => [
+            [
+                'question' => 'Wie hoch ist die eBay-Verkaufsprovision?',
+                'answer' => 'Für die meisten Kategorien in den USA beträgt sie 13,6 % des vom Käufer gezahlten Gesamtbetrags bis 7.500 $ und darüber 2,35 %. Einige Kategorien haben andere Sätze, deshalb kannst du den Satz ändern.',
+            ],
+            [
+                'question' => 'Was ist die Gebühr pro Bestellung?',
+                'answer' => '0,30 $ bei Bestellungen bis 10 $ und 0,40 $ bei größeren Bestellungen.',
+            ],
+            [
+                'question' => 'Wie werden Promoted Listings berechnet?',
+                'answer' => 'Gib deinen Werbesatz ein. Der Rechner berechnet ihn auf den Bestellwert, so wird auch ein beworbener Verkauf abgerechnet.',
+            ],
+            [
+                'question' => 'Ist die Umsatzsteuer enthalten?',
+                'answer' => 'Nein. eBay erhebt die Verkaufsprovision auch auf die eingezogene Umsatzsteuer, daher kann deine tatsächliche Gebühr etwas höher ausfallen.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Artikelpreis',
+            'shipping' => 'Berechneter Versand',
+            'costs' => 'Deine Kosten',
+        ],
+        'labels' => [
+            'order_total' => 'Bestellwert',
+            'total_fees' => 'Gesamtgebühren',
+            'of_order' => ':percent der Bestellung',
+            'costs' => 'Deine Kosten',
+            'profit' => 'Gewinn',
+            'margin' => 'Marge',
+            'break_even' => 'Break-even-Preis',
+            'break_even_hint' => 'Niedrigster Preis ohne Verlust',
+            'final_value_fee' => 'Verkaufsprovision',
+            'per_order_fee' => 'Gebühr pro Bestellung',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal-Gebührenrechner',
+        'title' => 'PayPal-Gebührenrechner - Gebühren & wie viel du verlangen musst',
+        'description' => 'Sieh, wie viel PayPal von einer Zahlung abzieht oder welchen Betrag du anfordern musst, um nach Gebühren genau einen bestimmten Betrag zu erhalten.',
+        'faq' => [
+            [
+                'question' => 'Wie viel berechnet PayPal?',
+                'answer' => 'In den USA kosten PayPal-Checkout-Zahlungen 3,49 % + 0,49 $, Kartenzahlungen 2,99 % + 0,49 $ und Zahlungen für Waren und Dienstleistungen 2,99 %. Internationale Zahlungen kosten zusätzlich 1,5 %.',
+            ],
+            [
+                'question' => 'Wie erhalte ich einen genauen Betrag?',
+                'answer' => 'Wähle „Anzufordernder Betrag“ und gib ein, was du erhalten möchtest. Der Rechner ermittelt den Betrag, den du verlangen musst, damit nach Abzug der Gebühren genau dieser Betrag bei dir ankommt.',
+            ],
+            [
+                'question' => 'Welche Zahlungsart sollte ich wählen?',
+                'answer' => 'PayPal Checkout für Zahlungen über einen PayPal-Button auf deiner Website, Kartenzahlung für Karten, die über PayPal bezahlt werden, und Waren und Dienstleistungen für Zahlungen, die dir von einem PayPal-Konto gesendet werden.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Zahlungsbetrag',
+            'target' => 'Betrag, den du erhalten möchtest',
+        ],
+        'labels' => [
+            'payment' => 'Zahlung',
+            'fee' => 'PayPal-Gebühr',
+            'you_receive' => 'Du erhältst',
+            'request' => 'Anzufordernder Betrag',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Gewinnmargen-Rechner',
+        'title' => 'Gewinnmargen-Rechner - Marge, Aufschlag & Verkaufspreis',
+        'description' => 'Berechne Gewinn, Marge und Aufschlag aus Kosten und Preis oder ermittle den Verkaufspreis für eine Zielmarge oder einen Zielaufschlag.',
+        'faq' => [
+            [
+                'question' => 'Was ist der Unterschied zwischen Marge und Aufschlag?',
+                'answer' => 'Die Marge ist der Gewinn als Anteil am Verkaufspreis. Der Aufschlag ist der Gewinn als Anteil an den Kosten. Ein Artikel für 40 $, der für 100 $ verkauft wird, hat eine Marge von 60 % und einen Aufschlag von 150 %.',
+            ],
+            [
+                'question' => 'Wie finde ich den Preis für eine Zielmarge?',
+                'answer' => 'Wähle „Preis aus Marge“ und gib die Kosten und die gewünschte Marge ein. Der Preis ergibt sich aus Kosten ÷ (1 − Marge).',
+            ],
+            [
+                'question' => 'Warum kann die Marge nicht 100 % betragen?',
+                'answer' => 'Eine Marge von 100 % bedeutet, dass der Artikel nichts kostet. Mit echten Kosten lässt sich sie daher durch keinen Preis erreichen.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Kosten',
+            'price' => 'Verkaufspreis',
+            'margin' => 'Zielmarge',
+            'markup' => 'Zielaufschlag',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Die Marge muss unter 100 % liegen',
+            'cost' => 'Kosten',
+            'price' => 'Preis',
+            'profit' => 'Gewinn',
+            'margin' => 'Marge',
+            'markup' => 'Aufschlag',
+        ],
+    ],
 ];

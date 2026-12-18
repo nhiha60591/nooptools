@@ -99,6 +99,9 @@
     </section>
 
     <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        @if ($tool->isCalculator())
+            @include('tools.partials.calculator')
+        @else
         <div
             style="--stagger: 2"
             class="overflow-hidden rounded-2xl border border-zinc-200/80 bg-white shadow-xl motion-safe:animate-fade-up shadow-zinc-900/[0.04] dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/20"
@@ -127,7 +130,7 @@
                         @elseif ($option['type'] === 'number')
                             <label for="{{ $fieldId }}" class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
                                 {{ $tool->optionLabel($key) }}
-                                <input id="{{ $fieldId }}" type="number" x-model.number="options.{{ $key }}" min="{{ $option['min'] }}" max="{{ $option['max'] }}" class="{{ $numberClasses }}" />
+                                <input id="{{ $fieldId }}" type="number" x-model.number="options.{{ $key }}" min="{{ $option['min'] }}" max="{{ $option['max'] }}" step="{{ $option['step'] ?? 1 }}" class="{{ $numberClasses }}" />
                             </label>
                         @elseif ($option['type'] === 'text')
                             <label for="{{ $fieldId }}" class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
@@ -410,6 +413,7 @@
                 </p>
             </div>
         </div>
+        @endif
 
         <div class="mt-16 grid grid-cols-1 gap-12 lg:grid-cols-12">
             @if ($hasArticle)

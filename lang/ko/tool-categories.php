@@ -35,4 +35,9 @@ return [
         'name' => '재미있는 생성기',
         'description' => '무작위 이름, 단어, 상식 퀴즈, 속담, 도전 과제 등 게임과 이야기에 쓸 아이디어를 생성하세요.',
     ],
+
+    'sellers' => [
+        'name' => '판매자 계산기',
+        'description' => '온라인 판매를 위한 Etsy, Shopify, eBay, PayPal 수수료와 수익, 마진, 마크업을 계산해 보세요.',
+    ],
 ];

@@ -44,3 +44,19 @@ it('applies defaults for optional tool settings', function () {
         ->and($tool->options)->toBe([])
         ->and($tool->defaultOptions())->toBe([]);
 });
+
+it('reads the calculator layout and its field defaults', function () {
+    $tool = registryWith([
+        'fees' => [
+            'category' => 'formatters',
+            'layout' => 'calculator',
+            'fields' => ['price' => ['default' => 25, 'unit' => 'money'], 'margin' => ['default' => 12.5, 'unit' => 'percent']],
+        ],
+        'json' => ['category' => 'formatters'],
+    ]);
+
+    expect($tool->find('fees')->isCalculator())->toBeTrue()
+        ->and($tool->find('fees')->defaultFields())->toBe(['price' => 25, 'margin' => 12.5])
+        ->and($tool->find('json')->isCalculator())->toBeFalse()
+        ->and($tool->find('json')->defaultFields())->toBe([]);
+});

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Costume di gruppo',
 
+    'region' => 'Paese del negozio',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'Piano',
+
+    'payments' => 'Pagamenti',
+
+    'fee_rate' => 'Commissione sul valore finale (%)',
+
+    'promoted_rate' => 'Tariffa annuncio promosso (%)',
+
+    'fee_type' => 'Tipo di pagamento',
+
+    'international' => 'Internazionale',
+
     'choices' => [
         'format' => 'Formato',
         'minify' => 'Minimizza',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibyte (TiB)',
         'pib' => 'Pebibyte (PiB)',
         'all_units' => 'Tutte le unità',
+        'united_states' => 'Stati Uniti',
+        'canada' => 'Canada',
+        'united_kingdom' => 'Regno Unito',
+        'european_union' => 'Unione Europea',
+        'australia' => 'Australia',
+        'no_ads' => 'Non da un annuncio',
+        'ads_15' => 'Da un annuncio (15%)',
+        'ads_12' => 'Da un annuncio (12%, negozi da oltre 10.000 $)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Altro provider',
+        'fees_from_amount' => 'Commissione sull\'importo',
+        'amount_to_request' => 'Importo da richiedere',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Pagamento con carta',
+        'goods_services' => 'Beni e servizi',
+        'from_price' => 'Margine dal prezzo',
+        'from_margin' => 'Prezzo dal margine',
+        'from_markup' => 'Prezzo dal ricarico',
     ],
 ];

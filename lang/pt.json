@@ -59,6 +59,7 @@
     "Terms of Use": "Termos de Uso",
     "Company": "Empresa",
     "Cookie settings": "Configurações de cookies",
+    "This page is available in English only.": "Esta página está disponível somente em inglês.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Usamos cookies de análise para saber quais ferramentas são úteis. O que você digita nas ferramentas nunca sai do seu navegador.",
     "Accept": "Aceitar",
     "Decline": "Recusar",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Fale com a equipe do :app sobre dúvidas, erros, correções de tradução ou ideias de ferramentas.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Como o :app trata seus dados: as ferramentas funcionam no seu navegador e coletamos só o necessário para manter e melhorar o site.",
     "The terms for using :app and its free online tools.": "Os termos para usar o :app e suas ferramentas online gratuitas.",
-    "Last updated: :date": "Última atualização: :date"
+    "Last updated: :date": "Última atualização: :date",
+    "Your numbers": "Seus números",
+    "Reset": "Redefinir",
+    "Settings": "Configurações",
+    "Result": "Resultado",
+    "Where the money goes": "Para onde vai o dinheiro",
+    "Breakdown": "Detalhamento"
 }

@@ -1,14 +1,19 @@
 <?php
 
 return [
-
     'json-formatter' => [
         'name' => 'Định dạng JSON',
         'title' => 'Công cụ định dạng & kiểm tra JSON trực tuyến',
         'description' => 'Định dạng, kiểm tra, rút gọn và sắp xếp JSON. Lỗi hiển thị đúng dòng và cột.',
         'faq' => [
-            ['question' => 'JSON của tôi có được gửi lên máy chủ không?', 'answer' => 'Không. Việc định dạng và kiểm tra chạy hoàn toàn trong trình duyệt của bạn.'],
-            ['question' => 'Tôi có thể rút gọn JSON không?', 'answer' => 'Có. Chọn Chế độ là Rút gọn để xóa mọi khoảng trắng.'],
+            [
+                'question' => 'JSON của tôi có được gửi lên máy chủ không?',
+                'answer' => 'Không. Việc định dạng và kiểm tra chạy hoàn toàn trong trình duyệt của bạn.',
+            ],
+            [
+                'question' => 'Tôi có thể rút gọn JSON không?',
+                'answer' => 'Có. Chọn Chế độ là Rút gọn để xóa mọi khoảng trắng.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON không hợp lệ',
@@ -21,9 +26,18 @@ return [
         'title' => 'Trình xem JSON trực tuyến - Duyệt JSON dạng cây',
         'description' => 'Xem JSON dưới dạng cây thu gọn được. Tìm khóa và giá trị, sao chép đường dẫn của bất kỳ nút nào.',
         'faq' => [
-            ['question' => 'JSON của tôi có được gửi lên máy chủ không?', 'answer' => 'Không. JSON được phân tích và hiển thị dạng cây hoàn toàn trong trình duyệt của bạn.'],
-            ['question' => 'Làm sao lấy đường dẫn tới một giá trị?', 'answer' => 'Bấm vào một dòng bất kỳ trong cây. Đường dẫn, ví dụ $.users[0].name, hiện bên dưới cây kèm nút sao chép.'],
-            ['question' => 'Có mở được tệp lớn không?', 'answer' => 'Có. Ban đầu chỉ các cấp đầu được hiển thị, các cấp sâu hơn chỉ được dựng khi bạn mở, nên tài liệu lớn vẫn nhanh.'],
+            [
+                'question' => 'JSON của tôi có được gửi lên máy chủ không?',
+                'answer' => 'Không. JSON được phân tích và hiển thị dạng cây hoàn toàn trong trình duyệt của bạn.',
+            ],
+            [
+                'question' => 'Làm sao lấy đường dẫn tới một giá trị?',
+                'answer' => 'Bấm vào một dòng bất kỳ trong cây. Đường dẫn, ví dụ $.users[0].name, hiện bên dưới cây kèm nút sao chép.',
+            ],
+            [
+                'question' => 'Có mở được tệp lớn không?',
+                'answer' => 'Có. Ban đầu chỉ các cấp đầu được hiển thị, các cấp sâu hơn chỉ được dựng khi bạn mở, nên tài liệu lớn vẫn nhanh.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON không hợp lệ',
@@ -36,8 +50,14 @@ return [
         'title' => 'Công cụ định dạng & làm đẹp XML trực tuyến',
         'description' => 'Định dạng và kiểm tra XML với kiểu thụt lề bạn chọn.',
         'faq' => [
-            ['question' => 'Công cụ có kiểm tra XML không?', 'answer' => 'Có. Trình phân tích XML của trình duyệt kiểm tra tài liệu và báo lỗi đầu tiên.'],
-            ['question' => 'Chú thích và CDATA có được giữ lại không?', 'answer' => 'Có. Chú thích, CDATA và chỉ thị xử lý được giữ nguyên.'],
+            [
+                'question' => 'Công cụ có kiểm tra XML không?',
+                'answer' => 'Có. Trình phân tích XML của trình duyệt kiểm tra tài liệu và báo lỗi đầu tiên.',
+            ],
+            [
+                'question' => 'Chú thích và CDATA có được giữ lại không?',
+                'answer' => 'Có. Chú thích, CDATA và chỉ thị xử lý được giữ nguyên.',
+            ],
         ],
         'labels' => [
             'invalid' => 'XML không hợp lệ',
@@ -49,8 +69,14 @@ return [
         'title' => 'Công cụ định dạng SQL trực tuyến',
         'description' => 'Định dạng truy vấn SQL cho MySQL, PostgreSQL, SQLite, SQL Server và Oracle.',
         'faq' => [
-            ['question' => 'Hỗ trợ những phương ngữ SQL nào?', 'answer' => 'SQL chuẩn, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) và Oracle PL/SQL.'],
-            ['question' => 'Truy vấn của tôi có bị thực thi không?', 'answer' => 'Không. Truy vấn chỉ được định dạng lại trong trình duyệt và không bao giờ được chạy.'],
+            [
+                'question' => 'Hỗ trợ những phương ngữ SQL nào?',
+                'answer' => 'SQL chuẩn, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) và Oracle PL/SQL.',
+            ],
+            [
+                'question' => 'Truy vấn của tôi có bị thực thi không?',
+                'answer' => 'Không. Truy vấn chỉ được định dạng lại trong trình duyệt và không bao giờ được chạy.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không thể định dạng SQL',
@@ -62,10 +88,15 @@ return [
         'title' => 'Công cụ làm đẹp mã HTML, CSS & JavaScript',
         'description' => 'Làm đẹp mã HTML, CSS và JavaScript đã rút gọn hoặc lộn xộn.',
         'faq' => [
-            ['question' => 'Có thể khôi phục mã đã rút gọn không?', 'answer' => 'Có. Dán mã đã rút gọn và mã sẽ được thụt lề lại thành các dòng dễ đọc.'],
-            ['question' => 'Mã của tôi có bị thay đổi chức năng không?', 'answer' => 'Không. Chỉ khoảng trắng và xuống dòng thay đổi.'],
+            [
+                'question' => 'Có thể khôi phục mã đã rút gọn không?',
+                'answer' => 'Có. Dán mã đã rút gọn và mã sẽ được thụt lề lại thành các dòng dễ đọc.',
+            ],
+            [
+                'question' => 'Mã của tôi có bị thay đổi chức năng không?',
+                'answer' => 'Không. Chỉ khoảng trắng và xuống dòng thay đổi.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'data-converter' => [
@@ -73,8 +104,14 @@ return [
         'title' => 'Chuyển JSON sang YAML, XML, CSV hoặc TOML trực tuyến',
         'description' => 'Chuyển đổi dữ liệu qua lại giữa JSON, YAML, XML, CSV và TOML.',
         'faq' => [
-            ['question' => 'Đối tượng lồng nhau được ghi ra CSV thế nào?', 'answer' => 'Mỗi dòng phải là một đối tượng. Giá trị lồng nhau được ghi dưới dạng văn bản JSON trong ô.'],
-            ['question' => 'XML được ánh xạ sang JSON thế nào?', 'answer' => 'Thuộc tính thành khóa bắt đầu bằng @, phần tử lặp lại thành mảng, văn bản hỗn hợp nằm trong #text.'],
+            [
+                'question' => 'Đối tượng lồng nhau được ghi ra CSV thế nào?',
+                'answer' => 'Mỗi dòng phải là một đối tượng. Giá trị lồng nhau được ghi dưới dạng văn bản JSON trong ô.',
+            ],
+            [
+                'question' => 'XML được ánh xạ sang JSON thế nào?',
+                'answer' => 'Thuộc tính thành khóa bắt đầu bằng @, phần tử lặp lại thành mảng, văn bản hỗn hợp nằm trong #text.',
+            ],
         ],
         'labels' => [
             'invalid_input' => 'Dữ liệu đầu vào không hợp lệ',
@@ -90,10 +127,15 @@ return [
         'title' => 'Chuyển Markdown sang HTML có xem trước',
         'description' => 'Chuyển Markdown kiểu GitHub sang HTML và xem trước kết quả.',
         'faq' => [
-            ['question' => 'Dùng kiểu Markdown nào?', 'answer' => 'Markdown kiểu GitHub, gồm bảng, danh sách việc và khối mã.'],
-            ['question' => 'Bản xem trước có an toàn không?', 'answer' => 'Có. Bản xem trước hiển thị trong môi trường cách ly, không chạy được script.'],
+            [
+                'question' => 'Dùng kiểu Markdown nào?',
+                'answer' => 'Markdown kiểu GitHub, gồm bảng, danh sách việc và khối mã.',
+            ],
+            [
+                'question' => 'Bản xem trước có an toàn không?',
+                'answer' => 'Có. Bản xem trước hiển thị trong môi trường cách ly, không chạy được script.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'html-to-markdown' => [
@@ -101,11 +143,19 @@ return [
         'title' => 'Chuyển HTML sang Markdown trực tuyến',
         'description' => 'Chuyển HTML sang Markdown gọn gàng, chuẩn CommonMark hoặc kiểu GitHub, ngay trong trình duyệt.',
         'faq' => [
-            ['question' => 'CommonMark và GFM khác nhau thế nào?', 'answer' => 'CommonMark là chuẩn Markdown nghiêm ngặt. Markdown kiểu GitHub mở rộng chuẩn này với bảng, gạch ngang chữ và danh sách việc. Ở chế độ CommonMark, bảng và chữ gạch ngang được giữ nguyên dạng HTML, điều mà CommonMark cho phép.'],
-            ['question' => 'Script và style có được chuyển đổi không?', 'answer' => 'Không. Các phần tử script, style và biểu mẫu bị loại bỏ vì Markdown không có cách viết tương ứng.'],
-            ['question' => 'Có thể chuyển Markdown ngược lại sang HTML không?', 'answer' => 'Có. Hãy dùng công cụ Markdown sang HTML, có kèm xem trước trực tiếp.'],
+            [
+                'question' => 'CommonMark và GFM khác nhau thế nào?',
+                'answer' => 'CommonMark là chuẩn Markdown nghiêm ngặt. Markdown kiểu GitHub mở rộng chuẩn này với bảng, gạch ngang chữ và danh sách việc. Ở chế độ CommonMark, bảng và chữ gạch ngang được giữ nguyên dạng HTML, điều mà CommonMark cho phép.',
+            ],
+            [
+                'question' => 'Script và style có được chuyển đổi không?',
+                'answer' => 'Không. Các phần tử script, style và biểu mẫu bị loại bỏ vì Markdown không có cách viết tương ứng.',
+            ],
+            [
+                'question' => 'Có thể chuyển Markdown ngược lại sang HTML không?',
+                'answer' => 'Có. Hãy dùng công cụ Markdown sang HTML, có kèm xem trước trực tiếp.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'timestamp-converter' => [
@@ -113,8 +163,14 @@ return [
         'title' => 'Chuyển Unix timestamp sang ngày giờ',
         'description' => 'Chuyển Unix timestamp sang ngày giờ và ngược lại, theo UTC và múi giờ của bạn.',
         'faq' => [
-            ['question' => 'Giây hay mili giây?', 'answer' => 'Cả hai. Số có từ 12 chữ số trở lên được hiểu là mili giây.'],
-            ['question' => 'Tôi có thể nhập định dạng ngày nào?', 'answer' => 'ISO 8601 như 2026-01-31T09:00:00Z và hầu hết định dạng ngày phổ biến.'],
+            [
+                'question' => 'Giây hay mili giây?',
+                'answer' => 'Cả hai. Số có từ 12 chữ số trở lên được hiểu là mili giây.',
+            ],
+            [
+                'question' => 'Tôi có thể nhập định dạng ngày nào?',
+                'answer' => 'ISO 8601 như 2026-01-31T09:00:00Z và hầu hết định dạng ngày phổ biến.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Hãy nhập Unix timestamp hoặc một ngày.',
@@ -132,8 +188,14 @@ return [
         'title' => 'Chuyển đổi màu: HEX, RGB, HSL & OKLCH',
         'description' => 'Chuyển màu giữa HEX, RGB, HSL và OKLCH, hỗ trợ độ trong suốt.',
         'faq' => [
-            ['question' => 'Nhập được những định dạng nào?', 'answer' => 'HEX (#rgb, #rrggbb, có alpha), rgb(), hsl() và oklch() theo cú pháp mới hoặc dùng dấu phẩy.'],
-            ['question' => 'OKLCH là gì?', 'answer' => 'Không gian màu mà các thay đổi bằng nhau trông khác biệt như nhau với mắt người. Mọi trình duyệt hiện đại đều hỗ trợ.'],
+            [
+                'question' => 'Nhập được những định dạng nào?',
+                'answer' => 'HEX (#rgb, #rrggbb, có alpha), rgb(), hsl() và oklch() theo cú pháp mới hoặc dùng dấu phẩy.',
+            ],
+            [
+                'question' => 'OKLCH là gì?',
+                'answer' => 'Không gian màu mà các thay đổi bằng nhau trông khác biệt như nhau với mắt người. Mọi trình duyệt hiện đại đều hỗ trợ.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không nhận dạng được màu. Hãy dùng HEX, rgb(), hsl() hoặc oklch().',
@@ -145,10 +207,15 @@ return [
         'title' => 'Chuyển đổi kiểu chữ: camelCase, snake_case, kebab-case',
         'description' => 'Chuyển văn bản sang camelCase, PascalCase, snake_case, kebab-case, Title Case và hơn thế.',
         'faq' => [
-            ['question' => 'Có thể chuyển nhiều dòng cùng lúc không?', 'answer' => 'Có. Mỗi dòng được chuyển riêng.'],
-            ['question' => 'Từ viết tắt có được xử lý không?', 'answer' => 'Có. "getUserByID" và "HTTPResponse" được tách đúng từ.'],
+            [
+                'question' => 'Có thể chuyển nhiều dòng cùng lúc không?',
+                'answer' => 'Có. Mỗi dòng được chuyển riêng.',
+            ],
+            [
+                'question' => 'Từ viết tắt có được xử lý không?',
+                'answer' => 'Có. "getUserByID" và "HTTPResponse" được tách đúng từ.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'base64' => [
@@ -156,8 +223,14 @@ return [
         'title' => 'Công cụ mã hóa & giải mã Base64 trực tuyến',
         'description' => 'Mã hóa văn bản sang Base64 hoặc giải mã Base64, hỗ trợ đầy đủ UTF-8.',
         'faq' => [
-            ['question' => 'Base64 an toàn cho URL là gì?', 'answer' => 'Dùng - và _ thay cho + và /, bỏ dấu = ở cuối để dùng được trong URL.'],
-            ['question' => 'Có hỗ trợ tiếng Việt có dấu và emoji không?', 'answer' => 'Có. Văn bản được mã hóa UTF-8 trước.'],
+            [
+                'question' => 'Base64 an toàn cho URL là gì?',
+                'answer' => 'Dùng - và _ thay cho + và /, bỏ dấu = ở cuối để dùng được trong URL.',
+            ],
+            [
+                'question' => 'Có hỗ trợ tiếng Việt có dấu và emoji không?',
+                'answer' => 'Có. Văn bản được mã hóa UTF-8 trước.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Base64 không hợp lệ hoặc kết quả không phải văn bản UTF-8.',
@@ -169,8 +242,14 @@ return [
         'title' => 'Công cụ mã hóa & giải mã URL trực tuyến',
         'description' => 'Mã hóa phần trăm hoặc giải mã URL và giá trị query string.',
         'faq' => [
-            ['question' => 'Thành phần URL hay URL đầy đủ?', 'answer' => 'Thành phần URL mã hóa cả / ? & =. URL đầy đủ giữ lại chúng để URL vẫn hoạt động.'],
-            ['question' => 'Dấu + có được giải mã thành khoảng trắng không?', 'answer' => 'Có, khi giải mã thành phần URL, giống dữ liệu biểu mẫu HTML.'],
+            [
+                'question' => 'Thành phần URL hay URL đầy đủ?',
+                'answer' => 'Thành phần URL mã hóa cả / ? & =. URL đầy đủ giữ lại chúng để URL vẫn hoạt động.',
+            ],
+            [
+                'question' => 'Dấu + có được giải mã thành khoảng trắng không?',
+                'answer' => 'Có, khi giải mã thành phần URL, giống dữ liệu biểu mẫu HTML.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Mã hóa phần trăm không hợp lệ ở dòng :line.',
@@ -182,8 +261,14 @@ return [
         'title' => 'Giải mã JWT: đọc thông tin JSON Web Token',
         'description' => 'Giải mã JSON Web Token để đọc header, payload và thời hạn.',
         'faq' => [
-            ['question' => 'Dán token vào đây có an toàn không?', 'answer' => 'Token chỉ được giải mã trong trình duyệt. Tuy vậy, hãy tránh chia sẻ token đang dùng thật.'],
-            ['question' => 'Công cụ có xác minh chữ ký không?', 'answer' => 'Không. Xác minh cần secret hoặc public key, vốn không nên rời khỏi máy chủ.'],
+            [
+                'question' => 'Dán token vào đây có an toàn không?',
+                'answer' => 'Token chỉ được giải mã trong trình duyệt. Tuy vậy, hãy tránh chia sẻ token đang dùng thật.',
+            ],
+            [
+                'question' => 'Công cụ có xác minh chữ ký không?',
+                'answer' => 'Không. Xác minh cần secret hoặc public key, vốn không nên rời khỏi máy chủ.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JWT gồm ba phần ngăn cách bởi dấu chấm.',
@@ -205,10 +290,15 @@ return [
         'title' => 'Tạo UUID v4, UUID v7 & ULID',
         'description' => 'Tạo hàng loạt UUID v4 ngẫu nhiên, UUID v7 theo thời gian và ULID.',
         'faq' => [
-            ['question' => 'Nên dùng phiên bản nào?', 'answer' => 'UUID v7 và ULID sắp xếp theo thời gian tạo, phù hợp làm khóa cơ sở dữ liệu. UUID v4 hoàn toàn ngẫu nhiên.'],
-            ['question' => 'Chúng có đủ ngẫu nhiên không?', 'answer' => 'Có. Chúng dùng bộ sinh số ngẫu nhiên an toàn mật mã của trình duyệt.'],
+            [
+                'question' => 'Nên dùng phiên bản nào?',
+                'answer' => 'UUID v7 và ULID sắp xếp theo thời gian tạo, phù hợp làm khóa cơ sở dữ liệu. UUID v4 hoàn toàn ngẫu nhiên.',
+            ],
+            [
+                'question' => 'Chúng có đủ ngẫu nhiên không?',
+                'answer' => 'Có. Chúng dùng bộ sinh số ngẫu nhiên an toàn mật mã của trình duyệt.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'hash-generator' => [
@@ -216,8 +306,14 @@ return [
         'title' => 'Tạo mã băm MD5, SHA-1, SHA-256 & SHA-512',
         'description' => 'Tạo mã băm MD5, SHA-1, SHA-256, SHA-384 và SHA-512 cho bất kỳ văn bản nào.',
         'faq' => [
-            ['question' => 'Có thể dùng để băm mật khẩu không?', 'answer' => 'Không nên lưu mật khẩu bằng mã băm thường. Hãy dùng bcrypt hoặc Argon2 trên máy chủ.'],
-            ['question' => 'MD5 còn an toàn không?', 'answer' => 'Chỉ dùng để kiểm tra tổng. MD5 và SHA-1 không còn an toàn cho mục đích bảo mật.'],
+            [
+                'question' => 'Có thể dùng để băm mật khẩu không?',
+                'answer' => 'Không nên lưu mật khẩu bằng mã băm thường. Hãy dùng bcrypt hoặc Argon2 trên máy chủ.',
+            ],
+            [
+                'question' => 'MD5 còn an toàn không?',
+                'answer' => 'Chỉ dùng để kiểm tra tổng. MD5 và SHA-1 không còn an toàn cho mục đích bảo mật.',
+            ],
         ],
         'labels' => [
             'needs_https' => 'Mã băm SHA cần kết nối an toàn (HTTPS). Hãy mở trang này qua HTTPS.',
@@ -229,8 +325,14 @@ return [
         'title' => 'Công cụ đếm từ & đếm ký tự trực tuyến',
         'description' => 'Đếm từ, ký tự, câu, đoạn văn và thời gian đọc ở mọi ngôn ngữ.',
         'faq' => [
-            ['question' => 'Có đếm được từ tiếng Nhật hoặc tiếng Trung không?', 'answer' => 'Có. Từ được tách bằng bộ phân đoạn văn bản theo ngôn ngữ của trình duyệt.'],
-            ['question' => 'Thời gian đọc được tính thế nào?', 'answer' => 'Theo 200 từ mỗi phút, làm tròn lên.'],
+            [
+                'question' => 'Có đếm được từ tiếng Nhật hoặc tiếng Trung không?',
+                'answer' => 'Có. Từ được tách bằng bộ phân đoạn văn bản theo ngôn ngữ của trình duyệt.',
+            ],
+            [
+                'question' => 'Thời gian đọc được tính thế nào?',
+                'answer' => 'Theo 200 từ mỗi phút, làm tròn lên.',
+            ],
         ],
         'labels' => [
             'words' => 'Số từ',
@@ -249,8 +351,14 @@ return [
         'title' => 'Trình xem XML trực tuyến - Duyệt XML dạng cây',
         'description' => 'Xem XML dưới dạng cây thu gọn được, có thuộc tính, tìm kiếm và đường dẫn nút. Đồng thời định dạng và kiểm tra.',
         'faq' => [
-            ['question' => 'XML của tôi có được gửi lên máy chủ không?', 'answer' => 'Không. XML được phân tích và hiển thị dạng cây trong trình duyệt của bạn.'],
-            ['question' => 'Thuộc tính được hiển thị thế nào?', 'answer' => 'Thuộc tính hiện là khóa bắt đầu bằng @, ví dụ @id. Văn bản xen giữa các phần tử con hiện là #text.'],
+            [
+                'question' => 'XML của tôi có được gửi lên máy chủ không?',
+                'answer' => 'Không. XML được phân tích và hiển thị dạng cây trong trình duyệt của bạn.',
+            ],
+            [
+                'question' => 'Thuộc tính được hiển thị thế nào?',
+                'answer' => 'Thuộc tính hiện là khóa bắt đầu bằng @, ví dụ @id. Văn bản xen giữa các phần tử con hiện là #text.',
+            ],
         ],
         'labels' => [
             'invalid' => 'XML không hợp lệ',
@@ -262,8 +370,14 @@ return [
         'title' => 'Trình xem HTML trực tuyến - Xem trước & làm đẹp HTML',
         'description' => 'Dán HTML để xem kết quả hiển thị và nhận mã đã thụt lề gọn gàng. Script bị chặn nên bản xem trước luôn an toàn.',
         'faq' => [
-            ['question' => 'JavaScript trong HTML có chạy không?', 'answer' => 'Không. Bản xem trước là khung cách ly đã tắt script, nên mã bạn dán không thể chạy hay truy cập trang này.'],
-            ['question' => 'HTML của tôi có bị tải lên không?', 'answer' => 'Không. Việc định dạng và xem trước đều diễn ra trong trình duyệt.'],
+            [
+                'question' => 'JavaScript trong HTML có chạy không?',
+                'answer' => 'Không. Bản xem trước là khung cách ly đã tắt script, nên mã bạn dán không thể chạy hay truy cập trang này.',
+            ],
+            [
+                'question' => 'HTML của tôi có bị tải lên không?',
+                'answer' => 'Không. Việc định dạng và xem trước đều diễn ra trong trình duyệt.',
+            ],
         ],
     ],
 
@@ -272,8 +386,14 @@ return [
         'title' => 'Công cụ kiểm tra lỗi CSS trực tuyến',
         'description' => 'Tìm thuộc tính lạ, giá trị sai, selector lỗi và dấu ngoặc chưa đóng, kèm số dòng.',
         'faq' => [
-            ['question' => 'Công cụ dựa vào đâu để biết CSS hợp lệ?', 'answer' => 'Nó hỏi bộ xử lý CSS của trình duyệt. Thuộc tính hoặc giá trị mà trình duyệt không hỗ trợ sẽ được báo, nên kết quả theo chuẩn trình duyệt hiện đại.'],
-            ['question' => 'Vì sao thuộc tính có tiền tố bị báo?', 'answer' => 'Tiền tố như -moz- chỉ chạy trên một trình duyệt. Nếu trình duyệt hiện tại không nhận ra, nó được liệt kê để bạn xem còn cần hay không.'],
+            [
+                'question' => 'Công cụ dựa vào đâu để biết CSS hợp lệ?',
+                'answer' => 'Nó hỏi bộ xử lý CSS của trình duyệt. Thuộc tính hoặc giá trị mà trình duyệt không hỗ trợ sẽ được báo, nên kết quả theo chuẩn trình duyệt hiện đại.',
+            ],
+            [
+                'question' => 'Vì sao thuộc tính có tiền tố bị báo?',
+                'answer' => 'Tiền tố như -moz- chỉ chạy trên một trình duyệt. Nếu trình duyệt hiện tại không nhận ra, nó được liệt kê để bạn xem còn cần hay không.',
+            ],
         ],
         'labels' => [
             'unsupported' => 'Trình duyệt của bạn không kiểm tra được CSS.',
@@ -300,8 +420,14 @@ return [
         'title' => 'Chuyển Excel sang bảng HTML trực tuyến',
         'description' => 'Dán ô từ Excel, Google Sheets hoặc CSV để nhận bảng HTML gọn gàng kèm xem trước.',
         'faq' => [
-            ['question' => 'Tôi có tải tệp .xlsx lên được không?', 'answer' => 'Không trực tiếp. Hãy chọn các ô trong Excel, sao chép rồi dán vào đây. Bạn cũng có thể mở tệp CSV.'],
-            ['question' => 'HTML có được escape không?', 'answer' => 'Có. Các ký tự như < và & trong ô được escape, nên bảng hiển thị đúng nội dung bạn đã dán.'],
+            [
+                'question' => 'Tôi có tải tệp .xlsx lên được không?',
+                'answer' => 'Không trực tiếp. Hãy chọn các ô trong Excel, sao chép rồi dán vào đây. Bạn cũng có thể mở tệp CSV.',
+            ],
+            [
+                'question' => 'HTML có được escape không?',
+                'answer' => 'Có. Các ký tự như < và & trong ô được escape, nên bảng hiển thị đúng nội dung bạn đã dán.',
+            ],
         ],
         'labels' => [
             'empty' => 'Không tìm thấy dòng nào',
@@ -313,8 +439,14 @@ return [
         'title' => 'Chuyển hex sang thập phân, thập phân sang hex & nhị phân',
         'description' => 'Chuyển số giữa thập phân, thập lục phân, nhị phân và bát phân. Hỗ trợ số rất lớn và số âm.',
         'faq' => [
-            ['question' => 'Làm sao công cụ biết tôi nhập hệ nào?', 'answer' => 'Dùng tiền tố: 0x cho hex, 0b cho nhị phân, 0o cho bát phân. Không có tiền tố thì chỉ chữ số là thập phân, có chữ A-F là hex. Bạn cũng có thể chọn ở mục Từ.'],
-            ['question' => 'Có giới hạn độ lớn không?', 'answer' => 'Gần như không. Số được xử lý như số nguyên lớn nên giữ đủ mọi chữ số.'],
+            [
+                'question' => 'Làm sao công cụ biết tôi nhập hệ nào?',
+                'answer' => 'Dùng tiền tố: 0x cho hex, 0b cho nhị phân, 0o cho bát phân. Không có tiền tố thì chỉ chữ số là thập phân, có chữ A-F là hex. Bạn cũng có thể chọn ở mục Từ.',
+            ],
+            [
+                'question' => 'Có giới hạn độ lớn không?',
+                'answer' => 'Gần như không. Số được xử lý như số nguyên lớn nên giữ đủ mọi chữ số.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số hợp lệ: :value',
@@ -330,8 +462,14 @@ return [
         'title' => 'Chuyển đổi REM sang PX và PX sang REM',
         'description' => 'Chuyển rem sang px và px sang rem với cỡ chữ gốc tùy chọn. Dùng cho giá trị lẻ hoặc cả khối CSS.',
         'faq' => [
-            ['question' => 'Nên dùng cỡ chữ gốc bao nhiêu?', 'answer' => 'Trình duyệt mặc định 16px, nên 1rem = 16px. Hãy đổi nếu trang của bạn đặt cỡ chữ khác cho thẻ html.'],
-            ['question' => 'Tôi có dán CSS vào được không?', 'answer' => 'Có. Mọi giá trị rem (hoặc px khi đổi chiều) trong văn bản đều được chuyển, phần còn lại giữ nguyên.'],
+            [
+                'question' => 'Nên dùng cỡ chữ gốc bao nhiêu?',
+                'answer' => 'Trình duyệt mặc định 16px, nên 1rem = 16px. Hãy đổi nếu trang của bạn đặt cỡ chữ khác cho thẻ html.',
+            ],
+            [
+                'question' => 'Tôi có dán CSS vào được không?',
+                'answer' => 'Có. Mọi giá trị rem (hoặc px khi đổi chiều) trong văn bản đều được chuyển, phần còn lại giữ nguyên.',
+            ],
         ],
         'labels' => [
             'invalid_base' => 'Cỡ chữ gốc phải lớn hơn 0',
@@ -343,8 +481,14 @@ return [
         'title' => 'Tạo tint, shade và tone màu từ mã HEX',
         'description' => 'Tạo các sắc độ sáng, tối và trung tính của màu HEX, RGB hoặc HSL theo bước 10%. Bấm vào ô màu để sao chép.',
         'faq' => [
-            ['question' => 'Tint, shade và tone khác nhau thế nào?', 'answer' => 'Tint pha thêm trắng, shade pha thêm đen, tone pha thêm xám. Mỗi hàng đi từ màu gốc đến màu pha hoàn toàn theo bước 10%.'],
-            ['question' => 'Tôi nhập được những định dạng màu nào?', 'answer' => 'HEX (#3b82f6), rgb(), hsl() và oklch().'],
+            [
+                'question' => 'Tint, shade và tone khác nhau thế nào?',
+                'answer' => 'Tint pha thêm trắng, shade pha thêm đen, tone pha thêm xám. Mỗi hàng đi từ màu gốc đến màu pha hoàn toàn theo bước 10%.',
+            ],
+            [
+                'question' => 'Tôi nhập được những định dạng màu nào?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() và oklch().',
+            ],
         ],
         'labels' => [
             'invalid' => 'Màu không hợp lệ. Thử #3b82f6, rgb(59 130 246) hoặc hsl(217 91% 60%).',
@@ -359,8 +503,14 @@ return [
         'title' => 'Chuyển ảnh sang Base64 trực tuyến',
         'description' => 'Chuyển ảnh thành data URL Base64, nền CSS, thẻ img HTML hoặc Markdown. Chạy được khi không có mạng.',
         'faq' => [
-            ['question' => 'Ảnh của tôi có bị tải lên không?', 'answer' => 'Không. Tệp được trình duyệt đọc và không bao giờ rời khỏi thiết bị của bạn.'],
-            ['question' => 'Khi nào nên nhúng ảnh dạng Base64?', 'answer' => 'Với biểu tượng và ảnh nhỏ, để bớt một lượt tải. Base64 lớn hơn tệp gốc khoảng một phần ba, nên ảnh lớn vẫn nên dùng tệp thường.'],
+            [
+                'question' => 'Ảnh của tôi có bị tải lên không?',
+                'answer' => 'Không. Tệp được trình duyệt đọc và không bao giờ rời khỏi thiết bị của bạn.',
+            ],
+            [
+                'question' => 'Khi nào nên nhúng ảnh dạng Base64?',
+                'answer' => 'Với biểu tượng và ảnh nhỏ, để bớt một lượt tải. Base64 lớn hơn tệp gốc khoảng một phần ba, nên ảnh lớn vẫn nên dùng tệp thường.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không đọc được tệp này dưới dạng ảnh',
@@ -372,8 +522,14 @@ return [
         'title' => 'Giải mã Base64 sang ảnh trực tuyến',
         'description' => 'Dán Base64 hoặc data URL để xem trước ảnh, xem kích thước và tải về dưới dạng tệp.',
         'faq' => [
-            ['question' => 'Có cần tiền tố data:image/... không?', 'answer' => 'Không. Base64 thuần cũng được. Loại ảnh được nhận diện từ các byte đầu của tệp.'],
-            ['question' => 'Hỗ trợ những định dạng nào?', 'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO và AVIF, miễn là trình duyệt hiển thị được.'],
+            [
+                'question' => 'Có cần tiền tố data:image/... không?',
+                'answer' => 'Không. Base64 thuần cũng được. Loại ảnh được nhận diện từ các byte đầu của tệp.',
+            ],
+            [
+                'question' => 'Hỗ trợ những định dạng nào?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO và AVIF, miễn là trình duyệt hiển thị được.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Đây không phải Base64 hợp lệ',
@@ -386,8 +542,14 @@ return [
         'title' => 'Chuyển nhị phân & mã ASCII sang văn bản trực tuyến',
         'description' => 'Chuyển nhị phân, hex, bát phân hoặc mã ASCII thập phân sang văn bản và ngược lại. Hỗ trợ UTF-8 và emoji.',
         'faq' => [
-            ['question' => 'Định dạng thập phân dùng để làm gì?', 'answer' => 'Nó đọc và ghi mã ký tự, ví dụ 72 105 là "Hi". Với văn bản tiếng Anh đó là mã ASCII, với ký tự khác là mã Unicode.'],
-            ['question' => 'Có cần dấu cách giữa các byte không?', 'answer' => 'Không. Chuỗi liền như 0100100001101001 sẽ tự được tách thành từng byte 8 bit.'],
+            [
+                'question' => 'Định dạng thập phân dùng để làm gì?',
+                'answer' => 'Nó đọc và ghi mã ký tự, ví dụ 72 105 là "Hi". Với văn bản tiếng Anh đó là mã ASCII, với ký tự khác là mã Unicode.',
+            ],
+            [
+                'question' => 'Có cần dấu cách giữa các byte không?',
+                'answer' => 'Không. Chuỗi liền như 0100100001101001 sẽ tự được tách thành từng byte 8 bit.',
+            ],
         ],
         'labels' => [
             'invalid_token' => '":token" không hợp lệ với định dạng này',
@@ -400,9 +562,18 @@ return [
         'title' => 'Mã hóa và giải mã văn bản trực tuyến bằng AES-256',
         'description' => 'Mã hóa văn bản bằng mật khẩu với AES-256-GCM, rồi giải mã bằng chính mật khẩu đó.',
         'faq' => [
-            ['question' => 'Mã hóa mạnh đến đâu?', 'answer' => 'Công cụ dùng AES-256-GCM. Khóa được tạo từ mật khẩu bằng PBKDF2-SHA-256 với 250.000 vòng và salt ngẫu nhiên, nên mật khẩu dài là quan trọng nhất.'],
-            ['question' => 'Vì sao mỗi lần kết quả lại khác?', 'answer' => 'Mỗi lần dùng salt và IV ngẫu nhiên mới, nên cùng một văn bản không bao giờ cho cùng kết quả. Kết quả nào cũng giải mã được.'],
-            ['question' => 'Tôi có giải mã được văn bản từ công cụ khác không?', 'answer' => 'Chỉ văn bản do công cụ này tạo. Các công cụ khác dùng định dạng khác.'],
+            [
+                'question' => 'Mã hóa mạnh đến đâu?',
+                'answer' => 'Công cụ dùng AES-256-GCM. Khóa được tạo từ mật khẩu bằng PBKDF2-SHA-256 với 250.000 vòng và salt ngẫu nhiên, nên mật khẩu dài là quan trọng nhất.',
+            ],
+            [
+                'question' => 'Vì sao mỗi lần kết quả lại khác?',
+                'answer' => 'Mỗi lần dùng salt và IV ngẫu nhiên mới, nên cùng một văn bản không bao giờ cho cùng kết quả. Kết quả nào cũng giải mã được.',
+            ],
+            [
+                'question' => 'Tôi có giải mã được văn bản từ công cụ khác không?',
+                'answer' => 'Chỉ văn bản do công cụ này tạo. Các công cụ khác dùng định dạng khác.',
+            ],
         ],
         'labels' => [
             'unsupported' => 'Trình duyệt không hỗ trợ mã hóa ở đây. Hãy dùng trang an toàn (https).',
@@ -417,8 +588,14 @@ return [
         'title' => 'Tạo emoji ngẫu nhiên',
         'description' => 'Lấy emoji ngẫu nhiên từ mọi danh mục, hoặc chỉ mặt cười, động vật, đồ ăn, cờ và hơn nữa.',
         'faq' => [
-            ['question' => 'Có thật sự ngẫu nhiên không?', 'answer' => 'Có. Công cụ dùng bộ sinh số ngẫu nhiên an toàn của trình duyệt.'],
-            ['question' => 'Vì sao một số emoji trông khác nhau?', 'answer' => 'Mỗi hệ điều hành vẽ emoji bằng phông riêng, nên trên Apple, Android và Windows chúng trông hơi khác.'],
+            [
+                'question' => 'Có thật sự ngẫu nhiên không?',
+                'answer' => 'Có. Công cụ dùng bộ sinh số ngẫu nhiên an toàn của trình duyệt.',
+            ],
+            [
+                'question' => 'Vì sao một số emoji trông khác nhau?',
+                'answer' => 'Mỗi hệ điều hành vẽ emoji bằng phông riêng, nên trên Apple, Android và Windows chúng trông hơi khác.',
+            ],
         ],
     ],
 
@@ -427,8 +604,14 @@ return [
         'title' => 'Chuyển số thành chữ trực tuyến',
         'description' => 'Đọc số thành chữ bằng tiếng Việt, tiếng Anh, tiếng Tây Ban Nha hoặc tiếng Nhật, kể cả số thập phân.',
         'faq' => [
-            ['question' => 'Đọc được số lớn đến đâu?', 'answer' => 'Phần nguyên tối đa 30 chữ số, phần thập phân bao nhiêu cũng được.'],
-            ['question' => 'Số thập phân được đọc thế nào?', 'answer' => 'Đọc từng chữ số sau dấu phẩy, ví dụ 3,14 là "ba phẩy một bốn".'],
+            [
+                'question' => 'Đọc được số lớn đến đâu?',
+                'answer' => 'Phần nguyên tối đa 30 chữ số, phần thập phân bao nhiêu cũng được.',
+            ],
+            [
+                'question' => 'Số thập phân được đọc thế nào?',
+                'answer' => 'Đọc từng chữ số sau dấu phẩy, ví dụ 3,14 là "ba phẩy một bốn".',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -441,8 +624,14 @@ return [
         'title' => 'Công cụ kiểm tra cú pháp TOML trực tuyến',
         'description' => 'Kiểm tra tệp TOML như Cargo.toml hay pyproject.toml và tìm lỗi cú pháp kèm dòng và cột.',
         'faq' => [
-            ['question' => 'Hỗ trợ phiên bản TOML nào?', 'answer' => 'TOML 1.0, phiên bản hiện tại mà Cargo, Poetry, uv và hầu hết công cụ dùng.'],
-            ['question' => 'Tệp của tôi có bị tải lên không?', 'answer' => 'Không. Tệp được phân tích trong trình duyệt.'],
+            [
+                'question' => 'Hỗ trợ phiên bản TOML nào?',
+                'answer' => 'TOML 1.0, phiên bản hiện tại mà Cargo, Poetry, uv và hầu hết công cụ dùng.',
+            ],
+            [
+                'question' => 'Tệp của tôi có bị tải lên không?',
+                'answer' => 'Không. Tệp được phân tích trong trình duyệt.',
+            ],
         ],
         'labels' => [
             'invalid' => 'TOML không hợp lệ',
@@ -457,8 +646,14 @@ return [
         'title' => 'Công cụ kiểm tra cú pháp JavaScript trực tuyến',
         'description' => 'Tìm lỗi cú pháp JavaScript kèm dòng và cột. Mã chỉ được phân tích, không bao giờ được chạy.',
         'faq' => [
-            ['question' => 'Mã của tôi có bị chạy không?', 'answer' => 'Không. Mã chỉ được phân tích bằng bộ phân tích acorn, không có gì được thực thi.'],
-            ['question' => 'Có kiểm tra lỗi logic hay phong cách không?', 'answer' => 'Không. Chỉ kiểm tra cú pháp: ngoặc, dấu phẩy, từ khóa… Dùng linter như ESLint để tìm lỗi logic và phong cách.'],
+            [
+                'question' => 'Mã của tôi có bị chạy không?',
+                'answer' => 'Không. Mã chỉ được phân tích bằng bộ phân tích acorn, không có gì được thực thi.',
+            ],
+            [
+                'question' => 'Có kiểm tra lỗi logic hay phong cách không?',
+                'answer' => 'Không. Chỉ kiểm tra cú pháp: ngoặc, dấu phẩy, từ khóa… Dùng linter như ESLint để tìm lỗi logic và phong cách.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JavaScript không hợp lệ',
@@ -475,8 +670,14 @@ return [
         'title' => 'Công cụ định dạng & làm đẹp mã Lua trực tuyến',
         'description' => 'Định dạng mã Lua với thụt lề và khoảng cách nhất quán. Dùng StyLua, công cụ định dạng Lua phổ biến.',
         'faq' => [
-            ['question' => 'Hỗ trợ những phiên bản Lua nào?', 'answer' => 'Lua 5.1 đến 5.4 và Luau (Roblox).'],
-            ['question' => 'Mã của tôi có bị tải lên không?', 'answer' => 'Không. StyLua chạy trong trình duyệt dưới dạng WebAssembly nên mã không rời khỏi thiết bị.'],
+            [
+                'question' => 'Hỗ trợ những phiên bản Lua nào?',
+                'answer' => 'Lua 5.1 đến 5.4 và Luau (Roblox).',
+            ],
+            [
+                'question' => 'Mã của tôi có bị tải lên không?',
+                'answer' => 'Không. StyLua chạy trong trình duyệt dưới dạng WebAssembly nên mã không rời khỏi thiết bị.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không định dạng được mã Lua',
@@ -489,8 +690,14 @@ return [
         'title' => 'Chuyển JSON sang JSONL (JSON Lines) trực tuyến',
         'description' => 'Chuyển mảng JSON thành JSON Lines, mỗi đối tượng một dòng, hoặc chuyển JSONL ngược lại thành mảng JSON.',
         'faq' => [
-            ['question' => 'JSONL là gì?', 'answer' => 'JSON Lines là định dạng văn bản với mỗi dòng một giá trị JSON. Nó được dùng cho log, xuất dữ liệu và bộ dữ liệu học máy vì có thể đọc từng dòng.'],
-            ['question' => 'Nếu JSON không phải mảng thì sao?', 'answer' => 'Một đối tượng đơn sẽ thành một dòng.'],
+            [
+                'question' => 'JSONL là gì?',
+                'answer' => 'JSON Lines là định dạng văn bản với mỗi dòng một giá trị JSON. Nó được dùng cho log, xuất dữ liệu và bộ dữ liệu học máy vì có thể đọc từng dòng.',
+            ],
+            [
+                'question' => 'Nếu JSON không phải mảng thì sao?',
+                'answer' => 'Một đối tượng đơn sẽ thành một dòng.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON không hợp lệ',
@@ -504,8 +711,14 @@ return [
         'title' => 'Chuyển TOML sang JSON trực tuyến',
         'description' => 'Chuyển tệp cấu hình TOML sang JSON. Hỗ trợ bảng, mảng bảng và ngày tháng.',
         'faq' => [
-            ['question' => 'Ngày tháng TOML được chuyển thế nào?', 'answer' => 'Ngày giờ thành chuỗi ISO 8601, vì JSON không có kiểu ngày.'],
-            ['question' => 'Tệp của tôi có bị tải lên không?', 'answer' => 'Không. Việc chuyển đổi chạy trong trình duyệt.'],
+            [
+                'question' => 'Ngày tháng TOML được chuyển thế nào?',
+                'answer' => 'Ngày giờ thành chuỗi ISO 8601, vì JSON không có kiểu ngày.',
+            ],
+            [
+                'question' => 'Tệp của tôi có bị tải lên không?',
+                'answer' => 'Không. Việc chuyển đổi chạy trong trình duyệt.',
+            ],
         ],
         'labels' => [
             'invalid' => 'TOML không hợp lệ',
@@ -518,8 +731,14 @@ return [
         'title' => 'Chuyển JSON sang TOML trực tuyến',
         'description' => 'Chuyển JSON sang TOML cho tệp cấu hình. Đối tượng lồng nhau thành bảng.',
         'faq' => [
-            ['question' => 'Giá trị null thì sao?', 'answer' => 'TOML không có null nên các khóa có giá trị null sẽ bị bỏ qua.'],
-            ['question' => 'Vì sao JSON phải là đối tượng?', 'answer' => 'Tài liệu TOML luôn là một bảng khóa, nên cấp cao nhất của JSON phải là đối tượng, không phải mảng hay giá trị đơn.'],
+            [
+                'question' => 'Giá trị null thì sao?',
+                'answer' => 'TOML không có null nên các khóa có giá trị null sẽ bị bỏ qua.',
+            ],
+            [
+                'question' => 'Vì sao JSON phải là đối tượng?',
+                'answer' => 'Tài liệu TOML luôn là một bảng khóa, nên cấp cao nhất của JSON phải là đối tượng, không phải mảng hay giá trị đơn.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON không hợp lệ',
@@ -534,8 +753,14 @@ return [
         'title' => 'Chuyển HTML sang JSX cho React',
         'description' => 'Chuyển HTML sang JSX cho React: className, htmlFor, đối tượng style, thuộc tính camelCase và thẻ tự đóng.',
         'faq' => [
-            ['question' => 'Công cụ thay đổi những gì?', 'answer' => 'class thành className, for thành htmlFor, style nội tuyến thành đối tượng, thuộc tính như tabindex thành camelCase, thẻ rỗng tự đóng và chú thích thành chú thích JSX.'],
-            ['question' => 'HTML có bị chạy không?', 'answer' => 'Không. HTML được phân tích trong template không hoạt động, nên script và trình xử lý sự kiện không bao giờ chạy.'],
+            [
+                'question' => 'Công cụ thay đổi những gì?',
+                'answer' => 'class thành className, for thành htmlFor, style nội tuyến thành đối tượng, thuộc tính như tabindex thành camelCase, thẻ rỗng tự đóng và chú thích thành chú thích JSX.',
+            ],
+            [
+                'question' => 'HTML có bị chạy không?',
+                'answer' => 'Không. HTML được phân tích trong template không hoạt động, nên script và trình xử lý sự kiện không bao giờ chạy.',
+            ],
         ],
     ],
 
@@ -544,8 +769,14 @@ return [
         'title' => 'Tạo bảng Markdown từ Excel hoặc CSV',
         'description' => 'Dán ô từ Excel, Google Sheets hoặc CSV để nhận bảng Markdown căn chỉnh gọn gàng.',
         'faq' => [
-            ['question' => 'Bảng dùng được ở đâu?', 'answer' => 'Trên GitHub, GitLab, Notion, Obsidian và mọi nơi hỗ trợ bảng GitHub Flavored Markdown.'],
-            ['question' => 'Ký tự | trong ô thì sao?', 'answer' => 'Nó được escape thành \\| để không làm vỡ bảng.'],
+            [
+                'question' => 'Bảng dùng được ở đâu?',
+                'answer' => 'Trên GitHub, GitLab, Notion, Obsidian và mọi nơi hỗ trợ bảng GitHub Flavored Markdown.',
+            ],
+            [
+                'question' => 'Ký tự | trong ô thì sao?',
+                'answer' => 'Nó được escape thành \\| để không làm vỡ bảng.',
+            ],
         ],
         'labels' => [
             'empty' => 'Không tìm thấy dòng nào',
@@ -558,8 +789,14 @@ return [
         'title' => 'Tạo bảng LaTeX từ Excel hoặc CSV',
         'description' => 'Dán ô từ bảng tính hoặc CSV để nhận bảng tabular LaTeX, ký tự đặc biệt đã được escape.',
         'faq' => [
-            ['question' => 'Ký tự đặc biệt có được xử lý không?', 'answer' => 'Có. Các ký tự như &, %, $, # và _ được escape để bảng biên dịch được.'],
-            ['question' => 'Tôi có bỏ viền được không?', 'answer' => 'Có. Tắt Viền để có bảng gọn với một đường kẻ dưới tiêu đề.'],
+            [
+                'question' => 'Ký tự đặc biệt có được xử lý không?',
+                'answer' => 'Có. Các ký tự như &, %, $, # và _ được escape để bảng biên dịch được.',
+            ],
+            [
+                'question' => 'Tôi có bỏ viền được không?',
+                'answer' => 'Có. Tắt Viền để có bảng gọn với một đường kẻ dưới tiêu đề.',
+            ],
         ],
         'labels' => [
             'empty' => 'Không tìm thấy dòng nào',
@@ -572,8 +809,14 @@ return [
         'title' => 'Chuyển đổi inch sang pixel (và pixel sang inch)',
         'description' => 'Chuyển inch sang pixel và ngược lại theo DPI bất kỳ, cho màn hình, in ấn và kích thước ảnh.',
         'faq' => [
-            ['question' => 'Nên dùng DPI bao nhiêu?', 'answer' => '96 cho CSS và hầu hết màn hình, 72 cho Mac đời cũ và một số công cụ thiết kế, 300 cho in ấn.'],
-            ['question' => 'Tôi có chuyển nhiều giá trị được không?', 'answer' => 'Có. Nhập mỗi giá trị một dòng.'],
+            [
+                'question' => 'Nên dùng DPI bao nhiêu?',
+                'answer' => '96 cho CSS và hầu hết màn hình, 72 cho Mac đời cũ và một số công cụ thiết kế, 300 cho in ấn.',
+            ],
+            [
+                'question' => 'Tôi có chuyển nhiều giá trị được không?',
+                'answer' => 'Có. Nhập mỗi giá trị một dòng.',
+            ],
         ],
         'labels' => [
             'invalid_dpi' => 'DPI phải lớn hơn 0',
@@ -586,8 +829,14 @@ return [
         'title' => 'Chuyển đổi số La Mã & ngày tháng để xăm',
         'description' => 'Chuyển số sang số La Mã và ngược lại, và đổi ngày tháng sang số La Mã để xăm hoặc khắc.',
         'faq' => [
-            ['question' => 'Viết ngày tháng bằng số La Mã thế nào?', 'answer' => 'Nhập với dấu chấm, gạch chéo hoặc gạch ngang, ví dụ 25.12.2020. Mỗi phần được chuyển và giữ nguyên dấu phân cách: XXV.XII.MMXX.'],
-            ['question' => 'Số lớn nhất là bao nhiêu?', 'answer' => '3999 (MMMCMXCIX), số lớn nhất trong số La Mã chuẩn.'],
+            [
+                'question' => 'Viết ngày tháng bằng số La Mã thế nào?',
+                'answer' => 'Nhập với dấu chấm, gạch chéo hoặc gạch ngang, ví dụ 25.12.2020. Mỗi phần được chuyển và giữ nguyên dấu phân cách: XXV.XII.MMXX.',
+            ],
+            [
+                'question' => 'Số lớn nhất là bao nhiêu?',
+                'answer' => '3999 (MMMCMXCIX), số lớn nhất trong số La Mã chuẩn.',
+            ],
         ],
         'labels' => [
             'range' => ':value nằm ngoài phạm vi. Số La Mã từ 1 đến 3999.',
@@ -600,8 +849,14 @@ return [
         'title' => 'Tính thời lượng theo tốc độ phát video & podcast',
         'description' => 'Tính thời gian xem video, khóa học hay nghe podcast ở tốc độ 1.25×, 1.5×, 2× hoặc bất kỳ.',
         'faq' => [
-            ['question' => 'Nhập thời gian theo định dạng nào?', 'answer' => '1:23:45, 23:45, số giây, hoặc 1h 20m 30s.'],
-            ['question' => 'Tôi có tính cả danh sách phát được không?', 'answer' => 'Nhập mỗi thời lượng một dòng để xem từng mục ở tốc độ mới.'],
+            [
+                'question' => 'Nhập thời gian theo định dạng nào?',
+                'answer' => '1:23:45, 23:45, số giây, hoặc 1h 20m 30s.',
+            ],
+            [
+                'question' => 'Tôi có tính cả danh sách phát được không?',
+                'answer' => 'Nhập mỗi thời lượng một dòng để xem từng mục ở tốc độ mới.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải thời lượng: :value',
@@ -615,8 +870,14 @@ return [
         'title' => 'Chuyển văn bản nhiều dòng thành chuỗi JSON',
         'description' => 'Biến văn bản nhiều dòng thành chuỗi JSON với \\n và dấu nháy đã escape, hoặc chuyển chuỗi JSON về văn bản.',
         'faq' => [
-            ['question' => 'Vì sao chuỗi JSON không thể nhiều dòng?', 'answer' => 'JSON không cho phép xuống dòng trực tiếp trong chuỗi. Phải viết thành \\n, còn dấu nháy thành \\".'],
-            ['question' => 'Tôi có chuyển ngược lại được không?', 'answer' => 'Có. Chọn Giải mã, hoặc bấm Đảo chiều, để chuyển chuỗi JSON về văn bản thường.'],
+            [
+                'question' => 'Vì sao chuỗi JSON không thể nhiều dòng?',
+                'answer' => 'JSON không cho phép xuống dòng trực tiếp trong chuỗi. Phải viết thành \\n, còn dấu nháy thành \\".',
+            ],
+            [
+                'question' => 'Tôi có chuyển ngược lại được không?',
+                'answer' => 'Có. Chọn Giải mã, hoặc bấm Đảo chiều, để chuyển chuỗi JSON về văn bản thường.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Đây không phải chuỗi JSON hợp lệ',
@@ -628,8 +889,14 @@ return [
         'title' => 'Chuyển nhiều dòng thành một dòng trực tuyến',
         'description' => 'Nối nhiều dòng thành một dòng bằng dấu cách, dấu phẩy hoặc dấu phân cách bất kỳ.',
         'faq' => [
-            ['question' => 'Tôi có tạo danh sách phân cách bằng dấu phẩy được không?', 'answer' => 'Có. Chọn Dấu phẩy hoặc Phẩy + cách làm dấu phân cách.'],
-            ['question' => 'Cắt khoảng trắng làm gì?', 'answer' => 'Xóa khoảng trắng ở đầu và cuối mỗi dòng và bỏ dòng trống.'],
+            [
+                'question' => 'Tôi có tạo danh sách phân cách bằng dấu phẩy được không?',
+                'answer' => 'Có. Chọn Dấu phẩy hoặc Phẩy + cách làm dấu phân cách.',
+            ],
+            [
+                'question' => 'Cắt khoảng trắng làm gì?',
+                'answer' => 'Xóa khoảng trắng ở đầu và cuối mỗi dòng và bỏ dòng trống.',
+            ],
         ],
     ],
 
@@ -638,8 +905,14 @@ return [
         'title' => 'Tạo chữ nhỏ - ᴄʜữ ɴʜỏ, chỉ số trên & chỉ số dưới',
         'description' => 'Tạo chữ nhỏ dạng small caps, chỉ số trên và chỉ số dưới để dán vào bất cứ đâu.',
         'faq' => [
-            ['question' => 'Vì sao một số chữ không đổi?', 'answer' => 'Unicode không có phiên bản nhỏ cho mọi chữ, nhất là chỉ số dưới. Những chữ đó được giữ nguyên.'],
-            ['question' => 'Tôi dùng được ở đâu?', 'answer' => 'Trong tiểu sử mạng xã hội, tên người dùng, tin nhắn và tài liệu. Đây là văn bản Unicode, không phải phông chữ.'],
+            [
+                'question' => 'Vì sao một số chữ không đổi?',
+                'answer' => 'Unicode không có phiên bản nhỏ cho mọi chữ, nhất là chỉ số dưới. Những chữ đó được giữ nguyên.',
+            ],
+            [
+                'question' => 'Tôi dùng được ở đâu?',
+                'answer' => 'Trong tiểu sử mạng xã hội, tên người dùng, tin nhắn và tài liệu. Đây là văn bản Unicode, không phải phông chữ.',
+            ],
         ],
         'labels' => [
             'small_caps' => 'Small caps',
@@ -653,8 +926,14 @@ return [
         'title' => 'Tạo chữ dọc - Viết văn bản từ trên xuống',
         'description' => 'Viết văn bản theo chiều dọc, từ trên xuống. Mỗi dòng thành một cột, từ trái sang phải hoặc phải sang trái.',
         'faq' => [
-            ['question' => 'Làm sao để có nhiều cột?', 'answer' => 'Viết mỗi cột trên một dòng riêng trong ô nhập.'],
-            ['question' => 'Có dùng được với tiếng Nhật, tiếng Trung không?', 'answer' => 'Có. Chọn Phải sang trái để có cách viết dọc truyền thống.'],
+            [
+                'question' => 'Làm sao để có nhiều cột?',
+                'answer' => 'Viết mỗi cột trên một dòng riêng trong ô nhập.',
+            ],
+            [
+                'question' => 'Có dùng được với tiếng Nhật, tiếng Trung không?',
+                'answer' => 'Có. Chọn Phải sang trái để có cách viết dọc truyền thống.',
+            ],
         ],
     ],
 
@@ -663,8 +942,14 @@ return [
         'title' => 'Tạo chữ glitch - Chữ Zalgo rùng rợn',
         'description' => 'Biến văn bản thành chữ glitch (Zalgo) rùng rợn với các dấu Unicode chồng lên nhau. Sao chép và dán ở bất cứ đâu.',
         'faq' => [
-            ['question' => 'Chữ glitch hoạt động thế nào?', 'answer' => 'Các dấu kết hợp Unicode được thêm phía trên, xuyên qua và phía dưới mỗi chữ. Chúng chồng lên nhau và tràn sang các dòng bên cạnh.'],
-            ['question' => 'Có hiển thị ở mọi nơi không?', 'answer' => 'Hầu hết ứng dụng đều hiển thị, nhưng một số trang giới hạn hoặc xóa các dấu này. Dùng mức Nhẹ để hiển thị tốt nhất.'],
+            [
+                'question' => 'Chữ glitch hoạt động thế nào?',
+                'answer' => 'Các dấu kết hợp Unicode được thêm phía trên, xuyên qua và phía dưới mỗi chữ. Chúng chồng lên nhau và tràn sang các dòng bên cạnh.',
+            ],
+            [
+                'question' => 'Có hiển thị ở mọi nơi không?',
+                'answer' => 'Hầu hết ứng dụng đều hiển thị, nhưng một số trang giới hạn hoặc xóa các dấu này. Dùng mức Nhẹ để hiển thị tốt nhất.',
+            ],
         ],
     ],
 
@@ -673,8 +958,14 @@ return [
         'title' => 'Tính điểm dễ đọc Flesch-Kincaid',
         'description' => 'Tính điểm Flesch Reading Ease và cấp lớp Flesch-Kincaid của văn bản tiếng Anh.',
         'faq' => [
-            ['question' => 'Điểm thế nào là tốt?', 'answer' => 'Với độc giả phổ thông, nên đạt Reading Ease từ 60 trở lên, hoặc cấp lớp từ 8 trở xuống.'],
-            ['question' => 'Có dùng cho ngôn ngữ khác được không?', 'answer' => 'Các công thức được làm cho tiếng Anh. Kết quả với ngôn ngữ khác không đáng tin cậy.'],
+            [
+                'question' => 'Điểm thế nào là tốt?',
+                'answer' => 'Với độc giả phổ thông, nên đạt Reading Ease từ 60 trở lên, hoặc cấp lớp từ 8 trở xuống.',
+            ],
+            [
+                'question' => 'Có dùng cho ngôn ngữ khác được không?',
+                'answer' => 'Các công thức được làm cho tiếng Anh. Kết quả với ngôn ngữ khác không đáng tin cậy.',
+            ],
         ],
         'labels' => [
             'no_words' => 'Hãy nhập văn bản tiếng Anh',
@@ -700,8 +991,14 @@ return [
         'title' => 'Tạo màu ngẫu nhiên - HEX, RGB & HSL',
         'description' => 'Tạo màu ngẫu nhiên dạng HEX, RGB hoặc HSL, từ mọi màu hoặc chỉ tông pastel, rực rỡ hay tối.',
         'faq' => [
-            ['question' => 'Màu được chọn thế nào?', 'answer' => 'Sắc độ, độ bão hòa và độ sáng được chọn ngẫu nhiên trong phạm vi của tông màu bạn chọn.'],
-            ['question' => 'Tôi có sao chép một màu được không?', 'answer' => 'Có. Bấm vào ô màu để sao chép giá trị.'],
+            [
+                'question' => 'Màu được chọn thế nào?',
+                'answer' => 'Sắc độ, độ bão hòa và độ sáng được chọn ngẫu nhiên trong phạm vi của tông màu bạn chọn.',
+            ],
+            [
+                'question' => 'Tôi có sao chép một màu được không?',
+                'answer' => 'Có. Bấm vào ô màu để sao chép giá trị.',
+            ],
         ],
     ],
 
@@ -710,8 +1007,14 @@ return [
         'title' => 'Tạo mật khẩu dễ nhớ - Cụm từ ngẫu nhiên',
         'description' => 'Tạo mật khẩu mạnh từ các từ tiếng Anh ngẫu nhiên, dễ nhớ và dễ gõ.',
         'faq' => [
-            ['question' => 'Mật khẩu này có an toàn không?', 'answer' => 'Có, nếu đủ dài. Mỗi từ thêm khoảng 8,8 bit ngẫu nhiên; 5 từ kèm một số cho khoảng 51 bit. Hãy dùng từ 6 từ trở lên cho tài khoản quan trọng.'],
-            ['question' => 'Mật khẩu có bị gửi đi đâu không?', 'answer' => 'Không. Chúng được tạo trong trình duyệt bằng bộ sinh số ngẫu nhiên an toàn.'],
+            [
+                'question' => 'Mật khẩu này có an toàn không?',
+                'answer' => 'Có, nếu đủ dài. Mỗi từ thêm khoảng 8,8 bit ngẫu nhiên; 5 từ kèm một số cho khoảng 51 bit. Hãy dùng từ 6 từ trở lên cho tài khoản quan trọng.',
+            ],
+            [
+                'question' => 'Mật khẩu có bị gửi đi đâu không?',
+                'answer' => 'Không. Chúng được tạo trong trình duyệt bằng bộ sinh số ngẫu nhiên an toàn.',
+            ],
         ],
         'labels' => [
             'strength' => 'Mỗi mật khẩu có khoảng :bits bit ngẫu nhiên.',
@@ -723,8 +1026,14 @@ return [
         'title' => 'Tạo tên người dùng ngẫu nhiên cho game & Twitch',
         'description' => 'Tạo tên người dùng độc đáo cho game, Twitch, mạng xã hội hoặc tài khoản thử nghiệm.',
         'faq' => [
-            ['question' => 'Tên được tạo thế nào?', 'answer' => 'Ghép một tính từ và một danh từ tiếng Anh ngẫu nhiên, có thể thêm số để độc đáo hơn.'],
-            ['question' => 'Những tên này còn trống không?', 'answer' => 'Chúng là ngẫu nhiên, hãy kiểm tra trên trang bạn muốn dùng.'],
+            [
+                'question' => 'Tên được tạo thế nào?',
+                'answer' => 'Ghép một tính từ và một danh từ tiếng Anh ngẫu nhiên, có thể thêm số để độc đáo hơn.',
+            ],
+            [
+                'question' => 'Những tên này còn trống không?',
+                'answer' => 'Chúng là ngẫu nhiên, hãy kiểm tra trên trang bạn muốn dùng.',
+            ],
         ],
     ],
 
@@ -733,8 +1042,14 @@ return [
         'title' => 'Trình chọn Có hay Không ngẫu nhiên',
         'description' => 'Không quyết được? Nhận câu trả lời Có hoặc Không ngẫu nhiên, có thể thêm "Có thể".',
         'faq' => [
-            ['question' => 'Câu trả lời có thật sự ngẫu nhiên không?', 'answer' => 'Có. Mỗi câu trả lời có khả năng như nhau, được chọn bằng bộ sinh số ngẫu nhiên an toàn của trình duyệt.'],
-            ['question' => 'Có trả lời "Có thể" được không?', 'answer' => 'Có. Bật Thêm "Có thể".'],
+            [
+                'question' => 'Câu trả lời có thật sự ngẫu nhiên không?',
+                'answer' => 'Có. Mỗi câu trả lời có khả năng như nhau, được chọn bằng bộ sinh số ngẫu nhiên an toàn của trình duyệt.',
+            ],
+            [
+                'question' => 'Có trả lời "Có thể" được không?',
+                'answer' => 'Có. Bật Thêm "Có thể".',
+            ],
         ],
         'labels' => [
             'yes' => 'Có',
@@ -748,8 +1063,14 @@ return [
         'title' => 'Trình tạo Sự thật hay Thử thách ngẫu nhiên',
         'description' => 'Nhận câu hỏi sự thật và thử thách ngẫu nhiên cho tiệc tùng và buổi chơi game. Phù hợp cả gia đình.',
         'faq' => [
-            ['question' => 'Có phù hợp với gia đình không?', 'answer' => 'Có. Mọi câu hỏi và thử thách đều phù hợp với bạn bè và gia đình.'],
-            ['question' => 'Câu hỏi bằng ngôn ngữ nào?', 'answer' => 'Câu hỏi và thử thách bằng tiếng Anh.'],
+            [
+                'question' => 'Có phù hợp với gia đình không?',
+                'answer' => 'Có. Mọi câu hỏi và thử thách đều phù hợp với bạn bè và gia đình.',
+            ],
+            [
+                'question' => 'Câu hỏi bằng ngôn ngữ nào?',
+                'answer' => 'Câu hỏi và thử thách bằng tiếng Anh.',
+            ],
         ],
         'labels' => [
             'truth' => 'Sự thật',
@@ -762,8 +1083,14 @@ return [
         'title' => 'Câu nói lẹo lưỡi tiếng Anh ngẫu nhiên',
         'description' => 'Nhận một câu nói lẹo lưỡi tiếng Anh kinh điển để luyện phát âm hoặc thách đố bạn bè.',
         'faq' => [
-            ['question' => 'Nên dùng thế nào?', 'answer' => 'Nói mỗi câu ba lần, mỗi lần nhanh hơn. Rất hợp để luyện phát âm và khởi động trước khi thuyết trình.'],
-            ['question' => 'Bằng ngôn ngữ nào?', 'answer' => 'Đây là các câu nói lẹo lưỡi tiếng Anh kinh điển.'],
+            [
+                'question' => 'Nên dùng thế nào?',
+                'answer' => 'Nói mỗi câu ba lần, mỗi lần nhanh hơn. Rất hợp để luyện phát âm và khởi động trước khi thuyết trình.',
+            ],
+            [
+                'question' => 'Bằng ngôn ngữ nào?',
+                'answer' => 'Đây là các câu nói lẹo lưỡi tiếng Anh kinh điển.',
+            ],
         ],
     ],
 
@@ -772,8 +1099,14 @@ return [
         'title' => 'Tục ngữ tiếng Anh ngẫu nhiên',
         'description' => 'Nhận một câu tục ngữ tiếng Anh truyền thống ngẫu nhiên để lấy cảm hứng, dạy học hay gợi ý viết.',
         'faq' => [
-            ['question' => 'Tục ngữ lấy từ đâu?', 'answer' => 'Đây là những câu tục ngữ tiếng Anh truyền thống quen thuộc.'],
-            ['question' => 'Tôi có lấy câu khác được không?', 'answer' => 'Có. Bấm Tạo để có câu mới.'],
+            [
+                'question' => 'Tục ngữ lấy từ đâu?',
+                'answer' => 'Đây là những câu tục ngữ tiếng Anh truyền thống quen thuộc.',
+            ],
+            [
+                'question' => 'Tôi có lấy câu khác được không?',
+                'answer' => 'Có. Bấm Tạo để có câu mới.',
+            ],
         ],
     ],
 
@@ -782,8 +1115,14 @@ return [
         'title' => 'Câu hỏi kiến thức chung ngẫu nhiên kèm đáp án',
         'description' => 'Nhận câu hỏi kiến thức chung ngẫu nhiên kèm đáp án cho các buổi đố vui và chơi game.',
         'faq' => [
-            ['question' => 'Có những chủ đề nào?', 'answer' => 'Khoa học, địa lý, thiên nhiên, cơ thể người, con số và hơn nữa.'],
-            ['question' => 'Câu hỏi bằng ngôn ngữ nào?', 'answer' => 'Câu hỏi bằng tiếng Anh.'],
+            [
+                'question' => 'Có những chủ đề nào?',
+                'answer' => 'Khoa học, địa lý, thiên nhiên, cơ thể người, con số và hơn nữa.',
+            ],
+            [
+                'question' => 'Câu hỏi bằng ngôn ngữ nào?',
+                'answer' => 'Câu hỏi bằng tiếng Anh.',
+            ],
         ],
         'labels' => [
             'question' => 'Câu hỏi',
@@ -796,8 +1135,14 @@ return [
         'title' => 'Tạo từ ngẫu nhiên - Tiếng Anh, Pháp & Tây Ban Nha',
         'description' => 'Lấy danh từ, tính từ, động từ tiếng Anh ngẫu nhiên, hoặc từ tiếng Pháp và Tây Ban Nha kèm nghĩa.',
         'faq' => [
-            ['question' => 'Từ ngẫu nhiên dùng để làm gì?', 'answer' => 'Gợi ý vẽ, ý tưởng viết, trò chơi chữ, đặt tên và luyện ngoại ngữ.'],
-            ['question' => 'Từ tiếng Pháp và Tây Ban Nha có nghĩa không?', 'answer' => 'Có. Mỗi từ kèm nghĩa tiếng Anh trong ngoặc.'],
+            [
+                'question' => 'Từ ngẫu nhiên dùng để làm gì?',
+                'answer' => 'Gợi ý vẽ, ý tưởng viết, trò chơi chữ, đặt tên và luyện ngoại ngữ.',
+            ],
+            [
+                'question' => 'Từ tiếng Pháp và Tây Ban Nha có nghĩa không?',
+                'answer' => 'Có. Mỗi từ kèm nghĩa tiếng Anh trong ngoặc.',
+            ],
         ],
     ],
 
@@ -806,8 +1151,14 @@ return [
         'title' => 'Tạo tên tiếng Nhật ngẫu nhiên kèm kanji',
         'description' => 'Tạo tên Nhật ngẫu nhiên bằng kanji kèm cách đọc romaji, từ họ và tên phổ biến.',
         'faq' => [
-            ['question' => 'Đây có phải tên Nhật thật không?', 'answer' => 'Có. Chúng ghép họ Nhật phổ biến và tên được ưa chuộng.'],
-            ['question' => 'Vì sao họ đứng trước?', 'answer' => 'Trong tiếng Nhật họ đứng trước. Phần romaji trong ngoặc dùng thứ tự tên trước họ sau như tiếng Anh.'],
+            [
+                'question' => 'Đây có phải tên Nhật thật không?',
+                'answer' => 'Có. Chúng ghép họ Nhật phổ biến và tên được ưa chuộng.',
+            ],
+            [
+                'question' => 'Vì sao họ đứng trước?',
+                'answer' => 'Trong tiếng Nhật họ đứng trước. Phần romaji trong ngoặc dùng thứ tự tên trước họ sau như tiếng Anh.',
+            ],
         ],
     ],
 
@@ -816,8 +1167,14 @@ return [
         'title' => 'Tạo tên kỳ ảo - Người lùn, phù thủy, ma cà rồng & D&D',
         'description' => 'Tạo tên cho nhân vật kỳ ảo: tiên tộc, người lùn, phù thủy, ma cà rồng, long nhân, tiefling, thần và hơn nữa.',
         'faq' => [
-            ['question' => 'Tên có độc đáo không?', 'answer' => 'Tên được ghép từ âm tiết và danh hiệu nên có rất nhiều tổ hợp mới.'],
-            ['question' => 'Tôi có dùng trong game hay truyện được không?', 'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.'],
+            [
+                'question' => 'Tên có độc đáo không?',
+                'answer' => 'Tên được ghép từ âm tiết và danh hiệu nên có rất nhiều tổ hợp mới.',
+            ],
+            [
+                'question' => 'Tôi có dùng trong game hay truyện được không?',
+                'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.',
+            ],
         ],
     ],
 
@@ -826,8 +1183,14 @@ return [
         'title' => 'Tạo tên thị trấn, vương quốc & trường học kỳ ảo',
         'description' => 'Tạo tên thị trấn, vương quốc, địa danh, trường phép thuật, trường học và ý tưởng bối cảnh truyện.',
         'faq' => [
-            ['question' => 'Bối cảnh truyện là gì?', 'answer' => 'Một ý tưởng một dòng về nơi câu chuyện diễn ra, như một thành phố bay nơi trăm năm chưa có mưa.'],
-            ['question' => 'Tôi có dùng tên trong game hay truyện được không?', 'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.'],
+            [
+                'question' => 'Bối cảnh truyện là gì?',
+                'answer' => 'Một ý tưởng một dòng về nơi câu chuyện diễn ra, như một thành phố bay nơi trăm năm chưa có mưa.',
+            ],
+            [
+                'question' => 'Tôi có dùng tên trong game hay truyện được không?',
+                'answer' => 'Có. Tên được tạo tự động, bạn dùng tùy ý.',
+            ],
         ],
     ],
 
@@ -836,8 +1199,14 @@ return [
         'title' => 'Tạo tên sách - Kỳ ảo, trinh thám, lãng mạn & khoa học viễn tưởng',
         'description' => 'Gợi ý tên sách cho truyện kỳ ảo, trinh thám, lãng mạn, khoa học viễn tưởng và giật gân.',
         'faq' => [
-            ['question' => 'Đây có phải tên sách thật không?', 'answer' => 'Không. Chúng được tạo từ mẫu, dù tên ngắn có thể trùng với sách đã có.'],
-            ['question' => 'Tôi có chọn thể loại được không?', 'answer' => 'Có, hoặc chọn Bất kỳ để trộn lẫn.'],
+            [
+                'question' => 'Đây có phải tên sách thật không?',
+                'answer' => 'Không. Chúng được tạo từ mẫu, dù tên ngắn có thể trùng với sách đã có.',
+            ],
+            [
+                'question' => 'Tôi có chọn thể loại được không?',
+                'answer' => 'Có, hoặc chọn Bất kỳ để trộn lẫn.',
+            ],
         ],
     ],
 
@@ -846,8 +1215,14 @@ return [
         'title' => 'Tạo ý tưởng hóa trang Halloween ngẫu nhiên',
         'description' => 'Nhận ý tưởng hóa trang Halloween ngẫu nhiên cho một người hoặc cả nhóm.',
         'faq' => [
-            ['question' => 'Công cụ gợi ý kiểu gì?', 'answer' => 'Một nhân vật kinh điển kèm chút biến tấu, như ma cà rồng disco hay xác ướp buồn ngủ.'],
-            ['question' => 'Có hóa trang nhóm không?', 'answer' => 'Có. Bật Hóa trang nhóm để có ý tưởng cho bạn bè và gia đình.'],
+            [
+                'question' => 'Công cụ gợi ý kiểu gì?',
+                'answer' => 'Một nhân vật kinh điển kèm chút biến tấu, như ma cà rồng disco hay xác ướp buồn ngủ.',
+            ],
+            [
+                'question' => 'Có hóa trang nhóm không?',
+                'answer' => 'Có. Bật Hóa trang nhóm để có ý tưởng cho bạn bè và gia đình.',
+            ],
         ],
     ],
 
@@ -856,8 +1231,14 @@ return [
         'title' => 'Chọn môn thể thao ngẫu nhiên',
         'description' => 'Chọn môn thể thao ngẫu nhiên cho trò chơi, giờ thể dục, đề tài vẽ hoặc thử điều mới.',
         'faq' => [
-            ['question' => 'Có bao nhiêu môn thể thao?', 'answer' => 'Hơn 60 môn, từ bắn cung đến yoga.'],
-            ['question' => 'Có chọn không trùng lặp được không?', 'answer' => 'Có. Mỗi danh sách không bao giờ lặp lại một môn.'],
+            [
+                'question' => 'Có bao nhiêu môn thể thao?',
+                'answer' => 'Hơn 60 môn, từ bắn cung đến yoga.',
+            ],
+            [
+                'question' => 'Có chọn không trùng lặp được không?',
+                'answer' => 'Có. Mỗi danh sách không bao giờ lặp lại một môn.',
+            ],
         ],
     ],
 
@@ -866,8 +1247,14 @@ return [
         'title' => 'Chuyển đổi độ dài: mét, feet, inch, dặm và hơn nữa',
         'description' => 'Chuyển đổi độ dài hệ mét và hệ Anh: milimét, xentimét, mét, kilômét, inch, feet, yard, dặm và hải lý.',
         'faq' => [
-            ['question' => '1 inch bằng bao nhiêu xentimét?', 'answer' => 'Đúng 2,54 cm. Từ năm 1959, 1 inch được định nghĩa là 25,4 mm.'],
-            ['question' => 'Có thể trộn đơn vị trong một danh sách không?', 'answer' => 'Có. Ghi đơn vị sau số, như 6 ft hoặc 12 in, và dòng đó sẽ được đổi từ đơn vị ấy.'],
+            [
+                'question' => '1 inch bằng bao nhiêu xentimét?',
+                'answer' => 'Đúng 2,54 cm. Từ năm 1959, 1 inch được định nghĩa là 25,4 mm.',
+            ],
+            [
+                'question' => 'Có thể trộn đơn vị trong một danh sách không?',
+                'answer' => 'Có. Ghi đơn vị sau số, như 6 ft hoặc 12 in, và dòng đó sẽ được đổi từ đơn vị ấy.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -881,8 +1268,14 @@ return [
         'title' => 'Chuyển đổi khối lượng: kilôgam, pound, ounce, stone và hơn nữa',
         'description' => 'Chuyển đổi khối lượng giữa gam, kilôgam, tấn, ounce, pound, stone, tấn Mỹ, tấn Anh và carat.',
         'faq' => [
-            ['question' => '1 kilôgam bằng bao nhiêu pound?', 'answer' => 'Khoảng 2,2046. 1 pound đúng bằng 0,45359237 kg.'],
-            ['question' => 'Tấn Mỹ và tấn Anh khác nhau thế nào?', 'answer' => 'Tấn Mỹ (tấn ngắn) là 2.000 lb, khoảng 907 kg. Tấn Anh (tấn dài) là 2.240 lb, khoảng 1.016 kg. Tấn hệ mét là 1.000 kg.'],
+            [
+                'question' => '1 kilôgam bằng bao nhiêu pound?',
+                'answer' => 'Khoảng 2,2046. 1 pound đúng bằng 0,45359237 kg.',
+            ],
+            [
+                'question' => 'Tấn Mỹ và tấn Anh khác nhau thế nào?',
+                'answer' => 'Tấn Mỹ (tấn ngắn) là 2.000 lb, khoảng 907 kg. Tấn Anh (tấn dài) là 2.240 lb, khoảng 1.016 kg. Tấn hệ mét là 1.000 kg.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -896,8 +1289,14 @@ return [
         'title' => 'Chuyển đổi thể tích: lít, gallon, cốc, ounce chất lỏng và hơn nữa',
         'description' => 'Chuyển đổi thể tích chất lỏng và nấu ăn giữa mililít, lít, mét khối, thìa cà phê, thìa canh, cốc, pint, quart và gallon Mỹ hoặc Anh.',
         'faq' => [
-            ['question' => 'Gallon Mỹ và gallon Anh có bằng nhau không?', 'answer' => 'Không. Gallon Mỹ khoảng 3,785 L, gallon Anh khoảng 4,546 L. Pint và ounce chất lỏng cũng khác nhau.'],
-            ['question' => 'Dùng loại cốc nào?', 'answer' => 'Cốc đo lường Mỹ, bằng 1/16 gallon Mỹ, khoảng 236,6 mL.'],
+            [
+                'question' => 'Gallon Mỹ và gallon Anh có bằng nhau không?',
+                'answer' => 'Không. Gallon Mỹ khoảng 3,785 L, gallon Anh khoảng 4,546 L. Pint và ounce chất lỏng cũng khác nhau.',
+            ],
+            [
+                'question' => 'Dùng loại cốc nào?',
+                'answer' => 'Cốc đo lường Mỹ, bằng 1/16 gallon Mỹ, khoảng 236,6 mL.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -911,8 +1310,14 @@ return [
         'title' => 'Chuyển đổi diện tích: mét vuông, feet vuông, mẫu Anh, héc-ta và hơn nữa',
         'description' => 'Chuyển đổi diện tích giữa milimét, xentimét, mét, kilômét vuông, héc-ta, inch, feet, yard, dặm vuông và mẫu Anh.',
         'faq' => [
-            ['question' => '1 mét vuông bằng bao nhiêu feet vuông?', 'answer' => 'Khoảng 10,764.'],
-            ['question' => '1 mẫu Anh (acre) rộng bao nhiêu?', 'answer' => '43.560 feet vuông, khoảng 4.047 m² hay 0,405 héc-ta.'],
+            [
+                'question' => '1 mét vuông bằng bao nhiêu feet vuông?',
+                'answer' => 'Khoảng 10,764.',
+            ],
+            [
+                'question' => '1 mẫu Anh (acre) rộng bao nhiêu?',
+                'answer' => '43.560 feet vuông, khoảng 4.047 m² hay 0,405 héc-ta.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -926,8 +1331,14 @@ return [
         'title' => 'Chuyển đổi đơn vị thời gian: giây, phút, giờ, ngày, năm và hơn nữa',
         'description' => 'Chuyển đổi khoảng thời gian giữa nano giây, mili giây, giây, phút, giờ, ngày, tuần, tháng, năm, thập kỷ và thế kỷ.',
         'faq' => [
-            ['question' => 'Một tháng hay một năm được tính là bao lâu?', 'answer' => 'Năm Gregory trung bình 365,2425 ngày, tháng bằng một phần mười hai, khoảng 30,44 ngày. Dùng ngày khi cần khoảng lịch chính xác.'],
-            ['question' => 'Có đổi mốc thời gian sang ngày được không?', 'answer' => 'Hãy dùng công cụ Chuyển đổi Unix timestamp. Công cụ này đổi độ dài thời gian.'],
+            [
+                'question' => 'Một tháng hay một năm được tính là bao lâu?',
+                'answer' => 'Năm Gregory trung bình 365,2425 ngày, tháng bằng một phần mười hai, khoảng 30,44 ngày. Dùng ngày khi cần khoảng lịch chính xác.',
+            ],
+            [
+                'question' => 'Có đổi mốc thời gian sang ngày được không?',
+                'answer' => 'Hãy dùng công cụ Chuyển đổi Unix timestamp. Công cụ này đổi độ dài thời gian.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -941,8 +1352,14 @@ return [
         'title' => 'Chuyển đổi nhiệt độ: độ C, độ F, Kelvin và Rankine',
         'description' => 'Chuyển đổi nhiệt độ giữa độ C, độ F, Kelvin và Rankine.',
         'faq' => [
-            ['question' => 'Công thức đổi độ C sang độ F là gì?', 'answer' => '°F = °C × 9/5 + 32. Ví dụ, 20 °C là 68 °F.'],
-            ['question' => 'Có đổi được nhiệt độ âm không?', 'answer' => 'Có. Nhập dấu trừ, như -40. Ở -40 độ, thang C và F trùng nhau.'],
+            [
+                'question' => 'Công thức đổi độ C sang độ F là gì?',
+                'answer' => '°F = °C × 9/5 + 32. Ví dụ, 20 °C là 68 °F.',
+            ],
+            [
+                'question' => 'Có đổi được nhiệt độ âm không?',
+                'answer' => 'Có. Nhập dấu trừ, như -40. Ở -40 độ, thang C và F trùng nhau.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -956,8 +1373,14 @@ return [
         'title' => 'Chuyển đổi tốc độ: km/h, mph, m/s, hải lý/giờ và Mach',
         'description' => 'Chuyển đổi tốc độ giữa mét trên giây, kilômét trên giờ, dặm trên giờ, hải lý trên giờ, feet trên giây và Mach.',
         'faq' => [
-            ['question' => 'Đổi km/h sang mph thế nào?', 'answer' => 'Chia cho 1,609344. Ví dụ, 100 km/h khoảng 62,14 mph.'],
-            ['question' => 'Mach 1 ở đây là bao nhiêu?', 'answer' => '343 m/s, tốc độ âm thanh trong không khí khô ở 20 °C. Giá trị thực thay đổi theo nhiệt độ và độ cao.'],
+            [
+                'question' => 'Đổi km/h sang mph thế nào?',
+                'answer' => 'Chia cho 1,609344. Ví dụ, 100 km/h khoảng 62,14 mph.',
+            ],
+            [
+                'question' => 'Mach 1 ở đây là bao nhiêu?',
+                'answer' => '343 m/s, tốc độ âm thanh trong không khí khô ở 20 °C. Giá trị thực thay đổi theo nhiệt độ và độ cao.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
@@ -971,13 +1394,207 @@ return [
         'title' => 'Chuyển đổi dung lượng: byte, KB, MB, GB, TB và GiB',
         'description' => 'Chuyển đổi kích thước tệp và ổ đĩa giữa bit, byte, kilobyte, megabyte, gigabyte, terabyte và các dạng nhị phân KiB, MiB, GiB, TiB.',
         'faq' => [
-            ['question' => 'Sao ổ 1 TB chỉ hiện khoảng 931 GB?', 'answer' => 'Nhà sản xuất dùng đơn vị thập phân (1 TB = 10¹² byte), còn nhiều hệ điều hành hiển thị đơn vị nhị phân (1 TiB = 2⁴⁰ byte). 1 TB khoảng 0,909 TiB, hiển thị là "931 GB".'],
-            ['question' => 'b và B khác nhau thế nào?', 'answer' => 'b thường là bit, B hoa là byte, bằng 8 bit. Tốc độ mạng thường tính bằng bit.'],
+            [
+                'question' => 'Sao ổ 1 TB chỉ hiện khoảng 931 GB?',
+                'answer' => 'Nhà sản xuất dùng đơn vị thập phân (1 TB = 10¹² byte), còn nhiều hệ điều hành hiển thị đơn vị nhị phân (1 TiB = 2⁴⁰ byte). 1 TB khoảng 0,909 TiB, hiển thị là "931 GB".',
+            ],
+            [
+                'question' => 'b và B khác nhau thế nào?',
+                'answer' => 'b thường là bit, B hoa là byte, bằng 8 bit. Tốc độ mạng thường tính bằng bit.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Không phải số: :value',
             'invalid_unit' => 'Đơn vị không xác định: :value',
             'unknown_unit' => 'Hãy chọn đơn vị nguồn và đơn vị đích',
+        ],
+    ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Công cụ tính phí Etsy',
+        'title' => 'Công cụ tính phí Etsy - Phí Etsy, lợi nhuận và giá hòa vốn',
+        'description' => 'Tính phí đăng bán, phí giao dịch, phí xử lý thanh toán và phí Offsite Ads của Etsy, đồng thời xem lợi nhuận và biên lợi nhuận trên mỗi đơn hàng.',
+        'faq' => [
+            [
+                'question' => 'Etsy tính những loại phí nào cho mỗi đơn hàng?',
+                'answer' => 'Phí đăng bán $0,20, phí giao dịch 6,5% trên giá sản phẩm cộng phí vận chuyển, và phí xử lý thanh toán, là 3% + $0,25 tại Hoa Kỳ. Offsite Ads tính thêm 12% hoặc 15% khi một quảng cáo mang về đơn hàng.',
+            ],
+            [
+                'question' => 'Tôi nên nhập những gì vào mục chi phí?',
+                'answer' => 'Mọi khoản bạn phải trả cho sản phẩm: nguyên vật liệu, bao bì và cước vận chuyển bạn trả. Nếu không áp dụng thì để phí vận chuyển hoặc chi phí là 0.',
+            ],
+            [
+                'question' => 'Giá hòa vốn là gì?',
+                'answer' => 'Mức giá sản phẩm thấp nhất mà đơn hàng đủ bù mọi khoản phí Etsy và chi phí của bạn, tức là lợi nhuận bằng 0.',
+            ],
+            [
+                'question' => 'Các khoản phí có luôn chính xác không?',
+                'answer' => 'Công cụ dựa trên mức phí tiêu chuẩn mà Etsy công bố. Một số quốc gia có thêm phí vận hành theo quy định hoặc phí quy đổi tiền tệ, và thuế bán hàng không được tính, vì vậy hãy kiểm tra tài khoản thanh toán Etsy của bạn để biết số tiền cuối cùng.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Giá sản phẩm',
+            'shipping' => 'Phí vận chuyển thu của khách',
+            'costs' => 'Chi phí của bạn',
+        ],
+        'labels' => [
+            'order_total' => 'Tổng giá trị đơn hàng',
+            'total_fees' => 'Tổng phí',
+            'of_order' => 'Chiếm :percent đơn hàng',
+            'costs' => 'Chi phí của bạn',
+            'profit' => 'Lợi nhuận',
+            'margin' => 'Biên lợi nhuận',
+            'break_even' => 'Giá hòa vốn',
+            'break_even_hint' => 'Giá thấp nhất để không bị lỗ',
+            'listing_fee' => 'Phí đăng bán',
+            'transaction_fee' => 'Phí giao dịch',
+            'processing_fee' => 'Xử lý thanh toán',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Công cụ tính phí Shopify',
+        'title' => 'Công cụ tính phí Shopify - Phí giao dịch và lợi nhuận mỗi đơn hàng',
+        'description' => 'Tính phí thẻ Shopify Payments và phí giao dịch của bên thứ ba trên các gói Basic, Grow và Advanced, đồng thời xem lợi nhuận trên mỗi đơn hàng.',
+        'faq' => [
+            [
+                'question' => 'Shopify thu bao nhiêu cho mỗi đơn hàng?',
+                'answer' => 'Với Shopify Payments tại Hoa Kỳ, thanh toán thẻ trực tuyến có phí 2,9% + $0,30 cho gói Basic, 2,7% + $0,30 cho gói Grow và 2,5% + $0,30 cho gói Advanced.',
+            ],
+            [
+                'question' => 'Phí giao dịch của bên thứ ba là gì?',
+                'answer' => 'Nếu bạn dùng nhà cung cấp thanh toán khác như PayPal, Shopify tính 2% cho gói Basic, 1% cho gói Grow và 0,6% cho gói Advanced, cộng với phí riêng của nhà cung cấp đó.',
+            ],
+            [
+                'question' => 'Giá gói hàng tháng có được tính vào không?',
+                'answer' => 'Không. Công cụ chỉ hiển thị các khoản phí trên từng đơn hàng. Hãy chia giá gói hàng tháng cho số đơn hàng của bạn để biết chi phí gói trên mỗi đơn.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Giá sản phẩm',
+            'shipping' => 'Phí vận chuyển thu của khách',
+            'costs' => 'Chi phí của bạn',
+        ],
+        'labels' => [
+            'order_total' => 'Tổng giá trị đơn hàng',
+            'total_fees' => 'Tổng phí',
+            'of_order' => 'Chiếm :percent giá trị đơn hàng',
+            'costs' => 'Chi phí của bạn',
+            'profit' => 'Lợi nhuận',
+            'margin' => 'Biên lợi nhuận',
+            'break_even' => 'Giá hòa vốn',
+            'break_even_hint' => 'Giá thấp nhất để không bị lỗ',
+            'card_fee' => 'Phí thẻ',
+            'third_party_fee' => 'Phí bên thứ ba',
+            'paypal_fee' => 'Phí PayPal',
+            'gateway_note' => 'Chưa bao gồm phí riêng của nhà cung cấp thanh toán của bạn.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Công cụ tính phí eBay',
+        'title' => 'Công cụ tính phí eBay - Phí giá trị cuối cùng & lợi nhuận',
+        'description' => 'Tính phí giá trị cuối cùng của eBay, phí mỗi đơn hàng và chi phí Promoted Listings, đồng thời xem lợi nhuận và giá hòa vốn của bạn.',
+        'faq' => [
+            [
+                'question' => 'Phí giá trị cuối cùng của eBay là bao nhiêu?',
+                'answer' => 'Với hầu hết các danh mục tại Mỹ, mức phí là 13,6% trên tổng số tiền người mua thanh toán, tối đa đến $7.500, và 2,35% cho phần vượt quá. Một số danh mục dùng mức phí khác, nên bạn có thể thay đổi tỷ lệ này.',
+            ],
+            [
+                'question' => 'Phí mỗi đơn hàng là gì?',
+                'answer' => '$0,30 cho đơn hàng từ $10 trở xuống và $0,40 cho đơn hàng lớn hơn.',
+            ],
+            [
+                'question' => 'Promoted Listings được tính như thế nào?',
+                'answer' => 'Hãy nhập tỷ lệ quảng cáo của bạn. Công cụ sẽ tính phí này trên tổng giá trị đơn hàng, đúng như cách eBay tính phí cho một đơn bán có quảng cáo.',
+            ],
+            [
+                'question' => 'Đã bao gồm thuế bán hàng chưa?',
+                'answer' => 'Chưa. eBay cũng tính phí giá trị cuối cùng trên khoản thuế bán hàng mà họ thu, nên phí thực tế của bạn có thể cao hơn một chút.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Giá sản phẩm',
+            'shipping' => 'Phí vận chuyển đã thu',
+            'costs' => 'Chi phí của bạn',
+        ],
+        'labels' => [
+            'order_total' => 'Tổng đơn hàng',
+            'total_fees' => 'Tổng phí',
+            'of_order' => 'Chiếm :percent giá trị đơn hàng',
+            'costs' => 'Chi phí của bạn',
+            'profit' => 'Lợi nhuận',
+            'margin' => 'Biên lợi nhuận',
+            'break_even' => 'Giá hòa vốn',
+            'break_even_hint' => 'Giá thấp nhất để không bị lỗ',
+            'final_value_fee' => 'Phí giá trị cuối cùng',
+            'per_order_fee' => 'Phí mỗi đơn hàng',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Công cụ tính phí PayPal',
+        'title' => 'Công cụ tính phí PayPal - Phí & số tiền cần yêu cầu',
+        'description' => 'Xem PayPal trừ bao nhiêu từ một khoản thanh toán, hoặc cần yêu cầu bao nhiêu để nhận đúng số tiền mong muốn sau khi trừ phí.',
+        'faq' => [
+            [
+                'question' => 'PayPal thu phí bao nhiêu?',
+                'answer' => 'Tại Mỹ, thanh toán qua PayPal Checkout có phí 3,49% + $0,49, thanh toán bằng thẻ là 2,99% + $0,49 và thanh toán hàng hóa và dịch vụ là 2,99%. Thanh toán quốc tế cộng thêm 1,5%.',
+            ],
+            [
+                'question' => 'Làm thế nào để nhận được chính xác một số tiền?',
+                'answer' => 'Chọn "Số tiền cần yêu cầu" và nhập số tiền bạn muốn nhận. Công cụ sẽ tính số tiền cần yêu cầu để sau khi trừ phí bạn nhận đủ số tiền đó.',
+            ],
+            [
+                'question' => 'Tôi nên chọn loại thanh toán nào?',
+                'answer' => 'PayPal Checkout dành cho các khoản thanh toán qua nút PayPal trên website của bạn, thanh toán bằng thẻ dành cho thẻ thanh toán qua PayPal, và hàng hóa và dịch vụ dành cho các khoản thanh toán được gửi đến bạn từ tài khoản PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Số tiền thanh toán',
+            'target' => 'Số tiền bạn muốn nhận',
+        ],
+        'labels' => [
+            'payment' => 'Thanh toán',
+            'fee' => 'Phí PayPal',
+            'you_receive' => 'Bạn nhận được',
+            'request' => 'Số tiền cần yêu cầu',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Công cụ tính biên lợi nhuận',
+        'title' => 'Công cụ tính biên lợi nhuận - Biên lợi nhuận, tỷ lệ markup và giá bán',
+        'description' => 'Tính lợi nhuận, biên lợi nhuận và markup từ giá vốn và giá bán, hoặc tìm giá bán theo biên lợi nhuận hay markup mục tiêu.',
+        'faq' => [
+            [
+                'question' => 'Biên lợi nhuận (margin) và markup khác nhau như thế nào?',
+                'answer' => 'Biên lợi nhuận là lợi nhuận tính theo tỷ lệ trên giá bán. Markup là lợi nhuận tính theo tỷ lệ trên giá vốn. Một món hàng giá vốn 40 $ bán với giá 100 $ có biên lợi nhuận 60% và markup 150%.',
+            ],
+            [
+                'question' => 'Làm thế nào để tìm giá bán theo biên lợi nhuận mục tiêu?',
+                'answer' => 'Chọn "Giá từ biên lợi nhuận" và nhập giá vốn cùng biên lợi nhuận bạn muốn. Giá bán = giá vốn ÷ (1 − biên lợi nhuận).',
+            ],
+            [
+                'question' => 'Vì sao biên lợi nhuận không thể là 100%?',
+                'answer' => 'Biên lợi nhuận 100% nghĩa là món hàng không tốn chi phí, nên với một giá vốn thực tế thì không có mức giá nào đạt được điều đó.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Giá vốn',
+            'price' => 'Giá bán',
+            'margin' => 'Biên lợi nhuận mục tiêu',
+            'markup' => 'Markup mục tiêu',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Biên lợi nhuận phải nhỏ hơn 100%',
+            'cost' => 'Giá vốn',
+            'price' => 'Giá bán',
+            'profit' => 'Lợi nhuận',
+            'margin' => 'Biên lợi nhuận',
+            'markup' => 'Markup',
         ],
     ],
 ];

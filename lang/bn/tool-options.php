@@ -89,6 +89,22 @@ return [
 
     'group' => 'গ্রুপ কস্টিউম',
 
+    'region' => 'দোকানের দেশ',
+
+    'offsite_ads' => 'অফসাইট বিজ্ঞাপন',
+
+    'plan' => 'প্ল্যান',
+
+    'payments' => 'পেমেন্ট',
+
+    'fee_rate' => 'ফাইনাল ভ্যালু ফি (%)',
+
+    'promoted_rate' => 'প্রোমোটেড বিজ্ঞাপনের হার (%)',
+
+    'fee_type' => 'পেমেন্টের ধরন',
+
+    'international' => 'আন্তর্জাতিক',
+
     'choices' => [
         'format' => 'ফরম্যাট',
         'minify' => 'মিনিফাই',
@@ -298,5 +314,27 @@ return [
         'tib' => 'টেবিবাইট (TiB)',
         'pib' => 'পেবিবাইট (PiB)',
         'all_units' => 'সব একক',
+        'united_states' => 'যুক্তরাষ্ট্র',
+        'canada' => 'কানাডা',
+        'united_kingdom' => 'যুক্তরাজ্য',
+        'european_union' => 'ইউরোপীয় ইউনিয়ন',
+        'australia' => 'অস্ট্রেলিয়া',
+        'no_ads' => 'বিজ্ঞাপন থেকে নয়',
+        'ads_15' => 'বিজ্ঞাপন থেকে (১৫%)',
+        'ads_12' => 'বিজ্ঞাপন থেকে (১২%, $10k+ দোকান)',
+        'basic' => 'বেসিক',
+        'grow' => 'গ্রো',
+        'advanced' => 'অ্যাডভান্সড',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'অন্য প্রোভাইডার',
+        'fees_from_amount' => 'পরিমাণের উপর ফি',
+        'amount_to_request' => 'অনুরোধ করার পরিমাণ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'কার্ড পেমেন্ট',
+        'goods_services' => 'পণ্য ও পরিষেবা',
+        'from_price' => 'মূল্য থেকে মার্জিন',
+        'from_margin' => 'মার্জিন থেকে মূল্য',
+        'from_markup' => 'মার্কআপ থেকে মূল্য',
     ],
 ];

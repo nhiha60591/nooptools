@@ -35,4 +35,9 @@ return [
         'name' => 'Générateurs ludiques',
         'description' => 'Noms, mots, quiz, proverbes et défis aléatoires, et d\'autres idées pour vos jeux et vos histoires.',
     ],
+
+    'sellers' => [
+        'name' => 'Calculateurs pour vendeurs',
+        'description' => 'Calculez les frais Etsy, Shopify, eBay et PayPal, ainsi que le bénéfice, la marge et le coefficient multiplicateur pour vos ventes en ligne.',
+    ],
 ];

@@ -89,6 +89,22 @@ return [
 
     'group' => '團體服裝',
 
+    'region' => '商店所在國家/地區',
+
+    'offsite_ads' => '站外廣告',
+
+    'plan' => '方案',
+
+    'payments' => '付款',
+
+    'fee_rate' => '成交價手續費 (%)',
+
+    'promoted_rate' => '推廣廣告費率 (%)',
+
+    'fee_type' => '付款類型',
+
+    'international' => '國際',
+
     'choices' => [
         'format' => '格式',
         'minify' => '壓縮',
@@ -298,5 +314,27 @@ return [
         'tib' => '太二進位位元組 (TiB)',
         'pib' => '拍二進位位元組 (PiB)',
         'all_units' => '所有單位',
+        'united_states' => '美國',
+        'canada' => '加拿大',
+        'united_kingdom' => '英國',
+        'european_union' => '歐盟',
+        'australia' => '澳洲',
+        'no_ads' => '非來自廣告',
+        'ads_15' => '來自廣告 (15%)',
+        'ads_12' => '來自廣告 (12%,銷售額達 $10k 以上的商店)',
+        'basic' => '基本版',
+        'grow' => '成長版',
+        'advanced' => '進階版',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => '其他金流服務商',
+        'fees_from_amount' => '從金額中扣除手續費',
+        'amount_to_request' => '需請款金額',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => '信用卡付款',
+        'goods_services' => '商品與服務',
+        'from_price' => '由售價計算毛利率',
+        'from_margin' => '由毛利率計算售價',
+        'from_markup' => '由加成率計算售價',
     ],
 ];

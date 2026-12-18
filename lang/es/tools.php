@@ -1,14 +1,19 @@
 <?php
 
 return [
-
     'json-formatter' => [
         'name' => 'Formateador JSON',
         'title' => 'Formateador y validador de JSON en línea',
         'description' => 'Formatea, valida, minifica y ordena JSON. Los errores indican la línea y columna exactas.',
         'faq' => [
-            ['question' => '¿Se envía mi JSON a un servidor?', 'answer' => 'No. El formato y la validación se ejecutan por completo en tu navegador.'],
-            ['question' => '¿También puedo minificar JSON?', 'answer' => 'Sí. Elige Minificar en Modo para quitar todos los espacios.'],
+            [
+                'question' => '¿Se envía mi JSON a un servidor?',
+                'answer' => 'No. El formato y la validación se ejecutan por completo en tu navegador.',
+            ],
+            [
+                'question' => '¿También puedo minificar JSON?',
+                'answer' => 'Sí. Elige Minificar en Modo para quitar todos los espacios.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON no válido',
@@ -21,9 +26,18 @@ return [
         'title' => 'Visor JSON en línea: explora JSON como árbol',
         'description' => 'Visualiza JSON como un árbol plegable. Busca claves y valores y copia la ruta de cualquier nodo.',
         'faq' => [
-            ['question' => '¿Se envía mi JSON a un servidor?', 'answer' => 'No. El JSON se analiza y se dibuja como árbol por completo en tu navegador.'],
-            ['question' => '¿Cómo obtengo la ruta de un valor?', 'answer' => 'Haz clic en cualquier fila del árbol. Su ruta, como $.users[0].name, aparece debajo del árbol con un botón para copiarla.'],
-            ['question' => '¿Puede abrir archivos grandes?', 'answer' => 'Sí. Al principio solo se dibujan los primeros niveles y los más profundos se dibujan al abrirlos, así que los documentos grandes siguen siendo rápidos.'],
+            [
+                'question' => '¿Se envía mi JSON a un servidor?',
+                'answer' => 'No. El JSON se analiza y se dibuja como árbol por completo en tu navegador.',
+            ],
+            [
+                'question' => '¿Cómo obtengo la ruta de un valor?',
+                'answer' => 'Haz clic en cualquier fila del árbol. Su ruta, como $.users[0].name, aparece debajo del árbol con un botón para copiarla.',
+            ],
+            [
+                'question' => '¿Puede abrir archivos grandes?',
+                'answer' => 'Sí. Al principio solo se dibujan los primeros niveles y los más profundos se dibujan al abrirlos, así que los documentos grandes siguen siendo rápidos.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON no válido',
@@ -36,8 +50,14 @@ return [
         'title' => 'Formateador y embellecedor de XML en línea',
         'description' => 'Da formato a XML y lo valida con la sangría que elijas.',
         'faq' => [
-            ['question' => '¿Valida mi XML?', 'answer' => 'Sí. El analizador XML de tu navegador revisa el documento e informa del primer error.'],
-            ['question' => '¿Se conservan los comentarios y CDATA?', 'answer' => 'Sí. Los comentarios, secciones CDATA e instrucciones de procesamiento se mantienen.'],
+            [
+                'question' => '¿Valida mi XML?',
+                'answer' => 'Sí. El analizador XML de tu navegador revisa el documento e informa del primer error.',
+            ],
+            [
+                'question' => '¿Se conservan los comentarios y CDATA?',
+                'answer' => 'Sí. Los comentarios, secciones CDATA e instrucciones de procesamiento se mantienen.',
+            ],
         ],
         'labels' => [
             'invalid' => 'XML no válido',
@@ -49,8 +69,14 @@ return [
         'title' => 'Formateador de SQL en línea',
         'description' => 'Formatea consultas SQL para MySQL, PostgreSQL, SQLite, SQL Server y Oracle.',
         'faq' => [
-            ['question' => '¿Qué dialectos SQL se admiten?', 'answer' => 'SQL estándar, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) y Oracle PL/SQL.'],
-            ['question' => '¿Se ejecuta mi consulta?', 'answer' => 'No. La consulta solo se reformatea en tu navegador y nunca se ejecuta.'],
+            [
+                'question' => '¿Qué dialectos SQL se admiten?',
+                'answer' => 'SQL estándar, MySQL, PostgreSQL, SQLite, SQL Server (T-SQL) y Oracle PL/SQL.',
+            ],
+            [
+                'question' => '¿Se ejecuta mi consulta?',
+                'answer' => 'No. La consulta solo se reformatea en tu navegador y nunca se ejecuta.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No se pudo formatear el SQL',
@@ -62,10 +88,15 @@ return [
         'title' => 'Embellecedor de HTML, CSS y JavaScript en línea',
         'description' => 'Embellece código HTML, CSS y JavaScript minificado o desordenado.',
         'faq' => [
-            ['question' => '¿Puede desminificar código?', 'answer' => 'Sí. Pega código minificado y se volverá a sangrar en líneas legibles.'],
-            ['question' => '¿Cambia el funcionamiento de mi código?', 'answer' => 'No. Solo cambian los espacios y saltos de línea.'],
+            [
+                'question' => '¿Puede desminificar código?',
+                'answer' => 'Sí. Pega código minificado y se volverá a sangrar en líneas legibles.',
+            ],
+            [
+                'question' => '¿Cambia el funcionamiento de mi código?',
+                'answer' => 'No. Solo cambian los espacios y saltos de línea.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'data-converter' => [
@@ -73,8 +104,14 @@ return [
         'title' => 'Convertir JSON a YAML, XML, CSV o TOML en línea',
         'description' => 'Convierte datos entre JSON, YAML, XML, CSV y TOML en cualquier dirección.',
         'faq' => [
-            ['question' => '¿Cómo se escriben los objetos anidados en CSV?', 'answer' => 'Cada fila debe ser un objeto. Los valores anidados se escriben como texto JSON en su celda.'],
-            ['question' => '¿Cómo se asigna XML a JSON?', 'answer' => 'Los atributos son claves que empiezan por @, los elementos repetidos son arrays y el texto mixto va en #text.'],
+            [
+                'question' => '¿Cómo se escriben los objetos anidados en CSV?',
+                'answer' => 'Cada fila debe ser un objeto. Los valores anidados se escriben como texto JSON en su celda.',
+            ],
+            [
+                'question' => '¿Cómo se asigna XML a JSON?',
+                'answer' => 'Los atributos son claves que empiezan por @, los elementos repetidos son arrays y el texto mixto va en #text.',
+            ],
         ],
         'labels' => [
             'invalid_input' => 'Entrada no válida',
@@ -90,10 +127,15 @@ return [
         'title' => 'Conversor de Markdown a HTML con vista previa',
         'description' => 'Convierte Markdown al estilo GitHub en HTML y previsualiza el resultado.',
         'faq' => [
-            ['question' => '¿Qué variante de Markdown se usa?', 'answer' => 'Markdown al estilo GitHub, con tablas, listas de tareas y bloques de código.'],
-            ['question' => '¿Es segura la vista previa?', 'answer' => 'Sí. La vista previa se muestra en un entorno aislado donde no se ejecutan scripts.'],
+            [
+                'question' => '¿Qué variante de Markdown se usa?',
+                'answer' => 'Markdown al estilo GitHub, con tablas, listas de tareas y bloques de código.',
+            ],
+            [
+                'question' => '¿Es segura la vista previa?',
+                'answer' => 'Sí. La vista previa se muestra en un entorno aislado donde no se ejecutan scripts.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'html-to-markdown' => [
@@ -101,11 +143,19 @@ return [
         'title' => 'Conversor de HTML a Markdown en línea',
         'description' => 'Convierte HTML en Markdown limpio, CommonMark o al estilo GitHub, en tu navegador.',
         'faq' => [
-            ['question' => '¿Qué diferencia hay entre CommonMark y GFM?', 'answer' => 'CommonMark es el estándar estricto de Markdown. Markdown al estilo GitHub lo amplía con tablas, tachado y listas de tareas. En modo CommonMark, las tablas y el tachado se mantienen como HTML, algo que CommonMark permite.'],
-            ['question' => '¿Se convierten los scripts y estilos?', 'answer' => 'No. Los elementos de script, estilo y formulario se eliminan, porque Markdown no tiene equivalente.'],
-            ['question' => '¿Puedo convertir Markdown de nuevo a HTML?', 'answer' => 'Sí. Usa el conversor de Markdown a HTML, que además muestra una vista previa en vivo.'],
+            [
+                'question' => '¿Qué diferencia hay entre CommonMark y GFM?',
+                'answer' => 'CommonMark es el estándar estricto de Markdown. Markdown al estilo GitHub lo amplía con tablas, tachado y listas de tareas. En modo CommonMark, las tablas y el tachado se mantienen como HTML, algo que CommonMark permite.',
+            ],
+            [
+                'question' => '¿Se convierten los scripts y estilos?',
+                'answer' => 'No. Los elementos de script, estilo y formulario se eliminan, porque Markdown no tiene equivalente.',
+            ],
+            [
+                'question' => '¿Puedo convertir Markdown de nuevo a HTML?',
+                'answer' => 'Sí. Usa el conversor de Markdown a HTML, que además muestra una vista previa en vivo.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'timestamp-converter' => [
@@ -113,8 +163,14 @@ return [
         'title' => 'Convertir marca de tiempo Unix a fecha',
         'description' => 'Convierte marcas de tiempo Unix a fechas y fechas a marcas de tiempo, en UTC y en tu zona horaria.',
         'faq' => [
-            ['question' => '¿Segundos o milisegundos?', 'answer' => 'Ambos. Los números de 12 o más dígitos se leen como milisegundos.'],
-            ['question' => '¿Qué formatos de fecha puedo escribir?', 'answer' => 'ISO 8601, como 2026-01-31T09:00:00Z, y la mayoría de formatos comunes.'],
+            [
+                'question' => '¿Segundos o milisegundos?',
+                'answer' => 'Ambos. Los números de 12 o más dígitos se leen como milisegundos.',
+            ],
+            [
+                'question' => '¿Qué formatos de fecha puedo escribir?',
+                'answer' => 'ISO 8601, como 2026-01-31T09:00:00Z, y la mayoría de formatos comunes.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Escribe una marca de tiempo Unix o una fecha.',
@@ -132,8 +188,14 @@ return [
         'title' => 'Conversor de colores: HEX, RGB, HSL y OKLCH',
         'description' => 'Convierte colores entre HEX, RGB, HSL y OKLCH, con transparencia.',
         'faq' => [
-            ['question' => '¿Qué formatos de entrada funcionan?', 'answer' => 'HEX (#rgb, #rrggbb, con alfa), rgb(), hsl() y oklch() con sintaxis moderna o con comas.'],
-            ['question' => '¿Qué es OKLCH?', 'answer' => 'Un espacio de color en el que cambios iguales se perciben igual de distintos. Lo admiten todos los navegadores modernos.'],
+            [
+                'question' => '¿Qué formatos de entrada funcionan?',
+                'answer' => 'HEX (#rgb, #rrggbb, con alfa), rgb(), hsl() y oklch() con sintaxis moderna o con comas.',
+            ],
+            [
+                'question' => '¿Qué es OKLCH?',
+                'answer' => 'Un espacio de color en el que cambios iguales se perciben igual de distintos. Lo admiten todos los navegadores modernos.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Color no reconocido. Usa HEX, rgb(), hsl() u oklch().',
@@ -145,10 +207,15 @@ return [
         'title' => 'Conversor de formato: camelCase, snake_case, kebab-case',
         'description' => 'Convierte texto a camelCase, PascalCase, snake_case, kebab-case, Tipo Título y más.',
         'faq' => [
-            ['question' => '¿Puedo convertir varias líneas a la vez?', 'answer' => 'Sí. Cada línea se convierte por separado.'],
-            ['question' => '¿Se tratan bien las siglas?', 'answer' => 'Sí. "getUserByID" y "HTTPResponse" se separan en las palabras correctas.'],
+            [
+                'question' => '¿Puedo convertir varias líneas a la vez?',
+                'answer' => 'Sí. Cada línea se convierte por separado.',
+            ],
+            [
+                'question' => '¿Se tratan bien las siglas?',
+                'answer' => 'Sí. "getUserByID" y "HTTPResponse" se separan en las palabras correctas.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'base64' => [
@@ -156,8 +223,14 @@ return [
         'title' => 'Codificador y decodificador Base64 en línea',
         'description' => 'Codifica texto en Base64 o decodifica Base64 a texto, con soporte completo de UTF-8.',
         'faq' => [
-            ['question' => '¿Qué es Base64 seguro para URL?', 'answer' => 'Usa - y _ en lugar de + y /, y quita el relleno =, para que quepa en URLs.'],
-            ['question' => '¿Admite tildes y emojis?', 'answer' => 'Sí. El texto se codifica primero como UTF-8.'],
+            [
+                'question' => '¿Qué es Base64 seguro para URL?',
+                'answer' => 'Usa - y _ en lugar de + y /, y quita el relleno =, para que quepa en URLs.',
+            ],
+            [
+                'question' => '¿Admite tildes y emojis?',
+                'answer' => 'Sí. El texto se codifica primero como UTF-8.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Base64 no válido, o el resultado no es texto UTF-8.',
@@ -169,8 +242,14 @@ return [
         'title' => 'Codificador y decodificador de URL en línea',
         'description' => 'Codifica con porcentajes o decodifica URLs y valores de query string.',
         'faq' => [
-            ['question' => '¿Componente de URL o URL completa?', 'answer' => 'Componente de URL también codifica / ? & =. URL completa los conserva para que la URL siga funcionando.'],
-            ['question' => '¿Se decodifica + como espacio?', 'answer' => 'Sí, al decodificar un componente de URL, como en los formularios HTML.'],
+            [
+                'question' => '¿Componente de URL o URL completa?',
+                'answer' => 'Componente de URL también codifica / ? & =. URL completa los conserva para que la URL siga funcionando.',
+            ],
+            [
+                'question' => '¿Se decodifica + como espacio?',
+                'answer' => 'Sí, al decodificar un componente de URL, como en los formularios HTML.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Codificación con porcentajes no válida en la línea :line.',
@@ -182,8 +261,14 @@ return [
         'title' => 'Decodificador JWT: lee los claims de un JSON Web Token',
         'description' => 'Decodifica un JSON Web Token para leer su cabecera, payload y caducidad.',
         'faq' => [
-            ['question' => '¿Es seguro pegar un token aquí?', 'answer' => 'El token solo se decodifica en tu navegador. Aun así, evita compartir tokens de producción activos.'],
-            ['question' => '¿Verifica la firma?', 'answer' => 'No. Verificarla requiere el secreto o la clave pública, que nunca deben salir de tu servidor.'],
+            [
+                'question' => '¿Es seguro pegar un token aquí?',
+                'answer' => 'El token solo se decodifica en tu navegador. Aun así, evita compartir tokens de producción activos.',
+            ],
+            [
+                'question' => '¿Verifica la firma?',
+                'answer' => 'No. Verificarla requiere el secreto o la clave pública, que nunca deben salir de tu servidor.',
+            ],
         ],
         'labels' => [
             'invalid' => 'Un JWT tiene tres partes separadas por puntos.',
@@ -205,10 +290,15 @@ return [
         'title' => 'Generador de UUID v4, UUID v7 y ULID',
         'description' => 'Genera en bloque UUID v4 aleatorios, UUID v7 ordenados por tiempo y ULID.',
         'faq' => [
-            ['question' => '¿Qué versión debo usar?', 'answer' => 'UUID v7 y ULID se ordenan por fecha de creación, ideal para claves de bases de datos. UUID v4 es totalmente aleatorio.'],
-            ['question' => '¿Son lo bastante aleatorios?', 'answer' => 'Sí. Usan el generador aleatorio criptográficamente seguro de tu navegador.'],
+            [
+                'question' => '¿Qué versión debo usar?',
+                'answer' => 'UUID v7 y ULID se ordenan por fecha de creación, ideal para claves de bases de datos. UUID v4 es totalmente aleatorio.',
+            ],
+            [
+                'question' => '¿Son lo bastante aleatorios?',
+                'answer' => 'Sí. Usan el generador aleatorio criptográficamente seguro de tu navegador.',
+            ],
         ],
-        'labels' => [],
     ],
 
     'hash-generator' => [
@@ -216,8 +306,14 @@ return [
         'title' => 'Generador de hash MD5, SHA-1, SHA-256 y SHA-512',
         'description' => 'Genera hashes MD5, SHA-1, SHA-256, SHA-384 y SHA-512 de cualquier texto.',
         'faq' => [
-            ['question' => '¿Puedo usarlo para contraseñas?', 'answer' => 'No guardes contraseñas como hashes simples. Usa bcrypt o Argon2 en tu servidor.'],
-            ['question' => '¿Sigue siendo seguro MD5?', 'answer' => 'Solo para sumas de verificación. MD5 y SHA-1 no son seguros para usos de seguridad.'],
+            [
+                'question' => '¿Puedo usarlo para contraseñas?',
+                'answer' => 'No guardes contraseñas como hashes simples. Usa bcrypt o Argon2 en tu servidor.',
+            ],
+            [
+                'question' => '¿Sigue siendo seguro MD5?',
+                'answer' => 'Solo para sumas de verificación. MD5 y SHA-1 no son seguros para usos de seguridad.',
+            ],
         ],
         'labels' => [
             'needs_https' => 'Los hashes SHA necesitan una conexión segura (HTTPS). Abre esta página con HTTPS.',
@@ -229,8 +325,14 @@ return [
         'title' => 'Contador de palabras y caracteres en línea',
         'description' => 'Cuenta palabras, caracteres, frases, párrafos y tiempo de lectura en cualquier idioma.',
         'faq' => [
-            ['question' => '¿Cuenta palabras en japonés o chino?', 'answer' => 'Sí. Las palabras se detectan con el segmentador de texto de tu navegador, que conoce cada idioma.'],
-            ['question' => '¿Cómo se calcula el tiempo de lectura?', 'answer' => 'A 200 palabras por minuto, redondeando hacia arriba.'],
+            [
+                'question' => '¿Cuenta palabras en japonés o chino?',
+                'answer' => 'Sí. Las palabras se detectan con el segmentador de texto de tu navegador, que conoce cada idioma.',
+            ],
+            [
+                'question' => '¿Cómo se calcula el tiempo de lectura?',
+                'answer' => 'A 200 palabras por minuto, redondeando hacia arriba.',
+            ],
         ],
         'labels' => [
             'words' => 'Palabras',
@@ -249,8 +351,14 @@ return [
         'title' => 'Visor XML en línea: explora XML como árbol',
         'description' => 'Visualiza XML como un árbol plegable con atributos, búsqueda y rutas. También lo formatea y valida.',
         'faq' => [
-            ['question' => '¿Se envía mi XML a un servidor?', 'answer' => 'No. El XML se analiza y se dibuja como árbol en tu navegador.'],
-            ['question' => '¿Cómo se muestran los atributos?', 'answer' => 'Los atributos aparecen como claves que empiezan por @, como @id. El texto mezclado con elementos aparece como #text.'],
+            [
+                'question' => '¿Se envía mi XML a un servidor?',
+                'answer' => 'No. El XML se analiza y se dibuja como árbol en tu navegador.',
+            ],
+            [
+                'question' => '¿Cómo se muestran los atributos?',
+                'answer' => 'Los atributos aparecen como claves que empiezan por @, como @id. El texto mezclado con elementos aparece como #text.',
+            ],
         ],
         'labels' => [
             'invalid' => 'XML no válido',
@@ -262,8 +370,14 @@ return [
         'title' => 'Visor HTML en línea: previsualiza y embellece HTML',
         'description' => 'Pega HTML para verlo renderizado y bien indentado. Los scripts se bloquean, así que la vista previa es segura.',
         'faq' => [
-            ['question' => '¿Se ejecuta el JavaScript de mi HTML?', 'answer' => 'No. La vista previa es un marco aislado sin scripts, así que el código pegado no puede ejecutarse ni acceder a esta página.'],
-            ['question' => '¿Se sube mi HTML?', 'answer' => 'No. El formato y la vista previa se hacen en tu navegador.'],
+            [
+                'question' => '¿Se ejecuta el JavaScript de mi HTML?',
+                'answer' => 'No. La vista previa es un marco aislado sin scripts, así que el código pegado no puede ejecutarse ni acceder a esta página.',
+            ],
+            [
+                'question' => '¿Se sube mi HTML?',
+                'answer' => 'No. El formato y la vista previa se hacen en tu navegador.',
+            ],
         ],
     ],
 
@@ -272,8 +386,14 @@ return [
         'title' => 'Validador CSS en línea: busca errores en CSS',
         'description' => 'Encuentra propiedades desconocidas, valores no válidos, selectores incorrectos y llaves sin cerrar, con número de línea.',
         'faq' => [
-            ['question' => '¿Cómo decide el validador qué es válido?', 'answer' => 'Consulta el motor CSS de tu navegador. Se informa de cualquier propiedad o valor que tu navegador no admita, así que los resultados siguen a los navegadores modernos.'],
-            ['question' => '¿Por qué se marca una propiedad con prefijo?', 'answer' => 'Prefijos como -moz- solo funcionan en un navegador. Si tu navegador no la conoce, aparece en la lista para que compruebes si aún hace falta.'],
+            [
+                'question' => '¿Cómo decide el validador qué es válido?',
+                'answer' => 'Consulta el motor CSS de tu navegador. Se informa de cualquier propiedad o valor que tu navegador no admita, así que los resultados siguen a los navegadores modernos.',
+            ],
+            [
+                'question' => '¿Por qué se marca una propiedad con prefijo?',
+                'answer' => 'Prefijos como -moz- solo funcionan en un navegador. Si tu navegador no la conoce, aparece en la lista para que compruebes si aún hace falta.',
+            ],
         ],
         'labels' => [
             'unsupported' => 'Tu navegador no puede comprobar CSS.',
@@ -300,8 +420,14 @@ return [
         'title' => 'Convertidor de Excel a tabla HTML en línea',
         'description' => 'Pega celdas de Excel o Google Sheets, o CSV, y obtén una tabla HTML limpia con vista previa.',
         'faq' => [
-            ['question' => '¿Puedo subir un archivo .xlsx?', 'answer' => 'No directamente. Selecciona las celdas en Excel, cópialas y pégalas aquí. También puedes abrir un archivo CSV.'],
-            ['question' => '¿Se escapa el HTML?', 'answer' => 'Sí. Caracteres como < y & se escapan, así que la tabla muestra exactamente lo que pegaste.'],
+            [
+                'question' => '¿Puedo subir un archivo .xlsx?',
+                'answer' => 'No directamente. Selecciona las celdas en Excel, cópialas y pégalas aquí. También puedes abrir un archivo CSV.',
+            ],
+            [
+                'question' => '¿Se escapa el HTML?',
+                'answer' => 'Sí. Caracteres como < y & se escapan, así que la tabla muestra exactamente lo que pegaste.',
+            ],
         ],
         'labels' => [
             'empty' => 'No se encontraron filas',
@@ -313,8 +439,14 @@ return [
         'title' => 'Hexadecimal a decimal, decimal a hexadecimal y binario',
         'description' => 'Convierte números entre decimal, hexadecimal, binario y octal. Admite números muy grandes y negativos.',
         'faq' => [
-            ['question' => '¿Cómo sabe en qué base escribí?', 'answer' => 'Usa un prefijo: 0x para hexadecimal, 0b para binario, 0o para octal. Sin prefijo, solo dígitos es decimal y letras A-F es hexadecimal. También puedes elegir la base en Desde.'],
-            ['question' => '¿Hay un límite de tamaño?', 'answer' => 'En la práctica no. Los números se tratan como enteros grandes y se conserva cada dígito.'],
+            [
+                'question' => '¿Cómo sabe en qué base escribí?',
+                'answer' => 'Usa un prefijo: 0x para hexadecimal, 0b para binario, 0o para octal. Sin prefijo, solo dígitos es decimal y letras A-F es hexadecimal. También puedes elegir la base en Desde.',
+            ],
+            [
+                'question' => '¿Hay un límite de tamaño?',
+                'answer' => 'En la práctica no. Los números se tratan como enteros grandes y se conserva cada dígito.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número válido: :value',
@@ -330,8 +462,14 @@ return [
         'title' => 'Conversor de REM a PX y de PX a REM',
         'description' => 'Convierte rem a px y px a rem con cualquier tamaño de fuente base. Sirve para valores sueltos y bloques CSS.',
         'faq' => [
-            ['question' => '¿Qué tamaño base debo usar?', 'answer' => 'Los navegadores usan 16px por defecto, así que 1rem = 16px. Cámbialo si tu sitio define otro tamaño en el elemento html.'],
-            ['question' => '¿Puedo pegar CSS?', 'answer' => 'Sí. Se convierte cada valor rem (o px, en el otro sentido) del texto y el resto se mantiene.'],
+            [
+                'question' => '¿Qué tamaño base debo usar?',
+                'answer' => 'Los navegadores usan 16px por defecto, así que 1rem = 16px. Cámbialo si tu sitio define otro tamaño en el elemento html.',
+            ],
+            [
+                'question' => '¿Puedo pegar CSS?',
+                'answer' => 'Sí. Se convierte cada valor rem (o px, en el otro sentido) del texto y el resto se mantiene.',
+            ],
         ],
         'labels' => [
             'invalid_base' => 'El tamaño base debe ser mayor que 0',
@@ -343,8 +481,14 @@ return [
         'title' => 'Generador de tintes, sombras y tonos desde HEX',
         'description' => 'Crea tintes, sombras y tonos de cualquier color HEX, RGB o HSL en pasos del 10%. Haz clic en una muestra para copiarla.',
         'faq' => [
-            ['question' => '¿Qué diferencia hay entre tintes, sombras y tonos?', 'answer' => 'Un tinte añade blanco, una sombra añade negro y un tono añade gris. Cada fila va de tu color a la mezcla pura en pasos del 10%.'],
-            ['question' => '¿Qué formatos de color puedo usar?', 'answer' => 'HEX (#3b82f6), rgb(), hsl() y oklch().'],
+            [
+                'question' => '¿Qué diferencia hay entre tintes, sombras y tonos?',
+                'answer' => 'Un tinte añade blanco, una sombra añade negro y un tono añade gris. Cada fila va de tu color a la mezcla pura en pasos del 10%.',
+            ],
+            [
+                'question' => '¿Qué formatos de color puedo usar?',
+                'answer' => 'HEX (#3b82f6), rgb(), hsl() y oklch().',
+            ],
         ],
         'labels' => [
             'invalid' => 'Color no válido. Prueba #3b82f6, rgb(59 130 246) o hsl(217 91% 60%).',
@@ -359,8 +503,14 @@ return [
         'title' => 'Convertidor de imagen a Base64 en línea',
         'description' => 'Convierte una imagen en data URL Base64, fondo CSS, etiqueta img de HTML o Markdown. Funciona sin conexión.',
         'faq' => [
-            ['question' => '¿Se sube mi imagen?', 'answer' => 'No. Tu navegador lee el archivo y nunca sale de tu dispositivo.'],
-            ['question' => '¿Cuándo conviene incrustar una imagen en Base64?', 'answer' => 'Para iconos e imágenes pequeñas, para ahorrar una petición. Base64 ocupa un tercio más que el archivo, así que usa archivos normales para imágenes grandes.'],
+            [
+                'question' => '¿Se sube mi imagen?',
+                'answer' => 'No. Tu navegador lee el archivo y nunca sale de tu dispositivo.',
+            ],
+            [
+                'question' => '¿Cuándo conviene incrustar una imagen en Base64?',
+                'answer' => 'Para iconos e imágenes pequeñas, para ahorrar una petición. Base64 ocupa un tercio más que el archivo, así que usa archivos normales para imágenes grandes.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No se pudo leer este archivo como imagen',
@@ -372,8 +522,14 @@ return [
         'title' => 'Decodificador de Base64 a imagen en línea',
         'description' => 'Pega Base64 o una data URL para ver la imagen, su tamaño y descargarla como archivo.',
         'faq' => [
-            ['question' => '¿Necesito el prefijo data:image/...?', 'answer' => 'No. También funciona Base64 sin prefijo. El tipo de imagen se detecta por los primeros bytes del archivo.'],
-            ['question' => '¿Qué formatos se admiten?', 'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO y AVIF, siempre que tu navegador pueda mostrarlos.'],
+            [
+                'question' => '¿Necesito el prefijo data:image/...?',
+                'answer' => 'No. También funciona Base64 sin prefijo. El tipo de imagen se detecta por los primeros bytes del archivo.',
+            ],
+            [
+                'question' => '¿Qué formatos se admiten?',
+                'answer' => 'PNG, JPEG, GIF, WebP, SVG, BMP, ICO y AVIF, siempre que tu navegador pueda mostrarlos.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es Base64 válido',
@@ -386,8 +542,14 @@ return [
         'title' => 'Convertidor de binario a texto y ASCII en línea',
         'description' => 'Convierte binario, hexadecimal, octal o códigos ASCII decimales a texto y viceversa. Admite UTF-8 y emoji.',
         'faq' => [
-            ['question' => '¿Qué hace el formato decimal?', 'answer' => 'Lee y escribe códigos de carácter, como 72 105 para "Hi". Son los códigos ASCII del texto en inglés y los puntos de código Unicode para el resto.'],
-            ['question' => '¿Necesito espacios entre bytes?', 'answer' => 'No. Una secuencia larga como 0100100001101001 se divide en bytes de 8 bits automáticamente.'],
+            [
+                'question' => '¿Qué hace el formato decimal?',
+                'answer' => 'Lee y escribe códigos de carácter, como 72 105 para "Hi". Son los códigos ASCII del texto en inglés y los puntos de código Unicode para el resto.',
+            ],
+            [
+                'question' => '¿Necesito espacios entre bytes?',
+                'answer' => 'No. Una secuencia larga como 0100100001101001 se divide en bytes de 8 bits automáticamente.',
+            ],
         ],
         'labels' => [
             'invalid_token' => '":token" no es válido para este formato',
@@ -400,9 +562,18 @@ return [
         'title' => 'Cifra y descifra texto en línea con AES-256',
         'description' => 'Cifra texto con una contraseña usando AES-256-GCM y descífralo con la misma contraseña.',
         'faq' => [
-            ['question' => '¿Qué tan seguro es el cifrado?', 'answer' => 'Usa AES-256-GCM. La clave se obtiene de tu contraseña con PBKDF2-SHA-256, 250.000 rondas y una sal aleatoria, así que lo más importante es una contraseña larga.'],
-            ['question' => '¿Por qué el resultado cambia cada vez?', 'answer' => 'Cada vez se usan una sal y un IV aleatorios nuevos, así que el mismo texto nunca da el mismo resultado. Cualquiera de ellos se puede descifrar.'],
-            ['question' => '¿Puedo descifrar texto de otras herramientas?', 'answer' => 'Solo el texto creado con esta herramienta. Otras usan formatos distintos.'],
+            [
+                'question' => '¿Qué tan seguro es el cifrado?',
+                'answer' => 'Usa AES-256-GCM. La clave se obtiene de tu contraseña con PBKDF2-SHA-256, 250.000 rondas y una sal aleatoria, así que lo más importante es una contraseña larga.',
+            ],
+            [
+                'question' => '¿Por qué el resultado cambia cada vez?',
+                'answer' => 'Cada vez se usan una sal y un IV aleatorios nuevos, así que el mismo texto nunca da el mismo resultado. Cualquiera de ellos se puede descifrar.',
+            ],
+            [
+                'question' => '¿Puedo descifrar texto de otras herramientas?',
+                'answer' => 'Solo el texto creado con esta herramienta. Otras usan formatos distintos.',
+            ],
         ],
         'labels' => [
             'unsupported' => 'Tu navegador no admite el cifrado aquí. Usa una página segura (https).',
@@ -417,8 +588,14 @@ return [
         'title' => 'Generador de emojis aleatorios',
         'description' => 'Obtén emojis aleatorios de todas las categorías o solo caras, animales, comida, banderas y más.',
         'faq' => [
-            ['question' => '¿Son realmente aleatorios?', 'answer' => 'Sí. Se usa el generador de números aleatorios seguro de tu navegador.'],
-            ['question' => '¿Por qué algunos emojis se ven distintos?', 'answer' => 'Cada sistema dibuja los emojis con su propia fuente, así que se ven algo diferentes en Apple, Android y Windows.'],
+            [
+                'question' => '¿Son realmente aleatorios?',
+                'answer' => 'Sí. Se usa el generador de números aleatorios seguro de tu navegador.',
+            ],
+            [
+                'question' => '¿Por qué algunos emojis se ven distintos?',
+                'answer' => 'Cada sistema dibuja los emojis con su propia fuente, así que se ven algo diferentes en Apple, Android y Windows.',
+            ],
         ],
     ],
 
@@ -427,8 +604,14 @@ return [
         'title' => 'Convertidor de números a letras en línea',
         'description' => 'Escribe números con letras en inglés, español, vietnamita o japonés, incluidos decimales.',
         'faq' => [
-            ['question' => '¿Qué tan grande puede ser el número?', 'answer' => 'Hasta 30 dígitos, con los decimales que quieras.'],
-            ['question' => '¿Cómo se leen los decimales?', 'answer' => 'Dígito a dígito después de la coma, por ejemplo "tres coma uno cuatro" para 3.14.'],
+            [
+                'question' => '¿Qué tan grande puede ser el número?',
+                'answer' => 'Hasta 30 dígitos, con los decimales que quieras.',
+            ],
+            [
+                'question' => '¿Cómo se leen los decimales?',
+                'answer' => 'Dígito a dígito después de la coma, por ejemplo "tres coma uno cuatro" para 3.14.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -441,8 +624,14 @@ return [
         'title' => 'Validador TOML en línea: comprueba la sintaxis',
         'description' => 'Comprueba archivos TOML como Cargo.toml o pyproject.toml y encuentra errores con línea y columna exactas.',
         'faq' => [
-            ['question' => '¿Qué versión de TOML se admite?', 'answer' => 'TOML 1.0, la versión actual que usan Cargo, Poetry, uv y la mayoría de herramientas.'],
-            ['question' => '¿Se sube mi archivo?', 'answer' => 'No. El archivo se analiza en tu navegador.'],
+            [
+                'question' => '¿Qué versión de TOML se admite?',
+                'answer' => 'TOML 1.0, la versión actual que usan Cargo, Poetry, uv y la mayoría de herramientas.',
+            ],
+            [
+                'question' => '¿Se sube mi archivo?',
+                'answer' => 'No. El archivo se analiza en tu navegador.',
+            ],
         ],
         'labels' => [
             'invalid' => 'TOML no válido',
@@ -457,8 +646,14 @@ return [
         'title' => 'Validador JavaScript en línea: comprueba la sintaxis JS',
         'description' => 'Encuentra errores de sintaxis de JavaScript con línea y columna exactas. El código solo se analiza, nunca se ejecuta.',
         'faq' => [
-            ['question' => '¿Se ejecuta mi código?', 'answer' => 'No. Solo se analiza con el parser acorn, así que nada se ejecuta.'],
-            ['question' => '¿Detecta fallos o problemas de estilo?', 'answer' => 'No. Solo comprueba la sintaxis: paréntesis, comas, palabras clave, etc. Un linter como ESLint encuentra fallos y problemas de estilo.'],
+            [
+                'question' => '¿Se ejecuta mi código?',
+                'answer' => 'No. Solo se analiza con el parser acorn, así que nada se ejecuta.',
+            ],
+            [
+                'question' => '¿Detecta fallos o problemas de estilo?',
+                'answer' => 'No. Solo comprueba la sintaxis: paréntesis, comas, palabras clave, etc. Un linter como ESLint encuentra fallos y problemas de estilo.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JavaScript no válido',
@@ -475,8 +670,14 @@ return [
         'title' => 'Embellecedor y formateador de Lua en línea',
         'description' => 'Formatea código Lua con sangría y espacios coherentes. Usa StyLua, el formateador de Lua más popular.',
         'faq' => [
-            ['question' => '¿Qué versiones de Lua se admiten?', 'answer' => 'Lua 5.1 a 5.4 y Luau (Roblox).'],
-            ['question' => '¿Se sube mi código?', 'answer' => 'No. StyLua se ejecuta en tu navegador como WebAssembly y el código no sale de tu dispositivo.'],
+            [
+                'question' => '¿Qué versiones de Lua se admiten?',
+                'answer' => 'Lua 5.1 a 5.4 y Luau (Roblox).',
+            ],
+            [
+                'question' => '¿Se sube mi código?',
+                'answer' => 'No. StyLua se ejecuta en tu navegador como WebAssembly y el código no sale de tu dispositivo.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No se pudo formatear el Lua',
@@ -489,8 +690,14 @@ return [
         'title' => 'Conversor de JSON a JSONL (JSON Lines) en línea',
         'description' => 'Convierte un array JSON en JSON Lines, un objeto por línea, o JSONL de nuevo en un array JSON.',
         'faq' => [
-            ['question' => '¿Qué es JSONL?', 'answer' => 'JSON Lines es un formato de texto con un valor JSON por línea. Se usa en logs, exportaciones de datos y conjuntos de datos de aprendizaje automático porque se puede leer línea a línea.'],
-            ['question' => '¿Y si mi JSON no es un array?', 'answer' => 'Un objeto único se convierte en una sola línea.'],
+            [
+                'question' => '¿Qué es JSONL?',
+                'answer' => 'JSON Lines es un formato de texto con un valor JSON por línea. Se usa en logs, exportaciones de datos y conjuntos de datos de aprendizaje automático porque se puede leer línea a línea.',
+            ],
+            [
+                'question' => '¿Y si mi JSON no es un array?',
+                'answer' => 'Un objeto único se convierte en una sola línea.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON no válido',
@@ -504,8 +711,14 @@ return [
         'title' => 'Conversor de TOML a JSON en línea',
         'description' => 'Convierte archivos de configuración TOML a JSON. Admite tablas, arrays de tablas y fechas.',
         'faq' => [
-            ['question' => '¿Cómo se convierten las fechas de TOML?', 'answer' => 'Las fechas y horas pasan a cadenas ISO 8601, porque JSON no tiene tipo fecha.'],
-            ['question' => '¿Se sube mi archivo?', 'answer' => 'No. La conversión se hace en tu navegador.'],
+            [
+                'question' => '¿Cómo se convierten las fechas de TOML?',
+                'answer' => 'Las fechas y horas pasan a cadenas ISO 8601, porque JSON no tiene tipo fecha.',
+            ],
+            [
+                'question' => '¿Se sube mi archivo?',
+                'answer' => 'No. La conversión se hace en tu navegador.',
+            ],
         ],
         'labels' => [
             'invalid' => 'TOML no válido',
@@ -518,8 +731,14 @@ return [
         'title' => 'Conversor de JSON a TOML en línea',
         'description' => 'Convierte JSON a TOML para archivos de configuración. Los objetos anidados se convierten en tablas.',
         'faq' => [
-            ['question' => '¿Qué pasa con los valores null?', 'answer' => 'TOML no tiene null, así que las claves con valor null se omiten.'],
-            ['question' => '¿Por qué el JSON debe ser un objeto?', 'answer' => 'Un documento TOML siempre es una tabla de claves, así que el nivel superior del JSON debe ser un objeto, no un array ni un valor suelto.'],
+            [
+                'question' => '¿Qué pasa con los valores null?',
+                'answer' => 'TOML no tiene null, así que las claves con valor null se omiten.',
+            ],
+            [
+                'question' => '¿Por qué el JSON debe ser un objeto?',
+                'answer' => 'Un documento TOML siempre es una tabla de claves, así que el nivel superior del JSON debe ser un objeto, no un array ni un valor suelto.',
+            ],
         ],
         'labels' => [
             'invalid' => 'JSON no válido',
@@ -534,8 +753,14 @@ return [
         'title' => 'Conversor de HTML a JSX para React',
         'description' => 'Convierte HTML a JSX para React: className, htmlFor, objetos de estilo, atributos en camelCase y etiquetas autocerradas.',
         'faq' => [
-            ['question' => '¿Qué cambia?', 'answer' => 'class pasa a className, for a htmlFor, los estilos en línea a objetos, atributos como tabindex a camelCase, las etiquetas vacías se autocierran y los comentarios pasan a comentarios JSX.'],
-            ['question' => '¿Se ejecuta el HTML?', 'answer' => 'No. Se analiza en una plantilla inerte, así que los scripts y manejadores de eventos nunca se ejecutan.'],
+            [
+                'question' => '¿Qué cambia?',
+                'answer' => 'class pasa a className, for a htmlFor, los estilos en línea a objetos, atributos como tabindex a camelCase, las etiquetas vacías se autocierran y los comentarios pasan a comentarios JSX.',
+            ],
+            [
+                'question' => '¿Se ejecuta el HTML?',
+                'answer' => 'No. Se analiza en una plantilla inerte, así que los scripts y manejadores de eventos nunca se ejecutan.',
+            ],
         ],
     ],
 
@@ -544,8 +769,14 @@ return [
         'title' => 'Generador de tablas Markdown desde Excel o CSV',
         'description' => 'Pega celdas de Excel, Google Sheets o CSV y obtén una tabla Markdown bien alineada.',
         'faq' => [
-            ['question' => '¿Dónde funciona la tabla?', 'answer' => 'En GitHub, GitLab, Notion, Obsidian y cualquier sitio que admita tablas de GitHub Flavored Markdown.'],
-            ['question' => '¿Qué pasa con el carácter | en mis celdas?', 'answer' => 'Se escapa como \\| para no romper la tabla.'],
+            [
+                'question' => '¿Dónde funciona la tabla?',
+                'answer' => 'En GitHub, GitLab, Notion, Obsidian y cualquier sitio que admita tablas de GitHub Flavored Markdown.',
+            ],
+            [
+                'question' => '¿Qué pasa con el carácter | en mis celdas?',
+                'answer' => 'Se escapa como \\| para no romper la tabla.',
+            ],
         ],
         'labels' => [
             'empty' => 'No se encontraron filas',
@@ -558,8 +789,14 @@ return [
         'title' => 'Generador de tablas LaTeX desde Excel o CSV',
         'description' => 'Pega celdas de una hoja de cálculo o CSV y obtén un tabular de LaTeX con los caracteres especiales escapados.',
         'faq' => [
-            ['question' => '¿Se tratan los caracteres especiales?', 'answer' => 'Sí. Caracteres como &, %, $, # y _ se escapan para que la tabla compile.'],
-            ['question' => '¿Puedo quitar los bordes?', 'answer' => 'Sí. Desactiva Bordes para una tabla limpia con una línea bajo el encabezado.'],
+            [
+                'question' => '¿Se tratan los caracteres especiales?',
+                'answer' => 'Sí. Caracteres como &, %, $, # y _ se escapan para que la tabla compile.',
+            ],
+            [
+                'question' => '¿Puedo quitar los bordes?',
+                'answer' => 'Sí. Desactiva Bordes para una tabla limpia con una línea bajo el encabezado.',
+            ],
         ],
         'labels' => [
             'empty' => 'No se encontraron filas',
@@ -572,8 +809,14 @@ return [
         'title' => 'Conversor de pulgadas a píxeles (y de píxeles a pulgadas)',
         'description' => 'Convierte pulgadas a píxeles y viceversa con cualquier PPP, para pantallas, impresión y tamaños de imagen.',
         'faq' => [
-            ['question' => '¿Qué PPP debo usar?', 'answer' => '96 para CSS y la mayoría de pantallas, 72 para Mac antiguos y algunas herramientas de diseño, y 300 para impresión.'],
-            ['question' => '¿Puedo convertir varios valores?', 'answer' => 'Sí. Escribe un valor por línea.'],
+            [
+                'question' => '¿Qué PPP debo usar?',
+                'answer' => '96 para CSS y la mayoría de pantallas, 72 para Mac antiguos y algunas herramientas de diseño, y 300 para impresión.',
+            ],
+            [
+                'question' => '¿Puedo convertir varios valores?',
+                'answer' => 'Sí. Escribe un valor por línea.',
+            ],
         ],
         'labels' => [
             'invalid_dpi' => 'Los PPP deben ser mayores que 0',
@@ -586,8 +829,14 @@ return [
         'title' => 'Conversor de números romanos y fechas para tatuajes',
         'description' => 'Convierte números a números romanos y al revés, y pasa fechas a números romanos para tatuajes y grabados.',
         'faq' => [
-            ['question' => '¿Cómo escribo una fecha en números romanos?', 'answer' => 'Escríbela con puntos, barras o guiones, como 25.12.2020. Cada parte se convierte y se mantienen los separadores: XXV.XII.MMXX.'],
-            ['question' => '¿Cuál es el número más grande?', 'answer' => '3999 (MMMCMXCIX), el mayor número en números romanos estándar.'],
+            [
+                'question' => '¿Cómo escribo una fecha en números romanos?',
+                'answer' => 'Escríbela con puntos, barras o guiones, como 25.12.2020. Cada parte se convierte y se mantienen los separadores: XXV.XII.MMXX.',
+            ],
+            [
+                'question' => '¿Cuál es el número más grande?',
+                'answer' => '3999 (MMMCMXCIX), el mayor número en números romanos estándar.',
+            ],
         ],
         'labels' => [
             'range' => ':value está fuera de rango. Los números romanos van de 1 a 3999.',
@@ -600,8 +849,14 @@ return [
         'title' => 'Calculadora de velocidad de reproducción para vídeos y podcasts',
         'description' => 'Descubre cuánto dura un vídeo, curso o podcast a 1,25×, 1,5×, 2× o cualquier otra velocidad.',
         'faq' => [
-            ['question' => '¿Qué formatos de tiempo puedo usar?', 'answer' => '1:23:45, 23:45, un número de segundos o 1h 20m 30s.'],
-            ['question' => '¿Puedo calcular una lista de reproducción?', 'answer' => 'Escribe una duración por línea para ver cada una a la nueva velocidad.'],
+            [
+                'question' => '¿Qué formatos de tiempo puedo usar?',
+                'answer' => '1:23:45, 23:45, un número de segundos o 1h 20m 30s.',
+            ],
+            [
+                'question' => '¿Puedo calcular una lista de reproducción?',
+                'answer' => 'Escribe una duración por línea para ver cada una a la nueva velocidad.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es una duración: :value',
@@ -615,8 +870,14 @@ return [
         'title' => 'Conversor de cadenas JSON multilínea: escapa texto para JSON',
         'description' => 'Convierte texto de varias líneas en una cadena JSON con \\n y comillas escapadas, o una cadena JSON de nuevo en texto.',
         'faq' => [
-            ['question' => '¿Por qué una cadena JSON no puede tener varias líneas?', 'answer' => 'JSON no permite saltos de línea en las cadenas. Deben escribirse como \\n, y las comillas como \\".'],
-            ['question' => '¿Puedo convertir al revés?', 'answer' => 'Sí. Elige Decodificar, o pulsa Intercambiar, para volver a texto normal.'],
+            [
+                'question' => '¿Por qué una cadena JSON no puede tener varias líneas?',
+                'answer' => 'JSON no permite saltos de línea en las cadenas. Deben escribirse como \\n, y las comillas como \\".',
+            ],
+            [
+                'question' => '¿Puedo convertir al revés?',
+                'answer' => 'Sí. Elige Decodificar, o pulsa Intercambiar, para volver a texto normal.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es una cadena JSON válida',
@@ -628,8 +889,14 @@ return [
         'title' => 'Convierte varias líneas en una sola en línea',
         'description' => 'Une varias líneas en una sola con un espacio, una coma o cualquier separador.',
         'faq' => [
-            ['question' => '¿Puedo crear una lista separada por comas?', 'answer' => 'Sí. Elige Coma o Coma + espacio como separador.'],
-            ['question' => '¿Qué hace Recortar líneas?', 'answer' => 'Quita los espacios al principio y al final de cada línea y elimina las líneas vacías.'],
+            [
+                'question' => '¿Puedo crear una lista separada por comas?',
+                'answer' => 'Sí. Elige Coma o Coma + espacio como separador.',
+            ],
+            [
+                'question' => '¿Qué hace Recortar líneas?',
+                'answer' => 'Quita los espacios al principio y al final de cada línea y elimina las líneas vacías.',
+            ],
         ],
     ],
 
@@ -638,8 +905,14 @@ return [
         'title' => 'Generador de letra pequeña: ᴛᴇxᴛᴏ, superíndice y subíndice',
         'description' => 'Crea texto pequeño con versalitas, superíndices y subíndices que puedes pegar en cualquier sitio.',
         'faq' => [
-            ['question' => '¿Por qué algunas letras no cambian?', 'answer' => 'Unicode no tiene una versión pequeña de cada letra, sobre todo en subíndice. Esas letras se mantienen igual.'],
-            ['question' => '¿Dónde puedo usarlo?', 'answer' => 'En biografías de redes sociales, nombres de usuario, chats y documentos. Es texto Unicode, no una fuente.'],
+            [
+                'question' => '¿Por qué algunas letras no cambian?',
+                'answer' => 'Unicode no tiene una versión pequeña de cada letra, sobre todo en subíndice. Esas letras se mantienen igual.',
+            ],
+            [
+                'question' => '¿Dónde puedo usarlo?',
+                'answer' => 'En biografías de redes sociales, nombres de usuario, chats y documentos. Es texto Unicode, no una fuente.',
+            ],
         ],
         'labels' => [
             'small_caps' => 'Versalitas',
@@ -653,8 +926,14 @@ return [
         'title' => 'Generador de texto vertical: escribe de arriba abajo',
         'description' => 'Escribe texto en vertical, de arriba abajo. Cada línea es una columna, de izquierda a derecha o al revés.',
         'faq' => [
-            ['question' => '¿Cómo hago varias columnas?', 'answer' => 'Escribe cada columna en una línea distinta.'],
-            ['question' => '¿Funciona con japonés y chino?', 'answer' => 'Sí. Elige De derecha a izquierda para la disposición vertical tradicional.'],
+            [
+                'question' => '¿Cómo hago varias columnas?',
+                'answer' => 'Escribe cada columna en una línea distinta.',
+            ],
+            [
+                'question' => '¿Funciona con japonés y chino?',
+                'answer' => 'Sí. Elige De derecha a izquierda para la disposición vertical tradicional.',
+            ],
         ],
     ],
 
@@ -663,8 +942,14 @@ return [
         'title' => 'Generador de texto glitch: texto Zalgo terrorífico',
         'description' => 'Convierte texto en texto glitch (Zalgo) con marcas Unicode apiladas. Cópialo y pégalo donde quieras.',
         'faq' => [
-            ['question' => '¿Cómo funciona el texto glitch?', 'answer' => 'Se añaden marcas combinables de Unicode encima, a través y debajo de cada letra. Se apilan y se salen de la línea.'],
-            ['question' => '¿Se verá en todas partes?', 'answer' => 'La mayoría de apps lo muestran, pero algunos sitios limitan o eliminan estas marcas. Usa la intensidad Baja para mejores resultados.'],
+            [
+                'question' => '¿Cómo funciona el texto glitch?',
+                'answer' => 'Se añaden marcas combinables de Unicode encima, a través y debajo de cada letra. Se apilan y se salen de la línea.',
+            ],
+            [
+                'question' => '¿Se verá en todas partes?',
+                'answer' => 'La mayoría de apps lo muestran, pero algunos sitios limitan o eliminan estas marcas. Usa la intensidad Baja para mejores resultados.',
+            ],
         ],
     ],
 
@@ -673,8 +958,14 @@ return [
         'title' => 'Calculadora de legibilidad Flesch-Kincaid',
         'description' => 'Obtén la puntuación Flesch Reading Ease y el nivel Flesch-Kincaid de un texto en inglés.',
         'faq' => [
-            ['question' => '¿Qué es una buena puntuación?', 'answer' => 'Para el público general, apunta a una facilidad de lectura de 60 o más, o un nivel de 8 o menos.'],
-            ['question' => '¿Funciona en otros idiomas?', 'answer' => 'Las fórmulas se crearon para el inglés. Los resultados en otros idiomas no son fiables.'],
+            [
+                'question' => '¿Qué es una buena puntuación?',
+                'answer' => 'Para el público general, apunta a una facilidad de lectura de 60 o más, o un nivel de 8 o menos.',
+            ],
+            [
+                'question' => '¿Funciona en otros idiomas?',
+                'answer' => 'Las fórmulas se crearon para el inglés. Los resultados en otros idiomas no son fiables.',
+            ],
         ],
         'labels' => [
             'no_words' => 'Escribe un texto en inglés',
@@ -700,8 +991,14 @@ return [
         'title' => 'Generador de colores aleatorios: HEX, RGB y HSL',
         'description' => 'Genera colores aleatorios en HEX, RGB o HSL, de cualquier tipo o solo pastel, vivos u oscuros.',
         'faq' => [
-            ['question' => '¿Cómo se eligen los colores?', 'answer' => 'El tono, la saturación y la luminosidad se eligen al azar dentro del rango del tono elegido.'],
-            ['question' => '¿Puedo copiar un color?', 'answer' => 'Sí. Haz clic en una muestra para copiar su valor.'],
+            [
+                'question' => '¿Cómo se eligen los colores?',
+                'answer' => 'El tono, la saturación y la luminosidad se eligen al azar dentro del rango del tono elegido.',
+            ],
+            [
+                'question' => '¿Puedo copiar un color?',
+                'answer' => 'Sí. Haz clic en una muestra para copiar su valor.',
+            ],
         ],
     ],
 
@@ -710,8 +1007,14 @@ return [
         'title' => 'Generador de contraseñas memorables: frases de paso aleatorias',
         'description' => 'Crea contraseñas seguras con palabras aleatorias, fáciles de recordar y de escribir.',
         'faq' => [
-            ['question' => '¿Son seguras estas contraseñas?', 'answer' => 'Sí, si son lo bastante largas. Cada palabra añade unos 8,8 bits de aleatoriedad; 5 palabras con un número dan unos 51 bits. Usa 6 o más palabras para cuentas importantes.'],
-            ['question' => '¿Se envían las contraseñas a algún sitio?', 'answer' => 'No. Se crean en tu navegador con su generador seguro de números aleatorios.'],
+            [
+                'question' => '¿Son seguras estas contraseñas?',
+                'answer' => 'Sí, si son lo bastante largas. Cada palabra añade unos 8,8 bits de aleatoriedad; 5 palabras con un número dan unos 51 bits. Usa 6 o más palabras para cuentas importantes.',
+            ],
+            [
+                'question' => '¿Se envían las contraseñas a algún sitio?',
+                'answer' => 'No. Se crean en tu navegador con su generador seguro de números aleatorios.',
+            ],
         ],
         'labels' => [
             'strength' => 'Cada contraseña tiene unos :bits bits de aleatoriedad.',
@@ -723,8 +1026,14 @@ return [
         'title' => 'Generador de nombres de usuario para juegos y Twitch',
         'description' => 'Genera nombres de usuario únicos para juegos, Twitch, redes sociales o cuentas de prueba.',
         'faq' => [
-            ['question' => '¿Cómo se crean los nombres?', 'answer' => 'Se combinan un adjetivo y un sustantivo aleatorios en inglés, con un número opcional para hacerlos más únicos.'],
-            ['question' => '¿Están disponibles estos nombres?', 'answer' => 'Son aleatorios, así que compruébalo en el sitio donde quieras usarlos.'],
+            [
+                'question' => '¿Cómo se crean los nombres?',
+                'answer' => 'Se combinan un adjetivo y un sustantivo aleatorios en inglés, con un número opcional para hacerlos más únicos.',
+            ],
+            [
+                'question' => '¿Están disponibles estos nombres?',
+                'answer' => 'Son aleatorios, así que compruébalo en el sitio donde quieras usarlos.',
+            ],
         ],
     ],
 
@@ -733,8 +1042,14 @@ return [
         'title' => 'Generador de sí o no: decide al azar',
         'description' => '¿No te decides? Obtén un sí o un no al azar, con "quizás" como opción.',
         'faq' => [
-            ['question' => '¿La respuesta es realmente aleatoria?', 'answer' => 'Sí. Cada respuesta es igual de probable y se elige con el generador seguro de tu navegador.'],
-            ['question' => '¿Puede decir quizás?', 'answer' => 'Sí. Activa Incluir "Quizás".'],
+            [
+                'question' => '¿La respuesta es realmente aleatoria?',
+                'answer' => 'Sí. Cada respuesta es igual de probable y se elige con el generador seguro de tu navegador.',
+            ],
+            [
+                'question' => '¿Puede decir quizás?',
+                'answer' => 'Sí. Activa Incluir "Quizás".',
+            ],
         ],
         'labels' => [
             'yes' => 'Sí',
@@ -748,8 +1063,14 @@ return [
         'title' => 'Generador de verdad o reto: preguntas y retos al azar',
         'description' => 'Obtén preguntas de verdad y retos al azar para fiestas y noches de juegos. Aptos para toda la familia.',
         'faq' => [
-            ['question' => '¿Son aptos para toda la familia?', 'answer' => 'Sí. Todas las preguntas y retos son adecuados para amigos y familia.'],
-            ['question' => '¿En qué idioma están?', 'answer' => 'Las preguntas y los retos están en inglés.'],
+            [
+                'question' => '¿Son aptos para toda la familia?',
+                'answer' => 'Sí. Todas las preguntas y retos son adecuados para amigos y familia.',
+            ],
+            [
+                'question' => '¿En qué idioma están?',
+                'answer' => 'Las preguntas y los retos están en inglés.',
+            ],
         ],
         'labels' => [
             'truth' => 'Verdad',
@@ -762,8 +1083,14 @@ return [
         'title' => 'Generador de trabalenguas aleatorios en inglés',
         'description' => 'Obtén un trabalenguas clásico en inglés para practicar la pronunciación o retar a tus amigos.',
         'faq' => [
-            ['question' => '¿Cómo debo usarlos?', 'answer' => 'Di cada uno tres veces, cada vez más rápido. Son ideales para practicar la dicción.'],
-            ['question' => '¿En qué idioma están?', 'answer' => 'Son trabalenguas clásicos en inglés.'],
+            [
+                'question' => '¿Cómo debo usarlos?',
+                'answer' => 'Di cada uno tres veces, cada vez más rápido. Son ideales para practicar la dicción.',
+            ],
+            [
+                'question' => '¿En qué idioma están?',
+                'answer' => 'Son trabalenguas clásicos en inglés.',
+            ],
         ],
     ],
 
@@ -772,8 +1099,14 @@ return [
         'title' => 'Generador de proverbios ingleses aleatorios',
         'description' => 'Obtén un proverbio tradicional inglés al azar como inspiración, lección o idea para escribir.',
         'faq' => [
-            ['question' => '¿De dónde salen los proverbios?', 'answer' => 'Son refranes tradicionales ingleses muy conocidos.'],
-            ['question' => '¿Puedo obtener otro?', 'answer' => 'Sí. Haz clic en Generar.'],
+            [
+                'question' => '¿De dónde salen los proverbios?',
+                'answer' => 'Son refranes tradicionales ingleses muy conocidos.',
+            ],
+            [
+                'question' => '¿Puedo obtener otro?',
+                'answer' => 'Sí. Haz clic en Generar.',
+            ],
         ],
     ],
 
@@ -782,8 +1115,14 @@ return [
         'title' => 'Preguntas de cultura general aleatorias con respuestas',
         'description' => 'Obtén preguntas de cultura general con respuestas para concursos y noches de juegos.',
         'faq' => [
-            ['question' => '¿Qué temas incluye?', 'answer' => 'Ciencia, geografía, naturaleza, el cuerpo humano, números y más.'],
-            ['question' => '¿En qué idioma están?', 'answer' => 'Las preguntas están en inglés.'],
+            [
+                'question' => '¿Qué temas incluye?',
+                'answer' => 'Ciencia, geografía, naturaleza, el cuerpo humano, números y más.',
+            ],
+            [
+                'question' => '¿En qué idioma están?',
+                'answer' => 'Las preguntas están en inglés.',
+            ],
         ],
         'labels' => [
             'question' => 'Pregunta',
@@ -796,8 +1135,14 @@ return [
         'title' => 'Generador de palabras aleatorias: inglés, francés y español',
         'description' => 'Obtén sustantivos, adjetivos o verbos en inglés, o palabras en francés y español con su significado.',
         'faq' => [
-            ['question' => '¿Para qué sirven las palabras aleatorias?', 'answer' => 'Ideas para dibujar o escribir, juegos de palabras, nombres y práctica de idiomas.'],
-            ['question' => '¿Las palabras en francés y español tienen traducción?', 'answer' => 'Sí. Cada una muestra su significado en inglés entre paréntesis.'],
+            [
+                'question' => '¿Para qué sirven las palabras aleatorias?',
+                'answer' => 'Ideas para dibujar o escribir, juegos de palabras, nombres y práctica de idiomas.',
+            ],
+            [
+                'question' => '¿Las palabras en francés y español tienen traducción?',
+                'answer' => 'Sí. Cada una muestra su significado en inglés entre paréntesis.',
+            ],
         ],
     ],
 
@@ -806,8 +1151,14 @@ return [
         'title' => 'Generador de nombres japoneses con kanji',
         'description' => 'Obtén nombres japoneses al azar en kanji con su lectura en romaji, con apellidos y nombres comunes.',
         'faq' => [
-            ['question' => '¿Son nombres japoneses reales?', 'answer' => 'Sí. Combinan apellidos japoneses comunes y nombres populares.'],
-            ['question' => '¿Por qué va primero el apellido?', 'answer' => 'En japonés el apellido va primero. El romaji entre paréntesis usa el orden nombre-apellido habitual en occidente.'],
+            [
+                'question' => '¿Son nombres japoneses reales?',
+                'answer' => 'Sí. Combinan apellidos japoneses comunes y nombres populares.',
+            ],
+            [
+                'question' => '¿Por qué va primero el apellido?',
+                'answer' => 'En japonés el apellido va primero. El romaji entre paréntesis usa el orden nombre-apellido habitual en occidente.',
+            ],
         ],
     ],
 
@@ -816,8 +1167,14 @@ return [
         'title' => 'Generador de nombres de fantasía: enanos, magos, vampiros y D&D',
         'description' => 'Crea nombres para personajes de fantasía: elfos, enanos, magos, vampiros, dracónidos, tiflin, dioses y más.',
         'faq' => [
-            ['question' => '¿Los nombres son únicos?', 'answer' => 'Se forman a partir de sílabas y títulos, así que obtienes muchas combinaciones nuevas.'],
-            ['question' => '¿Puedo usarlos en mi juego o libro?', 'answer' => 'Sí. Son generados, úsalos como quieras.'],
+            [
+                'question' => '¿Los nombres son únicos?',
+                'answer' => 'Se forman a partir de sílabas y títulos, así que obtienes muchas combinaciones nuevas.',
+            ],
+            [
+                'question' => '¿Puedo usarlos en mi juego o libro?',
+                'answer' => 'Sí. Son generados, úsalos como quieras.',
+            ],
         ],
     ],
 
@@ -826,8 +1183,14 @@ return [
         'title' => 'Generador de nombres de pueblos, reinos y escuelas de fantasía',
         'description' => 'Genera nombres de pueblos, reinos, parajes, escuelas de magia y escuelas, además de ideas de ambientación.',
         'faq' => [
-            ['question' => '¿Qué es una ambientación?', 'answer' => 'Una idea de una línea sobre dónde ocurre una historia, como una ciudad flotante donde no llueve desde hace cien años.'],
-            ['question' => '¿Puedo usar los nombres en mi juego o libro?', 'answer' => 'Sí. Son generados, úsalos como quieras.'],
+            [
+                'question' => '¿Qué es una ambientación?',
+                'answer' => 'Una idea de una línea sobre dónde ocurre una historia, como una ciudad flotante donde no llueve desde hace cien años.',
+            ],
+            [
+                'question' => '¿Puedo usar los nombres en mi juego o libro?',
+                'answer' => 'Sí. Son generados, úsalos como quieras.',
+            ],
         ],
     ],
 
@@ -836,8 +1199,14 @@ return [
         'title' => 'Generador de títulos de libros: fantasía, misterio, romance y ciencia ficción',
         'description' => 'Obtén ideas de títulos para historias de fantasía, misterio, romance, ciencia ficción y suspense.',
         'faq' => [
-            ['question' => '¿Son títulos de libros reales?', 'answer' => 'No. Se crean con plantillas, aunque un título corto puede coincidir con un libro existente.'],
-            ['question' => '¿Puedo elegir el género?', 'answer' => 'Sí, o elige Cualquiera para una mezcla.'],
+            [
+                'question' => '¿Son títulos de libros reales?',
+                'answer' => 'No. Se crean con plantillas, aunque un título corto puede coincidir con un libro existente.',
+            ],
+            [
+                'question' => '¿Puedo elegir el género?',
+                'answer' => 'Sí, o elige Cualquiera para una mezcla.',
+            ],
         ],
     ],
 
@@ -846,8 +1215,14 @@ return [
         'title' => 'Generador de ideas de disfraces de Halloween',
         'description' => 'Obtén ideas de disfraces de Halloween al azar para una persona o un grupo.',
         'faq' => [
-            ['question' => '¿Qué tipo de ideas da?', 'answer' => 'Un giro y un personaje clásico, como un vampiro disco o una momia dormilona.'],
-            ['question' => '¿Tiene disfraces de grupo?', 'answer' => 'Sí. Activa Disfraz de grupo para ideas para amigos y familias.'],
+            [
+                'question' => '¿Qué tipo de ideas da?',
+                'answer' => 'Un giro y un personaje clásico, como un vampiro disco o una momia dormilona.',
+            ],
+            [
+                'question' => '¿Tiene disfraces de grupo?',
+                'answer' => 'Sí. Activa Disfraz de grupo para ideas para amigos y familias.',
+            ],
         ],
     ],
 
@@ -856,8 +1231,14 @@ return [
         'title' => 'Generador de deportes aleatorios',
         'description' => 'Elige deportes al azar para juegos, clases de educación física, dibujos o probar algo nuevo.',
         'faq' => [
-            ['question' => '¿Cuántos deportes hay?', 'answer' => 'Más de 60, del tiro con arco al yoga.'],
-            ['question' => '¿Puede elegir sin repetir?', 'answer' => 'Sí. Cada lista nunca repite un deporte.'],
+            [
+                'question' => '¿Cuántos deportes hay?',
+                'answer' => 'Más de 60, del tiro con arco al yoga.',
+            ],
+            [
+                'question' => '¿Puede elegir sin repetir?',
+                'answer' => 'Sí. Cada lista nunca repite un deporte.',
+            ],
         ],
     ],
 
@@ -866,8 +1247,14 @@ return [
         'title' => 'Conversor de longitud: metros, pies, pulgadas, millas y más',
         'description' => 'Convierte longitudes métricas e imperiales: milímetros, centímetros, metros, kilómetros, pulgadas, pies, yardas, millas y millas náuticas.',
         'faq' => [
-            ['question' => '¿Cuántos centímetros tiene una pulgada?', 'answer' => 'Exactamente 2,54. La pulgada se define como 25,4 mm desde 1959.'],
-            ['question' => '¿Puedo mezclar unidades en una lista?', 'answer' => 'Sí. Escribe una unidad tras el número, como 6 ft o 12 in, y esa línea se convierte desde esa unidad.'],
+            [
+                'question' => '¿Cuántos centímetros tiene una pulgada?',
+                'answer' => 'Exactamente 2,54. La pulgada se define como 25,4 mm desde 1959.',
+            ],
+            [
+                'question' => '¿Puedo mezclar unidades en una lista?',
+                'answer' => 'Sí. Escribe una unidad tras el número, como 6 ft o 12 in, y esa línea se convierte desde esa unidad.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -881,8 +1268,14 @@ return [
         'title' => 'Conversor de peso: kilogramos, libras, onzas, stones y más',
         'description' => 'Convierte peso y masa entre gramos, kilogramos, toneladas, onzas, libras, stones, toneladas de EE. UU. y del R. U. y quilates.',
         'faq' => [
-            ['question' => '¿Cuántas libras tiene un kilogramo?', 'answer' => 'Unas 2,2046. Una libra es exactamente 0,45359237 kg.'],
-            ['question' => '¿Qué diferencia hay entre la tonelada corta y la larga?', 'answer' => 'La tonelada corta (EE. UU.) son 2000 lb, unos 907 kg. La larga (R. U.) son 2240 lb, unos 1016 kg. La tonelada métrica son 1000 kg.'],
+            [
+                'question' => '¿Cuántas libras tiene un kilogramo?',
+                'answer' => 'Unas 2,2046. Una libra es exactamente 0,45359237 kg.',
+            ],
+            [
+                'question' => '¿Qué diferencia hay entre la tonelada corta y la larga?',
+                'answer' => 'La tonelada corta (EE. UU.) son 2000 lb, unos 907 kg. La larga (R. U.) son 2240 lb, unos 1016 kg. La tonelada métrica son 1000 kg.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -896,8 +1289,14 @@ return [
         'title' => 'Conversor de volumen: litros, galones, tazas, onzas líquidas y más',
         'description' => 'Convierte volúmenes de líquidos y de cocina entre mililitros, litros, metros cúbicos, cucharaditas, cucharadas, tazas, pintas, cuartos y galones de EE. UU. o del R. U.',
         'faq' => [
-            ['question' => '¿Son iguales los galones de EE. UU. y del R. U.?', 'answer' => 'No. El galón estadounidense son unos 3,785 L y el imperial unos 4,546 L. Las pintas y las onzas líquidas también difieren.'],
-            ['question' => '¿Qué taza se usa?', 'answer' => 'La taza estadounidense, 1/16 de galón de EE. UU., unos 236,6 mL.'],
+            [
+                'question' => '¿Son iguales los galones de EE. UU. y del R. U.?',
+                'answer' => 'No. El galón estadounidense son unos 3,785 L y el imperial unos 4,546 L. Las pintas y las onzas líquidas también difieren.',
+            ],
+            [
+                'question' => '¿Qué taza se usa?',
+                'answer' => 'La taza estadounidense, 1/16 de galón de EE. UU., unos 236,6 mL.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -911,8 +1310,14 @@ return [
         'title' => 'Conversor de área: metros cuadrados, pies cuadrados, acres, hectáreas y más',
         'description' => 'Convierte superficies entre milímetros, centímetros, metros y kilómetros cuadrados, hectáreas, pulgadas, pies, yardas y millas cuadradas, y acres.',
         'faq' => [
-            ['question' => '¿Cuántos pies cuadrados tiene un metro cuadrado?', 'answer' => 'Unos 10,764.'],
-            ['question' => '¿Cuánto mide un acre?', 'answer' => '43 560 pies cuadrados, unos 4047 m² o 0,405 hectáreas.'],
+            [
+                'question' => '¿Cuántos pies cuadrados tiene un metro cuadrado?',
+                'answer' => 'Unos 10,764.',
+            ],
+            [
+                'question' => '¿Cuánto mide un acre?',
+                'answer' => '43 560 pies cuadrados, unos 4047 m² o 0,405 hectáreas.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -926,8 +1331,14 @@ return [
         'title' => 'Conversor de unidades de tiempo: segundos, minutos, horas, días, años y más',
         'description' => 'Convierte duraciones entre nanosegundos, milisegundos, segundos, minutos, horas, días, semanas, meses, años, décadas y siglos.',
         'faq' => [
-            ['question' => '¿Cuánto dura un mes o un año aquí?', 'answer' => 'Un año gregoriano medio de 365,2425 días, y un mes de la doceava parte, unos 30,44 días. Usa días para periodos exactos del calendario.'],
-            ['question' => '¿Puedo convertir una marca de tiempo en una fecha?', 'answer' => 'Para eso usa el Conversor de marcas de tiempo Unix. Esta herramienta convierte duraciones.'],
+            [
+                'question' => '¿Cuánto dura un mes o un año aquí?',
+                'answer' => 'Un año gregoriano medio de 365,2425 días, y un mes de la doceava parte, unos 30,44 días. Usa días para periodos exactos del calendario.',
+            ],
+            [
+                'question' => '¿Puedo convertir una marca de tiempo en una fecha?',
+                'answer' => 'Para eso usa el Conversor de marcas de tiempo Unix. Esta herramienta convierte duraciones.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -941,8 +1352,14 @@ return [
         'title' => 'Conversor de temperatura: Celsius, Fahrenheit, Kelvin y Rankine',
         'description' => 'Convierte temperaturas entre Celsius, Fahrenheit, Kelvin y Rankine.',
         'faq' => [
-            ['question' => '¿Cuál es la fórmula de Celsius a Fahrenheit?', 'answer' => '°F = °C × 9/5 + 32. Por ejemplo, 20 °C son 68 °F.'],
-            ['question' => '¿Puedo convertir temperaturas negativas?', 'answer' => 'Sí. Escribe un signo menos, como -40. A -40 las escalas Celsius y Fahrenheit coinciden.'],
+            [
+                'question' => '¿Cuál es la fórmula de Celsius a Fahrenheit?',
+                'answer' => '°F = °C × 9/5 + 32. Por ejemplo, 20 °C son 68 °F.',
+            ],
+            [
+                'question' => '¿Puedo convertir temperaturas negativas?',
+                'answer' => 'Sí. Escribe un signo menos, como -40. A -40 las escalas Celsius y Fahrenheit coinciden.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -956,8 +1373,14 @@ return [
         'title' => 'Conversor de velocidad: km/h, mph, m/s, nudos y Mach',
         'description' => 'Convierte velocidades entre metros por segundo, kilómetros por hora, millas por hora, nudos, pies por segundo y Mach.',
         'faq' => [
-            ['question' => '¿Cómo paso de km/h a mph?', 'answer' => 'Divide entre 1,609344. Por ejemplo, 100 km/h son unas 62,14 mph.'],
-            ['question' => '¿Qué velocidad es Mach 1 aquí?', 'answer' => '343 m/s, la velocidad del sonido en aire seco a 20 °C. El valor real cambia con la temperatura y la altitud.'],
+            [
+                'question' => '¿Cómo paso de km/h a mph?',
+                'answer' => 'Divide entre 1,609344. Por ejemplo, 100 km/h son unas 62,14 mph.',
+            ],
+            [
+                'question' => '¿Qué velocidad es Mach 1 aquí?',
+                'answer' => '343 m/s, la velocidad del sonido en aire seco a 20 °C. El valor real cambia con la temperatura y la altitud.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
@@ -971,13 +1394,207 @@ return [
         'title' => 'Conversor de almacenamiento: bytes, KB, MB, GB, TB y GiB',
         'description' => 'Convierte tamaños de archivos y discos entre bits, bytes, kilobytes, megabytes, gigabytes y terabytes, y sus versiones binarias KiB, MiB, GiB y TiB.',
         'faq' => [
-            ['question' => '¿Por qué mi disco de 1 TB muestra unos 931 GB?', 'answer' => 'Los fabricantes usan unidades decimales (1 TB = 10¹² bytes) y muchos sistemas muestran unidades binarias (1 TiB = 2⁴⁰ bytes). 1 TB son unos 0,909 TiB, que se muestran como «931 GB».'],
-            ['question' => '¿Qué diferencia hay entre b y B?', 'answer' => 'La b minúscula es un bit y la B mayúscula un byte, que son 8 bits. Las velocidades de red suelen darse en bits.'],
+            [
+                'question' => '¿Por qué mi disco de 1 TB muestra unos 931 GB?',
+                'answer' => 'Los fabricantes usan unidades decimales (1 TB = 10¹² bytes) y muchos sistemas muestran unidades binarias (1 TiB = 2⁴⁰ bytes). 1 TB son unos 0,909 TiB, que se muestran como «931 GB».',
+            ],
+            [
+                'question' => '¿Qué diferencia hay entre b y B?',
+                'answer' => 'La b minúscula es un bit y la B mayúscula un byte, que son 8 bits. Las velocidades de red suelen darse en bits.',
+            ],
         ],
         'labels' => [
             'invalid' => 'No es un número: :value',
             'invalid_unit' => 'Unidad desconocida: :value',
             'unknown_unit' => 'Elige las unidades de origen y destino',
+        ],
+    ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Calculadora de comisiones de Etsy',
+        'title' => 'Calculadora de comisiones de Etsy: comisiones, beneficio y precio de equilibrio',
+        'description' => 'Calcula las comisiones de publicación, transacción, procesamiento de pagos y Offsite Ads de Etsy, y consulta tu beneficio y margen en cada venta.',
+        'faq' => [
+            [
+                'question' => '¿Qué comisiones cobra Etsy por venta?',
+                'answer' => 'Una tarifa de publicación de 0,20 $, una comisión de transacción del 6,5 % sobre el precio del artículo más el envío, y una comisión de procesamiento de pagos, que en EE. UU. es del 3 % + 0,25 $. Offsite Ads añade un 12 % o un 15 % cuando un anuncio genera la venta.',
+            ],
+            [
+                'question' => '¿Qué debo introducir como mis costes?',
+                'answer' => 'Todo lo que te cuesta el artículo: materiales, embalaje y el franqueo que pagas. Deja el envío o los costes en 0 si no corresponden.',
+            ],
+            [
+                'question' => '¿Qué es el precio de equilibrio?',
+                'answer' => 'El precio de artículo más bajo con el que la venta cubre todas las comisiones de Etsy y tus costes, de modo que tu beneficio es cero.',
+            ],
+            [
+                'question' => '¿Las comisiones son siempre exactas?',
+                'answer' => 'Siguen las tarifas estándar publicadas por Etsy. Algunos países añaden una tarifa operativa regulatoria o una comisión por conversión de divisa, y el impuesto sobre las ventas no está incluido, así que revisa tu cuenta de pagos de Etsy para ver el importe final.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Precio del artículo',
+            'shipping' => 'Envío cobrado',
+            'costs' => 'Tus costes',
+        ],
+        'labels' => [
+            'order_total' => 'Total del pedido',
+            'total_fees' => 'Comisiones totales',
+            'of_order' => ':percent del pedido',
+            'costs' => 'Tus costes',
+            'profit' => 'Beneficio',
+            'margin' => 'Margen',
+            'break_even' => 'Precio de equilibrio',
+            'break_even_hint' => 'Precio mínimo sin pérdidas',
+            'listing_fee' => 'Tarifa de publicación',
+            'transaction_fee' => 'Comisión de transacción',
+            'processing_fee' => 'Procesamiento de pagos',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Calculadora de comisiones de Shopify',
+        'title' => 'Calculadora de comisiones de Shopify: comisiones de transacción y beneficio por pedido',
+        'description' => 'Calcula las comisiones de tarjeta de Shopify Payments y las comisiones de transacción de terceros en los planes Basic, Grow y Advanced, y consulta tu beneficio por pedido.',
+        'faq' => [
+            [
+                'question' => '¿Cuánto se queda Shopify por cada venta?',
+                'answer' => 'Con Shopify Payments en EE. UU., los pagos online con tarjeta cuestan un 2,9 % + 0,30 $ en Basic, un 2,7 % + 0,30 $ en Grow y un 2,5 % + 0,30 $ en Advanced.',
+            ],
+            [
+                'question' => '¿Qué es la comisión de transacción de terceros?',
+                'answer' => 'Si usas otro proveedor de pago, como PayPal, Shopify cobra un 2 % en Basic, un 1 % en Grow y un 0,6 % en Advanced, además de la comisión del propio proveedor.',
+            ],
+            [
+                'question' => '¿Incluye el precio mensual del plan?',
+                'answer' => 'No. La calculadora muestra las comisiones de cada pedido. Divide el precio mensual de tu plan entre tu número de pedidos para ver su coste por pedido.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Precio del artículo',
+            'shipping' => 'Envío cobrado',
+            'costs' => 'Tus costes',
+        ],
+        'labels' => [
+            'order_total' => 'Total del pedido',
+            'total_fees' => 'Comisiones totales',
+            'of_order' => ':percent del pedido',
+            'costs' => 'Tus costes',
+            'profit' => 'Beneficio',
+            'margin' => 'Margen',
+            'break_even' => 'Precio de equilibrio',
+            'break_even_hint' => 'Precio mínimo sin pérdidas',
+            'card_fee' => 'Comisión de tarjeta',
+            'third_party_fee' => 'Comisión de terceros',
+            'paypal_fee' => 'Comisión de PayPal',
+            'gateway_note' => 'No se incluyen las comisiones propias de tu proveedor de pago.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Calculadora de comisiones de eBay',
+        'title' => 'Calculadora de comisiones de eBay: tarifas de valor final y beneficio',
+        'description' => 'Calcula las tarifas de valor final de eBay, la tarifa por pedido y los costes de Promoted Listings, y consulta tu beneficio y tu precio de equilibrio.',
+        'faq' => [
+            [
+                'question' => '¿Cuál es la tarifa de valor final de eBay?',
+                'answer' => 'Para la mayoría de las categorías en EE. UU. es el 13,6 % del total que paga el comprador, hasta 7500 $, y el 2,35 % por encima de esa cantidad. Algunas categorías usan otras tarifas, por lo que puedes cambiar el porcentaje.',
+            ],
+            [
+                'question' => '¿Qué es la tarifa por pedido?',
+                'answer' => '0,30 $ para pedidos de 10 $ o menos y 0,40 $ para pedidos mayores.',
+            ],
+            [
+                'question' => '¿Cómo se cuentan los Promoted Listings?',
+                'answer' => 'Introduce tu tarifa de anuncio. La calculadora la aplica sobre el total del pedido, que es como se factura una venta promocionada.',
+            ],
+            [
+                'question' => '¿Se incluye el impuesto sobre las ventas?',
+                'answer' => 'No. eBay también cobra la tarifa de valor final sobre el impuesto de ventas que recauda, así que tu tarifa real puede ser algo mayor.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Precio del artículo',
+            'shipping' => 'Envío cobrado',
+            'costs' => 'Tus costes',
+        ],
+        'labels' => [
+            'order_total' => 'Total del pedido',
+            'total_fees' => 'Comisiones totales',
+            'of_order' => ':percent del pedido',
+            'costs' => 'Tus costes',
+            'profit' => 'Beneficio',
+            'margin' => 'Margen',
+            'break_even' => 'Precio de equilibrio',
+            'break_even_hint' => 'Precio mínimo sin pérdidas',
+            'final_value_fee' => 'Tarifa de valor final',
+            'per_order_fee' => 'Tarifa por pedido',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Calculadora de comisiones de PayPal',
+        'title' => 'Calculadora de comisiones de PayPal: comisiones y cuánto cobrar',
+        'description' => 'Descubre cuánto se queda PayPal de un pago, o cuánto solicitar para recibir una cantidad exacta después de comisiones.',
+        'faq' => [
+            [
+                'question' => '¿Cuánto cobra PayPal?',
+                'answer' => 'En EE. UU., los pagos con PayPal Checkout cuestan un 3,49 % + 0,49 $, los pagos con tarjeta un 2,99 % + 0,49 $ y los pagos de bienes y servicios un 2,99 %. Los pagos internacionales añaden un 1,5 %.',
+            ],
+            [
+                'question' => '¿Cómo recibo una cantidad exacta?',
+                'answer' => 'Elige "Importe a solicitar" e introduce lo que quieres recibir. La calculadora halla el importe que debes pedir para que, tras las comisiones, recibas esa cantidad.',
+            ],
+            [
+                'question' => '¿Qué tipo de pago debo elegir?',
+                'answer' => 'PayPal Checkout para pagos mediante un botón de PayPal en tu sitio web, pago con tarjeta para tarjetas cobradas a través de PayPal, y bienes y servicios para pagos que te envían desde una cuenta de PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Importe del pago',
+            'target' => 'Importe que quieres recibir',
+        ],
+        'labels' => [
+            'payment' => 'Pago',
+            'fee' => 'Comisión de PayPal',
+            'you_receive' => 'Recibes',
+            'request' => 'Importe a solicitar',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calculadora de margen de beneficio',
+        'title' => 'Calculadora de margen de beneficio: margen, recargo y precio de venta',
+        'description' => 'Calcula el beneficio, el margen y el recargo a partir del coste y el precio, o halla el precio de venta para un margen o recargo objetivo.',
+        'faq' => [
+            [
+                'question' => '¿Cuál es la diferencia entre margen y recargo (markup)?',
+                'answer' => 'El margen es el beneficio como porcentaje del precio de venta. El recargo (markup) es el beneficio como porcentaje del coste. Un artículo de 40 $ vendido por 100 $ tiene un margen del 60 % y un recargo del 150 %.',
+            ],
+            [
+                'question' => '¿Cómo calculo el precio para un margen objetivo?',
+                'answer' => 'Elige "Precio a partir del margen" e introduce el coste y el margen que quieres. El precio es coste ÷ (1 − margen).',
+            ],
+            [
+                'question' => '¿Por qué el margen no puede ser del 100 %?',
+                'answer' => 'Un margen del 100 % significa que el artículo no cuesta nada, así que ningún precio puede alcanzarlo a partir de un coste real.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Coste',
+            'price' => 'Precio de venta',
+            'margin' => 'Margen objetivo',
+            'markup' => 'Recargo objetivo (markup)',
+        ],
+        'labels' => [
+            'margin_too_high' => 'El margen debe ser inferior al 100 %',
+            'cost' => 'Coste',
+            'price' => 'Precio',
+            'profit' => 'Beneficio',
+            'margin' => 'Margen',
+            'markup' => 'Recargo (markup)',
         ],
     ],
 ];

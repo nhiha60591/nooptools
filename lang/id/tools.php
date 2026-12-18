@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Pilih satuan asal dan tujuan konversi',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Kalkulator Biaya Etsy',
+        'title' => 'Kalkulator Biaya Etsy - Biaya Etsy, Laba & Harga Titik Impas',
+        'description' => 'Hitung biaya listing, transaksi, pemrosesan pembayaran, dan Offsite Ads di Etsy, serta lihat laba dan margin Anda di setiap penjualan.',
+        'faq' => [
+            [
+                'question' => 'Biaya apa saja yang dikenakan Etsy per penjualan?',
+                'answer' => 'Biaya listing $0,20, biaya transaksi 6,5% dari harga barang plus ongkos kirim, dan biaya pemrosesan pembayaran, yaitu 3% + $0,25 di AS. Offsite Ads menambah 12% atau 15% jika penjualan berasal dari iklan.',
+            ],
+            [
+                'question' => 'Apa yang harus saya isi sebagai biaya saya?',
+                'answer' => 'Semua yang Anda keluarkan untuk barang tersebut: bahan, kemasan, dan ongkos kirim yang Anda bayar. Biarkan ongkos kirim atau biaya di angka 0 jika tidak ada.',
+            ],
+            [
+                'question' => 'Apa itu harga titik impas?',
+                'answer' => 'Harga barang terendah di mana penjualan menutup semua biaya Etsy dan biaya Anda, sehingga laba Anda nol.',
+            ],
+            [
+                'question' => 'Apakah biayanya selalu akurat?',
+                'answer' => 'Biaya mengikuti tarif standar yang dipublikasikan Etsy. Beberapa negara menambahkan biaya operasional regulasi atau biaya konversi mata uang, dan pajak penjualan tidak termasuk, jadi periksa akun pembayaran Etsy Anda untuk jumlah akhirnya.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga barang',
+            'shipping' => 'Ongkos kirim yang dikenakan',
+            'costs' => 'Biaya Anda',
+        ],
+        'labels' => [
+            'order_total' => 'Total pesanan',
+            'total_fees' => 'Total biaya',
+            'of_order' => 'Dari pesanan: :percent',
+            'costs' => 'Biaya Anda',
+            'profit' => 'Laba',
+            'margin' => 'Margin',
+            'break_even' => 'Harga titik impas',
+            'break_even_hint' => 'Harga terendah tanpa rugi',
+            'listing_fee' => 'Biaya listing',
+            'transaction_fee' => 'Biaya transaksi',
+            'processing_fee' => 'Pemrosesan pembayaran',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Kalkulator Biaya Shopify',
+        'title' => 'Kalkulator Biaya Shopify - Biaya Transaksi & Laba per Pesanan',
+        'description' => 'Hitung biaya kartu Shopify Payments dan biaya transaksi pihak ketiga pada paket Basic, Grow, dan Advanced, serta lihat laba per pesanan Anda.',
+        'faq' => [
+            [
+                'question' => 'Berapa potongan Shopify per penjualan?',
+                'answer' => 'Dengan Shopify Payments di AS, pembayaran kartu online dikenai 2,9% + $0,30 di Basic, 2,7% + $0,30 di Grow, dan 2,5% + $0,30 di Advanced.',
+            ],
+            [
+                'question' => 'Apa itu biaya transaksi pihak ketiga?',
+                'answer' => 'Jika Anda memakai penyedia pembayaran lain seperti PayPal, Shopify mengenakan 2% di Basic, 1% di Grow, dan 0,6% di Advanced, di luar biaya dari penyedia tersebut.',
+            ],
+            [
+                'question' => 'Apakah harga paket bulanan termasuk?',
+                'answer' => 'Tidak. Kalkulator ini menampilkan biaya pada setiap pesanan. Bagi harga paket bulanan Anda dengan jumlah pesanan untuk mengetahui biayanya per pesanan.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga barang',
+            'shipping' => 'Ongkos kirim yang dikenakan',
+            'costs' => 'Biaya Anda',
+        ],
+        'labels' => [
+            'order_total' => 'Total pesanan',
+            'total_fees' => 'Total biaya',
+            'of_order' => 'Sebesar :percent dari pesanan',
+            'costs' => 'Biaya Anda',
+            'profit' => 'Laba',
+            'margin' => 'Margin',
+            'break_even' => 'Harga impas',
+            'break_even_hint' => 'Harga terendah tanpa rugi',
+            'card_fee' => 'Biaya kartu',
+            'third_party_fee' => 'Biaya pihak ketiga',
+            'paypal_fee' => 'Biaya PayPal',
+            'gateway_note' => 'Biaya dari penyedia pembayaran Anda sendiri tidak termasuk.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Kalkulator Biaya eBay',
+        'title' => 'Kalkulator Biaya eBay - Final Value Fee & Laba',
+        'description' => 'Hitung final value fee eBay, biaya per pesanan, dan biaya Promoted Listings, lalu lihat laba dan harga impas Anda.',
+        'faq' => [
+            [
+                'question' => 'Berapa final value fee eBay?',
+                'answer' => 'Untuk sebagian besar kategori di AS, biayanya 13,6% dari total yang dibayar pembeli hingga $7.500, dan 2,35% untuk bagian di atasnya. Beberapa kategori memakai tarif lain, jadi Anda dapat mengubah tarifnya.',
+            ],
+            [
+                'question' => 'Apa itu biaya per pesanan?',
+                'answer' => '$0,30 untuk pesanan $10 atau kurang dan $0,40 untuk pesanan yang lebih besar.',
+            ],
+            [
+                'question' => 'Bagaimana Promoted Listings dihitung?',
+                'answer' => 'Masukkan tarif iklan Anda. Kalkulator mengenakannya pada total pesanan, sesuai cara penjualan yang dipromosikan ditagih.',
+            ],
+            [
+                'question' => 'Apakah pajak penjualan termasuk?',
+                'answer' => 'Tidak. eBay juga mengenakan final value fee pada pajak penjualan yang dipungutnya, sehingga biaya sebenarnya bisa sedikit lebih tinggi.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga barang',
+            'shipping' => 'Ongkos kirim yang dikenakan',
+            'costs' => 'Biaya Anda',
+        ],
+        'labels' => [
+            'order_total' => 'Total pesanan',
+            'total_fees' => 'Total biaya',
+            'of_order' => 'Sebesar :percent dari pesanan',
+            'costs' => 'Biaya Anda',
+            'profit' => 'Laba',
+            'margin' => 'Margin',
+            'break_even' => 'Harga impas',
+            'break_even_hint' => 'Harga terendah tanpa rugi',
+            'final_value_fee' => 'Final value fee',
+            'per_order_fee' => 'Biaya per pesanan',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Kalkulator Biaya PayPal',
+        'title' => 'Kalkulator Biaya PayPal - Biaya & Berapa yang Harus Ditagih',
+        'description' => 'Lihat berapa yang dipotong PayPal dari pembayaran, atau berapa yang perlu ditagih agar Anda menerima jumlah pasti setelah biaya.',
+        'faq' => [
+            [
+                'question' => 'Berapa biaya PayPal?',
+                'answer' => 'Di AS, pembayaran PayPal Checkout dikenai 3,49% + $0,49, pembayaran kartu 2,99% + $0,49, dan pembayaran barang dan jasa 2,99%. Pembayaran internasional menambah 1,5%.',
+            ],
+            [
+                'question' => 'Bagaimana cara menerima jumlah yang tepat?',
+                'answer' => 'Pilih "Jumlah yang diminta" lalu masukkan jumlah yang ingin Anda terima. Kalkulator akan menghitung jumlah yang harus ditagihkan agar Anda menerima nominal tersebut setelah dipotong biaya.',
+            ],
+            [
+                'question' => 'Jenis pembayaran apa yang harus saya pilih?',
+                'answer' => 'PayPal Checkout untuk pembayaran melalui tombol PayPal di situs web Anda, pembayaran kartu untuk kartu yang dibayarkan melalui PayPal, dan barang dan jasa untuk pembayaran yang dikirim kepada Anda dari akun PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Jumlah pembayaran',
+            'target' => 'Jumlah yang ingin Anda terima',
+        ],
+        'labels' => [
+            'payment' => 'Pembayaran',
+            'fee' => 'Biaya PayPal',
+            'you_receive' => 'Anda menerima',
+            'request' => 'Jumlah yang diminta',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kalkulator Margin Keuntungan',
+        'title' => 'Kalkulator Margin Keuntungan - Margin, Markup & Harga Jual',
+        'description' => 'Hitung keuntungan, margin, dan markup dari modal dan harga, atau cari harga jual untuk target margin atau markup.',
+        'faq' => [
+            [
+                'question' => 'Apa perbedaan antara margin dan markup?',
+                'answer' => 'Margin adalah keuntungan sebagai persentase dari harga jual. Markup adalah keuntungan sebagai persentase dari modal. Barang seharga $40 yang dijual $100 memiliki margin 60% dan markup 150%.',
+            ],
+            [
+                'question' => 'Bagaimana cara mencari harga untuk target margin?',
+                'answer' => 'Pilih "Harga dari margin" lalu masukkan modal dan margin yang diinginkan. Harga = modal ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Mengapa margin tidak boleh 100%?',
+                'answer' => 'Margin 100% berarti barang tidak bermodal sama sekali, sehingga tidak ada harga yang bisa mencapainya dari modal yang nyata.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Modal',
+            'price' => 'Harga jual',
+            'margin' => 'Target margin',
+            'markup' => 'Target markup',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Margin harus di bawah 100%',
+            'cost' => 'Modal',
+            'price' => 'Harga',
+            'profit' => 'Keuntungan',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];

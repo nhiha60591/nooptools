@@ -99,3 +99,42 @@ it('masks a secret text option as a password field', function () {
         ->assertSee('type="password"', escape: false)
         ->assertSee('x-model="options.password"', escape: false);
 });
+
+it('lets a number option accept decimals when it defines a step', function () {
+    $this->get('/en/ebay-fee-calculator')
+        ->assertOk()
+        ->assertSee('x-model.number="options.fee_rate" min="0" max="20" step="0.01"', escape: false);
+
+    $this->get('/en/inches-to-pixels')
+        ->assertOk()
+        ->assertSee('x-model.number="options.dpi" min="1" max="2400" step="1"', escape: false);
+});
+
+it('shows a calculator tool as labelled number fields and a result panel instead of text panes', function () {
+    $this->get('/en/etsy-fee-calculator')
+        ->assertOk()
+        ->assertSee('toolCalculator(', escape: false)
+        ->assertSee('Item price')
+        ->assertSee('x-model="values.price"', escape: false)
+        ->assertSee('Where the money goes')
+        ->assertDontSee('x-model="input"', escape: false)
+        ->assertDontSee('x-model="output"', escape: false);
+});
+
+it('only shows a calculator field while its options match', function () {
+    $this->get('/en/paypal-fee-calculator')
+        ->assertOk()
+        ->assertSee('x-show="[&quot;amount_to_request&quot;].includes(options.mode)"', escape: false)
+        ->assertSee('Amount you want to receive');
+});
+
+it('draws a calculator worked example like the calculator, with numbers in the page locale', function () {
+    $this->get('/en/etsy-fee-calculator')
+        ->assertOk()
+        ->assertSeeInOrder(['Worked example', 'Your numbers', 'Item price', '25.00', 'Shop country', 'United States', 'Result', 'Break-even price', '8.75', 'Transaction fee (6.5%)', '−1.95']);
+
+    $this->get('/de/etsy-fee-calculator')
+        ->assertOk()
+        ->assertSee('14,70')
+        ->assertSee('−12,00');
+});

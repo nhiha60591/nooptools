@@ -206,6 +206,88 @@ function toolWorkspace(config) {
 }
 
 /**
+ * Calculator layout: number fields and settings in, a structured result out.
+ * The module exports calculate(values, options, context) -> { summary, split?, rows, note? }.
+ */
+function toolCalculator(config) {
+    return {
+        values: { ...config.fields },
+        options: { ...config.options },
+        result: null,
+        error: '',
+        copied: false,
+        loading: true,
+        module: null,
+
+        async init() {
+            const load = toolModules[`./tools/${config.slug}.js`];
+
+            if (!load) {
+                this.error = `Missing tool module: ${config.slug}`;
+                this.loading = false;
+
+                return;
+            }
+
+            this.module = await load();
+            this.loading = false;
+
+            this.$watch('values', () => this.run());
+            this.$watch('options', () => this.run());
+            this.run();
+        },
+
+        run() {
+            try {
+                const context = { locale: config.locale, t: translator(config.labels) };
+
+                this.result = this.module.calculate({ ...this.values }, { ...this.options }, context);
+                this.error = '';
+            } catch (exception) {
+                this.result = null;
+                this.error = exception instanceof Error ? exception.message : String(exception);
+            }
+        },
+
+        reset() {
+            this.values = { ...config.fields };
+            this.options = { ...config.options };
+        },
+
+        percent(share) {
+            return new Intl.NumberFormat(config.locale, { style: 'percent', maximumFractionDigits: 1 }).format(share / 100);
+        },
+
+        /** The result as plain text: summary figures, then the breakdown. */
+        asText() {
+            if (!this.result) {
+                return '';
+            }
+
+            const lines = [
+                ...this.result.summary.map((item) => `${item.label}: ${item.value}${item.detail ? ` (${item.detail})` : ''}`),
+                '',
+                ...this.result.rows.map((row) => `${row.label}: ${row.value}`),
+            ];
+
+            return [...lines, ...(this.result.note ? ['', this.result.note] : [])].join('\n');
+        },
+
+        async copy() {
+            const text = this.asText();
+
+            if (text === '') {
+                return;
+            }
+
+            await navigator.clipboard.writeText(text);
+            this.copied = true;
+            setTimeout(() => (this.copied = false), 1500);
+        },
+    };
+}
+
+/**
  * @param {File} file
  * @returns {Promise<string>}
  */
@@ -361,6 +443,7 @@ function cookieConsent() {
 
 document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolWorkspace', toolWorkspace);
+    window.Alpine.data('toolCalculator', toolCalculator);
     window.Alpine.data('toolSearch', toolSearch);
     window.Alpine.data('toolPalette', toolPalette);
     window.Alpine.data('cookieConsent', cookieConsent);

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Kostum grup',
 
+    'region' => 'Negara toko',
+
+    'offsite_ads' => 'Iklan Offsite',
+
+    'plan' => 'Paket',
+
+    'payments' => 'Pembayaran',
+
+    'fee_rate' => 'Biaya nilai akhir (%)',
+
+    'promoted_rate' => 'Tarif iklan promosi (%)',
+
+    'fee_type' => 'Jenis pembayaran',
+
+    'international' => 'Internasional',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minify',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibyte (TiB)',
         'pib' => 'Pebibyte (PiB)',
         'all_units' => 'Semua satuan',
+        'united_states' => 'Amerika Serikat',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Inggris Raya',
+        'european_union' => 'Uni Eropa',
+        'australia' => 'Australia',
+        'no_ads' => 'Bukan dari iklan',
+        'ads_15' => 'Dari iklan (15%)',
+        'ads_12' => 'Dari iklan (12%, toko di atas $10 ribu)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Penyedia lain',
+        'fees_from_amount' => 'Biaya dari jumlah',
+        'amount_to_request' => 'Jumlah yang diminta',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Pembayaran kartu',
+        'goods_services' => 'Barang & jasa',
+        'from_price' => 'Margin dari harga',
+        'from_margin' => 'Harga dari margin',
+        'from_markup' => 'Harga dari markup',
     ],
 ];

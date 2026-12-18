@@ -89,6 +89,22 @@ return [
 
     'group' => 'ชุดกลุ่ม',
 
+    'region' => 'ประเทศของร้านค้า',
+
+    'offsite_ads' => 'โฆษณานอกแพลตฟอร์ม (Offsite Ads)',
+
+    'plan' => 'แพ็กเกจ',
+
+    'payments' => 'การชำระเงิน',
+
+    'fee_rate' => 'ค่าธรรมเนียมมูลค่าสุดท้าย (%)',
+
+    'promoted_rate' => 'อัตราโฆษณาโปรโมต (%)',
+
+    'fee_type' => 'ประเภทการชำระเงิน',
+
+    'international' => 'ระหว่างประเทศ',
+
     'choices' => [
         'format' => 'รูปแบบ',
         'minify' => 'ย่อให้กระชับ',
@@ -298,5 +314,27 @@ return [
         'tib' => 'เทบิไบต์ (TiB)',
         'pib' => 'เปบิไบต์ (PiB)',
         'all_units' => 'ทุกหน่วย',
+        'united_states' => 'สหรัฐอเมริกา',
+        'canada' => 'แคนาดา',
+        'united_kingdom' => 'สหราชอาณาจักร',
+        'european_union' => 'สหภาพยุโรป',
+        'australia' => 'ออสเตรเลีย',
+        'no_ads' => 'ไม่ได้มาจากโฆษณา',
+        'ads_15' => 'มาจากโฆษณา (15%)',
+        'ads_12' => 'มาจากโฆษณา (12% สำหรับร้านที่มียอดขาย $10k+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ผู้ให้บริการอื่น',
+        'fees_from_amount' => 'ค่าธรรมเนียมจากยอดเงิน',
+        'amount_to_request' => 'ยอดเงินที่ต้องการเรียกเก็บ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'ชำระด้วยบัตร',
+        'goods_services' => 'สินค้าและบริการ',
+        'from_price' => 'คำนวณมาร์จิ้นจากราคา',
+        'from_margin' => 'คำนวณราคาจากมาร์จิ้น',
+        'from_markup' => 'คำนวณราคาจากมาร์กอัป',
     ],
 ];

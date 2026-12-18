@@ -35,4 +35,9 @@ return [
         'name' => 'Geradores divertidos',
         'description' => 'Nomes, palavras, curiosidades, provérbios, desafios aleatórios e outras ideias para jogos e histórias.',
     ],
+
+    'sellers' => [
+        'name' => 'Calculadoras para vendedores',
+        'description' => 'Calcule taxas do Etsy, Shopify, eBay e PayPal, além de lucro, margem e markup nas vendas online.',
+    ],
 ];

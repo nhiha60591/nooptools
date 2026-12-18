@@ -13,13 +13,21 @@
 | Category colors are Tailwind palette names used for icons and accents
 | (see resources/views/components/category-icon.blade.php).
 |
-| Option types: "select" (choices), "toggle" (boolean), "number" (min/max).
+| Option types: "select" (choices), "toggle" (boolean), "number" (min/max,
+| optional step for decimals).
 | Option and choice labels live in lang/{locale}/tool-options.php.
 |
 | Long-form page content (what the tool does, how to use it) is a Blade view
 | per locale: resources/views/tools/content/{slug}/{locale}.blade.php.
+| "layout" => "calculator" replaces the input and output panes with number
+| "fields" (labels in lang/{locale}/tools.php under "fields") and a result
+| panel; its module exports calculate(values, options, context) instead.
+| A field with "when" only shows while those options have those values.
+|
 | "example" is an optional worked example (input and expected output) that
 | those views place with <x-tool-example :tool="$tool" />.
+| A calculator's example is its field values, options and result lines
+| (label keys from the tool's "labels"), placed with <x-calculator-example>.
 |
 */
 
@@ -33,6 +41,7 @@ return [
         'generators' => ['icon' => 'sparkles', 'color' => 'emerald'],
         'text' => ['icon' => 'document-text', 'color' => 'rose'],
         'fun' => ['icon' => 'face-smile', 'color' => 'pink'],
+        'sellers' => ['icon' => 'shopping-bag', 'color' => 'orange'],
     ],
 
     'tools' => [
@@ -850,6 +859,154 @@ return [
             'example' => [
                 'input' => "1\n500",
                 'output' => "0.9313225746 GiB\n465.6612873 GiB",
+            ],
+        ],
+
+        'etsy-fee-calculator' => [
+            'category' => 'sellers',
+            'layout' => 'calculator',
+            'fields' => [
+                'price' => ['default' => 25, 'unit' => 'money'],
+                'shipping' => ['default' => 5, 'unit' => 'money'],
+                'costs' => ['default' => 12, 'unit' => 'money'],
+            ],
+            'options' => [
+                'region' => ['type' => 'select', 'choices' => ['united_states', 'canada', 'united_kingdom', 'european_union', 'australia'], 'default' => 'united_states'],
+                'offsite_ads' => ['type' => 'select', 'choices' => ['no_ads', 'ads_15', 'ads_12'], 'default' => 'no_ads'],
+            ],
+            'example' => [
+                'values' => ['price' => 25, 'shipping' => 5, 'costs' => 12],
+                'options' => ['region' => 'united_states', 'offsite_ads' => 'no_ads'],
+                'summary' => [
+                    ['label' => 'profit', 'value' => 14.7, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'margin', 'value' => 49, 'unit' => 'percent', 'tone' => 'positive'],
+                    ['label' => 'total_fees', 'value' => 3.3, 'unit' => 'money'],
+                    ['label' => 'break_even', 'value' => 8.75, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'order_total', 'value' => 30, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'listing_fee', 'value' => -0.2, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'transaction_fee', 'suffix' => '6.5%', 'value' => -1.95, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'processing_fee', 'suffix' => '3% + 0.25', 'value' => -1.15, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'costs', 'value' => -12, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'profit', 'value' => 14.7, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'shopify-fee-calculator' => [
+            'category' => 'sellers',
+            'layout' => 'calculator',
+            'fields' => [
+                'price' => ['default' => 40, 'unit' => 'money'],
+                'shipping' => ['default' => 0, 'unit' => 'money'],
+                'costs' => ['default' => 15, 'unit' => 'money'],
+            ],
+            'options' => [
+                'plan' => ['type' => 'select', 'choices' => ['basic', 'grow', 'advanced'], 'default' => 'basic'],
+                'payments' => ['type' => 'select', 'choices' => ['shopify_payments', 'paypal', 'other_gateway'], 'default' => 'shopify_payments'],
+            ],
+            'example' => [
+                'values' => ['price' => 40, 'shipping' => 0, 'costs' => 15],
+                'options' => ['plan' => 'basic', 'payments' => 'shopify_payments'],
+                'summary' => [
+                    ['label' => 'profit', 'value' => 23.54, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'margin', 'value' => 58.85, 'unit' => 'percent', 'tone' => 'positive'],
+                    ['label' => 'total_fees', 'value' => 1.46, 'unit' => 'money'],
+                    ['label' => 'break_even', 'value' => 15.76, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'order_total', 'value' => 40, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'card_fee', 'suffix' => '2.9% + 0.30', 'value' => -1.46, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'costs', 'value' => -15, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'profit', 'value' => 23.54, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'ebay-fee-calculator' => [
+            'category' => 'sellers',
+            'layout' => 'calculator',
+            'fields' => [
+                'price' => ['default' => 50, 'unit' => 'money'],
+                'shipping' => ['default' => 10, 'unit' => 'money'],
+                'costs' => ['default' => 20, 'unit' => 'money'],
+            ],
+            'options' => [
+                'fee_rate' => ['type' => 'number', 'min' => 0, 'max' => 20, 'step' => 0.01, 'default' => 13.6],
+                'promoted_rate' => ['type' => 'number', 'min' => 0, 'max' => 100, 'step' => 0.1, 'default' => 0],
+            ],
+            'example' => [
+                'values' => ['price' => 50, 'shipping' => 10, 'costs' => 20],
+                'options' => ['fee_rate' => 13.6, 'promoted_rate' => 0],
+                'summary' => [
+                    ['label' => 'profit', 'value' => 31.44, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'margin', 'value' => 52.4, 'unit' => 'percent', 'tone' => 'positive'],
+                    ['label' => 'total_fees', 'value' => 8.56, 'unit' => 'money'],
+                    ['label' => 'break_even', 'value' => 13.61, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'order_total', 'value' => 60, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'final_value_fee', 'suffix' => '13.6%', 'value' => -8.16, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'per_order_fee', 'value' => -0.4, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'costs', 'value' => -20, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'profit', 'value' => 31.44, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'paypal-fee-calculator' => [
+            'category' => 'sellers',
+            'layout' => 'calculator',
+            'fields' => [
+                'amount' => ['default' => 100, 'unit' => 'money', 'when' => ['mode' => ['fees_from_amount']]],
+                'target' => ['default' => 100, 'unit' => 'money', 'when' => ['mode' => ['amount_to_request']]],
+            ],
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['fees_from_amount', 'amount_to_request'], 'default' => 'fees_from_amount'],
+                'fee_type' => ['type' => 'select', 'choices' => ['paypal_checkout', 'card', 'goods_services'], 'default' => 'paypal_checkout'],
+                'international' => ['type' => 'toggle', 'default' => false],
+            ],
+            'example' => [
+                'values' => ['amount' => 100],
+                'options' => ['mode' => 'fees_from_amount', 'fee_type' => 'paypal_checkout', 'international' => false],
+                'summary' => [
+                    ['label' => 'you_receive', 'value' => 96.02, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'fee', 'value' => 3.98, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'payment', 'value' => 100, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'fee', 'suffix' => '3.49% + 0.49', 'value' => -3.98, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'you_receive', 'value' => 96.02, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'profit-margin-calculator' => [
+            'category' => 'sellers',
+            'layout' => 'calculator',
+            'fields' => [
+                'cost' => ['default' => 40, 'unit' => 'money'],
+                'price' => ['default' => 100, 'unit' => 'money', 'when' => ['mode' => ['from_price']]],
+                'margin' => ['default' => 60, 'unit' => 'percent', 'when' => ['mode' => ['from_margin']]],
+                'markup' => ['default' => 50, 'unit' => 'percent', 'when' => ['mode' => ['from_markup']]],
+            ],
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['from_price', 'from_margin', 'from_markup'], 'default' => 'from_price'],
+            ],
+            'example' => [
+                'values' => ['cost' => 40, 'price' => 100],
+                'options' => ['mode' => 'from_price'],
+                'summary' => [
+                    ['label' => 'profit', 'value' => 60, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'margin', 'value' => 60, 'unit' => 'percent', 'tone' => 'positive'],
+                    ['label' => 'markup', 'value' => 150, 'unit' => 'percent'],
+                ],
+                'rows' => [
+                    ['label' => 'price', 'value' => 100, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'cost', 'value' => -40, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'profit', 'value' => 60, 'unit' => 'money', 'kind' => 'result'],
+                ],
             ],
         ],
     ],

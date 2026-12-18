@@ -89,6 +89,22 @@ return [
 
     'group' => '단체 의상',
 
+    'region' => '상점 국가',
+
+    'offsite_ads' => '오프사이트 광고',
+
+    'plan' => '요금제',
+
+    'payments' => '결제',
+
+    'fee_rate' => '최종 가치 수수료(%)',
+
+    'promoted_rate' => '프로모션 광고 수수료율(%)',
+
+    'fee_type' => '결제 유형',
+
+    'international' => '해외 결제',
+
     'choices' => [
         'format' => '형식',
         'minify' => '압축',
@@ -298,5 +314,27 @@ return [
         'tib' => '테비바이트 (TiB)',
         'pib' => '페비바이트 (PiB)',
         'all_units' => '모든 단위',
+        'united_states' => '미국',
+        'canada' => '캐나다',
+        'united_kingdom' => '영국',
+        'european_union' => '유럽 연합',
+        'australia' => '호주',
+        'no_ads' => '광고를 통하지 않음',
+        'ads_15' => '광고를 통한 판매(15%)',
+        'ads_12' => '광고를 통한 판매(12%, 매출 1만 달러 이상 상점)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => '기타 결제 대행사',
+        'fees_from_amount' => '금액 기준 수수료',
+        'amount_to_request' => '요청할 금액',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => '카드 결제',
+        'goods_services' => '상품 및 서비스',
+        'from_price' => '판매가 기준 마진',
+        'from_margin' => '마진 기준 판매가',
+        'from_markup' => '마크업 기준 판매가',
     ],
 ];

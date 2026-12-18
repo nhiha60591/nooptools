@@ -89,6 +89,22 @@ return [
 
     'group' => 'ग्रुप कॉस्ट्यूम',
 
+    'region' => 'दुकान का देश',
+
+    'offsite_ads' => 'ऑफसाइट विज्ञापन',
+
+    'plan' => 'प्लान',
+
+    'payments' => 'भुगतान',
+
+    'fee_rate' => 'अंतिम मूल्य शुल्क (%)',
+
+    'promoted_rate' => 'प्रमोटेड विज्ञापन दर (%)',
+
+    'fee_type' => 'भुगतान का प्रकार',
+
+    'international' => 'अंतरराष्ट्रीय',
+
     'choices' => [
         'format' => 'फ़ॉर्मेट करें',
         'minify' => 'मिनिफ़ाई करें',
@@ -298,5 +314,27 @@ return [
         'tib' => 'टेबिबाइट (TiB)',
         'pib' => 'पेबिबाइट (PiB)',
         'all_units' => 'सभी यूनिट',
+        'united_states' => 'संयुक्त राज्य अमेरिका',
+        'canada' => 'कनाडा',
+        'united_kingdom' => 'यूनाइटेड किंगडम',
+        'european_union' => 'यूरोपीय संघ',
+        'australia' => 'ऑस्ट्रेलिया',
+        'no_ads' => 'विज्ञापन से नहीं',
+        'ads_15' => 'विज्ञापन से (15%)',
+        'ads_12' => 'विज्ञापन से (12%, $10k+ वाली दुकानें)',
+        'basic' => 'बेसिक',
+        'grow' => 'ग्रो',
+        'advanced' => 'एडवांस्ड',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'अन्य प्रदाता',
+        'fees_from_amount' => 'राशि पर शुल्क',
+        'amount_to_request' => 'मांगी जाने वाली राशि',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'कार्ड भुगतान',
+        'goods_services' => 'वस्तुएं और सेवाएं',
+        'from_price' => 'कीमत से मार्जिन',
+        'from_margin' => 'मार्जिन से कीमत',
+        'from_markup' => 'मार्कअप से कीमत',
     ],
 ];

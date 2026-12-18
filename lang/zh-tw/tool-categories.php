@@ -35,4 +35,9 @@ return [
         'name' => '趣味產生器',
         'description' => '隨機姓名、單字、冷知識、諺語、挑戰和其他適用於遊戲與故事的靈感。',
     ],
+
+    'sellers' => [
+        'name' => '賣家計算機',
+        'description' => '計算 Etsy、Shopify、eBay 和 PayPal 的手續費、利潤、毛利率與加價率,輕鬆掌握線上銷售成本。',
+    ],
 ];

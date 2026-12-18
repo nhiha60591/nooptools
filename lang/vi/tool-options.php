@@ -89,6 +89,22 @@ return [
 
     'group' => 'Hóa trang nhóm',
 
+    'region' => 'Quốc gia của cửa hàng',
+
+    'offsite_ads' => 'Quảng cáo ngoài sàn (Offsite Ads)',
+
+    'plan' => 'Gói dịch vụ',
+
+    'payments' => 'Thanh toán',
+
+    'fee_rate' => 'Phí giá trị cuối cùng (%)',
+
+    'promoted_rate' => 'Tỷ lệ quảng cáo khuyến mãi (%)',
+
+    'fee_type' => 'Hình thức thanh toán',
+
+    'international' => 'Quốc tế',
+
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibyte (TiB)',
         'pib' => 'Pebibyte (PiB)',
         'all_units' => 'Tất cả đơn vị',
+        'united_states' => 'Hoa Kỳ',
+        'canada' => 'Canada',
+        'united_kingdom' => 'Vương quốc Anh',
+        'european_union' => 'Liên minh châu Âu',
+        'australia' => 'Úc',
+        'no_ads' => 'Không đến từ quảng cáo',
+        'ads_15' => 'Từ quảng cáo (15%)',
+        'ads_12' => 'Từ quảng cáo (12%, cửa hàng doanh thu từ 10.000 USD trở lên)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Nhà cung cấp khác',
+        'fees_from_amount' => 'Phí tính trên số tiền',
+        'amount_to_request' => 'Số tiền cần yêu cầu',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Thanh toán bằng thẻ',
+        'goods_services' => 'Hàng hóa và dịch vụ',
+        'from_price' => 'Biên lợi nhuận từ giá bán',
+        'from_margin' => 'Giá bán từ biên lợi nhuận',
+        'from_markup' => 'Giá bán từ tỷ lệ markup',
     ],
 ];

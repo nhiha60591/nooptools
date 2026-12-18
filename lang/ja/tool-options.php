@@ -89,6 +89,22 @@ return [
 
     'group' => 'グループ仮装',
 
+    'region' => 'ショップの国',
+
+    'offsite_ads' => 'オフサイト広告',
+
+    'plan' => 'プラン',
+
+    'payments' => '決済',
+
+    'fee_rate' => '落札手数料(%)',
+
+    'promoted_rate' => 'プロモート広告料率(%)',
+
+    'fee_type' => '決済タイプ',
+
+    'international' => '海外',
+
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
@@ -298,5 +314,27 @@ return [
         'tib' => 'テビバイト (TiB)',
         'pib' => 'ペビバイト (PiB)',
         'all_units' => 'すべての単位',
+        'united_states' => 'アメリカ合衆国',
+        'canada' => 'カナダ',
+        'united_kingdom' => 'イギリス',
+        'european_union' => '欧州連合',
+        'australia' => 'オーストラリア',
+        'no_ads' => '広告経由ではない',
+        'ads_15' => '広告経由(15%)',
+        'ads_12' => '広告経由(12%、売上1万ドル以上のショップ)',
+        'basic' => 'ベーシック',
+        'grow' => 'グロー',
+        'advanced' => 'アドバンスト',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'その他の決済代行会社',
+        'fees_from_amount' => '金額から手数料を計算',
+        'amount_to_request' => '請求する金額',
+        'paypal_checkout' => 'PayPalチェックアウト',
+        'card' => 'カード決済',
+        'goods_services' => '商品・サービス',
+        'from_price' => '価格から利益率を計算',
+        'from_margin' => '利益率から価格を計算',
+        'from_markup' => 'マークアップ率から価格を計算',
     ],
 ];

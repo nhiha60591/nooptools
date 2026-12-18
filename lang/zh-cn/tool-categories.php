@@ -35,4 +35,9 @@ return [
         'name' => '趣味生成器',
         'description' => '随机姓名、单词、冷知识、谚语、大冒险以及更多游戏和故事创意。',
     ],
+
+    'sellers' => [
+        'name' => '卖家计算器',
+        'description' => '计算 Etsy、Shopify、eBay 和 PayPal 的手续费,以及网店销售的利润、利润率和加价率。',
+    ],
 ];

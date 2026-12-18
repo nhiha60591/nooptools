@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Dönüştürmek için kaynak ve hedef birimi seçin',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy Ücret Hesaplayıcı',
+        'title' => 'Etsy Ücret Hesaplayıcı - Etsy Ücretleri, Kâr ve Başabaş Fiyatı',
+        'description' => 'Etsy listeleme, işlem, ödeme işleme ve Offsite Ads ücretlerini hesaplayın; her satıştaki kârınızı ve marjınızı görün.',
+        'faq' => [
+            [
+                'question' => 'Etsy satış başına hangi ücretleri alır?',
+                'answer' => '0,20 $ listeleme ücreti, ürün fiyatı ile kargo üzerinden %6,5 işlem ücreti ve ABD\'de %3 + 0,25 $ olan ödeme işleme ücreti. Satışı bir reklam getirirse Offsite Ads %12 veya %15 ekler.',
+            ],
+            [
+                'question' => 'Maliyet olarak ne girmeliyim?',
+                'answer' => 'Ürünün size maliyet olan her şey: malzeme, ambalaj ve ödediğiniz kargo ücreti. Geçerli değilse kargo veya maliyetleri 0 bırakın.',
+            ],
+            [
+                'question' => 'Başabaş fiyatı nedir?',
+                'answer' => 'Satışın tüm Etsy ücretlerini ve maliyetlerinizi karşıladığı, yani kârınızın sıfır olduğu en düşük ürün fiyatıdır.',
+            ],
+            [
+                'question' => 'Ücretler her zaman kesin midir?',
+                'answer' => 'Etsy\'nin yayımladığı standart oranlara dayanır. Bazı ülkeler düzenleyici işletme ücreti veya kur dönüştürme ücreti ekler, satış vergisi ise dahil değildir; kesin tutar için Etsy ödeme hesabınızı kontrol edin.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Ürün fiyatı',
+            'shipping' => 'Tahsil edilen kargo ücreti',
+            'costs' => 'Maliyetleriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sipariş toplamı',
+            'total_fees' => 'Toplam ücretler',
+            'of_order' => 'Siparişin :percent',
+            'costs' => 'Maliyetleriniz',
+            'profit' => 'Kâr',
+            'margin' => 'Marj',
+            'break_even' => 'Başabaş fiyatı',
+            'break_even_hint' => 'Zarar etmeden satış yapabileceğiniz en düşük fiyat',
+            'listing_fee' => 'Listeleme ücreti',
+            'transaction_fee' => 'İşlem ücreti',
+            'processing_fee' => 'Ödeme işleme',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify Ücret Hesaplayıcı',
+        'title' => 'Shopify Ücret Hesaplayıcı - İşlem Ücretleri ve Sipariş Başına Kâr',
+        'description' => 'Basic, Grow ve Advanced planlarında Shopify Payments kart ücretlerini ve üçüncü taraf işlem ücretlerini hesaplayın; sipariş başına kârınızı görün.',
+        'faq' => [
+            [
+                'question' => 'Shopify satış başına ne kadar komisyon alır?',
+                'answer' => 'ABD\'de Shopify Payments ile çevrimiçi kart ödemeleri Basic planda %2,9 + 0,30 $, Grow planda %2,7 + 0,30 $, Advanced planda %2,5 + 0,30 $ tutarındadır.',
+            ],
+            [
+                'question' => 'Üçüncü taraf işlem ücreti nedir?',
+                'answer' => 'PayPal gibi başka bir ödeme sağlayıcısı kullanırsanız Shopify, sağlayıcının kendi ücretine ek olarak Basic planda %2, Grow planda %1, Advanced planda %0,6 ücret alır.',
+            ],
+            [
+                'question' => 'Aylık plan ücreti dahil mi?',
+                'answer' => 'Hayır. Hesaplayıcı her siparişteki ücretleri gösterir. Sipariş başına maliyetini görmek için aylık plan ücretinizi sipariş sayınıza bölün.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Ürün fiyatı',
+            'shipping' => 'Tahsil edilen kargo ücreti',
+            'costs' => 'Maliyetleriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sipariş toplamı',
+            'total_fees' => 'Toplam ücretler',
+            'of_order' => 'Siparişin :percent oranı',
+            'costs' => 'Maliyetleriniz',
+            'profit' => 'Kâr',
+            'margin' => 'Marj',
+            'break_even' => 'Başabaş fiyatı',
+            'break_even_hint' => 'Zarar etmeden satılabilecek en düşük fiyat',
+            'card_fee' => 'Kart komisyonu',
+            'third_party_fee' => 'Üçüncü taraf komisyonu',
+            'paypal_fee' => 'PayPal komisyonu',
+            'gateway_note' => 'Ödeme sağlayıcınızın kendi ücretleri dahil değildir.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay Komisyon Hesaplayıcı',
+        'title' => 'eBay Komisyon Hesaplayıcı - Nihai Değer Komisyonu ve Kâr',
+        'description' => 'eBay nihai değer komisyonunu, sipariş başına ücreti ve Promoted Listings maliyetlerini hesaplayın; kârınızı ve başabaş fiyatınızı görün.',
+        'faq' => [
+            [
+                'question' => 'eBay nihai değer komisyonu ne kadar?',
+                'answer' => 'ABD\'deki çoğu kategoride alıcının ödediği toplamın %13,6\'sıdır (7.500 $\'a kadar), bu tutarın üzerinde ise %2,35\'tir. Bazı kategorilerde farklı oranlar geçerlidir, bu yüzden oranı değiştirebilirsiniz.',
+            ],
+            [
+                'question' => 'Sipariş başına ücret nedir?',
+                'answer' => '10 $ ve altındaki siparişler için 0,30 $, daha yüksek tutarlı siparişler için 0,40 $.',
+            ],
+            [
+                'question' => 'Promoted Listings nasıl hesaplanır?',
+                'answer' => 'Reklam oranınızı girin. Hesaplayıcı bu oranı sipariş toplamı üzerinden uygular; öne çıkarılan bir satış da bu şekilde faturalandırılır.',
+            ],
+            [
+                'question' => 'Satış vergisi dahil mi?',
+                'answer' => 'Hayır. eBay, tahsil ettiği satış vergisi üzerinden de nihai değer komisyonu alır, bu yüzden gerçek komisyonunuz biraz daha yüksek olabilir.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Ürün fiyatı',
+            'shipping' => 'Tahsil edilen kargo ücreti',
+            'costs' => 'Maliyetleriniz',
+        ],
+        'labels' => [
+            'order_total' => 'Sipariş toplamı',
+            'total_fees' => 'Toplam komisyonlar',
+            'of_order' => 'Siparişin :percent oranı',
+            'costs' => 'Maliyetleriniz',
+            'profit' => 'Kâr',
+            'margin' => 'Marj',
+            'break_even' => 'Başabaş fiyatı',
+            'break_even_hint' => 'Zarar etmeden satılabilecek en düşük fiyat',
+            'final_value_fee' => 'Nihai değer komisyonu',
+            'per_order_fee' => 'Sipariş başına ücret',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal Komisyon Hesaplayıcı',
+        'title' => 'PayPal Komisyon Hesaplayıcı - Komisyonlar ve Ne Kadar İstemeli',
+        'description' => 'PayPal\'ın bir ödemeden ne kadar kestiğini veya komisyonlar düşüldükten sonra tam bir tutar almak için ne kadar talep etmeniz gerektiğini görün.',
+        'faq' => [
+            [
+                'question' => 'PayPal ne kadar komisyon alır?',
+                'answer' => 'ABD\'de PayPal Checkout ödemelerinde %3,49 + 0,49 $, kartlı ödemelerde %2,99 + 0,49 $, mal ve hizmet ödemelerinde %2,99 komisyon alınır. Uluslararası ödemelerde %1,5 ek ücret uygulanır.',
+            ],
+            [
+                'question' => 'Tam olarak istediğim tutarı nasıl alabilirim?',
+                'answer' => '"İstenecek tutar" seçeneğini seçin ve almak istediğiniz tutarı girin. Hesaplayıcı, komisyonlar düşüldükten sonra bu tutarı elde etmeniz için talep etmeniz gereken tutarı bulur.',
+            ],
+            [
+                'question' => 'Hangi ödeme türünü seçmeliyim?',
+                'answer' => 'Web sitenizdeki bir PayPal düğmesiyle yapılan ödemeler için PayPal ile Ödeme, PayPal üzerinden kartla yapılan ödemeler için kartla ödeme, bir PayPal hesabından size gönderilen ödemeler için ise mal ve hizmet seçeneğini seçin.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Ödeme tutarı',
+            'target' => 'Almak istediğiniz tutar',
+        ],
+        'labels' => [
+            'payment' => 'Ödeme',
+            'fee' => 'PayPal komisyonu',
+            'you_receive' => 'Eline geçen tutar',
+            'request' => 'İstenecek tutar',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kâr Marjı Hesaplayıcı',
+        'title' => 'Kâr Marjı Hesaplayıcı - Marj, Maliyet Üzerine Kâr ve Satış Fiyatı',
+        'description' => 'Maliyet ve fiyattan kârı, marjı ve maliyet üzerine kâr oranını hesaplayın ya da hedef marj veya hedef kâr oranı için satış fiyatını bulun.',
+        'faq' => [
+            [
+                'question' => 'Marj ile maliyet üzerine kâr oranı (markup) arasındaki fark nedir?',
+                'answer' => 'Marj, kârın satış fiyatındaki payıdır. Markup ise kârın maliyetteki payıdır. Maliyeti 40 $ olan ve 100 $\'a satılan bir ürünün marjı %60, markup oranı %150\'dir.',
+            ],
+            [
+                'question' => 'Hedef marj için fiyatı nasıl bulurum?',
+                'answer' => '"Marjdan fiyat" seçeneğini seçin, maliyeti ve istediğiniz marjı girin. Fiyat = maliyet ÷ (1 − marj) formülüyle bulunur.',
+            ],
+            [
+                'question' => 'Marj neden %100 olamaz?',
+                'answer' => '%100 marj, ürünün maliyetinin sıfır olduğu anlamına gelir. Gerçek bir maliyetten yola çıkıldığında hiçbir fiyat bu marja ulaşamaz.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Maliyet',
+            'price' => 'Satış fiyatı',
+            'margin' => 'Hedef marj',
+            'markup' => 'Hedef markup',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marj %100\'ün altında olmalıdır',
+            'cost' => 'Maliyet',
+            'price' => 'Fiyat',
+            'profit' => 'Kâr',
+            'margin' => 'Marj',
+            'markup' => 'Markup',
+        ],
+    ],
 ];
