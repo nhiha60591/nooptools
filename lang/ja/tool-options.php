@@ -139,6 +139,8 @@ return [
 
     'amount' => '金額(VND)',
 
+    'transaction_id' => 'トランザクションID',
+
     'note' => '振込メモ',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => '角丸',
         'dots' => 'ドット',
         'circle' => '円',
-        'static' => '静的(支払者が金額を入力)',
-        'dynamic' => '動的(金額指定あり)',
+        'static' => '静的',
+        'dynamic' => '動的',
     ],
 ];

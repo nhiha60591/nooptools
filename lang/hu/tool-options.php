@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logó mérete (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Számlaszám',
+
+    'amount' => 'Összeg (VND)',
+
+    'transaction_id' => 'Tranzakcióazonosító',
+
+    'note' => 'Átutalási közlemény',
+
     'choices' => [
         'format' => 'Formátum',
         'minify' => 'Tömörítés',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Lekerekített',
         'dots' => 'Pontok',
         'circle' => 'Kör',
+        'static' => 'Statikus',
+        'dynamic' => 'Dinamikus',
     ],
 ];

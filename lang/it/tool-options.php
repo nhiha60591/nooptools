@@ -384,7 +384,7 @@ return [
         'rounded' => 'Arrotondato',
         'dots' => 'Punti',
         'circle' => 'Cerchio',
-        'static' => 'Statico (l\'importo viene inserito da chi paga)',
-        'dynamic' => 'Dinamico (con importo)',
+        'static' => 'Statico',
+        'dynamic' => 'Dinamico',
     ],
 ];

@@ -679,42 +679,56 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'Generador de VietQR',
-        'title' => 'Generador de VietQR: crea un código QR de transferencia bancaria (estático o dinámico)',
-        'description' => 'Crea un código QR de transferencia bancaria VietQR que puede escanear cualquier aplicación bancaria de Vietnam. Elige el banco, introduce el número de cuenta y añade el importe y un concepto de transferencia para obtener un código QR dinámico.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Generador de QR bancario de Vietnam',
+        'title' => 'Generador de QR bancario de Vietnam: crea un código QR de transferencia bancaria (estático o dinámico)',
+        'description' => 'Crea un código QR de transferencia bancaria que cualquier app bancaria de Vietnam puede escanear. Elige el banco, introduce el número de cuenta y añade el importe y un concepto para obtener un QR dinámico.',
         'faq' => [
             [
                 'question' => '¿Cuál es la diferencia entre un código QR estático y uno dinámico?',
-                'answer' => 'Un código QR estático solo contiene tu banco y tu número de cuenta, por lo que quien paga escribe el importe. Imprímelo una vez y úsalo para todos los pagos. Un código QR dinámico incluye además el importe, así que quien paga solo tiene que confirmar la transferencia. Crea uno nuevo para cada pedido o factura.',
+                'answer' => 'Un código QR estático solo contiene tu banco y tu número de cuenta, así que el pagador escribe el importe. Lo imprimes una vez y lo usas para todos los pagos. Un código QR dinámico incluye también el importe, de modo que el pagador solo confirma la transferencia. Crea uno nuevo para cada pedido o factura.',
             ],
             [
-                'question' => '¿Qué aplicaciones pueden escanearlo?',
-                'answer' => 'Todas las aplicaciones bancarias de Vietnam compatibles con las transferencias NAPAS 247, incluidas Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB y VPBank, además de monederos como MoMo y ZaloPay.',
+                'question' => '¿Qué apps pueden escanearlo?',
+                'answer' => 'Todas las apps bancarias de Vietnam compatibles con las transferencias NAPAS 247, como Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB y VPBank, además de monederos como MoMo y ZaloPay.',
             ],
             [
-                'question' => '¿Un código QR dinámico caduca?',
-                'answer' => 'No. Aquí "dinámico" significa que el código incluye el importe, no que esté almacenado en línea. Los datos están dentro del propio código, así que funciona mientras la cuenta siga abierta.',
+                'question' => '¿Caduca un código QR dinámico?',
+                'answer' => 'No. «Dinámico» significa aquí que el código incluye el importe, no que esté almacenado en línea. Los datos están dentro del propio código, por lo que funciona mientras la cuenta siga abierta.',
             ],
             [
-                'question' => '¿Por qué se eliminan los acentos de mi concepto de transferencia?',
-                'answer' => 'Los bancos solo aceptan en el concepto de la transferencia letras sin acentos, dígitos y espacios, así que "Thanh toán" se convierte en "Thanh toan". El concepto puede tener hasta 50 caracteres.',
+                'question' => '¿Por qué se quitan los acentos del concepto de la transferencia?',
+                'answer' => 'Los bancos solo aceptan en el concepto letras sin acentos, dígitos y espacios, así que «Thanh toán» se convierte en «Thanh toan». El concepto puede tener hasta 50 caracteres.',
             ],
             [
                 'question' => '¿Tengo que introducir el nombre del titular de la cuenta?',
-                'answer' => 'No. La aplicación bancaria de quien paga busca el nombre a partir del banco y del número de cuenta y lo muestra antes de confirmar la transferencia, para que pueda comprobarlo.',
+                'answer' => 'No. La app bancaria del pagador busca el nombre a partir del banco y el número de cuenta y lo muestra antes de confirmar la transferencia, para que el pagador pueda comprobarlo.',
             ],
             [
                 'question' => '¿Se envía mi información bancaria a algún sitio?',
                 'answer' => 'No. El código QR se genera en tu navegador, por lo que tu número de cuenta, el importe y el concepto nunca llegan a nuestros servidores.',
             ],
+            [
+                'question' => '¿Para qué sirve el ID de transacción?',
+                'answer' => 'Úsalo para un número de pedido, factura o reserva y así identificar cada pago. Se guarda en el campo de referencia del código QR y también se añade al principio del concepto, porque la mayoría de los bancos solo muestran el concepto en el extracto. Usa solo letras y dígitos, hasta 25 caracteres.',
+            ],
         ],
         'labels' => [
-            'any_amount' => 'Importe introducido por quien paga',
+            'hint_account' => 'Tu número de cuenta en la app bancaria, sin espacios. No es el número de tarjeta.',
+            'hint_type_static' => 'Solo contiene tu cuenta. El pagador escribe el importe, así que puedes imprimirlo una vez y reutilizarlo.',
+            'hint_type_dynamic' => 'Incluye el importe, así que el pagador solo confirma. Crea un código nuevo para cada pago.',
+            'hint_transaction_id' => 'Un número de pedido o factura para identificar el pago. Se añade al principio del concepto de la transferencia.',
+            'hint_note' => 'Se muestra en la transferencia. Los acentos se quitan automáticamente.',
+            'placeholder_account' => 'p. ej., 0123456789',
+            'placeholder_amount' => 'p. ej., 250000',
+            'placeholder_transaction_id' => 'p. ej., DH1024',
+            'placeholder_note' => 'p. ej., Pago del pedido',
+            'any_amount' => 'Importe introducido por el pagador',
             'invalid_account' => 'Introduce un número de cuenta válido: hasta 19 letras o dígitos.',
             'invalid_bank' => 'Elige un banco de la lista.',
-            'invalid_amount' => 'Introduce un importe para un código QR dinámico o elige Estático para que quien paga lo introduzca.',
-            'note_too_long' => 'El concepto de la transferencia puede tener como máximo :max caracteres.',
+            'invalid_amount' => 'Introduce un importe para un código QR dinámico o elige Estático para que lo introduzca el pagador.',
+            'note_too_long' => 'El ID de transacción y el concepto de la transferencia juntos pueden tener como máximo :max caracteres.',
+            'invalid_transaction_id' => 'El ID de transacción solo puede contener letras y dígitos, hasta :max caracteres.',
         ],
     ],
 

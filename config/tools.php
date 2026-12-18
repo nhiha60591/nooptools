@@ -405,7 +405,7 @@ return [
             'sample' => 'https://example.com',
         ],
 
-        'vietqr-generator' => [
+        'vietnam-bank-qr-generator' => [
             'category' => 'generators',
             'input' => 'form',
             'preview' => 'image-output',

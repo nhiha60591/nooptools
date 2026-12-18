@@ -384,7 +384,7 @@ return [
         'rounded' => 'Mai zagayayyen kusurwa',
         'dots' => 'Dige-dige',
         'circle' => 'Da\'ira',
-        'static' => 'A tsaye',
+        'static' => 'Tsayayye',
         'dynamic' => 'Mai canzawa',
     ],
 ];

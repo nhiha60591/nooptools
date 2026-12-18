@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Velikost loga (%)',
 
+    'bank' => 'Banka',
+
+    'account' => 'Číslo účtu',
+
+    'amount' => 'Částka (VND)',
+
+    'transaction_id' => 'ID transakce',
+
+    'note' => 'Poznámka k převodu',
+
     'choices' => [
         'format' => 'Formát',
         'minify' => 'Zmenšit (minify)',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Zaoblené',
         'dots' => 'Tečky',
         'circle' => 'Kruh',
+        'static' => 'Statický',
+        'dynamic' => 'Dynamický',
     ],
 ];

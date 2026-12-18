@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logotip o‘lchami (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Hisob raqami',
+
+    'amount' => 'Summa (VND)',
+
+    'transaction_id' => 'Tranzaksiya ID',
+
+    'note' => 'To‘lov izohi',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikatsiya',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Yumaloqlangan',
         'dots' => 'Nuqtalar',
         'circle' => 'Doira',
+        'static' => 'Statik',
+        'dynamic' => 'Dinamik',
     ],
 ];

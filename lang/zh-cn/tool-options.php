@@ -139,6 +139,8 @@ return [
 
     'amount' => '金额(VND)',
 
+    'transaction_id' => '交易 ID',
+
     'note' => '转账备注',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => '圆角',
         'dots' => '圆点',
         'circle' => '圆形',
-        'static' => '静态(由付款人输入金额)',
-        'dynamic' => '动态(含金额)',
+        'static' => '静态',
+        'dynamic' => '动态',
     ],
 ];

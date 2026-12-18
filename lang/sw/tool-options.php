@@ -384,7 +384,7 @@ return [
         'rounded' => 'Mviringo',
         'dots' => 'Vitone',
         'circle' => 'Duara',
-        'static' => 'Tuli (mlipaji huweka kiasi)',
-        'dynamic' => 'Badilika (pamoja na kiasi)',
+        'static' => 'Tuli',
+        'dynamic' => 'Badilika',
     ],
 ];

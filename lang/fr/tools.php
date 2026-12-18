@@ -679,10 +679,10 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'Générateur de QR VietQR',
-        'title' => 'Générateur de QR VietQR - Créer un QR code de virement bancaire (statique ou dynamique)',
-        'description' => 'Créez un QR code de virement bancaire VietQR que toutes les applications bancaires vietnamiennes peuvent scanner. Choisissez la banque, saisissez le numéro de compte, puis ajoutez le montant et un motif de virement pour obtenir un QR code dynamique.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Générateur de QR code bancaire du Vietnam',
+        'title' => 'Générateur de QR code bancaire du Vietnam - Créez un QR code de virement (statique ou dynamique)',
+        'description' => 'Créez un QR code de virement bancaire que toutes les applications bancaires vietnamiennes peuvent scanner. Choisissez la banque, saisissez le numéro de compte, puis ajoutez le montant et un motif de virement pour obtenir un QR code dynamique.',
         'faq' => [
             [
                 'question' => 'Quelle est la différence entre un QR code statique et un QR code dynamique ?',
@@ -690,31 +690,45 @@ return [
             ],
             [
                 'question' => 'Quelles applications peuvent le scanner ?',
-                'answer' => 'Toutes les applications bancaires du Vietnam compatibles avec les virements NAPAS 247, dont Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB et VPBank, ainsi que les portefeuilles électroniques comme MoMo et ZaloPay.',
+                'answer' => 'Toutes les applications bancaires du Vietnam compatibles avec les virements NAPAS 247, dont Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB et VPBank, ainsi que des portefeuilles électroniques comme MoMo et ZaloPay.',
             ],
             [
                 'question' => 'Un QR code dynamique expire-t-il ?',
-                'answer' => 'Non. Ici, « dynamique » signifie que le code inclut le montant, et non qu\'il est stocké en ligne. Les informations sont contenues dans le code lui-même : il fonctionne donc tant que le compte reste ouvert.',
+                'answer' => 'Non. Ici, « dynamique » signifie que le code inclut le montant, et non qu\'il est stocké en ligne. Les informations sont contenues dans le code lui-même : il reste donc valable tant que le compte est ouvert.',
             ],
             [
                 'question' => 'Pourquoi les accents sont-ils supprimés de mon motif de virement ?',
-                'answer' => 'Les banques n\'acceptent dans un motif de virement que des lettres sans accents, des chiffres et des espaces : « Thanh toán » devient donc « Thanh toan ». Le motif peut contenir jusqu\'à 50 caractères.',
+                'answer' => 'Les banques n\'acceptent dans un motif de virement que des lettres sans accents, des chiffres et des espaces ; « Thanh toán » devient donc « Thanh toan ». Le motif peut compter jusqu\'à 50 caractères.',
             ],
             [
                 'question' => 'Dois-je saisir le nom du titulaire du compte ?',
-                'answer' => 'Non. L\'application bancaire du payeur retrouve le nom à partir de la banque et du numéro de compte, puis l\'affiche avant la confirmation du virement, ce qui permet au payeur de le vérifier.',
+                'answer' => 'Non. L\'application bancaire du payeur retrouve le nom à partir de la banque et du numéro de compte, et l\'affiche avant la confirmation du virement, ce qui permet au payeur de le vérifier.',
             ],
             [
                 'question' => 'Mes informations bancaires sont-elles envoyées quelque part ?',
-                'answer' => 'Non. Le QR code est généré dans votre navigateur : votre numéro de compte, le montant et le motif n\'arrivent jamais sur nos serveurs.',
+                'answer' => 'Non. Le QR code est généré dans votre navigateur : votre numéro de compte, le montant et le motif n\'atteignent jamais nos serveurs.',
+            ],
+            [
+                'question' => 'À quoi sert l\'identifiant de transaction ?',
+                'answer' => 'Utilisez-le pour un numéro de commande, de facture ou de réservation afin de rapprocher chaque paiement. Il est enregistré dans le champ de référence du QR code et ajouté au début du motif du virement, car la plupart des banques n\'affichent que le motif sur le relevé. Utilisez uniquement des lettres et des chiffres, jusqu\'à 25 caractères.',
             ],
         ],
         'labels' => [
+            'hint_account' => 'Votre numéro de compte dans l\'application bancaire, sans espaces. Pas le numéro de votre carte.',
+            'hint_type_static' => 'Contient uniquement votre compte. Le payeur saisit le montant : vous pouvez donc l\'imprimer une fois et le réutiliser.',
+            'hint_type_dynamic' => 'Inclut le montant : le payeur n\'a plus qu\'à confirmer. Créez un nouveau code pour chaque paiement.',
+            'hint_transaction_id' => 'Un numéro de commande ou de facture pour rapprocher le paiement. Il est ajouté au début du motif du virement.',
+            'hint_note' => 'Affiché dans le virement. Les accents sont supprimés automatiquement.',
+            'placeholder_account' => 'p. ex. 0123456789',
+            'placeholder_amount' => 'p. ex. 250000',
+            'placeholder_transaction_id' => 'p. ex. DH1024',
+            'placeholder_note' => 'p. ex. Paiement de la commande',
             'any_amount' => 'Montant saisi par le payeur',
-            'invalid_account' => 'Saisissez un numéro de compte valide : 19 lettres ou chiffres au maximum.',
+            'invalid_account' => 'Saisissez un numéro de compte valide : jusqu\'à 19 lettres ou chiffres.',
             'invalid_bank' => 'Choisissez une banque dans la liste.',
-            'invalid_amount' => 'Saisissez un montant pour un QR code dynamique, ou choisissez Statique pour laisser le payeur le saisir.',
-            'note_too_long' => 'Le motif du virement ne peut pas dépasser :max caractères.',
+            'invalid_amount' => 'Saisissez un montant pour un QR code dynamique, ou choisissez Statique pour que le payeur le saisisse.',
+            'note_too_long' => 'L\'identifiant de transaction et le motif du virement ne peuvent pas dépasser :max caractères au total.',
+            'invalid_transaction_id' => 'L\'identifiant de transaction ne peut contenir que des lettres et des chiffres, jusqu\'à :max caractères.',
         ],
     ],
 

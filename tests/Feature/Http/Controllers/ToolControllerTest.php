@@ -163,8 +163,8 @@ it('shows the QR code in the output pane, with style, color and logo options', f
         ->assertSee('What you can put in a QR code');
 });
 
-it('shows the VietQR generator as a form, with the amount and transaction ID only for a dynamic code', function () {
-    $this->get('/en/vietqr-generator')
+it('shows the Vietnam bank QR generator as a form, with the amount and transaction ID only for a dynamic code', function () {
+    $this->get('/en/vietnam-bank-qr-generator')
         ->assertOk()
         ->assertSee('<option value="Vietcombank">Vietcombank</option>', escape: false)
         ->assertSee('placeholder="e.g. 0123456789"', escape: false)

@@ -384,7 +384,7 @@ return [
         'rounded' => 'Bo tròn',
         'dots' => 'Chấm',
         'circle' => 'Hình tròn',
-        'static' => 'Tĩnh (người chuyển tự nhập số tiền)',
-        'dynamic' => 'Động (kèm số tiền)',
+        'static' => 'Tĩnh',
+        'dynamic' => 'Động',
     ],
 ];

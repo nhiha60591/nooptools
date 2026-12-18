@@ -139,6 +139,8 @@ return [
 
     'amount' => 'Valor (VND)',
 
+    'transaction_id' => 'ID da transação',
+
     'note' => 'Descrição da transferência',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => 'Arredondado',
         'dots' => 'Pontos',
         'circle' => 'Círculo',
-        'static' => 'Estático (o pagador informa o valor)',
-        'dynamic' => 'Dinâmico (com valor)',
+        'static' => 'Estático',
+        'dynamic' => 'Dinâmico',
     ],
 ];

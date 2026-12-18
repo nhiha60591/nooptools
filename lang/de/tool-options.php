@@ -139,6 +139,8 @@ return [
 
     'amount' => 'Betrag (VND)',
 
+    'transaction_id' => 'Transaktions-ID',
+
     'note' => 'Verwendungszweck',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => 'Abgerundet',
         'dots' => 'Punkte',
         'circle' => 'Kreis',
-        'static' => 'Statisch (Zahler gibt den Betrag ein)',
-        'dynamic' => 'Dynamisch (mit Betrag)',
+        'static' => 'Statisch',
+        'dynamic' => 'Dynamisch',
     ],
 ];

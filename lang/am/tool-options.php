@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'የሎጎ መጠን (%)',
 
+    'bank' => 'ባንክ',
+
+    'account' => 'የሂሳብ ቁጥር',
+
+    'amount' => 'መጠን (VND)',
+
+    'transaction_id' => 'የግብይት መታወቂያ',
+
+    'note' => 'የማስተላለፍ ማስታወሻ',
+
     'choices' => [
         'format' => 'ቅርጸት',
         'minify' => 'አሳንስ (ቦታ ቆጥብ)',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'ክብ ጠርዝ',
         'dots' => 'ነጥቦች',
         'circle' => 'ክብ',
+        'static' => 'ቋሚ',
+        'dynamic' => 'ተለዋዋጭ',
     ],
 ];

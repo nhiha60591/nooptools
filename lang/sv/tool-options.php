@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logotypstorlek (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Kontonummer',
+
+    'amount' => 'Belopp (VND)',
+
+    'transaction_id' => 'Transaktions-ID',
+
+    'note' => 'Meddelande till mottagaren',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifiera',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Rundad',
         'dots' => 'Prickar',
         'circle' => 'Cirkel',
+        'static' => 'Statisk',
+        'dynamic' => 'Dynamisk',
     ],
 ];

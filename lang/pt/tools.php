@@ -679,42 +679,56 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'Gerador de VietQR',
-        'title' => 'Gerador de VietQR - Crie um QR Code de transferência bancária (estático ou dinâmico)',
-        'description' => 'Crie um QR Code de transferência bancária VietQR que qualquer app de banco vietnamita consegue ler. Escolha o banco, informe o número da conta e adicione o valor e uma mensagem da transferência para gerar um QR Code dinâmico.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Gerador de QR Code Bancário do Vietnã',
+        'title' => 'Gerador de QR Code Bancário do Vietnã - Crie um QR Code de transferência bancária (estático ou dinâmico)',
+        'description' => 'Crie um QR code de transferência bancária que qualquer app bancário vietnamita consegue ler. Escolha o banco, informe o número da conta e adicione o valor e uma descrição da transferência para gerar um QR code dinâmico.',
         'faq' => [
             [
-                'question' => 'Qual é a diferença entre um QR Code estático e um dinâmico?',
-                'answer' => 'Um QR Code estático contém apenas o seu banco e o número da conta, então quem paga digita o valor. Imprima uma vez e use em todos os pagamentos. Um QR Code dinâmico também contém o valor, então quem paga só precisa confirmar a transferência. Crie um novo para cada pedido ou fatura.',
+                'question' => 'Qual é a diferença entre um QR code estático e um dinâmico?',
+                'answer' => 'Um QR code estático contém apenas o seu banco e o número da conta, então quem paga digita o valor. Imprima uma vez e use para todos os pagamentos. Um QR code dinâmico também contém o valor, então quem paga só precisa confirmar a transferência. Crie um novo para cada pedido ou fatura.',
             ],
             [
                 'question' => 'Quais apps conseguem ler o código?',
-                'answer' => 'Todos os apps de banco do Vietnã compatíveis com transferências NAPAS 247, incluindo Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB e VPBank, além de carteiras digitais como MoMo e ZaloPay.',
+                'answer' => 'Todos os apps bancários do Vietnã que oferecem suporte a transferências NAPAS 247, incluindo Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB e VPBank, além de carteiras digitais como MoMo e ZaloPay.',
             ],
             [
-                'question' => 'O QR Code dinâmico expira?',
-                'answer' => 'Não. Aqui, "dinâmico" significa que o código inclui o valor, e não que ele fica armazenado online. Os dados estão dentro do próprio código, então ele funciona enquanto a conta estiver aberta.',
+                'question' => 'Um QR code dinâmico expira?',
+                'answer' => 'Não. "Dinâmico" aqui significa que o código inclui o valor, e não que ele fica armazenado online. Os dados estão no próprio código, então ele funciona enquanto a conta estiver aberta.',
             ],
             [
-                'question' => 'Por que os acentos são removidos da minha mensagem de transferência?',
-                'answer' => 'Os bancos só aceitam letras sem acento, números e espaços na mensagem da transferência, então "Thanh toán" vira "Thanh toan". A mensagem pode ter até 50 caracteres.',
+                'question' => 'Por que os acentos foram removidos da minha descrição da transferência?',
+                'answer' => 'Os bancos só aceitam letras sem acento, números e espaços na descrição da transferência, então "Thanh toán" vira "Thanh toan". A descrição pode ter até 50 caracteres.',
             ],
             [
                 'question' => 'Preciso informar o nome do titular da conta?',
-                'answer' => 'Não. O app de banco de quem paga consulta o nome a partir do banco e do número da conta e o exibe antes de confirmar a transferência, para que a pessoa possa conferir.',
+                'answer' => 'Não. O app bancário de quem paga busca o nome a partir do banco e do número da conta e o exibe antes de confirmar a transferência, para que a pessoa possa conferir.',
             ],
             [
-                'question' => 'Minhas informações bancárias são enviadas para algum lugar?',
-                'answer' => 'Não. O QR Code é gerado no seu navegador, então o número da conta, o valor e a mensagem nunca chegam aos nossos servidores.',
+                'question' => 'Meus dados bancários são enviados para algum lugar?',
+                'answer' => 'Não. O QR code é gerado no seu navegador, então o número da conta, o valor e a descrição nunca chegam aos nossos servidores.',
+            ],
+            [
+                'question' => 'Para que serve o ID da transação?',
+                'answer' => 'Use para o número de um pedido, fatura ou reserva, para conciliar cada pagamento. Ele é guardado no campo de referência do QR code e também adicionado ao início da descrição da transferência, porque a maioria dos bancos mostra apenas a descrição no extrato. Use somente letras e números, com até 25 caracteres.',
             ],
         ],
         'labels' => [
+            'hint_account' => 'O número da sua conta no app do banco, sem espaços. Não é o número do cartão.',
+            'hint_type_static' => 'Contém apenas a sua conta. Quem paga digita o valor, então você pode imprimir uma vez e reutilizar.',
+            'hint_type_dynamic' => 'Inclui o valor, então quem paga só confirma. Crie um novo código para cada pagamento.',
+            'hint_transaction_id' => 'Um número de pedido ou fatura, para conciliar o pagamento. Ele é adicionado ao início da descrição da transferência.',
+            'hint_note' => 'Aparece na transferência. Os acentos são removidos automaticamente.',
+            'placeholder_account' => 'ex.: 0123456789',
+            'placeholder_amount' => 'ex.: 250000',
+            'placeholder_transaction_id' => 'ex.: DH1024',
+            'placeholder_note' => 'ex.: Pagamento do pedido',
             'any_amount' => 'Valor informado por quem paga',
             'invalid_account' => 'Informe um número de conta válido: até 19 letras ou números.',
             'invalid_bank' => 'Escolha um banco da lista.',
-            'invalid_amount' => 'Informe um valor para um QR Code dinâmico ou escolha Estático para que quem paga digite o valor.',
-            'note_too_long' => 'A mensagem da transferência pode ter no máximo :max caracteres.',
+            'invalid_amount' => 'Informe um valor para o QR code dinâmico ou escolha Estático para que quem paga digite o valor.',
+            'note_too_long' => 'O ID da transação e a descrição da transferência juntos podem ter no máximo :max caracteres.',
+            'invalid_transaction_id' => 'O ID da transação só pode conter letras e números, com até :max caracteres.',
         ],
     ],
 

@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logogrootte (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Rekeningnummer',
+
+    'amount' => 'Bedrag (VND)',
+
+    'transaction_id' => 'Transactie-ID',
+
+    'note' => 'Omschrijving overboeking',
+
     'choices' => [
         'format' => 'Opmaak',
         'minify' => 'Minificeren',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Afgerond',
         'dots' => 'Stippen',
         'circle' => 'Cirkel',
+        'static' => 'Statisch',
+        'dynamic' => 'Dynamisch',
     ],
 ];

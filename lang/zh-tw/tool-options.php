@@ -384,7 +384,7 @@ return [
         'rounded' => '圓角',
         'dots' => '圓點',
         'circle' => '圓形',
-        'static' => '靜態(由付款人輸入金額)',
-        'dynamic' => '動態(含金額)',
+        'static' => '靜態',
+        'dynamic' => '動態',
     ],
 ];

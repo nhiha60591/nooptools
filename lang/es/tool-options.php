@@ -139,6 +139,8 @@ return [
 
     'amount' => 'Importe (VND)',
 
+    'transaction_id' => 'ID de transacción',
+
     'note' => 'Concepto de la transferencia',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => 'Redondeado',
         'dots' => 'Puntos',
         'circle' => 'Círculo',
-        'static' => 'Estático (el pagador introduce el importe)',
-        'dynamic' => 'Dinámico (con importe)',
+        'static' => 'Estático',
+        'dynamic' => 'Dinámico',
     ],
 ];

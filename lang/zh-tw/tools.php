@@ -679,50 +679,6 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'VietQR 產生器',
-        'title' => 'VietQR 產生器 - 建立銀行轉帳 QR Code(靜態或動態)',
-        'description' => '製作越南所有銀行 App 都能掃描的 VietQR 銀行轉帳 QR Code。選擇銀行、輸入帳號,再加上金額與轉帳備註,即可產生動態 QR Code。',
-        'faq' => [
-            [
-                'question' => '靜態與動態 QR Code 有什麼差別?',
-                'answer' => '靜態 QR Code 只包含銀行與帳號,金額由付款人自行輸入。只要列印一次,就能用於每一筆付款。動態 QR Code 還包含金額,付款人只需確認轉帳即可。每筆訂單或發票請各建立一個新的 QR Code。',
-            ],
-            [
-                'question' => '哪些 App 可以掃描?',
-                'answer' => '越南所有支援 NAPAS 247 轉帳的銀行 App 都可以,包括 Vietcombank、VietinBank、BIDV、Agribank、MB Bank、Techcombank、ACB 和 VPBank,以及 MoMo、ZaloPay 等電子錢包。',
-            ],
-            [
-                'question' => '動態 QR Code 會過期嗎?',
-                'answer' => '不會。這裡的「動態」是指 QR Code 內含金額,並不是儲存在線上。所有資料都在 QR Code 本身,只要帳戶沒有關閉,就能一直使用。',
-            ],
-            [
-                'question' => '為什麼我的轉帳備註中的重音符號被移除了?',
-                'answer' => '銀行的轉帳備註只接受不含重音符號的字母、數字和空格,因此「Thanh toán」會變成「Thanh toan」。備註最多可輸入 50 個字元。',
-            ],
-            [
-                'question' => '需要輸入帳戶持有人姓名嗎?',
-                'answer' => '不需要。付款人的銀行 App 會根據銀行與帳號查詢姓名,並在確認轉帳前顯示,方便付款人核對。',
-            ],
-            [
-                'question' => '交易編號有什麼用途?',
-                'answer' => '可填入訂單、發票或預約編號,方便您對應每一筆付款。它會存放在 QR Code 的參考欄位,同時加在轉帳備註的開頭,因為大多數銀行的對帳單只會顯示備註。請只使用字母和數字,最多 25 個字元。',
-            ],
-            [
-                'question' => '我的銀行資訊會被傳送到其他地方嗎?',
-                'answer' => '不會。QR Code 是在您的瀏覽器中產生的,您的帳號、金額和備註都不會傳送到我們的伺服器。',
-            ],
-        ],
-        'labels' => [
-            'any_amount' => '由付款人輸入金額',
-            'invalid_account' => '請輸入有效的帳號:最多 19 個字母或數字。',
-            'invalid_bank' => '請從清單中選擇銀行。',
-            'invalid_amount' => '動態 QR Code 請輸入金額,或選擇「靜態」讓付款人自行輸入。',
-            'note_too_long' => '交易編號與轉帳備註合計最多 :max 個字元。',
-            'invalid_transaction_id' => '交易編號只能包含字母和數字,最多 :max 個字元。',
-        ],
-    ],
-
     'number-to-words' => [
         'name' => '數字轉文字',
         'title' => '線上數字轉文字換算器',

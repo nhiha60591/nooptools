@@ -471,10 +471,10 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'VietQR Generator',
-        'title' => 'VietQR Generator - Create a Bank Transfer QR Code (Static or Dynamic)',
-        'description' => 'Make a VietQR bank transfer QR code that every Vietnamese banking app can scan. Choose the bank, enter the account number, and add the amount and a transfer note for a dynamic QR code.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam Bank QR Generator',
+        'title' => 'Vietnam Bank QR Generator - Create a Bank Transfer QR Code (Static or Dynamic)',
+        'description' => 'Make a bank transfer QR code that every Vietnamese banking app can scan. Choose the bank, enter the account number, and add the amount and a transfer note for a dynamic QR code.',
         'faq' => [
             ['question' => 'What is the difference between a static and a dynamic QR code?', 'answer' => 'A static QR code holds only your bank and account number, so the payer types the amount. Print it once and use it for every payment. A dynamic QR code also holds the amount, so the payer only confirms the transfer. Make a new one for each order or invoice.'],
             ['question' => 'Which apps can scan it?', 'answer' => 'Every banking app in Vietnam that supports NAPAS 247 transfers, including Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB and VPBank, plus wallets such as MoMo and ZaloPay.'],

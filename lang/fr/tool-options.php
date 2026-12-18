@@ -139,6 +139,8 @@ return [
 
     'amount' => 'Montant (VND)',
 
+    'transaction_id' => 'ID de transaction',
+
     'note' => 'Motif du virement',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => 'Arrondi',
         'dots' => 'Points',
         'circle' => 'Cercle',
-        'static' => 'Statique (le payeur saisit le montant)',
-        'dynamic' => 'Dynamique (avec montant)',
+        'static' => 'Statique',
+        'dynamic' => 'Dynamique',
     ],
 ];

@@ -384,7 +384,7 @@ return [
         'rounded' => 'Zaokrąglone',
         'dots' => 'Kropki',
         'circle' => 'Koło',
-        'static' => 'Statyczny (płatnik wpisuje kwotę)',
-        'dynamic' => 'Dynamiczny (z kwotą)',
+        'static' => 'Statyczny',
+        'dynamic' => 'Dynamiczny',
     ],
 ];

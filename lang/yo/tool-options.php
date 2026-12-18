@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Ìwọ̀n àmì ìdánimọ̀ (%)',
 
+    'bank' => 'Báńkì',
+
+    'account' => 'Nọ́ńbà àkáǹtì',
+
+    'amount' => 'Iye owó (VND)',
+
+    'transaction_id' => 'ID ìdúnàádúrà',
+
+    'note' => 'Àkọsílẹ̀ ìfiránṣẹ́ owó',
+
     'choices' => [
         'format' => 'Ọna kika',
         'minify' => 'Dín kù',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Yípo díẹ̀',
         'dots' => 'Àwọn ẹ̀kán',
         'circle' => 'Àyíká',
+        'static' => 'Aláìyípadà',
+        'dynamic' => 'Aláyípadà',
     ],
 ];

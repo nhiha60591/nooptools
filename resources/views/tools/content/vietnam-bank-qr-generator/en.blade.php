@@ -1,8 +1,8 @@
-{{-- vietqr-generator page content (en). Plain HTML is styled by .tool-prose; $tool is available. --}}
+{{-- vietnam-bank-qr-generator page content (en). Plain HTML is styled by .tool-prose; $tool is available. --}}
 
 <h2>Get paid by bank transfer with a QR code</h2>
-<p>VietQR is the national QR standard for bank transfers in Vietnam, run by NAPAS. The payer scans your code in their banking app, sees your bank, account and name filled in, and confirms the transfer. There are no typing mistakes and no fees for the QR code.</p>
-<p>This tool makes VietQR codes in your browser. Your account number and amounts are never sent to our servers, and the codes do not expire.</p>
+<p>Banks in Vietnam share one QR code standard for transfers, run by NAPAS, the national payment network. The payer scans your code in their banking app, sees your bank, account and name filled in, and confirms the transfer. There are no typing mistakes and no fees for the QR code.</p>
+<p>This tool makes these bank transfer QR codes in your browser. Your account number and amounts are never sent to our servers, and the codes do not expire.</p>
 
 <h2>How to use it</h2>
 <ol>
@@ -28,10 +28,10 @@
 </table>
 <p>Both types can include a transaction ID and a transfer note. The transaction ID is added to the start of the note, so it shows in your bank statement and you can match each payment to its order.</p>
 
-<h2>What is inside a VietQR code</h2>
+<h2>What is inside a bank transfer QR code</h2>
 <p>The code holds text in the EMVCo format that banks use worldwide, with these fields:</p>
 <ul>
-    <li>The VietQR scheme ID and the bank's 6-digit bank identification number (BIN), such as <code>970436</code> for Vietcombank.</li>
+    <li>The NAPAS scheme ID and the bank's 6-digit bank identification number (BIN), such as <code>970436</code> for Vietcombank.</li>
     <li>Your account number and the service code for a transfer to an account.</li>
     <li>The currency (Vietnamese dong) and the country (Vietnam).</li>
     <li>For a dynamic code, the amount.</li>

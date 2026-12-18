@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Dimensiune logo (%)',
 
+    'bank' => 'Banca',
+
+    'account' => 'Număr de cont',
+
+    'amount' => 'Sumă (VND)',
+
+    'transaction_id' => 'ID tranzacție',
+
+    'note' => 'Mențiune transfer',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifică',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Rotunjit',
         'dots' => 'Puncte',
         'circle' => 'Cerc',
+        'static' => 'Static',
+        'dynamic' => 'Dinamic',
     ],
 ];

@@ -679,42 +679,56 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'Pembuat VietQR',
-        'title' => 'Pembuat VietQR - Buat Kode QR Transfer Bank (Statis atau Dinamis)',
-        'description' => 'Buat kode QR transfer bank VietQR yang bisa dipindai oleh semua aplikasi perbankan di Vietnam. Pilih bank, masukkan nomor rekening, lalu tambahkan jumlah dan catatan transfer untuk kode QR dinamis.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Pembuat QR Bank Vietnam',
+        'title' => 'Pembuat QR Bank Vietnam - Buat Kode QR Transfer Bank (Statis atau Dinamis)',
+        'description' => 'Buat kode QR transfer bank yang bisa dipindai oleh semua aplikasi perbankan Vietnam. Pilih bank, masukkan nomor rekening, lalu tambahkan jumlah dan catatan transfer untuk kode QR dinamis.',
         'faq' => [
             [
                 'question' => 'Apa perbedaan antara kode QR statis dan dinamis?',
-                'answer' => 'Kode QR statis hanya berisi bank dan nomor rekening Anda, sehingga pembayar mengetik sendiri jumlahnya. Cetak sekali dan pakai untuk setiap pembayaran. Kode QR dinamis juga berisi jumlah, sehingga pembayar tinggal mengonfirmasi transfer. Buat kode baru untuk setiap pesanan atau faktur.',
+                'answer' => 'Kode QR statis hanya berisi bank dan nomor rekening Anda, sehingga pembayar mengetik sendiri jumlahnya. Cetak sekali dan gunakan untuk setiap pembayaran. Kode QR dinamis juga berisi jumlah, sehingga pembayar hanya perlu mengonfirmasi transfer. Buat kode baru untuk setiap pesanan atau faktur.',
             ],
             [
                 'question' => 'Aplikasi apa saja yang bisa memindainya?',
                 'answer' => 'Semua aplikasi perbankan di Vietnam yang mendukung transfer NAPAS 247, termasuk Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB, dan VPBank, serta dompet digital seperti MoMo dan ZaloPay.',
             ],
             [
-                'question' => 'Apakah kode QR dinamis kedaluwarsa?',
-                'answer' => 'Tidak. "Dinamis" di sini berarti kode tersebut menyertakan jumlah, bukan disimpan secara online. Semua detail ada di dalam kode itu sendiri, jadi kode tetap berfungsi selama rekening masih aktif.',
+                'question' => 'Apakah kode QR dinamis bisa kedaluwarsa?',
+                'answer' => 'Tidak. "Dinamis" di sini berarti kode tersebut memuat jumlah, bukan disimpan secara online. Semua detail ada di dalam kodenya sendiri, jadi kode tetap berfungsi selama rekening masih aktif.',
             ],
             [
-                'question' => 'Mengapa tanda aksen pada catatan transfer saya dihapus?',
+                'question' => 'Mengapa aksen pada catatan transfer saya dihapus?',
                 'answer' => 'Bank hanya menerima huruf tanpa aksen, angka, dan spasi pada catatan transfer, sehingga "Thanh toán" menjadi "Thanh toan". Catatan dapat berisi hingga 50 karakter.',
             ],
             [
                 'question' => 'Apakah saya perlu memasukkan nama pemilik rekening?',
-                'answer' => 'Tidak. Aplikasi perbankan pembayar akan mencari nama tersebut berdasarkan bank dan nomor rekening, lalu menampilkannya sebelum transfer dikonfirmasi, sehingga pembayar bisa memeriksanya.',
+                'answer' => 'Tidak. Aplikasi perbankan pembayar akan mencari nama dari bank dan nomor rekening, lalu menampilkannya sebelum transfer dikonfirmasi, sehingga pembayar bisa memeriksanya.',
             ],
             [
                 'question' => 'Apakah informasi bank saya dikirim ke suatu tempat?',
-                'answer' => 'Tidak. Kode QR dibuat di browser Anda, jadi nomor rekening, jumlah, dan catatan Anda tidak pernah sampai ke server kami.',
+                'answer' => 'Tidak. Kode QR dibuat di browser Anda, sehingga nomor rekening, jumlah, dan catatan Anda tidak pernah sampai ke server kami.',
+            ],
+            [
+                'question' => 'Untuk apa ID transaksi?',
+                'answer' => 'Gunakan untuk nomor pesanan, faktur, atau pemesanan agar Anda bisa mencocokkan setiap pembayaran. ID ini disimpan di kolom referensi kode QR dan juga ditambahkan di awal catatan transfer, karena kebanyakan bank hanya menampilkan catatan di mutasi rekening. Gunakan huruf dan angka saja, maksimal 25 karakter.',
             ],
         ],
         'labels' => [
+            'hint_account' => 'Nomor rekening Anda di aplikasi perbankan, tanpa spasi. Bukan nomor kartu.',
+            'hint_type_static' => 'Hanya berisi rekening Anda. Pembayar mengetik sendiri jumlahnya, jadi Anda bisa mencetaknya sekali dan memakainya berulang.',
+            'hint_type_dynamic' => 'Sudah termasuk jumlah, jadi pembayar hanya perlu mengonfirmasi. Buat kode baru untuk setiap pembayaran.',
+            'hint_transaction_id' => 'Nomor pesanan atau faktur untuk mencocokkan pembayaran. Ditambahkan di awal catatan transfer.',
+            'hint_note' => 'Ditampilkan pada transfer. Aksen dihapus secara otomatis.',
+            'placeholder_account' => 'mis. 0123456789',
+            'placeholder_amount' => 'mis. 250000',
+            'placeholder_transaction_id' => 'mis. DH1024',
+            'placeholder_note' => 'mis. Pembayaran pesanan',
             'any_amount' => 'Jumlah diisi oleh pembayar',
             'invalid_account' => 'Masukkan nomor rekening yang valid: maksimal 19 huruf atau angka.',
             'invalid_bank' => 'Pilih bank dari daftar.',
             'invalid_amount' => 'Masukkan jumlah untuk kode QR dinamis, atau pilih Statis agar pembayar yang mengisinya.',
-            'note_too_long' => 'Catatan transfer maksimal :max karakter.',
+            'note_too_long' => 'ID transaksi dan catatan transfer digabung maksimal :max karakter.',
+            'invalid_transaction_id' => 'ID transaksi hanya boleh berisi huruf dan angka, maksimal :max karakter.',
         ],
     ],
 

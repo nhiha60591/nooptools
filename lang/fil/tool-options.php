@@ -384,7 +384,7 @@ return [
         'rounded' => 'Bilugan',
         'dots' => 'Mga tuldok',
         'circle' => 'Bilog',
-        'static' => 'Static (ang nagbabayad ang maglalagay ng halaga)',
-        'dynamic' => 'Dynamic (may halaga)',
+        'static' => 'Static',
+        'dynamic' => 'Dynamic',
     ],
 ];

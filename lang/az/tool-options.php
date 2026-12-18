@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Loqo ölçüsü (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Hesab nömrəsi',
+
+    'amount' => 'Məbləğ (VND)',
+
+    'transaction_id' => 'Əməliyyat ID-si',
+
+    'note' => 'Köçürmə qeydi',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Sıxılmış',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Yuvarlaqlaşdırılmış',
         'dots' => 'Nöqtələr',
         'circle' => 'Dairə',
+        'static' => 'Statik',
+        'dynamic' => 'Dinamik',
     ],
 ];

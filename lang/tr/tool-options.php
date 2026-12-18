@@ -384,7 +384,7 @@ return [
         'rounded' => 'Yuvarlatılmış',
         'dots' => 'Noktalar',
         'circle' => 'Daire',
-        'static' => 'Statik (tutarı ödeyen girer)',
-        'dynamic' => 'Dinamik (tutarlı)',
+        'static' => 'Statik',
+        'dynamic' => 'Dinamik',
     ],
 ];

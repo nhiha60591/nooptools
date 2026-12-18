@@ -679,50 +679,6 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'Tạo mã VietQR',
-        'title' => 'Tạo mã VietQR - Tạo mã QR chuyển khoản ngân hàng (tĩnh hoặc động)',
-        'description' => 'Tạo mã QR chuyển khoản VietQR mà mọi ứng dụng ngân hàng tại Việt Nam đều quét được. Chọn ngân hàng, nhập số tài khoản, rồi thêm số tiền và nội dung chuyển khoản để có mã QR động.',
-        'faq' => [
-            [
-                'question' => 'Mã QR tĩnh và mã QR động khác nhau như thế nào?',
-                'answer' => 'Mã QR tĩnh chỉ chứa ngân hàng và số tài khoản của bạn, nên người chuyển phải tự nhập số tiền. Bạn chỉ cần in một lần và dùng cho mọi lần thanh toán. Mã QR động còn chứa cả số tiền, nên người chuyển chỉ cần xác nhận giao dịch. Hãy tạo mã mới cho mỗi đơn hàng hoặc hóa đơn.',
-            ],
-            [
-                'question' => 'Những ứng dụng nào có thể quét được mã?',
-                'answer' => 'Mọi ứng dụng ngân hàng tại Việt Nam hỗ trợ chuyển khoản NAPAS 247, bao gồm Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB và VPBank, cùng các ví điện tử như MoMo và ZaloPay.',
-            ],
-            [
-                'question' => 'Mã QR động có hết hạn không?',
-                'answer' => 'Không. "Động" ở đây nghĩa là mã có kèm số tiền, chứ không phải được lưu trực tuyến. Mọi thông tin nằm ngay trong mã, nên mã dùng được miễn là tài khoản vẫn còn hoạt động.',
-            ],
-            [
-                'question' => 'Vì sao nội dung chuyển khoản của tôi bị bỏ dấu?',
-                'answer' => 'Ngân hàng chỉ chấp nhận chữ cái không dấu, chữ số và khoảng trắng trong nội dung chuyển khoản, nên "Thanh toán" sẽ thành "Thanh toan". Nội dung dài tối đa 50 ký tự.',
-            ],
-            [
-                'question' => 'Tôi có cần nhập tên chủ tài khoản không?',
-                'answer' => 'Không. Ứng dụng ngân hàng của người chuyển sẽ tra tên từ ngân hàng và số tài khoản, rồi hiển thị trước khi xác nhận chuyển khoản để người chuyển kiểm tra.',
-            ],
-            [
-                'question' => 'Mã giao dịch dùng để làm gì?',
-                'answer' => 'Dùng cho mã đơn hàng, hóa đơn hoặc mã đặt chỗ để bạn đối chiếu từng khoản thanh toán. Mã này được lưu trong trường tham chiếu của mã QR và cũng được thêm vào đầu nội dung chuyển khoản, vì hầu hết ngân hàng chỉ hiển thị nội dung chuyển khoản trong sao kê. Chỉ dùng chữ cái và chữ số, tối đa 25 ký tự.',
-            ],
-            [
-                'question' => 'Thông tin ngân hàng của tôi có bị gửi đi đâu không?',
-                'answer' => 'Không. Mã QR được tạo ngay trong trình duyệt của bạn, nên số tài khoản, số tiền và nội dung không bao giờ đến máy chủ của chúng tôi.',
-            ],
-        ],
-        'labels' => [
-            'any_amount' => 'Số tiền do người chuyển nhập',
-            'invalid_account' => 'Hãy nhập số tài khoản hợp lệ: tối đa 19 chữ cái hoặc chữ số.',
-            'invalid_bank' => 'Hãy chọn một ngân hàng trong danh sách.',
-            'invalid_amount' => 'Hãy nhập số tiền cho mã QR động, hoặc chọn Tĩnh để người chuyển tự nhập.',
-            'note_too_long' => 'Mã giao dịch và nội dung chuyển khoản cộng lại tối đa :max ký tự.',
-            'invalid_transaction_id' => 'Mã giao dịch chỉ được chứa chữ cái và chữ số, tối đa :max ký tự.',
-        ],
-    ],
-
     'number-to-words' => [
         'name' => 'Đọc số thành chữ',
         'title' => 'Chuyển số thành chữ trực tuyến',

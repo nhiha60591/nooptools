@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'גודל הלוגו (%)',
 
+    'bank' => 'בנק',
+
+    'account' => 'מספר חשבון',
+
+    'amount' => 'סכום (VND)',
+
+    'transaction_id' => 'מזהה עסקה',
+
+    'note' => 'הערה להעברה',
+
     'choices' => [
         'format' => 'פורמט',
         'minify' => 'מזעור',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'מעוגל',
         'dots' => 'נקודות',
         'circle' => 'עיגול',
+        'static' => 'סטטי',
+        'dynamic' => 'דינמי',
     ],
 ];

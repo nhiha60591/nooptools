@@ -139,6 +139,8 @@ return [
 
     'amount' => 'Jumlah (VND)',
 
+    'transaction_id' => 'ID Transaksi',
+
     'note' => 'Catatan transfer',
 
     'choices' => [
@@ -382,7 +384,7 @@ return [
         'rounded' => 'Membulat',
         'dots' => 'Titik',
         'circle' => 'Lingkaran',
-        'static' => 'Statis (pembayar mengisi jumlah)',
-        'dynamic' => 'Dinamis (dengan jumlah)',
+        'static' => 'Statis',
+        'dynamic' => 'Dinamis',
     ],
 ];

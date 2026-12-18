@@ -679,10 +679,10 @@ return [
         ],
     ],
 
-    'vietqr-generator' => [
-        'name' => 'VietQR-Generator',
-        'title' => 'VietQR-Generator – QR-Code für Banküberweisungen erstellen (statisch oder dynamisch)',
-        'description' => 'Erstellen Sie einen VietQR-Code für Banküberweisungen, den jede vietnamesische Banking-App scannen kann. Wählen Sie die Bank, geben Sie die Kontonummer ein und ergänzen Sie für einen dynamischen QR-Code Betrag und Verwendungszweck.',
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam-Bank-QR-Code-Generator',
+        'title' => 'Vietnam-Bank-QR-Code-Generator – QR-Code für Banküberweisungen erstellen (statisch oder dynamisch)',
+        'description' => 'Erstellen Sie einen QR-Code für Banküberweisungen, den jede vietnamesische Banking-App scannen kann. Wählen Sie die Bank, geben Sie die Kontonummer ein und ergänzen Sie für einen dynamischen QR-Code Betrag und Verwendungszweck.',
         'faq' => [
             [
                 'question' => 'Was ist der Unterschied zwischen einem statischen und einem dynamischen QR-Code?',
@@ -694,27 +694,41 @@ return [
             ],
             [
                 'question' => 'Läuft ein dynamischer QR-Code ab?',
-                'answer' => 'Nein. „Dynamisch“ bedeutet hier nur, dass der Code den Betrag enthält, nicht dass er online gespeichert wird. Alle Angaben stecken im Code selbst, er funktioniert also, solange das Konto besteht.',
+                'answer' => 'Nein. „Dynamisch“ bedeutet hier nur, dass der Code den Betrag enthält, nicht, dass er online gespeichert wird. Die Daten stecken im Code selbst, er funktioniert also, solange das Konto besteht.',
             ],
             [
-                'question' => 'Warum werden die Akzente aus meinem Verwendungszweck entfernt?',
-                'answer' => 'Banken akzeptieren im Verwendungszweck nur Buchstaben ohne Akzente, Ziffern und Leerzeichen. Aus „Thanh toán“ wird deshalb „Thanh toan“. Der Verwendungszweck darf bis zu 50 Zeichen lang sein.',
+                'question' => 'Warum werden die Akzente in meinem Verwendungszweck entfernt?',
+                'answer' => 'Banken akzeptieren im Verwendungszweck nur Buchstaben ohne Akzente, Ziffern und Leerzeichen. Aus „Thanh toán“ wird daher „Thanh toan“. Der Verwendungszweck darf bis zu 50 Zeichen lang sein.',
             ],
             [
                 'question' => 'Muss ich den Namen des Kontoinhabers eingeben?',
-                'answer' => 'Nein. Die Banking-App des Zahlers ruft den Namen anhand von Bank und Kontonummer ab und zeigt ihn vor der Bestätigung der Überweisung an, sodass der Zahler ihn prüfen kann.',
+                'answer' => 'Nein. Die Banking-App des Zahlers ermittelt den Namen anhand von Bank und Kontonummer und zeigt ihn vor der Bestätigung der Überweisung an, sodass der Zahler ihn prüfen kann.',
             ],
             [
                 'question' => 'Werden meine Bankdaten irgendwohin gesendet?',
-                'answer' => 'Nein. Der QR-Code wird in Ihrem Browser erstellt, Kontonummer, Betrag und Verwendungszweck gelangen nie auf unsere Server.',
+                'answer' => 'Nein. Der QR-Code wird in Ihrem Browser erstellt, Ihre Kontonummer, der Betrag und der Verwendungszweck gelangen nie auf unsere Server.',
+            ],
+            [
+                'question' => 'Wofür ist die Transaktions-ID?',
+                'answer' => 'Verwenden Sie sie für eine Bestell-, Rechnungs- oder Buchungsnummer, um jede Zahlung zuordnen zu können. Sie wird im Referenzfeld des QR-Codes gespeichert und zusätzlich an den Anfang des Verwendungszwecks gesetzt, da die meisten Banken im Kontoauszug nur den Verwendungszweck anzeigen. Verwenden Sie nur Buchstaben und Ziffern, maximal 25 Zeichen.',
             ],
         ],
         'labels' => [
+            'hint_account' => 'Ihre Kontonummer in der Banking-App, ohne Leerzeichen. Nicht Ihre Kartennummer.',
+            'hint_type_static' => 'Enthält nur Ihr Konto. Der Zahler gibt den Betrag selbst ein, daher können Sie ihn einmal drucken und immer wieder verwenden.',
+            'hint_type_dynamic' => 'Enthält den Betrag, sodass der Zahler nur noch bestätigt. Erstellen Sie für jede Zahlung einen neuen Code.',
+            'hint_transaction_id' => 'Eine Bestell- oder Rechnungsnummer zur Zuordnung der Zahlung. Sie wird an den Anfang des Verwendungszwecks gesetzt.',
+            'hint_note' => 'Wird in der Überweisung angezeigt. Akzente werden automatisch entfernt.',
+            'placeholder_account' => 'z. B. 0123456789',
+            'placeholder_amount' => 'z. B. 250000',
+            'placeholder_transaction_id' => 'z. B. DH1024',
+            'placeholder_note' => 'z. B. Zahlung für Bestellung',
             'any_amount' => 'Betrag wird vom Zahler eingegeben',
             'invalid_account' => 'Geben Sie eine gültige Kontonummer ein: bis zu 19 Buchstaben oder Ziffern.',
             'invalid_bank' => 'Wählen Sie eine Bank aus der Liste.',
-            'invalid_amount' => 'Geben Sie für einen dynamischen QR-Code einen Betrag ein oder wählen Sie „Statisch“, damit der Zahler den Betrag selbst eingibt.',
-            'note_too_long' => 'Der Verwendungszweck darf höchstens :max Zeichen lang sein.',
+            'invalid_amount' => 'Geben Sie für einen dynamischen QR-Code einen Betrag ein oder wählen Sie „Statisch“, damit der Zahler ihn eingibt.',
+            'note_too_long' => 'Transaktions-ID und Verwendungszweck dürfen zusammen höchstens :max Zeichen lang sein.',
+            'invalid_transaction_id' => 'Die Transaktions-ID darf nur Buchstaben und Ziffern enthalten, höchstens :max Zeichen.',
         ],
     ],
 

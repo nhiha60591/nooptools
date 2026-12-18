@@ -2,11 +2,11 @@ import { encodeQr } from '../lib/qr.js';
 import { clamp, color, qrDownloadBlob, renderQr } from '../lib/qr-render.js';
 import { BANKS, cleanNote, MAX_NOTE_LENGTH, MAX_REFERENCE_LENGTH, vietQrPayload } from '../lib/vietqr.js';
 
-/** Largest amount the VietQR amount field holds (13 digits). */
+/** Largest amount the amount field holds (13 digits). */
 const MAX_AMOUNT = 9_999_999_999_999;
 
 /**
- * Bank transfer QR code (VietQR) from the form: bank, account, type, and for a
+ * Vietnam bank transfer QR code (NAPAS 247, see lib/vietqr.js) from the form: bank, account, type, and for a
  * dynamic code the amount and transaction ID, plus a note. Nothing is shown
  * until an account number is entered.
  */

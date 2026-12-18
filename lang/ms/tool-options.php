@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Saiz logo (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Nombor akaun',
+
+    'amount' => 'Jumlah (VND)',
+
+    'transaction_id' => 'ID transaksi',
+
+    'note' => 'Catatan pemindahan',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Kecilkan',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Bulat bucu',
         'dots' => 'Titik',
         'circle' => 'Bulatan',
+        'static' => 'Statik',
+        'dynamic' => 'Dinamik',
     ],
 ];

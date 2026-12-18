@@ -384,7 +384,7 @@ return [
         'rounded' => '둥근 모서리',
         'dots' => '점',
         'circle' => '원형',
-        'static' => '고정형(송금인이 금액 입력)',
-        'dynamic' => '변동형(금액 포함)',
+        'static' => '정적',
+        'dynamic' => '동적',
     ],
 ];
