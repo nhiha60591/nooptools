@@ -89,6 +89,22 @@ return [
 
     'group' => 'ಗುಂಪು ವೇಷಭೂಷಣ',
 
+    'region' => 'ಅಂಗಡಿಯ ದೇಶ',
+
+    'offsite_ads' => 'ಆಫ್‌ಸೈಟ್ ಜಾಹೀರಾತುಗಳು',
+
+    'plan' => 'ಯೋಜನೆ',
+
+    'payments' => 'ಪಾವತಿಗಳು',
+
+    'fee_rate' => 'ಅಂತಿಮ ಮೌಲ್ಯ ಶುಲ್ಕ (%)',
+
+    'promoted_rate' => 'ಪ್ರಚಾರಿತ ಜಾಹೀರಾತು ದರ (%)',
+
+    'fee_type' => 'ಪಾವತಿ ಪ್ರಕಾರ',
+
+    'international' => 'ಅಂತರರಾಷ್ಟ್ರೀಯ',
+
     'choices' => [
         'format' => 'ಫಾರ್ಮ್ಯಾಟ್',
         'minify' => 'ಕಡಿಮೆಗೊಳಿಸಿ (Minify)',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ಟೆಬಿಬೈಟ್‌ಗಳು (TiB)',
         'pib' => 'ಪೆಬಿಬೈಟ್‌ಗಳು (PiB)',
         'all_units' => 'ಎಲ್ಲಾ ಏಕಮಾನಗಳು',
+        'united_states' => 'ಅಮೆರಿಕ ಸಂಯುಕ್ತ ಸಂಸ್ಥಾನ',
+        'canada' => 'ಕೆನಡಾ',
+        'united_kingdom' => 'ಯುನೈಟೆಡ್ ಕಿಂಗ್‌ಡಮ್',
+        'european_union' => 'ಯುರೋಪಿಯನ್ ಯೂನಿಯನ್',
+        'australia' => 'ಆಸ್ಟ್ರೇಲಿಯಾ',
+        'no_ads' => 'ಜಾಹೀರಾತಿನಿಂದ ಅಲ್ಲ',
+        'ads_15' => 'ಜಾಹೀರಾತಿನಿಂದ (15%)',
+        'ads_12' => 'ಜಾಹೀರಾತಿನಿಂದ (12%, $10k+ ಅಂಗಡಿಗಳು)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ಇತರ ಪೂರೈಕೆದಾರ',
+        'fees_from_amount' => 'ಮೊತ್ತದ ಮೇಲಿನ ಶುಲ್ಕ',
+        'amount_to_request' => 'ಕೋರಬೇಕಾದ ಮೊತ್ತ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'ಕಾರ್ಡ್ ಪಾವತಿ',
+        'goods_services' => 'ಸರಕು ಮತ್ತು ಸೇವೆಗಳು',
+        'from_price' => 'ಬೆಲೆಯಿಂದ ಮಾರ್ಜಿನ್',
+        'from_margin' => 'ಮಾರ್ಜಿನ್‌ನಿಂದ ಬೆಲೆ',
+        'from_markup' => 'ಮಾರ್ಕಪ್‌ನಿಂದ ಬೆಲೆ',
     ],
 ];

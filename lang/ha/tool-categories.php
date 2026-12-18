@@ -35,4 +35,9 @@ return [
         'name' => 'Samarwa don nishaɗi',
         'description' => 'Sunayen bazata, kalmomi, tambayoyi masu ban sha\'awa, karin magana, kalubale da sauran ra\'ayoyi don wasanni da labarai.',
     ],
+
+    'sellers' => [
+        'name' => 'Na\'urorin lissafi ga masu sayarwa',
+        'description' => 'Lissafa kuɗin Etsy, Shopify, eBay da PayPal, riba, ribar kaso (margin) da ƙarin farashi (markup) na sayar da kaya a intanet.',
+    ],
 ];

@@ -89,6 +89,22 @@ return [
 
     'group' => 'Груповий костюм',
 
+    'region' => 'Країна магазину',
+
+    'offsite_ads' => 'Зовнішня реклама (Offsite Ads)',
+
+    'plan' => 'Тарифний план',
+
+    'payments' => 'Платежі',
+
+    'fee_rate' => 'Комісія за остаточну вартість (%)',
+
+    'promoted_rate' => 'Ставка рекламного просування (%)',
+
+    'fee_type' => 'Тип платежу',
+
+    'international' => 'Міжнародний',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Мінімізувати',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Тебібайти (TiB)',
         'pib' => 'Пебібайти (PiB)',
         'all_units' => 'Усі одиниці',
+        'united_states' => 'США',
+        'canada' => 'Канада',
+        'united_kingdom' => 'Велика Британія',
+        'european_union' => 'Європейський Союз',
+        'australia' => 'Австралія',
+        'no_ads' => 'Не з реклами',
+        'ads_15' => 'З реклами (15%)',
+        'ads_12' => 'З реклами (12%, магазини з обігом від $10 тис.)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Інший провайдер',
+        'fees_from_amount' => 'Комісія із суми',
+        'amount_to_request' => 'Сума до запиту',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Оплата карткою',
+        'goods_services' => 'Товари та послуги',
+        'from_price' => 'Маржа від ціни',
+        'from_margin' => 'Ціна від маржі',
+        'from_markup' => 'Ціна від націнки',
     ],
 ];

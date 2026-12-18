@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ചോദ്യങ്ങൾ, ബഗ് റിപ്പോർട്ടുകൾ, വിവർത്തന തിരുത്തലുകൾ അല്ലെങ്കിൽ ടൂൾ ആശയങ്ങൾക്കായി :app ടീമിനെ ബന്ധപ്പെടുക.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app നിങ്ങളുടെ ഡാറ്റ എങ്ങനെ കൈകാര്യം ചെയ്യുന്നു: ടൂളുകൾ നിങ്ങളുടെ ബ്രൗസറിൽ പ്രവർത്തിക്കുന്നു, സൈറ്റ് പ്രവർത്തിപ്പിക്കാനും മെച്ചപ്പെടുത്താനും ആവശ്യമായത് മാത്രമേ ഞങ്ങൾ ശേഖരിക്കൂ.",
     "The terms for using :app and its free online tools.": ":app-ഉം അതിന്റെ സൗജന്യ ഓൺലൈൻ ടൂളുകളും ഉപയോഗിക്കുന്നതിനുള്ള നിബന്ധനകൾ.",
-    "Last updated: :date": "അവസാനം അപ്‌ഡേറ്റ് ചെയ്തത്: :date"
+    "Last updated: :date": "അവസാനം അപ്‌ഡേറ്റ് ചെയ്തത്: :date",
+    "Your numbers": "നിങ്ങളുടെ സംഖ്യകൾ",
+    "Reset": "റീസെറ്റ് ചെയ്യുക",
+    "Settings": "ക്രമീകരണങ്ങൾ",
+    "Result": "ഫലം",
+    "Where the money goes": "പണം എവിടെ പോകുന്നു",
+    "Breakdown": "വിശദമായ കണക്ക്"
 }

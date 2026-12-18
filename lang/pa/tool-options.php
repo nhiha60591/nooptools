@@ -89,6 +89,22 @@ return [
 
     'group' => 'ਸਮੂਹ ਪਹਿਰਾਵਾ',
 
+    'region' => 'ਦੁਕਾਨ ਦਾ ਦੇਸ਼',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'ਪਲਾਨ',
+
+    'payments' => 'ਭੁਗਤਾਨ',
+
+    'fee_rate' => 'ਅੰਤਿਮ ਮੁੱਲ ਫੀਸ (%)',
+
+    'promoted_rate' => 'ਪ੍ਰਮੋਟ ਕੀਤੇ ਇਸ਼ਤਿਹਾਰ ਦੀ ਦਰ (%)',
+
+    'fee_type' => 'ਭੁਗਤਾਨ ਦੀ ਕਿਸਮ',
+
+    'international' => 'ਅੰਤਰਰਾਸ਼ਟਰੀ',
+
     'choices' => [
         'format' => 'ਫਾਰਮੈਟ',
         'minify' => 'ਛੋਟਾ ਕਰੋ',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ਟੇਬੀਬਾਈਟ (TiB)',
         'pib' => 'ਪੇਬੀਬਾਈਟ (PiB)',
         'all_units' => 'ਸਾਰੀਆਂ ਇਕਾਈਆਂ',
+        'united_states' => 'ਸੰਯੁਕਤ ਰਾਜ ਅਮਰੀਕਾ',
+        'canada' => 'ਕੈਨੇਡਾ',
+        'united_kingdom' => 'ਯੂਨਾਈਟਡ ਕਿੰਗਡਮ',
+        'european_union' => 'ਯੂਰਪੀ ਸੰਘ',
+        'australia' => 'ਆਸਟ੍ਰੇਲੀਆ',
+        'no_ads' => 'ਇਸ਼ਤਿਹਾਰ ਤੋਂ ਨਹੀਂ',
+        'ads_15' => 'ਇਸ਼ਤਿਹਾਰ ਤੋਂ (15%)',
+        'ads_12' => 'ਇਸ਼ਤਿਹਾਰ ਤੋਂ (12%, $10k+ ਦੁਕਾਨਾਂ)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'ਹੋਰ ਪ੍ਰੋਵਾਈਡਰ',
+        'fees_from_amount' => 'ਰਕਮ ਉੱਤੇ ਫੀਸ',
+        'amount_to_request' => 'ਮੰਗਣ ਲਈ ਰਕਮ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'ਕਾਰਡ ਭੁਗਤਾਨ',
+        'goods_services' => 'ਵਸਤਾਂ ਅਤੇ ਸੇਵਾਵਾਂ',
+        'from_price' => 'ਕੀਮਤ ਤੋਂ ਮਾਰਜਿਨ',
+        'from_margin' => 'ਮਾਰਜਿਨ ਤੋਂ ਕੀਮਤ',
+        'from_markup' => 'ਮਾਰਕਅੱਪ ਤੋਂ ਕੀਮਤ',
     ],
 ];

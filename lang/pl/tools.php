@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Wybierz jednostkę źródłową i docelową',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Kalkulator opłat Etsy',
+        'title' => 'Kalkulator opłat Etsy - opłaty Etsy, zysk i cena progu rentowności',
+        'description' => 'Oblicz opłaty Etsy za wystawienie, transakcję, przetwarzanie płatności oraz Offsite Ads i sprawdź swój zysk i marżę z każdej sprzedaży.',
+        'faq' => [
+            [
+                'question' => 'Jakie opłaty pobiera Etsy za sprzedaż?',
+                'answer' => 'Opłata za wystawienie 0,20 USD, opłata transakcyjna 6,5% od ceny produktu wraz z wysyłką oraz opłata za przetwarzanie płatności, która w USA wynosi 3% + 0,25 USD. Offsite Ads dodają 12% lub 15%, gdy sprzedaż przyniesie reklama.',
+            ],
+            [
+                'question' => 'Jakie koszty powinienem wpisać?',
+                'answer' => 'Wszystko, co kosztuje cię produkt: materiały, opakowanie i opłaconą przez ciebie wysyłkę. Jeśli wysyłka lub koszty cię nie dotyczą, zostaw 0.',
+            ],
+            [
+                'question' => 'Czym jest cena progu rentowności?',
+                'answer' => 'Najniższa cena produktu, przy której sprzedaż pokrywa wszystkie opłaty Etsy i twoje koszty, czyli zysk wynosi zero.',
+            ],
+            [
+                'question' => 'Czy opłaty są zawsze dokładne?',
+                'answer' => 'Opierają się na standardowych stawkach opublikowanych przez Etsy. W niektórych krajach dochodzi opłata regulacyjna lub opłata za przewalutowanie, a podatek od sprzedaży nie jest uwzględniony, więc końcową kwotę sprawdź na swoim koncie płatniczym Etsy.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena produktu',
+            'shipping' => 'Pobrana opłata za wysyłkę',
+            'costs' => 'Twoje koszty',
+        ],
+        'labels' => [
+            'order_total' => 'Suma zamówienia',
+            'total_fees' => 'Suma opłat',
+            'of_order' => ':percent zamówienia',
+            'costs' => 'Twoje koszty',
+            'profit' => 'Zysk',
+            'margin' => 'Marża',
+            'break_even' => 'Cena progu rentowności',
+            'break_even_hint' => 'Najniższa cena bez straty',
+            'listing_fee' => 'Opłata za wystawienie',
+            'transaction_fee' => 'Opłata transakcyjna',
+            'processing_fee' => 'Przetwarzanie płatności',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Kalkulator opłat Shopify',
+        'title' => 'Kalkulator opłat Shopify - opłaty transakcyjne i zysk na zamówieniu',
+        'description' => 'Oblicz opłaty za płatności kartą w Shopify Payments oraz opłaty transakcyjne zewnętrznych dostawców w planach Basic, Grow i Advanced i sprawdź swój zysk na zamówieniu.',
+        'faq' => [
+            [
+                'question' => 'Ile Shopify pobiera za sprzedaż?',
+                'answer' => 'W USA przy Shopify Payments płatności kartą online kosztują 2,9% + 0,30 USD w planie Basic, 2,7% + 0,30 USD w Grow i 2,5% + 0,30 USD w Advanced.',
+            ],
+            [
+                'question' => 'Czym jest opłata transakcyjna zewnętrznego dostawcy?',
+                'answer' => 'Jeśli korzystasz z innego operatora płatności, np. PayPal, Shopify pobiera 2% w planie Basic, 1% w Grow i 0,6% w Advanced, oprócz opłaty samego operatora.',
+            ],
+            [
+                'question' => 'Czy cena abonamentu miesięcznego jest uwzględniona?',
+                'answer' => 'Nie. Kalkulator pokazuje opłaty od każdego zamówienia. Podziel miesięczną cenę abonamentu przez liczbę zamówień, aby zobaczyć jego koszt na zamówienie.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena produktu',
+            'shipping' => 'Pobrana opłata za wysyłkę',
+            'costs' => 'Twoje koszty',
+        ],
+        'labels' => [
+            'order_total' => 'Suma zamówienia',
+            'total_fees' => 'Suma opłat',
+            'of_order' => ':percent zamówienia',
+            'costs' => 'Twoje koszty',
+            'profit' => 'Zysk',
+            'margin' => 'Marża',
+            'break_even' => 'Cena progu rentowności',
+            'break_even_hint' => 'Najniższa cena bez straty',
+            'card_fee' => 'Opłata kartowa',
+            'third_party_fee' => 'Opłata podmiotu zewnętrznego',
+            'paypal_fee' => 'Opłata PayPal',
+            'gateway_note' => 'Nie uwzględniamy opłat naliczanych przez Twojego operatora płatności.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Kalkulator opłat eBay',
+        'title' => 'Kalkulator opłat eBay - opłata od wartości końcowej i zysk',
+        'description' => 'Oblicz opłaty eBay od wartości końcowej, opłatę za zamówienie oraz koszty Promoted Listings i sprawdź swój zysk oraz cenę progu rentowności.',
+        'faq' => [
+            [
+                'question' => 'Ile wynosi opłata eBay od wartości końcowej?',
+                'answer' => 'W większości kategorii w USA to 13,6% kwoty, którą płaci kupujący, do 7500 USD, a powyżej tej kwoty 2,35%. Niektóre kategorie mają inne stawki, więc możesz zmienić stawkę.',
+            ],
+            [
+                'question' => 'Czym jest opłata za zamówienie?',
+                'answer' => '0,30 USD dla zamówień do 10 USD i 0,40 USD dla większych zamówień.',
+            ],
+            [
+                'question' => 'Jak liczone są Promoted Listings?',
+                'answer' => 'Wpisz swoją stawkę reklamową. Kalkulator nalicza ją od łącznej kwoty zamówienia, tak jak rozliczana jest sprzedaż z promowanej oferty.',
+            ],
+            [
+                'question' => 'Czy podatek od sprzedaży jest wliczony?',
+                'answer' => 'Nie. eBay pobiera opłatę od wartości końcowej także od podatku od sprzedaży, który sam pobiera, więc Twoja rzeczywista opłata może być nieco wyższa.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena przedmiotu',
+            'shipping' => 'Pobrana opłata za wysyłkę',
+            'costs' => 'Twoje koszty',
+        ],
+        'labels' => [
+            'order_total' => 'Suma zamówienia',
+            'total_fees' => 'Suma opłat',
+            'of_order' => ':percent zamówienia',
+            'costs' => 'Twoje koszty',
+            'profit' => 'Zysk',
+            'margin' => 'Marża',
+            'break_even' => 'Cena progu rentowności',
+            'break_even_hint' => 'Najniższa cena bez straty',
+            'final_value_fee' => 'Opłata od wartości końcowej',
+            'per_order_fee' => 'Opłata za zamówienie',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Kalkulator opłat PayPal',
+        'title' => 'Kalkulator opłat PayPal - opłaty i ile zażądać',
+        'description' => 'Sprawdź, ile PayPal pobiera od płatności, albo ile poprosić, aby po odliczeniu opłat otrzymać dokładną kwotę.',
+        'faq' => [
+            [
+                'question' => 'Ile pobiera PayPal?',
+                'answer' => 'W USA płatności PayPal Checkout kosztują 3,49% + 0,49 USD, płatności kartą 2,99% + 0,49 USD, a płatności za towary i usługi 2,99%. Płatności międzynarodowe są droższe o 1,5%.',
+            ],
+            [
+                'question' => 'Jak otrzymać dokładnie określoną kwotę?',
+                'answer' => 'Wybierz „Kwota do zażądania” i wpisz kwotę, którą chcesz otrzymać. Kalkulator obliczy, o jaką kwotę poprosić, aby po odliczeniu opłat dostać dokładnie tyle, ile trzeba.',
+            ],
+            [
+                'question' => 'Jaki typ płatności wybrać?',
+                'answer' => 'PayPal Checkout dla płatności przez przycisk PayPal na Twojej stronie, płatność kartą dla kart opłacanych przez PayPal oraz towary i usługi dla płatności wysyłanych do Ciebie z konta PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kwota płatności',
+            'target' => 'Kwota, którą chcesz otrzymać',
+        ],
+        'labels' => [
+            'payment' => 'Płatność',
+            'fee' => 'Opłata PayPal',
+            'you_receive' => 'Otrzymujesz',
+            'request' => 'Kwota do zażądania',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kalkulator marży',
+        'title' => 'Kalkulator marży - marża, narzut i cena sprzedaży',
+        'description' => 'Oblicz zysk, marżę i narzut na podstawie kosztu i ceny albo znajdź cenę sprzedaży dla docelowej marży lub narzutu.',
+        'faq' => [
+            [
+                'question' => 'Czym różni się marża od narzutu?',
+                'answer' => 'Marża to zysk jako procent ceny sprzedaży. Narzut to zysk jako procent kosztu. Towar za 40 $ sprzedany za 100 $ ma marżę 60% i narzut 150%.',
+            ],
+            [
+                'question' => 'Jak obliczyć cenę dla docelowej marży?',
+                'answer' => 'Wybierz „Cena z marży”, a następnie wpisz koszt i oczekiwaną marżę. Cena to koszt ÷ (1 − marża).',
+            ],
+            [
+                'question' => 'Dlaczego marża nie może wynosić 100%?',
+                'answer' => 'Marża 100% oznacza, że towar nic nie kosztuje, więc przy rzeczywistym koszcie żadna cena jej nie osiągnie.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Koszt',
+            'price' => 'Cena sprzedaży',
+            'margin' => 'Docelowa marża',
+            'markup' => 'Docelowy narzut',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Marża musi być niższa niż 100%',
+            'cost' => 'Koszt',
+            'price' => 'Cena',
+            'profit' => 'Zysk',
+            'margin' => 'Marża',
+            'markup' => 'Narzut',
+        ],
+    ],
 ];

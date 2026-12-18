@@ -89,6 +89,22 @@ return [
 
     'group' => 'Tufafin rukuni',
 
+    'region' => 'Ƙasar shago',
+
+    'offsite_ads' => 'Tallace-tallace na waje (Offsite Ads)',
+
+    'plan' => 'Tsari',
+
+    'payments' => 'Biyan kuɗi',
+
+    'fee_rate' => 'Kuɗin ƙarshen daraja (%)',
+
+    'promoted_rate' => 'Adadin tallan da aka tallata (%)',
+
+    'fee_type' => 'Nau\'in biyan kuɗi',
+
+    'international' => 'Na ƙasashen waje',
+
     'choices' => [
         'format' => 'Tsari',
         'minify' => 'Rage',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibytes (TiB)',
         'pib' => 'Pebibytes (PiB)',
         'all_units' => 'Dukkan raka\'o',
+        'united_states' => 'Amurka',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Biritaniya',
+        'european_union' => 'Tarayyar Turai',
+        'australia' => 'Ostiraliya',
+        'no_ads' => 'Ba daga talla ba',
+        'ads_15' => 'Daga talla (15%)',
+        'ads_12' => 'Daga talla (12%, shaguna masu $10k+)',
+        'basic' => 'Na asali (Basic)',
+        'grow' => 'Girma (Grow)',
+        'advanced' => 'Na ci gaba (Advanced)',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Wani mai bayarwa',
+        'fees_from_amount' => 'Kuɗi a kan adadi',
+        'amount_to_request' => 'Adadin da za a nema',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Biyan kuɗi ta kati',
+        'goods_services' => 'Kayayyaki da ayyuka',
+        'from_price' => 'Riba daga farashi',
+        'from_margin' => 'Farashi daga riba',
+        'from_markup' => 'Farashi daga ƙarin farashi',
     ],
 ];

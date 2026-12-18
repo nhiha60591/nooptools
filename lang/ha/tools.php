@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Zaɓi ma\'auni da za a canza daga gare shi zuwa gare shi',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Na\'urar Lissafin Kuɗaɗen Etsy',
+        'title' => 'Na\'urar Lissafin Kuɗaɗen Etsy - Kuɗaɗen Etsy, Riba da Farashin Daidaito',
+        'description' => 'Lissafa kuɗin jerawa, kuɗin ciniki, kuɗin sarrafa biyan kuɗi da kuɗin Offsite Ads na Etsy, sannan ka ga ribarka da yawan ribar kowane siyarwa.',
+        'faq' => [
+            [
+                'question' => 'Waɗanne kuɗaɗe Etsy ke caji a kowane siyarwa?',
+                'answer' => 'Kuɗin jerawa na $0.20, kuɗin ciniki na 6.5% akan farashin kaya tare da jigilar kaya, da kuɗin sarrafa biyan kuɗi, wanda yake 3% + $0.25 a Amurka. Offsite Ads na ƙara 12% ko 15% idan talla ce ta kawo siyarwar.',
+            ],
+            [
+                'question' => 'Me zan shigar a matsayin kuɗaɗen da nake kashewa?',
+                'answer' => 'Duk abin da kayan ke kashe ka: kayan ƙera, marufi da kuɗin aike da kake biya. Bar jigilar kaya ko kuɗaɗen a 0 idan ba su shafe ka ba.',
+            ],
+            [
+                'question' => 'Mene ne farashin daidaito (break-even)?',
+                'answer' => 'Mafi ƙarancin farashin kaya da siyarwar ke biyan duk kuɗaɗen Etsy da kuɗaɗen da ka kashe, don haka ribarka ta zama sifili.',
+            ],
+            [
+                'question' => 'Shin kuɗaɗen suna daidai koyaushe?',
+                'answer' => 'Suna bin farashin yau da kullum da Etsy ya wallafa. Wasu ƙasashe suna ƙara kuɗin gudanarwa na doka ko kuɗin canjin kuɗi, kuma ba a haɗa harajin siyarwa ba, don haka duba asusun biyan kuɗin Etsy don ganin ainihin adadin.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Farashin kaya',
+            'shipping' => 'Kuɗin jigilar kaya da aka caji',
+            'costs' => 'Kuɗaɗen da kake kashewa',
+        ],
+        'labels' => [
+            'order_total' => 'Jimillar oda',
+            'total_fees' => 'Jimillar kuɗaɗe',
+            'of_order' => 'Kashi :percent na odar',
+            'costs' => 'Kuɗaɗen da kake kashewa',
+            'profit' => 'Riba',
+            'margin' => 'Yawan riba',
+            'break_even' => 'Farashin daidaito',
+            'break_even_hint' => 'Mafi ƙarancin farashi ba tare da asara ba',
+            'listing_fee' => 'Kuɗin jerawa',
+            'transaction_fee' => 'Kuɗin ciniki',
+            'processing_fee' => 'Sarrafa biyan kuɗi',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Na\'urar Lissafin Kuɗaɗen Shopify',
+        'title' => 'Na\'urar Lissafin Kuɗaɗen Shopify - Kuɗin Ciniki da Riba a Kowane Oda',
+        'description' => 'Lissafa kuɗin kati na Shopify Payments da kuɗin ciniki na wasu kamfanonin biyan kuɗi a tsarin Basic, Grow da Advanced, sannan ka ga ribarka a kowane oda.',
+        'faq' => [
+            [
+                'question' => 'Nawa Shopify ke ɗauka a kowane siyarwa?',
+                'answer' => 'Da Shopify Payments a Amurka, biyan kuɗi da kati ta intanet na kashe 2.9% + $0.30 a Basic, 2.7% + $0.30 a Grow da 2.5% + $0.30 a Advanced.',
+            ],
+            [
+                'question' => 'Mene ne kuɗin ciniki na wani kamfanin biyan kuɗi?',
+                'answer' => 'Idan ka yi amfani da wani mai biyan kuɗi kamar PayPal, Shopify na caji 2% a Basic, 1% a Grow da 0.6% a Advanced, ƙari akan kuɗin mai biyan kuɗin da kansa.',
+            ],
+            [
+                'question' => 'Shin an haɗa farashin tsarin wata-wata?',
+                'answer' => 'A\'a. Na\'urar tana nuna kuɗaɗen kowane oda ne. Raba farashin tsarinka na wata da adadin odarka don ganin kuɗinsa a kowane oda.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Farashin kaya',
+            'shipping' => 'Kuɗin jigilar kaya da aka caji',
+            'costs' => 'Kuɗaɗen da kake kashewa',
+        ],
+        'labels' => [
+            'order_total' => 'Jimillar oda',
+            'total_fees' => 'Jimillar kuɗaɗe',
+            'of_order' => 'Kashi :percent na oda',
+            'costs' => 'Kuɗaɗen da kuka kashe',
+            'profit' => 'Riba',
+            'margin' => 'Kaso na riba',
+            'break_even' => 'Farashin daidaito (babu riba babu asara)',
+            'break_even_hint' => 'Mafi ƙarancin farashi ba tare da asara ba',
+            'card_fee' => 'Kuɗin kati',
+            'third_party_fee' => 'Kuɗin ɓangare na uku',
+            'paypal_fee' => 'Kuɗin PayPal',
+            'gateway_note' => 'Ba a haɗa kuɗaɗen mai ba da sabis ɗin biyan kuɗinku ba.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Na\'urar Lissafin Kuɗin eBay',
+        'title' => 'Na\'urar Lissafin Kuɗin eBay - Kuɗin Ƙarshen Daraja da Riba',
+        'description' => 'Lissafa kuɗin ƙarshen daraja na eBay, kuɗin kowane oda da farashin Promoted Listings, sannan ka ga ribarka da farashin daidaito.',
+        'faq' => [
+            [
+                'question' => 'Nawa ne kuɗin ƙarshen daraja na eBay?',
+                'answer' => 'Ga yawancin rukunoni a Amurka yana da kashi 13.6% na jimillar abin da mai saye ya biya, har zuwa $7,500, sannan 2.35% bayan haka. Wasu rukunoni suna amfani da wasu ƙimomi, don haka za ka iya canza ƙimar.',
+            ],
+            [
+                'question' => 'Menene kuɗin kowane oda?',
+                'answer' => '$0.30 ga oda mai $10 ko ƙasa da haka, da $0.40 ga manyan oda.',
+            ],
+            [
+                'question' => 'Yaya ake ƙirga Promoted Listings?',
+                'answer' => 'Shigar da ƙimar tallanka. Na\'urar tana caje ta a kan jimillar oda, kamar yadda ake biyan kuɗin siyarwar da aka tallata.',
+            ],
+            [
+                'question' => 'Shin an haɗa harajin siyarwa?',
+                'answer' => 'A\'a. eBay kuma yana cajin kuɗin ƙarshen daraja a kan harajin siyarwar da yake karɓa, don haka ainihin kuɗinka na iya ɗan fi haka.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Farashin kaya',
+            'shipping' => 'Kuɗin jigilar kaya da aka caje',
+            'costs' => 'Kuɗaɗen da kuka kashe',
+        ],
+        'labels' => [
+            'order_total' => 'Jimillar oda',
+            'total_fees' => 'Jimillar kuɗaɗe',
+            'of_order' => 'Kashi :percent na oda',
+            'costs' => 'Kuɗaɗen da kuka kashe',
+            'profit' => 'Riba',
+            'margin' => 'Kaso na riba',
+            'break_even' => 'Farashin daidaito (babu riba babu asara)',
+            'break_even_hint' => 'Mafi ƙarancin farashi ba tare da asara ba',
+            'final_value_fee' => 'Kuɗin ƙarshen daraja',
+            'per_order_fee' => 'Kuɗin kowane oda',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Na\'urar Lissafin Kuɗin PayPal',
+        'title' => 'Na\'urar Lissafin Kuɗin PayPal - Kuɗaɗe da Nawa Za a Nema',
+        'description' => 'Ka ga nawa PayPal ke ɗauka daga biyan kuɗi, ko nawa za ka nema domin ka karɓi takamaiman adadi bayan cire kuɗaɗe.',
+        'faq' => [
+            [
+                'question' => 'Nawa PayPal ke caji?',
+                'answer' => 'A Amurka, biyan kuɗin PayPal Checkout yana kashe 3.49% + $0.49, biyan kuɗin kati 2.99% + $0.49, sannan biyan kuɗin kaya da ayyuka 2.99%. Biyan kuɗi na ƙasashen waje yana ƙara 1.5%.',
+            ],
+            [
+                'question' => 'Ta yaya zan karɓi takamaiman adadin kuɗi?',
+                'answer' => 'Zaɓi "Amount to request" sannan ka shigar da adadin da kake so ka karɓa. Na\'urar lissafin za ta gano adadin da za ka nema domin ka samu shi bayan an cire kuɗin ayyuka.',
+            ],
+            [
+                'question' => 'Wane nau\'in biyan kuɗi ya kamata in zaɓa?',
+                'answer' => 'PayPal Checkout don biyan kuɗi ta maɓallin PayPal a shafinka na yanar gizo, biyan kuɗi da kati don katin da aka biya ta PayPal, sannan kayayyaki da ayyuka don biyan kuɗin da aka aiko maka daga asusun PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Adadin biyan kuɗi',
+            'target' => 'Adadin da kake so ka karɓa',
+        ],
+        'labels' => [
+            'payment' => 'Biyan kuɗi',
+            'fee' => 'Kuɗin PayPal',
+            'you_receive' => 'Kana karɓar',
+            'request' => 'Adadin da za a nema',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Na\'urar Lissafin Ribar Kasuwanci',
+        'title' => 'Na\'urar Lissafin Ribar Kasuwanci - Margin, Markup da Farashin Sayarwa',
+        'description' => 'Lissafa riba, margin da markup daga farashin kaya da farashin sayarwa, ko ka nemo farashin sayarwa don margin ko markup da ka yi niyya.',
+        'faq' => [
+            [
+                'question' => 'Mene ne bambanci tsakanin margin da markup?',
+                'answer' => 'Margin shi ne ribar a matsayin kaso na farashin sayarwa. Markup kuwa shi ne ribar a matsayin kaso na farashin kaya. Kayan da aka sayo $40 aka sayar $100 yana da margin na 60% da markup na 150%.',
+            ],
+            [
+                'question' => 'Ta yaya zan gano farashi don margin da na yi niyya?',
+                'answer' => 'Zaɓi "Price from margin" sannan ka shigar da farashin kaya da margin ɗin da kake so. Farashin shi ne cost ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Me ya sa margin ba zai iya zama 100% ba?',
+                'answer' => 'Margin na 100% yana nufin kayan ba shi da farashi ko kaɗan, don haka babu wani farashi da zai kai shi daga ainihin farashin kaya.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Farashin kaya',
+            'price' => 'Farashin sayarwa',
+            'margin' => 'Margin da ake niyya',
+            'markup' => 'Markup da ake niyya',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Dole margin ya zama ƙasa da 100%',
+            'cost' => 'Farashin kaya',
+            'price' => 'Farashi',
+            'profit' => 'Riba',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];
