@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'ਲੋਗੋ ਦਾ ਆਕਾਰ (%)',
 
+    'bank' => 'ਬੈਂਕ',
+
+    'account' => 'ਖਾਤਾ ਨੰਬਰ',
+
+    'amount' => 'ਰਕਮ (VND)',
+
+    'transaction_id' => 'ਲੈਣ-ਦੇਣ ਆਈਡੀ',
+
+    'note' => 'ਟ੍ਰਾਂਸਫਰ ਨੋਟ',
+
     'choices' => [
         'format' => 'ਫਾਰਮੈਟ',
         'minify' => 'ਛੋਟਾ ਕਰੋ',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'ਗੋਲ ਕੋਨੇ',
         'dots' => 'ਬਿੰਦੀਆਂ',
         'circle' => 'ਗੋਲਾ',
+        'static' => 'ਸਥਿਰ',
+        'dynamic' => 'ਗਤੀਸ਼ੀਲ',
     ],
 ];

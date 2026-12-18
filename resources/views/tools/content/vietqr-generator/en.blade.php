@@ -8,7 +8,8 @@
 <ol>
     <li>Choose your <strong>Bank</strong> and enter your <strong>Account number</strong>.</li>
     <li>Choose the <strong>Type</strong>: <strong>Static</strong> to let the payer enter the amount, or <strong>Dynamic</strong> to include the amount.</li>
-    <li>For a dynamic code, enter the <strong>Amount (VND)</strong>. Add a <strong>Transfer note</strong>, such as an order number, if you like.</li>
+    <li>For a dynamic code, enter the <strong>Amount (VND)</strong>.</li>
+    <li>Optionally, add a <strong>Transaction ID</strong>, such as an order or invoice number, and a <strong>Transfer note</strong>.</li>
     <li>Pick the <strong>Dots</strong> and <strong>Corners</strong> style, the <strong>Color</strong>, and the image <strong>Format</strong>.</li>
     <li>Click <strong>Download</strong>, then scan the code with your own banking app to check the details before you share it.</li>
 </ol>
@@ -25,7 +26,7 @@
         <tr><td>Reuse</td><td>Print once, use for every payment</td><td>Make a new code for each amount</td></tr>
     </tbody>
 </table>
-<p>Both types can include a transfer note. Put an order or invoice number in it, so you can match each payment in your bank statement.</p>
+<p>Both types can include a transaction ID and a transfer note. The transaction ID is added to the start of the note, so it shows in your bank statement and you can match each payment to its order.</p>
 
 <h2>What is inside a VietQR code</h2>
 <p>The code holds text in the EMVCo format that banks use worldwide, with these fields:</p>
@@ -33,7 +34,8 @@
     <li>The VietQR scheme ID and the bank's 6-digit bank identification number (BIN), such as <code>970436</code> for Vietcombank.</li>
     <li>Your account number and the service code for a transfer to an account.</li>
     <li>The currency (Vietnamese dong) and the country (Vietnam).</li>
-    <li>For a dynamic code, the amount; and the transfer note, if you add one.</li>
+    <li>For a dynamic code, the amount.</li>
+    <li>The transaction ID in the reference field, and the transfer note, if you add them.</li>
     <li>A checksum, so banking apps can tell if the code was damaged or changed.</li>
 </ul>
 

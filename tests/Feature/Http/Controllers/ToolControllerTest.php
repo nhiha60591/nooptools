@@ -163,14 +163,14 @@ it('shows the QR code in the output pane, with style, color and logo options', f
         ->assertSee('What you can put in a QR code');
 });
 
-it('shows the VietQR generator as bank, account, type, amount and note fields with the QR code in the output pane', function () {
+it('shows the VietQR generator as a form, with the amount and transaction ID only for a dynamic code', function () {
     $this->get('/en/vietqr-generator')
         ->assertOk()
         ->assertSee('<option value="Vietcombank">Vietcombank</option>', escape: false)
-        ->assertSee('x-model="options.account"', escape: false)
-        ->assertSee('x-model.number="options.amount" min="0" max="9999999999999" step="1000"', escape: false)
-        ->assertSee('x-model="options.note"', escape: false)
-        ->assertSeeInOrder(['Static (payer enters the amount)', 'Dynamic (with amount)'])
-        ->assertSee('x-bind:src="preview?.src ?? \'\'"', escape: false)
+        ->assertSee('placeholder="e.g. 0123456789"', escape: false)
+        ->assertSee('<input type="radio" name="option-type" value="dynamic" x-model="options.type"', escape: false)
+        ->assertSee('Includes the amount, so the payer only confirms.')
+        ->assertSeeInOrder(['x-show="[&quot;dynamic&quot;].includes(options.type)"', 'x-model.number="options.amount"', 'x-show="[&quot;dynamic&quot;].includes(options.type)"', 'x-model="options.transaction_id"'], escape: false)
+        ->assertSee('maxlength="50"', escape: false)
         ->assertDontSee('id="tool-input"', escape: false);
 });

@@ -407,14 +407,15 @@ return [
 
         'vietqr-generator' => [
             'category' => 'generators',
-            'input' => false,
+            'input' => 'form',
             'preview' => 'image-output',
             'options' => [
-                'bank' => ['type' => 'select', 'choices' => ['Vietcombank', 'VietinBank', 'BIDV', 'Agribank', 'MBBank', 'Techcombank', 'ACB', 'VPBank', 'TPBank', 'Sacombank', 'HDBank', 'VIB', 'SHB', 'Eximbank', 'MSB', 'OCB', 'LPBank', 'SeABank', 'VietCapitalBank', 'SCB', 'ABBANK', 'BacABank', 'NamABank', 'PVcomBank', 'PVcomBank Pay', 'VietABank', 'VietBank', 'NCB', 'PGBank', 'BaoVietBank', 'KienLongBank', 'SaigonBank', 'MBV', 'COOPBANK', 'CBBank', 'CAKE', 'Ubank', 'Timo', 'MoMo', 'ZaloPay', 'ShinhanBank', 'Woori', 'IndovinaBank', 'CIMB', 'KBank', 'KookminHN', 'KookminHCM'], 'default' => 'Vietcombank'],
-                'account' => ['type' => 'text', 'default' => ''],
-                'type' => ['type' => 'select', 'choices' => ['static', 'dynamic'], 'default' => 'dynamic'],
-                'amount' => ['type' => 'number', 'min' => 0, 'max' => 9999999999999, 'step' => 1000, 'default' => 0],
-                'note' => ['type' => 'text', 'default' => ''],
+                'bank' => ['type' => 'select', 'choices' => ['Vietcombank', 'VietinBank', 'BIDV', 'Agribank', 'MBBank', 'Techcombank', 'ACB', 'VPBank', 'TPBank', 'Sacombank', 'HDBank', 'VIB', 'SHB', 'Eximbank', 'MSB', 'OCB', 'LPBank', 'SeABank', 'VietCapitalBank', 'SCB', 'ABBANK', 'BacABank', 'NamABank', 'PVcomBank', 'PVcomBank Pay', 'VietABank', 'VietBank', 'NCB', 'PGBank', 'BaoVietBank', 'KienLongBank', 'SaigonBank', 'MBV', 'COOPBANK', 'CBBank', 'CAKE', 'Ubank', 'Timo', 'MoMo', 'ZaloPay', 'ShinhanBank', 'Woori', 'IndovinaBank', 'CIMB', 'KBank', 'KookminHN', 'KookminHCM'], 'default' => 'Vietcombank', 'form' => true],
+                'account' => ['type' => 'text', 'default' => '', 'form' => true, 'max_length' => 19],
+                'type' => ['type' => 'select', 'choices' => ['static', 'dynamic'], 'default' => 'dynamic', 'form' => true],
+                'amount' => ['type' => 'number', 'min' => 0, 'max' => 9999999999999, 'step' => 1000, 'default' => '', 'form' => true, 'currency' => 'VND', 'when' => ['type' => ['dynamic']]],
+                'transaction_id' => ['type' => 'text', 'default' => '', 'form' => true, 'max_length' => 25, 'when' => ['type' => ['dynamic']]],
+                'note' => ['type' => 'text', 'default' => '', 'form' => true, 'max_length' => 50],
                 'format' => ['type' => 'select', 'choices' => ['svg', 'png'], 'default' => 'svg'],
                 'size' => ['type' => 'number', 'min' => 64, 'max' => 4096, 'step' => 64, 'default' => 512],
                 'dot_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'dots'], 'default' => 'square'],

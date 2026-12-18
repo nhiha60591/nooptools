@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Dimensione del logo (%)',
 
+    'bank' => 'Banca',
+
+    'account' => 'Numero di conto',
+
+    'amount' => 'Importo (VND)',
+
+    'transaction_id' => 'ID transazione',
+
+    'note' => 'Causale del bonifico',
+
     'choices' => [
         'format' => 'Formato',
         'minify' => 'Minimizza',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Arrotondato',
         'dots' => 'Punti',
         'circle' => 'Cerchio',
+        'static' => 'Statico (l\'importo viene inserito da chi paga)',
+        'dynamic' => 'Dinamico (con importo)',
     ],
 ];

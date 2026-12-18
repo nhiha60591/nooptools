@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Kích thước logo (%)',
 
+    'bank' => 'Ngân hàng',
+
+    'account' => 'Số tài khoản',
+
+    'amount' => 'Số tiền (VND)',
+
+    'transaction_id' => 'Mã giao dịch',
+
+    'note' => 'Nội dung chuyển khoản',
+
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Bo tròn',
         'dots' => 'Chấm',
         'circle' => 'Hình tròn',
+        'static' => 'Tĩnh (người chuyển tự nhập số tiền)',
+        'dynamic' => 'Động (kèm số tiền)',
     ],
 ];

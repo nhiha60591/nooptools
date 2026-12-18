@@ -13,6 +13,9 @@ const ACCOUNT_TRANSFER = 'QRIBFTTA';
 /** Longest transfer note most banking apps accept. */
 export const MAX_NOTE_LENGTH = 50;
 
+/** Longest reference label (transaction ID) the EMVCo format allows. */
+export const MAX_REFERENCE_LENGTH = 25;
+
 /**
  * Bank identification numbers (BIN) of the banks and wallets that accept
  * VietQR transfers, keyed by the short name banking apps show; from the
@@ -71,12 +74,14 @@ export const BANKS = {
 /**
  * Build the VietQR payload text. A static code (point of initiation 11) holds
  * only the account, so the payer types the amount; a dynamic code (12) also
- * holds the amount.
+ * holds the amount. The reference (transaction ID) goes in the additional
+ * data's reference label; the note is the transfer content banks show.
  *
- * @param {{ bin: string, account: string, amount?: number, note?: string, dynamic: boolean }} transfer
+ * @param {{ bin: string, account: string, amount?: number, reference?: string, note?: string, dynamic: boolean }} transfer
  * @returns {string}
  */
-export function vietQrPayload({ bin, account, amount = 0, note = '', dynamic }) {
+export function vietQrPayload({ bin, account, amount = 0, reference = '', note = '', dynamic }) {
+    const additionalData = (reference ? field('05', reference) : '') + (note ? field('08', note) : '');
     const beneficiary = field('00', bin) + field('01', account);
     const merchantAccount = field('00', NAPAS_GUID) + field('01', beneficiary) + field('02', ACCOUNT_TRANSFER);
     const payload = [
@@ -86,7 +91,7 @@ export function vietQrPayload({ bin, account, amount = 0, note = '', dynamic }) 
         field('53', '704'),
         dynamic ? field('54', String(amount)) : '',
         field('58', 'VN'),
-        note ? field('62', field('08', note)) : '',
+        additionalData ? field('62', additionalData) : '',
         '6304',
     ].join('');
 

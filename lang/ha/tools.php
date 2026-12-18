@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietqr-generator' => [
+        'name' => 'Mai Samar da VietQR',
+        'title' => 'Mai Samar da VietQR - Ƙirƙiri QR Code na Tura Kuɗi ta Banki (Static ko Dynamic)',
+        'description' => 'Ƙirƙiri QR code na tura kuɗi ta banki na VietQR wanda kowace manhajar banki ta Vietnam za ta iya scan. Zaɓi banki, shigar da lambar asusu, sannan ƙara adadin kuɗi da bayanin turawa don samun dynamic QR code.',
+        'faq' => [
+            [
+                'question' => 'Mene ne bambanci tsakanin static da dynamic QR code?',
+                'answer' => 'Static QR code yana ɗauke da bankinka da lambar asusunka kawai, don haka mai biyan kuɗi shi ne zai rubuta adadin. Za ka iya buga shi sau ɗaya ka yi amfani da shi ga kowane biyan kuɗi. Dynamic QR code kuma yana ɗauke da adadin kuɗi, don haka mai biyan kuɗi zai tabbatar da turawar ne kawai. Ƙirƙiri sabo ga kowane oda ko takardar kuɗi.',
+            ],
+            [
+                'question' => 'Waɗanne manhajoji ne za su iya scan shi?',
+                'answer' => 'Kowace manhajar banki a Vietnam da ke goyon bayan turawar NAPAS 247, har da Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB da VPBank, da kuma wallet kamar MoMo da ZaloPay.',
+            ],
+            [
+                'question' => 'Shin dynamic QR code yana ƙarewa?',
+                'answer' => 'A\'a. A nan "Dynamic" yana nufin code ɗin yana ɗauke da adadin kuɗi, ba wai an adana shi a intanet ba. Bayanan suna cikin code ɗin kansa, don haka yana aiki muddin asusun yana buɗe.',
+            ],
+            [
+                'question' => 'Me ya sa ake cire alamomin harafi daga bayanin turawa na?',
+                'answer' => 'Bankuna suna karɓar haruffa marasa alamomi, lambobi da sarari kawai a bayanin turawa, don haka "Thanh toán" yana zama "Thanh toan". Bayanin zai iya kaiwa haruffa 50.',
+            ],
+            [
+                'question' => 'Shin dole ne in shigar da sunan mai asusun?',
+                'answer' => 'A\'a. Manhajar bankin mai biyan kuɗi tana neman sunan daga banki da lambar asusu kuma tana nuna shi kafin a tabbatar da turawar, don haka mai biyan kuɗi zai iya dubawa.',
+            ],
+            [
+                'question' => 'Shin ana aika bayanan bankina zuwa wani wuri?',
+                'answer' => 'A\'a. Ana ƙirƙirar QR code a cikin browser ɗinka, don haka lambar asusunka, adadin kuɗi da bayani ba sa isa ga sabobinmu.',
+            ],
+            [
+                'question' => 'Me ake amfani da transaction ID don shi?',
+                'answer' => 'Yi amfani da shi don lambar oda, takardar kuɗi ko ajiyar wuri, domin ka iya daidaita kowane biyan kuɗi. Ana adana shi a filin reference na QR code kuma a ƙara shi a farkon bayanin turawa, saboda yawancin bankuna bayanin kawai suke nunawa a cikin statement ɗinka. Yi amfani da haruffa da lambobi kawai, har zuwa 25.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Lambar asusunka a manhajar banki, ba tare da sarari ba. Ba lambar katinka ba.',
+            'hint_type_static' => 'Yana ɗauke da asusunka kawai. Mai biyan kuɗi shi ne zai rubuta adadin, don haka za ka iya buga shi sau ɗaya ka sake amfani da shi.',
+            'hint_type_dynamic' => 'Yana ɗauke da adadin kuɗi, don haka mai biyan kuɗi zai tabbatar kawai. Ƙirƙiri sabon code ga kowane biyan kuɗi.',
+            'hint_transaction_id' => 'Lambar oda ko takardar kuɗi, don daidaita biyan kuɗi. Ana ƙara ta a farkon bayanin turawa.',
+            'hint_note' => 'Ana nuna shi a cikin turawar. Ana cire alamomin harafi ta atomatik.',
+            'placeholder_account' => 'misali 0123456789',
+            'placeholder_amount' => 'misali 250000',
+            'placeholder_transaction_id' => 'misali DH1024',
+            'placeholder_note' => 'misali Biyan kuɗin oda',
+            'any_amount' => 'Adadin da mai biyan kuɗi zai shigar',
+            'invalid_account' => 'Shigar da lambar asusu mai inganci: har zuwa haruffa ko lambobi 19.',
+            'invalid_bank' => 'Zaɓi banki daga jerin.',
+            'invalid_amount' => 'Shigar da adadin kuɗi don dynamic QR code, ko zaɓi Static don mai biyan kuɗi ya shigar da shi.',
+            'note_too_long' => 'Transaction ID da bayanin turawa a haɗe ba za su wuce haruffa :max ba.',
+            'invalid_transaction_id' => 'Transaction ID zai iya ɗauke da haruffa da lambobi kawai, har zuwa :max.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Lamba Zuwa Kalmomi',
         'title' => 'Mai Canza Lamba Zuwa Kalmomi Kyauta Ta Intanet',

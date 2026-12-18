@@ -111,11 +111,11 @@
             x-on:tool-load-sample.window="loadSample()"
             data-tool="{{ $tool->slug }}"
         >
-            @if ($tool->options !== [])
+            @if ($tool->barOptions() !== [])
                 <div class="flex flex-wrap items-center gap-x-6 gap-y-3 border-b border-zinc-200/80 bg-zinc-50/70 px-4 py-3 dark:border-zinc-800 dark:bg-zinc-900/60" role="group" aria-label="{{ __('Options') }}">
                     <flux:icon.adjustments-horizontal variant="mini" class="size-4 text-zinc-400 max-sm:hidden" />
 
-                    @foreach ($tool->options as $key => $option)
+                    @foreach ($tool->barOptions() as $key => $option)
                         @php($fieldId = "option-{$key}")
 
                         @if ($option['type'] === 'select')
@@ -182,8 +182,10 @@
                 </div>
             @endif
 
-            <div @class(['grid divide-y divide-zinc-200/80 dark:divide-zinc-800', 'lg:grid-cols-2 lg:divide-x lg:divide-y-0 rtl:lg:divide-x-reverse' => $tool->hasInput])>
-                @if ($tool->hasInput)
+            <div @class(['grid divide-y divide-zinc-200/80 dark:divide-zinc-800', 'lg:grid-cols-2 lg:divide-x lg:divide-y-0 rtl:lg:divide-x-reverse' => $tool->hasInput || $tool->hasFormInput()])>
+                @if ($tool->hasFormInput())
+                    @include('tools.partials.form-input')
+                @elseif ($tool->hasInput)
                     <div class="flex min-w-0 flex-col">
                         <div class="{{ $paneHeaderClasses }}">
                             <label for="tool-input" class="flex items-center gap-2 text-sm font-semibold text-zinc-800 dark:text-zinc-100">
@@ -253,7 +255,7 @@
                             {{ __('Output') }}
                         </label>
                         <div class="flex gap-1">
-                            @unless ($tool->hasInput)
+                            @unless ($tool->hasInput || $tool->hasFormInput())
                                 <flux:button size="xs" variant="ghost" icon="arrow-path" x-on:click="run()">{{ __('Generate') }}</flux:button>
                             @endunless
                             @if ($tool->isSwappable)

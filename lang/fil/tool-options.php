@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Laki ng logo (%)',
 
+    'bank' => 'Bangko',
+
+    'account' => 'Numero ng account',
+
+    'amount' => 'Halaga (VND)',
+
+    'transaction_id' => 'ID ng transaksyon',
+
+    'note' => 'Tala sa paglilipat',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Paikliitin',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Bilugan',
         'dots' => 'Mga tuldok',
         'circle' => 'Bilog',
+        'static' => 'Static (ang nagbabayad ang maglalagay ng halaga)',
+        'dynamic' => 'Dynamic (may halaga)',
     ],
 ];

@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logo 大小 (%)',
 
+    'bank' => '銀行',
+
+    'account' => '帳號',
+
+    'amount' => '金額(VND)',
+
+    'transaction_id' => '交易編號',
+
+    'note' => '轉帳備註',
+
     'choices' => [
         'format' => '格式',
         'minify' => '壓縮',
@@ -374,5 +384,7 @@ return [
         'rounded' => '圓角',
         'dots' => '圓點',
         'circle' => '圓形',
+        'static' => '靜態(由付款人輸入金額)',
+        'dynamic' => '動態(含金額)',
     ],
 ];

@@ -133,6 +133,16 @@ return [
 
     'logo_size' => '로고 크기(%)',
 
+    'bank' => '은행',
+
+    'account' => '계좌번호',
+
+    'amount' => '금액(VND)',
+
+    'transaction_id' => '거래 ID',
+
+    'note' => '송금 메모',
+
     'choices' => [
         'format' => '형식',
         'minify' => '압축',
@@ -374,5 +384,7 @@ return [
         'rounded' => '둥근 모서리',
         'dots' => '점',
         'circle' => '원형',
+        'static' => '고정형(송금인이 금액 입력)',
+        'dynamic' => '변동형(금액 포함)',
     ],
 ];

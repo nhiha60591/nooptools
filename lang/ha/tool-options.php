@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Girman tambari (%)',
 
+    'bank' => 'Banki',
+
+    'account' => 'Lambar asusu',
+
+    'amount' => 'Adadi (VND)',
+
+    'transaction_id' => 'ID na ma\'amala',
+
+    'note' => 'Bayanin canja wuri',
+
     'choices' => [
         'format' => 'Tsari',
         'minify' => 'Rage',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Mai zagayayyen kusurwa',
         'dots' => 'Dige-dige',
         'circle' => 'Da\'ira',
+        'static' => 'A tsaye',
+        'dynamic' => 'Mai canzawa',
     ],
 ];

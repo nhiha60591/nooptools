@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Logo boyutu (%)',
 
+    'bank' => 'Banka',
+
+    'account' => 'Hesap numarası',
+
+    'amount' => 'Tutar (VND)',
+
+    'transaction_id' => 'İşlem kimliği',
+
+    'note' => 'Havale açıklaması',
+
     'choices' => [
         'format' => 'Biçim',
         'minify' => 'Küçült',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Yuvarlatılmış',
         'dots' => 'Noktalar',
         'circle' => 'Daire',
+        'static' => 'Statik (tutarı ödeyen girer)',
+        'dynamic' => 'Dinamik (tutarlı)',
     ],
 ];

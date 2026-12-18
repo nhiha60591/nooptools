@@ -679,6 +679,50 @@ return [
         ],
     ],
 
+    'vietqr-generator' => [
+        'name' => 'VietQR Generator',
+        'title' => 'VietQR Generator - Gumawa ng QR Code para sa Bank Transfer (Static o Dynamic)',
+        'description' => 'Gumawa ng VietQR bank transfer QR code na kayang i-scan ng lahat ng banking app sa Vietnam. Piliin ang bangko, ilagay ang account number, at idagdag ang halaga at tala sa paglilipat para makagawa ng dynamic na QR code.',
+        'faq' => [
+            [
+                'question' => 'Ano ang pagkakaiba ng static at dynamic na QR code?',
+                'answer' => 'Ang static na QR code ay naglalaman lang ng iyong bangko at account number, kaya ang magbabayad ang maglalagay ng halaga. I-print ito nang isang beses at gamitin sa lahat ng bayad. Ang dynamic na QR code ay may kasama ring halaga, kaya kokumpirmahin na lang ng magbabayad ang paglilipat. Gumawa ng bago para sa bawat order o invoice.',
+            ],
+            [
+                'question' => 'Anong mga app ang puwedeng mag-scan nito?',
+                'answer' => 'Lahat ng banking app sa Vietnam na sumusuporta sa mga paglilipat ng NAPAS 247, kabilang ang Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB at VPBank, pati na rin ang mga wallet tulad ng MoMo at ZaloPay.',
+            ],
+            [
+                'question' => 'Nag-e-expire ba ang dynamic na QR code?',
+                'answer' => 'Hindi. Ang ibig sabihin ng "Dynamic" dito ay kasama sa code ang halaga, hindi na naka-store ito online. Nasa mismong code ang lahat ng detalye, kaya gagana ito hangga\'t bukas ang account.',
+            ],
+            [
+                'question' => 'Bakit inalis ang mga accent sa tala ng aking paglilipat?',
+                'answer' => 'Letra na walang accent, numero at espasyo lang ang tinatanggap ng mga bangko sa tala ng paglilipat, kaya ang "Thanh toán" ay nagiging "Thanh toan". Hanggang 50 character ang maaaring haba ng tala.',
+            ],
+            [
+                'question' => 'Kailangan ko bang ilagay ang pangalan ng may-ari ng account?',
+                'answer' => 'Hindi. Hinahanap ng banking app ng magbabayad ang pangalan mula sa bangko at account number at ipinapakita ito bago makumpirma ang paglilipat, para ma-check ito ng magbabayad.',
+            ],
+            [
+                'question' => 'Para saan ang transaction ID?',
+                'answer' => 'Gamitin ito para sa numero ng order, invoice o booking, para matugma mo ang bawat bayad. Nakalagay ito sa reference field ng QR code at idinadagdag din sa simula ng tala ng paglilipat, dahil karamihan sa mga bangko ay ang tala lang ang ipinapakita sa statement. Letra at numero lang ang gamitin, hanggang 25 character.',
+            ],
+            [
+                'question' => 'Ipinapadala ba kahit saan ang impormasyon ng aking bangko?',
+                'answer' => 'Hindi. Ginagawa ang QR code sa iyong browser, kaya hindi kailanman makararating sa aming mga server ang iyong account number, halaga at tala.',
+            ],
+        ],
+        'labels' => [
+            'any_amount' => 'Halagang ilalagay ng magbabayad',
+            'invalid_account' => 'Maglagay ng wastong account number: hanggang 19 na letra o numero.',
+            'invalid_bank' => 'Pumili ng bangko mula sa listahan.',
+            'invalid_amount' => 'Maglagay ng halaga para sa dynamic na QR code, o piliin ang Static para ang magbabayad ang maglagay nito.',
+            'note_too_long' => 'Ang transaction ID at tala ng paglilipat ay maaaring umabot nang hanggang :max character kapag pinagsama.',
+            'invalid_transaction_id' => 'Letra at numero lang ang puwede sa transaction ID, hanggang :max character.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Number to Words',
         'title' => 'Number to Words Converter Online',

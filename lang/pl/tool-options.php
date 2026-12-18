@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Rozmiar logo (%)',
 
+    'bank' => 'Bank',
+
+    'account' => 'Numer konta',
+
+    'amount' => 'Kwota (VND)',
+
+    'transaction_id' => 'Identyfikator transakcji',
+
+    'note' => 'Tytuł przelewu',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikuj',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Zaokrąglone',
         'dots' => 'Kropki',
         'circle' => 'Koło',
+        'static' => 'Statyczny (płatnik wpisuje kwotę)',
+        'dynamic' => 'Dynamiczny (z kwotą)',
     ],
 ];

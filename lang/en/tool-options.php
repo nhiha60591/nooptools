@@ -80,6 +80,7 @@ return [
     'bank' => 'Bank',
     'account' => 'Account number',
     'amount' => 'Amount (VND)',
+    'transaction_id' => 'Transaction ID',
     'note' => 'Transfer note',
 
     'choices' => [
@@ -323,7 +324,7 @@ return [
         'rounded' => 'Rounded',
         'dots' => 'Dots',
         'circle' => 'Circle',
-        'static' => 'Static (payer enters the amount)',
-        'dynamic' => 'Dynamic (with amount)',
+        'static' => 'Static',
+        'dynamic' => 'Dynamic',
     ],
 ];

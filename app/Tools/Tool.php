@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\View;
 /**
  * A single public tool, defined in config/tools.php.
  *
- * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool}
+ * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool, form?: bool, when?: array<string, list<string>>, max_length?: int, currency?: string, inputmode?: string}
  * @phpstan-type ToolExample array{input: string, output: string}
  * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
  * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}
@@ -38,10 +38,11 @@ final readonly class Tool
     /**
      * Build a tool from its config/tools.php entry.
      *
-     * "input" is true (text), false (no input, e.g. generators) or "image" (an image file read as a data URL).
+     * "input" is true (text), false (no input, e.g. generators), "image" (an image file read as a data URL)
+     * or "form" (the options marked "form" are shown as a form in the input pane instead of the options bar).
      * "layout" is "workspace" (input and output panes) or "calculator" (number fields and a result panel).
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator', fields?: array<string, ToolField>}  $definition
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator', fields?: array<string, ToolField>}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -50,8 +51,12 @@ final readonly class Tool
             category: $definition['category'],
             options: $definition['options'] ?? [],
             sample: $definition['sample'] ?? null,
-            hasInput: ($definition['input'] ?? true) !== false,
-            inputType: ($definition['input'] ?? true) === 'image' ? 'image' : 'text',
+            hasInput: ! in_array($definition['input'] ?? true, [false, 'form'], true),
+            inputType: match ($definition['input'] ?? true) {
+                'image' => 'image',
+                'form' => 'form',
+                default => 'text',
+            },
             isSwappable: $definition['swappable'] ?? false,
             preview: $definition['preview'] ?? null,
             example: $definition['example'] ?? null,
@@ -132,6 +137,68 @@ final readonly class Tool
     public function defaultFields(): array
     {
         return array_map(fn (array $field): int|float => $field['default'], $this->fields);
+    }
+
+    /**
+     * Whether the input pane is a form built from the options marked "form"; the
+     * tool then has no text input and runs whenever an option changes.
+     */
+    public function hasFormInput(): bool
+    {
+        return $this->inputType === 'form';
+    }
+
+    /**
+     * Options shown as form fields in the input pane.
+     *
+     * @return array<string, ToolOption>
+     */
+    public function formOptions(): array
+    {
+        return array_filter($this->options, fn (array $option): bool => $option['form'] ?? false);
+    }
+
+    /**
+     * Options shown in the options bar above the panes.
+     *
+     * @return array<string, ToolOption>
+     */
+    public function barOptions(): array
+    {
+        return array_filter($this->options, fn (array $option): bool => ! ($option['form'] ?? false));
+    }
+
+    /**
+     * Alpine expression that is true while the option's "when" conditions match,
+     * e.g. ["dynamic"].includes(options.type), or null when it is always shown.
+     *
+     * @param  ToolOption  $option
+     */
+    public function visibleWhen(array $option): ?string
+    {
+        if (! isset($option['when'])) {
+            return null;
+        }
+
+        return collect($option['when'])
+            ->map(fn (array $values, string $key): string => json_encode($values).".includes(options.{$key})")
+            ->implode(' && ');
+    }
+
+    /**
+     * Localized help text under a form field, or under one of its choices.
+     */
+    public function optionHint(string $key, ?string $choice = null): ?string
+    {
+        return $this->labels()[$choice === null ? "hint_{$key}" : "hint_{$key}_{$choice}"] ?? null;
+    }
+
+    /**
+     * Localized placeholder of a form field.
+     */
+    public function optionPlaceholder(string $key): ?string
+    {
+        return $this->labels()["placeholder_{$key}"] ?? null;
     }
 
     public function optionLabel(string $key): string

@@ -133,6 +133,16 @@ return [
 
     'logo_size' => 'Ukubwa wa nembo (%)',
 
+    'bank' => 'Benki',
+
+    'account' => 'Nambari ya akaunti',
+
+    'amount' => 'Kiasi (VND)',
+
+    'transaction_id' => 'Kitambulisho cha muamala',
+
+    'note' => 'Maelezo ya uhamisho',
+
     'choices' => [
         'format' => 'Muundo',
         'minify' => 'Punguza ukubwa',
@@ -374,5 +384,7 @@ return [
         'rounded' => 'Mviringo',
         'dots' => 'Vitone',
         'circle' => 'Duara',
+        'static' => 'Tuli (mlipaji huweka kiasi)',
+        'dynamic' => 'Badilika (pamoja na kiasi)',
     ],
 ];

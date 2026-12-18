@@ -133,6 +133,14 @@ return [
 
     'logo_size' => 'ロゴサイズ(%)',
 
+    'bank' => '銀行',
+
+    'account' => '口座番号',
+
+    'amount' => '金額(VND)',
+
+    'note' => '振込メモ',
+
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
@@ -374,5 +382,7 @@ return [
         'rounded' => '角丸',
         'dots' => 'ドット',
         'circle' => '円',
+        'static' => '静的(支払者が金額を入力)',
+        'dynamic' => '動的(金額指定あり)',
     ],
 ];
