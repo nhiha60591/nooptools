@@ -89,6 +89,22 @@ return [
 
     'group' => 'Mavazi ya kikundi',
 
+    'region' => 'Nchi ya duka',
+
+    'offsite_ads' => 'Matangazo ya Offsite',
+
+    'plan' => 'Mpango',
+
+    'payments' => 'Malipo',
+
+    'fee_rate' => 'Ada ya thamani ya mwisho (%)',
+
+    'promoted_rate' => 'Kiwango cha tangazo lililopandishwa (%)',
+
+    'fee_type' => 'Aina ya malipo',
+
+    'international' => 'Kimataifa',
+
     'choices' => [
         'format' => 'Muundo',
         'minify' => 'Punguza ukubwa',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibaiti (TiB)',
         'pib' => 'Pebibaiti (PiB)',
         'all_units' => 'Vitengo vyote',
+        'united_states' => 'Marekani',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Uingereza',
+        'european_union' => 'Umoja wa Ulaya',
+        'australia' => 'Australia',
+        'no_ads' => 'Si kutoka kwenye tangazo',
+        'ads_15' => 'Kutoka kwenye tangazo (15%)',
+        'ads_12' => 'Kutoka kwenye tangazo (12%, maduka ya $10k+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Mtoa huduma mwingine',
+        'fees_from_amount' => 'Ada kwenye kiasi',
+        'amount_to_request' => 'Kiasi cha kuomba',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Malipo ya kadi',
+        'goods_services' => 'Bidhaa na huduma',
+        'from_price' => 'Faida kutoka bei',
+        'from_margin' => 'Bei kutoka faida',
+        'from_markup' => 'Bei kutoka asilimia ya nyongeza',
     ],
 ];

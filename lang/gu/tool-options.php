@@ -89,6 +89,22 @@ return [
 
     'group' => 'ગ્રુપ પોશાક',
 
+    'region' => 'દુકાનનો દેશ',
+
+    'offsite_ads' => 'ઓફસાઇટ જાહેરાતો',
+
+    'plan' => 'પ્લાન',
+
+    'payments' => 'ચુકવણીઓ',
+
+    'fee_rate' => 'અંતિમ મૂલ્ય ફી (%)',
+
+    'promoted_rate' => 'પ્રમોટેડ જાહેરાત દર (%)',
+
+    'fee_type' => 'ચુકવણીનો પ્રકાર',
+
+    'international' => 'આંતરરાષ્ટ્રીય',
+
     'choices' => [
         'format' => 'ફોર્મેટ',
         'minify' => 'મિનિફાય',
@@ -298,5 +314,27 @@ return [
         'tib' => 'ટેબીબાઇટ્સ (TiB)',
         'pib' => 'પેબીબાઇટ્સ (PiB)',
         'all_units' => 'બધા એકમો',
+        'united_states' => 'યુનાઇટેડ સ્ટેટ્સ',
+        'canada' => 'કેનેડા',
+        'united_kingdom' => 'યુનાઇટેડ કિંગડમ',
+        'european_union' => 'યુરોપિયન યુનિયન',
+        'australia' => 'ઓસ્ટ્રેલિયા',
+        'no_ads' => 'જાહેરાતમાંથી નહીં',
+        'ads_15' => 'જાહેરાતમાંથી (15%)',
+        'ads_12' => 'જાહેરાતમાંથી (12%, $10k+ દુકાનો)',
+        'basic' => 'બેઝિક',
+        'grow' => 'ગ્રો',
+        'advanced' => 'એડવાન્સ્ડ',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'અન્ય પ્રદાતા',
+        'fees_from_amount' => 'રકમ પર ફી',
+        'amount_to_request' => 'વિનંતી કરવાની રકમ',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'કાર્ડ ચુકવણી',
+        'goods_services' => 'માલ અને સેવાઓ',
+        'from_price' => 'કિંમત પરથી માર્જિન',
+        'from_margin' => 'માર્જિન પરથી કિંમત',
+        'from_markup' => 'માર્કઅપ પરથી કિંમત',
     ],
 ];

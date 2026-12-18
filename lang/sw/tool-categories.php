@@ -35,4 +35,9 @@ return [
         'name' => 'Vizalishi vya burudani',
         'description' => 'Majina, maneno, mambo ya kujua, methali, changamoto na mawazo mengine ya michezo na hadithi kwa nasibu.',
     ],
+
+    'sellers' => [
+        'name' => 'Vikokotoo vya wauzaji',
+        'description' => 'Kokotoa ada za Etsy, Shopify, eBay na PayPal, faida, margin na markup kwa mauzo ya mtandaoni.',
+    ],
 ];

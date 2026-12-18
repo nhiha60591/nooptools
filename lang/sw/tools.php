@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Chagua kipimo cha kubadilisha kutoka na kwenda',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Kikokotoo cha Ada za Etsy',
+        'title' => 'Kikokotoo cha Ada za Etsy - Ada za Etsy, Faida na Bei ya Kutopata Hasara',
+        'description' => 'Kokotoa ada za uorodheshaji, miamala, usindikaji wa malipo na Offsite Ads za Etsy, kisha uone faida na kiwango cha faida kwa kila mauzo.',
+        'faq' => [
+            [
+                'question' => 'Etsy hutoza ada gani kwa kila mauzo?',
+                'answer' => 'Ada ya uorodheshaji ya $0.20, ada ya muamala ya 6.5% kwa bei ya bidhaa pamoja na usafirishaji, na ada ya usindikaji wa malipo, ambayo ni 3% + $0.25 nchini Marekani. Offsite Ads huongeza 12% au 15% tangazo likileta mauzo.',
+            ],
+            [
+                'question' => 'Nijaze nini kama gharama zangu?',
+                'answer' => 'Kila kitu ambacho bidhaa inakugharimu: vifaa, vifungashio na gharama ya posta unayolipa. Acha usafirishaji au gharama kuwa 0 kama hazihusiki.',
+            ],
+            [
+                'question' => 'Bei ya kutopata hasara ni nini?',
+                'answer' => 'Bei ya chini kabisa ya bidhaa ambayo mauzo yanagharamia ada zote za Etsy na gharama zako, hivyo faida yako ni sifuri.',
+            ],
+            [
+                'question' => 'Je, ada huwa sahihi kila wakati?',
+                'answer' => 'Zinafuata viwango vya kawaida vilivyochapishwa na Etsy. Baadhi ya nchi huongeza ada ya udhibiti wa uendeshaji au ada ya kubadilisha sarafu, na kodi ya mauzo haijajumuishwa, kwa hivyo angalia akaunti yako ya malipo ya Etsy kwa kiasi cha mwisho.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bei ya bidhaa',
+            'shipping' => 'Usafirishaji uliotozwa',
+            'costs' => 'Gharama zako',
+        ],
+        'labels' => [
+            'order_total' => 'Jumla ya oda',
+            'total_fees' => 'Jumla ya ada',
+            'of_order' => ':percent ya oda',
+            'costs' => 'Gharama zako',
+            'profit' => 'Faida',
+            'margin' => 'Kiwango cha faida',
+            'break_even' => 'Bei ya kutopata hasara',
+            'break_even_hint' => 'Bei ya chini kabisa bila hasara',
+            'listing_fee' => 'Ada ya uorodheshaji',
+            'transaction_fee' => 'Ada ya muamala',
+            'processing_fee' => 'Usindikaji wa malipo',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Kikokotoo cha Ada za Shopify',
+        'title' => 'Kikokotoo cha Ada za Shopify - Ada za Miamala na Faida kwa Kila Oda',
+        'description' => 'Kokotoa ada za kadi za Shopify Payments na ada za miamala ya watoa huduma wengine kwenye mipango ya Basic, Grow na Advanced, kisha uone faida yako kwa kila oda.',
+        'faq' => [
+            [
+                'question' => 'Shopify huchukua kiasi gani kwa kila mauzo?',
+                'answer' => 'Kwa Shopify Payments nchini Marekani, malipo ya kadi mtandaoni hugharimu 2.9% + $0.30 kwenye Basic, 2.7% + $0.30 kwenye Grow na 2.5% + $0.30 kwenye Advanced.',
+            ],
+            [
+                'question' => 'Ada ya muamala ya mtoa huduma mwingine ni nini?',
+                'answer' => 'Ukitumia mtoa huduma mwingine wa malipo kama PayPal, Shopify hutoza 2% kwenye Basic, 1% kwenye Grow na 0.6% kwenye Advanced, mbali na ada ya mtoa huduma mwenyewe.',
+            ],
+            [
+                'question' => 'Je, bei ya mpango wa kila mwezi imejumuishwa?',
+                'answer' => 'Hapana. Kikokotoo kinaonyesha ada za kila oda. Gawanya bei ya mpango wako wa kila mwezi kwa idadi ya oda zako ili kuona gharama yake kwa kila oda.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bei ya bidhaa',
+            'shipping' => 'Usafirishaji uliotozwa',
+            'costs' => 'Gharama zako',
+        ],
+        'labels' => [
+            'order_total' => 'Jumla ya oda',
+            'total_fees' => 'Jumla ya ada',
+            'of_order' => ':percent ya oda',
+            'costs' => 'Gharama zako',
+            'profit' => 'Faida',
+            'margin' => 'Kiasi cha faida',
+            'break_even' => 'Bei ya kutopata hasara wala faida',
+            'break_even_hint' => 'Bei ya chini kabisa bila hasara',
+            'card_fee' => 'Ada ya kadi',
+            'third_party_fee' => 'Ada ya mtu wa tatu',
+            'paypal_fee' => 'Ada ya PayPal',
+            'gateway_note' => 'Ada za mtoa huduma wako wa malipo hazijajumuishwa.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'Kikokotoo cha Ada za eBay',
+        'title' => 'Kikokotoo cha Ada za eBay - Ada ya Thamani ya Mwisho na Faida',
+        'description' => 'Kokotoa ada ya thamani ya mwisho ya eBay, ada ya kila oda na gharama za Promoted Listings, kisha uone faida yako na bei ya kutopata hasara wala faida.',
+        'faq' => [
+            [
+                'question' => 'Ada ya thamani ya mwisho ya eBay ni kiasi gani?',
+                'answer' => 'Kwa kategoria nyingi nchini Marekani ni 13.6% ya jumla analolipa mnunuzi, hadi $7,500, na 2.35% juu ya kiasi hicho. Kategoria nyingine hutumia viwango tofauti, kwa hivyo unaweza kubadilisha kiwango.',
+            ],
+            [
+                'question' => 'Ada ya kila oda ni nini?',
+                'answer' => '$0.30 kwa oda za $10 au chini ya hapo na $0.40 kwa oda kubwa zaidi.',
+            ],
+            [
+                'question' => 'Promoted Listings huhesabiwaje?',
+                'answer' => 'Weka kiwango chako cha tangazo. Kikokotoo hukitoza kwenye jumla ya oda, ndivyo mauzo yaliyotangazwa yanavyotozwa.',
+            ],
+            [
+                'question' => 'Je, kodi ya mauzo imejumuishwa?',
+                'answer' => 'Hapana. eBay pia hutoza ada ya thamani ya mwisho kwenye kodi ya mauzo inayokusanya, kwa hivyo ada yako halisi inaweza kuwa juu kidogo.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bei ya bidhaa',
+            'shipping' => 'Usafirishaji uliotozwa',
+            'costs' => 'Gharama zako',
+        ],
+        'labels' => [
+            'order_total' => 'Jumla ya oda',
+            'total_fees' => 'Jumla ya ada',
+            'of_order' => ':percent ya oda',
+            'costs' => 'Gharama zako',
+            'profit' => 'Faida',
+            'margin' => 'Kiasi cha faida',
+            'break_even' => 'Bei ya kutopata hasara wala faida',
+            'break_even_hint' => 'Bei ya chini kabisa bila hasara',
+            'final_value_fee' => 'Ada ya thamani ya mwisho',
+            'per_order_fee' => 'Ada ya kila oda',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'Kikokotoo cha Ada za PayPal',
+        'title' => 'Kikokotoo cha Ada za PayPal - Ada na Kiasi cha Kuomba',
+        'description' => 'Angalia PayPal huchukua kiasi gani kwenye malipo, au ni kiasi gani cha kuomba ili upokee kiasi kamili baada ya ada.',
+        'faq' => [
+            [
+                'question' => 'PayPal hutoza kiasi gani?',
+                'answer' => 'Nchini Marekani, malipo ya PayPal Checkout hugharimu 3.49% + $0.49, malipo ya kadi 2.99% + $0.49 na malipo ya bidhaa na huduma 2.99%. Malipo ya kimataifa huongeza 1.5%.',
+            ],
+            [
+                'question' => 'Ninawezaje kupokea kiasi kamili?',
+                'answer' => 'Chagua "Kiasi cha kuomba" kisha weka kiasi unachotaka kupokea. Kikokotoo hutafuta kiasi cha kuomba ili upate kiasi hicho baada ya ada kukatwa.',
+            ],
+            [
+                'question' => 'Ni aina gani ya malipo nichague?',
+                'answer' => 'PayPal Checkout kwa malipo kupitia kitufe cha PayPal kwenye tovuti yako, malipo ya kadi kwa kadi zinazolipiwa kupitia PayPal, na bidhaa na huduma kwa malipo unayotumiwa kutoka akaunti ya PayPal.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kiasi cha malipo',
+            'target' => 'Kiasi unachotaka kupokea',
+        ],
+        'labels' => [
+            'payment' => 'Malipo',
+            'fee' => 'Ada ya PayPal',
+            'you_receive' => 'Unapokea',
+            'request' => 'Kiasi cha kuomba',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Kikokotoo cha Faida',
+        'title' => 'Kikokotoo cha Faida - Margin, Markup na Bei ya Kuuza',
+        'description' => 'Kokotoa faida, margin na markup kutoka gharama na bei, au tafuta bei ya kuuza kwa margin au markup lengwa.',
+        'faq' => [
+            [
+                'question' => 'Kuna tofauti gani kati ya margin na markup?',
+                'answer' => 'Margin ni faida kama sehemu ya bei ya kuuza. Markup ni faida kama sehemu ya gharama. Bidhaa ya $40 inayouzwa kwa $100 ina margin ya 60% na markup ya 150%.',
+            ],
+            [
+                'question' => 'Ninawezaje kupata bei kwa margin lengwa?',
+                'answer' => 'Chagua "Bei kutoka margin" kisha weka gharama na margin unayotaka. Bei ni gharama ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Kwa nini margin haiwezi kuwa 100%?',
+                'answer' => 'Margin ya 100% inamaanisha bidhaa haina gharama yoyote, kwa hivyo hakuna bei inayoweza kuifikia kutoka gharama halisi.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Gharama',
+            'price' => 'Bei ya kuuza',
+            'margin' => 'Margin lengwa',
+            'markup' => 'Markup lengwa',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Margin lazima iwe chini ya 100%',
+            'cost' => 'Gharama',
+            'price' => 'Bei',
+            'profit' => 'Faida',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];

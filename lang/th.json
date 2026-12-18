@@ -67,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "ติดต่อทีม :app เมื่อมีคำถาม รายงานข้อผิดพลาด แก้ไขคำแปล หรือมีไอเดียเครื่องมือใหม่",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": ":app จัดการข้อมูลของคุณอย่างไร: เครื่องมือทำงานในเบราว์เซอร์ของคุณ และเราเก็บเฉพาะสิ่งที่จำเป็นต่อการดำเนินงานและปรับปรุงเว็บไซต์",
     "The terms for using :app and its free online tools.": "ข้อกำหนดในการใช้ :app และเครื่องมือออนไลน์ฟรี",
-    "Last updated: :date": "อัปเดตล่าสุด: :date"
+    "Last updated: :date": "อัปเดตล่าสุด: :date",
+    "Your numbers": "ตัวเลขของคุณ",
+    "Reset": "รีเซ็ต",
+    "Settings": "การตั้งค่า",
+    "Result": "ผลลัพธ์",
+    "Where the money goes": "เงินไปอยู่ที่ไหนบ้าง",
+    "Breakdown": "รายละเอียด"
 }

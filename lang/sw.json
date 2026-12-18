@@ -59,6 +59,7 @@
     "Terms of Use": "Masharti ya Matumizi",
     "Company": "Kampuni",
     "Cookie settings": "Mipangilio ya vidakuzi",
+    "This page is available in English only.": "Ukurasa huu unapatikana kwa Kiingereza pekee.",
     "We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.": "Tunatumia vidakuzi vya takwimu kujua zana zipi ni muhimu. Unachoingiza kwenye zana hakitoki kamwe nje ya kivinjari chako.",
     "Accept": "Kubali",
     "Decline": "Kataa",
@@ -66,5 +67,11 @@
     "Contact the :app team with questions, bug reports, translation fixes or tool ideas.": "Wasiliana na timu ya :app kwa maswali, ripoti za hitilafu, marekebisho ya tafsiri au mawazo ya zana.",
     "How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.": "Jinsi :app inavyoshughulikia data yako: zana zinaendeshwa kwenye kivinjari chako, na tunakusanya tu kinachohitajika kuendesha na kuboresha tovuti.",
     "The terms for using :app and its free online tools.": "Masharti ya kutumia :app na zana zake za mtandaoni za bure.",
-    "Last updated: :date": "Ilisasishwa mwisho: :date"
+    "Last updated: :date": "Ilisasishwa mwisho: :date",
+    "Your numbers": "Nambari zako",
+    "Reset": "Weka upya",
+    "Settings": "Mipangilio",
+    "Result": "Matokeo",
+    "Where the money goes": "Pesa zinakoenda",
+    "Breakdown": "Mchanganuo"
 }

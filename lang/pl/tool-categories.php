@@ -35,4 +35,9 @@ return [
         'name' => 'Generatory zabawowe',
         'description' => 'Losowe imiona, słowa, ciekawostki, przysłowia, wyzwania i inne pomysły na gry i opowiadania.',
     ],
+
+    'sellers' => [
+        'name' => 'Kalkulatory dla sprzedawców',
+        'description' => 'Oblicz opłaty Etsy, Shopify, eBay i PayPal oraz zysk, marżę i narzut w sprzedaży internetowej.',
+    ],
 ];

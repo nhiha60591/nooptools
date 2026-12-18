@@ -89,6 +89,22 @@ return [
 
     'group' => 'Grupong kasuotan',
 
+    'region' => 'Bansa ng tindahan',
+
+    'offsite_ads' => 'Offsite Ads',
+
+    'plan' => 'Plano',
+
+    'payments' => 'Mga pagbabayad',
+
+    'fee_rate' => 'Final value fee (%)',
+
+    'promoted_rate' => 'Rate ng promoted ad (%)',
+
+    'fee_type' => 'Uri ng pagbabayad',
+
+    'international' => 'Internasyonal',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Paikliitin',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibytes (TiB)',
         'pib' => 'Pebibytes (PiB)',
         'all_units' => 'Lahat ng unit',
+        'united_states' => 'Estados Unidos',
+        'canada' => 'Canada',
+        'united_kingdom' => 'United Kingdom',
+        'european_union' => 'European Union',
+        'australia' => 'Australia',
+        'no_ads' => 'Hindi mula sa ad',
+        'ads_15' => 'Mula sa ad (15%)',
+        'ads_12' => 'Mula sa ad (12%, mga tindahang may $10k+)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Ibang provider',
+        'fees_from_amount' => 'Bayad sa halaga',
+        'amount_to_request' => 'Halagang hihilingin',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Pagbabayad gamit ang card',
+        'goods_services' => 'Mga produkto at serbisyo',
+        'from_price' => 'Margin mula sa presyo',
+        'from_margin' => 'Presyo mula sa margin',
+        'from_markup' => 'Presyo mula sa markup',
     ],
 ];

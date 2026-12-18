@@ -89,6 +89,22 @@ return [
 
     'group' => 'Kostium grupowy',
 
+    'region' => 'Kraj sklepu',
+
+    'offsite_ads' => 'Reklamy poza Etsy',
+
+    'plan' => 'Plan',
+
+    'payments' => 'Płatności',
+
+    'fee_rate' => 'Opłata od wartości końcowej (%)',
+
+    'promoted_rate' => 'Stawka reklamy promowanej (%)',
+
+    'fee_type' => 'Rodzaj płatności',
+
+    'international' => 'Międzynarodowa',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikuj',
@@ -298,5 +314,27 @@ return [
         'tib' => 'Tebibajty (TiB)',
         'pib' => 'Pebibajty (PiB)',
         'all_units' => 'Wszystkie jednostki',
+        'united_states' => 'Stany Zjednoczone',
+        'canada' => 'Kanada',
+        'united_kingdom' => 'Wielka Brytania',
+        'european_union' => 'Unia Europejska',
+        'australia' => 'Australia',
+        'no_ads' => 'Nie z reklamy',
+        'ads_15' => 'Z reklamy (15%)',
+        'ads_12' => 'Z reklamy (12%, sklepy powyżej 10 tys. $)',
+        'basic' => 'Basic',
+        'grow' => 'Grow',
+        'advanced' => 'Advanced',
+        'shopify_payments' => 'Shopify Payments',
+        'paypal' => 'PayPal',
+        'other_gateway' => 'Inny dostawca',
+        'fees_from_amount' => 'Opłata od kwoty',
+        'amount_to_request' => 'Kwota do zażądania',
+        'paypal_checkout' => 'PayPal Checkout',
+        'card' => 'Płatność kartą',
+        'goods_services' => 'Towary i usługi',
+        'from_price' => 'Marża z ceny',
+        'from_margin' => 'Cena z marży',
+        'from_markup' => 'Cena z narzutu',
     ],
 ];

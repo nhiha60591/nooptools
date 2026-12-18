@@ -35,4 +35,9 @@ return [
         'name' => 'Mga fun generator',
         'description' => 'Mga random na pangalan, salita, trivia, kasabihan, hamon at iba pang ideya para sa mga laro at kuwento.',
     ],
+
+    'sellers' => [
+        'name' => 'Mga calculator para sa mga nagbebenta',
+        'description' => 'Kalkulahin ang mga fee sa Etsy, Shopify, eBay at PayPal, pati ang tubo, margin at markup para sa mga online na benta.',
+    ],
 ];

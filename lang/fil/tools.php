@@ -1409,4 +1409,192 @@ return [
             'unknown_unit' => 'Pumili ng yunit na iko-convert mula at tungo sa',
         ],
     ],
+
+    'etsy-fee-calculator' => [
+        'name' => 'Etsy Fee Calculator',
+        'title' => 'Etsy Fee Calculator - Mga Bayad sa Etsy, Tubo at Break-Even na Presyo',
+        'description' => 'Kalkulahin ang listing fee, transaction fee, payment processing fee at Offsite Ads fee ng Etsy, at tingnan ang tubo at margin mo sa bawat benta.',
+        'faq' => [
+            [
+                'question' => 'Anu-anong bayad ang sinisingil ng Etsy kada benta?',
+                'answer' => 'May $0.20 na listing fee, 6.5% na transaction fee sa presyo ng item kasama ang shipping, at payment processing fee na 3% + $0.25 sa US. Nagdaragdag ang Offsite Ads ng 12% o 15% kapag ad ang nagdala ng benta.',
+            ],
+            [
+                'question' => 'Ano ang dapat kong ilagay bilang mga gastos ko?',
+                'answer' => 'Lahat ng ginastos mo sa item: mga materyales, packaging at postage na binayaran mo. Gawing 0 ang shipping o mga gastos kung hindi naaangkop.',
+            ],
+            [
+                'question' => 'Ano ang break-even na presyo?',
+                'answer' => 'Ang pinakamababang presyo ng item kung saan sapat ang benta para sa lahat ng bayad sa Etsy at mga gastos mo, kaya zero ang tubo mo.',
+            ],
+            [
+                'question' => 'Laging eksakto ba ang mga bayad?',
+                'answer' => 'Sumusunod ang mga ito sa mga standard na rate na inilathala ng Etsy. May mga bansang nagdaragdag ng regulatory operating fee o currency conversion fee, at hindi kasama ang sales tax, kaya tingnan ang Etsy payment account mo para sa pinal na halaga.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Presyo ng item',
+            'shipping' => 'Singil sa shipping',
+            'costs' => 'Mga gastos mo',
+        ],
+        'labels' => [
+            'order_total' => 'Kabuuan ng order',
+            'total_fees' => 'Kabuuang bayad',
+            'of_order' => 'Ang :percent ng order',
+            'costs' => 'Mga gastos mo',
+            'profit' => 'Tubo',
+            'margin' => 'Margin',
+            'break_even' => 'Break-even na presyo',
+            'break_even_hint' => 'Pinakamababang presyo na walang lugi',
+            'listing_fee' => 'Listing fee',
+            'transaction_fee' => 'Transaction fee',
+            'processing_fee' => 'Payment processing',
+            'offsite_ads_fee' => 'Offsite Ads',
+        ],
+    ],
+
+    'shopify-fee-calculator' => [
+        'name' => 'Shopify Fee Calculator',
+        'title' => 'Shopify Fee Calculator - Mga Transaction Fee at Tubo kada Order',
+        'description' => 'Kalkulahin ang mga bayad sa card ng Shopify Payments at mga transaction fee ng third-party sa mga planong Basic, Grow at Advanced, at tingnan ang tubo mo kada order.',
+        'faq' => [
+            [
+                'question' => 'Magkano ang kinukuha ng Shopify kada benta?',
+                'answer' => 'Sa Shopify Payments sa US, ang mga online card payment ay 2.9% + $0.30 sa Basic, 2.7% + $0.30 sa Grow at 2.5% + $0.30 sa Advanced.',
+            ],
+            [
+                'question' => 'Ano ang third-party transaction fee?',
+                'answer' => 'Kung gumagamit ka ng ibang payment provider tulad ng PayPal, naniningil ang Shopify ng 2% sa Basic, 1% sa Grow at 0.6% sa Advanced, bukod pa sa sariling bayad ng provider.',
+            ],
+            [
+                'question' => 'Kasama ba ang buwanang presyo ng plano?',
+                'answer' => 'Hindi. Ipinapakita ng calculator ang mga bayad sa bawat order. Hatiin ang buwanang presyo ng plano mo sa bilang ng iyong mga order para makita ang gastos nito kada order.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Presyo ng item',
+            'shipping' => 'Singil sa shipping',
+            'costs' => 'Mga gastos mo',
+        ],
+        'labels' => [
+            'order_total' => 'Kabuuan ng order',
+            'total_fees' => 'Kabuuang bayad',
+            'of_order' => 'Ang :percent ng order',
+            'costs' => 'Ang iyong mga gastos',
+            'profit' => 'Tubo',
+            'margin' => 'Margin',
+            'break_even' => 'Break-even na presyo',
+            'break_even_hint' => 'Pinakamababang presyo na walang lugi',
+            'card_fee' => 'Bayad sa card',
+            'third_party_fee' => 'Bayad ng third-party',
+            'paypal_fee' => 'Bayad sa PayPal',
+            'gateway_note' => 'Hindi kasama ang sariling mga bayarin ng iyong payment provider.',
+        ],
+    ],
+
+    'ebay-fee-calculator' => [
+        'name' => 'eBay Fee Calculator',
+        'title' => 'eBay Fee Calculator - Final Value Fees at Tubo',
+        'description' => 'Kalkulahin ang final value fee ng eBay, ang bayad kada order at ang gastos sa Promoted Listings, at tingnan ang iyong tubo at break-even na presyo.',
+        'faq' => [
+            [
+                'question' => 'Magkano ang final value fee ng eBay?',
+                'answer' => 'Sa karamihan ng kategorya sa US, ito ay 13.6% ng kabuuang binabayaran ng buyer hanggang $7,500, at 2.35% sa lampas nito. May ibang rate ang ilang kategorya, kaya puwede mong baguhin ang rate.',
+            ],
+            [
+                'question' => 'Ano ang bayad kada order?',
+                'answer' => '$0.30 para sa mga order na $10 pababa at $0.40 para sa mas malalaking order.',
+            ],
+            [
+                'question' => 'Paano binibilang ang Promoted Listings?',
+                'answer' => 'Ilagay ang iyong ad rate. Sinisingil ito ng calculator sa kabuuan ng order, na siyang paraan ng pagsingil sa isang promoted na benta.',
+            ],
+            [
+                'question' => 'Kasama ba ang sales tax?',
+                'answer' => 'Hindi. Naniningil din ang eBay ng final value fee sa sales tax na kinokolekta nito, kaya maaaring bahagyang mas mataas ang totoong bayad mo.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Presyo ng item',
+            'shipping' => 'Sinisingil na shipping',
+            'costs' => 'Ang iyong mga gastos',
+        ],
+        'labels' => [
+            'order_total' => 'Kabuuan ng order',
+            'total_fees' => 'Kabuuang bayarin',
+            'of_order' => 'Ang :percent ng order',
+            'costs' => 'Ang iyong mga gastos',
+            'profit' => 'Tubo',
+            'margin' => 'Margin',
+            'break_even' => 'Break-even na presyo',
+            'break_even_hint' => 'Pinakamababang presyo na walang lugi',
+            'final_value_fee' => 'Final value fee',
+            'per_order_fee' => 'Bayad kada order',
+            'promoted_fee' => 'Promoted Listings',
+        ],
+    ],
+
+    'paypal-fee-calculator' => [
+        'name' => 'PayPal Fee Calculator',
+        'title' => 'PayPal Fee Calculator - Mga Bayarin at Magkano ang Hihingin',
+        'description' => 'Tingnan kung magkano ang kinukuha ng PayPal sa isang bayad, o kung magkano ang dapat i-request para matanggap mo ang eksaktong halaga pagkatapos ng mga bayarin.',
+        'faq' => [
+            [
+                'question' => 'Magkano ang singil ng PayPal?',
+                'answer' => 'Sa US, ang mga bayad sa PayPal Checkout ay 3.49% + $0.49, ang mga bayad sa card ay 2.99% + $0.49 at ang mga bayad para sa goods and services ay 2.99%. May dagdag na 1.5% ang mga international na bayad.',
+            ],
+            [
+                'question' => 'Paano ako makakatanggap ng eksaktong halaga?',
+                'answer' => 'Piliin ang "Halagang hihilingin" at ilagay ang gusto mong matanggap. Hahanapin ng calculator ang halagang dapat hingin para makuha mo ito pagkatapos ng mga singil.',
+            ],
+            [
+                'question' => 'Anong uri ng bayad ang dapat kong piliin?',
+                'answer' => 'PayPal Checkout para sa mga bayad sa pamamagitan ng PayPal button sa iyong website, bayad gamit ang card para sa mga card na binayaran sa pamamagitan ng PayPal, at mga produkto at serbisyo para sa mga bayad na ipinadala sa iyo mula sa isang PayPal account.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Halaga ng bayad',
+            'target' => 'Halagang gusto mong matanggap',
+        ],
+        'labels' => [
+            'payment' => 'Bayad',
+            'fee' => 'Singil ng PayPal',
+            'you_receive' => 'Matatanggap mo',
+            'request' => 'Halagang hihilingin',
+        ],
+    ],
+
+    'profit-margin-calculator' => [
+        'name' => 'Calculator ng Profit Margin',
+        'title' => 'Calculator ng Profit Margin - Margin, Markup at Presyo ng Pagbebenta',
+        'description' => 'Kalkulahin ang tubo, margin at markup mula sa puhunan at presyo, o hanapin ang presyo ng pagbebenta para sa target na margin o markup.',
+        'faq' => [
+            [
+                'question' => 'Ano ang pagkakaiba ng margin at markup?',
+                'answer' => 'Ang margin ay ang tubo bilang bahagi ng presyo ng pagbebenta. Ang markup ay ang tubo bilang bahagi ng puhunan. Ang item na may puhunang $40 na ibinenta sa halagang $100 ay may 60% na margin at 150% na markup.',
+            ],
+            [
+                'question' => 'Paano ko mahahanap ang presyo para sa target na margin?',
+                'answer' => 'Piliin ang "Presyo mula sa margin" at ilagay ang puhunan at ang gusto mong margin. Ang presyo ay puhunan ÷ (1 − margin).',
+            ],
+            [
+                'question' => 'Bakit hindi puwedeng 100% ang margin?',
+                'answer' => 'Ang 100% na margin ay nangangahulugang walang puhunan ang item, kaya walang presyong aabot dito mula sa totoong puhunan.',
+            ],
+        ],
+        'fields' => [
+            'cost' => 'Puhunan',
+            'price' => 'Presyo ng pagbebenta',
+            'margin' => 'Target na margin',
+            'markup' => 'Target na markup',
+        ],
+        'labels' => [
+            'margin_too_high' => 'Dapat mas mababa sa 100% ang margin',
+            'cost' => 'Puhunan',
+            'price' => 'Presyo',
+            'profit' => 'Tubo',
+            'margin' => 'Margin',
+            'markup' => 'Markup',
+        ],
+    ],
 ];
