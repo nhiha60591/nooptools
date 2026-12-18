@@ -105,6 +105,12 @@ return [
 
     'international' => 'Internationaal',
 
+    'digits' => 'Cijfers',
+
+    'period' => 'Periode (seconden)',
+
+    'algorithm' => 'Algoritme',
+
     'choices' => [
         'format' => 'Opmaak',
         'minify' => 'Minificeren',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Marge uit prijs',
         'from_margin' => 'Prijs uit marge',
         'from_markup' => 'Prijs uit opslag',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

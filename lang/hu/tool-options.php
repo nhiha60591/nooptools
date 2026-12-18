@@ -105,6 +105,12 @@ return [
 
     'international' => 'Nemzetközi',
 
+    'digits' => 'Számjegyek',
+
+    'period' => 'Periódus (másodperc)',
+
+    'algorithm' => 'Algoritmus',
+
     'choices' => [
         'format' => 'Formátum',
         'minify' => 'Tömörítés',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Árrés az árból',
         'from_margin' => 'Ár az árrésből',
         'from_markup' => 'Ár a felárból',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

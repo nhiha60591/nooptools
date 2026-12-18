@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA-codegenerator',
+        'title' => '2FA-codegenerator - 2FA-codes genereren uit een geheime sleutel (TOTP)',
+        'description' => 'Plak een 2FA-geheime sleutel of otpauth://-link en krijg de huidige 6-cijferige tweestapsverificatiecode. Codes worden in je browser gemaakt en worden automatisch vernieuwd.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn 2FA-geheim ergens naartoe gestuurd?',
+                'answer' => 'Nee. De codes worden in je browser berekend met de Web Crypto API. Je geheime sleutel wordt nooit naar onze servers gestuurd of opgeslagen.',
+            ],
+            [
+                'question' => 'Waar vind ik mijn geheime 2FA-sleutel?',
+                'answer' => 'Wanneer je tweestapsverificatie inschakelt, tonen de meeste sites een QR-code met een link als "kun je niet scannen?" die de sleutel onthult: een reeks letters A–Z en cijfers 2–7.',
+            ],
+            [
+                'question' => 'Waarom wordt mijn code geweigerd?',
+                'answer' => 'Codes zijn afhankelijk van de tijd, dus controleer of de klok van je apparaat juist staat. Controleer ook het aantal cijfers, de periode en het algoritme als de site niet-standaardinstellingen gebruikt.',
+            ],
+            [
+                'question' => 'Kan ik het voor meerdere accounts gebruiken?',
+                'answer' => 'Ja. Zet elke geheime sleutel of otpauth://-link op een eigen regel om alle codes tegelijk te zien.',
+            ],
+            [
+                'question' => 'Moet ik dit gebruiken in plaats van een authenticator-app?',
+                'answer' => 'Gebruik het om een geheime sleutel te testen, een account in te stellen of een code op te halen als je telefoon niet binnen handbereik is. Bewaar je geheimen voor dagelijks inloggen in een authenticator-app of wachtwoordmanager.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Plak links een geheime 2FA-sleutel of otpauth://-link om de bijbehorende code te zien.',
+            'next' => 'Volgende:',
+            'refreshes' => 'Nieuwe code over :seconds seconden',
+            'invalid_secret' => 'Geen geldige geheime 2FA-sleutel: :value. Gebruik letters A–Z en cijfers 2–7.',
+            'invalid_uri' => 'Deze otpauth://-link kon niet worden gelezen.',
+            'hotp_unsupported' => 'Alleen tijdgebaseerde codes (otpauth://totp) worden ondersteund.',
+            'needs_https' => 'Je browser staat dit hulpmiddel alleen toe op een beveiligde (https) pagina.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Getal naar woorden',
         'title' => 'Getal naar woorden omzetter online',

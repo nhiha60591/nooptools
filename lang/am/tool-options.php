@@ -105,6 +105,12 @@ return [
 
     'international' => 'ዓለም አቀፍ',
 
+    'digits' => 'አሃዞች',
+
+    'period' => 'ጊዜ (በሰከንድ)',
+
+    'algorithm' => 'ስልተ ቀመር',
+
     'choices' => [
         'format' => 'ቅርጸት',
         'minify' => 'አሳንስ (ቦታ ቆጥብ)',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'ከዋጋ የሚገኝ ትርፍ ህዳግ',
         'from_margin' => 'ከትርፍ ህዳግ የሚገኝ ዋጋ',
         'from_markup' => 'ከማርክአፕ የሚገኝ ዋጋ',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

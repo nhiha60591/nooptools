@@ -105,6 +105,12 @@ return [
 
     'international' => 'Xalqaro',
 
+    'digits' => 'Raqamlar soni',
+
+    'period' => 'Davr (soniya)',
+
+    'algorithm' => 'Algoritm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikatsiya',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Narxdan marja',
         'from_margin' => 'Marjadan narx',
         'from_markup' => 'Ustamadan narx',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

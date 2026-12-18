@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA kod generatori',
+        'title' => '2FA kod generatori - maxfiy kalitdan 2FA kodlarini olish (TOTP)',
+        'description' => '2FA maxfiy kalitini yoki otpauth:// havolasini qo‘ying va joriy 6 xonali ikki bosqichli kodni oling. Kodlar brauzeringizda yaratiladi va avtomatik yangilanadi.',
+        'faq' => [
+            [
+                'question' => '2FA maxfiy kalitim biror joyga yuboriladimi?',
+                'answer' => 'Yo‘q. Kodlar brauzeringizda Web Crypto API yordamida hisoblanadi. Maxfiy kalitingiz serverlarimizga yuborilmaydi va saqlanmaydi.',
+            ],
+            [
+                'question' => '2FA maxfiy kalitini qayerdan topaman?',
+                'answer' => 'Ikki bosqichli autentifikatsiyani yoqqaningizda, aksar saytlar QR kodni va “Skanerlab bo‘lmayaptimi?” havolasini ko‘rsatadi. U kalitni ochib beradi: A–Z harflari va 2–7 raqamlaridan iborat qator.',
+            ],
+            [
+                'question' => 'Nima uchun kodim qabul qilinmayapti?',
+                'answer' => 'Kodlar vaqtga bog‘liq, shuning uchun qurilmangiz soati to‘g‘riligini tekshiring. Agar sayt nostandart sozlamalardan foydalansa, raqamlar soni, davr va algoritmni ham tekshiring.',
+            ],
+            [
+                'question' => 'Uni bir nechta hisob uchun ishlatsam bo‘ladimi?',
+                'answer' => 'Ha. Har bir maxfiy kalit yoki otpauth:// havolasini alohida qatorga yozing, shunda barcha kodlarni bir vaqtda ko‘rasiz.',
+            ],
+            [
+                'question' => 'Buni autentifikator ilovasi o‘rniga ishlatishim kerakmi?',
+                'answer' => 'Undan maxfiy kalitni sinash, hisobni sozlash yoki telefon qo‘lingizda bo‘lmaganda kod olish uchun foydalaning. Kundalik kirish uchun maxfiy kalitlarni autentifikator ilovasi yoki parol menejerida saqlang.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kodni ko‘rish uchun chapga 2FA maxfiy kalitini yoki otpauth:// havolasini qo‘ying.',
+            'next' => 'Keyingisi:',
+            'refreshes' => 'Yangi kod :seconds soniyadan keyin',
+            'invalid_secret' => 'Yaroqli 2FA maxfiy kaliti emas: :value. A–Z harflari va 2–7 raqamlaridan foydalaning.',
+            'invalid_uri' => 'Bu otpauth:// havolasini o‘qib bo‘lmadi.',
+            'hotp_unsupported' => 'Faqat vaqtga asoslangan (otpauth://totp) kodlar qo‘llab-quvvatlanadi.',
+            'needs_https' => 'Brauzeringiz bu vositaga faqat xavfsiz (https) sahifada ruxsat beradi.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Raqamni so\'zga aylantirish',
         'title' => 'Raqamni so\'zga aylantiruvchi onlayn vosita',

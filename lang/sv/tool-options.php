@@ -105,6 +105,12 @@ return [
 
     'international' => 'Internationell',
 
+    'digits' => 'Siffror',
+
+    'period' => 'Period (sekunder)',
+
+    'algorithm' => 'Algoritm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifiera',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Marginal från pris',
         'from_margin' => 'Pris från marginal',
         'from_markup' => 'Pris från pålägg',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

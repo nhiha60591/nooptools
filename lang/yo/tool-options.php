@@ -105,6 +105,12 @@ return [
 
     'international' => 'Ti Àgbáyé',
 
+    'digits' => 'Àwọn díjítì',
+
+    'period' => 'Àkókò (ìṣẹ́jú-àáyá)',
+
+    'algorithm' => 'Algọridímù',
+
     'choices' => [
         'format' => 'Ọna kika',
         'minify' => 'Dín kù',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Ère láti iye owó ọjà',
         'from_margin' => 'Iye owó láti ère',
         'from_markup' => 'Iye owó láti ìfikún owó',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

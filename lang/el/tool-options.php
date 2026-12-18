@@ -105,6 +105,12 @@ return [
 
     'international' => 'Διεθνής',
 
+    'digits' => 'Ψηφία',
+
+    'period' => 'Περίοδος (δευτερόλεπτα)',
+
+    'algorithm' => 'Αλγόριθμος',
+
     'choices' => [
         'format' => 'Μορφή',
         'minify' => 'Συμπίεση',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Περιθώριο από την τιμή',
         'from_margin' => 'Τιμή από το περιθώριο',
         'from_markup' => 'Τιμή από το markup',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

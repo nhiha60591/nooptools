@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Penjana Kod 2FA',
+        'title' => 'Penjana Kod 2FA - Dapatkan Kod 2FA daripada Kunci Rahsia (TOTP)',
+        'description' => 'Tampal kunci rahsia 2FA atau pautan otpauth:// dan dapatkan kod dua faktor 6 digit semasa. Kod dijana dalam pelayar anda dan dimuat semula secara automatik.',
+        'faq' => [
+            [
+                'question' => 'Adakah rahsia 2FA saya dihantar ke mana-mana?',
+                'answer' => 'Tidak. Kod dikira dalam pelayar anda menggunakan Web Crypto API. Rahsia anda tidak pernah dihantar ke pelayan kami atau disimpan.',
+            ],
+            [
+                'question' => 'Di manakah saya boleh mencari kunci rahsia 2FA saya?',
+                'answer' => 'Apabila anda mengaktifkan pengesahan dua faktor, kebanyakan laman web memaparkan kod QR dengan pautan "tidak dapat mengimbas?" yang mendedahkan kunci tersebut, iaitu rentetan huruf A–Z dan digit 2–7.',
+            ],
+            [
+                'question' => 'Mengapakah kod saya ditolak?',
+                'answer' => 'Kod bergantung pada masa, jadi pastikan jam peranti anda betul. Semak juga digit, tempoh dan algoritma jika laman web menggunakan tetapan bukan standard.',
+            ],
+            [
+                'question' => 'Bolehkah saya menggunakannya untuk beberapa akaun?',
+                'answer' => 'Boleh. Letakkan setiap rahsia atau pautan otpauth:// pada barisnya sendiri untuk melihat semua kod serentak.',
+            ],
+            [
+                'question' => 'Patutkah saya menggunakan ini sebagai ganti aplikasi pengesah?',
+                'answer' => 'Gunakannya untuk menguji rahsia, menyediakan akaun atau mendapatkan kod apabila telefon anda tiada di tangan. Untuk log masuk harian, simpan rahsia anda dalam aplikasi pengesah atau pengurus kata laluan.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Tampal kunci rahsia 2FA atau pautan otpauth:// di sebelah kiri untuk melihat kodnya.',
+            'next' => 'Seterusnya:',
+            'refreshes' => 'Kod baharu dalam :seconds saat',
+            'invalid_secret' => 'Bukan rahsia 2FA yang sah: :value. Gunakan huruf A–Z dan digit 2–7.',
+            'invalid_uri' => 'Pautan otpauth:// ini tidak dapat dibaca.',
+            'hotp_unsupported' => 'Hanya kod berasaskan masa (otpauth://totp) disokong.',
+            'needs_https' => 'Pelayar anda hanya membenarkan alat ini pada halaman selamat (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nombor kepada Perkataan',
         'title' => 'Penukar Nombor kepada Perkataan Dalam Talian',

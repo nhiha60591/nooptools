@@ -105,6 +105,12 @@ return [
 
     'international' => 'Mezinárodní',
 
+    'digits' => 'Počet číslic',
+
+    'period' => 'Perioda (sekundy)',
+
+    'algorithm' => 'Algoritmus',
+
     'choices' => [
         'format' => 'Formát',
         'minify' => 'Zmenšit (minify)',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Marže z ceny',
         'from_margin' => 'Cena z marže',
         'from_markup' => 'Cena z přirážky',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -105,6 +105,12 @@ return [
 
     'international' => 'בינלאומי',
 
+    'digits' => 'ספרות',
+
+    'period' => 'תקופה (בשניות)',
+
+    'algorithm' => 'אלגוריתם',
+
     'choices' => [
         'format' => 'פורמט',
         'minify' => 'מזעור',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'שולי רווח מהמחיר',
         'from_margin' => 'מחיר משולי הרווח',
         'from_markup' => 'מחיר מתוספת מחיר (markup)',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

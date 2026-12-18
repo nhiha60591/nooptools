@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA kod generatoru',
+        'title' => '2FA kod generatoru - Gizli açardan 2FA kodlarını alın (TOTP)',
+        'description' => '2FA gizli açarını və ya otpauth:// linkini yapışdırın, cari 6 rəqəmli iki faktorlu kodu əldə edin. Kodlar brauzerinizdə yaradılır və avtomatik yenilənir.',
+        'faq' => [
+            [
+                'question' => '2FA gizli açarım hansısa yerə göndərilir?',
+                'answer' => 'Xeyr. Kodlar brauzerinizdə Web Crypto API ilə hesablanır. Gizli açarınız heç vaxt serverlərimizə göndərilmir və saxlanmır.',
+            ],
+            [
+                'question' => '2FA gizli açarını harada tapa bilərəm?',
+                'answer' => 'İki faktorlu autentifikasiyanı aktiv etdikdə əksər saytlar QR kod göstərir. "Skan edə bilmirsiniz?" linki isə açarı, yəni A–Z hərflərindən və 2–7 rəqəmlərindən ibarət sətri göstərir.',
+            ],
+            [
+                'question' => 'Kodum niyə qəbul edilmir?',
+                'answer' => 'Kodlar vaxtdan asılıdır, ona görə cihazınızın saatının düzgün olduğunu yoxlayın. Sayt qeyri-standart parametrlərdən istifadə edirsə, rəqəmlərin sayını, müddəti və alqoritmi də yoxlayın.',
+            ],
+            [
+                'question' => 'Bunu bir neçə hesab üçün istifadə edə bilərəm?',
+                'answer' => 'Bəli. Bütün kodları birdən görmək üçün hər gizli açarı və ya otpauth:// linkini ayrı sətirə yazın.',
+            ],
+            [
+                'question' => 'Bunu autentifikator tətbiqi əvəzinə istifadə etməliyəm?',
+                'answer' => 'Gizli açarı yoxlamaq, hesab qurmaq və ya telefonunuz əlinizin altında olmayanda kod almaq üçün istifadə edin. Gündəlik girişlər üçün gizli açarlarınızı autentifikator tətbiqində və ya parol menecerində saxlayın.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Kodu görmək üçün solda 2FA gizli açarını və ya otpauth:// linkini yapışdırın.',
+            'next' => 'Növbəti:',
+            'refreshes' => 'Yeni kod :seconds saniyəyə',
+            'invalid_secret' => 'Etibarlı 2FA gizli açarı deyil: :value. A–Z hərflərindən və 2–7 rəqəmlərindən istifadə edin.',
+            'invalid_uri' => 'Bu otpauth:// linki oxuna bilmədi.',
+            'hotp_unsupported' => 'Yalnız vaxta əsaslanan (otpauth://totp) kodlar dəstəklənir.',
+            'needs_https' => 'Brauzeriniz bu alətə yalnız təhlükəsiz (https) səhifədə icazə verir.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Rəqəmi Sözlə Yazmaq',
         'title' => 'Onlayn Rəqəmi Sözə Çevirmə Aləti',

@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Olùṣẹ̀dá Kóòdù 2FA',
+        'title' => 'Olùṣẹ̀dá Kóòdù 2FA - Gba Àwọn Kóòdù 2FA láti Kọ́kọ́rọ́ Àṣírí (TOTP)',
+        'description' => 'Lẹ kọ́kọ́rọ́ àṣírí 2FA tàbí ọ̀nà asopọ̀ otpauth:// kí o sì gba kóòdù ìbẹ̀rẹ̀-méjì oní-díjítì mẹ́fà tó wà lọ́wọ́lọ́wọ́. A ṣe àwọn kóòdù náà nínú aṣàwákiri rẹ, wọ́n sì máa ń tún ara wọn ṣe láìfọwọ́yí.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a fi àṣírí 2FA mi ránṣẹ́ sí ibikíbi?',
+                'answer' => 'Rárá. A ṣírò àwọn kóòdù náà nínú aṣàwákiri rẹ pẹ̀lú Web Crypto API. A kì í fi àṣírí rẹ ránṣẹ́ sí àwọn olupin wa, a kì í sì tọ́jú rẹ̀.',
+            ],
+            [
+                'question' => 'Níbo ni mo ti lè rí kọ́kọ́rọ́ àṣírí 2FA mi?',
+                'answer' => 'Nígbà tí o bá tan ìfàyẹ̀wò ìbẹ̀rẹ̀-méjì, ọ̀pọ̀ ojú òpó máa ń fi kóòdù QR hàn pẹ̀lú ọ̀nà asopọ̀ "kò ṣeé ṣàyẹ̀wò?" tó máa ń fi kọ́kọ́rọ́ náà hàn, ìlà ọ̀rọ̀ tí ó ní àwọn lẹ́tà A–Z àti àwọn díjítì 2–7.',
+            ],
+            [
+                'question' => 'Kí ló dé tí a fi kọ kóòdù mi?',
+                'answer' => 'Àkókò ni àwọn kóòdù ń gbára lé, nítorí náà ṣàyẹ̀wò pé aago ẹ̀rọ rẹ tọ́. Ṣàyẹ̀wò àwọn díjítì, ìgbà àti algoridimu pẹ̀lú bí ojú òpó náà bá lo àwọn ètò tí kì í ṣe déédé.',
+            ],
+            [
+                'question' => 'Ṣé mo lè lò ó fún àwọn àkọọ́lẹ̀ púpọ̀?',
+                'answer' => 'Bẹ́ẹ̀ ni. Fi àṣírí kọ̀ọ̀kan tàbí ọ̀nà asopọ̀ otpauth:// sí ìlà tirẹ̀ láti rí gbogbo àwọn kóòdù ní àkókò kan náà.',
+            ],
+            [
+                'question' => 'Ṣé kí n lo èyí dípò ohun èlò olùfọwọ́sí (authenticator)?',
+                'answer' => 'Lò ó láti dán àṣírí wò, ṣètò àkọọ́lẹ̀ tàbí gba kóòdù nígbà tí fóònù rẹ kò sí lọ́wọ́. Fún wíwọlé ojoojúmọ́, pa àwọn àṣírí rẹ mọ́ sínú ohun èlò olùfọwọ́sí tàbí olùṣàkóso ọ̀rọ̀ìpamọ́.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Lẹ kọ́kọ́rọ́ àṣírí 2FA tàbí ọ̀nà asopọ̀ otpauth:// sí apá òsì láti rí kóòdù rẹ̀.',
+            'next' => 'Tó kàn:',
+            'refreshes' => 'Kóòdù tuntun láàrín ìṣẹ́jú-àyá :seconds',
+            'invalid_secret' => 'Kì í ṣe àṣírí 2FA tó tọ́: :value. Lo àwọn lẹ́tà A–Z àti àwọn díjítì 2–7.',
+            'invalid_uri' => 'A kò lè ka ọ̀nà asopọ̀ otpauth:// yìí.',
+            'hotp_unsupported' => 'Àwọn kóòdù tó dá lórí àkókò (otpauth://totp) nìkan ni a ṣètìlẹ́yìn fún.',
+            'needs_https' => 'Aṣàwákiri rẹ gba irinṣẹ́ yìí láyè lórí ojú ìwé aláàbò (https) nìkan.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nọ́mbà sí Ọ̀rọ̀',
         'title' => 'Olùyípadà Nọ́mbà sí Ọ̀rọ̀ Lórí Ayélujára',

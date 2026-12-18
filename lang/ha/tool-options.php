@@ -105,6 +105,12 @@ return [
 
     'international' => 'Na ƙasashen waje',
 
+    'digits' => 'Lambobi',
+
+    'period' => 'Tsawon lokaci (daƙiƙa)',
+
+    'algorithm' => 'Algorithm',
+
     'choices' => [
         'format' => 'Tsari',
         'minify' => 'Rage',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Riba daga farashi',
         'from_margin' => 'Farashi daga riba',
         'from_markup' => 'Farashi daga ƙarin farashi',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

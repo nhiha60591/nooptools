@@ -105,6 +105,12 @@ return [
 
     'international' => 'Международно',
 
+    'digits' => 'Цифри',
+
+    'period' => 'Период (секунди)',
+
+    'algorithm' => 'Алгоритъм',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Минимизиране',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Марж от цената',
         'from_margin' => 'Цена от маржа',
         'from_markup' => 'Цена от надценката',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

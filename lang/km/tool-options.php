@@ -105,6 +105,12 @@ return [
 
     'international' => 'អន្តរជាតិ',
 
+    'digits' => 'ខ្ទង់',
+
+    'period' => 'រយៈពេល (វិនាទី)',
+
+    'algorithm' => 'ក្បួនដោះស្រាយ',
+
     'choices' => [
         'format' => 'ទម្រង់',
         'minify' => 'បីបត់ (Minify)',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'ប្រាក់ចំណេញពីតម្លៃ',
         'from_margin' => 'តម្លៃពីប្រាក់ចំណេញ',
         'from_markup' => 'តម្លៃពីការបូកថែម',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA-kodgenerator',
+        'title' => '2FA-kodgenerator – hämta 2FA-koder från en hemlig nyckel (TOTP)',
+        'description' => 'Klistra in en hemlig 2FA-nyckel eller en otpauth://-länk och få den aktuella sexsiffriga tvåfaktorskoden. Koderna skapas i webbläsaren och uppdateras automatiskt.',
+        'faq' => [
+            [
+                'question' => 'Skickas min hemliga 2FA-nyckel någonstans?',
+                'answer' => 'Nej. Koderna beräknas i din webbläsare med Web Crypto API. Din hemliga nyckel skickas aldrig till våra servrar och sparas inte.',
+            ],
+            [
+                'question' => 'Var hittar jag min hemliga 2FA-nyckel?',
+                'answer' => 'När du aktiverar tvåfaktorsautentisering visar de flesta webbplatser en QR-kod med en länk som "Kan du inte skanna den?" som visar nyckeln, en sträng med bokstäverna A–Z och siffrorna 2–7.',
+            ],
+            [
+                'question' => 'Varför avvisas min kod?',
+                'answer' => 'Koderna beror på tiden, så kontrollera att klockan på din enhet är rätt. Kontrollera även antal siffror, period och algoritm om webbplatsen använder avvikande inställningar.',
+            ],
+            [
+                'question' => 'Kan jag använda den för flera konton?',
+                'answer' => 'Ja. Skriv varje hemlig nyckel eller otpauth://-länk på en egen rad så ser du alla koder samtidigt.',
+            ],
+            [
+                'question' => 'Ska jag använda detta i stället för en autentiseringsapp?',
+                'answer' => 'Använd den för att testa en hemlig nyckel, konfigurera ett konto eller hämta en kod när du inte har telefonen till hands. För dagliga inloggningar bör du förvara dina nycklar i en autentiseringsapp eller en lösenordshanterare.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Klistra in en hemlig 2FA-nyckel eller en otpauth://-länk till vänster för att se koden.',
+            'next' => 'Nästa:',
+            'refreshes' => 'Ny kod om :seconds sekunder',
+            'invalid_secret' => 'Ogiltig hemlig 2FA-nyckel: :value. Använd bokstäverna A–Z och siffrorna 2–7.',
+            'invalid_uri' => 'Den här otpauth://-länken kunde inte läsas.',
+            'hotp_unsupported' => 'Endast tidsbaserade koder (otpauth://totp) stöds.',
+            'needs_https' => 'Din webbläsare tillåter bara det här verktyget på en säker sida (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Siffror till ord',
         'title' => 'Omvandlare från siffror till ord online',

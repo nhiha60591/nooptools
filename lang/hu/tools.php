@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => '2FA kódgenerátor',
+        'title' => '2FA kódgenerátor – 2FA kódok generálása titkos kulcsból (TOTP)',
+        'description' => 'Illesszen be egy 2FA titkos kulcsot vagy otpauth:// hivatkozást, és megkapja az aktuális 6 számjegyű kétfaktoros kódot. A kódok a böngészőjében készülnek, és automatikusan frissülnek.',
+        'faq' => [
+            [
+                'question' => 'Elküldődik a 2FA titkos kulcsom valahová?',
+                'answer' => 'Nem. A kódokat a böngészője számolja ki a Web Crypto API segítségével. A titkos kulcsot sosem küldjük el a szervereinkre, és nem tároljuk.',
+            ],
+            [
+                'question' => 'Hol találom a 2FA titkos kulcsomat?',
+                'answer' => 'A kétlépcsős azonosítás bekapcsolásakor a legtöbb oldal egy QR-kódot mutat, mellette egy „Nem tudja beolvasni?” jellegű hivatkozással, amely felfedi a kulcsot: A–Z betűkből és 2–7 számjegyekből álló karaktersorozatot.',
+            ],
+            [
+                'question' => 'Miért utasítják el a kódomat?',
+                'answer' => 'A kódok az időtől függenek, ezért ellenőrizze, hogy az eszköze órája pontos-e. Ha az oldal nem szabványos beállításokat használ, ellenőrizze a számjegyek számát, az időszakot és az algoritmust is.',
+            ],
+            [
+                'question' => 'Használhatom több fiókhoz is?',
+                'answer' => 'Igen. Írja minden titkos kulcsot vagy otpauth:// hivatkozást külön sorba, és az összes kódot egyszerre láthatja.',
+            ],
+            [
+                'question' => 'Használjam ezt hitelesítő alkalmazás helyett?',
+                'answer' => 'Titkos kulcs tesztelésére, fiók beállítására vagy kód lekérésére használja, ha éppen nincs kéznél a telefonja. A mindennapi bejelentkezésekhez tartsa a kulcsokat hitelesítő alkalmazásban vagy jelszókezelőben.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Illesszen be egy 2FA titkos kulcsot vagy otpauth:// hivatkozást a bal oldalon, hogy lássa a hozzá tartozó kódot.',
+            'next' => 'Következő:',
+            'refreshes' => 'Új kód :seconds másodperc múlva',
+            'invalid_secret' => 'Érvénytelen 2FA titkos kulcs: :value. Használjon A–Z betűket és 2–7 számjegyeket.',
+            'invalid_uri' => 'Ez az otpauth:// hivatkozás nem olvasható.',
+            'hotp_unsupported' => 'Csak az idő alapú (otpauth://totp) kódok támogatottak.',
+            'needs_https' => 'A böngészője csak biztonságos (https) oldalon engedi használni ezt az eszközt.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Szám szavakká',
         'title' => 'Számok szavakká alakító online eszköz',

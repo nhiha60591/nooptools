@@ -105,6 +105,12 @@ return [
 
     'international' => 'Internațional',
 
+    'digits' => 'Cifre',
+
+    'period' => 'Perioadă (secunde)',
+
+    'algorithm' => 'Algoritm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifică',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Marjă din preț',
         'from_margin' => 'Preț din marjă',
         'from_markup' => 'Preț din adaos',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

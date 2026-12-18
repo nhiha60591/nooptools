@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generator de coduri 2FA',
+        'title' => 'Generator de coduri 2FA - Obține coduri 2FA dintr-o cheie secretă (TOTP)',
+        'description' => 'Lipește o cheie secretă 2FA sau un link otpauth:// și obține codul curent din 6 cifre pentru autentificarea în doi pași. Codurile sunt generate în browser și se actualizează automat.',
+        'faq' => [
+            [
+                'question' => 'Este secretul meu 2FA trimis undeva?',
+                'answer' => 'Nu. Codurile sunt calculate în browser cu Web Crypto API. Secretul tău nu este trimis niciodată către serverele noastre și nu este stocat.',
+            ],
+            [
+                'question' => 'Unde găsesc cheia secretă 2FA?',
+                'answer' => 'Când activezi autentificarea în doi pași, majoritatea site-urilor afișează un cod QR și un link de tipul „Nu poți scana?” care dezvăluie cheia, un șir de litere A–Z și cifre 2–7.',
+            ],
+            [
+                'question' => 'De ce este respins codul meu?',
+                'answer' => 'Codurile depind de oră, așa că verifică dacă ceasul dispozitivului este corect. Verifică și numărul de cifre, perioada și algoritmul dacă site-ul folosește setări nestandard.',
+            ],
+            [
+                'question' => 'Pot să îl folosesc pentru mai multe conturi?',
+                'answer' => 'Da. Pune fiecare secret sau link otpauth:// pe propriul rând pentru a vedea toate codurile deodată.',
+            ],
+            [
+                'question' => 'Ar trebui să îl folosesc în loc de o aplicație de autentificare?',
+                'answer' => 'Folosește-l pentru a testa un secret, a configura un cont sau a obține un cod când nu ai telefonul la îndemână. Pentru autentificările de zi cu zi, păstrează secretele într-o aplicație de autentificare sau într-un manager de parole.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Lipește în stânga o cheie secretă 2FA sau un link otpauth:// pentru a vedea codul.',
+            'next' => 'Următorul:',
+            'refreshes' => 'Cod nou în :seconds secunde',
+            'invalid_secret' => 'Secret 2FA invalid: :value. Folosește litere A–Z și cifre 2–7.',
+            'invalid_uri' => 'Acest link otpauth:// nu a putut fi citit.',
+            'hotp_unsupported' => 'Sunt acceptate doar codurile bazate pe timp (otpauth://totp).',
+            'needs_https' => 'Browserul tău permite acest instrument doar pe o pagină securizată (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numere în cuvinte',
         'title' => 'Convertor online de numere în cuvinte',

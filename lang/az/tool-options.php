@@ -105,6 +105,12 @@ return [
 
     'international' => 'Beynəlxalq',
 
+    'digits' => 'Rəqəmlər',
+
+    'period' => 'Müddət (saniyə)',
+
+    'algorithm' => 'Alqoritm',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Sıxılmış',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Qiymətdən marja',
         'from_margin' => 'Marjadan qiymət',
         'from_markup' => 'Əlavə haqdan qiymət',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

@@ -105,6 +105,12 @@ return [
 
     'international' => 'Antarabangsa',
 
+    'digits' => 'Digit',
+
+    'period' => 'Tempoh (saat)',
+
+    'algorithm' => 'Algoritma',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Kecilkan',
@@ -336,5 +342,8 @@ return [
         'from_price' => 'Margin daripada harga',
         'from_margin' => 'Harga daripada margin',
         'from_markup' => 'Harga daripada kenaikan harga (markup)',
+        'sha1' => 'SHA-1',
+        'sha256' => 'SHA-256',
+        'sha512' => 'SHA-512',
     ],
 ];

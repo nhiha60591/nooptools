@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Generátor 2FA kódů',
+        'title' => 'Generátor 2FA kódů – získejte 2FA kódy z tajného klíče (TOTP)',
+        'description' => 'Vložte tajný klíč 2FA nebo odkaz otpauth:// a získejte aktuální 6místný kód dvoufázového ověření. Kódy se vytvářejí ve vašem prohlížeči a automaticky se obnovují.',
+        'faq' => [
+            [
+                'question' => 'Odesílá se můj tajný klíč 2FA někam?',
+                'answer' => 'Ne. Kódy se počítají ve vašem prohlížeči pomocí Web Crypto API. Váš tajný klíč se nikdy neodesílá na naše servery ani neukládá.',
+            ],
+            [
+                'question' => 'Kde najdu svůj tajný klíč 2FA?',
+                'answer' => 'Při zapnutí dvoufázového ověření většina webů zobrazí QR kód s odkazem typu „Nelze naskenovat?“, který odhalí klíč – řetězec písmen A–Z a číslic 2–7.',
+            ],
+            [
+                'question' => 'Proč je můj kód odmítnut?',
+                'answer' => 'Kódy závisí na čase, proto zkontrolujte, zda má vaše zařízení správně nastavené hodiny. Pokud web používá nestandardní nastavení, zkontrolujte také počet číslic, periodu a algoritmus.',
+            ],
+            [
+                'question' => 'Mohu to použít pro více účtů?',
+                'answer' => 'Ano. Každý tajný klíč nebo odkaz otpauth:// zadejte na samostatný řádek a uvidíte všechny kódy najednou.',
+            ],
+            [
+                'question' => 'Mám tento nástroj používat místo autentizační aplikace?',
+                'answer' => 'Použijte ho k otestování klíče, nastavení účtu nebo k získání kódu, když nemáte po ruce telefon. Pro každodenní přihlašování ukládejte své klíče v autentizační aplikaci nebo správci hesel.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Vlevo vložte tajný klíč 2FA nebo odkaz otpauth:// a zobrazí se jeho kód.',
+            'next' => 'Další:',
+            'refreshes' => 'Nový kód za :seconds s',
+            'invalid_secret' => 'Neplatný tajný klíč 2FA: :value. Použijte písmena A–Z a číslice 2–7.',
+            'invalid_uri' => 'Tento odkaz otpauth:// se nepodařilo přečíst.',
+            'hotp_unsupported' => 'Podporovány jsou pouze časové kódy (otpauth://totp).',
+            'needs_https' => 'Váš prohlížeč povoluje tento nástroj pouze na zabezpečené stránce (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Číslo slovy',
         'title' => 'Převodník čísel na slova online',

@@ -599,6 +599,43 @@ return [
         ],
     ],
 
+    '2fa-code-generator' => [
+        'name' => 'Na\'urar Samar da Lambar 2FA',
+        'title' => 'Na\'urar Samar da Lambar 2FA - Samu Lambobin 2FA daga Maɓallin Sirri (TOTP)',
+        'description' => 'Manna maɓallin sirri na 2FA ko hanyar haɗin otpauth:// sannan ka samu lambar tabbatarwa ta mataki biyu mai lambobi 6 ta yanzu. Ana ƙirƙirar lambobin a cikin burauzarka kuma suna sabuntawa kai tsaye.',
+        'faq' => [
+            [
+                'question' => 'Shin ana aika sirrin 2FA na zuwa wani wuri?',
+                'answer' => 'A\'a. Ana ƙididdige lambobin a cikin burauzarka ta amfani da Web Crypto API. Ba a taɓa aika sirrinka zuwa sabar mu ba, kuma ba a adana shi.',
+            ],
+            [
+                'question' => 'Ina zan samu maɓallin sirri na 2FA?',
+                'answer' => 'Idan ka kunna tabbatarwa ta mataki biyu, yawancin shafuka suna nuna lambar QR tare da hanyar haɗin "ba za ka iya scan ba?" wadda take bayyana maɓallin, jerin haruffa A–Z da lambobi 2–7.',
+            ],
+            [
+                'question' => 'Me ya sa ake ƙin lambata?',
+                'answer' => 'Lambobin suna dogara ne da lokaci, don haka ka tabbata agogon na\'urarka daidai yake. Haka kuma ka duba adadin lambobi, tsawon lokaci da algorithm idan shafin yana amfani da saitunan da ba na yau da kullum ba.',
+            ],
+            [
+                'question' => 'Zan iya amfani da shi don asusu da yawa?',
+                'answer' => 'Eh. Saka kowane sirri ko hanyar haɗin otpauth:// a layinsa daban don ganin dukkan lambobin a lokaci guda.',
+            ],
+            [
+                'question' => 'Shin in yi amfani da wannan maimakon manhajar authenticator?',
+                'answer' => 'Yi amfani da shi don gwada sirri, saita asusu ko samun lamba lokacin da wayarka ba ta kusa. Don shiga kullum, ajiye sirrikanka a manhajar authenticator ko manajan kalmomin sirri.',
+            ],
+        ],
+        'labels' => [
+            'empty' => 'Manna maɓallin sirri na 2FA ko hanyar haɗin otpauth:// a hagu don ganin lambarsa.',
+            'next' => 'Na gaba:',
+            'refreshes' => 'Sabuwar lamba cikin daƙiƙa :seconds',
+            'invalid_secret' => 'Wannan ba sahihin sirrin 2FA ba ne: :value. Yi amfani da haruffa A–Z da lambobi 2–7.',
+            'invalid_uri' => 'Ba a iya karanta wannan hanyar haɗin otpauth:// ba.',
+            'hotp_unsupported' => 'Ana tallafawa lambobi masu tushen lokaci kawai (otpauth://totp).',
+            'needs_https' => 'Burauzarka tana ba da damar amfani da wannan kayan aiki ne kawai a shafi mai tsaro (https).',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Lamba Zuwa Kalmomi',
         'title' => 'Mai Canza Lamba Zuwa Kalmomi Kyauta Ta Intanet',
