@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Olùṣẹ̀dá QR Báńkì Vietnam',
+        'title' => 'Olùṣẹ̀dá QR Báńkì Vietnam - Ṣẹ̀dá QR Kóòdù fún Gbígbé Owó Báńkì (Aláìyípadà tàbí Alágbára)',
+        'description' => 'Ṣẹ̀dá QR kóòdù fún gbígbé owó báńkì tí gbogbo ohun èlò báńkì ní Vietnam lè ṣàyẹ̀wò. Yan báńkì, tẹ nọ́ńbà àkáǹtì sí i, kí o sì fi iye owó àti àkọsílẹ̀ ìgbéowó kún un fún QR kóòdù alágbára.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ìyàtọ̀ láàárín QR kóòdù aláìyípadà àti alágbára?',
+                'answer' => 'QR kóòdù aláìyípadà ní báńkì àti nọ́ńbà àkáǹtì rẹ nìkan nínú, nítorí náà olùsanwó yóò tẹ iye owó fúnra rẹ̀. Tẹ̀ ẹ́ jáde lẹ́ẹ̀kan, kí o sì lò ó fún gbogbo ìsanwó. QR kóòdù alágbára ní iye owó nínú pẹ̀lú, nítorí náà olùsanwó yóò kàn jẹ́rìí ìgbéowó náà ni. Ṣẹ̀dá tuntun fún àṣẹ ríra tàbí ìwé-owó kọ̀ọ̀kan.',
+            ],
+            [
+                'question' => 'Àwọn ohun èlò wo ni lè ṣàyẹ̀wò rẹ̀?',
+                'answer' => 'Gbogbo ohun èlò báńkì ní Vietnam tí ó ń ṣe àtìlẹ́yìn fún ìgbéowó NAPAS 247, pẹ̀lú Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB àti VPBank, àti àwọn àpamọ́wọ́ bíi MoMo àti ZaloPay.',
+            ],
+            [
+                'question' => 'Ṣé QR kóòdù alágbára máa ń parí àkókò?',
+                'answer' => 'Rárá. "Alágbára" níbí túmọ̀ sí pé kóòdù náà ní iye owó nínú, kì í ṣe pé a tọ́jú rẹ̀ sórí íntánẹ́ẹ̀tì. Àwọn àlàyé wà nínú kóòdù fúnra rẹ̀, nítorí náà ó ń ṣiṣẹ́ níwọ̀n ìgbà tí àkáǹtì náà bá ṣì ṣí.',
+            ],
+            [
+                'question' => 'Kí ló dé tí a fi yọ àwọn àmì ohùn kúrò nínú àkọsílẹ̀ ìgbéowó mi?',
+                'answer' => 'Àwọn báńkì kì í gba nǹkan kan bí kò ṣe lẹ́tà tí kò ní àmì ohùn, nọ́ńbà àti àlàfo nínú àkọsílẹ̀ ìgbéowó, nítorí náà "Thanh toán" di "Thanh toan". Àkọsílẹ̀ náà lè tó àmì ọgọ́ta... kò jù àmì 50 lọ.',
+            ],
+            [
+                'question' => 'Ṣé mo nílò láti tẹ orúkọ olùni àkáǹtì sí i?',
+                'answer' => 'Rárá. Ohun èlò báńkì olùsanwó yóò wá orúkọ náà láti inú báńkì àti nọ́ńbà àkáǹtì, yóò sì fi hàn kí a tó jẹ́rìí ìgbéowó náà, kí olùsanwó lè yẹ̀ ẹ́ wò.',
+            ],
+            [
+                'question' => 'Ṣé a fi àlàyé báńkì mi ránṣẹ́ sí ibikíbi?',
+                'answer' => 'Rárá. A ṣẹ̀dá QR kóòdù náà nínú aṣàwákiri rẹ, nítorí náà nọ́ńbà àkáǹtì, iye owó àti àkọsílẹ̀ rẹ kì í dé ọ̀dọ̀ àwọn olupin wa.',
+            ],
+            [
+                'question' => 'Kí ni ID ìbáṣepọ̀ wà fún?',
+                'answer' => 'Lò ó fún nọ́ńbà àṣẹ ríra, ìwé-owó tàbí ìfàkalẹ̀, kí o lè bá ìsanwó kọ̀ọ̀kan mu. A tọ́jú rẹ̀ sínú pápá ìtọ́kasí QR kóòdù, a sì tún fi kún ìbẹ̀rẹ̀ àkọsílẹ̀ ìgbéowó, nítorí pé ọ̀pọ̀ báńkì máa ń fi àkọsílẹ̀ nìkan hàn nínú ìwé àkọsílẹ̀ àkáǹtì rẹ. Lo lẹ́tà àti nọ́ńbà nìkan, kò ju àmì 25 lọ.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Nọ́ńbà àkáǹtì rẹ nínú ohun èlò báńkì, láìsí àlàfo. Kì í ṣe nọ́ńbà káàdì rẹ.',
+            'hint_type_static' => 'Ó ní àkáǹtì rẹ nìkan nínú. Olùsanwó yóò tẹ iye owó fúnra rẹ̀, nítorí náà o lè tẹ̀ ẹ́ jáde lẹ́ẹ̀kan kí o sì tún lò ó.',
+            'hint_type_dynamic' => 'Ó ní iye owó nínú, nítorí náà olùsanwó yóò kàn jẹ́rìí ni. Ṣẹ̀dá kóòdù tuntun fún ìsanwó kọ̀ọ̀kan.',
+            'hint_transaction_id' => 'Nọ́ńbà àṣẹ ríra tàbí ìwé-owó, láti bá ìsanwó mu. A fi kún ìbẹ̀rẹ̀ àkọsílẹ̀ ìgbéowó.',
+            'hint_note' => 'A fi hàn nínú ìgbéowó náà. A yọ àwọn àmì ohùn kúrò láìfọwọ́yí.',
+            'placeholder_account' => 'f.a. 0123456789',
+            'placeholder_amount' => 'f.a. 250000',
+            'placeholder_transaction_id' => 'f.a. DH1024',
+            'placeholder_note' => 'f.a. Ìsanwó fún àṣẹ ríra',
+            'any_amount' => 'Iye owó tí olùsanwó tẹ̀',
+            'invalid_account' => 'Tẹ nọ́ńbà àkáǹtì tó tọ́ sí i: kò ju lẹ́tà tàbí nọ́ńbà 19 lọ.',
+            'invalid_bank' => 'Yan báńkì kan láti inú àtòjọ.',
+            'invalid_amount' => 'Tẹ iye owó sí i fún QR kóòdù alágbára, tàbí yan Aláìyípadà kí olùsanwó lè tẹ̀ ẹ́ fúnra rẹ̀.',
+            'note_too_long' => 'ID ìbáṣepọ̀ àti àkọsílẹ̀ ìgbéowó papọ̀ kò gbọdọ̀ ju àmì :max lọ.',
+            'invalid_transaction_id' => 'ID ìbáṣepọ̀ lè ní lẹ́tà àti nọ́ńbà nìkan, kò ju àmì :max lọ.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nọ́mbà sí Ọ̀rọ̀',
         'title' => 'Olùyípadà Nọ́mbà sí Ọ̀rọ̀ Lórí Ayélujára',

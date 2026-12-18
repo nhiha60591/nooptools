@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => '越南銀行 QR Code 產生器',
+        'title' => '越南銀行 QR Code 產生器 - 建立銀行轉帳 QR Code（靜態或動態）',
+        'description' => '製作所有越南銀行 App 都能掃描的銀行轉帳 QR Code。選擇銀行、輸入帳號，再加上金額與轉帳備註，即可產生動態 QR Code。',
+        'faq' => [
+            [
+                'question' => '靜態與動態 QR Code 有什麼差別？',
+                'answer' => '靜態 QR Code 只包含銀行與帳號，金額由付款人自行輸入，列印一次就能重複用於每筆付款。動態 QR Code 還包含金額，付款人只需確認轉帳即可，請為每筆訂單或發票各產生一組新的。',
+            ],
+            [
+                'question' => '哪些 App 可以掃描？',
+                'answer' => '所有支援 NAPAS 247 轉帳的越南銀行 App 都可以，包括 Vietcombank、VietinBank、BIDV、Agribank、MB Bank、Techcombank、ACB 和 VPBank，以及 MoMo、ZaloPay 等電子錢包。',
+            ],
+            [
+                'question' => '動態 QR Code 會過期嗎？',
+                'answer' => '不會。這裡的「動態」是指 QR Code 內含金額，並非儲存在線上。所有資訊都在 QR Code 本身，只要帳戶仍在使用就能掃描。',
+            ],
+            [
+                'question' => '為什麼我的轉帳備註會被移除重音符號？',
+                'answer' => '銀行只接受不含重音符號的字母、數字和空格作為轉帳備註，因此「Thanh toán」會變成「Thanh toan」。備註最多可輸入 50 個字元。',
+            ],
+            [
+                'question' => '需要輸入帳戶持有人姓名嗎？',
+                'answer' => '不需要。付款人的銀行 App 會根據銀行和帳號查詢姓名，並在確認轉帳前顯示，讓付款人核對。',
+            ],
+            [
+                'question' => '我的銀行資訊會被傳送到任何地方嗎？',
+                'answer' => '不會。QR Code 是在您的瀏覽器中產生，您的帳號、金額和備註都不會傳送到我們的伺服器。',
+            ],
+            [
+                'question' => '交易編號有什麼用途？',
+                'answer' => '可用來填入訂單、發票或訂位編號，方便對帳每筆款項。它會存放在 QR Code 的參考欄位，同時加在轉帳備註的開頭，因為大多數銀行的交易明細只會顯示備註。僅限使用字母和數字，最多 25 個字元。',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => '您在銀行 App 中的帳號，不含空格，不是卡號。',
+            'hint_type_static' => '僅包含您的帳號。金額由付款人輸入，因此可以列印一次並重複使用。',
+            'hint_type_dynamic' => '包含金額，付款人只需確認即可。請為每筆付款產生新的 QR Code。',
+            'hint_transaction_id' => '訂單或發票編號，用於對應款項。它會加在轉帳備註的開頭。',
+            'hint_note' => '會顯示在轉帳資訊中，重音符號會自動移除。',
+            'placeholder_account' => '例如 0123456789',
+            'placeholder_amount' => '例如 250000',
+            'placeholder_transaction_id' => '例如 DH1024',
+            'placeholder_note' => '例如 訂單付款',
+            'any_amount' => '由付款人輸入金額',
+            'invalid_account' => '請輸入有效的帳號：最多 19 個字母或數字。',
+            'invalid_bank' => '請從清單中選擇銀行。',
+            'invalid_amount' => '動態 QR Code 請輸入金額，或選擇「靜態」讓付款人自行輸入。',
+            'note_too_long' => '交易編號與轉帳備註合計最多 :max 個字元。',
+            'invalid_transaction_id' => '交易編號只能包含字母和數字，最多 :max 個字元。',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => '數字轉文字',
         'title' => '線上數字轉文字換算器',

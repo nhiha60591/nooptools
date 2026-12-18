@@ -231,7 +231,9 @@
         <x-tool-palette />
         <x-cookie-consent />
 
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K3VMSWD"></script>
+        @production
+            <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K3VMSWD"></script>
+        @endproduction
 
         @livewireScripts
         @fluxScripts

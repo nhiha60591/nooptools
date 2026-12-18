@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam Bank QR-generator',
+        'title' => 'Vietnam Bank QR-generator - Maak een QR-code voor bankoverschrijving (statisch of dynamisch)',
+        'description' => 'Maak een QR-code voor bankoverschrijving die elke Vietnamese bankapp kan scannen. Kies de bank, voer het rekeningnummer in en voeg het bedrag en een omschrijving toe voor een dynamische QR-code.',
+        'faq' => [
+            [
+                'question' => 'Wat is het verschil tussen een statische en een dynamische QR-code?',
+                'answer' => 'Een statische QR-code bevat alleen je bank en rekeningnummer, dus de betaler typt zelf het bedrag in. Print hem één keer en gebruik hem voor elke betaling. Een dynamische QR-code bevat ook het bedrag, zodat de betaler de overschrijving alleen hoeft te bevestigen. Maak voor elke bestelling of factuur een nieuwe aan.',
+            ],
+            [
+                'question' => 'Welke apps kunnen de code scannen?',
+                'answer' => 'Elke bankapp in Vietnam die NAPAS 247-overschrijvingen ondersteunt, waaronder Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB en VPBank, plus wallets zoals MoMo en ZaloPay.',
+            ],
+            [
+                'question' => 'Verloopt een dynamische QR-code?',
+                'answer' => 'Nee. "Dynamisch" betekent hier dat de code het bedrag bevat, niet dat hij online wordt opgeslagen. De gegevens zitten in de code zelf, dus hij werkt zolang de rekening open is.',
+            ],
+            [
+                'question' => 'Waarom worden de accenten uit mijn omschrijving verwijderd?',
+                'answer' => 'Banken accepteren in een omschrijving alleen letters zonder accenten, cijfers en spaties, dus "Thanh toán" wordt "Thanh toan". De omschrijving mag maximaal 50 tekens lang zijn.',
+            ],
+            [
+                'question' => 'Moet ik de naam van de rekeninghouder invullen?',
+                'answer' => 'Nee. De bankapp van de betaler zoekt de naam op via de bank en het rekeningnummer en toont die voordat de overschrijving wordt bevestigd, zodat de betaler dit kan controleren.',
+            ],
+            [
+                'question' => 'Wordt mijn bankinformatie ergens naartoe gestuurd?',
+                'answer' => 'Nee. De QR-code wordt in je browser gemaakt, dus je rekeningnummer, bedrag en omschrijving komen nooit op onze servers.',
+            ],
+            [
+                'question' => 'Waar dient het transactie-ID voor?',
+                'answer' => 'Gebruik het voor een bestel-, factuur- of boekingsnummer, zodat je elke betaling kunt koppelen. Het wordt opgeslagen in het referentieveld van de QR-code en ook vooraan de omschrijving toegevoegd, omdat de meeste banken alleen de omschrijving op je afschrift tonen. Gebruik alleen letters en cijfers, maximaal 25 tekens.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Je rekeningnummer in de bankapp, zonder spaties. Niet je kaartnummer.',
+            'hint_type_static' => 'Bevat alleen je rekening. De betaler typt het bedrag in, dus je kunt de code één keer printen en hergebruiken.',
+            'hint_type_dynamic' => 'Bevat het bedrag, zodat de betaler alleen hoeft te bevestigen. Maak voor elke betaling een nieuwe code.',
+            'hint_transaction_id' => 'Een bestel- of factuurnummer om de betaling te koppelen. Het wordt vooraan de omschrijving toegevoegd.',
+            'hint_note' => 'Wordt getoond in de overschrijving. Accenten worden automatisch verwijderd.',
+            'placeholder_account' => 'bijv. 0123456789',
+            'placeholder_amount' => 'bijv. 250000',
+            'placeholder_transaction_id' => 'bijv. DH1024',
+            'placeholder_note' => 'bijv. Betaling voor bestelling',
+            'any_amount' => 'Bedrag door de betaler ingevuld',
+            'invalid_account' => 'Voer een geldig rekeningnummer in: maximaal 19 letters of cijfers.',
+            'invalid_bank' => 'Kies een bank uit de lijst.',
+            'invalid_amount' => 'Voer een bedrag in voor een dynamische QR-code, of kies Statisch zodat de betaler het bedrag invoert.',
+            'note_too_long' => 'Het transactie-ID en de omschrijving samen mogen maximaal :max tekens lang zijn.',
+            'invalid_transaction_id' => 'Het transactie-ID mag alleen letters en cijfers bevatten, maximaal :max tekens.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Getal naar woorden',
         'title' => 'Getal naar woorden omzetter online',

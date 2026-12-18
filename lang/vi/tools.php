@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Tạo mã QR ngân hàng Việt Nam',
+        'title' => 'Tạo mã QR ngân hàng Việt Nam - Tạo mã QR chuyển khoản (tĩnh hoặc động)',
+        'description' => 'Tạo mã QR chuyển khoản ngân hàng mà mọi ứng dụng ngân hàng tại Việt Nam đều quét được. Chọn ngân hàng, nhập số tài khoản, rồi thêm số tiền và nội dung chuyển khoản để có mã QR động.',
+        'faq' => [
+            [
+                'question' => 'Mã QR tĩnh và mã QR động khác nhau như thế nào?',
+                'answer' => 'Mã QR tĩnh chỉ chứa ngân hàng và số tài khoản của bạn, nên người thanh toán tự nhập số tiền. Chỉ cần in một lần và dùng cho mọi lần thanh toán. Mã QR động còn chứa cả số tiền, nên người thanh toán chỉ cần xác nhận chuyển khoản. Hãy tạo mã mới cho mỗi đơn hàng hoặc hóa đơn.',
+            ],
+            [
+                'question' => 'Ứng dụng nào quét được mã này?',
+                'answer' => 'Mọi ứng dụng ngân hàng tại Việt Nam hỗ trợ chuyển khoản NAPAS 247, gồm Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB và VPBank, cùng các ví điện tử như MoMo và ZaloPay.',
+            ],
+            [
+                'question' => 'Mã QR động có hết hạn không?',
+                'answer' => 'Không. "Động" ở đây nghĩa là mã có kèm số tiền, không phải được lưu trực tuyến. Thông tin nằm ngay trong mã, nên mã dùng được chừng nào tài khoản còn hoạt động.',
+            ],
+            [
+                'question' => 'Vì sao nội dung chuyển khoản của tôi bị bỏ dấu?',
+                'answer' => 'Ngân hàng chỉ chấp nhận chữ không dấu, chữ số và khoảng trắng trong nội dung chuyển khoản, nên "Thanh toán" sẽ thành "Thanh toan". Nội dung dài tối đa 50 ký tự.',
+            ],
+            [
+                'question' => 'Tôi có cần nhập tên chủ tài khoản không?',
+                'answer' => 'Không. Ứng dụng ngân hàng của người thanh toán sẽ tra tên từ ngân hàng và số tài khoản, rồi hiển thị trước khi xác nhận chuyển khoản để người thanh toán kiểm tra.',
+            ],
+            [
+                'question' => 'Thông tin ngân hàng của tôi có bị gửi đi đâu không?',
+                'answer' => 'Không. Mã QR được tạo ngay trong trình duyệt của bạn, nên số tài khoản, số tiền và nội dung không bao giờ đến máy chủ của chúng tôi.',
+            ],
+            [
+                'question' => 'Mã giao dịch dùng để làm gì?',
+                'answer' => 'Dùng cho mã đơn hàng, hóa đơn hoặc mã đặt chỗ để bạn đối soát từng khoản thanh toán. Mã được lưu trong trường tham chiếu của mã QR và cũng được thêm vào đầu nội dung chuyển khoản, vì hầu hết ngân hàng chỉ hiển thị nội dung trong sao kê. Chỉ dùng chữ cái và chữ số, tối đa 25 ký tự.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Số tài khoản trong ứng dụng ngân hàng của bạn, không có khoảng trắng. Không phải số thẻ.',
+            'hint_type_static' => 'Chỉ chứa tài khoản của bạn. Người thanh toán tự nhập số tiền, nên bạn có thể in một lần và dùng lại.',
+            'hint_type_dynamic' => 'Có kèm số tiền, nên người thanh toán chỉ cần xác nhận. Hãy tạo mã mới cho mỗi lần thanh toán.',
+            'hint_transaction_id' => 'Mã đơn hàng hoặc số hóa đơn để đối soát thanh toán. Mã này được thêm vào đầu nội dung chuyển khoản.',
+            'hint_note' => 'Hiển thị trong giao dịch chuyển khoản. Dấu sẽ được tự động bỏ.',
+            'placeholder_account' => 'VD: 0123456789',
+            'placeholder_amount' => 'VD: 250000',
+            'placeholder_transaction_id' => 'VD: DH1024',
+            'placeholder_note' => 'VD: Thanh toan don hang',
+            'any_amount' => 'Số tiền do người thanh toán nhập',
+            'invalid_account' => 'Nhập số tài khoản hợp lệ: tối đa 19 chữ cái hoặc chữ số.',
+            'invalid_bank' => 'Hãy chọn một ngân hàng trong danh sách.',
+            'invalid_amount' => 'Nhập số tiền cho mã QR động, hoặc chọn Tĩnh để người thanh toán tự nhập.',
+            'note_too_long' => 'Mã giao dịch và nội dung chuyển khoản cộng lại tối đa :max ký tự.',
+            'invalid_transaction_id' => 'Mã giao dịch chỉ được chứa chữ cái và chữ số, tối đa :max ký tự.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Đọc số thành chữ',
         'title' => 'Chuyển số thành chữ trực tuyến',

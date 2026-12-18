@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vyetnam Bank QR Generatoru',
+        'title' => 'Vyetnam Bank QR Generatoru - Bank köçürməsi QR kodu yaradın (statik və ya dinamik)',
+        'description' => 'Vyetnamın bütün bank tətbiqlərinin skan edə biləcəyi bank köçürməsi QR kodu yaradın. Bankı seçin, hesab nömrəsini daxil edin, dinamik QR kod üçün isə məbləği və köçürmə qeydini əlavə edin.',
+        'faq' => [
+            [
+                'question' => 'Statik və dinamik QR kod arasında fərq nədir?',
+                'answer' => 'Statik QR kodda yalnız bankınız və hesab nömrəniz olur, məbləği isə ödəyən şəxs özü yazır. Bir dəfə çap edib bütün ödənişlər üçün istifadə edə bilərsiniz. Dinamik QR kodda məbləğ də olur, ona görə ödəyən şəxs yalnız köçürməni təsdiqləyir. Hər sifariş və ya hesab-faktura üçün yenisini yaradın.',
+            ],
+            [
+                'question' => 'Hansı tətbiqlər onu skan edə bilir?',
+                'answer' => 'NAPAS 247 köçürmələrini dəstəkləyən Vyetnamdakı bütün bank tətbiqləri, o cümlədən Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB və VPBank, həmçinin MoMo və ZaloPay kimi pul kisələri.',
+            ],
+            [
+                'question' => 'Dinamik QR kodun müddəti bitirmi?',
+                'answer' => 'Xeyr. Burada "dinamik" kodun məbləği ehtiva etməsi deməkdir, onlayn saxlanılması demək deyil. Məlumatlar kodun özündədir, ona görə hesab açıq olduğu müddətcə işləyir.',
+            ],
+            [
+                'question' => 'Köçürmə qeydimdən niyə diakritik işarələr silinir?',
+                'answer' => 'Banklar köçürmə qeydində yalnız diakritik işarəsiz hərfləri, rəqəmləri və boşluqları qəbul edir, ona görə "Thanh toán" "Thanh toan" olur. Qeyd 50 simvola qədər ola bilər.',
+            ],
+            [
+                'question' => 'Hesab sahibinin adını daxil etməliyəm?',
+                'answer' => 'Xeyr. Ödəyən şəxsin bank tətbiqi adı bank və hesab nömrəsi üzrə özü tapır və köçürmə təsdiqlənməzdən əvvəl göstərir, beləliklə ödəyən şəxs onu yoxlaya bilər.',
+            ],
+            [
+                'question' => 'Bank məlumatlarım hansısa yerə göndərilir?',
+                'answer' => 'Xeyr. QR kod brauzerinizdə yaradılır, ona görə hesab nömrəniz, məbləğ və qeyd heç vaxt serverlərimizə çatmır.',
+            ],
+            [
+                'question' => 'Əməliyyat ID-si nə üçündür?',
+                'answer' => 'Onu sifariş, hesab-faktura və ya rezervasiya nömrəsi üçün istifadə edin ki, hər ödənişi uyğunlaşdıra biləsiniz. O, QR kodun istinad sahəsində saxlanılır və həmçinin köçürmə qeydinin əvvəlinə əlavə olunur, çünki əksər banklar çıxarışda yalnız qeydi göstərir. Yalnız hərf və rəqəmlərdən, 25 simvola qədər istifadə edin.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Banking tətbiqindəki hesab nömrəniz, boşluqsuz. Kart nömrəniz deyil.',
+            'hint_type_static' => 'Yalnız hesabınızı saxlayır. Məbləği ödəyən şəxs yazır, ona görə bir dəfə çap edib təkrar istifadə edə bilərsiniz.',
+            'hint_type_dynamic' => 'Məbləği ehtiva edir, ona görə ödəyən şəxs yalnız təsdiqləyir. Hər ödəniş üçün yeni kod yaradın.',
+            'hint_transaction_id' => 'Ödənişi uyğunlaşdırmaq üçün sifariş və ya hesab-faktura nömrəsi. Köçürmə qeydinin əvvəlinə əlavə olunur.',
+            'hint_note' => 'Köçürmədə göstərilir. Diakritik işarələr avtomatik silinir.',
+            'placeholder_account' => 'məs. 0123456789',
+            'placeholder_amount' => 'məs. 250000',
+            'placeholder_transaction_id' => 'məs. DH1024',
+            'placeholder_note' => 'məs. Sifariş üçün ödəniş',
+            'any_amount' => 'Məbləği ödəyən şəxs daxil edir',
+            'invalid_account' => 'Düzgün hesab nömrəsi daxil edin: 19-a qədər hərf və ya rəqəm.',
+            'invalid_bank' => 'Siyahıdan bank seçin.',
+            'invalid_amount' => 'Dinamik QR kod üçün məbləğ daxil edin və ya ödəyən şəxsin daxil etməsi üçün Statik seçin.',
+            'note_too_long' => 'Əməliyyat ID-si və köçürmə qeydi birlikdə ən çox :max simvol ola bilər.',
+            'invalid_transaction_id' => 'Əməliyyat ID-sində yalnız hərf və rəqəmlər ola bilər, ən çox :max simvol.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Rəqəmi Sözlə Yazmaq',
         'title' => 'Onlayn Rəqəmi Sözə Çevirmə Aləti',

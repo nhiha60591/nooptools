@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Generatore di QR code bancario per il Vietnam',
+        'title' => 'Generatore di QR code bancario per il Vietnam - Crea un QR code per bonifico (statico o dinamico)',
+        'description' => 'Crea un QR code per bonifico bancario che può essere scansionato da qualsiasi app di home banking vietnamita. Scegli la banca, inserisci il numero di conto e aggiungi importo e causale per ottenere un QR code dinamico.',
+        'faq' => [
+            [
+                'question' => 'Qual è la differenza tra un QR code statico e uno dinamico?',
+                'answer' => 'Un QR code statico contiene solo la banca e il numero di conto, quindi è chi paga a digitare l\'importo. Lo stampi una volta e lo usi per ogni pagamento. Un QR code dinamico contiene anche l\'importo, quindi chi paga deve solo confermare il bonifico. Creane uno nuovo per ogni ordine o fattura.',
+            ],
+            [
+                'question' => 'Quali app possono scansionarlo?',
+                'answer' => 'Tutte le app bancarie in Vietnam che supportano i bonifici NAPAS 247, tra cui Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB e VPBank, oltre a portafogli digitali come MoMo e ZaloPay.',
+            ],
+            [
+                'question' => 'Un QR code dinamico scade?',
+                'answer' => 'No. Qui "dinamico" significa che il codice include l\'importo, non che è memorizzato online. I dati sono contenuti nel codice stesso, quindi funziona finché il conto resta aperto.',
+            ],
+            [
+                'question' => 'Perché gli accenti vengono rimossi dalla causale del bonifico?',
+                'answer' => 'Le banche accettano nella causale solo lettere senza accenti, cifre e spazi, quindi "Thanh toán" diventa "Thanh toan". La causale può contenere fino a 50 caratteri.',
+            ],
+            [
+                'question' => 'Devo inserire il nome del titolare del conto?',
+                'answer' => 'No. L\'app bancaria di chi paga cerca il nome a partire dalla banca e dal numero di conto e lo mostra prima della conferma del bonifico, così chi paga può verificarlo.',
+            ],
+            [
+                'question' => 'I miei dati bancari vengono inviati da qualche parte?',
+                'answer' => 'No. Il QR code viene creato nel tuo browser, quindi numero di conto, importo e causale non raggiungono mai i nostri server.',
+            ],
+            [
+                'question' => 'A cosa serve l\'ID transazione?',
+                'answer' => 'Usalo per un numero di ordine, fattura o prenotazione, così puoi associare ogni pagamento. Viene salvato nel campo di riferimento del QR code e aggiunto anche all\'inizio della causale, perché la maggior parte delle banche mostra solo la causale nell\'estratto conto. Usa solo lettere e cifre, fino a 25 caratteri.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Il numero del tuo conto nell\'app bancaria, senza spazi. Non il numero della carta.',
+            'hint_type_static' => 'Contiene solo il tuo conto. Chi paga digita l\'importo, quindi puoi stamparlo una volta e riutilizzarlo.',
+            'hint_type_dynamic' => 'Include l\'importo, quindi chi paga deve solo confermare. Crea un nuovo codice per ogni pagamento.',
+            'hint_transaction_id' => 'Un numero di ordine o di fattura, per associare il pagamento. Viene aggiunto all\'inizio della causale del bonifico.',
+            'hint_note' => 'Mostrata nel bonifico. Gli accenti vengono rimossi automaticamente.',
+            'placeholder_account' => 'es. 0123456789',
+            'placeholder_amount' => 'es. 250000',
+            'placeholder_transaction_id' => 'es. DH1024',
+            'placeholder_note' => 'es. Pagamento ordine',
+            'any_amount' => 'Importo inserito da chi paga',
+            'invalid_account' => 'Inserisci un numero di conto valido: fino a 19 tra lettere e cifre.',
+            'invalid_bank' => 'Scegli una banca dall\'elenco.',
+            'invalid_amount' => 'Inserisci un importo per un QR code dinamico, oppure scegli Statico per lasciare che sia chi paga a inserirlo.',
+            'note_too_long' => 'L\'ID transazione e la causale del bonifico insieme possono contenere al massimo :max caratteri.',
+            'invalid_transaction_id' => 'L\'ID transazione può contenere solo lettere e cifre, fino a :max caratteri.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numeri in lettere',
         'title' => 'Convertitore da numeri a lettere online',

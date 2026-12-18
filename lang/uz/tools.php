@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam Bank QR Generator',
+        'title' => 'Vietnam Bank QR Generator - Bank o\'tkazmasi uchun QR kod yaratish (statik yoki dinamik)',
+        'description' => 'Vietnamdagi har qanday bank ilovasi skanerlay oladigan bank o\'tkazmasi QR kodini yarating. Bankni tanlang, hisob raqamini kiriting, dinamik QR kod uchun summa va o\'tkazma izohini qo\'shing.',
+        'faq' => [
+            [
+                'question' => 'Statik va dinamik QR kod o\'rtasida qanday farq bor?',
+                'answer' => 'Statik QR kodda faqat bankingiz va hisob raqamingiz bo\'ladi, shuning uchun to\'lovchi summani o\'zi kiritadi. Uni bir marta chop etib, barcha to\'lovlar uchun ishlatish mumkin. Dinamik QR kodda summa ham bo\'ladi, shuning uchun to\'lovchi faqat o\'tkazmani tasdiqlaydi. Har bir buyurtma yoki hisob-faktura uchun yangisini yarating.',
+            ],
+            [
+                'question' => 'Uni qaysi ilovalar skanerlay oladi?',
+                'answer' => 'Vietnamdagi NAPAS 247 o\'tkazmalarini qo\'llab-quvvatlaydigan barcha bank ilovalari, jumladan Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB va VPBank, shuningdek MoMo va ZaloPay kabi hamyonlar.',
+            ],
+            [
+                'question' => 'Dinamik QR kodning amal qilish muddati tugaydimi?',
+                'answer' => 'Yo\'q. Bu yerda "dinamik" kodda summa borligini bildiradi, u internetda saqlanishini emas. Barcha ma\'lumotlar kodning o\'zida bo\'ladi, shuning uchun hisob ochiq ekan, kod ishlayveradi.',
+            ],
+            [
+                'question' => 'Nega o\'tkazma izohimdagi urg\'u belgilari olib tashlanadi?',
+                'answer' => 'Banklar o\'tkazma izohida faqat urg\'usiz harflar, raqamlar va bo\'shliqlarni qabul qiladi, shuning uchun "Thanh toán" "Thanh toan" bo\'lib qoladi. Izoh 50 belgigacha bo\'lishi mumkin.',
+            ],
+            [
+                'question' => 'Hisob egasining ismini kiritishim kerakmi?',
+                'answer' => 'Yo\'q. To\'lovchining bank ilovasi ismni bank va hisob raqami bo\'yicha o\'zi topadi va o\'tkazma tasdiqlanishidan oldin ko\'rsatadi, shunda to\'lovchi uni tekshirib olishi mumkin.',
+            ],
+            [
+                'question' => 'Bank ma\'lumotlarim biror joyga yuboriladimi?',
+                'answer' => 'Yo\'q. QR kod brauzeringizda yaratiladi, shuning uchun hisob raqamingiz, summa va izoh serverlarimizga hech qachon yetib bormaydi.',
+            ],
+            [
+                'question' => 'Tranzaksiya ID nima uchun kerak?',
+                'answer' => 'Undan buyurtma, hisob-faktura yoki bron raqami uchun foydalaning, shunda har bir to\'lovni solishtirib olasiz. U QR koddagi havola maydonida saqlanadi va o\'tkazma izohining boshiga ham qo\'shiladi, chunki aksariyat banklar ko\'chirmada faqat izohni ko\'rsatadi. Faqat harf va raqamlardan foydalaning, 25 belgigacha.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Bank hisob raqamingiz bank ilovasida ko\'rinadigan ko\'rinishda, bo\'shliqlarsiz. Karta raqami emas.',
+            'hint_type_static' => 'Faqat hisobingizni o\'z ichiga oladi. To\'lovchi summani o\'zi kiritadi, shuning uchun uni bir marta chop etib, qayta ishlatish mumkin.',
+            'hint_type_dynamic' => 'Summani o\'z ichiga oladi, shuning uchun to\'lovchi faqat tasdiqlaydi. Har bir to\'lov uchun yangi kod yarating.',
+            'hint_transaction_id' => 'To\'lovni solishtirish uchun buyurtma yoki hisob-faktura raqami. U o\'tkazma izohining boshiga qo\'shiladi.',
+            'hint_note' => 'O\'tkazmada ko\'rsatiladi. Urg\'u belgilari avtomatik olib tashlanadi.',
+            'placeholder_account' => 'masalan, 0123456789',
+            'placeholder_amount' => 'masalan, 250000',
+            'placeholder_transaction_id' => 'masalan, DH1024',
+            'placeholder_note' => 'masalan, Buyurtma uchun to\'lov',
+            'any_amount' => 'Summani to\'lovchi kiritadi',
+            'invalid_account' => 'To\'g\'ri hisob raqamini kiriting: 19 tagacha harf yoki raqam.',
+            'invalid_bank' => 'Ro\'yxatdan bankni tanlang.',
+            'invalid_amount' => 'Dinamik QR kod uchun summani kiriting yoki to\'lovchi o\'zi kiritishi uchun Statik ni tanlang.',
+            'note_too_long' => 'Tranzaksiya ID va o\'tkazma izohi birgalikda ko\'pi bilan :max belgi bo\'lishi mumkin.',
+            'invalid_transaction_id' => 'Tranzaksiya ID faqat harf va raqamlardan iborat bo\'lishi mumkin, ko\'pi bilan :max belgi.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Raqamni so\'zga aylantirish',
         'title' => 'Raqamni so\'zga aylantiruvchi onlayn vosita',

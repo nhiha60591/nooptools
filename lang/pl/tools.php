@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Generator kodów QR dla banków w Wietnamie',
+        'title' => 'Generator kodów QR dla banków w Wietnamie – kod QR do przelewu (statyczny lub dynamiczny)',
+        'description' => 'Utwórz kod QR do przelewu bankowego, który zeskanuje każda wietnamska aplikacja bankowa. Wybierz bank, wpisz numer konta, a dla dynamicznego kodu QR dodaj kwotę i tytuł przelewu.',
+        'faq' => [
+            [
+                'question' => 'Czym różni się statyczny kod QR od dynamicznego?',
+                'answer' => 'Statyczny kod QR zawiera tylko bank i numer konta, więc kwotę wpisuje płatnik. Możesz go wydrukować raz i używać przy każdej płatności. Dynamiczny kod QR zawiera też kwotę, więc płatnik tylko zatwierdza przelew. Twórz nowy kod dla każdego zamówienia lub faktury.',
+            ],
+            [
+                'question' => 'Jakie aplikacje go zeskanują?',
+                'answer' => 'Każda aplikacja bankowa w Wietnamie obsługująca przelewy NAPAS 247, w tym Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB i VPBank, a także portfele takie jak MoMo i ZaloPay.',
+            ],
+            [
+                'question' => 'Czy dynamiczny kod QR wygasa?',
+                'answer' => 'Nie. „Dynamiczny” oznacza tutaj, że kod zawiera kwotę, a nie że jest przechowywany online. Dane są zapisane w samym kodzie, więc działa tak długo, jak otwarte jest konto.',
+            ],
+            [
+                'question' => 'Dlaczego z tytułu przelewu znikają znaki diakrytyczne?',
+                'answer' => 'Banki akceptują w tytule przelewu tylko litery bez znaków diakrytycznych, cyfry i spacje, więc „Thanh toán” zmienia się w „Thanh toan”. Tytuł może mieć do 50 znaków.',
+            ],
+            [
+                'question' => 'Czy muszę podawać imię i nazwisko właściciela konta?',
+                'answer' => 'Nie. Aplikacja bankowa płatnika sprawdza dane odbiorcy na podstawie banku i numeru konta i pokazuje je przed zatwierdzeniem przelewu, więc płatnik może je zweryfikować.',
+            ],
+            [
+                'question' => 'Czy moje dane bankowe są gdzieś wysyłane?',
+                'answer' => 'Nie. Kod QR powstaje w Twojej przeglądarce, więc numer konta, kwota i tytuł nigdy nie trafiają na nasze serwery.',
+            ],
+            [
+                'question' => 'Do czego służy identyfikator transakcji?',
+                'answer' => 'Użyj go jako numeru zamówienia, faktury lub rezerwacji, aby łatwo dopasować każdą płatność. Jest zapisany w polu referencyjnym kodu QR i dodany na początku tytułu przelewu, ponieważ większość banków pokazuje na wyciągu tylko tytuł. Używaj wyłącznie liter i cyfr, maksymalnie 25 znaków.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Numer konta z aplikacji bankowej, bez spacji. To nie jest numer karty.',
+            'hint_type_static' => 'Zawiera tylko Twoje konto. Płatnik wpisuje kwotę, więc możesz wydrukować kod raz i używać go wielokrotnie.',
+            'hint_type_dynamic' => 'Zawiera kwotę, więc płatnik tylko zatwierdza przelew. Twórz nowy kod dla każdej płatności.',
+            'hint_transaction_id' => 'Numer zamówienia lub faktury do dopasowania płatności. Jest dodawany na początku tytułu przelewu.',
+            'hint_note' => 'Wyświetlany w przelewie. Znaki diakrytyczne są usuwane automatycznie.',
+            'placeholder_account' => 'np. 0123456789',
+            'placeholder_amount' => 'np. 250000',
+            'placeholder_transaction_id' => 'np. DH1024',
+            'placeholder_note' => 'np. Płatność za zamówienie',
+            'any_amount' => 'Kwotę wpisuje płatnik',
+            'invalid_account' => 'Wpisz prawidłowy numer konta: do 19 liter lub cyfr.',
+            'invalid_bank' => 'Wybierz bank z listy.',
+            'invalid_amount' => 'Wpisz kwotę dla dynamicznego kodu QR lub wybierz Statyczny, aby kwotę wpisywał płatnik.',
+            'note_too_long' => 'Identyfikator transakcji i tytuł przelewu mogą razem mieć maksymalnie :max znaków.',
+            'invalid_transaction_id' => 'Identyfikator transakcji może zawierać tylko litery i cyfry, maksymalnie :max znaków.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Liczba słownie',
         'title' => 'Konwerter liczb na słowa online',

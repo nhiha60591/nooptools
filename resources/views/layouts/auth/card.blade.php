@@ -20,12 +20,14 @@
             </div>
         </div>
 
-        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K3VMSWD"></script>
-        <script>
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-        </script>
+        @production
+            <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5K3VMSWD"></script>
+            <script>
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+            </script>
+        @endproduction
 
         @persist('toast')
             <flux:toast.group>

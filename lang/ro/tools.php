@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Generator de coduri QR bancare Vietnam',
+        'title' => 'Generator de coduri QR bancare Vietnam - Creează un cod QR pentru transfer bancar (static sau dinamic)',
+        'description' => 'Creează un cod QR pentru transfer bancar pe care îl poate scana orice aplicație bancară din Vietnam. Alege banca, introdu numărul contului și adaugă suma și un mesaj pentru transfer, pentru a obține un cod QR dinamic.',
+        'faq' => [
+            [
+                'question' => 'Care este diferența dintre un cod QR static și unul dinamic?',
+                'answer' => 'Un cod QR static conține doar banca și numărul contului, deci plătitorul introduce suma. Îl printezi o singură dată și îl folosești pentru toate plățile. Un cod QR dinamic conține și suma, așa că plătitorul doar confirmă transferul. Creează unul nou pentru fiecare comandă sau factură.',
+            ],
+            [
+                'question' => 'Ce aplicații îl pot scana?',
+                'answer' => 'Orice aplicație bancară din Vietnam care acceptă transferuri NAPAS 247, inclusiv Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB și VPBank, precum și portofele electronice precum MoMo și ZaloPay.',
+            ],
+            [
+                'question' => 'Expiră un cod QR dinamic?',
+                'answer' => 'Nu. „Dinamic” înseamnă aici că suma este inclusă în cod, nu că este stocat online. Datele se află chiar în cod, așa că funcționează cât timp contul este deschis.',
+            ],
+            [
+                'question' => 'De ce sunt eliminate diacriticele din mesajul transferului?',
+                'answer' => 'Băncile acceptă în mesajul transferului doar litere fără diacritice, cifre și spații, așa că „Thanh toán” devine „Thanh toan”. Mesajul poate avea cel mult 50 de caractere.',
+            ],
+            [
+                'question' => 'Trebuie să introduc numele titularului contului?',
+                'answer' => 'Nu. Aplicația bancară a plătitorului caută numele după bancă și numărul contului și îl afișează înainte de confirmarea transferului, astfel încât plătitorul îl poate verifica.',
+            ],
+            [
+                'question' => 'Sunt trimise undeva informațiile mele bancare?',
+                'answer' => 'Nu. Codul QR este creat în browser, deci numărul contului, suma și mesajul nu ajung niciodată pe serverele noastre.',
+            ],
+            [
+                'question' => 'Pentru ce este ID-ul tranzacției?',
+                'answer' => 'Folosește-l pentru numărul unei comenzi, facturi sau rezervări, ca să poți asocia fiecare plată. Este salvat în câmpul de referință al codului QR și adăugat și la începutul mesajului transferului, deoarece majoritatea băncilor afișează în extras doar mesajul. Folosește doar litere și cifre, cel mult 25 de caractere.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Numărul contului din aplicația bancară, fără spații. Nu numărul cardului.',
+            'hint_type_static' => 'Conține doar contul tău. Plătitorul introduce suma, așa că îl poți printa o dată și reutiliza.',
+            'hint_type_dynamic' => 'Include suma, deci plătitorul doar confirmă. Creează un cod nou pentru fiecare plată.',
+            'hint_transaction_id' => 'Un număr de comandă sau de factură, pentru a asocia plata. Este adăugat la începutul mesajului transferului.',
+            'hint_note' => 'Apare în transfer. Diacriticele sunt eliminate automat.',
+            'placeholder_account' => 'ex. 0123456789',
+            'placeholder_amount' => 'ex. 250000',
+            'placeholder_transaction_id' => 'ex. DH1024',
+            'placeholder_note' => 'ex. Plată pentru comandă',
+            'any_amount' => 'Suma este introdusă de plătitor',
+            'invalid_account' => 'Introdu un număr de cont valid: cel mult 19 litere sau cifre.',
+            'invalid_bank' => 'Alege o bancă din listă.',
+            'invalid_amount' => 'Introdu o sumă pentru un cod QR dinamic sau alege Static pentru ca plătitorul să o introducă.',
+            'note_too_long' => 'ID-ul tranzacției și mesajul transferului pot avea împreună cel mult :max caractere.',
+            'invalid_transaction_id' => 'ID-ul tranzacției poate conține doar litere și cifre, cel mult :max caractere.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numere în cuvinte',
         'title' => 'Convertor online de numere în cuvinte',

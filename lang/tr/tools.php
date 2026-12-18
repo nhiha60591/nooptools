@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam Banka QR Kod Oluşturucu',
+        'title' => 'Vietnam Banka QR Kod Oluşturucu - Banka Havalesi QR Kodu Oluşturun (Statik veya Dinamik)',
+        'description' => 'Vietnam\'daki her bankacılık uygulamasının okuyabileceği bir banka havalesi QR kodu oluşturun. Bankayı seçin, hesap numarasını girin; dinamik QR kod için tutarı ve havale açıklamasını ekleyin.',
+        'faq' => [
+            [
+                'question' => 'Statik ve dinamik QR kod arasındaki fark nedir?',
+                'answer' => 'Statik QR kod yalnızca bankanızı ve hesap numaranızı içerir, bu yüzden tutarı ödeme yapan kişi kendisi yazar. Bir kez yazdırıp her ödeme için kullanabilirsiniz. Dinamik QR kod ayrıca tutarı da içerir, bu yüzden ödeme yapan kişi yalnızca havaleyi onaylar. Her sipariş veya fatura için yeni bir tane oluşturun.',
+            ],
+            [
+                'question' => 'Hangi uygulamalar okuyabilir?',
+                'answer' => 'Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB ve VPBank dahil olmak üzere NAPAS 247 havalelerini destekleyen Vietnam\'daki tüm bankacılık uygulamaları ile MoMo ve ZaloPay gibi cüzdanlar.',
+            ],
+            [
+                'question' => 'Dinamik QR kodun süresi dolar mı?',
+                'answer' => 'Hayır. Burada "dinamik", kodun tutarı içerdiği anlamına gelir; çevrimiçi olarak saklandığı anlamına gelmez. Bilgiler kodun içindedir, bu yüzden hesap açık olduğu sürece çalışır.',
+            ],
+            [
+                'question' => 'Havale açıklamamdaki aksanlar neden kaldırılıyor?',
+                'answer' => 'Bankalar havale açıklamasında yalnızca aksansız harfleri, rakamları ve boşlukları kabul eder, bu yüzden "Thanh toán" ifadesi "Thanh toan" olur. Açıklama en fazla 50 karakter olabilir.',
+            ],
+            [
+                'question' => 'Hesap sahibinin adını girmem gerekir mi?',
+                'answer' => 'Hayır. Ödeme yapan kişinin bankacılık uygulaması adı banka ve hesap numarasından sorgular ve havale onaylanmadan önce gösterir, böylece ödeme yapan kişi kontrol edebilir.',
+            ],
+            [
+                'question' => 'Banka bilgilerim herhangi bir yere gönderiliyor mu?',
+                'answer' => 'Hayır. QR kod tarayıcınızda oluşturulur, bu yüzden hesap numaranız, tutar ve açıklama sunucularımıza hiçbir zaman ulaşmaz.',
+            ],
+            [
+                'question' => 'İşlem kimliği ne işe yarar?',
+                'answer' => 'Her ödemeyi eşleştirebilmeniz için bir sipariş, fatura veya rezervasyon numarası girmekte kullanın. QR kodun referans alanında saklanır ve ayrıca havale açıklamasının başına eklenir, çünkü çoğu banka hesap özetinde yalnızca açıklamayı gösterir. Yalnızca harf ve rakam kullanın, en fazla 25 karakter.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Bankacılık uygulamanızdaki hesap numaranız, boşluksuz. Kart numaranız değil.',
+            'hint_type_static' => 'Yalnızca hesabınızı içerir. Tutarı ödeme yapan kişi yazar, böylece bir kez yazdırıp tekrar kullanabilirsiniz.',
+            'hint_type_dynamic' => 'Tutarı içerir, bu yüzden ödeme yapan kişi yalnızca onaylar. Her ödeme için yeni bir kod oluşturun.',
+            'hint_transaction_id' => 'Ödemeyi eşleştirmek için bir sipariş veya fatura numarası. Havale açıklamasının başına eklenir.',
+            'hint_note' => 'Havalede gösterilir. Aksanlar otomatik olarak kaldırılır.',
+            'placeholder_account' => 'örn. 0123456789',
+            'placeholder_amount' => 'örn. 250000',
+            'placeholder_transaction_id' => 'örn. DH1024',
+            'placeholder_note' => 'örn. Sipariş ödemesi',
+            'any_amount' => 'Tutar ödeme yapan kişi tarafından girilir',
+            'invalid_account' => 'Geçerli bir hesap numarası girin: en fazla 19 harf veya rakam.',
+            'invalid_bank' => 'Listeden bir banka seçin.',
+            'invalid_amount' => 'Dinamik QR kod için bir tutar girin veya tutarı ödeme yapan kişinin girmesi için Statik\'i seçin.',
+            'note_too_long' => 'İşlem kimliği ve havale açıklaması birlikte en fazla :max karakter olabilir.',
+            'invalid_transaction_id' => 'İşlem kimliği yalnızca harf ve rakam içerebilir, en fazla :max karakter.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Sayıyı Yazıya Çevir',
         'title' => 'Çevrimiçi Sayıyı Yazıya Çevirme Aracı',

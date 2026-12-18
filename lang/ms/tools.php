@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Penjana QR Bank Vietnam',
+        'title' => 'Penjana QR Bank Vietnam - Cipta Kod QR Pindahan Bank (Statik atau Dinamik)',
+        'description' => 'Hasilkan kod QR pindahan bank yang boleh diimbas oleh setiap aplikasi perbankan Vietnam. Pilih bank, masukkan nombor akaun, dan tambah jumlah serta nota pindahan untuk kod QR dinamik.',
+        'faq' => [
+            [
+                'question' => 'Apakah perbezaan antara kod QR statik dan dinamik?',
+                'answer' => 'Kod QR statik hanya mengandungi bank dan nombor akaun anda, jadi pembayar perlu menaip jumlahnya. Cetak sekali sahaja dan gunakan untuk setiap pembayaran. Kod QR dinamik turut mengandungi jumlah, jadi pembayar hanya perlu mengesahkan pindahan. Buat kod baharu untuk setiap pesanan atau invois.',
+            ],
+            [
+                'question' => 'Aplikasi mana yang boleh mengimbasnya?',
+                'answer' => 'Setiap aplikasi perbankan di Vietnam yang menyokong pindahan NAPAS 247, termasuk Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB dan VPBank, serta dompet digital seperti MoMo dan ZaloPay.',
+            ],
+            [
+                'question' => 'Adakah kod QR dinamik akan tamat tempoh?',
+                'answer' => 'Tidak. "Dinamik" di sini bermaksud kod itu mengandungi jumlah, bukan disimpan dalam talian. Butirannya terdapat dalam kod itu sendiri, jadi ia berfungsi selagi akaun masih aktif.',
+            ],
+            [
+                'question' => 'Mengapakah tanda aksen dibuang daripada nota pindahan saya?',
+                'answer' => 'Bank hanya menerima huruf tanpa aksen, digit dan ruang dalam nota pindahan, jadi "Thanh toán" menjadi "Thanh toan". Nota boleh mencapai 50 aksara.',
+            ],
+            [
+                'question' => 'Adakah saya perlu memasukkan nama pemegang akaun?',
+                'answer' => 'Tidak. Aplikasi perbankan pembayar akan mencari nama berdasarkan bank dan nombor akaun, lalu memaparkannya sebelum pindahan disahkan, supaya pembayar boleh menyemaknya.',
+            ],
+            [
+                'question' => 'Adakah maklumat bank saya dihantar ke mana-mana?',
+                'answer' => 'Tidak. Kod QR dihasilkan dalam pelayar anda, jadi nombor akaun, jumlah dan nota anda tidak pernah sampai ke pelayan kami.',
+            ],
+            [
+                'question' => 'Apakah kegunaan ID transaksi?',
+                'answer' => 'Gunakannya untuk nombor pesanan, invois atau tempahan, supaya anda boleh memadankan setiap pembayaran. Ia disimpan dalam medan rujukan kod QR dan juga ditambah pada permulaan nota pindahan, kerana kebanyakan bank hanya memaparkan nota dalam penyata anda. Gunakan huruf dan digit sahaja, sehingga 25 aksara.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Nombor akaun anda dalam aplikasi perbankan, tanpa ruang. Bukan nombor kad anda.',
+            'hint_type_static' => 'Hanya mengandungi akaun anda. Pembayar menaip jumlah, jadi anda boleh mencetaknya sekali dan menggunakannya semula.',
+            'hint_type_dynamic' => 'Termasuk jumlah, jadi pembayar hanya perlu mengesahkan. Buat kod baharu untuk setiap pembayaran.',
+            'hint_transaction_id' => 'Nombor pesanan atau invois, untuk memadankan pembayaran. Ia ditambah pada permulaan nota pindahan.',
+            'hint_note' => 'Dipaparkan dalam pindahan. Aksen dibuang secara automatik.',
+            'placeholder_account' => 'cth. 0123456789',
+            'placeholder_amount' => 'cth. 250000',
+            'placeholder_transaction_id' => 'cth. DH1024',
+            'placeholder_note' => 'cth. Bayaran untuk pesanan',
+            'any_amount' => 'Jumlah dimasukkan oleh pembayar',
+            'invalid_account' => 'Masukkan nombor akaun yang sah: sehingga 19 huruf atau digit.',
+            'invalid_bank' => 'Pilih bank daripada senarai.',
+            'invalid_amount' => 'Masukkan jumlah untuk kod QR dinamik, atau pilih Statik supaya pembayar memasukkannya.',
+            'note_too_long' => 'ID transaksi dan nota pindahan bersama-sama boleh mencapai maksimum :max aksara.',
+            'invalid_transaction_id' => 'ID transaksi hanya boleh mengandungi huruf dan digit, sehingga :max aksara.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nombor kepada Perkataan',
         'title' => 'Penukar Nombor kepada Perkataan Dalam Talian',

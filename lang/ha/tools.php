@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Mai Ƙirƙirar QR na Banki na Vietnam',
+        'title' => 'Mai Ƙirƙirar QR na Banki na Vietnam - Ƙirƙiri QR Code na Aika Kuɗi ta Banki (Na Tsaye ko Mai Canzawa)',
+        'description' => 'Ƙirƙiri QR code na aika kuɗi ta banki wanda duk manhajar banki ta Vietnam za ta iya scan. Zaɓi banki, shigar da lambar asusu, sannan ƙara adadin kuɗi da bayanin aikawa don samun QR code mai canzawa.',
+        'faq' => [
+            [
+                'question' => 'Mene ne bambanci tsakanin QR code na tsaye da mai canzawa?',
+                'answer' => 'QR code na tsaye yana ɗauke da bankinka da lambar asusunka kawai, don haka mai biyan kuɗi shi ne zai shigar da adadin. Za ka iya buga shi sau ɗaya ka yi amfani da shi a kowane biyan kuɗi. QR code mai canzawa yana ɗauke da adadin kuɗin ma, don haka mai biyan kuɗi sai dai ya tabbatar da aikawar. Ƙirƙiri sabo ga kowane oda ko takardar kuɗi.',
+            ],
+            [
+                'question' => 'Waɗanne manhajoji ne za su iya scan ɗinsa?',
+                'answer' => 'Duk manhajar banki a Vietnam da ke goyon bayan aika kuɗi ta NAPAS 247, ciki har da Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB da VPBank, tare da wallet kamar MoMo da ZaloPay.',
+            ],
+            [
+                'question' => 'Shin QR code mai canzawa yana ƙarewa?',
+                'answer' => 'A\'a. "Mai canzawa" a nan yana nufin code ɗin ya ƙunshi adadin kuɗi, ba wai an adana shi a intanet ba. Bayanan suna cikin code ɗin kansa, don haka yana aiki muddin asusun yana buɗe.',
+            ],
+            [
+                'question' => 'Me ya sa ake cire alamomin sauti daga bayanin aikawa na?',
+                'answer' => 'Bankuna suna karɓar haruffa marasa alamomin sauti, lambobi da sarari kawai a bayanin aikawa, don haka "Thanh toán" ya zama "Thanh toan". Bayanin zai iya kaiwa haruffa 50 a mafi yawa.',
+            ],
+            [
+                'question' => 'Shin dole ne in shigar da sunan mai asusun?',
+                'answer' => 'A\'a. Manhajar bankin mai biyan kuɗi tana nemo suna daga banki da lambar asusu, ta nuna shi kafin a tabbatar da aikawar, don mai biyan kuɗi ya duba.',
+            ],
+            [
+                'question' => 'Shin ana aika bayanan bankina zuwa wani wuri?',
+                'answer' => 'A\'a. Ana ƙirƙirar QR code a cikin browser ɗinka, don haka lambar asusunka, adadin kuɗi da bayanin ba sa isa ga sabobinmu.',
+            ],
+            [
+                'question' => 'Me ake amfani da ID na ciniki?',
+                'answer' => 'Yi amfani da shi don lambar oda, takardar kuɗi ko booking, don ka iya daidaita kowane biyan kuɗi. Ana adana shi a filin reference na QR code, kuma ana ƙara shi a farkon bayanin aikawa, saboda yawancin bankuna suna nuna bayanin ne kawai a statement ɗinka. Yi amfani da haruffa da lambobi kawai, har zuwa 25.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Lambar asusunka a manhajar banki, ba tare da sarari ba. Ba lambar katinka ba.',
+            'hint_type_static' => 'Yana ɗauke da asusunka kawai. Mai biyan kuɗi ne zai shigar da adadin, don haka za ka iya buga shi sau ɗaya ka sake amfani da shi.',
+            'hint_type_dynamic' => 'Yana ɗauke da adadin kuɗi, don haka mai biyan kuɗi sai dai ya tabbatar. Ƙirƙiri sabon code ga kowane biyan kuɗi.',
+            'hint_transaction_id' => 'Lambar oda ko takardar kuɗi, don daidaita biyan kuɗin. Ana ƙara shi a farkon bayanin aikawa.',
+            'hint_note' => 'Ana nuna shi a aikawar. Ana cire alamomin sauti ta atomatik.',
+            'placeholder_account' => 'misali 0123456789',
+            'placeholder_amount' => 'misali 250000',
+            'placeholder_transaction_id' => 'misali DH1024',
+            'placeholder_note' => 'misali Biyan kuɗin oda',
+            'any_amount' => 'Mai biyan kuɗi ne zai shigar da adadin',
+            'invalid_account' => 'Shigar da lambar asusu mai inganci: har zuwa haruffa ko lambobi 19.',
+            'invalid_bank' => 'Zaɓi banki daga jerin.',
+            'invalid_amount' => 'Shigar da adadin kuɗi don QR code mai canzawa, ko zaɓi Na tsaye don mai biyan kuɗi ya shigar da shi.',
+            'note_too_long' => 'ID na ciniki da bayanin aikawa tare ba za su wuce haruffa :max ba.',
+            'invalid_transaction_id' => 'ID na ciniki zai iya ƙunsar haruffa da lambobi kawai, har zuwa :max.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Lamba Zuwa Kalmomi',
         'title' => 'Mai Canza Lamba Zuwa Kalmomi Kyauta Ta Intanet',

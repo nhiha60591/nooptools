@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Generátor bankovních QR kódů pro Vietnam',
+        'title' => 'Generátor bankovních QR kódů pro Vietnam – vytvořte QR kód pro bankovní převod (statický nebo dynamický)',
+        'description' => 'Vytvořte QR kód pro bankovní převod, který načte každá vietnamská bankovní aplikace. Vyberte banku, zadejte číslo účtu a pro dynamický QR kód přidejte částku a poznámku k převodu.',
+        'faq' => [
+            [
+                'question' => 'Jaký je rozdíl mezi statickým a dynamickým QR kódem?',
+                'answer' => 'Statický QR kód obsahuje pouze vaši banku a číslo účtu, takže částku zadává plátce. Vytiskněte ho jednou a používejte ho pro všechny platby. Dynamický QR kód obsahuje také částku, takže plátce převod pouze potvrdí. Pro každou objednávku nebo fakturu vytvořte nový.',
+            ],
+            [
+                'question' => 'Které aplikace ho umí načíst?',
+                'answer' => 'Každá bankovní aplikace ve Vietnamu, která podporuje převody NAPAS 247, včetně Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB a VPBank, a také peněženky jako MoMo a ZaloPay.',
+            ],
+            [
+                'question' => 'Vyprší platnost dynamického QR kódu?',
+                'answer' => 'Ne. „Dynamický“ zde znamená, že kód obsahuje částku, nikoli že je uložen online. Údaje jsou přímo v kódu, takže funguje, dokud je účet otevřený.',
+            ],
+            [
+                'question' => 'Proč se z poznámky k převodu odstraňuje diakritika?',
+                'answer' => 'Banky v poznámce k převodu přijímají pouze písmena bez diakritiky, číslice a mezery, takže „Thanh toán“ se změní na „Thanh toan“. Poznámka může mít nejvýše 50 znaků.',
+            ],
+            [
+                'question' => 'Musím zadávat jméno majitele účtu?',
+                'answer' => 'Ne. Bankovní aplikace plátce vyhledá jméno podle banky a čísla účtu a zobrazí ho před potvrzením převodu, takže ho plátce může zkontrolovat.',
+            ],
+            [
+                'question' => 'Odesílají se moje bankovní údaje někam?',
+                'answer' => 'Ne. QR kód se vytváří ve vašem prohlížeči, takže číslo účtu, částka ani poznámka se nikdy nedostanou na naše servery.',
+            ],
+            [
+                'question' => 'K čemu slouží ID transakce?',
+                'answer' => 'Použijte ho pro číslo objednávky, faktury nebo rezervace, abyste mohli jednotlivé platby spárovat. Ukládá se do pole reference v QR kódu a také se přidává na začátek poznámky k převodu, protože většina bank zobrazuje ve výpisu jen poznámku. Použijte pouze písmena a číslice, nejvýše 25 znaků.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Číslo účtu z bankovní aplikace, bez mezer. Nejde o číslo karty.',
+            'hint_type_static' => 'Obsahuje pouze váš účet. Částku zadává plátce, takže kód můžete jednou vytisknout a používat opakovaně.',
+            'hint_type_dynamic' => 'Obsahuje částku, takže plátce pouze potvrdí platbu. Pro každou platbu vytvořte nový kód.',
+            'hint_transaction_id' => 'Číslo objednávky nebo faktury pro spárování platby. Přidá se na začátek poznámky k převodu.',
+            'hint_note' => 'Zobrazí se u převodu. Diakritika se odstraní automaticky.',
+            'placeholder_account' => 'např. 0123456789',
+            'placeholder_amount' => 'např. 250000',
+            'placeholder_transaction_id' => 'např. DH1024',
+            'placeholder_note' => 'např. Platba za objednávku',
+            'any_amount' => 'Částku zadá plátce',
+            'invalid_account' => 'Zadejte platné číslo účtu: nejvýše 19 písmen nebo číslic.',
+            'invalid_bank' => 'Vyberte banku ze seznamu.',
+            'invalid_amount' => 'Zadejte částku pro dynamický QR kód, nebo zvolte Statický a nechte částku zadat plátce.',
+            'note_too_long' => 'ID transakce a poznámka k převodu mohou mít dohromady nejvýše :max znaků.',
+            'invalid_transaction_id' => 'ID transakce může obsahovat pouze písmena a číslice, nejvýše :max znaků.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Číslo slovy',
         'title' => 'Převodník čísel na slova online',

@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Kitengeneza QR cha Benki ya Vietnam',
+        'title' => 'Kitengeneza QR cha Benki ya Vietnam - Tengeneza Msimbo wa QR wa Uhamisho wa Benki (Tuli au Badilika)',
+        'description' => 'Tengeneza msimbo wa QR wa uhamisho wa benki unaoweza kuskaniwa na kila programu ya benki ya Vietnam. Chagua benki, weka nambari ya akaunti, kisha ongeza kiasi na maelezo ya uhamisho ili kupata msimbo wa QR badilika.',
+        'faq' => [
+            [
+                'question' => 'Kuna tofauti gani kati ya msimbo wa QR tuli na badilika?',
+                'answer' => 'Msimbo wa QR tuli una benki na nambari ya akaunti yako pekee, kwa hiyo mlipaji huandika kiasi mwenyewe. Uchapishe mara moja na uutumie kwa kila malipo. Msimbo wa QR badilika pia una kiasi, kwa hiyo mlipaji huthibitisha uhamisho tu. Tengeneza mpya kwa kila oda au ankara.',
+            ],
+            [
+                'question' => 'Ni programu zipi zinaweza kuuskani?',
+                'answer' => 'Kila programu ya benki nchini Vietnam inayounga mkono uhamisho wa NAPAS 247, ikiwemo Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB na VPBank, pamoja na pochi kama MoMo na ZaloPay.',
+            ],
+            [
+                'question' => 'Je, msimbo wa QR badilika huisha muda wake?',
+                'answer' => 'Hapana. "Badilika" hapa inamaanisha msimbo una kiasi, si kwamba umehifadhiwa mtandaoni. Maelezo yote yako ndani ya msimbo wenyewe, hivyo unafanya kazi kwa muda wote akaunti ikiwa wazi.',
+            ],
+            [
+                'question' => 'Kwa nini vilemba (accents) vimeondolewa kwenye maelezo yangu ya uhamisho?',
+                'answer' => 'Benki hukubali herufi zisizo na vilemba, tarakimu na nafasi pekee kwenye maelezo ya uhamisho, kwa hiyo "Thanh toán" huwa "Thanh toan". Maelezo yanaweza kuwa hadi herufi 50.',
+            ],
+            [
+                'question' => 'Je, ninahitaji kuweka jina la mwenye akaunti?',
+                'answer' => 'Hapana. Programu ya benki ya mlipaji hutafuta jina kutoka kwa benki na nambari ya akaunti kisha kulionyesha kabla uhamisho haujathibitishwa, ili mlipaji alihakiki.',
+            ],
+            [
+                'question' => 'Je, taarifa zangu za benki hutumwa mahali popote?',
+                'answer' => 'Hapana. Msimbo wa QR hutengenezwa kwenye kivinjari chako, kwa hiyo nambari ya akaunti, kiasi na maelezo havifikii seva zetu kamwe.',
+            ],
+            [
+                'question' => 'Kitambulisho cha muamala kinatumika kwa nini?',
+                'answer' => 'Kitumie kwa nambari ya oda, ankara au uhifadhi, ili uweze kulinganisha kila malipo. Huhifadhiwa kwenye sehemu ya rejea ya msimbo wa QR na pia huongezwa mwanzoni mwa maelezo ya uhamisho, kwa sababu benki nyingi huonyesha maelezo tu kwenye taarifa ya akaunti. Tumia herufi na tarakimu pekee, hadi 25.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Nambari ya akaunti yako kwenye programu ya benki, bila nafasi. Si nambari ya kadi yako.',
+            'hint_type_static' => 'Ina akaunti yako pekee. Mlipaji huandika kiasi, kwa hiyo unaweza kuuchapisha mara moja na kuutumia tena.',
+            'hint_type_dynamic' => 'Ina kiasi, kwa hiyo mlipaji huthibitisha tu. Tengeneza msimbo mpya kwa kila malipo.',
+            'hint_transaction_id' => 'Nambari ya oda au ankara, ili kulinganisha malipo. Huongezwa mwanzoni mwa maelezo ya uhamisho.',
+            'hint_note' => 'Huonyeshwa kwenye uhamisho. Vilemba huondolewa kiotomatiki.',
+            'placeholder_account' => 'mfano: 0123456789',
+            'placeholder_amount' => 'mfano: 250000',
+            'placeholder_transaction_id' => 'mfano: DH1024',
+            'placeholder_note' => 'mfano: Malipo ya oda',
+            'any_amount' => 'Kiasi kinawekwa na mlipaji',
+            'invalid_account' => 'Weka nambari sahihi ya akaunti: hadi herufi au tarakimu 19.',
+            'invalid_bank' => 'Chagua benki kutoka kwenye orodha.',
+            'invalid_amount' => 'Weka kiasi kwa msimbo wa QR badilika, au chagua Tuli ili mlipajiakiweke.',
+            'note_too_long' => 'Kitambulisho cha muamala na maelezo ya uhamisho kwa pamoja haviwezi kuzidi herufi :max.',
+            'invalid_transaction_id' => 'Kitambulisho cha muamala kinaweza kuwa na herufi na tarakimu pekee, hadi herufi :max.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nambari kuwa Maneno',
         'title' => 'Kigeuzi cha Nambari kuwa Maneno Mtandaoni',

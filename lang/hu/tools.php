@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnami banki QR-kód generátor',
+        'title' => 'Vietnami banki QR-kód generátor - Banki átutalás QR-kód készítése (statikus vagy dinamikus)',
+        'description' => 'Készíts banki átutalás QR-kódot, amelyet minden vietnami bankolási alkalmazás beolvas. Válaszd ki a bankot, add meg a számlaszámot, majd dinamikus QR-kódhoz add meg az összeget és a közleményt is.',
+        'faq' => [
+            [
+                'question' => 'Mi a különbség a statikus és a dinamikus QR-kód között?',
+                'answer' => 'A statikus QR-kód csak a bankot és a számlaszámot tartalmazza, ezért az összeget a fizető fél írja be. Egyszer kinyomtathatod, és minden fizetéshez használhatod. A dinamikus QR-kód az összeget is tartalmazza, így a fizető félnek csak jóvá kell hagynia az átutalást. Minden rendeléshez vagy számlához készíts újat.',
+            ],
+            [
+                'question' => 'Mely alkalmazások tudják beolvasni?',
+                'answer' => 'Minden vietnami bankolási alkalmazás, amely támogatja a NAPAS 247 átutalásokat, például a Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB és VPBank alkalmazásai, valamint az olyan digitális pénztárcák, mint a MoMo és a ZaloPay.',
+            ],
+            [
+                'question' => 'Lejár a dinamikus QR-kód?',
+                'answer' => 'Nem. A „dinamikus” itt azt jelenti, hogy a kód tartalmazza az összeget, nem azt, hogy online tárolódik. Az adatok magában a kódban vannak, ezért addig működik, amíg a számla nyitva van.',
+            ],
+            [
+                'question' => 'Miért tűnnek el az ékezetek az átutalási közleményből?',
+                'answer' => 'A bankok az átutalási közleményben csak ékezet nélküli betűket, számjegyeket és szóközöket fogadnak el, így a „Thanh toán” „Thanh toan” lesz. A közlemény legfeljebb 50 karakter hosszú lehet.',
+            ],
+            [
+                'question' => 'Meg kell adnom a számlatulajdonos nevét?',
+                'answer' => 'Nem. A fizető fél bankolási alkalmazása a bank és a számlaszám alapján lekérdezi a nevet, és az átutalás jóváhagyása előtt megjeleníti, így a fizető ellenőrizheti.',
+            ],
+            [
+                'question' => 'Elküldődnek valahová a banki adataim?',
+                'answer' => 'Nem. A QR-kód a böngésződben készül el, ezért a számlaszámod, az összeg és a közlemény soha nem jut el a szervereinkhez.',
+            ],
+            [
+                'question' => 'Mire való a tranzakcióazonosító?',
+                'answer' => 'Használd rendelés-, számla- vagy foglalásszámhoz, hogy könnyen párosíthasd az egyes befizetéseket. A QR-kód hivatkozási mezőjében tárolódik, és az átutalási közlemény elejéhez is hozzáadódik, mert a legtöbb bank a kivonaton csak a közleményt mutatja. Csak betűket és számjegyeket használj, legfeljebb 25 karakter hosszan.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'A számlaszámod a bankolási alkalmazásban, szóközök nélkül. Nem a kártyaszámod.',
+            'hint_type_static' => 'Csak a számládat tartalmazza. Az összeget a fizető fél írja be, így egyszer kinyomtathatod, és újra felhasználhatod.',
+            'hint_type_dynamic' => 'Tartalmazza az összeget, így a fizető félnek csak jóvá kell hagynia. Minden fizetéshez készíts új kódot.',
+            'hint_transaction_id' => 'Rendelés- vagy számlaszám a befizetés azonosításához. Az átutalási közlemény elejéhez kerül.',
+            'hint_note' => 'Megjelenik az átutalásban. Az ékezetek automatikusan törlődnek.',
+            'placeholder_account' => 'pl. 0123456789',
+            'placeholder_amount' => 'pl. 250000',
+            'placeholder_transaction_id' => 'pl. DH1024',
+            'placeholder_note' => 'pl. Rendelés kifizetése',
+            'any_amount' => 'A fizető fél adja meg az összeget',
+            'invalid_account' => 'Adj meg érvényes számlaszámot: legfeljebb 19 betű vagy számjegy.',
+            'invalid_bank' => 'Válassz egy bankot a listából.',
+            'invalid_amount' => 'Dinamikus QR-kódhoz add meg az összeget, vagy válaszd a Statikus lehetőséget, hogy a fizető fél írja be.',
+            'note_too_long' => 'A tranzakcióazonosító és az átutalási közlemény együtt legfeljebb :max karakter lehet.',
+            'invalid_transaction_id' => 'A tranzakcióazonosító csak betűket és számjegyeket tartalmazhat, legfeljebb :max karakter hosszan.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Szám szavakká',
         'title' => 'Számok szavakká alakító online eszköz',

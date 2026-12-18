@@ -679,6 +679,59 @@ return [
         ],
     ],
 
+    'vietnam-bank-qr-generator' => [
+        'name' => 'Vietnam Bank QR Generator',
+        'title' => 'Vietnam Bank QR Generator – skapa en QR-kod för banköverföring (statisk eller dynamisk)',
+        'description' => 'Skapa en QR-kod för banköverföring som alla vietnamesiska bankappar kan skanna. Välj bank, ange kontonummer och lägg till belopp och meddelande för en dynamisk QR-kod.',
+        'faq' => [
+            [
+                'question' => 'Vad är skillnaden mellan en statisk och en dynamisk QR-kod?',
+                'answer' => 'En statisk QR-kod innehåller bara din bank och ditt kontonummer, så betalaren anger beloppet själv. Skriv ut den en gång och använd den för alla betalningar. En dynamisk QR-kod innehåller även beloppet, så betalaren behöver bara bekräfta överföringen. Skapa en ny kod för varje beställning eller faktura.',
+            ],
+            [
+                'question' => 'Vilka appar kan skanna den?',
+                'answer' => 'Alla bankappar i Vietnam som stöder NAPAS 247-överföringar, bland andra Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB och VPBank, samt plånboksappar som MoMo och ZaloPay.',
+            ],
+            [
+                'question' => 'Går en dynamisk QR-kod ut?',
+                'answer' => 'Nej. "Dynamisk" betyder här att koden innehåller beloppet, inte att den lagras online. Uppgifterna finns i själva koden, så den fungerar så länge kontot är öppet.',
+            ],
+            [
+                'question' => 'Varför tas accenterna bort från mitt överföringsmeddelande?',
+                'answer' => 'Banker godtar bara bokstäver utan accenter, siffror och mellanslag i ett överföringsmeddelande, så "Thanh toán" blir "Thanh toan". Meddelandet kan vara upp till 50 tecken långt.',
+            ],
+            [
+                'question' => 'Måste jag ange kontoinnehavarens namn?',
+                'answer' => 'Nej. Betalarens bankapp slår upp namnet utifrån bank och kontonummer och visar det innan överföringen bekräftas, så att betalaren kan kontrollera det.',
+            ],
+            [
+                'question' => 'Skickas min bankinformation någonstans?',
+                'answer' => 'Nej. QR-koden skapas i din webbläsare, så ditt kontonummer, belopp och meddelande når aldrig våra servrar.',
+            ],
+            [
+                'question' => 'Vad används transaktions-ID:t till?',
+                'answer' => 'Använd det för ett order-, faktura- eller bokningsnummer så att du kan para ihop varje betalning. Det sparas i referensfältet i QR-koden och läggs även först i överföringsmeddelandet, eftersom de flesta banker bara visar meddelandet på kontoutdraget. Använd endast bokstäver och siffror, upp till 25 tecken.',
+            ],
+        ],
+        'labels' => [
+            'hint_account' => 'Ditt kontonummer i bankappen, utan mellanslag. Inte ditt kortnummer.',
+            'hint_type_static' => 'Innehåller bara ditt konto. Betalaren anger beloppet, så du kan skriva ut koden en gång och använda den igen.',
+            'hint_type_dynamic' => 'Innehåller beloppet, så betalaren behöver bara bekräfta. Skapa en ny kod för varje betalning.',
+            'hint_transaction_id' => 'Ett order- eller fakturanummer för att para ihop betalningen. Det läggs först i överföringsmeddelandet.',
+            'hint_note' => 'Visas i överföringen. Accenter tas bort automatiskt.',
+            'placeholder_account' => 't.ex. 0123456789',
+            'placeholder_amount' => 't.ex. 250000',
+            'placeholder_transaction_id' => 't.ex. DH1024',
+            'placeholder_note' => 't.ex. Betalning för beställning',
+            'any_amount' => 'Belopp anges av betalaren',
+            'invalid_account' => 'Ange ett giltigt kontonummer: upp till 19 bokstäver eller siffror.',
+            'invalid_bank' => 'Välj en bank från listan.',
+            'invalid_amount' => 'Ange ett belopp för en dynamisk QR-kod, eller välj Statisk så att betalaren anger det.',
+            'note_too_long' => 'Transaktions-ID och överföringsmeddelande får tillsammans vara högst :max tecken.',
+            'invalid_transaction_id' => 'Transaktions-ID får bara innehålla bokstäver och siffror, upp till :max tecken.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Siffror till ord',
         'title' => 'Omvandlare från siffror till ord online',
