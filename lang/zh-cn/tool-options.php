@@ -111,6 +111,36 @@ return [
 
     'algorithm' => '算法',
 
+    'error_correction' => '纠错级别',
+
+    'size' => '尺寸(px)',
+
+    'margin' => '边距',
+
+    'foreground' => '颜色',
+
+    'background' => '背景',
+
+    'dot_style' => '点样式',
+
+    'corner_style' => '边角样式',
+
+    'corner_dot_style' => '边角点样式',
+
+    'transparent' => '透明背景',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Logo 大小(%)',
+
+    'bank' => '银行',
+
+    'account' => '账号',
+
+    'amount' => '金额(VND)',
+
+    'note' => '转账备注',
+
     'choices' => [
         'format' => '格式化',
         'minify' => '压缩',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => '四分位(Q)',
+        'square' => '方形',
+        'rounded' => '圆角',
+        'dots' => '圆点',
+        'circle' => '圆形',
+        'static' => '静态(由付款人输入金额)',
+        'dynamic' => '动态(含金额)',
     ],
 ];

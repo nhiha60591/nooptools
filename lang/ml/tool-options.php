@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'അൽഗോരിതം',
 
+    'error_correction' => 'പിശക് തിരുത്തൽ',
+
+    'size' => 'വലിപ്പം (px)',
+
+    'margin' => 'മാർജിൻ',
+
+    'foreground' => 'നിറം',
+
+    'background' => 'പശ്ചാത്തലം',
+
+    'dot_style' => 'ഡോട്ടുകൾ',
+
+    'corner_style' => 'കോണുകൾ',
+
+    'corner_dot_style' => 'കോണിലെ ഡോട്ടുകൾ',
+
+    'transparent' => 'സുതാര്യമായ പശ്ചാത്തലം',
+
+    'logo' => 'ലോഗോ',
+
+    'logo_size' => 'ലോഗോ വലുപ്പം (%)',
+
     'choices' => [
         'format' => 'ഫോർമാറ്റ്',
         'minify' => 'ചുരുക്കുക',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'ക്വാർട്ടൈൽ',
+        'square' => 'ചതുരം',
+        'rounded' => 'വൃത്താകൃതിയിലുള്ള അരികുകൾ',
+        'dots' => 'ഡോട്ടുകൾ',
+        'circle' => 'വൃത്തം',
     ],
 ];

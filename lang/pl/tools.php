@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Generator kodów QR',
+        'title' => 'Darmowy generator kodów QR – twórz kody QR jako SVG lub PNG',
+        'description' => 'Zamień link, tekst, dane logowania do Wi-Fi lub wizytówkę w kod QR. Wybierz kolory, rozmiar i korekcję błędów, a potem pobierz go jako SVG lub PNG. Bez rejestracji i bez znaku wodnego.',
+        'faq' => [
+            [
+                'question' => 'Czy te kody QR wygasają?',
+                'answer' => 'Nie. Tekst jest zapisany w samym kodzie QR, a nie na serwerze, więc kod działa tak długo, jak ważna jest jego zawartość. Nie ma przekierowania śledzącego, które dałoby się wyłączyć.',
+            ],
+            [
+                'question' => 'Pobrać SVG czy PNG?',
+                'answer' => 'SVG to obraz wektorowy, który jest ostry w każdym rozmiarze, więc najlepiej nadaje się do druku i programów graficznych. PNG to obraz rastrowy, który działa wszędzie, na przykład w dokumentach, komunikatorach i na stronach internetowych.',
+            ],
+            [
+                'question' => 'Jaki poziom korekcji błędów wybrać?',
+                'answer' => 'Średni sprawdza się w większości zastosowań. Wybierz wysoki, jeśli kod będzie drukowany w małym rozmiarze, może się zabrudzić lub zostanie na nim umieszczone logo. Niski daje najmniejszy kod dla długiego tekstu wyświetlanego na ekranie.',
+            ],
+            [
+                'question' => 'Ile tekstu zmieści się w kodzie QR?',
+                'answer' => 'Do 2953 bajtów tekstu na poziomie niskim lub 7089 cyfr. Im więcej danych, tym gęstszy kod i trudniejsze skanowanie, dlatego warto skracać linki.',
+            ],
+            [
+                'question' => 'Czy mogę zmienić kolory?',
+                'answer' => 'Tak. Wpisz dowolne kolory HEX, ale zadbaj o ciemny kod na jasnym tle i mocny kontrast. Wiele skanerów nie odczytuje jasnych kodów na ciemnym tle.',
+            ],
+            [
+                'question' => 'Czy mój tekst jest dokądś wysyłany?',
+                'answer' => 'Nie. Kod QR powstaje w Twojej przeglądarce, więc tekst, w tym hasła do Wi-Fi, nigdy nie trafia na nasze serwery.',
+            ],
+            [
+                'question' => 'Czy mogę dodać swoje logo?',
+                'answer' => 'Tak. Kliknij Otwórz plik obok pola Logo i wybierz obraz. Zostanie umieszczony na środku kodu, a kod przełączy się na wysoki poziom korekcji błędów, dzięki czemu nadal będzie się skanował. Rozmiar logo nie powinien przekraczać 30%. Przetestuj kod swoim telefonem.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Wersja :version · :modules × :modules modułów',
+            'too_long' => 'Ten tekst jest za długi na kod QR. Przy tym poziomie korekcji błędów limit wynosi :limit bajtów. Skróć tekst lub wybierz niższy poziom.',
+            'invalid_color' => '„:value” nie jest prawidłowym kolorem. Użyj kodu HEX, na przykład #000000.',
+            'logo_level' => 'Wysoka korekcja błędów (logo)',
+            'invalid_logo' => 'Logo musi być plikiem graficznym, na przykład PNG, JPG lub SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Liczba słownie',
         'title' => 'Konwerter liczb na słowa online',

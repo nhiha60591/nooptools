@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'อัลกอริทึม',
 
+    'error_correction' => 'การแก้ไขข้อผิดพลาด',
+
+    'size' => 'ขนาด (px)',
+
+    'margin' => 'ขอบ',
+
+    'foreground' => 'สี',
+
+    'background' => 'พื้นหลัง',
+
+    'dot_style' => 'จุด',
+
+    'corner_style' => 'มุม',
+
+    'corner_dot_style' => 'จุดที่มุม',
+
+    'transparent' => 'พื้นหลังโปร่งใส',
+
+    'logo' => 'โลโก้',
+
+    'logo_size' => 'ขนาดโลโก้ (%)',
+
     'choices' => [
         'format' => 'รูปแบบ',
         'minify' => 'ย่อให้กระชับ',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'สี่เหลี่ยมจัตุรัส',
+        'rounded' => 'มุมโค้งมน',
+        'dots' => 'จุด',
+        'circle' => 'วงกลม',
     ],
 ];

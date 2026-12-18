@@ -111,6 +111,28 @@ return [
 
     'algorithm' => '演算法',
 
+    'error_correction' => '錯誤修正',
+
+    'size' => '尺寸（px）',
+
+    'margin' => '邊距',
+
+    'foreground' => '顏色',
+
+    'background' => '背景',
+
+    'dot_style' => '圓點',
+
+    'corner_style' => '邊角',
+
+    'corner_dot_style' => '邊角圓點',
+
+    'transparent' => '透明背景',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Logo 大小 (%)',
+
     'choices' => [
         'format' => '格式',
         'minify' => '壓縮',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => '四分位',
+        'square' => '方形',
+        'rounded' => '圓角',
+        'dots' => '圓點',
+        'circle' => '圓形',
     ],
 ];

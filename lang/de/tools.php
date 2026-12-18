@@ -636,6 +636,88 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR-Code-Generator',
+        'title' => 'Kostenloser QR-Code-Generator – QR-Codes als SVG oder PNG erstellen',
+        'description' => 'Wandle einen Link, Text, WLAN-Zugang oder eine Visitenkarte in einen QR-Code um. Wähle Farben, Größe und Fehlerkorrektur und lade ihn als SVG oder PNG herunter. Ohne Anmeldung, ohne Wasserzeichen.',
+        'faq' => [
+            [
+                'question' => 'Laufen diese QR-Codes ab?',
+                'answer' => 'Nein. Der Text wird im QR-Code selbst gespeichert, nicht auf einem Server, daher funktioniert er so lange, wie der Inhalt gültig ist. Es gibt keine Tracking-Weiterleitung, die sich abschalten ließe.',
+            ],
+            [
+                'question' => 'Soll ich SVG oder PNG herunterladen?',
+                'answer' => 'SVG ist eine Vektorgrafik, die in jeder Größe scharf bleibt, und eignet sich daher am besten für Druck und Design-Programme. PNG ist eine Pixelgrafik, die überall funktioniert, zum Beispiel in Dokumenten, Chats und auf Websites.',
+            ],
+            [
+                'question' => 'Welche Fehlerkorrekturstufe sollte ich wählen?',
+                'answer' => 'Mittel passt für die meisten Anwendungen. Wähle Hoch, wenn der Code klein gedruckt wird, verschmutzen kann oder ein Logo darüberliegt. Niedrig erzeugt den kleinsten Code für langen Text, der auf einem Bildschirm angezeigt wird.',
+            ],
+            [
+                'question' => 'Wie viel Text passt in einen QR-Code?',
+                'answer' => 'Bei Stufe Niedrig bis zu 2.953 Byte Text oder 7.089 Ziffern. Je mehr du hineinschreibst, desto dichter und schwerer scannbar wird der Code. Halte Links deshalb kurz.',
+            ],
+            [
+                'question' => 'Kann ich die Farben ändern?',
+                'answer' => 'Ja. Gib beliebige HEX-Farben ein, achte aber auf einen dunklen Code auf hellem Hintergrund mit starkem Kontrast. Viele Scanner können helle Codes auf dunklem Hintergrund nicht lesen.',
+            ],
+            [
+                'question' => 'Wird mein Text irgendwohin gesendet?',
+                'answer' => 'Nein. Der QR-Code wird in deinem Browser erzeugt, daher gelangt der Text, auch WLAN-Passwörter, nie auf unsere Server.',
+            ],
+            [
+                'question' => 'Kann ich mein Logo hinzufügen?',
+                'answer' => 'Ja. Klicke neben „Logo“ auf „Datei öffnen“ und wähle ein Bild aus. Es wird in der Mitte des Codes platziert, und der Code wechselt zur hohen Fehlerkorrektur, damit er weiterhin lesbar bleibt. Halte die Logogröße bei maximal 30 % und teste den Code mit deinem Smartphone.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Version :version · :modules × :modules Module',
+            'too_long' => 'Dieser Text ist für einen QR-Code zu lang. Bei dieser Fehlerkorrekturstufe liegt das Limit bei :limit Byte. Kürze den Text oder wähle eine niedrigere Stufe.',
+            'invalid_color' => '„:value“ ist keine gültige Farbe. Verwende einen HEX-Code wie #000000.',
+            'logo_level' => 'Hohe Fehlerkorrektur (Logo)',
+            'invalid_logo' => 'Das Logo muss eine Bilddatei sein, zum Beispiel PNG, JPG oder SVG.',
+        ],
+    ],
+
+    'vietqr-generator' => [
+        'name' => 'VietQR-Generator',
+        'title' => 'VietQR-Generator – QR-Code für Banküberweisungen erstellen (statisch oder dynamisch)',
+        'description' => 'Erstellen Sie einen VietQR-Code für Banküberweisungen, den jede vietnamesische Banking-App scannen kann. Wählen Sie die Bank, geben Sie die Kontonummer ein und ergänzen Sie für einen dynamischen QR-Code Betrag und Verwendungszweck.',
+        'faq' => [
+            [
+                'question' => 'Was ist der Unterschied zwischen einem statischen und einem dynamischen QR-Code?',
+                'answer' => 'Ein statischer QR-Code enthält nur Ihre Bank und Kontonummer, der Zahler gibt den Betrag selbst ein. Sie drucken ihn einmal aus und nutzen ihn für alle Zahlungen. Ein dynamischer QR-Code enthält zusätzlich den Betrag, sodass der Zahler die Überweisung nur noch bestätigt. Erstellen Sie für jede Bestellung oder Rechnung einen neuen.',
+            ],
+            [
+                'question' => 'Welche Apps können ihn scannen?',
+                'answer' => 'Jede Banking-App in Vietnam, die NAPAS-247-Überweisungen unterstützt, darunter Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB und VPBank, sowie Wallets wie MoMo und ZaloPay.',
+            ],
+            [
+                'question' => 'Läuft ein dynamischer QR-Code ab?',
+                'answer' => 'Nein. „Dynamisch“ bedeutet hier nur, dass der Code den Betrag enthält, nicht dass er online gespeichert wird. Alle Angaben stecken im Code selbst, er funktioniert also, solange das Konto besteht.',
+            ],
+            [
+                'question' => 'Warum werden die Akzente aus meinem Verwendungszweck entfernt?',
+                'answer' => 'Banken akzeptieren im Verwendungszweck nur Buchstaben ohne Akzente, Ziffern und Leerzeichen. Aus „Thanh toán“ wird deshalb „Thanh toan“. Der Verwendungszweck darf bis zu 50 Zeichen lang sein.',
+            ],
+            [
+                'question' => 'Muss ich den Namen des Kontoinhabers eingeben?',
+                'answer' => 'Nein. Die Banking-App des Zahlers ruft den Namen anhand von Bank und Kontonummer ab und zeigt ihn vor der Bestätigung der Überweisung an, sodass der Zahler ihn prüfen kann.',
+            ],
+            [
+                'question' => 'Werden meine Bankdaten irgendwohin gesendet?',
+                'answer' => 'Nein. Der QR-Code wird in Ihrem Browser erstellt, Kontonummer, Betrag und Verwendungszweck gelangen nie auf unsere Server.',
+            ],
+        ],
+        'labels' => [
+            'any_amount' => 'Betrag wird vom Zahler eingegeben',
+            'invalid_account' => 'Geben Sie eine gültige Kontonummer ein: bis zu 19 Buchstaben oder Ziffern.',
+            'invalid_bank' => 'Wählen Sie eine Bank aus der Liste.',
+            'invalid_amount' => 'Geben Sie für einen dynamischen QR-Code einen Betrag ein oder wählen Sie „Statisch“, damit der Zahler den Betrag selbst eingibt.',
+            'note_too_long' => 'Der Verwendungszweck darf höchstens :max Zeichen lang sein.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Zahl in Worte',
         'title' => 'Zahlen in Worte umwandeln – online',

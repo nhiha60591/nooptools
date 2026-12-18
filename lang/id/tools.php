@@ -636,6 +636,88 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Pembuat Kode QR',
+        'title' => 'Pembuat Kode QR Gratis - Buat Kode QR dalam SVG atau PNG',
+        'description' => 'Ubah tautan, teks, login Wi-Fi, atau kartu kontak menjadi kode QR. Pilih warna, ukuran, dan koreksi kesalahan, lalu unduh sebagai SVG atau PNG. Tanpa daftar, tanpa tanda air.',
+        'faq' => [
+            [
+                'question' => 'Apakah kode QR ini bisa kedaluwarsa?',
+                'answer' => 'Tidak. Teks disimpan di dalam kode QR itu sendiri, bukan di server, sehingga kode tetap berfungsi selama isinya masih valid. Tidak ada pengalihan pelacakan yang bisa dimatikan.',
+            ],
+            [
+                'question' => 'Sebaiknya unduh SVG atau PNG?',
+                'answer' => 'SVG adalah gambar vektor yang tetap tajam di ukuran berapa pun, jadi paling cocok untuk cetak dan alat desain. PNG adalah gambar piksel yang bisa dipakai di mana saja, seperti di dokumen, chat, dan situs web.',
+            ],
+            [
+                'question' => 'Tingkat koreksi kesalahan mana yang sebaiknya dipilih?',
+                'answer' => 'Sedang cocok untuk sebagian besar keperluan. Pilih Tinggi jika kode akan dicetak kecil, mungkin kotor, atau akan ditumpuk logo. Rendah menghasilkan kode terkecil untuk teks panjang yang ditampilkan di layar.',
+            ],
+            [
+                'question' => 'Berapa banyak teks yang muat dalam kode QR?',
+                'answer' => 'Hingga 2.953 byte teks pada tingkat Rendah, atau 7.089 digit. Makin banyak isinya, makin padat kodenya dan makin sulit dipindai, jadi buatlah tautan sesingkat mungkin.',
+            ],
+            [
+                'question' => 'Bisakah saya mengubah warnanya?',
+                'answer' => 'Bisa. Masukkan warna HEX apa pun, tetapi pertahankan kode berwarna gelap di atas latar terang dengan kontras yang kuat. Banyak pemindai tidak bisa membaca kode terang di atas latar gelap.',
+            ],
+            [
+                'question' => 'Apakah teks saya dikirim ke suatu tempat?',
+                'answer' => 'Tidak. Kode QR dibuat di browser Anda, sehingga teks, termasuk kata sandi Wi-Fi, tidak pernah sampai ke server kami.',
+            ],
+            [
+                'question' => 'Bisakah saya menambahkan logo saya?',
+                'answer' => 'Bisa. Klik Buka file di samping Logo lalu pilih gambar. Logo akan ditempatkan di tengah kode, dan kode beralih ke koreksi kesalahan Tinggi agar tetap bisa dipindai. Pertahankan ukuran logo maksimal 30%, lalu uji kode dengan ponsel Anda.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versi :version · :modules × :modules modul',
+            'too_long' => 'Teks ini terlalu panjang untuk kode QR. Pada tingkat koreksi kesalahan ini batasnya adalah :limit byte. Persingkat teks atau pilih tingkat yang lebih rendah.',
+            'invalid_color' => '":value" bukan warna yang valid. Gunakan kode HEX seperti #000000.',
+            'logo_level' => 'Koreksi kesalahan tinggi (logo)',
+            'invalid_logo' => 'Logo harus berupa file gambar, seperti PNG, JPG, atau SVG.',
+        ],
+    ],
+
+    'vietqr-generator' => [
+        'name' => 'Pembuat VietQR',
+        'title' => 'Pembuat VietQR - Buat Kode QR Transfer Bank (Statis atau Dinamis)',
+        'description' => 'Buat kode QR transfer bank VietQR yang bisa dipindai oleh semua aplikasi perbankan di Vietnam. Pilih bank, masukkan nomor rekening, lalu tambahkan jumlah dan catatan transfer untuk kode QR dinamis.',
+        'faq' => [
+            [
+                'question' => 'Apa perbedaan antara kode QR statis dan dinamis?',
+                'answer' => 'Kode QR statis hanya berisi bank dan nomor rekening Anda, sehingga pembayar mengetik sendiri jumlahnya. Cetak sekali dan pakai untuk setiap pembayaran. Kode QR dinamis juga berisi jumlah, sehingga pembayar tinggal mengonfirmasi transfer. Buat kode baru untuk setiap pesanan atau faktur.',
+            ],
+            [
+                'question' => 'Aplikasi apa saja yang bisa memindainya?',
+                'answer' => 'Semua aplikasi perbankan di Vietnam yang mendukung transfer NAPAS 247, termasuk Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB, dan VPBank, serta dompet digital seperti MoMo dan ZaloPay.',
+            ],
+            [
+                'question' => 'Apakah kode QR dinamis kedaluwarsa?',
+                'answer' => 'Tidak. "Dinamis" di sini berarti kode tersebut menyertakan jumlah, bukan disimpan secara online. Semua detail ada di dalam kode itu sendiri, jadi kode tetap berfungsi selama rekening masih aktif.',
+            ],
+            [
+                'question' => 'Mengapa tanda aksen pada catatan transfer saya dihapus?',
+                'answer' => 'Bank hanya menerima huruf tanpa aksen, angka, dan spasi pada catatan transfer, sehingga "Thanh toán" menjadi "Thanh toan". Catatan dapat berisi hingga 50 karakter.',
+            ],
+            [
+                'question' => 'Apakah saya perlu memasukkan nama pemilik rekening?',
+                'answer' => 'Tidak. Aplikasi perbankan pembayar akan mencari nama tersebut berdasarkan bank dan nomor rekening, lalu menampilkannya sebelum transfer dikonfirmasi, sehingga pembayar bisa memeriksanya.',
+            ],
+            [
+                'question' => 'Apakah informasi bank saya dikirim ke suatu tempat?',
+                'answer' => 'Tidak. Kode QR dibuat di browser Anda, jadi nomor rekening, jumlah, dan catatan Anda tidak pernah sampai ke server kami.',
+            ],
+        ],
+        'labels' => [
+            'any_amount' => 'Jumlah diisi oleh pembayar',
+            'invalid_account' => 'Masukkan nomor rekening yang valid: maksimal 19 huruf atau angka.',
+            'invalid_bank' => 'Pilih bank dari daftar.',
+            'invalid_amount' => 'Masukkan jumlah untuk kode QR dinamis, atau pilih Statis agar pembayar yang mengisinya.',
+            'note_too_long' => 'Catatan transfer maksimal :max karakter.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Angka ke Kata',
         'title' => 'Konverter Angka ke Kata Online',

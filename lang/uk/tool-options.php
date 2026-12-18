@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Алгоритм',
 
+    'error_correction' => 'Корекція помилок',
+
+    'size' => 'Розмір (px)',
+
+    'margin' => 'Відступ',
+
+    'foreground' => 'Колір',
+
+    'background' => 'Фон',
+
+    'dot_style' => 'Точки',
+
+    'corner_style' => 'Кути',
+
+    'corner_dot_style' => 'Точки в кутах',
+
+    'transparent' => 'Прозорий фон',
+
+    'logo' => 'Логотип',
+
+    'logo_size' => 'Розмір логотипа (%)',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Мінімізувати',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Квартиль',
+        'square' => 'Квадрат',
+        'rounded' => 'Закруглені',
+        'dots' => 'Точки',
+        'circle' => 'Коло',
     ],
 ];

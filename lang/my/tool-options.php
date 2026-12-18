@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'အယ်လ်ဂိုရီသမ်',
 
+    'error_correction' => 'အမှားပြင်ဆင်မှု',
+
+    'size' => 'အရွယ်အစား (px)',
+
+    'margin' => 'အနား',
+
+    'foreground' => 'အရောင်',
+
+    'background' => 'နောက်ခံ',
+
+    'dot_style' => 'အစက်များ',
+
+    'corner_style' => 'ထောင့်များ',
+
+    'corner_dot_style' => 'ထောင့်အစက်များ',
+
+    'transparent' => 'ဖောက်ထွင်းမြင်ရသော နောက်ခံ',
+
+    'logo' => 'လိုဂို',
+
+    'logo_size' => 'လိုဂို အရွယ်အစား (%)',
+
     'choices' => [
         'format' => 'ဖော်မတ်',
         'minify' => 'ချုံ့ရန်',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'စတုရန်း',
+        'rounded' => 'အဝိုင်းထောင့်',
+        'dots' => 'အစက်များ',
+        'circle' => 'စက်ဝိုင်း',
     ],
 ];

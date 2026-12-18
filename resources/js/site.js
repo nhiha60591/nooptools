@@ -165,6 +165,17 @@ function toolWorkspace(config) {
             }
         },
 
+        /** Read an image picked for an option (e.g. a QR code logo) into the option as a data URL. */
+        async readOptionImage(key, event) {
+            const file = event.target.files?.[0];
+
+            if (file) {
+                this.options[key] = await readAsDataUrl(file);
+            }
+
+            event.target.value = '';
+        },
+
         clear() {
             this.input = '';
             this.fileName = '';

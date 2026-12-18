@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR-codegenerator',
+        'title' => 'Gratis QR-codegenerator - Maak QR-codes als SVG of PNG',
+        'description' => 'Zet een link, tekst, wifi-login of contactkaart om in een QR-code. Kies de kleuren, het formaat en de foutcorrectie en download de code als SVG of PNG. Zonder account, zonder watermerk.',
+        'faq' => [
+            [
+                'question' => 'Verlopen deze QR-codes?',
+                'answer' => 'Nee. De tekst wordt in de QR-code zelf opgeslagen, niet op een server, dus de code werkt zolang de inhoud geldig is. Er is geen tracking-redirect die kan worden uitgeschakeld.',
+            ],
+            [
+                'question' => 'Moet ik SVG of PNG downloaden?',
+                'answer' => 'SVG is een vectorafbeelding die op elk formaat scherp blijft en is daarom het beste voor drukwerk en ontwerptools. PNG is een pixelafbeelding die overal werkt, zoals in documenten, chats en websites.',
+            ],
+            [
+                'question' => 'Welk foutcorrectieniveau moet ik kiezen?',
+                'answer' => 'Gemiddeld past bij de meeste toepassingen. Kies Hoog als de code klein wordt afgedrukt, vuil kan worden of een logo erop krijgt. Laag levert de kleinste code op voor lange tekst die op een scherm wordt getoond.',
+            ],
+            [
+                'question' => 'Hoeveel tekst past er in een QR-code?',
+                'answer' => 'Maximaal 2.953 bytes aan tekst op niveau Laag, of 7.089 cijfers. Hoe meer je erin zet, hoe dichter de code en hoe moeilijker te scannen, dus houd links kort.',
+            ],
+            [
+                'question' => 'Kan ik de kleuren aanpassen?',
+                'answer' => 'Ja. Voer willekeurige HEX-kleuren in, maar houd de code donker op een lichte achtergrond met veel contrast. Veel scanners kunnen lichte codes op een donkere achtergrond niet lezen.',
+            ],
+            [
+                'question' => 'Wordt mijn tekst ergens naartoe gestuurd?',
+                'answer' => 'Nee. De QR-code wordt in je browser gemaakt, dus de tekst, inclusief wifi-wachtwoorden, komt nooit op onze servers terecht.',
+            ],
+            [
+                'question' => 'Kan ik mijn logo toevoegen?',
+                'answer' => 'Ja. Klik naast Logo op Bestand openen en kies een afbeelding. Deze wordt in het midden van de code geplaatst en de code schakelt over naar Hoge foutcorrectie, zodat hij nog steeds scant. Houd het logo op maximaal 30% van de code en test de code met je telefoon.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versie :version · :modules × :modules modules',
+            'too_long' => 'Deze tekst is te lang voor een QR-code. Bij dit foutcorrectieniveau is de limiet :limit bytes. Kort de tekst in of kies een lager niveau.',
+            'invalid_color' => '":value" is geen geldige kleur. Gebruik een HEX-code zoals #000000.',
+            'logo_level' => 'Hoge foutcorrectie (logo)',
+            'invalid_logo' => 'Het logo moet een afbeeldingsbestand zijn, zoals PNG, JPG of SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Getal naar woorden',
         'title' => 'Getal naar woorden omzetter online',

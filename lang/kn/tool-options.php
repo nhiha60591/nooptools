@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'ಅಲ್ಗಾರಿದಮ್',
 
+    'error_correction' => 'ದೋಷ ತಿದ್ದುಪಡಿ',
+
+    'size' => 'ಗಾತ್ರ (px)',
+
+    'margin' => 'ಅಂಚು',
+
+    'foreground' => 'ಬಣ್ಣ',
+
+    'background' => 'ಹಿನ್ನೆಲೆ',
+
+    'dot_style' => 'ಚುಕ್ಕೆಗಳು',
+
+    'corner_style' => 'ಮೂಲೆಗಳು',
+
+    'corner_dot_style' => 'ಮೂಲೆಯ ಚುಕ್ಕೆಗಳು',
+
+    'transparent' => 'ಪಾರದರ್ಶಕ ಹಿನ್ನೆಲೆ',
+
+    'logo' => 'ಲೋಗೋ',
+
+    'logo_size' => 'ಲೋಗೋ ಗಾತ್ರ (%)',
+
     'choices' => [
         'format' => 'ಫಾರ್ಮ್ಯಾಟ್',
         'minify' => 'ಕಡಿಮೆಗೊಳಿಸಿ (Minify)',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'ಕ್ವಾರ್ಟೈಲ್',
+        'square' => 'ಚೌಕ',
+        'rounded' => 'ದುಂಡಾದ',
+        'dots' => 'ಚುಕ್ಕೆಗಳು',
+        'circle' => 'ವೃತ್ತ',
     ],
 ];

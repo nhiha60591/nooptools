@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'ក្បួនដោះស្រាយ',
 
+    'error_correction' => 'ការកែកំហុស',
+
+    'size' => 'ទំហំ (px)',
+
+    'margin' => 'រឹម',
+
+    'foreground' => 'ពណ៌',
+
+    'background' => 'ផ្ទៃខាងក្រោយ',
+
+    'dot_style' => 'ចំណុច',
+
+    'corner_style' => 'ជ្រុង',
+
+    'corner_dot_style' => 'ចំណុចជ្រុង',
+
+    'transparent' => 'ផ្ទៃខាងក្រោយថ្លា',
+
+    'logo' => 'ឡូហ្គោ',
+
+    'logo_size' => 'ទំហំឡូហ្គោ (%)',
+
     'choices' => [
         'format' => 'ទម្រង់',
         'minify' => 'បីបត់ (Minify)',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'ការ៉េ',
+        'rounded' => 'ជ្រុងមូល',
+        'dots' => 'ចំណុច',
+        'circle' => 'រង្វង់',
     ],
 ];

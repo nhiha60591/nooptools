@@ -385,6 +385,45 @@ return [
             'sample' => "JBSWY3DPEHPK3PXP\notpauth://totp/Example:ada@example.com?secret=KRSXG5CTMVRXEZLUKN2XAZLSKNSWG4TFOQ&issuer=Example",
         ],
 
+        'qr-code-generator' => [
+            'category' => 'generators',
+            'preview' => 'image-output',
+            'options' => [
+                'format' => ['type' => 'select', 'choices' => ['svg', 'png'], 'default' => 'svg'],
+                'error_correction' => ['type' => 'select', 'choices' => ['low', 'medium', 'quartile', 'high'], 'default' => 'medium'],
+                'size' => ['type' => 'number', 'min' => 64, 'max' => 4096, 'step' => 64, 'default' => 512],
+                'margin' => ['type' => 'number', 'min' => 0, 'max' => 20, 'default' => 4],
+                'dot_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'dots'], 'default' => 'square'],
+                'corner_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'circle'], 'default' => 'square'],
+                'corner_dot_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'circle'], 'default' => 'square'],
+                'foreground' => ['type' => 'color', 'default' => '#000000'],
+                'background' => ['type' => 'color', 'default' => '#ffffff'],
+                'transparent' => ['type' => 'toggle', 'default' => false],
+                'logo' => ['type' => 'image', 'default' => ''],
+                'logo_size' => ['type' => 'number', 'min' => 10, 'max' => 30, 'step' => 2, 'default' => 22],
+            ],
+            'sample' => 'https://example.com',
+        ],
+
+        'vietqr-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'preview' => 'image-output',
+            'options' => [
+                'bank' => ['type' => 'select', 'choices' => ['Vietcombank', 'VietinBank', 'BIDV', 'Agribank', 'MBBank', 'Techcombank', 'ACB', 'VPBank', 'TPBank', 'Sacombank', 'HDBank', 'VIB', 'SHB', 'Eximbank', 'MSB', 'OCB', 'LPBank', 'SeABank', 'VietCapitalBank', 'SCB', 'ABBANK', 'BacABank', 'NamABank', 'PVcomBank', 'PVcomBank Pay', 'VietABank', 'VietBank', 'NCB', 'PGBank', 'BaoVietBank', 'KienLongBank', 'SaigonBank', 'MBV', 'COOPBANK', 'CBBank', 'CAKE', 'Ubank', 'Timo', 'MoMo', 'ZaloPay', 'ShinhanBank', 'Woori', 'IndovinaBank', 'CIMB', 'KBank', 'KookminHN', 'KookminHCM'], 'default' => 'Vietcombank'],
+                'account' => ['type' => 'text', 'default' => ''],
+                'type' => ['type' => 'select', 'choices' => ['static', 'dynamic'], 'default' => 'dynamic'],
+                'amount' => ['type' => 'number', 'min' => 0, 'max' => 9999999999999, 'step' => 1000, 'default' => 0],
+                'note' => ['type' => 'text', 'default' => ''],
+                'format' => ['type' => 'select', 'choices' => ['svg', 'png'], 'default' => 'svg'],
+                'size' => ['type' => 'number', 'min' => 64, 'max' => 4096, 'step' => 64, 'default' => 512],
+                'dot_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'dots'], 'default' => 'square'],
+                'corner_style' => ['type' => 'select', 'choices' => ['square', 'rounded', 'circle'], 'default' => 'square'],
+                'foreground' => ['type' => 'color', 'default' => '#000000'],
+            ],
+            'sample' => null,
+        ],
+
         'number-to-words' => [
             'category' => 'text',
             'options' => [

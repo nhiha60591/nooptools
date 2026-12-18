@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR Kod Generatoru',
+        'title' => 'Pulsuz QR Kod Generatoru - QR kodları SVG və ya PNG formatında yaradın',
+        'description' => 'Linki, mətni, Wi-Fi giriş məlumatını və ya kontakt kartını QR koda çevirin. Rəngləri, ölçünü və xəta korreksiyasını seçin, sonra SVG və ya PNG kimi yükləyin. Qeydiyyat və su nişanı yoxdur.',
+        'faq' => [
+            [
+                'question' => 'Bu QR kodların vaxtı bitirmi?',
+                'answer' => 'Xeyr. Mətn serverdə deyil, QR kodun özündə saxlanılır, ona görə də məzmun etibarlı olduğu müddətcə işləyir. Söndürülə biləcək izləmə yönləndirməsi yoxdur.',
+            ],
+            [
+                'question' => 'SVG yoxsa PNG yükləməliyəm?',
+                'answer' => 'SVG vektor təsvirdir və istənilən ölçüdə kəskin qalır, buna görə çap və dizayn alətləri üçün ən yaxşısıdır. PNG isə piksel təsvirdir və sənədlərdə, çatlarda və vebsaytlarda hər yerdə işləyir.',
+            ],
+            [
+                'question' => 'Hansı xəta korreksiyası səviyyəsini seçməliyəm?',
+                'answer' => 'Orta səviyyə əksər hallar üçün uyğundur. Kod kiçik çap olunacaqsa, çirklənə bilərsə və ya üzərinə loqo qoyulacaqsa, Yüksək səviyyəni seçin. Aşağı səviyyə ekranda göstərilən uzun mətn üçün ən kiçik kodu yaradır.',
+            ],
+            [
+                'question' => 'QR koda nə qədər mətn sığır?',
+                'answer' => 'Aşağı səviyyədə 2 953 bayta qədər mətn və ya 7 089 rəqəm. Nə qədər çox məlumat qoysanız, kod bir o qədər sıx və skan etmək bir o qədər çətin olur, ona görə də linkləri qısa saxlayın.',
+            ],
+            [
+                'question' => 'Rəngləri dəyişə bilərəm?',
+                'answer' => 'Bəli. İstənilən HEX rəngini daxil edin, lakin kodu açıq fonda tünd və güclü kontrastla saxlayın. Bir çox skanerlər tünd fonda açıq kodları oxuya bilmir.',
+            ],
+            [
+                'question' => 'Mətnim haradasa göndərilir?',
+                'answer' => 'Xeyr. QR kod brauzerinizdə yaradılır, ona görə də mətn, o cümlədən Wi-Fi parolları, heç vaxt serverlərimizə çatmır.',
+            ],
+            [
+                'question' => 'Loqomu əlavə edə bilərəm?',
+                'answer' => 'Bəli. Loqo yanındakı "Fayl aç" düyməsinə klikləyin və şəkil seçin. Şəkil kodun ortasına yerləşdirilir və kod yenə də oxunsun deyə Yüksək xəta düzəlişi səviyyəsinə keçir. Loqonun ölçüsünü 30% və ya daha az saxlayın və kodu telefonunuzla yoxlayın.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versiya :version · :modules × :modules modul',
+            'too_long' => 'Bu mətn QR kod üçün çox uzundur. Bu xəta korreksiyası səviyyəsində limit :limit baytdır. Mətni qısaldın və ya daha aşağı səviyyə seçin.',
+            'invalid_color' => '":value" düzgün rəng deyil. #000000 kimi HEX kodundan istifadə edin.',
+            'logo_level' => 'Yüksək xəta düzəlişi (loqo)',
+            'invalid_logo' => 'Loqo PNG, JPG və ya SVG kimi şəkil faylı olmalıdır.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Rəqəmi Sözlə Yazmaq',
         'title' => 'Onlayn Rəqəmi Sözə Çevirmə Aləti',

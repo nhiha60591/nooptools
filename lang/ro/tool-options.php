@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritm',
 
+    'error_correction' => 'Corecția erorilor',
+
+    'size' => 'Dimensiune (px)',
+
+    'margin' => 'Margine',
+
+    'foreground' => 'Culoare',
+
+    'background' => 'Fundal',
+
+    'dot_style' => 'Puncte',
+
+    'corner_style' => 'Colțuri',
+
+    'corner_dot_style' => 'Puncte de colț',
+
+    'transparent' => 'Fundal transparent',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Dimensiune logo (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifică',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartilă',
+        'square' => 'Pătrat',
+        'rounded' => 'Rotunjit',
+        'dots' => 'Puncte',
+        'circle' => 'Cerc',
     ],
 ];

@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR Kod Oluşturucu',
+        'title' => 'Ücretsiz QR Kod Oluşturucu - SVG veya PNG Olarak QR Kod Oluşturun',
+        'description' => 'Bir bağlantıyı, metni, Wi-Fi giriş bilgilerini veya kartvizit bilgisini QR koduna dönüştürün. Renkleri, boyutu ve hata düzeltme seviyesini seçin, ardından SVG veya PNG olarak indirin. Üyelik yok, filigran yok.',
+        'faq' => [
+            [
+                'question' => 'Bu QR kodlarının süresi dolar mı?',
+                'answer' => 'Hayır. Metin bir sunucuda değil, doğrudan QR kodun içinde saklanır; bu yüzden içerik geçerli olduğu sürece çalışır. Kapatılabilecek bir takip yönlendirmesi yoktur.',
+            ],
+            [
+                'question' => 'SVG mi PNG mi indirmeliyim?',
+                'answer' => 'SVG, her boyutta keskin kalan bir vektör görüntüdür; baskı ve tasarım araçları için en iyisidir. PNG ise belgeler, sohbetler ve web siteleri gibi her yerde çalışan bir piksel görüntüsüdür.',
+            ],
+            [
+                'question' => 'Hangi hata düzeltme seviyesini seçmeliyim?',
+                'answer' => 'Orta seviye çoğu kullanım için uygundur. Kod küçük basılacaksa, kirlenebilecekse veya üzerine logo konacaksa Yüksek\'i seçin. Düşük seviye, ekranda gösterilecek uzun metinler için en küçük kodu üretir.',
+            ],
+            [
+                'question' => 'Bir QR koduna ne kadar metin sığar?',
+                'answer' => 'Düşük seviyede en fazla 2.953 bayt metin veya 7.089 rakam sığar. Ne kadar çok veri eklerseniz kod o kadar yoğunlaşır ve taranması zorlaşır, bu yüzden bağlantıları kısa tutun.',
+            ],
+            [
+                'question' => 'Renkleri değiştirebilir miyim?',
+                'answer' => 'Evet. Herhangi bir HEX renk girebilirsiniz, ancak kodu açık renk bir arka plan üzerinde koyu ve güçlü bir kontrastla tutun. Birçok tarayıcı, koyu arka plandaki açık renkli kodları okuyamaz.',
+            ],
+            [
+                'question' => 'Metnim bir yere gönderiliyor mu?',
+                'answer' => 'Hayır. QR kod tarayıcınızda oluşturulur; bu nedenle Wi-Fi parolaları dahil metin hiçbir zaman sunucularımıza ulaşmaz.',
+            ],
+            [
+                'question' => 'Logomu ekleyebilir miyim?',
+                'answer' => 'Evet. Logo yanındaki Dosya aç düğmesine tıklayın ve bir görsel seçin. Görsel kodun ortasına yerleştirilir ve kod, taranabilir kalması için Yüksek hata düzeltme seviyesine geçer. Logo boyutunu %30 veya altında tutun ve kodu telefonunuzla test edin.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Sürüm :version · :modules × :modules modül',
+            'too_long' => 'Bu metin bir QR kodu için çok uzun. Bu hata düzeltme seviyesinde sınır :limit bayttır. Metni kısaltın veya daha düşük bir seviye seçin.',
+            'invalid_color' => '":value" geçerli bir renk değil. #000000 gibi bir HEX kodu kullanın.',
+            'logo_level' => 'Yüksek hata düzeltme (logo)',
+            'invalid_logo' => 'Logo; PNG, JPG veya SVG gibi bir görsel dosyası olmalıdır.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Sayıyı Yazıya Çevir',
         'title' => 'Çevrimiçi Sayıyı Yazıya Çevirme Aracı',

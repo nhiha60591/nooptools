@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Generator de coduri QR',
+        'title' => 'Generator gratuit de coduri QR - Creează coduri QR în format SVG sau PNG',
+        'description' => 'Transformă un link, un text, datele unei rețele Wi-Fi sau o carte de vizită într-un cod QR. Alege culorile, dimensiunea și corecția erorilor, apoi descarcă codul în format SVG sau PNG. Fără înregistrare, fără filigran.',
+        'faq' => [
+            [
+                'question' => 'Codurile QR expiră?',
+                'answer' => 'Nu. Textul este stocat chiar în codul QR, nu pe un server, așa că funcționează atât timp cât conținutul este valid. Nu există nicio redirecționare de urmărire care să poată fi dezactivată.',
+            ],
+            [
+                'question' => 'Să descarc SVG sau PNG?',
+                'answer' => 'SVG este o imagine vectorială care rămâne clară la orice dimensiune, deci este ideală pentru tipar și pentru programele de design. PNG este o imagine formată din pixeli, care funcționează peste tot, de exemplu în documente, în chaturi și pe site-uri web.',
+            ],
+            [
+                'question' => 'Ce nivel de corecție a erorilor să aleg?',
+                'answer' => 'Nivelul Mediu se potrivește în majoritatea cazurilor. Alege Ridicat dacă codul va fi tipărit mic, se poate murdări sau va avea un logo deasupra. Nivelul Scăzut produce cel mai mic cod pentru texte lungi afișate pe ecran.',
+            ],
+            [
+                'question' => 'Cât text încape într-un cod QR?',
+                'answer' => 'Până la 2.953 de octeți de text la nivelul Scăzut sau 7.089 de cifre. Cu cât pui mai mult conținut, cu atât codul este mai dens și mai greu de scanat, așa că folosește linkuri scurte.',
+            ],
+            [
+                'question' => 'Pot schimba culorile?',
+                'answer' => 'Da. Introdu orice culori HEX, dar păstrează codul închis la culoare pe un fundal deschis, cu contrast puternic. Multe scanere nu pot citi coduri deschise pe fundal închis.',
+            ],
+            [
+                'question' => 'Se trimite textul meu undeva?',
+                'answer' => 'Nu. Codul QR este creat în browserul tău, așa că textul, inclusiv parolele Wi-Fi, nu ajunge niciodată pe serverele noastre.',
+            ],
+            [
+                'question' => 'Pot adăuga logoul meu?',
+                'answer' => 'Da. Fă clic pe Deschide fișier lângă Logo și alege o imagine. Aceasta este plasată în mijlocul codului, iar codul trece la corecția de erori Ridicată, astfel încât să poată fi scanat în continuare. Păstrează dimensiunea logoului la 30% sau mai puțin și testează codul cu telefonul.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versiunea :version · :modules × :modules module',
+            'too_long' => 'Textul este prea lung pentru un cod QR. La acest nivel de corecție a erorilor limita este de :limit octeți. Scurtează textul sau alege un nivel mai scăzut.',
+            'invalid_color' => '„:value” nu este o culoare validă. Folosește un cod HEX, de exemplu #000000.',
+            'logo_level' => 'Corecție de erori ridicată (logo)',
+            'invalid_logo' => 'Logoul trebuie să fie un fișier imagine, de exemplu PNG, JPG sau SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numere în cuvinte',
         'title' => 'Convertor online de numere în cuvinte',

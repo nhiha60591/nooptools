@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Alqoritm',
 
+    'error_correction' => 'Xətaların düzəldilməsi',
+
+    'size' => 'Ölçü (px)',
+
+    'margin' => 'Kənar boşluq',
+
+    'foreground' => 'Rəng',
+
+    'background' => 'Fon',
+
+    'dot_style' => 'Nöqtələr',
+
+    'corner_style' => 'Künclər',
+
+    'corner_dot_style' => 'Künc nöqtələri',
+
+    'transparent' => 'Şəffaf fon',
+
+    'logo' => 'Loqo',
+
+    'logo_size' => 'Loqo ölçüsü (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Sıxılmış',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kvartil',
+        'square' => 'Kvadrat',
+        'rounded' => 'Yuvarlaqlaşdırılmış',
+        'dots' => 'Nöqtələr',
+        'circle' => 'Dairə',
     ],
 ];

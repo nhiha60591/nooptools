@@ -111,6 +111,28 @@ return [
 
     'algorithm' => '알고리즘',
 
+    'error_correction' => '오류 정정',
+
+    'size' => '크기(px)',
+
+    'margin' => '여백',
+
+    'foreground' => '색상',
+
+    'background' => '배경',
+
+    'dot_style' => '점 모양',
+
+    'corner_style' => '모서리 모양',
+
+    'corner_dot_style' => '모서리 점 모양',
+
+    'transparent' => '투명 배경',
+
+    'logo' => '로고',
+
+    'logo_size' => '로고 크기(%)',
+
     'choices' => [
         'format' => '형식',
         'minify' => '압축',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => '쿼타일(Q)',
+        'square' => '사각형',
+        'rounded' => '둥근 모서리',
+        'dots' => '점',
+        'circle' => '원형',
     ],
 ];

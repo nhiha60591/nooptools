@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritma',
 
+    'error_correction' => 'Pembetulan ralat',
+
+    'size' => 'Saiz (px)',
+
+    'margin' => 'Margin',
+
+    'foreground' => 'Warna',
+
+    'background' => 'Latar belakang',
+
+    'dot_style' => 'Titik',
+
+    'corner_style' => 'Sudut',
+
+    'corner_dot_style' => 'Titik sudut',
+
+    'transparent' => 'Latar belakang lut sinar',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Saiz logo (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Kecilkan',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kuartil',
+        'square' => 'Segi empat sama',
+        'rounded' => 'Bulat bucu',
+        'dots' => 'Titik',
+        'circle' => 'Bulatan',
     ],
 ];

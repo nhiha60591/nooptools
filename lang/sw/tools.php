@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Kitengeneza Msimbo wa QR',
+        'title' => 'Kitengeneza Msimbo wa QR Bila Malipo - Tengeneza Misimbo ya QR kama SVG au PNG',
+        'description' => 'Geuza kiungo, maandishi, taarifa za kuingia kwenye Wi-Fi au kadi ya mawasiliano kuwa msimbo wa QR. Chagua rangi, ukubwa na kiwango cha usahihishaji wa makosa, kisha upakue kama SVG au PNG. Bila kujisajili, bila alama ya maji.',
+        'faq' => [
+            [
+                'question' => 'Je, misimbo hii ya QR huisha muda wake?',
+                'answer' => 'Hapana. Maandishi huhifadhiwa ndani ya msimbo wa QR wenyewe, si kwenye seva, kwa hivyo hufanya kazi mradi maudhui yake yawe halali. Hakuna uelekezaji wa kufuatilia unaoweza kuzimwa.',
+            ],
+            [
+                'question' => 'Nipakue SVG au PNG?',
+                'answer' => 'SVG ni picha ya vekta inayobaki safi kwa ukubwa wowote, kwa hivyo inafaa zaidi kwa uchapishaji na zana za usanifu. PNG ni picha ya pikseli inayofanya kazi kila mahali, kama kwenye hati, mazungumzo na tovuti.',
+            ],
+            [
+                'question' => 'Nichague kiwango gani cha usahihishaji wa makosa?',
+                'answer' => 'Wastani unafaa kwa matumizi mengi. Chagua Juu ikiwa msimbo utachapishwa mdogo, unaweza kuchafuka au utawekewa nembo juu yake. Chini hutengeneza msimbo mdogo zaidi kwa maandishi marefu yanayoonyeshwa kwenye skrini.',
+            ],
+            [
+                'question' => 'Maandishi kiasi gani yanaweza kutoshea kwenye msimbo wa QR?',
+                'answer' => 'Hadi baiti 2,953 za maandishi kwa kiwango cha Chini, au tarakimu 7,089. Kadiri unavyoweka vitu vingi, ndivyo msimbo unavyozidi kuwa mnene na kuwa mgumu kuskani, kwa hivyo weka viungo vifupi.',
+            ],
+            [
+                'question' => 'Je, naweza kubadilisha rangi?',
+                'answer' => 'Ndiyo. Weka rangi zozote za HEX, lakini hakikisha msimbo ni mweusi juu ya mandharinyuma nyepesi kwa utofautishaji mkubwa. Visomaji vingi haviwezi kusoma misimbo myepesi kwenye mandharinyuma nyeusi.',
+            ],
+            [
+                'question' => 'Je, maandishi yangu hutumwa mahali popote?',
+                'answer' => 'Hapana. Msimbo wa QR hutengenezwa kwenye kivinjari chako, kwa hivyo maandishi, ikiwemo nenosiri za Wi-Fi, hayafikii seva zetu kamwe.',
+            ],
+            [
+                'question' => 'Je, naweza kuongeza nembo yangu?',
+                'answer' => 'Ndiyo. Bofya Fungua faili karibu na Nembo kisha uchague picha. Itawekwa katikati ya msimbo, na msimbo hubadilika kuwa Usahihishaji wa makosa wa Juu ili uendelee kuskaniwa. Weka ukubwa wa nembo usizidi 30%, kisha jaribu msimbo kwa simu yako.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Toleo :version · moduli :modules × :modules',
+            'too_long' => 'Maandishi haya ni marefu mno kwa msimbo wa QR. Kwa kiwango hiki cha usahihishaji wa makosa kikomo ni baiti :limit. Fupisha maandishi au chagua kiwango cha chini.',
+            'invalid_color' => '":value" si rangi halali. Tumia msimbo wa HEX kama #000000.',
+            'logo_level' => 'Usahihishaji wa makosa wa juu (nembo)',
+            'invalid_logo' => 'Nembo lazima iwe faili ya picha, kama vile PNG, JPG au SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nambari kuwa Maneno',
         'title' => 'Kigeuzi cha Nambari kuwa Maneno Mtandaoni',

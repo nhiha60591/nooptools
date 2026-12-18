@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritmus',
 
+    'error_correction' => 'Korekce chyb',
+
+    'size' => 'Velikost (px)',
+
+    'margin' => 'Okraj',
+
+    'foreground' => 'Barva',
+
+    'background' => 'Pozadí',
+
+    'dot_style' => 'Tečky',
+
+    'corner_style' => 'Rohy',
+
+    'corner_dot_style' => 'Tečky v rozích',
+
+    'transparent' => 'Průhledné pozadí',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Velikost loga (%)',
+
     'choices' => [
         'format' => 'Formát',
         'minify' => 'Zmenšit (minify)',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kvartil',
+        'square' => 'Čtverec',
+        'rounded' => 'Zaoblené',
+        'dots' => 'Tečky',
+        'circle' => 'Kruh',
     ],
 ];

@@ -111,6 +111,36 @@ return [
 
     'algorithm' => 'Algoritmo',
 
+    'error_correction' => 'Corrección de errores',
+
+    'size' => 'Tamaño (px)',
+
+    'margin' => 'Margen',
+
+    'foreground' => 'Color',
+
+    'background' => 'Fondo',
+
+    'dot_style' => 'Puntos',
+
+    'corner_style' => 'Esquinas',
+
+    'corner_dot_style' => 'Puntos de las esquinas',
+
+    'transparent' => 'Fondo transparente',
+
+    'logo' => 'Logotipo',
+
+    'logo_size' => 'Tamaño del logotipo (%)',
+
+    'bank' => 'Banco',
+
+    'account' => 'Número de cuenta',
+
+    'amount' => 'Importe (VND)',
+
+    'note' => 'Concepto de la transferencia',
+
     'choices' => [
         'format' => 'Formatear',
         'minify' => 'Minificar',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Cuartil',
+        'square' => 'Cuadrado',
+        'rounded' => 'Redondeado',
+        'dots' => 'Puntos',
+        'circle' => 'Círculo',
+        'static' => 'Estático (el pagador introduce el importe)',
+        'dynamic' => 'Dinámico (con importe)',
     ],
 ];

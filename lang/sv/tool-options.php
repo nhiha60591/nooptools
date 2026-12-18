@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritm',
 
+    'error_correction' => 'Felkorrigering',
+
+    'size' => 'Storlek (px)',
+
+    'margin' => 'Marginal',
+
+    'foreground' => 'Färg',
+
+    'background' => 'Bakgrund',
+
+    'dot_style' => 'Prickar',
+
+    'corner_style' => 'Hörn',
+
+    'corner_dot_style' => 'Hörnprickar',
+
+    'transparent' => 'Genomskinlig bakgrund',
+
+    'logo' => 'Logotyp',
+
+    'logo_size' => 'Logotypstorlek (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifiera',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kvartil',
+        'square' => 'Fyrkantig',
+        'rounded' => 'Rundad',
+        'dots' => 'Prickar',
+        'circle' => 'Cirkel',
     ],
 ];

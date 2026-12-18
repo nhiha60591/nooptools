@@ -111,6 +111,36 @@ return [
 
     'algorithm' => 'Algoritma',
 
+    'error_correction' => 'Koreksi kesalahan',
+
+    'size' => 'Ukuran (px)',
+
+    'margin' => 'Margin',
+
+    'foreground' => 'Warna',
+
+    'background' => 'Latar belakang',
+
+    'dot_style' => 'Titik',
+
+    'corner_style' => 'Sudut',
+
+    'corner_dot_style' => 'Titik sudut',
+
+    'transparent' => 'Latar belakang transparan',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Ukuran logo (%)',
+
+    'bank' => 'Bank',
+
+    'account' => 'Nomor rekening',
+
+    'amount' => 'Jumlah (VND)',
+
+    'note' => 'Catatan transfer',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minify',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kuartil',
+        'square' => 'Persegi',
+        'rounded' => 'Membulat',
+        'dots' => 'Titik',
+        'circle' => 'Lingkaran',
+        'static' => 'Statis (pembayar mengisi jumlah)',
+        'dynamic' => 'Dinamis (dengan jumlah)',
     ],
 ];

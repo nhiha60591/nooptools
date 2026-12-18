@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritm',
 
+    'error_correction' => 'Xatolarni tuzatish',
+
+    'size' => 'Oʻlcham (px)',
+
+    'margin' => 'Chekka',
+
+    'foreground' => 'Rang',
+
+    'background' => 'Fon',
+
+    'dot_style' => 'Nuqtalar',
+
+    'corner_style' => 'Burchaklar',
+
+    'corner_dot_style' => 'Burchak nuqtalari',
+
+    'transparent' => 'Shaffof fon',
+
+    'logo' => 'Logotip',
+
+    'logo_size' => 'Logotip o‘lchami (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Minifikatsiya',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kvartil',
+        'square' => 'Kvadrat',
+        'rounded' => 'Yumaloqlangan',
+        'dots' => 'Nuqtalar',
+        'circle' => 'Doira',
     ],
 ];

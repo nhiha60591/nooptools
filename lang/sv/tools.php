@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR-kodsgenerator',
+        'title' => 'Gratis QR-kodsgenerator – skapa QR-koder som SVG eller PNG',
+        'description' => 'Förvandla en länk, text, Wi-Fi-inloggning eller kontaktkort till en QR-kod. Välj färger, storlek och felkorrigering och ladda sedan ner den som SVG eller PNG. Ingen registrering, ingen vattenstämpel.',
+        'faq' => [
+            [
+                'question' => 'Upphör de här QR-koderna att fungera?',
+                'answer' => 'Nej. Texten lagras i själva QR-koden, inte på en server, så den fungerar så länge innehållet är giltigt. Det finns ingen spårande omdirigering som kan stängas av.',
+            ],
+            [
+                'question' => 'Ska jag ladda ner SVG eller PNG?',
+                'answer' => 'SVG är en vektorbild som förblir skarp i alla storlekar, så den passar bäst för tryck och designverktyg. PNG är en pixelbild som fungerar överallt, till exempel i dokument, chattar och på webbplatser.',
+            ],
+            [
+                'question' => 'Vilken nivå av felkorrigering ska jag välja?',
+                'answer' => 'Medel passar de flesta ändamål. Välj Hög om koden ska skrivas ut i litet format, kan bli smutsig eller ska ha en logotyp över sig. Låg ger den minsta koden för lång text som visas på en skärm.',
+            ],
+            [
+                'question' => 'Hur mycket text ryms i en QR-kod?',
+                'answer' => 'Upp till 2 953 byte text på nivån Låg, eller 7 089 siffror. Ju mer du lägger in, desto tätare blir koden och desto svårare är den att skanna, så håll länkarna korta.',
+            ],
+            [
+                'question' => 'Kan jag ändra färgerna?',
+                'answer' => 'Ja. Ange valfria HEX-färger, men behåll en mörk kod mot en ljus bakgrund med stark kontrast. Många skannrar kan inte läsa ljusa koder på mörk bakgrund.',
+            ],
+            [
+                'question' => 'Skickas min text någonstans?',
+                'answer' => 'Nej. QR-koden skapas i din webbläsare, så texten, inklusive Wi-Fi-lösenord, når aldrig våra servrar.',
+            ],
+            [
+                'question' => 'Kan jag lägga till min logotyp?',
+                'answer' => 'Ja. Klicka på Öppna fil bredvid Logotyp och välj en bild. Den placeras i mitten av koden, och koden växlar till Hög felkorrigering så att den fortfarande går att skanna. Håll logotypens storlek på 30 % eller mindre och testa koden med din mobil.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Version :version · :modules × :modules moduler',
+            'too_long' => 'Texten är för lång för en QR-kod. På den här nivån av felkorrigering är gränsen :limit byte. Korta ned texten eller välj en lägre nivå.',
+            'invalid_color' => '":value" är inte en giltig färg. Använd en HEX-kod som #000000.',
+            'logo_level' => 'Hög felkorrigering (logotyp)',
+            'invalid_logo' => 'Logotypen måste vara en bildfil, till exempel PNG, JPG eller SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Siffror till ord',
         'title' => 'Omvandlare från siffror till ord online',

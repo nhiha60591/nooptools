@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algorithm',
 
+    'error_correction' => 'Pagwawasto ng error',
+
+    'size' => 'Laki (px)',
+
+    'margin' => 'Margin',
+
+    'foreground' => 'Kulay',
+
+    'background' => 'Background',
+
+    'dot_style' => 'Mga tuldok',
+
+    'corner_style' => 'Mga sulok',
+
+    'corner_dot_style' => 'Mga tuldok sa sulok',
+
+    'transparent' => 'Transparent na background',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Laki ng logo (%)',
+
     'choices' => [
         'format' => 'Format',
         'minify' => 'Paikliitin',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Parisukat',
+        'rounded' => 'Bilugan',
+        'dots' => 'Mga tuldok',
+        'circle' => 'Bilog',
     ],
 ];

@@ -147,3 +147,30 @@ it('shows 2FA codes as cards with a countdown instead of an output text area', f
         ->assertSee('Paste a 2FA secret key or otpauth:// link on the left to see its code.')
         ->assertDontSee('x-model="output"', escape: false);
 });
+
+it('shows the QR code in the output pane, with style, color and logo options', function () {
+    $this->get('/en/qr-code-generator')
+        ->assertOk()
+        ->assertSee('x-bind:src="preview?.src ?? \'\'"', escape: false)
+        ->assertDontSee('x-model="output"', escape: false)
+        ->assertSee('x-model.number="options.size" min="64" max="4096" step="64"', escape: false)
+        ->assertSee('type="color"', escape: false)
+        ->assertSee('x-model="options.foreground"', escape: false)
+        ->assertSee('x-model="options.background"', escape: false)
+        ->assertSee("readOptionImage('logo', \$event)", escape: false)
+        ->assertSeeInOrder(['Error correction', 'Low', 'Medium', 'Quartile', 'High'])
+        ->assertSeeInOrder(['Dots', 'Square', 'Rounded', 'Dots', 'Corners', 'Square', 'Rounded', 'Circle'])
+        ->assertSee('What you can put in a QR code');
+});
+
+it('shows the VietQR generator as bank, account, type, amount and note fields with the QR code in the output pane', function () {
+    $this->get('/en/vietqr-generator')
+        ->assertOk()
+        ->assertSee('<option value="Vietcombank">Vietcombank</option>', escape: false)
+        ->assertSee('x-model="options.account"', escape: false)
+        ->assertSee('x-model.number="options.amount" min="0" max="9999999999999" step="1000"', escape: false)
+        ->assertSee('x-model="options.note"', escape: false)
+        ->assertSeeInOrder(['Static (payer enters the amount)', 'Dynamic (with amount)'])
+        ->assertSee('x-bind:src="preview?.src ?? \'\'"', escape: false)
+        ->assertDontSee('id="tool-input"', escape: false);
+});

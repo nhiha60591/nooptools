@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'அல்காரிதம்',
 
+    'error_correction' => 'பிழை திருத்தம்',
+
+    'size' => 'அளவு (px)',
+
+    'margin' => 'ஓரம்',
+
+    'foreground' => 'நிறம்',
+
+    'background' => 'பின்னணி',
+
+    'dot_style' => 'புள்ளிகள்',
+
+    'corner_style' => 'மூலைகள்',
+
+    'corner_dot_style' => 'மூலைப் புள்ளிகள்',
+
+    'transparent' => 'ஒளிபுகும் பின்னணி',
+
+    'logo' => 'லோகோ',
+
+    'logo_size' => 'லோகோ அளவு (%)',
+
     'choices' => [
         'format' => 'வடிவம்',
         'minify' => 'சுருக்கு',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'குவார்டைல்',
+        'square' => 'சதுரம்',
+        'rounded' => 'வட்டமான முனைகள்',
+        'dots' => 'புள்ளிகள்',
+        'circle' => 'வட்டம்',
     ],
 ];

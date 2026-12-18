@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritme',
 
+    'error_correction' => 'Foutcorrectie',
+
+    'size' => 'Grootte (px)',
+
+    'margin' => 'Marge',
+
+    'foreground' => 'Kleur',
+
+    'background' => 'Achtergrond',
+
+    'dot_style' => 'Stippen',
+
+    'corner_style' => 'Hoeken',
+
+    'corner_dot_style' => 'Hoekstippen',
+
+    'transparent' => 'Transparante achtergrond',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Logogrootte (%)',
+
     'choices' => [
         'format' => 'Opmaak',
         'minify' => 'Minificeren',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kwartiel',
+        'square' => 'Vierkant',
+        'rounded' => 'Afgerond',
+        'dots' => 'Stippen',
+        'circle' => 'Cirkel',
     ],
 ];

@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Generatore di codici QR',
+        'title' => 'Generatore di codici QR gratis - Crea codici QR in SVG o PNG',
+        'description' => 'Trasforma un link, un testo, i dati di accesso a una rete Wi-Fi o un biglietto da visita in un codice QR. Scegli colori, dimensioni e correzione degli errori, poi scaricalo in SVG o PNG. Senza registrazione e senza filigrana.',
+        'faq' => [
+            [
+                'question' => 'Questi codici QR scadono?',
+                'answer' => 'No. Il testo è memorizzato nel codice QR stesso, non su un server, quindi funziona finché il contenuto è valido. Non c\'è nessun reindirizzamento con tracciamento che possa essere disattivato.',
+            ],
+            [
+                'question' => 'Devo scaricare SVG o PNG?',
+                'answer' => 'SVG è un\'immagine vettoriale che resta nitida a qualsiasi dimensione, quindi è ideale per la stampa e per i programmi di grafica. PNG è un\'immagine a pixel che funziona ovunque, ad esempio in documenti, chat e siti web.',
+            ],
+            [
+                'question' => 'Quale livello di correzione degli errori devo scegliere?',
+                'answer' => 'Medio va bene per la maggior parte degli usi. Scegli Alto se il codice sarà stampato in piccolo, rischia di sporcarsi o avrà un logo sopra. Basso genera il codice più piccolo per testi lunghi mostrati su uno schermo.',
+            ],
+            [
+                'question' => 'Quanto testo entra in un codice QR?',
+                'answer' => 'Fino a 2.953 byte di testo con il livello Basso, oppure 7.089 cifre. Più contenuto inserisci, più il codice diventa fitto e difficile da scansionare, quindi usa link brevi.',
+            ],
+            [
+                'question' => 'Posso cambiare i colori?',
+                'answer' => 'Sì. Inserisci qualsiasi colore HEX, ma mantieni il codice scuro su sfondo chiaro con un forte contrasto. Molti lettori non riescono a leggere codici chiari su sfondo scuro.',
+            ],
+            [
+                'question' => 'Il mio testo viene inviato da qualche parte?',
+                'answer' => 'No. Il codice QR viene creato nel tuo browser, quindi il testo, comprese le password Wi-Fi, non arriva mai ai nostri server.',
+            ],
+            [
+                'question' => 'Posso aggiungere il mio logo?',
+                'answer' => 'Sì. Fai clic su Apri file accanto a Logo e scegli un\'immagine. Viene posizionata al centro del codice e il codice passa alla correzione degli errori Alta, così può essere comunque scansionato. Mantieni la dimensione del logo al 30% o meno e prova il codice con il tuo smartphone.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versione :version · :modules × :modules moduli',
+            'too_long' => 'Questo testo è troppo lungo per un codice QR. Con questo livello di correzione degli errori il limite è di :limit byte. Accorcia il testo o scegli un livello più basso.',
+            'invalid_color' => '":value" non è un colore valido. Usa un codice HEX come #000000.',
+            'logo_level' => 'Correzione degli errori alta (logo)',
+            'invalid_logo' => 'Il logo deve essere un file immagine, ad esempio PNG, JPG o SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Numeri in lettere',
         'title' => 'Convertitore da numeri a lettere online',

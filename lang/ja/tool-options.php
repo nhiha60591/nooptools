@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'アルゴリズム',
 
+    'error_correction' => '誤り訂正',
+
+    'size' => 'サイズ(px)',
+
+    'margin' => '余白',
+
+    'foreground' => '色',
+
+    'background' => '背景',
+
+    'dot_style' => 'ドット',
+
+    'corner_style' => 'コーナー',
+
+    'corner_dot_style' => 'コーナードット',
+
+    'transparent' => '背景を透明にする',
+
+    'logo' => 'ロゴ',
+
+    'logo_size' => 'ロゴサイズ(%)',
+
     'choices' => [
         'format' => '整形',
         'minify' => '圧縮',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'クォータイル',
+        'square' => '四角',
+        'rounded' => '角丸',
+        'dots' => 'ドット',
+        'circle' => '円',
     ],
 ];

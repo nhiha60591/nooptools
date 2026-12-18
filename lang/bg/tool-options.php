@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Алгоритъм',
 
+    'error_correction' => 'Корекция на грешки',
+
+    'size' => 'Размер (px)',
+
+    'margin' => 'Поле',
+
+    'foreground' => 'Цвят',
+
+    'background' => 'Фон',
+
+    'dot_style' => 'Точки',
+
+    'corner_style' => 'Ъгли',
+
+    'corner_dot_style' => 'Точки в ъглите',
+
+    'transparent' => 'Прозрачен фон',
+
+    'logo' => 'Лого',
+
+    'logo_size' => 'Размер на логото (%)',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Минимизиране',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Квартил',
+        'square' => 'Квадрат',
+        'rounded' => 'Закръглени',
+        'dots' => 'Точки',
+        'circle' => 'Кръг',
     ],
 ];

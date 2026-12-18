@@ -449,6 +449,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR Code Generator',
+        'title' => 'Free QR Code Generator - Create QR Codes as SVG or PNG',
+        'description' => 'Turn a link, text, Wi-Fi login or contact card into a QR code. Pick the colors, size and error correction, then download it as SVG or PNG. No sign-up, no watermark.',
+        'faq' => [
+            ['question' => 'Do these QR codes expire?', 'answer' => 'No. The text is stored in the QR code itself, not on a server, so it works for as long as the content is valid. There is no tracking redirect that can be switched off.'],
+            ['question' => 'Should I download SVG or PNG?', 'answer' => 'SVG is a vector image that stays sharp at any size, so it is best for print and design tools. PNG is a pixel image that works everywhere, such as in documents, chats and websites.'],
+            ['question' => 'Which error correction level should I choose?', 'answer' => 'Medium suits most uses. Choose High if the code will be printed small, may get dirty or will have a logo over it. Low makes the smallest code for long text shown on a screen.'],
+            ['question' => 'How much text fits in a QR code?', 'answer' => 'Up to 2,953 bytes of text at the Low level, or 7,089 digits. The more you put in, the denser the code and the harder it is to scan, so keep links short.'],
+            ['question' => 'Can I change the colors?', 'answer' => 'Yes. Pick any colors with the color pickers, but keep the code dark on a light background with strong contrast. Many scanners cannot read light codes on dark backgrounds.'],
+            ['question' => 'Is my text sent anywhere?', 'answer' => 'No. The QR code is made in your browser, so the text, including Wi-Fi passwords, never reaches our servers.'],
+            ['question' => 'Can I add my logo?', 'answer' => 'Yes. Click Open file next to Logo and pick an image. It is placed in the middle of the code, and the code switches to High error correction so it still scans. Keep the logo size at 30% or less, and test the code with your phone.'],
+        ],
+        'labels' => [
+            'details' => 'Version :version · :modules × :modules modules',
+            'too_long' => 'This text is too long for a QR code. At this error correction level the limit is :limit bytes. Shorten the text or choose a lower level.',
+            'invalid_color' => '":value" is not a valid color. Use a HEX code such as #000000.',
+            'logo_level' => 'High error correction (logo)',
+            'invalid_logo' => 'The logo must be an image file, such as PNG, JPG or SVG.',
+        ],
+    ],
+
+    'vietqr-generator' => [
+        'name' => 'VietQR Generator',
+        'title' => 'VietQR Generator - Create a Bank Transfer QR Code (Static or Dynamic)',
+        'description' => 'Make a VietQR bank transfer QR code that every Vietnamese banking app can scan. Choose the bank, enter the account number, and add the amount and a transfer note for a dynamic QR code.',
+        'faq' => [
+            ['question' => 'What is the difference between a static and a dynamic QR code?', 'answer' => 'A static QR code holds only your bank and account number, so the payer types the amount. Print it once and use it for every payment. A dynamic QR code also holds the amount, so the payer only confirms the transfer. Make a new one for each order or invoice.'],
+            ['question' => 'Which apps can scan it?', 'answer' => 'Every banking app in Vietnam that supports NAPAS 247 transfers, including Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB and VPBank, plus wallets such as MoMo and ZaloPay.'],
+            ['question' => 'Does a dynamic QR code expire?', 'answer' => 'No. "Dynamic" here means the code includes the amount, not that it is stored online. The details are inside the code itself, so it works for as long as the account is open.'],
+            ['question' => 'Why are the accents removed from my transfer note?', 'answer' => 'Banks only accept letters without accents, digits and spaces in a transfer note, so "Thanh toán" becomes "Thanh toan". The note can be up to 50 characters.'],
+            ['question' => 'Do I need to enter the account holder name?', 'answer' => 'No. The payer\'s banking app looks up the name from the bank and account number and shows it before the transfer is confirmed, so the payer can check it.'],
+            ['question' => 'Is my bank information sent anywhere?', 'answer' => 'No. The QR code is made in your browser, so your account number, amount and note never reach our servers.'],
+        ],
+        'labels' => [
+            'any_amount' => 'Amount entered by the payer',
+            'invalid_account' => 'Enter a valid account number: up to 19 letters or digits.',
+            'invalid_bank' => 'Choose a bank from the list.',
+            'invalid_amount' => 'Enter an amount for a dynamic QR code, or choose Static to let the payer enter it.',
+            'note_too_long' => 'The transfer note can be at most :max characters.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Number to Words',
         'title' => 'Number to Words Converter Online',

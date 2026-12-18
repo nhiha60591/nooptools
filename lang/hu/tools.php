@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR-kód generátor',
+        'title' => 'Ingyenes QR-kód generátor – QR-kódok készítése SVG vagy PNG formátumban',
+        'description' => 'Alakítson át egy linket, szöveget, Wi-Fi belépési adatokat vagy névjegykártyát QR-kóddá. Válassza ki a színeket, a méretet és a hibajavítási szintet, majd töltse le SVG vagy PNG formátumban. Regisztráció és vízjel nélkül.',
+        'faq' => [
+            [
+                'question' => 'Lejárnak ezek a QR-kódok?',
+                'answer' => 'Nem. A szöveg magában a QR-kódban van tárolva, nem egy szerveren, ezért addig működik, amíg a tartalom érvényes. Nincs követő átirányítás, amelyet ki lehetne kapcsolni.',
+            ],
+            [
+                'question' => 'SVG-t vagy PNG-t töltsek le?',
+                'answer' => 'Az SVG vektoros kép, amely bármilyen méretben éles marad, ezért nyomtatásra és tervezőeszközökhöz a legjobb. A PNG képpontos kép, amely mindenhol működik, például dokumentumokban, csevegésekben és weboldalakon.',
+            ],
+            [
+                'question' => 'Melyik hibajavítási szintet válasszam?',
+                'answer' => 'A közepes szint a legtöbb célra megfelel. Válassza a magasat, ha a kódot kicsiben nyomtatják, elszennyeződhet, vagy logó kerül rá. Az alacsony szint adja a legkisebb kódot hosszú, képernyőn megjelenített szöveghez.',
+            ],
+            [
+                'question' => 'Mennyi szöveg fér egy QR-kódba?',
+                'answer' => 'Alacsony szinten legfeljebb 2953 bájtnyi szöveg, vagy 7089 számjegy. Minél több adatot ad meg, annál sűrűbb és nehezebben beolvasható a kód, ezért tartsa rövidnek a linkeket.',
+            ],
+            [
+                'question' => 'Megváltoztathatom a színeket?',
+                'answer' => 'Igen. Megadhat bármilyen HEX színkódot, de a kód legyen sötét világos háttéren, erős kontraszttal. Sok olvasó nem tudja beolvasni a sötét alapon világos kódokat.',
+            ],
+            [
+                'question' => 'Elküldésre kerül a szövegem valahová?',
+                'answer' => 'Nem. A QR-kód a böngészőjében készül, így a szöveg, beleértve a Wi-Fi jelszavakat is, soha nem jut el a szervereinkre.',
+            ],
+            [
+                'question' => 'Hozzáadhatom a logómat?',
+                'answer' => 'Igen. Kattintson a Logó melletti Fájl megnyitása gombra, és válasszon ki egy képet. A logó a kód közepére kerül, a kód pedig magas hibajavítási szintre vált, hogy továbbra is beolvasható maradjon. A logó mérete legfeljebb 30% legyen, a kódot pedig mindenképp próbálja ki a telefonjával.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Verzió: :version · :modules × :modules modul',
+            'too_long' => 'Ez a szöveg túl hosszú egy QR-kódhoz. Ennél a hibajavítási szintnél a korlát :limit bájt. Rövidítse le a szöveget, vagy válasszon alacsonyabb szintet.',
+            'invalid_color' => 'A(z) „:value” nem érvényes szín. Használjon HEX kódot, például: #000000.',
+            'logo_level' => 'Magas hibajavítás (logó)',
+            'invalid_logo' => 'A logónak képfájlnak kell lennie, például PNG, JPG vagy SVG formátumúnak.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Szám szavakká',
         'title' => 'Számok szavakká alakító online eszköz',

@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Penjana Kod QR',
+        'title' => 'Penjana Kod QR Percuma - Cipta Kod QR dalam SVG atau PNG',
+        'description' => 'Tukar pautan, teks, log masuk Wi-Fi atau kad kenalan kepada kod QR. Pilih warna, saiz dan pembetulan ralat, kemudian muat turun sebagai SVG atau PNG. Tanpa pendaftaran, tanpa tera air.',
+        'faq' => [
+            [
+                'question' => 'Adakah kod QR ini akan tamat tempoh?',
+                'answer' => 'Tidak. Teks disimpan dalam kod QR itu sendiri, bukan pada pelayan, jadi ia berfungsi selagi kandungannya sah. Tiada pengalihan penjejakan yang boleh dimatikan.',
+            ],
+            [
+                'question' => 'Patutkah saya muat turun SVG atau PNG?',
+                'answer' => 'SVG ialah imej vektor yang kekal tajam pada sebarang saiz, jadi sesuai untuk cetakan dan alat reka bentuk. PNG ialah imej piksel yang boleh digunakan di mana-mana, seperti dalam dokumen, sembang dan laman web.',
+            ],
+            [
+                'question' => 'Tahap pembetulan ralat yang mana patut saya pilih?',
+                'answer' => 'Sederhana sesuai untuk kebanyakan penggunaan. Pilih Tinggi jika kod akan dicetak kecil, mungkin kotor atau akan diletakkan logo di atasnya. Rendah menghasilkan kod terkecil untuk teks panjang yang dipaparkan pada skrin.',
+            ],
+            [
+                'question' => 'Berapa banyak teks yang boleh dimuatkan dalam kod QR?',
+                'answer' => 'Sehingga 2,953 bait teks pada tahap Rendah, atau 7,089 digit. Semakin banyak kandungan, semakin padat kod dan semakin sukar untuk diimbas, jadi pastikan pautan pendek.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar warna?',
+                'answer' => 'Boleh. Masukkan sebarang warna HEX, tetapi pastikan kod berwarna gelap pada latar belakang cerah dengan kontras yang kuat. Banyak pengimbas tidak dapat membaca kod cerah pada latar belakang gelap.',
+            ],
+            [
+                'question' => 'Adakah teks saya dihantar ke mana-mana?',
+                'answer' => 'Tidak. Kod QR dijana dalam pelayar anda, jadi teks, termasuk kata laluan Wi-Fi, tidak pernah sampai ke pelayan kami.',
+            ],
+            [
+                'question' => 'Bolehkah saya menambah logo saya?',
+                'answer' => 'Boleh. Klik Open file di sebelah Logo dan pilih imej. Logo akan diletakkan di tengah kod, dan kod akan bertukar kepada pembetulan ralat Tinggi supaya ia masih boleh diimbas. Pastikan saiz logo 30% atau kurang, dan uji kod tersebut dengan telefon anda.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versi :version · :modules × :modules modul',
+            'too_long' => 'Teks ini terlalu panjang untuk kod QR. Pada tahap pembetulan ralat ini, had ialah :limit bait. Pendekkan teks atau pilih tahap yang lebih rendah.',
+            'invalid_color' => '":value" bukan warna yang sah. Gunakan kod HEX seperti #000000.',
+            'logo_level' => 'Pembetulan ralat tinggi (logo)',
+            'invalid_logo' => 'Logo mestilah fail imej, seperti PNG, JPG atau SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nombor kepada Perkataan',
         'title' => 'Penukar Nombor kepada Perkataan Dalam Talian',

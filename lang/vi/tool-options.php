@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Thuật toán',
 
+    'error_correction' => 'Sửa lỗi',
+
+    'size' => 'Kích thước (px)',
+
+    'margin' => 'Lề',
+
+    'foreground' => 'Màu sắc',
+
+    'background' => 'Nền',
+
+    'dot_style' => 'Chấm',
+
+    'corner_style' => 'Góc',
+
+    'corner_dot_style' => 'Chấm ở góc',
+
+    'transparent' => 'Nền trong suốt',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Kích thước logo (%)',
+
     'choices' => [
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Vuông',
+        'rounded' => 'Bo tròn',
+        'dots' => 'Chấm',
+        'circle' => 'Hình tròn',
     ],
 ];

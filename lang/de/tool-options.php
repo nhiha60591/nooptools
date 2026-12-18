@@ -111,6 +111,36 @@ return [
 
     'algorithm' => 'Algorithmus',
 
+    'error_correction' => 'Fehlerkorrektur',
+
+    'size' => 'Größe (px)',
+
+    'margin' => 'Rand',
+
+    'foreground' => 'Farbe',
+
+    'background' => 'Hintergrund',
+
+    'dot_style' => 'Punkte',
+
+    'corner_style' => 'Ecken',
+
+    'corner_dot_style' => 'Eckpunkte',
+
+    'transparent' => 'Transparenter Hintergrund',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Logogröße (%)',
+
+    'bank' => 'Bank',
+
+    'account' => 'Kontonummer',
+
+    'amount' => 'Betrag (VND)',
+
+    'note' => 'Verwendungszweck',
+
     'choices' => [
         'format' => 'Formatieren',
         'minify' => 'Minifizieren',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartil',
+        'square' => 'Quadratisch',
+        'rounded' => 'Abgerundet',
+        'dots' => 'Punkte',
+        'circle' => 'Kreis',
+        'static' => 'Statisch (Zahler gibt den Betrag ein)',
+        'dynamic' => 'Dynamisch (mit Betrag)',
     ],
 ];

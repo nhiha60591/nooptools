@@ -636,6 +636,88 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Gerador de QR Code',
+        'title' => 'Gerador de QR Code Grátis - Crie QR Codes em SVG ou PNG',
+        'description' => 'Transforme um link, texto, login de Wi-Fi ou cartão de contato em um QR code. Escolha as cores, o tamanho e a correção de erros e baixe em SVG ou PNG. Sem cadastro, sem marca d\'água.',
+        'faq' => [
+            [
+                'question' => 'Esses QR codes expiram?',
+                'answer' => 'Não. O texto fica armazenado no próprio QR code, não em um servidor, então ele funciona enquanto o conteúdo for válido. Não há redirecionamento de rastreamento que possa ser desativado.',
+            ],
+            [
+                'question' => 'Devo baixar em SVG ou PNG?',
+                'answer' => 'SVG é uma imagem vetorial que continua nítida em qualquer tamanho, ideal para impressão e ferramentas de design. PNG é uma imagem em pixels que funciona em qualquer lugar, como documentos, chats e sites.',
+            ],
+            [
+                'question' => 'Qual nível de correção de erros devo escolher?',
+                'answer' => 'O nível Médio serve para a maioria dos usos. Escolha Alto se o código for impresso em tamanho pequeno, puder sujar ou tiver um logo por cima. O nível Baixo gera o menor código para textos longos exibidos em uma tela.',
+            ],
+            [
+                'question' => 'Quanto texto cabe em um QR code?',
+                'answer' => 'Até 2.953 bytes de texto no nível Baixo, ou 7.089 dígitos. Quanto mais conteúdo, mais denso fica o código e mais difícil de escanear, então mantenha os links curtos.',
+            ],
+            [
+                'question' => 'Posso mudar as cores?',
+                'answer' => 'Sim. Informe qualquer cor HEX, mas mantenha o código escuro sobre um fundo claro, com forte contraste. Muitos leitores não conseguem ler códigos claros sobre fundo escuro.',
+            ],
+            [
+                'question' => 'Meu texto é enviado para algum lugar?',
+                'answer' => 'Não. O QR code é gerado no seu navegador, então o texto, incluindo senhas de Wi-Fi, nunca chega aos nossos servidores.',
+            ],
+            [
+                'question' => 'Posso adicionar meu logotipo?',
+                'answer' => 'Sim. Clique em Abrir arquivo ao lado de Logotipo e escolha uma imagem. Ela é colocada no centro do código, e o código passa para a correção de erros Alta para continuar sendo lido. Mantenha o tamanho do logotipo em 30% ou menos e teste o código com o seu celular.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versão :version · :modules × :modules módulos',
+            'too_long' => 'Este texto é longo demais para um QR code. Neste nível de correção de erros, o limite é de :limit bytes. Reduza o texto ou escolha um nível mais baixo.',
+            'invalid_color' => '":value" não é uma cor válida. Use um código HEX, como #000000.',
+            'logo_level' => 'Correção de erros alta (logotipo)',
+            'invalid_logo' => 'O logotipo deve ser um arquivo de imagem, como PNG, JPG ou SVG.',
+        ],
+    ],
+
+    'vietqr-generator' => [
+        'name' => 'Gerador de VietQR',
+        'title' => 'Gerador de VietQR - Crie um QR Code de transferência bancária (estático ou dinâmico)',
+        'description' => 'Crie um QR Code de transferência bancária VietQR que qualquer app de banco vietnamita consegue ler. Escolha o banco, informe o número da conta e adicione o valor e uma mensagem da transferência para gerar um QR Code dinâmico.',
+        'faq' => [
+            [
+                'question' => 'Qual é a diferença entre um QR Code estático e um dinâmico?',
+                'answer' => 'Um QR Code estático contém apenas o seu banco e o número da conta, então quem paga digita o valor. Imprima uma vez e use em todos os pagamentos. Um QR Code dinâmico também contém o valor, então quem paga só precisa confirmar a transferência. Crie um novo para cada pedido ou fatura.',
+            ],
+            [
+                'question' => 'Quais apps conseguem ler o código?',
+                'answer' => 'Todos os apps de banco do Vietnã compatíveis com transferências NAPAS 247, incluindo Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB e VPBank, além de carteiras digitais como MoMo e ZaloPay.',
+            ],
+            [
+                'question' => 'O QR Code dinâmico expira?',
+                'answer' => 'Não. Aqui, "dinâmico" significa que o código inclui o valor, e não que ele fica armazenado online. Os dados estão dentro do próprio código, então ele funciona enquanto a conta estiver aberta.',
+            ],
+            [
+                'question' => 'Por que os acentos são removidos da minha mensagem de transferência?',
+                'answer' => 'Os bancos só aceitam letras sem acento, números e espaços na mensagem da transferência, então "Thanh toán" vira "Thanh toan". A mensagem pode ter até 50 caracteres.',
+            ],
+            [
+                'question' => 'Preciso informar o nome do titular da conta?',
+                'answer' => 'Não. O app de banco de quem paga consulta o nome a partir do banco e do número da conta e o exibe antes de confirmar a transferência, para que a pessoa possa conferir.',
+            ],
+            [
+                'question' => 'Minhas informações bancárias são enviadas para algum lugar?',
+                'answer' => 'Não. O QR Code é gerado no seu navegador, então o número da conta, o valor e a mensagem nunca chegam aos nossos servidores.',
+            ],
+        ],
+        'labels' => [
+            'any_amount' => 'Valor informado por quem paga',
+            'invalid_account' => 'Informe um número de conta válido: até 19 letras ou números.',
+            'invalid_bank' => 'Escolha um banco da lista.',
+            'invalid_amount' => 'Informe um valor para um QR Code dinâmico ou escolha Estático para que quem paga digite o valor.',
+            'note_too_long' => 'A mensagem da transferência pode ter no máximo :max caracteres.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Número por Extenso',
         'title' => 'Conversor de Número por Extenso Online',

@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'అల్గోరిథం',
 
+    'error_correction' => 'దోష సవరణ',
+
+    'size' => 'పరిమాణం (px)',
+
+    'margin' => 'మార్జిన్',
+
+    'foreground' => 'రంగు',
+
+    'background' => 'నేపథ్యం',
+
+    'dot_style' => 'చుక్కలు',
+
+    'corner_style' => 'మూలలు',
+
+    'corner_dot_style' => 'మూల చుక్కలు',
+
+    'transparent' => 'పారదర్శక నేపథ్యం',
+
+    'logo' => 'లోగో',
+
+    'logo_size' => 'లోగో పరిమాణం (%)',
+
     'choices' => [
         'format' => 'ఫార్మాట్',
         'minify' => 'మినిఫై',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'క్వార్టైల్',
+        'square' => 'చతురస్రం',
+        'rounded' => 'గుండ్రని మూలలు',
+        'dots' => 'చుక్కలు',
+        'circle' => 'వృత్తం',
     ],
 ];

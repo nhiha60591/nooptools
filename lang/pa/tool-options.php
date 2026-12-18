@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'ਐਲਗੋਰਿਦਮ',
 
+    'error_correction' => 'ਗਲਤੀ ਸੁਧਾਰ',
+
+    'size' => 'ਆਕਾਰ (px)',
+
+    'margin' => 'ਹਾਸ਼ੀਆ',
+
+    'foreground' => 'ਰੰਗ',
+
+    'background' => 'ਬੈਕਗ੍ਰਾਊਂਡ',
+
+    'dot_style' => 'ਬਿੰਦੀਆਂ',
+
+    'corner_style' => 'ਕੋਨੇ',
+
+    'corner_dot_style' => 'ਕੋਨਿਆਂ ਦੀਆਂ ਬਿੰਦੀਆਂ',
+
+    'transparent' => 'ਪਾਰਦਰਸ਼ੀ ਬੈਕਗ੍ਰਾਊਂਡ',
+
+    'logo' => 'ਲੋਗੋ',
+
+    'logo_size' => 'ਲੋਗੋ ਦਾ ਆਕਾਰ (%)',
+
     'choices' => [
         'format' => 'ਫਾਰਮੈਟ',
         'minify' => 'ਛੋਟਾ ਕਰੋ',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'ਕੁਆਰਟਾਈਲ',
+        'square' => 'ਚੌਰਸ',
+        'rounded' => 'ਗੋਲ ਕੋਨੇ',
+        'dots' => 'ਬਿੰਦੀਆਂ',
+        'circle' => 'ਗੋਲਾ',
     ],
 ];

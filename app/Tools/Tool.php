@@ -8,7 +8,7 @@ use Illuminate\Support\Facades\View;
 /**
  * A single public tool, defined in config/tools.php.
  *
- * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool}
+ * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool}
  * @phpstan-type ToolExample array{input: string, output: string}
  * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
  * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}

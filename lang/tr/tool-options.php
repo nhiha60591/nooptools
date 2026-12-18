@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritma',
 
+    'error_correction' => 'Hata düzeltme',
+
+    'size' => 'Boyut (px)',
+
+    'margin' => 'Kenar boşluğu',
+
+    'foreground' => 'Renk',
+
+    'background' => 'Arka plan',
+
+    'dot_style' => 'Noktalar',
+
+    'corner_style' => 'Köşeler',
+
+    'corner_dot_style' => 'Köşe noktaları',
+
+    'transparent' => 'Şeffaf arka plan',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Logo boyutu (%)',
+
     'choices' => [
         'format' => 'Biçim',
         'minify' => 'Küçült',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Çeyrek (Q)',
+        'square' => 'Kare',
+        'rounded' => 'Yuvarlatılmış',
+        'dots' => 'Noktalar',
+        'circle' => 'Daire',
     ],
 ];

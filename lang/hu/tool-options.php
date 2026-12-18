@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritmus',
 
+    'error_correction' => 'Hibajavítás',
+
+    'size' => 'Méret (px)',
+
+    'margin' => 'Margó',
+
+    'foreground' => 'Szín',
+
+    'background' => 'Háttér',
+
+    'dot_style' => 'Pontok',
+
+    'corner_style' => 'Sarkok',
+
+    'corner_dot_style' => 'Sarokpontok',
+
+    'transparent' => 'Átlátszó háttér',
+
+    'logo' => 'Logó',
+
+    'logo_size' => 'Logó mérete (%)',
+
     'choices' => [
         'format' => 'Formátum',
         'minify' => 'Tömörítés',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kvartilis',
+        'square' => 'Négyzet',
+        'rounded' => 'Lekerekített',
+        'dots' => 'Pontok',
+        'circle' => 'Kör',
     ],
 ];

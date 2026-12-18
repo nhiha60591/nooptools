@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'ስልተ ቀመር',
 
+    'error_correction' => 'የስህተት ማስተካከያ',
+
+    'size' => 'መጠን (px)',
+
+    'margin' => 'ህዳግ',
+
+    'foreground' => 'ቀለም',
+
+    'background' => 'ዳራ',
+
+    'dot_style' => 'ነጥቦች',
+
+    'corner_style' => 'ማዕዘኖች',
+
+    'corner_dot_style' => 'የማዕዘን ነጥቦች',
+
+    'transparent' => 'ግልጽ ጀርባ',
+
+    'logo' => 'ሎጎ',
+
+    'logo_size' => 'የሎጎ መጠን (%)',
+
     'choices' => [
         'format' => 'ቅርጸት',
         'minify' => 'አሳንስ (ቦታ ቆጥብ)',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'ኳርታይል',
+        'square' => 'ካሬ',
+        'rounded' => 'ክብ ጠርዝ',
+        'dots' => 'ነጥቦች',
+        'circle' => 'ክብ',
     ],
 ];

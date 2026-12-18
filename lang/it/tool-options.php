@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoritmo',
 
+    'error_correction' => 'Correzione degli errori',
+
+    'size' => 'Dimensione (px)',
+
+    'margin' => 'Margine',
+
+    'foreground' => 'Colore',
+
+    'background' => 'Sfondo',
+
+    'dot_style' => 'Punti',
+
+    'corner_style' => 'Angoli',
+
+    'corner_dot_style' => 'Punti degli angoli',
+
+    'transparent' => 'Sfondo trasparente',
+
+    'logo' => 'Logo',
+
+    'logo_size' => 'Dimensione del logo (%)',
+
     'choices' => [
         'format' => 'Formato',
         'minify' => 'Minimizza',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Quadrato',
+        'rounded' => 'Arrotondato',
+        'dots' => 'Punti',
+        'circle' => 'Cerchio',
     ],
 ];

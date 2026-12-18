@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algorithm',
 
+    'error_correction' => 'Gyaran kuskure',
+
+    'size' => 'Girma (px)',
+
+    'margin' => 'Gefe',
+
+    'foreground' => 'Launi',
+
+    'background' => 'Bangon baya',
+
+    'dot_style' => 'Dige-dige',
+
+    'corner_style' => 'Kusurwoyi',
+
+    'corner_dot_style' => 'Dige-digen kusurwa',
+
+    'transparent' => 'Bayan fage mai haske (transparent)',
+
+    'logo' => 'Tambari (Logo)',
+
+    'logo_size' => 'Girman tambari (%)',
+
     'choices' => [
         'format' => 'Tsari',
         'minify' => 'Rage',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Murabba\'i',
+        'rounded' => 'Mai zagayayyen kusurwa',
+        'dots' => 'Dige-dige',
+        'circle' => 'Da\'ira',
     ],
 ];

@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Mai Ƙirƙirar QR Code',
+        'title' => 'Mai Ƙirƙirar QR Code Kyauta - Ƙirƙiri QR Code a matsayin SVG ko PNG',
+        'description' => 'Mayar da hanyar haɗi, rubutu, shigar Wi-Fi ko katin tuntuɓa zuwa QR code. Zaɓi launuka, girma da gyaran kuskure, sannan ka sauke shi a matsayin SVG ko PNG. Ba sai an yi rajista ba, ba alamar ruwa.',
+        'faq' => [
+            [
+                'question' => 'Shin waɗannan QR code suna ƙarewa?',
+                'answer' => 'A\'a. Ana adana rubutun a cikin QR code ɗin kansa, ba a kan sabar ba, don haka yana aiki muddin abin da ke ciki yana aiki. Babu wani turawa na bin diddigi da za a iya kashewa.',
+            ],
+            [
+                'question' => 'Shin in sauke SVG ko PNG?',
+                'answer' => 'SVG hoto ne na vector wanda ke tsayawa a bayyane a kowane girma, don haka ya fi dacewa da bugawa da kayan ƙira. PNG hoto ne na pixel wanda ke aiki a ko\'ina, kamar a cikin takardu, hirarraki da shafukan yanar gizo.',
+            ],
+            [
+                'question' => 'Wane mataki na gyaran kuskure ya kamata in zaɓa?',
+                'answer' => 'Matsakaici (Medium) ya dace da yawancin amfani. Zaɓi Babba (High) idan za a buga code ɗin ƙarami, yana iya ƙazanta ko za a sa tambari a kansa. Ƙasa (Low) yana yin mafi ƙanƙantar code don dogon rubutu da ake nunawa a allo.',
+            ],
+            [
+                'question' => 'Rubutu nawa ne ke shiga cikin QR code?',
+                'answer' => 'Har zuwa bytes 2,953 na rubutu a matakin Ƙasa (Low), ko lambobi 7,089. Idan ka saka abubuwa da yawa, code ɗin yana yin yawa kuma yana wahalar da dubawa, don haka ka rage tsawon hanyoyin haɗi.',
+            ],
+            [
+                'question' => 'Zan iya canza launuka?',
+                'answer' => 'Eh. Shigar da kowane launin HEX, amma ka tabbatar code ɗin yana da duhu a kan bango mai haske tare da bambanci mai ƙarfi. Na\'urorin dubawa da yawa ba sa iya karanta code mai haske a kan bango mai duhu.',
+            ],
+            [
+                'question' => 'Ana aika rubutuna zuwa wani wuri?',
+                'answer' => 'A\'a. Ana ƙirƙirar QR code ɗin a cikin burauzarka, don haka rubutun, har da kalmomin sirri na Wi-Fi, ba ya taɓa isa sabarorinmu.',
+            ],
+            [
+                'question' => 'Zan iya saka tambarina (logo)?',
+                'answer' => 'Eh. Danna Buɗe fayil kusa da Logo, sannan ka zaɓi hoto. Za a sanya shi a tsakiyar lambar, kuma lambar za ta koma Babban gyaran kuskure domin ta ci gaba da karantuwa. Ka tabbata girman logo bai wuce 30% ba, sannan ka gwada lambar da wayarka.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Sigar :version · modules :modules × :modules',
+            'too_long' => 'Wannan rubutun ya yi tsayi da yawa ga QR code. A wannan matakin gyaran kuskure iyaka shi ne bytes :limit. Rage rubutun ko zaɓi mataki mafi ƙasa.',
+            'invalid_color' => '":value" ba launi ne mai inganci ba. Yi amfani da lambar HEX kamar #000000.',
+            'logo_level' => 'Babban gyaran kuskure (logo)',
+            'invalid_logo' => 'Dole logo ya zama fayil ɗin hoto, kamar PNG, JPG ko SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Lamba Zuwa Kalmomi',
         'title' => 'Mai Canza Lamba Zuwa Kalmomi Kyauta Ta Intanet',

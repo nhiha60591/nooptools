@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'ඇල්ගොරිතමය',
 
+    'error_correction' => 'දෝෂ නිවැරදි කිරීම',
+
+    'size' => 'ප්‍රමාණය (px)',
+
+    'margin' => 'මායිම',
+
+    'foreground' => 'වර්ණය',
+
+    'background' => 'පසුබිම',
+
+    'dot_style' => 'තිත්',
+
+    'corner_style' => 'මුල්ල',
+
+    'corner_dot_style' => 'මුල්ලේ තිත්',
+
+    'transparent' => 'විනිවිද පෙනෙන පසුබිම',
+
+    'logo' => 'ලාංඡනය',
+
+    'logo_size' => 'ලාංඡනයේ ප්‍රමාණය (%)',
+
     'choices' => [
         'format' => 'ආකෘතිය',
         'minify' => 'කුඩා කරන්න',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'චතුර්ථක',
+        'square' => 'සමචතුරස්‍ර',
+        'rounded' => 'වටකුරු කළ',
+        'dots' => 'තිත්',
+        'circle' => 'කවය',
     ],
 ];

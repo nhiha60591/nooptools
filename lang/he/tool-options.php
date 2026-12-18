@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'אלגוריתם',
 
+    'error_correction' => 'תיקון שגיאות',
+
+    'size' => 'גודל (px)',
+
+    'margin' => 'שוליים',
+
+    'foreground' => 'צבע',
+
+    'background' => 'רקע',
+
+    'dot_style' => 'נקודות',
+
+    'corner_style' => 'פינות',
+
+    'corner_dot_style' => 'נקודות בפינות',
+
+    'transparent' => 'רקע שקוף',
+
+    'logo' => 'לוגו',
+
+    'logo_size' => 'גודל הלוגו (%)',
+
     'choices' => [
         'format' => 'פורמט',
         'minify' => 'מזעור',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'רבעון (Q)',
+        'square' => 'ריבוע',
+        'rounded' => 'מעוגל',
+        'dots' => 'נקודות',
+        'circle' => 'עיגול',
     ],
 ];

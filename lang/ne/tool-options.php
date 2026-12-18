@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'एल्गोरिदम',
 
+    'error_correction' => 'त्रुटि सुधार',
+
+    'size' => 'आकार (px)',
+
+    'margin' => 'मार्जिन',
+
+    'foreground' => 'रङ',
+
+    'background' => 'पृष्ठभूमि',
+
+    'dot_style' => 'थोप्लाहरू',
+
+    'corner_style' => 'कुनाहरू',
+
+    'corner_dot_style' => 'कुनाका थोप्लाहरू',
+
+    'transparent' => 'पारदर्शी पृष्ठभूमि',
+
+    'logo' => 'लोगो',
+
+    'logo_size' => 'लोगोको आकार (%)',
+
     'choices' => [
         'format' => 'ढाँचा',
         'minify' => 'छोटो बनाउनुहोस्',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'क्वार्टाइल',
+        'square' => 'वर्गाकार',
+        'rounded' => 'गोलाकार कुना',
+        'dots' => 'थोप्लाहरू',
+        'circle' => 'गोलो',
     ],
 ];

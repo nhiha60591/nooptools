@@ -636,6 +636,88 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Générateur de QR code',
+        'title' => 'Générateur de QR code gratuit - Créez des QR codes en SVG ou PNG',
+        'description' => 'Transformez un lien, un texte, l\'accès à un Wi-Fi ou une carte de contact en QR code. Choisissez les couleurs, la taille et la correction d\'erreur, puis téléchargez-le en SVG ou PNG. Sans inscription, sans filigrane.',
+        'faq' => [
+            [
+                'question' => 'Ces QR codes expirent-ils ?',
+                'answer' => 'Non. Le texte est stocké dans le QR code lui-même, et non sur un serveur : il fonctionne tant que son contenu reste valide. Il n\'y a aucune redirection de suivi qui pourrait être désactivée.',
+            ],
+            [
+                'question' => 'Dois-je télécharger du SVG ou du PNG ?',
+                'answer' => 'Le SVG est une image vectorielle qui reste nette à toutes les tailles, idéale pour l\'impression et les outils de création graphique. Le PNG est une image en pixels qui fonctionne partout, par exemple dans les documents, les messageries et les sites web.',
+            ],
+            [
+                'question' => 'Quel niveau de correction d\'erreur choisir ?',
+                'answer' => 'Le niveau Moyen convient à la plupart des usages. Choisissez Élevé si le code sera imprimé en petit, risque de se salir ou sera recouvert par un logo. Le niveau Faible produit le code le plus petit pour un long texte affiché sur un écran.',
+            ],
+            [
+                'question' => 'Quelle quantité de texte peut contenir un QR code ?',
+                'answer' => 'Jusqu\'à 2 953 octets de texte au niveau Faible, ou 7 089 chiffres. Plus vous en mettez, plus le code est dense et difficile à scanner : privilégiez donc des liens courts.',
+            ],
+            [
+                'question' => 'Puis-je changer les couleurs ?',
+                'answer' => 'Oui. Saisissez n\'importe quelle couleur HEX, mais gardez un code foncé sur un fond clair avec un fort contraste. De nombreux lecteurs ne savent pas lire les codes clairs sur fond sombre.',
+            ],
+            [
+                'question' => 'Mon texte est-il envoyé quelque part ?',
+                'answer' => 'Non. Le QR code est généré dans votre navigateur : le texte, mots de passe Wi-Fi compris, n\'arrive jamais sur nos serveurs.',
+            ],
+            [
+                'question' => 'Puis-je ajouter mon logo ?',
+                'answer' => 'Oui. Cliquez sur Ouvrir un fichier à côté de Logo et choisissez une image. Elle est placée au centre du code, et le code passe en correction d\'erreur Élevée pour rester lisible. Gardez la taille du logo à 30 % ou moins, et testez le code avec votre téléphone.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Version :version · :modules × :modules modules',
+            'too_long' => 'Ce texte est trop long pour un QR code. À ce niveau de correction d\'erreur, la limite est de :limit octets. Raccourcissez le texte ou choisissez un niveau inférieur.',
+            'invalid_color' => '« :value » n\'est pas une couleur valide. Utilisez un code HEX tel que #000000.',
+            'logo_level' => 'Correction d\'erreur élevée (logo)',
+            'invalid_logo' => 'Le logo doit être un fichier image, par exemple PNG, JPG ou SVG.',
+        ],
+    ],
+
+    'vietqr-generator' => [
+        'name' => 'Générateur de QR VietQR',
+        'title' => 'Générateur de QR VietQR - Créer un QR code de virement bancaire (statique ou dynamique)',
+        'description' => 'Créez un QR code de virement bancaire VietQR que toutes les applications bancaires vietnamiennes peuvent scanner. Choisissez la banque, saisissez le numéro de compte, puis ajoutez le montant et un motif de virement pour obtenir un QR code dynamique.',
+        'faq' => [
+            [
+                'question' => 'Quelle est la différence entre un QR code statique et un QR code dynamique ?',
+                'answer' => 'Un QR code statique contient uniquement votre banque et votre numéro de compte : c\'est le payeur qui saisit le montant. Imprimez-le une fois et utilisez-le pour tous vos paiements. Un QR code dynamique contient aussi le montant, le payeur n\'a donc plus qu\'à confirmer le virement. Créez-en un nouveau pour chaque commande ou facture.',
+            ],
+            [
+                'question' => 'Quelles applications peuvent le scanner ?',
+                'answer' => 'Toutes les applications bancaires du Vietnam compatibles avec les virements NAPAS 247, dont Vietcombank, VietinBank, BIDV, Agribank, MB Bank, Techcombank, ACB et VPBank, ainsi que les portefeuilles électroniques comme MoMo et ZaloPay.',
+            ],
+            [
+                'question' => 'Un QR code dynamique expire-t-il ?',
+                'answer' => 'Non. Ici, « dynamique » signifie que le code inclut le montant, et non qu\'il est stocké en ligne. Les informations sont contenues dans le code lui-même : il fonctionne donc tant que le compte reste ouvert.',
+            ],
+            [
+                'question' => 'Pourquoi les accents sont-ils supprimés de mon motif de virement ?',
+                'answer' => 'Les banques n\'acceptent dans un motif de virement que des lettres sans accents, des chiffres et des espaces : « Thanh toán » devient donc « Thanh toan ». Le motif peut contenir jusqu\'à 50 caractères.',
+            ],
+            [
+                'question' => 'Dois-je saisir le nom du titulaire du compte ?',
+                'answer' => 'Non. L\'application bancaire du payeur retrouve le nom à partir de la banque et du numéro de compte, puis l\'affiche avant la confirmation du virement, ce qui permet au payeur de le vérifier.',
+            ],
+            [
+                'question' => 'Mes informations bancaires sont-elles envoyées quelque part ?',
+                'answer' => 'Non. Le QR code est généré dans votre navigateur : votre numéro de compte, le montant et le motif n\'arrivent jamais sur nos serveurs.',
+            ],
+        ],
+        'labels' => [
+            'any_amount' => 'Montant saisi par le payeur',
+            'invalid_account' => 'Saisissez un numéro de compte valide : 19 lettres ou chiffres au maximum.',
+            'invalid_bank' => 'Choisissez une banque dans la liste.',
+            'invalid_amount' => 'Saisissez un montant pour un QR code dynamique, ou choisissez Statique pour laisser le payeur le saisir.',
+            'note_too_long' => 'Le motif du virement ne peut pas dépasser :max caractères.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nombre en lettres',
         'title' => 'Convertir un nombre en lettres en ligne',

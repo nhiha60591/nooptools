@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'الگوریتم',
 
+    'error_correction' => 'تصحیح خطا',
+
+    'size' => 'اندازه (پیکسل)',
+
+    'margin' => 'حاشیه',
+
+    'foreground' => 'رنگ',
+
+    'background' => 'پس‌زمینه',
+
+    'dot_style' => 'نقطه‌ها',
+
+    'corner_style' => 'گوشه‌ها',
+
+    'corner_dot_style' => 'نقطه‌های گوشه',
+
+    'transparent' => 'پس‌زمینه شفاف',
+
+    'logo' => 'لوگو',
+
+    'logo_size' => 'اندازه لوگو (٪)',
+
     'choices' => [
         'format' => 'قالب',
         'minify' => 'فشرده‌سازی',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'کوارتایل',
+        'square' => 'مربع',
+        'rounded' => 'گرد',
+        'dots' => 'نقطه‌ای',
+        'circle' => 'دایره',
     ],
 ];

@@ -111,6 +111,36 @@ return [
 
     'algorithm' => 'الخوارزمية',
 
+    'error_correction' => 'تصحيح الأخطاء',
+
+    'size' => 'الحجم (بكسل)',
+
+    'margin' => 'الهامش',
+
+    'foreground' => 'اللون',
+
+    'background' => 'الخلفية',
+
+    'dot_style' => 'النقاط',
+
+    'corner_style' => 'الزوايا',
+
+    'corner_dot_style' => 'نقاط الزوايا',
+
+    'transparent' => 'خلفية شفافة',
+
+    'logo' => 'الشعار',
+
+    'logo_size' => 'حجم الشعار (%)',
+
+    'bank' => 'البنك',
+
+    'account' => 'رقم الحساب',
+
+    'amount' => 'المبلغ (VND)',
+
+    'note' => 'ملاحظة التحويل',
+
     'choices' => [
         'format' => 'تنسيق',
         'minify' => 'تصغير',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'الربعي (Quartile)',
+        'square' => 'مربع',
+        'rounded' => 'مستدير',
+        'dots' => 'نقاط',
+        'circle' => 'دائرة',
+        'static' => 'ثابت (يُدخل الدافع المبلغ)',
+        'dynamic' => 'ديناميكي (مع المبلغ)',
     ],
 ];

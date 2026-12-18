@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR Code Generator',
+        'title' => 'Libreng QR Code Generator - Gumawa ng QR Code bilang SVG o PNG',
+        'description' => 'Gawing QR code ang link, text, Wi-Fi login o contact card. Piliin ang mga kulay, laki at error correction, at i-download ito bilang SVG o PNG. Walang sign-up, walang watermark.',
+        'faq' => [
+            [
+                'question' => 'Nag-e-expire ba ang mga QR code na ito?',
+                'answer' => 'Hindi. Ang text ay naka-store mismo sa QR code, hindi sa server, kaya gagana ito hangga\'t valid ang nilalaman. Walang tracking redirect na maaaring i-off.',
+            ],
+            [
+                'question' => 'SVG o PNG ang dapat kong i-download?',
+                'answer' => 'Ang SVG ay vector image na nananatiling malinaw sa anumang laki, kaya pinakamainam ito para sa pag-print at mga design tool. Ang PNG ay pixel image na gumagana kahit saan, tulad ng sa mga dokumento, chat at website.',
+            ],
+            [
+                'question' => 'Anong error correction level ang dapat kong piliin?',
+                'answer' => 'Sapat na ang Medium para sa karamihan ng gamit. Piliin ang High kung maliit ang pagkaka-print ng code, maaaring madumihan ito, o lalagyan ito ng logo sa ibabaw. Ang Low ang gumagawa ng pinakamaliit na code para sa mahabang text na ipapakita sa screen.',
+            ],
+            [
+                'question' => 'Gaano karaming text ang kasya sa isang QR code?',
+                'answer' => 'Hanggang 2,953 bytes ng text sa Low level, o 7,089 digit. Habang dumarami ang nilalagay mo, mas siksik ang code at mas mahirap i-scan, kaya panatilihing maikli ang mga link.',
+            ],
+            [
+                'question' => 'Puwede ko bang baguhin ang mga kulay?',
+                'answer' => 'Oo. Maglagay ng anumang HEX color, pero panatilihing madilim ang code sa maliwanag na background na may malakas na contrast. Maraming scanner ang hindi nakakabasa ng maliwanag na code sa madilim na background.',
+            ],
+            [
+                'question' => 'Ipinapadala ba kahit saan ang text ko?',
+                'answer' => 'Hindi. Ginagawa ang QR code sa browser mo, kaya ang text, kasama ang mga Wi-Fi password, ay hindi kailanman makakarating sa aming mga server.',
+            ],
+            [
+                'question' => 'Maaari ba akong magdagdag ng logo?',
+                'answer' => 'Oo. I-click ang Open file sa tabi ng Logo at pumili ng larawan. Ilalagay ito sa gitna ng code, at lilipat ang code sa High error correction para ma-scan pa rin ito. Panatilihin ang laki ng logo sa 30% o mas mababa, at subukan ang code gamit ang iyong telepono.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Bersyon :version · :modules × :modules modules',
+            'too_long' => 'Masyadong mahaba ang text na ito para sa QR code. Sa error correction level na ito, ang limitasyon ay :limit bytes. Paikliin ang text o pumili ng mas mababang level.',
+            'invalid_color' => 'Hindi valid na kulay ang ":value". Gumamit ng HEX code tulad ng #000000.',
+            'logo_level' => 'High error correction (logo)',
+            'invalid_logo' => 'Ang logo ay dapat isang image file, gaya ng PNG, JPG o SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Number to Words',
         'title' => 'Number to Words Converter Online',

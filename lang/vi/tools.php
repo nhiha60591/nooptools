@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Trình tạo mã QR',
+        'title' => 'Tạo mã QR miễn phí - Tạo mã QR dạng SVG hoặc PNG',
+        'description' => 'Biến liên kết, văn bản, thông tin đăng nhập Wi-Fi hoặc danh thiếp thành mã QR. Chọn màu sắc, kích thước và mức sửa lỗi, rồi tải xuống dạng SVG hoặc PNG. Không cần đăng ký, không có watermark.',
+        'faq' => [
+            [
+                'question' => 'Mã QR này có hết hạn không?',
+                'answer' => 'Không. Văn bản được lưu ngay trong mã QR chứ không nằm trên máy chủ, nên mã dùng được chừng nào nội dung còn hợp lệ. Không có liên kết chuyển hướng theo dõi nào có thể bị tắt.',
+            ],
+            [
+                'question' => 'Nên tải SVG hay PNG?',
+                'answer' => 'SVG là ảnh vector, luôn sắc nét ở mọi kích thước, nên phù hợp nhất để in ấn và dùng trong các công cụ thiết kế. PNG là ảnh điểm ảnh, dùng được ở mọi nơi như tài liệu, tin nhắn và trang web.',
+            ],
+            [
+                'question' => 'Nên chọn mức sửa lỗi nào?',
+                'answer' => 'Mức Trung bình phù hợp với hầu hết trường hợp. Hãy chọn Cao nếu mã được in nhỏ, có thể bị bẩn hoặc sẽ chèn logo lên trên. Mức Thấp tạo ra mã nhỏ gọn nhất cho văn bản dài hiển thị trên màn hình.',
+            ],
+            [
+                'question' => 'Mã QR chứa được bao nhiêu văn bản?',
+                'answer' => 'Tối đa 2.953 byte văn bản ở mức Thấp, hoặc 7.089 chữ số. Nội dung càng nhiều thì mã càng dày và càng khó quét, vì vậy hãy giữ liên kết ngắn gọn.',
+            ],
+            [
+                'question' => 'Tôi có thể đổi màu không?',
+                'answer' => 'Có. Bạn có thể nhập bất kỳ mã màu HEX nào, nhưng nên để mã màu tối trên nền sáng với độ tương phản cao. Nhiều trình quét không đọc được mã sáng trên nền tối.',
+            ],
+            [
+                'question' => 'Văn bản của tôi có bị gửi đi đâu không?',
+                'answer' => 'Không. Mã QR được tạo ngay trong trình duyệt của bạn, nên văn bản, kể cả mật khẩu Wi-Fi, không bao giờ đến máy chủ của chúng tôi.',
+            ],
+            [
+                'question' => 'Tôi có thể thêm logo của mình không?',
+                'answer' => 'Có. Hãy nhấp vào Mở tệp bên cạnh Logo rồi chọn một hình ảnh. Logo sẽ được đặt ở giữa mã, và mã sẽ chuyển sang mức sửa lỗi Cao để vẫn quét được. Hãy giữ kích thước logo ở mức 30% hoặc nhỏ hơn, và thử quét mã bằng điện thoại của bạn.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Phiên bản :version · :modules × :modules mô-đun',
+            'too_long' => 'Văn bản này quá dài cho mã QR. Ở mức sửa lỗi này, giới hạn là :limit byte. Hãy rút ngắn văn bản hoặc chọn mức thấp hơn.',
+            'invalid_color' => '":value" không phải là màu hợp lệ. Hãy dùng mã HEX như #000000.',
+            'logo_level' => 'Sửa lỗi mức cao (logo)',
+            'invalid_logo' => 'Logo phải là tệp hình ảnh, chẳng hạn PNG, JPG hoặc SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Đọc số thành chữ',
         'title' => 'Chuyển số thành chữ trực tuyến',

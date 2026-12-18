@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algọridímù',
 
+    'error_correction' => 'Àtúnṣe àṣìṣe',
+
+    'size' => 'Ìwọ̀n (px)',
+
+    'margin' => 'Àlàfo',
+
+    'foreground' => 'Àwọ̀',
+
+    'background' => 'Ẹ̀yìn àwòrán',
+
+    'dot_style' => 'Àwọn ẹ̀kán',
+
+    'corner_style' => 'Àwọn igun',
+
+    'corner_dot_style' => 'Àwọn ẹ̀kán igun',
+
+    'transparent' => 'Ẹ̀yìn tí ó hàn gbangba',
+
+    'logo' => 'Àmì ìdánimọ̀ (Logo)',
+
+    'logo_size' => 'Ìwọ̀n àmì ìdánimọ̀ (%)',
+
     'choices' => [
         'format' => 'Ọna kika',
         'minify' => 'Dín kù',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Onígun mẹ́rin',
+        'rounded' => 'Yípo díẹ̀',
+        'dots' => 'Àwọn ẹ̀kán',
+        'circle' => 'Àyíká',
     ],
 ];

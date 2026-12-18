@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Generátor QR kódů',
+        'title' => 'Generátor QR kódů zdarma – vytvořte QR kódy jako SVG nebo PNG',
+        'description' => 'Převeďte odkaz, text, přihlašovací údaje k Wi-Fi nebo vizitku na QR kód. Vyberte barvy, velikost a úroveň opravy chyb a stáhněte jej jako SVG nebo PNG. Bez registrace, bez vodoznaku.',
+        'faq' => [
+            [
+                'question' => 'Vyprší platnost těchto QR kódů?',
+                'answer' => 'Ne. Text je uložen přímo v QR kódu, ne na serveru, takže funguje tak dlouho, dokud je platný jeho obsah. Neexistuje žádné sledovací přesměrování, které by šlo vypnout.',
+            ],
+            [
+                'question' => 'Mám stáhnout SVG, nebo PNG?',
+                'answer' => 'SVG je vektorový obrázek, který zůstane ostrý v jakékoli velikosti, takže je nejlepší pro tisk a grafické nástroje. PNG je rastrový obrázek, který funguje všude, například v dokumentech, chatech a na webových stránkách.',
+            ],
+            [
+                'question' => 'Jakou úroveň opravy chyb zvolit?',
+                'answer' => 'Střední se hodí pro většinu použití. Vyberte Vysokou, pokud se bude kód tisknout v malé velikosti, může se zašpinit nebo bude překrytý logem. Nízká vytvoří nejmenší kód pro dlouhý text zobrazený na obrazovce.',
+            ],
+            [
+                'question' => 'Kolik textu se vejde do QR kódu?',
+                'answer' => 'Až 2 953 bajtů textu na nízké úrovni, nebo 7 089 číslic. Čím více obsahu vložíte, tím je kód hustší a hůře se skenuje, proto odkazy zkracujte.',
+            ],
+            [
+                'question' => 'Mohu změnit barvy?',
+                'answer' => 'Ano. Zadejte libovolné barvy HEX, ale kód by měl být tmavý na světlém pozadí se silným kontrastem. Mnoho čteček neumí přečíst světlé kódy na tmavém pozadí.',
+            ],
+            [
+                'question' => 'Odesílá se můj text někam?',
+                'answer' => 'Ne. QR kód se vytváří ve vašem prohlížeči, takže text, včetně hesel k Wi-Fi, se nikdy nedostane na naše servery.',
+            ],
+            [
+                'question' => 'Mohu přidat své logo?',
+                'answer' => 'Ano. Klikněte na Otevřít soubor vedle položky Logo a vyberte obrázek. Logo se umístí doprostřed kódu a kód se přepne na vysokou korekci chyb, aby šel stále naskenovat. Velikost loga nechte na 30 % nebo méně a kód si vyzkoušejte telefonem.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Verze :version · :modules × :modules modulů',
+            'too_long' => 'Tento text je pro QR kód příliš dlouhý. Při této úrovni opravy chyb je limit :limit bajtů. Zkraťte text nebo zvolte nižší úroveň.',
+            'invalid_color' => '„:value“ není platná barva. Použijte kód HEX, například #000000.',
+            'logo_level' => 'Vysoká korekce chyb (logo)',
+            'invalid_logo' => 'Logo musí být obrazový soubor, například PNG, JPG nebo SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Číslo slovy',
         'title' => 'Převodník čísel na slova online',

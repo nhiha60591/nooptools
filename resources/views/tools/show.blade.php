@@ -132,6 +132,30 @@
                                 {{ $tool->optionLabel($key) }}
                                 <input id="{{ $fieldId }}" type="number" x-model.number="options.{{ $key }}" min="{{ $option['min'] }}" max="{{ $option['max'] }}" step="{{ $option['step'] ?? 1 }}" class="{{ $numberClasses }}" />
                             </label>
+                        @elseif ($option['type'] === 'color')
+                            <label for="{{ $fieldId }}" class="flex cursor-pointer items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+                                {{ $tool->optionLabel($key) }}
+                                <span class="flex items-center gap-1.5 rounded-lg border border-zinc-200 bg-white py-1 ps-1 pe-2.5 shadow-xs focus-within:outline-2 focus-within:outline-offset-1 focus-within:outline-accent dark:border-zinc-700 dark:bg-zinc-800">
+                                    <input
+                                        id="{{ $fieldId }}"
+                                        type="color"
+                                        x-model="options.{{ $key }}"
+                                        class="size-6 cursor-pointer rounded-md border-0 bg-transparent p-0 [&::-moz-color-swatch]:rounded-md [&::-moz-color-swatch]:border-black/10 [&::-webkit-color-swatch]:rounded-md [&::-webkit-color-swatch]:border [&::-webkit-color-swatch]:border-black/10 [&::-webkit-color-swatch-wrapper]:p-0 dark:[&::-webkit-color-swatch]:border-white/10"
+                                    />
+                                    <span class="font-mono text-xs text-zinc-700 uppercase dark:text-zinc-200" x-text="options.{{ $key }}"></span>
+                                </span>
+                            </label>
+                        @elseif ($option['type'] === 'image')
+                            {{-- An image picked from disk, kept in the option as a data URL; it never leaves the browser. --}}
+                            <div class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
+                                <label for="{{ $fieldId }}">{{ $tool->optionLabel($key) }}</label>
+                                <input id="{{ $fieldId }}" type="file" accept="image/*" class="sr-only" x-ref="option_{{ $key }}" x-on:change="readOptionImage('{{ $key }}', $event)" />
+                                <img x-show="options.{{ $key }}" x-cloak x-bind:src="options.{{ $key }}" alt="" class="size-7 rounded-md bg-white object-contain ring-1 ring-black/10 dark:ring-white/10" />
+                                <flux:button size="xs" icon="photo" x-on:click="$refs.option_{{ $key }}.click()">{{ __('Open file') }}</flux:button>
+                                <flux:tooltip :content="__('Clear')">
+                                    <flux:button size="xs" variant="ghost" icon="x-mark" x-show="options.{{ $key }}" x-cloak x-on:click="options.{{ $key }} = ''" :aria-label="__('Clear')" />
+                                </flux:tooltip>
+                            </div>
                         @elseif ($option['type'] === 'text')
                             <label for="{{ $fieldId }}" class="flex items-center gap-2 text-sm text-zinc-500 dark:text-zinc-400">
                                 {{ $tool->optionLabel($key) }}
@@ -349,6 +373,24 @@
                                     </flux:button>
                                 </div>
                             </template>
+                        </div>
+                    @elseif ($tool->preview === 'image-output')
+                        {{-- Generated image shown in the output pane; "output" keeps its text (e.g. SVG markup) for Copy and Download. --}}
+                        <div id="tool-output" class="bg-checkerboard relative flex min-h-80 flex-1 items-center justify-center p-6 lg:min-h-[28rem]" aria-describedby="tool-status">
+                            <flux:icon.qr-code x-show="! preview" class="size-16 text-zinc-300 dark:text-zinc-600" />
+                            <img
+                                x-show="preview"
+                                x-cloak
+                                x-bind:src="preview?.src ?? ''"
+                                alt="{{ __('Preview') }}"
+                                class="max-h-[24rem] max-w-full rounded-sm object-contain shadow-sm ring-1 ring-black/5 motion-safe:animate-pop"
+                            />
+                            <span
+                                x-show="preview"
+                                x-cloak
+                                class="absolute end-3 bottom-3 rounded-md bg-white/90 px-2 py-1 font-mono text-[11px] text-zinc-500 shadow-xs ring-1 ring-black/5 dark:bg-zinc-900/90 dark:text-zinc-400 dark:ring-white/10"
+                                x-text="preview?.details"
+                            ></span>
                         </div>
                     @else
                         <textarea

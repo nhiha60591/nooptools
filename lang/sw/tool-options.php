@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Algoriti',
 
+    'error_correction' => 'Usahihishaji wa makosa',
+
+    'size' => 'Ukubwa (px)',
+
+    'margin' => 'Pambizo',
+
+    'foreground' => 'Rangi',
+
+    'background' => 'Mandharinyuma',
+
+    'dot_style' => 'Vitone',
+
+    'corner_style' => 'Pembe',
+
+    'corner_dot_style' => 'Vitone vya pembeni',
+
+    'transparent' => 'Mandharinyuma yenye uwazi',
+
+    'logo' => 'Nembo',
+
+    'logo_size' => 'Ukubwa wa nembo (%)',
+
     'choices' => [
         'format' => 'Muundo',
         'minify' => 'Punguza ukubwa',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Kwatili',
+        'square' => 'Mraba',
+        'rounded' => 'Mviringo',
+        'dots' => 'Vitone',
+        'circle' => 'Duara',
     ],
 ];

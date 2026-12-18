@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Алгоритам',
 
+    'error_correction' => 'Исправљање грешака',
+
+    'size' => 'Величина (px)',
+
+    'margin' => 'Маргина',
+
+    'foreground' => 'Боја',
+
+    'background' => 'Позадина',
+
+    'dot_style' => 'Тачкице',
+
+    'corner_style' => 'Углови',
+
+    'corner_dot_style' => 'Тачкице у угловима',
+
+    'transparent' => 'Провидна позадина',
+
+    'logo' => 'Лого',
+
+    'logo_size' => 'Величина логотипа (%)',
+
     'choices' => [
         'format' => 'Формат',
         'minify' => 'Минификуј',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Квартил',
+        'square' => 'Квадрат',
+        'rounded' => 'Заобљено',
+        'dots' => 'Тачкице',
+        'circle' => 'Круг',
     ],
 ];

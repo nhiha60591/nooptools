@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'Olùpilẹ̀ṣẹ̀ QR Code',
+        'title' => 'Olùpilẹ̀ṣẹ̀ QR Code Ọ̀fẹ́ - Ṣẹ̀dá QR Code gẹ́gẹ́ bí SVG tàbí PNG',
+        'description' => 'Sọ ìjápọ̀, ọ̀rọ̀, ìwọlé Wi-Fi tàbí káàdì ìkànsí di QR code. Yan àwọn àwọ̀, ìwọ̀n àti ìtúnṣe àṣìṣe, lẹ́yìn náà gbà á sílẹ̀ gẹ́gẹ́ bí SVG tàbí PNG. Kò sí ìforúkọsílẹ̀, kò sí àmì omi.',
+        'faq' => [
+            [
+                'question' => 'Ṣé àwọn QR code wọ̀nyí máa ń parí àkókò?',
+                'answer' => 'Rárá. Ọ̀rọ̀ náà wà nínú QR code fúnra rẹ̀, kì í ṣe lórí olupin, nítorí náà ó ń ṣiṣẹ́ níwọ̀n ìgbà tí àkóónú náà bá wúlò. Kò sí àtúnjúwe ìfòpinsí tí a lè pa.',
+            ],
+            [
+                'question' => 'Ṣé kí n gba SVG tàbí PNG?',
+                'answer' => 'SVG jẹ́ àwòrán fékítọ̀ tó máa ń hàn kedere ní ìwọ̀n yòówù, nítorí náà ó dára jù fún ìtẹ̀wé àti àwọn irinṣẹ́ ìṣẹ̀dá. PNG jẹ́ àwòrán piksẹli tó ń ṣiṣẹ́ níbi gbogbo, bíi nínú àwọn ìwé, ìfọ̀rọ̀wérọ̀ àti àwọn ojúewé wẹ́ẹ̀bù.',
+            ],
+            [
+                'question' => 'Ìpele ìtúnṣe àṣìṣe wo ni kí n yàn?',
+                'answer' => 'Àárín gbùngbùn bá ọ̀pọ̀lọpọ̀ lílò mu. Yan Gíga tí a bá máa tẹ kóòdù náà kékeré, tó lè dọ̀tí tàbí tí aó fi àmì ilé-iṣẹ́ bò. Kékeré ń ṣe kóòdù tó kéré jù fún ọ̀rọ̀ gígùn tí a fi hàn lórí ẹ̀rọ ìbòjú.',
+            ],
+            [
+                'question' => 'Ọ̀rọ̀ mélòó ló lè wọ inú QR code?',
+                'answer' => 'Títí dé 2,953 bytes ọ̀rọ̀ ní ìpele Kékeré, tàbí ààmì nọ́ńbà 7,089. Bí o bá ṣe fi púpọ̀ sí i tó, ni kóòdù náà á ṣe dí sí i tí yóò sì le láti ṣàyẹ̀wò, nítorí náà jẹ́ kí àwọn ìjápọ̀ kúrú.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí àwọn àwọ̀ padà?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ àwọn àwọ̀ HEX èyíkéyìí sí i, ṣùgbọ́n jẹ́ kí kóòdù náà ṣókùnkùn lórí ẹ̀yìn tó mọ́lẹ̀ pẹ̀lú ìyàtọ̀ tó lágbára. Ọ̀pọ̀ àwọn olùṣàyẹ̀wò kò lè ka kóòdù tó mọ́lẹ̀ lórí ẹ̀yìn dúdú.',
+            ],
+            [
+                'question' => 'Ṣé a rán ọ̀rọ̀ mi lọ síbìkan?',
+                'answer' => 'Rárá. A ṣẹ̀dá QR code náà nínú ẹ̀rọ aṣàwákiri rẹ, nítorí náà ọ̀rọ̀ náà, pẹ̀lú ọ̀rọ̀ìgbaniwọlé Wi-Fi, kì í dé orí àwọn olupin wa láéláé.',
+            ],
+            [
+                'question' => 'Ṣé mo lè fi àmì ilé-iṣẹ́ mi (logo) kún un?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tẹ Open file lẹ́gbẹ̀ẹ́ Logo, kí o sì yan àwòrán kan. A óò gbé e sí àárín kóòdù náà, kóòdù náà yóò sì yí padà sí High error correction kí ó lè máa ṣiṣẹ́ nígbà tí a bá ṣe scan rẹ̀. Jẹ́ kí ìwọ̀n logo náà jẹ́ 30% tàbí kéré sí i, kí o sì dán kóòdù náà wò pẹ̀lú fóònù rẹ.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Ẹ̀yà :version · :modules × :modules modulu',
+            'too_long' => 'Ọ̀rọ̀ yìí gùn jù fún QR code. Ní ìpele ìtúnṣe àṣìṣe yìí, ààlà jẹ́ :limit bytes. Dín ọ̀rọ̀ náà kù tàbí yan ìpele tó kéré sí i.',
+            'invalid_color' => '":value" kì í ṣe àwọ̀ tó wúlò. Lo kóòdù HEX bíi #000000.',
+            'logo_level' => 'Àtúnṣe àṣìṣe gíga (logo)',
+            'invalid_logo' => 'Logo gbọ́dọ̀ jẹ́ fáìlì àwòrán, bíi PNG, JPG tàbí SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Nọ́mbà sí Ọ̀rọ̀',
         'title' => 'Olùyípadà Nọ́mbà sí Ọ̀rọ̀ Lórí Ayélujára',

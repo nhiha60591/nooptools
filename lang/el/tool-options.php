@@ -111,6 +111,28 @@ return [
 
     'algorithm' => 'Αλγόριθμος',
 
+    'error_correction' => 'Διόρθωση σφαλμάτων',
+
+    'size' => 'Μέγεθος (px)',
+
+    'margin' => 'Περιθώριο',
+
+    'foreground' => 'Χρώμα',
+
+    'background' => 'Φόντο',
+
+    'dot_style' => 'Τελείες',
+
+    'corner_style' => 'Γωνίες',
+
+    'corner_dot_style' => 'Τελείες γωνιών',
+
+    'transparent' => 'Διάφανο φόντο',
+
+    'logo' => 'Λογότυπο',
+
+    'logo_size' => 'Μέγεθος λογοτύπου (%)',
+
     'choices' => [
         'format' => 'Μορφή',
         'minify' => 'Συμπίεση',
@@ -345,5 +367,12 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'Quartile',
+        'square' => 'Τετράγωνο',
+        'rounded' => 'Στρογγυλεμένο',
+        'dots' => 'Τελείες',
+        'circle' => 'Κύκλος',
     ],
 ];

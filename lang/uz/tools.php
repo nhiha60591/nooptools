@@ -636,6 +636,49 @@ return [
         ],
     ],
 
+    'qr-code-generator' => [
+        'name' => 'QR kod generatori',
+        'title' => 'Bepul QR kod generatori - QR kodlarni SVG yoki PNG formatida yarating',
+        'description' => 'Havola, matn, Wi-Fi ma\'lumotlari yoki vizitkani QR kodga aylantiring. Ranglar, o\'lcham va xatolarni tuzatish darajasini tanlang, so\'ng SVG yoki PNG sifatida yuklab oling. Ro\'yxatdan o\'tish shart emas, suv belgisi yo\'q.',
+        'faq' => [
+            [
+                'question' => 'Bu QR kodlarning amal qilish muddati tugaydimi?',
+                'answer' => 'Yo\'q. Matn serverda emas, QR kodning o\'zida saqlanadi, shuning uchun kontent yaroqli bo\'lgancha ishlayveradi. O\'chirib qo\'yish mumkin bo\'lgan kuzatuvchi yo\'naltirish ham yo\'q.',
+            ],
+            [
+                'question' => 'SVG yuklab olaymi yoki PNG?',
+                'answer' => 'SVG vektor rasm bo\'lib, istalgan o\'lchamda ham aniq qoladi, shuning uchun bosma va dizayn dasturlari uchun eng yaxshisi. PNG esa piksellardan iborat rasm bo\'lib, hujjatlar, chatlar va veb-saytlar kabi hamma joyda ishlaydi.',
+            ],
+            [
+                'question' => 'Xatolarni tuzatishning qaysi darajasini tanlashim kerak?',
+                'answer' => 'Ko\'p hollarda Medium (o\'rta) mos keladi. Kod kichik bosilsa, iflos bo\'lishi mumkin bo\'lsa yoki ustiga logotip qo\'yilsa, High (yuqori) darajani tanlang. Low (past) daraja ekranda ko\'rsatiladigan uzun matn uchun eng kichik kodni hosil qiladi.',
+            ],
+            [
+                'question' => 'QR kodga qancha matn sig\'adi?',
+                'answer' => 'Low darajada 2 953 baytgacha matn yoki 7 089 ta raqam sig\'adi. Qancha ko\'p ma\'lumot kiritsangiz, kod shuncha zichlashadi va skanerlash qiyinlashadi, shuning uchun havolalarni qisqa qiling.',
+            ],
+            [
+                'question' => 'Ranglarni o\'zgartirsam bo\'ladimi?',
+                'answer' => 'Ha. Istalgan HEX rangni kiriting, lekin kod to\'q rangda, fon esa och rangda bo\'lsin va kontrast kuchli bo\'lsin. Ko\'plab skanerlar to\'q fondagi och kodlarni o\'qiy olmaydi.',
+            ],
+            [
+                'question' => 'Matnim biror joyga yuboriladimi?',
+                'answer' => 'Yo\'q. QR kod brauzeringizda yaratiladi, shuning uchun matn, jumladan Wi-Fi parollari ham serverlarimizga hech qachon yetib bormaydi.',
+            ],
+            [
+                'question' => 'Logotip qo‘sha olamanmi?',
+                'answer' => 'Ha. Logotip yonidagi «Fayl ochish» tugmasini bosing va rasmni tanlang. U kodning o‘rtasiga joylashtiriladi, kod esa skanerlanishi saqlanib qolishi uchun yuqori xatoliklarni tuzatish darajasiga o‘tadi. Logotip o‘lchamini 30% yoki undan kichik qiling va kodni telefoningizda sinab ko‘ring.',
+            ],
+        ],
+        'labels' => [
+            'details' => 'Versiya :version · :modules × :modules modul',
+            'too_long' => 'Bu matn QR kod uchun juda uzun. Xatolarni tuzatishning bu darajasida chegara :limit bayt. Matnni qisqartiring yoki pastroq darajani tanlang.',
+            'invalid_color' => '":value" yaroqli rang emas. #000000 kabi HEX koddan foydalaning.',
+            'logo_level' => 'Yuqori xatoliklarni tuzatish (logotip)',
+            'invalid_logo' => 'Logotip rasm fayli bo‘lishi kerak, masalan, PNG, JPG yoki SVG.',
+        ],
+    ],
+
     'number-to-words' => [
         'name' => 'Raqamni so\'zga aylantirish',
         'title' => 'Raqamni so\'zga aylantiruvchi onlayn vosita',

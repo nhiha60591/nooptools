@@ -111,6 +111,36 @@ return [
 
     'algorithm' => 'الگورتھم',
 
+    'error_correction' => 'ایرر کریکشن',
+
+    'size' => 'سائز (px)',
+
+    'margin' => 'مارجن',
+
+    'foreground' => 'رنگ',
+
+    'background' => 'پس منظر',
+
+    'dot_style' => 'نقطے',
+
+    'corner_style' => 'کونے',
+
+    'corner_dot_style' => 'کونوں کے نقطے',
+
+    'transparent' => 'شفاف پس منظر',
+
+    'logo' => 'لوگو',
+
+    'logo_size' => 'لوگو کا سائز (%)',
+
+    'bank' => 'بینک',
+
+    'account' => 'اکاؤنٹ نمبر',
+
+    'amount' => 'رقم (VND)',
+
+    'note' => 'ٹرانسفر نوٹ',
+
     'choices' => [
         'format' => 'فارمیٹ',
         'minify' => 'منیفائی',
@@ -345,5 +375,14 @@ return [
         'sha1' => 'SHA-1',
         'sha256' => 'SHA-256',
         'sha512' => 'SHA-512',
+        'svg' => 'SVG',
+        'png' => 'PNG',
+        'quartile' => 'کوارٹائل',
+        'square' => 'چوکور',
+        'rounded' => 'گول کنارے والا',
+        'dots' => 'نقطے',
+        'circle' => 'دائرہ',
+        'static' => 'اسٹیٹک (ادائیگی کرنے والا رقم خود درج کرتا ہے)',
+        'dynamic' => 'ڈائنامک (رقم کے ساتھ)',
     ],
 ];
