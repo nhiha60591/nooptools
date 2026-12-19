@@ -83,7 +83,10 @@ return [
     'transaction_id' => 'Transaction ID',
     'note' => 'Transfer note',
 
+    'tolerance' => 'Color tolerance',
     'choices' => [
+        'ai' => 'AI (photos)',
+        'solid' => 'Solid background (logos)',
         'format' => 'Format',
         'minify' => 'Minify',
         '2' => '2 spaces',

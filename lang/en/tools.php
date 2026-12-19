@@ -377,7 +377,8 @@ return [
         'title' => 'Remove Image Background Online, Free',
         'description' => 'Remove the background from a photo in seconds. Get a transparent PNG or put the subject on a solid color.',
         'faq' => [
-            ['question' => 'Is my image uploaded?', 'answer' => 'Yes. Removing a background needs an AI model, so the image is sent over HTTPS to our server, processed there and deleted within one hour. It is never shared or used for anything else.'],
+            ['question' => 'Is my image uploaded?', 'answer' => 'Only for the AI method. Images on a plain, single-color background, such as most logos and icons, are processed in your browser and never leave your device. Photos are sent over HTTPS to our server for the AI model and deleted within one hour. They are never shared or used for anything else.'],
+            ['question' => 'What do Auto, AI and Solid background do?', 'answer' => 'Solid background removes one even background color with smooth edges, which is the sharpest result for logos, icons and graphics. AI finds the subject in a photo. Auto uses Solid background when the edges of your image are one color, and AI otherwise. Raise the color tolerance if some background is left, lower it if parts of the subject disappear.'],
             ['question' => 'Which images work best?', 'answer' => 'Photos with one clear subject, such as a person, a product or a pet, against a background that stands apart from it. Fine hair and see-through objects may need a quick touch-up.'],
             ['question' => 'Which formats and sizes are supported?', 'answer' => 'PNG, JPG and WebP images up to 20 MB and 6000 × 6000 pixels. The result is always a PNG, the same size as your image.'],
         ],
@@ -387,6 +388,8 @@ return [
             'timeout' => 'This is taking too long. Please try again, or try a smaller image',
             'failed' => 'Could not remove the background from this image. Please try another one',
             'network' => 'Could not reach the server. Check your connection and try again',
+            'method_solid' => 'Solid background · in your browser',
+            'method_ai' => 'AI',
         ],
     ],
 

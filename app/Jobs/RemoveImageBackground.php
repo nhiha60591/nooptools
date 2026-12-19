@@ -51,6 +51,7 @@ class RemoveImageBackground implements ShouldQueue
                 'i',
                 '-m',
                 config('services.rembg.model'),
+                '-ppm',
                 $removals->absolutePath($input),
                 $removals->absolutePath($partial),
             ]);

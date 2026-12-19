@@ -301,6 +301,8 @@ return [
             'preview' => 'image-output',
             'processing' => 'server',
             'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['auto', 'ai', 'solid'], 'default' => 'auto'],
+                'tolerance' => ['type' => 'number', 'min' => 1, 'max' => 60, 'default' => 12],
                 'transparent' => ['type' => 'toggle', 'default' => true],
                 'background' => ['type' => 'color', 'default' => '#ffffff'],
             ],

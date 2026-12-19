@@ -143,7 +143,10 @@ return [
 
     'note' => 'Nội dung chuyển khoản',
 
+    'tolerance' => 'Độ lệch màu',
     'choices' => [
+        'ai' => 'AI (ảnh chụp)',
+        'solid' => 'Nền một màu (logo)',
         'format' => 'Định dạng',
         'minify' => 'Rút gọn',
         2 => '2 dấu cách',

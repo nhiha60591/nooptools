@@ -5,7 +5,7 @@
 
 <h2>What can you do with this background remover?</h2>
 <ul>
-    <li>Remove the background from PNG, JPG and WebP photos automatically.</li>
+    <li>Remove the background from photos with AI, or from logos and icons on a plain background with crisp, smooth edges.</li>
     <li>Download a transparent PNG at the full size of your image.</li>
     <li>Put the subject on a solid color instead, such as white for product photos.</li>
     <li>Change the background color as often as you like without processing the image again.</li>
@@ -20,4 +20,6 @@
 </ol>
 
 <h2>How it works</h2>
-<p>An AI segmentation model finds the main subject in your image and makes everything around it transparent. The model runs on our server, so your image is uploaded over HTTPS. It is deleted, together with the result, within one hour.</p>
+<p>When the edges of your image are one color, the tool removes that color from the edges inward, right in your browser, and smooths the outline so it has no colored halo. Your image is not uploaded.</p>
+<p>For photos, an AI segmentation model finds the main subject and makes everything around it transparent. The model runs on our server, so the image is uploaded over HTTPS. It is deleted, together with the result, within one hour.</p>
+<p>Pick <strong>Solid background</strong> or <strong>AI</strong> in Mode to choose the method yourself, and adjust <strong>Color tolerance</strong> if some background is left or parts of the subject disappear.</p>
