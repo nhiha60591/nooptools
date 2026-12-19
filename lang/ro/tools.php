@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Eliminare fundal',
+        'title' => 'Elimină fundalul unei imagini online, gratuit',
+        'description' => 'Elimină fundalul dintr-o fotografie în câteva secunde. Obține un PNG transparent sau pune subiectul pe o culoare uniformă.',
+        'faq' => [
+            [
+                'question' => 'Imaginea mea este încărcată?',
+                'answer' => 'Da. Eliminarea fundalului necesită un model AI, așa că imaginea este trimisă prin HTTPS către serverul nostru, prelucrată acolo și ștearsă în maximum o oră. Nu este niciodată distribuită și nici folosită în alte scopuri.',
+            ],
+            [
+                'question' => 'Ce imagini funcționează cel mai bine?',
+                'answer' => 'Fotografiile cu un singur subiect clar, precum o persoană, un produs sau un animal de companie, pe un fundal care se distinge de acesta. Părul fin și obiectele transparente pot necesita o retușare rapidă.',
+            ],
+            [
+                'question' => 'Ce formate și dimensiuni sunt acceptate?',
+                'answer' => 'Imagini PNG, JPG și WebP de până la 20 MB și 6000 × 6000 de pixeli. Rezultatul este întotdeauna un PNG, de aceeași dimensiune cu imaginea ta.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Folosește o imagine PNG, JPG sau WebP de până la 20 MB și 6000 × 6000 de pixeli',
+            'rate_limited' => 'Prea multe imagini într-un timp scurt. Așteaptă un minut și încearcă din nou',
+            'timeout' => 'Durează prea mult. Încearcă din nou sau folosește o imagine mai mică',
+            'failed' => 'Nu am putut elimina fundalul din această imagine. Încearcă cu alta',
+            'network' => 'Nu am putut contacta serverul. Verifică conexiunea și încearcă din nou',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 în imagine',
         'title' => 'Decodor online de Base64 în imagine',

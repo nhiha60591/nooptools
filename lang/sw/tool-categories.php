@@ -40,4 +40,9 @@ return [
         'name' => 'Vikokotoo vya wauzaji',
         'description' => 'Kokotoa ada za Etsy, Shopify, eBay na PayPal, faida, margin na markup kwa mauzo ya mtandaoni.',
     ],
+
+    'images' => [
+        'name' => 'Zana za picha',
+        'description' => 'Hariri picha mtandaoni: ondoa mandharinyuma na zaidi.',
+    ],
 ];

@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Suppression d\'arrière-plan',
+        'title' => 'Supprimer l\'arrière-plan d\'une image en ligne, gratuit',
+        'description' => 'Supprimez l\'arrière-plan d\'une photo en quelques secondes. Obtenez un PNG transparent ou placez le sujet sur un fond uni.',
+        'faq' => [
+            [
+                'question' => 'Mon image est-elle envoyée sur un serveur ?',
+                'answer' => 'Oui. La suppression d\'arrière-plan nécessite un modèle d\'IA : l\'image est donc envoyée en HTTPS à notre serveur, traitée sur place, puis supprimée dans l\'heure. Elle n\'est jamais partagée ni utilisée à d\'autres fins.',
+            ],
+            [
+                'question' => 'Quelles images donnent les meilleurs résultats ?',
+                'answer' => 'Les photos avec un sujet bien net, comme une personne, un produit ou un animal, sur un arrière-plan qui se distingue clairement. Les cheveux fins et les objets transparents peuvent nécessiter une petite retouche.',
+            ],
+            [
+                'question' => 'Quels formats et quelles tailles sont pris en charge ?',
+                'answer' => 'Les images PNG, JPG et WebP jusqu\'à 20 Mo et 6000 × 6000 pixels. Le résultat est toujours un PNG, de la même taille que votre image.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Utilisez une image PNG, JPG ou WebP de 20 Mo maximum et de 6000 × 6000 pixels maximum',
+            'rate_limited' => 'Trop d\'images en peu de temps. Veuillez patienter une minute et réessayer',
+            'timeout' => 'Le traitement prend trop de temps. Veuillez réessayer ou utiliser une image plus petite',
+            'failed' => 'Impossible de supprimer l\'arrière-plan de cette image. Veuillez en essayer une autre',
+            'network' => 'Impossible de joindre le serveur. Vérifiez votre connexion et réessayez',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 en image',
         'title' => 'Décodeur Base64 en image en ligne',

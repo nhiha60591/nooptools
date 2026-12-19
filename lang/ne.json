@@ -73,5 +73,7 @@
     "Settings": "सेटिङ",
     "Result": "नतिजा",
     "Where the money goes": "पैसा कहाँ जान्छ",
-    "Breakdown": "विवरण"
+    "Breakdown": "विवरण",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "हाम्रो सर्भरमा HTTPS मार्फत प्रशोधन गरिन्छ। तपाईंको फाइल १ घण्टाभित्र मेटाइन्छ।",
+    "Processing…": "प्रशोधन हुँदैछ…"
 }

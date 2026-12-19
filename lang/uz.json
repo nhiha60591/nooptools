@@ -73,5 +73,7 @@
     "Settings": "Sozlamalar",
     "Result": "Natija",
     "Where the money goes": "Pul qayerga ketadi",
-    "Breakdown": "Batafsil taqsimot"
+    "Breakdown": "Batafsil taqsimot",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Serverimizda HTTPS orqali qayta ishlanadi. Faylingiz 1 soat ichida o‘chiriladi.",
+    "Processing…": "Qayta ishlanmoqda…"
 }

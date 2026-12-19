@@ -40,4 +40,9 @@ return [
         'name' => 'Satıcı hesaplayıcıları',
         'description' => 'Online satışlar için Etsy, Shopify, eBay ve PayPal komisyonlarını, kârı, kâr marjını ve kâr oranını (markup) hesaplayın.',
     ],
+
+    'images' => [
+        'name' => 'Görsel araçları',
+        'description' => 'Görselleri online düzenleyin: arka planı kaldırın ve daha fazlasını yapın.',
+    ],
 ];

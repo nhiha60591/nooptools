@@ -40,4 +40,9 @@ return [
         'name' => '賣家計算機',
         'description' => '計算 Etsy、Shopify、eBay 和 PayPal 的手續費、利潤、毛利率與加價率,輕鬆掌握線上銷售成本。',
     ],
+
+    'images' => [
+        'name' => '圖片工具',
+        'description' => '線上編輯圖片:去除背景等功能。',
+    ],
 ];

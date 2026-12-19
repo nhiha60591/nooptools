@@ -73,5 +73,7 @@
     "Settings": "설정",
     "Result": "결과",
     "Where the money goes": "돈이 쓰이는 곳",
-    "Breakdown": "상세 내역"
+    "Breakdown": "상세 내역",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS를 통해 서버에서 처리됩니다. 파일은 1시간 이내에 삭제됩니다.",
+    "Processing…": "처리 중…"
 }

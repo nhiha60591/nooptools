@@ -381,9 +381,17 @@
                     @elseif ($tool->preview === 'image-output')
                         {{-- Generated image shown in the output pane; "output" keeps its text (e.g. SVG markup) for Copy and Download. --}}
                         <div id="tool-output" class="bg-checkerboard relative flex min-h-80 flex-1 items-center justify-center p-6 lg:min-h-[28rem]" aria-describedby="tool-status">
-                            <flux:icon.qr-code x-show="! preview" class="size-16 text-zinc-300 dark:text-zinc-600" />
+                            @if ($tool->inputType === 'image')
+                                <flux:icon.photo x-show="! preview && ! working" class="size-16 text-zinc-300 dark:text-zinc-600" />
+                                <span x-show="working" x-cloak class="flex flex-col items-center gap-3 text-sm text-zinc-500 dark:text-zinc-400">
+                                    <flux:icon.arrow-path class="size-10 motion-safe:animate-spin text-indigo-400" />
+                                    {{ __('Processing…') }}
+                                </span>
+                            @else
+                                <flux:icon.qr-code x-show="! preview" class="size-16 text-zinc-300 dark:text-zinc-600" />
+                            @endif
                             <img
-                                x-show="preview"
+                                x-show="preview && ! working"
                                 x-cloak
                                 x-bind:src="preview?.src ?? ''"
                                 alt="{{ __('Preview') }}"
@@ -492,7 +500,11 @@
             <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-t border-zinc-200/80 bg-zinc-50/70 px-4 py-2.5 text-xs text-zinc-500 dark:border-zinc-800 dark:bg-zinc-900/60 dark:text-zinc-400">
                 <p class="flex items-center gap-1.5">
                     <flux:icon.lock-closed variant="micro" class="text-emerald-500" />
-                    {{ __('Runs in your browser. Your data is never sent to our servers.') }}
+                    @if ($tool->runsOnServer)
+                        {{ __('Processed on our server over HTTPS. Your file is deleted within 1 hour.') }}
+                    @else
+                        {{ __('Runs in your browser. Your data is never sent to our servers.') }}
+                    @endif
                 </p>
                 <p class="flex items-center gap-1.5 max-sm:hidden">
                     <kbd class="{{ $kbdClasses }}" x-text="/Mac|iPhone|iPad/.test(navigator.platform) ? '⌘' : 'Ctrl'">Ctrl</kbd>

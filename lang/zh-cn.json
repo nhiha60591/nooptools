@@ -73,5 +73,7 @@
     "Settings": "设置",
     "Result": "结果",
     "Where the money goes": "资金去向",
-    "Breakdown": "明细"
+    "Breakdown": "明细",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "通过 HTTPS 在我们的服务器上处理。您的文件将在 1 小时内删除。",
+    "Processing…": "处理中…"
 }

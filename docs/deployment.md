@@ -461,7 +461,17 @@ This does not undo migrations. If a migration must be undone, run `php artisan m
 
 ## Queue worker and scheduler
 
-Neither is needed yet: nothing is queued and `routes/console.php` schedules nothing. Set them up when that changes.
+Both are required by the background remover: each upload is a queued `RemoveImageBackground` job, and the scheduler runs `background-removals:prune` every 15 minutes to delete uploads older than an hour. Run **one** worker only: a rembg job needs about 1 GB of RAM, so on a 2 GB server jobs must run one at a time.
+
+**rembg:** the job runs the [rembg](https://github.com/danielgatis/rembg) CLI. Install it for the `deploy` user, then run it once so the model is downloaded before the first visitor waits for it:
+
+```bash
+apt install -y pipx
+sudo -u deploy pipx install "rembg[cpu,cli]"
+sudo -u deploy /home/deploy/.local/bin/rembg i -m isnet-general-use /path/to/any.jpg /tmp/out.png
+```
+
+Set `REMBG_BINARY=/home/deploy/.local/bin/rembg` in `shared/.env` (and `REMBG_MODEL` to use another rembg model, such as the lighter `u2netp`).
 
 **Queue worker:** a systemd unit, `/etc/systemd/system/nooptools-queue.service`:
 

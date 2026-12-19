@@ -73,5 +73,7 @@
     "Settings": "Mipangilio",
     "Result": "Matokeo",
     "Where the money goes": "Pesa zinakoenda",
-    "Breakdown": "Mchanganuo"
+    "Breakdown": "Mchanganuo",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Inachakatwa kwenye seva yetu kupitia HTTPS. Faili lako hufutwa ndani ya saa 1.",
+    "Processing…": "Inachakata…"
 }

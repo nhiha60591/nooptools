@@ -73,5 +73,7 @@
     "Settings": "Beállítások",
     "Result": "Eredmény",
     "Where the money goes": "Hová megy a pénz",
-    "Breakdown": "Részletezés"
+    "Breakdown": "Részletezés",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS-kapcsolaton keresztül, a szerverünkön dolgozzuk fel. A fájlt 1 órán belül töröljük.",
+    "Processing…": "Feldolgozás…"
 }

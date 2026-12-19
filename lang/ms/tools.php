@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Penghapus Latar Belakang',
+        'title' => 'Padam Latar Belakang Imej Dalam Talian, Percuma',
+        'description' => 'Padam latar belakang foto dalam beberapa saat. Dapatkan PNG lutsinar atau letakkan subjek pada warna pepejal.',
+        'faq' => [
+            [
+                'question' => 'Adakah imej saya dimuat naik?',
+                'answer' => 'Ya. Memadam latar belakang memerlukan model AI, jadi imej dihantar melalui HTTPS ke pelayan kami, diproses di sana dan dipadam dalam masa satu jam. Imej tidak akan dikongsi atau digunakan untuk tujuan lain.',
+            ],
+            [
+                'question' => 'Imej yang manakah paling sesuai?',
+                'answer' => 'Foto dengan satu subjek yang jelas, seperti seseorang, produk atau haiwan peliharaan, dengan latar belakang yang berbeza daripada subjek. Rambut halus dan objek lut sinar mungkin perlu dibaiki sedikit.',
+            ],
+            [
+                'question' => 'Format dan saiz apakah yang disokong?',
+                'answer' => 'Imej PNG, JPG dan WebP sehingga 20 MB dan 6000 × 6000 piksel. Hasilnya sentiasa PNG, dengan saiz yang sama seperti imej anda.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Gunakan imej PNG, JPG atau WebP sehingga 20 MB dan 6000 × 6000 piksel',
+            'rate_limited' => 'Terlalu banyak imej dalam masa singkat. Sila tunggu seminit dan cuba lagi',
+            'timeout' => 'Proses ini terlalu lama. Sila cuba lagi, atau cuba imej yang lebih kecil',
+            'failed' => 'Tidak dapat memadam latar belakang imej ini. Sila cuba imej lain',
+            'network' => 'Tidak dapat menghubungi pelayan. Semak sambungan anda dan cuba lagi',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 ke Imej',
         'title' => 'Penyahkod Base64 ke Imej Dalam Talian',

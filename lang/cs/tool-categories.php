@@ -40,4 +40,9 @@ return [
         'name' => 'Kalkulačky pro prodejce',
         'description' => 'Spočítejte poplatky Etsy, Shopify, eBay a PayPal, zisk, marži a přirážku pro online prodej.',
     ],
+
+    'images' => [
+        'name' => 'Nástroje pro obrázky',
+        'description' => 'Upravujte obrázky online: odstraňte pozadí a další.',
+    ],
 ];

@@ -40,4 +40,9 @@ return [
         'name' => 'Kalkulator penjual',
         'description' => 'Hitung biaya Etsy, Shopify, eBay, dan PayPal, serta keuntungan, margin, dan markup untuk penjualan online.',
     ],
+
+    'images' => [
+        'name' => 'Alat gambar',
+        'description' => 'Edit gambar online: hapus latar belakang dan lainnya.',
+    ],
 ];

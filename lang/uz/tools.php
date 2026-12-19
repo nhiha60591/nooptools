@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Fon olib tashlash',
+        'title' => 'Rasm fonini onlayn bepul olib tashlash',
+        'description' => 'Fotosuratdan fonni soniyalar ichida olib tashlang. Shaffof PNG oling yoki obyektni bir xil rangli fonga joylang.',
+        'faq' => [
+            [
+                'question' => 'Rasmim yuklanadimi?',
+                'answer' => 'Ha. Fonni olib tashlash uchun sun\'iy intellekt modeli kerak, shuning uchun rasm HTTPS orqali serverimizga yuboriladi, o\'sha yerda qayta ishlanadi va bir soat ichida o\'chiriladi. U hech kimga berilmaydi va boshqa maqsadda ishlatilmaydi.',
+            ],
+            [
+                'question' => 'Qaysi rasmlar eng yaxshi natija beradi?',
+                'answer' => 'Bitta aniq obyekti bor, masalan odam, mahsulot yoki uy hayvoni tushirilgan va foni obyektdan ajralib turadigan suratlar. Mayda sochlar va shaffof buyumlarni ozgina tuzatish kerak bo\'lishi mumkin.',
+            ],
+            [
+                'question' => 'Qaysi formatlar va o\'lchamlar qo\'llab-quvvatlanadi?',
+                'answer' => '20 MB gacha va 6000 × 6000 piksel o\'lchamgacha bo\'lgan PNG, JPG va WebP rasmlar. Natija doim PNG bo\'ladi va rasmingiz bilan bir xil o\'lchamda chiqadi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '20 MB gacha va 6000 × 6000 piksel o\'lchamgacha bo\'lgan PNG, JPG yoki WebP rasmdan foydalaning',
+            'rate_limited' => 'Qisqa vaqt ichida juda ko\'p rasm yuborildi. Iltimos, bir daqiqa kutib, qayta urinib ko\'ring',
+            'timeout' => 'Bu juda uzoq davom etmoqda. Iltimos, qayta urinib ko\'ring yoki kichikroq rasmdan foydalaning',
+            'failed' => 'Bu rasmning fonini olib tashlab bo\'lmadi. Iltimos, boshqa rasmni sinab ko\'ring',
+            'network' => 'Serverga ulanib bo\'lmadi. Internet aloqasini tekshirib, qayta urinib ko\'ring',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 dan rasmga',
         'title' => 'Base64 dan rasmga dekoder onlayn',

@@ -73,5 +73,7 @@
     "Settings": "सेटिंग्ज",
     "Result": "निकाल",
     "Where the money goes": "पैसे कुठे जातात",
-    "Breakdown": "तपशीलवार विभागणी"
+    "Breakdown": "तपशीलवार विभागणी",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "आमच्या सर्व्हरवर HTTPS द्वारे प्रक्रिया केली जाते. तुमची फाइल 1 तासाच्या आत हटवली जाते.",
+    "Processing…": "प्रक्रिया सुरू आहे…"
 }

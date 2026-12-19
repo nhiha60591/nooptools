@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Usuwanie tła',
+        'title' => 'Usuń tło ze zdjęcia online, za darmo',
+        'description' => 'Usuń tło ze zdjęcia w kilka sekund. Pobierz przezroczysty plik PNG lub umieść obiekt na jednolitym kolorze.',
+        'faq' => [
+            [
+                'question' => 'Czy mój obraz jest przesyłany?',
+                'answer' => 'Tak. Usunięcie tła wymaga modelu AI, więc obraz jest wysyłany przez HTTPS na nasz serwer, tam przetwarzany i usuwany w ciągu godziny. Nigdy nie jest udostępniany ani wykorzystywany do niczego innego.',
+            ],
+            [
+                'question' => 'Jakie obrazy sprawdzają się najlepiej?',
+                'answer' => 'Zdjęcia z jednym wyraźnym obiektem, takim jak osoba, produkt czy zwierzę, na tle, które się od niego odróżnia. Cienkie włosy i przezroczyste przedmioty mogą wymagać drobnych poprawek.',
+            ],
+            [
+                'question' => 'Jakie formaty i rozmiary są obsługiwane?',
+                'answer' => 'Obrazy PNG, JPG i WebP do 20 MB i 6000 × 6000 pikseli. Wynik jest zawsze plikiem PNG o takim samym rozmiarze jak Twój obraz.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Użyj obrazu PNG, JPG lub WebP do 20 MB i 6000 × 6000 pikseli',
+            'rate_limited' => 'Zbyt wiele obrazów w krótkim czasie. Poczekaj minutę i spróbuj ponownie',
+            'timeout' => 'To trwa zbyt długo. Spróbuj ponownie lub użyj mniejszego obrazu',
+            'failed' => 'Nie udało się usunąć tła z tego obrazu. Spróbuj z innym',
+            'network' => 'Nie można połączyć się z serwerem. Sprawdź połączenie i spróbuj ponownie',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 na obraz',
         'title' => 'Dekoder Base64 na obraz online',

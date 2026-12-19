@@ -40,4 +40,9 @@ return [
         'name' => 'Calculateurs pour vendeurs',
         'description' => 'Calculez les frais Etsy, Shopify, eBay et PayPal, ainsi que le bénéfice, la marge et le coefficient multiplicateur pour vos ventes en ligne.',
     ],
+
+    'images' => [
+        'name' => 'Outils d\'image',
+        'description' => 'Modifiez vos images en ligne : supprimez l\'arrière-plan et bien plus encore.',
+    ],
 ];

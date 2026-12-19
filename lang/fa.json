@@ -73,5 +73,7 @@
     "Settings": "تنظیمات",
     "Result": "نتیجه",
     "Where the money goes": "پولتان کجا خرج می‌شود",
-    "Breakdown": "جزئیات"
+    "Breakdown": "جزئیات",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "فایل شما روی سرور ما و از طریق HTTPS پردازش می‌شود و ظرف ۱ ساعت حذف خواهد شد.",
+    "Processing…": "در حال پردازش…"
 }

@@ -40,4 +40,9 @@ return [
         'name' => 'Na\'urorin lissafi ga masu sayarwa',
         'description' => 'Lissafa kuɗin Etsy, Shopify, eBay da PayPal, riba, ribar kaso (margin) da ƙarin farashi (markup) na sayar da kaya a intanet.',
     ],
+
+    'images' => [
+        'name' => 'Kayan aikin hotuna',
+        'description' => 'Gyara hotuna a kan layi: cire bangon hoto (background) da ƙari.',
+    ],
 ];

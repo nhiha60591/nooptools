@@ -40,4 +40,9 @@ return [
         'name' => 'Kalkulator penjual',
         'description' => 'Kira yuran Etsy, Shopify, eBay dan PayPal, serta untung, margin dan markup bagi jualan dalam talian.',
     ],
+
+    'images' => [
+        'name' => 'Alat imej',
+        'description' => 'Edit imej dalam talian: buang latar belakang dan banyak lagi.',
+    ],
 ];

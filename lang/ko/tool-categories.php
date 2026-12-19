@@ -40,4 +40,9 @@ return [
         'name' => '판매자 계산기',
         'description' => '온라인 판매를 위한 Etsy, Shopify, eBay, PayPal 수수료와 수익, 마진, 마크업을 계산해 보세요.',
     ],
+
+    'images' => [
+        'name' => '이미지 도구',
+        'description' => '온라인에서 이미지를 편집하세요: 배경 제거 등 다양한 기능을 제공합니다.',
+    ],
 ];

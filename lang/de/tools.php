@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Hintergrund entfernen',
+        'title' => 'Bildhintergrund online entfernen – kostenlos',
+        'description' => 'Entferne den Hintergrund eines Fotos in Sekunden. Erhalte ein transparentes PNG oder setze das Motiv auf eine einfarbige Fläche.',
+        'faq' => [
+            [
+                'question' => 'Wird mein Bild hochgeladen?',
+                'answer' => 'Ja. Zum Entfernen des Hintergrunds ist ein KI-Modell nötig. Das Bild wird daher per HTTPS an unseren Server gesendet, dort verarbeitet und innerhalb einer Stunde gelöscht. Es wird weder weitergegeben noch für andere Zwecke verwendet.',
+            ],
+            [
+                'question' => 'Welche Bilder funktionieren am besten?',
+                'answer' => 'Fotos mit einem klaren Motiv, etwa einer Person, einem Produkt oder einem Haustier, vor einem Hintergrund, der sich deutlich davon abhebt. Feine Haare und durchsichtige Objekte müssen eventuell kurz nachbearbeitet werden.',
+            ],
+            [
+                'question' => 'Welche Formate und Größen werden unterstützt?',
+                'answer' => 'PNG-, JPG- und WebP-Bilder bis 20 MB und 6000 × 6000 Pixel. Das Ergebnis ist immer ein PNG in der gleichen Größe wie dein Bild.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Verwende ein PNG-, JPG- oder WebP-Bild bis 20 MB und 6000 × 6000 Pixel',
+            'rate_limited' => 'Zu viele Bilder in kurzer Zeit. Bitte warte eine Minute und versuche es erneut',
+            'timeout' => 'Das dauert zu lange. Bitte versuche es erneut oder verwende ein kleineres Bild',
+            'failed' => 'Der Hintergrund dieses Bildes konnte nicht entfernt werden. Bitte versuche es mit einem anderen Bild',
+            'network' => 'Der Server ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 zu Bild',
         'title' => 'Base64 in Bild umwandeln – online',

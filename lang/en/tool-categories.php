@@ -33,4 +33,8 @@ return [
         'name' => 'Seller calculators',
         'description' => 'Calculate Etsy, Shopify, eBay and PayPal fees, profit, margin and markup for online sales.',
     ],
+    'images' => [
+        'name' => 'Image tools',
+        'description' => 'Edit images online: remove backgrounds and more.',
+    ],
 ];

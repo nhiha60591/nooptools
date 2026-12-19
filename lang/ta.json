@@ -73,5 +73,7 @@
     "Settings": "அமைப்புகள்",
     "Result": "முடிவு",
     "Where the money goes": "பணம் எங்கே செல்கிறது",
-    "Breakdown": "விரிவான பிரிப்பு"
+    "Breakdown": "விரிவான பிரிப்பு",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS வழியாக எங்கள் சேவையகத்தில் செயலாக்கப்படும். உங்கள் கோப்பு 1 மணி நேரத்திற்குள் நீக்கப்படும்.",
+    "Processing…": "செயலாக்கப்படுகிறது…"
 }

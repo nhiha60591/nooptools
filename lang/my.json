@@ -73,5 +73,7 @@
     "Settings": "ဆက်တင်များ",
     "Result": "ရလဒ်",
     "Where the money goes": "ငွေကြေးသုံးစွဲမှု",
-    "Breakdown": "အသေးစိတ်ခွဲခြမ်းစိတ်ဖြာချက်"
+    "Breakdown": "အသေးစိတ်ခွဲခြမ်းစိတ်ဖြာချက်",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "ကျွန်ုပ်တို့၏ဆာဗာတွင် HTTPS ဖြင့် လုပ်ဆောင်ပါသည်။ သင့်ဖိုင်ကို ၁ နာရီအတွင်း ဖျက်ပစ်ပါမည်။",
+    "Processing…": "လုပ်ဆောင်နေသည်…"
 }

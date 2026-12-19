@@ -40,4 +40,9 @@ return [
         'name' => 'Rekenmachines voor verkopers',
         'description' => 'Bereken de kosten van Etsy, Shopify, eBay en PayPal, plus winst, marge en winstopslag voor online verkoop.',
     ],
+
+    'images' => [
+        'name' => 'Afbeeldingstools',
+        'description' => 'Bewerk afbeeldingen online: verwijder achtergronden en meer.',
+    ],
 ];

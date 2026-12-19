@@ -73,5 +73,7 @@
     "Settings": "Instellingen",
     "Result": "Resultaat",
     "Where the money goes": "Waar het geld naartoe gaat",
-    "Breakdown": "Specificatie"
+    "Breakdown": "Specificatie",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Wordt via HTTPS op onze server verwerkt. Je bestand wordt binnen 1 uur verwijderd.",
+    "Processing…": "Bezig met verwerken…"
 }

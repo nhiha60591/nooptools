@@ -73,5 +73,7 @@
     "Settings": "הגדרות",
     "Result": "תוצאה",
     "Where the money goes": "לאן הכסף הולך",
-    "Breakdown": "פירוט"
+    "Breakdown": "פירוט",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "הקובץ מעובד בשרת שלנו באמצעות HTTPS ונמחק תוך שעה אחת.",
+    "Processing…": "מעבד…"
 }

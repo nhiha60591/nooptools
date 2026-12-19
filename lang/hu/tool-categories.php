@@ -40,4 +40,9 @@ return [
         'name' => 'Eladói kalkulátorok',
         'description' => 'Számold ki az Etsy, Shopify, eBay és PayPal díjakat, a nyereséget, a árrést és az árrésszázalékot online értékesítéshez.',
     ],
+
+    'images' => [
+        'name' => 'Képszerkesztő eszközök',
+        'description' => 'Szerkessz képeket online: háttér eltávolítása és még sok más.',
+    ],
 ];

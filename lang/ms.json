@@ -73,5 +73,7 @@
     "Settings": "Tetapan",
     "Result": "Keputusan",
     "Where the money goes": "Ke mana wang pergi",
-    "Breakdown": "Pecahan"
+    "Breakdown": "Pecahan",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Diproses pada pelayan kami melalui HTTPS. Fail anda akan dipadam dalam masa 1 jam.",
+    "Processing…": "Memproses…"
 }

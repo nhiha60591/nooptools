@@ -40,4 +40,9 @@ return [
         'name' => 'Calcolatori per venditori',
         'description' => 'Calcola commissioni di Etsy, Shopify, eBay e PayPal, profitto, margine e ricarico per le vendite online.',
     ],
+
+    'images' => [
+        'name' => 'Strumenti per immagini',
+        'description' => 'Modifica le immagini online: rimuovi lo sfondo e molto altro.',
+    ],
 ];

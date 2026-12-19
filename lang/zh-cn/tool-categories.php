@@ -40,4 +40,9 @@ return [
         'name' => '卖家计算器',
         'description' => '计算 Etsy、Shopify、eBay 和 PayPal 的手续费,以及网店销售的利润、利润率和加价率。',
     ],
+
+    'images' => [
+        'name' => '图片工具',
+        'description' => '在线编辑图片：抠图去背景等。',
+    ],
 ];

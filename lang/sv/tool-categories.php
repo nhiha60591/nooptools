@@ -40,4 +40,9 @@ return [
         'name' => 'Kalkylatorer för säljare',
         'description' => 'Beräkna avgifter för Etsy, Shopify, eBay och PayPal samt vinst, marginal och påslag för försäljning online.',
     ],
+
+    'images' => [
+        'name' => 'Bildverktyg',
+        'description' => 'Redigera bilder online: ta bort bakgrunder och mycket mer.',
+    ],
 ];

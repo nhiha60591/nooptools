@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Rimozione sfondo',
+        'title' => 'Rimuovi lo sfondo dalle immagini online, gratis',
+        'description' => 'Rimuovi lo sfondo da una foto in pochi secondi. Ottieni un PNG trasparente oppure metti il soggetto su un colore pieno.',
+        'faq' => [
+            [
+                'question' => 'La mia immagine viene caricata?',
+                'answer' => 'Sì. Per rimuovere lo sfondo serve un modello di intelligenza artificiale, quindi l\'immagine viene inviata via HTTPS al nostro server, elaborata e poi eliminata entro un\'ora. Non viene mai condivisa né usata per altri scopi.',
+            ],
+            [
+                'question' => 'Quali immagini funzionano meglio?',
+                'answer' => 'Foto con un unico soggetto ben definito, come una persona, un prodotto o un animale domestico, su uno sfondo che si distingue chiaramente. Capelli sottili e oggetti trasparenti potrebbero richiedere un rapido ritocco.',
+            ],
+            [
+                'question' => 'Quali formati e dimensioni sono supportati?',
+                'answer' => 'Immagini PNG, JPG e WebP fino a 20 MB e 6000 × 6000 pixel. Il risultato è sempre un PNG, delle stesse dimensioni dell\'immagine originale.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Usa un\'immagine PNG, JPG o WebP fino a 20 MB e 6000 × 6000 pixel',
+            'rate_limited' => 'Troppe immagini in poco tempo. Attendi un minuto e riprova',
+            'timeout' => 'L\'operazione sta richiedendo troppo tempo. Riprova oppure usa un\'immagine più piccola',
+            'failed' => 'Impossibile rimuovere lo sfondo da questa immagine. Provane un\'altra',
+            'network' => 'Impossibile raggiungere il server. Controlla la connessione e riprova',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 in immagine',
         'title' => 'Decodificatore online da Base64 a immagine',

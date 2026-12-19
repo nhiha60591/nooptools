@@ -40,4 +40,9 @@ return [
         'name' => 'Công cụ tính toán cho người bán',
         'description' => 'Tính phí Etsy, Shopify, eBay và PayPal, lợi nhuận, biên lợi nhuận và tỷ lệ markup cho bán hàng trực tuyến.',
     ],
+
+    'images' => [
+        'name' => 'Công cụ xử lý ảnh',
+        'description' => 'Chỉnh sửa ảnh trực tuyến: xóa nền ảnh và nhiều tính năng khác.',
+    ],
 ];

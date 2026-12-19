@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Xóa phông nền ảnh',
+        'title' => 'Xóa nền ảnh online miễn phí',
+        'description' => 'Xóa nền khỏi ảnh chỉ trong vài giây. Nhận ảnh PNG nền trong suốt hoặc đặt chủ thể lên nền màu đơn sắc.',
+        'faq' => [
+            [
+                'question' => 'Ảnh của tôi có bị tải lên không?',
+                'answer' => 'Có. Việc xóa nền cần đến mô hình AI, nên ảnh được gửi qua HTTPS đến máy chủ của chúng tôi, xử lý tại đó và xóa trong vòng một giờ. Ảnh không bao giờ được chia sẻ hay dùng cho mục đích nào khác.',
+            ],
+            [
+                'question' => 'Loại ảnh nào cho kết quả tốt nhất?',
+                'answer' => 'Ảnh có một chủ thể rõ ràng, chẳng hạn như người, sản phẩm hoặc thú cưng, với phông nền khác biệt so với chủ thể. Tóc mảnh và vật thể trong suốt có thể cần chỉnh sửa lại đôi chút.',
+            ],
+            [
+                'question' => 'Hỗ trợ những định dạng và kích thước nào?',
+                'answer' => 'Ảnh PNG, JPG và WebP tối đa 20 MB và 6000 × 6000 pixel. Kết quả luôn là ảnh PNG, có cùng kích thước với ảnh gốc của bạn.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hãy dùng ảnh PNG, JPG hoặc WebP tối đa 20 MB và 6000 × 6000 pixel',
+            'rate_limited' => 'Bạn gửi quá nhiều ảnh trong thời gian ngắn. Vui lòng đợi một phút rồi thử lại',
+            'timeout' => 'Quá trình này mất quá nhiều thời gian. Vui lòng thử lại hoặc dùng ảnh nhỏ hơn',
+            'failed' => 'Không thể xóa nền của ảnh này. Vui lòng thử ảnh khác',
+            'network' => 'Không thể kết nối đến máy chủ. Hãy kiểm tra kết nối mạng và thử lại',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sang ảnh',
         'title' => 'Giải mã Base64 sang ảnh trực tuyến',

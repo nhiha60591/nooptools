@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Fon silici',
+        'title' => 'Şəkil fonunu onlayn və pulsuz silin',
+        'description' => 'Fotonun fonunu saniyələr içində silin. Şəffaf PNG əldə edin və ya obyekti vahid rəngli fonun üzərinə qoyun.',
+        'faq' => [
+            [
+                'question' => 'Şəklim yüklənir?',
+                'answer' => 'Bəli. Fonu silmək üçün süni intellekt modeli lazımdır, ona görə şəkil HTTPS vasitəsilə serverimizə göndərilir, orada emal olunur və bir saat ərzində silinir. Şəkil heç vaxt paylaşılmır və başqa məqsədlər üçün istifadə edilmir.',
+            ],
+            [
+                'question' => 'Hansı şəkillər daha yaxşı nəticə verir?',
+                'answer' => 'Bir aydın obyekti olan, məsələn insan, məhsul və ya ev heyvanı təsvir edən və fonu obyektdən yaxşı seçilən fotolar. İncə tellər və şəffaf əşyalar üçün kiçik düzəliş lazım ola bilər.',
+            ],
+            [
+                'question' => 'Hansı formatlar və ölçülər dəstəklənir?',
+                'answer' => '20 MB-a və 6000 × 6000 pikselə qədər PNG, JPG və WebP şəkilləri. Nəticə həmişə şəklinizlə eyni ölçüdə PNG olur.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '20 MB-a və 6000 × 6000 pikselə qədər PNG, JPG və ya WebP şəkli istifadə edin',
+            'rate_limited' => 'Qısa müddətdə çox şəkil göndərildi. Bir dəqiqə gözləyin və yenidən cəhd edin',
+            'timeout' => 'Bu, çox uzun çəkir. Yenidən cəhd edin və ya daha kiçik şəkil seçin',
+            'failed' => 'Bu şəklin fonunu silmək mümkün olmadı. Başqa şəkil yoxlayın',
+            'network' => 'Serverə qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın və yenidən cəhd edin',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64-dən Şəkilə',
         'title' => 'Onlayn Base64-dən Şəkil Dekoderi',

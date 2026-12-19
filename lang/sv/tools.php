@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Bakgrundsborttagning',
+        'title' => 'Ta bort bakgrund från bild online, gratis',
+        'description' => 'Ta bort bakgrunden från ett foto på några sekunder. Få en transparent PNG eller placera motivet på en enfärgad bakgrund.',
+        'faq' => [
+            [
+                'question' => 'Laddas min bild upp?',
+                'answer' => 'Ja. För att ta bort en bakgrund krävs en AI-modell, så bilden skickas via HTTPS till vår server, bearbetas där och raderas inom en timme. Den delas aldrig och används inte till något annat.',
+            ],
+            [
+                'question' => 'Vilka bilder fungerar bäst?',
+                'answer' => 'Foton med ett tydligt motiv, till exempel en person, en produkt eller ett husdjur, mot en bakgrund som skiljer sig från motivet. Fint hår och genomskinliga föremål kan behöva putsas till lite efteråt.',
+            ],
+            [
+                'question' => 'Vilka format och storlekar stöds?',
+                'answer' => 'PNG-, JPG- och WebP-bilder på upp till 20 MB och 6000 × 6000 pixlar. Resultatet är alltid en PNG i samma storlek som din bild.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Använd en PNG-, JPG- eller WebP-bild på upp till 20 MB och 6000 × 6000 pixlar',
+            'rate_limited' => 'För många bilder på kort tid. Vänta en minut och försök igen',
+            'timeout' => 'Det tar för lång tid. Försök igen eller testa med en mindre bild',
+            'failed' => 'Det gick inte att ta bort bakgrunden från den här bilden. Prova en annan bild',
+            'network' => 'Det gick inte att nå servern. Kontrollera din anslutning och försök igen',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 till bild',
         'title' => 'Base64 till bildavkodare online',

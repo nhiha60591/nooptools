@@ -40,4 +40,9 @@ return [
         'name' => 'Rechner für Verkäufer',
         'description' => 'Berechne Etsy-, Shopify-, eBay- und PayPal-Gebühren sowie Gewinn, Marge und Aufschlag für deine Online-Verkäufe.',
     ],
+
+    'images' => [
+        'name' => 'Bildtools',
+        'description' => 'Bilder online bearbeiten: Hintergründe entfernen und mehr.',
+    ],
 ];

@@ -73,5 +73,7 @@
     "Settings": "Inställningar",
     "Result": "Resultat",
     "Where the money goes": "Vart pengarna går",
-    "Breakdown": "Sammanställning"
+    "Breakdown": "Sammanställning",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Bearbetas på vår server via HTTPS. Din fil raderas inom 1 timme.",
+    "Processing…": "Bearbetar…"
 }

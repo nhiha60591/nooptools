@@ -40,4 +40,9 @@ return [
         'name' => 'Calculadoras para vendedores',
         'description' => 'Calcula las comisiones de Etsy, Shopify, eBay y PayPal, además del beneficio, el margen y el margen sobre coste (markup) en tus ventas online.',
     ],
+
+    'images' => [
+        'name' => 'Herramientas de imagen',
+        'description' => 'Edita imágenes en línea: elimina fondos y mucho más.',
+    ],
 ];

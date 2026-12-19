@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Odstranění pozadí',
+        'title' => 'Odstranění pozadí z obrázku online zdarma',
+        'description' => 'Odstraňte pozadí z fotografie během několika sekund. Získejte průhledné PNG nebo umístěte objekt na jednobarevné pozadí.',
+        'faq' => [
+            [
+                'question' => 'Nahrává se můj obrázek?',
+                'answer' => 'Ano. K odstranění pozadí je potřeba model umělé inteligence, proto se obrázek odešle přes HTTPS na náš server, tam se zpracuje a do hodiny se smaže. Nikdy se nesdílí ani nepoužívá k jiným účelům.',
+            ],
+            [
+                'question' => 'Které obrázky fungují nejlépe?',
+                'answer' => 'Fotografie s jedním výrazným objektem, například osobou, produktem nebo zvířetem, na pozadí, které se od něj dobře odlišuje. Jemné vlasy a průhledné předměty mohou vyžadovat drobné doladění.',
+            ],
+            [
+                'question' => 'Které formáty a velikosti jsou podporovány?',
+                'answer' => 'Obrázky PNG, JPG a WebP do 20 MB a 6000 × 6000 pixelů. Výsledkem je vždy PNG o stejné velikosti, jakou má váš obrázek.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Použijte obrázek PNG, JPG nebo WebP do 20 MB a 6000 × 6000 pixelů',
+            'rate_limited' => 'Příliš mnoho obrázků za krátkou dobu. Počkejte prosím minutu a zkuste to znovu',
+            'timeout' => 'Trvá to příliš dlouho. Zkuste to prosím znovu nebo použijte menší obrázek',
+            'failed' => 'Z tohoto obrázku se nepodařilo odstranit pozadí. Zkuste prosím jiný',
+            'network' => 'Nepodařilo se spojit se serverem. Zkontrolujte připojení a zkuste to znovu',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 na obrázek',
         'title' => 'Dekodér Base64 na obrázek online',

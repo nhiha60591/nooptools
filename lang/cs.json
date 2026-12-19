@@ -73,5 +73,7 @@
     "Settings": "Nastavení",
     "Result": "Výsledek",
     "Where the money goes": "Kam peníze putují",
-    "Breakdown": "Rozpis"
+    "Breakdown": "Rozpis",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Zpracováváme na našem serveru přes HTTPS. Váš soubor bude do 1 hodiny smazán.",
+    "Processing…": "Zpracování…"
 }

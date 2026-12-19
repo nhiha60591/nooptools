@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BackgroundRemovalController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\SiteController;
 use App\Http\Controllers\ToolController;
@@ -15,6 +16,13 @@ Route::get('sitemaps/{locale}.xml', [SiteController::class, 'localeSitemap'])
     ->name('sitemap.locale');
 Route::get('robots.txt', [SiteController::class, 'robots'])->name('robots');
 Route::get('llms.txt', [SiteController::class, 'llms'])->name('llms');
+
+/* Server side of the background remover: upload, poll, then fetch the PNG. Files are pruned after an hour. */
+Route::prefix('tools/background-remover')->name('background-removals.')->group(function (): void {
+    Route::post('/', [BackgroundRemovalController::class, 'store'])->middleware('throttle:background-removals')->name('store');
+    Route::get('{removal}', [BackgroundRemovalController::class, 'show'])->whereUuid('removal')->name('show');
+    Route::get('{removal}/image', [BackgroundRemovalController::class, 'image'])->whereUuid('removal')->name('image');
+});
 
 Route::prefix('{locale}')
     ->whereIn('locale', Locales::codes())

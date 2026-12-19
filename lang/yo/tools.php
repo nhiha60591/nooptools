@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Ìyọkúrò Ẹ̀yìn Àwòrán',
+        'title' => 'Yọ Ẹ̀yìn Àwòrán Kúrò Lórí Íńtánẹ́ẹ̀tì, Ọ̀fẹ́',
+        'description' => 'Yọ ẹ̀yìn fọ́tò kúrò láàrín ìṣẹ́jú-àáyá díẹ̀. Gba PNG tí kò ní ẹ̀yìn (transparent) tàbí gbé ohun tó wà nínú àwòrán sórí àwọ̀ kan ṣoṣo.',
+        'faq' => [
+            [
+                'question' => 'Ṣé wọ́n ń gbé àwòrán mi sórí ẹ̀rọ olùpèsè (upload)?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yíyọ ẹ̀yìn àwòrán kúrò nílò àwòṣe AI, nítorí náà a máa fi àwòrán náà ránṣẹ́ sí olùpèsè wa nípasẹ̀ HTTPS, a ó ṣe é níbẹ̀, a ó sì pa á rẹ́ láàrín wákàtí kan. A kì í pín in fún ẹnikẹ́ni tàbí lò ó fún ohun mìíràn.',
+            ],
+            [
+                'question' => 'Àwọn àwòrán wo ló ń ṣiṣẹ́ jù?',
+                'answer' => 'Àwọn fọ́tò tó ní ohun pàtàkì kan tó hàn kedere, bíi èèyàn, ọjà tàbí ẹranko ọ̀sìn, tí ẹ̀yìn rẹ̀ yàtọ̀ sí i. Irun tín-ín-rín àti àwọn nǹkan tí a lè ríran là á kọjá lè nílò àtúnṣe díẹ̀.',
+            ],
+            [
+                'question' => 'Àwọn ọ̀nà kíkọ àti ìwọ̀n wo ni a ń gbà?',
+                'answer' => 'Àwọn àwòrán PNG, JPG àti WebP tí kò ju 20 MB àti 6000 × 6000 pixels lọ. Èsì náà jẹ́ PNG nígbà gbogbo, ó sì ní ìwọ̀n kan náà pẹ̀lú àwòrán rẹ.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Lo àwòrán PNG, JPG tàbí WebP tí kò ju 20 MB àti 6000 × 6000 pixels lọ',
+            'rate_limited' => 'Àwọn àwòrán pọ̀ jù láàrín àkókò kúkúrú. Jọ̀wọ́ dúró ìṣẹ́jú kan kí o tún gbìyànjú',
+            'timeout' => 'Èyí ń gba àkókò jù. Jọ̀wọ́ tún gbìyànjú, tàbí lo àwòrán tó kéré jù',
+            'failed' => 'A kò lè yọ ẹ̀yìn àwòrán yìí kúrò. Jọ̀wọ́ gbìyànjú òmíràn',
+            'network' => 'A kò lè dé ọ̀dọ̀ olùpèsè. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o tún gbìyànjú',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sí Aworan',
         'title' => 'Olùyípadà Base64 sí Aworan Lórí Ayélujára',

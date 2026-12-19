@@ -73,5 +73,7 @@
     "Settings": "Parametrlər",
     "Result": "Nəticə",
     "Where the money goes": "Pul hara gedir",
-    "Breakdown": "Təfərrüatlar"
+    "Breakdown": "Təfərrüatlar",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Serverimizdə HTTPS üzərindən emal olunur. Faylınız 1 saat ərzində silinir.",
+    "Processing…": "Emal olunur…"
 }

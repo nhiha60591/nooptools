@@ -29,6 +29,10 @@
 | A calculator's example is its field values, options and result lines
 | (label keys from the tool's "labels"), placed with <x-calculator-example>.
 |
+| "processing" => "server" marks a tool whose module uploads the input to
+| our server (e.g. the background remover); the page says so instead of
+| "runs in your browser".
+|
 */
 
 return [
@@ -42,6 +46,7 @@ return [
         'text' => ['icon' => 'document-text', 'color' => 'rose'],
         'fun' => ['icon' => 'face-smile', 'color' => 'pink'],
         'sellers' => ['icon' => 'shopping-bag', 'color' => 'orange'],
+        'images' => ['icon' => 'photo', 'color' => 'indigo'],
     ],
 
     'tools' => [
@@ -286,6 +291,18 @@ return [
             'preview' => 'image',
             'options' => [
                 'format' => ['type' => 'select', 'choices' => ['data_url', 'base64', 'css', 'html', 'markdown'], 'default' => 'data_url'],
+            ],
+            'sample' => null,
+        ],
+
+        'background-remover' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'image-output',
+            'processing' => 'server',
+            'options' => [
+                'transparent' => ['type' => 'toggle', 'default' => true],
+                'background' => ['type' => 'color', 'default' => '#ffffff'],
             ],
             'sample' => null,
         ],

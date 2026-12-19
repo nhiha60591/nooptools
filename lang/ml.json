@@ -73,5 +73,7 @@
     "Settings": "ക്രമീകരണങ്ങൾ",
     "Result": "ഫലം",
     "Where the money goes": "പണം എവിടെ പോകുന്നു",
-    "Breakdown": "വിശദമായ കണക്ക്"
+    "Breakdown": "വിശദമായ കണക്ക്",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS വഴി ഞങ്ങളുടെ സെർവറിൽ പ്രോസസ്സ് ചെയ്യുന്നു. നിങ്ങളുടെ ഫയൽ 1 മണിക്കൂറിനുള്ളിൽ ഇല്ലാതാക്കപ്പെടും.",
+    "Processing…": "പ്രോസസ്സ് ചെയ്യുന്നു…"
 }

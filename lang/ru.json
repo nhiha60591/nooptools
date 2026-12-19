@@ -73,5 +73,7 @@
     "Settings": "Настройки",
     "Result": "Результат",
     "Where the money goes": "Куда уходят деньги",
-    "Breakdown": "Расшифровка"
+    "Breakdown": "Расшифровка",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Обрабатывается на нашем сервере по протоколу HTTPS. Ваш файл удаляется в течение 1 часа.",
+    "Processing…": "Обработка…"
 }

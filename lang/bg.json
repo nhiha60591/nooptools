@@ -73,5 +73,7 @@
     "Settings": "Настройки",
     "Result": "Резултат",
     "Where the money goes": "Накъде отиват парите",
-    "Breakdown": "Разбивка"
+    "Breakdown": "Разбивка",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Обработва се на нашия сървър през HTTPS. Файлът ви се изтрива до 1 час.",
+    "Processing…": "Обработване…"
 }

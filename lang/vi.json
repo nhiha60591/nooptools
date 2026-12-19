@@ -73,5 +73,7 @@
     "Settings": "Cài đặt",
     "Result": "Kết quả",
     "Where the money goes": "Tiền đi về đâu",
-    "Breakdown": "Chi tiết"
+    "Breakdown": "Chi tiết",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Được xử lý trên máy chủ của chúng tôi qua HTTPS. Tệp của bạn sẽ bị xóa trong vòng 1 giờ.",
+    "Processing…": "Đang xử lý…"
 }

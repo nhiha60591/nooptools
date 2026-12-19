@@ -40,4 +40,9 @@ return [
         'name' => '出品者向け計算ツール',
         'description' => 'Etsy・Shopify・eBay・PayPalの手数料、利益、利益率、マークアップをネット販売向けに計算できます。',
     ],
+
+    'images' => [
+        'name' => '画像ツール',
+        'description' => 'オンラインで画像を編集：背景の削除など。',
+    ],
 ];

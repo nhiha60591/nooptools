@@ -73,5 +73,7 @@
     "Settings": "Mga setting",
     "Result": "Resulta",
     "Where the money goes": "Saan napupunta ang pera",
-    "Breakdown": "Detalye"
+    "Breakdown": "Detalye",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Pinoproseso sa aming server sa pamamagitan ng HTTPS. Made-delete ang iyong file sa loob ng 1 oras.",
+    "Processing…": "Pinoproseso…"
 }

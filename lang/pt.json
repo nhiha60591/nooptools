@@ -73,5 +73,7 @@
     "Settings": "Configurações",
     "Result": "Resultado",
     "Where the money goes": "Para onde vai o dinheiro",
-    "Breakdown": "Detalhamento"
+    "Breakdown": "Detalhamento",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Processado em nosso servidor via HTTPS. Seu arquivo é excluído em até 1 hora.",
+    "Processing…": "Processando…"
 }

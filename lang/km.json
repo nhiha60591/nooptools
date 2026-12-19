@@ -73,5 +73,7 @@
     "Settings": "ការកំណត់",
     "Result": "លទ្ធផល",
     "Where the money goes": "ទឹកប្រាក់ទៅណាខ្លះ",
-    "Breakdown": "ការបំបែកលម្អិត"
+    "Breakdown": "ការបំបែកលម្អិត",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "ដំណើរការនៅលើម៉ាស៊ីនមេរបស់យើងតាមរយៈ HTTPS។ ឯកសាររបស់អ្នកនឹងត្រូវបានលុបក្នុងរយៈពេល 1 ម៉ោង។",
+    "Processing…": "កំពុងដំណើរការ…"
 }

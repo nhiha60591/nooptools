@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Removedor de Fundo',
+        'title' => 'Remover Fundo de Imagem Online e Grátis',
+        'description' => 'Remova o fundo de uma foto em segundos. Obtenha um PNG transparente ou coloque o objeto em uma cor sólida.',
+        'faq' => [
+            [
+                'question' => 'Minha imagem é enviada para um servidor?',
+                'answer' => 'Sim. Remover um fundo exige um modelo de IA, então a imagem é enviada por HTTPS para o nosso servidor, processada lá e excluída em até uma hora. Ela nunca é compartilhada nem usada para qualquer outra finalidade.',
+            ],
+            [
+                'question' => 'Quais imagens funcionam melhor?',
+                'answer' => 'Fotos com um único objeto bem definido, como uma pessoa, um produto ou um animal de estimação, sobre um fundo que se destaque dele. Cabelos finos e objetos transparentes podem precisar de um retoque rápido.',
+            ],
+            [
+                'question' => 'Quais formatos e tamanhos são compatíveis?',
+                'answer' => 'Imagens PNG, JPG e WebP de até 20 MB e 6000 × 6000 pixels. O resultado é sempre um PNG, do mesmo tamanho da sua imagem.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Use uma imagem PNG, JPG ou WebP de até 20 MB e 6000 × 6000 pixels',
+            'rate_limited' => 'Muitas imagens em pouco tempo. Aguarde um minuto e tente novamente',
+            'timeout' => 'Isso está demorando demais. Tente novamente ou use uma imagem menor',
+            'failed' => 'Não foi possível remover o fundo desta imagem. Tente outra',
+            'network' => 'Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 para imagem',
         'title' => 'Decodificador de Base64 para imagem online',

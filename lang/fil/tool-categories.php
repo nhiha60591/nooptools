@@ -40,4 +40,9 @@ return [
         'name' => 'Mga calculator para sa mga nagbebenta',
         'description' => 'Kalkulahin ang mga fee sa Etsy, Shopify, eBay at PayPal, pati ang tubo, margin at markup para sa mga online na benta.',
     ],
+
+    'images' => [
+        'name' => 'Mga tool para sa larawan',
+        'description' => 'Mag-edit ng mga larawan online: mag-alis ng background at marami pang iba.',
+    ],
 ];

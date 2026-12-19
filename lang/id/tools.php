@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Penghapus Latar Belakang',
+        'title' => 'Hapus Latar Belakang Gambar Online, Gratis',
+        'description' => 'Hapus latar belakang foto dalam hitungan detik. Dapatkan PNG transparan atau letakkan objek di atas warna solid.',
+        'faq' => [
+            [
+                'question' => 'Apakah gambar saya diunggah?',
+                'answer' => 'Ya. Menghapus latar belakang membutuhkan model AI, jadi gambar dikirim melalui HTTPS ke server kami, diproses di sana, lalu dihapus dalam waktu satu jam. Gambar tidak pernah dibagikan atau digunakan untuk keperluan lain.',
+            ],
+            [
+                'question' => 'Gambar apa yang hasilnya paling bagus?',
+                'answer' => 'Foto dengan satu objek yang jelas, seperti orang, produk, atau hewan peliharaan, dengan latar belakang yang berbeda dari objeknya. Rambut halus dan benda tembus pandang mungkin perlu dirapikan sedikit.',
+            ],
+            [
+                'question' => 'Format dan ukuran apa yang didukung?',
+                'answer' => 'Gambar PNG, JPG, dan WebP hingga 20 MB dan 6000 × 6000 piksel. Hasilnya selalu berupa PNG dengan ukuran yang sama seperti gambar Anda.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Gunakan gambar PNG, JPG, atau WebP hingga 20 MB dan 6000 × 6000 piksel',
+            'rate_limited' => 'Terlalu banyak gambar dalam waktu singkat. Tunggu satu menit lalu coba lagi',
+            'timeout' => 'Proses ini terlalu lama. Silakan coba lagi, atau gunakan gambar yang lebih kecil',
+            'failed' => 'Tidak dapat menghapus latar belakang gambar ini. Silakan coba gambar lain',
+            'network' => 'Tidak dapat terhubung ke server. Periksa koneksi Anda lalu coba lagi',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 ke Gambar',
         'title' => 'Dekoder Base64 ke Gambar Online',

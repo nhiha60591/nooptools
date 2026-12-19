@@ -40,4 +40,9 @@ return [
         'name' => 'Kalkulatory dla sprzedawców',
         'description' => 'Oblicz opłaty Etsy, Shopify, eBay i PayPal oraz zysk, marżę i narzut w sprzedaży internetowej.',
     ],
+
+    'images' => [
+        'name' => 'Narzędzia do obrazów',
+        'description' => 'Edytuj obrazy online: usuwaj tła i wykonuj inne operacje.',
+    ],
 ];

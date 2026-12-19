@@ -73,5 +73,7 @@
     "Settings": "การตั้งค่า",
     "Result": "ผลลัพธ์",
     "Where the money goes": "เงินไปอยู่ที่ไหนบ้าง",
-    "Breakdown": "รายละเอียด"
+    "Breakdown": "รายละเอียด",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "ประมวลผลบนเซิร์ฟเวอร์ของเราผ่าน HTTPS ไฟล์ของคุณจะถูกลบภายใน 1 ชั่วโมง",
+    "Processing…": "กำลังประมวลผล…"
 }

@@ -53,6 +53,8 @@ function toolWorkspace(config) {
         preview: null,
         copied: false,
         loading: true,
+        /** True while a slow transform (e.g. a server upload) is still running. */
+        working: false,
         options: { ...config.options },
         module: null,
         runId: 0,
@@ -100,6 +102,7 @@ function toolWorkspace(config) {
             const runId = ++this.runId;
 
             if (config.hasInput && this.input.trim() === '') {
+                this.working = false;
                 this.output = '';
                 this.error = '';
                 this.preview = null;
@@ -108,6 +111,8 @@ function toolWorkspace(config) {
                 return;
             }
 
+            this.working = true;
+
             try {
                 const context = { locale: config.locale, t: translator(config.labels) };
                 const result = await this.module.transform(this.input, { ...this.options }, context);
@@ -115,6 +120,8 @@ function toolWorkspace(config) {
                 if (runId !== this.runId) {
                     return;
                 }
+
+                this.working = false;
 
                 this.output = typeof result === 'string' ? result : result.output;
                 this.preview = typeof result === 'string' ? null : (result.preview ?? null);
@@ -125,6 +132,7 @@ function toolWorkspace(config) {
                     return;
                 }
 
+                this.working = false;
                 this.output = '';
                 this.preview = null;
                 this.error = exception instanceof Error ? exception.message : String(exception);

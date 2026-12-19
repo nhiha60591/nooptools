@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Mai Cire Bangon Hoto',
+        'title' => 'Cire Bangon Hoto a Intanet, Kyauta',
+        'description' => 'Cire bangon hoto cikin daƙiƙu. Sami PNG mai haske (transparent) ko ka sanya abin hoton a kan launi ɗaya.',
+        'faq' => [
+            [
+                'question' => 'Ana ɗora hotona?',
+                'answer' => 'Eh. Cire bango yana buƙatar samfurin AI, don haka ana aika hoton ta HTTPS zuwa sabar mu, a sarrafa shi a can, a share shi cikin awa ɗaya. Ba a taɓa raba shi ko amfani da shi don wani abu daban.',
+            ],
+            [
+                'question' => 'Waɗanne hotuna ne suka fi dacewa?',
+                'answer' => 'Hotuna masu abu ɗaya bayyananne, kamar mutum, kaya ko dabba, a kan bango da ya bambanta da shi. Siraran gashi da abubuwan da ake gani ta cikinsu na iya buƙatar ɗan gyara.',
+            ],
+            [
+                'question' => 'Waɗanne nau\'i da girma ake tallafawa?',
+                'answer' => 'Hotunan PNG, JPG da WebP har zuwa 20 MB da pixels 6000 × 6000. Sakamakon koyaushe PNG ne, girmansa ɗaya da na hotonka.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Yi amfani da hoton PNG, JPG ko WebP har zuwa 20 MB da pixels 6000 × 6000',
+            'rate_limited' => 'Hotuna sun yi yawa cikin ɗan lokaci kaɗan. Da fatan za a jira minti ɗaya a sake gwadawa',
+            'timeout' => 'Wannan yana ɗaukar lokaci mai tsawo. Da fatan za a sake gwadawa, ko a gwada hoto mafi ƙanƙanta',
+            'failed' => 'Ba a iya cire bangon wannan hoton ba. Da fatan za a gwada wani',
+            'network' => 'Ba a iya haɗawa da sabar ba. Duba haɗin intanet ɗinka ka sake gwadawa',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 zuwa Hoto',
         'title' => 'Mai Dakile Base64 zuwa Hoto a Intanet',

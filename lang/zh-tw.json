@@ -73,5 +73,7 @@
     "Settings": "設定",
     "Result": "結果",
     "Where the money goes": "錢花在哪裡",
-    "Breakdown": "明細"
+    "Breakdown": "明細",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "透過 HTTPS 在我們的伺服器上處理，您的檔案會在 1 小時內刪除。",
+    "Processing…": "處理中…"
 }

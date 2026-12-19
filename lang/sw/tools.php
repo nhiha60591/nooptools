@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Kiondoa Mandharinyuma',
+        'title' => 'Ondoa Mandharinyuma ya Picha Mtandaoni, Bila Malipo',
+        'description' => 'Ondoa mandharinyuma ya picha ndani ya sekunde chache. Pata PNG isiyo na mandharinyuma au weka kiini cha picha kwenye rangi moja.',
+        'faq' => [
+            [
+                'question' => 'Je, picha yangu inapakiwa?',
+                'answer' => 'Ndiyo. Kuondoa mandharinyuma kunahitaji modeli ya AI, kwa hiyo picha hutumwa kupitia HTTPS hadi kwenye seva yetu, husindikwa huko na kufutwa ndani ya saa moja. Haishirikiwi wala kutumiwa kwa jambo lingine lolote.',
+            ],
+            [
+                'question' => 'Ni picha zipi zinafaa zaidi?',
+                'answer' => 'Picha zenye kiini kimoja kilicho wazi, kama mtu, bidhaa au mnyama kipenzi, zenye mandharinyuma inayotofautiana nacho. Nywele nyembamba na vitu vinavyoonyesha upande wa pili vinaweza kuhitaji marekebisho kidogo.',
+            ],
+            [
+                'question' => 'Ni miundo na ukubwa gani unaoungwa mkono?',
+                'answer' => 'Picha za PNG, JPG na WebP hadi MB 20 na pikseli 6000 × 6000. Matokeo huwa PNG kila wakati, yenye ukubwa uleule wa picha yako.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tumia picha ya PNG, JPG au WebP hadi MB 20 na pikseli 6000 × 6000',
+            'rate_limited' => 'Picha nyingi mno kwa muda mfupi. Tafadhali subiri dakika moja kisha ujaribu tena',
+            'timeout' => 'Inachukua muda mrefu mno. Tafadhali jaribu tena, au jaribu picha ndogo zaidi',
+            'failed' => 'Imeshindwa kuondoa mandharinyuma ya picha hii. Tafadhali jaribu nyingine',
+            'network' => 'Imeshindwa kufikia seva. Angalia muunganisho wako kisha ujaribu tena',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 kuwa Picha',
         'title' => 'Kifafanuzi cha Base64 kuwa Picha Mtandaoni',

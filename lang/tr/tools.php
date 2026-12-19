@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Arka Plan Silici',
+        'title' => 'Resim Arka Planını Çevrimiçi Ücretsiz Kaldır',
+        'description' => 'Bir fotoğrafın arka planını saniyeler içinde kaldırın. Şeffaf PNG alın veya nesneyi düz bir rengin üzerine yerleştirin.',
+        'faq' => [
+            [
+                'question' => 'Resmim yükleniyor mu?',
+                'answer' => 'Evet. Arka planı kaldırmak için bir yapay zekâ modeli gerekir; bu yüzden resim HTTPS üzerinden sunucumuza gönderilir, orada işlenir ve bir saat içinde silinir. Resim asla paylaşılmaz ve başka hiçbir amaçla kullanılmaz.',
+            ],
+            [
+                'question' => 'Hangi görseller en iyi sonucu verir?',
+                'answer' => 'Arka planından net biçimde ayrılan, tek bir belirgin nesne içeren fotoğraflar; örneğin bir kişi, bir ürün veya bir evcil hayvan. İnce saç telleri ve şeffaf nesneler küçük bir rötuş gerektirebilir.',
+            ],
+            [
+                'question' => 'Hangi biçimler ve boyutlar destekleniyor?',
+                'answer' => '20 MB\'a ve 6000 × 6000 piksele kadar PNG, JPG ve WebP görseller. Sonuç her zaman görselinizle aynı boyutta bir PNG olur.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '20 MB\'a ve 6000 × 6000 piksele kadar bir PNG, JPG veya WebP görseli kullanın',
+            'rate_limited' => 'Kısa sürede çok fazla görsel gönderildi. Lütfen bir dakika bekleyip tekrar deneyin',
+            'timeout' => 'Bu işlem çok uzun sürüyor. Lütfen tekrar deneyin veya daha küçük bir görsel kullanın',
+            'failed' => 'Bu görselin arka planı kaldırılamadı. Lütfen başka bir görsel deneyin',
+            'network' => 'Sunucuya ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64\'ten Görsele',
         'title' => 'Çevrimiçi Base64\'ten Görsele Çözücü',

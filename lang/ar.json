@@ -73,5 +73,7 @@
     "Settings": "الإعدادات",
     "Result": "النتيجة",
     "Where the money goes": "أين تذهب الأموال",
-    "Breakdown": "التفاصيل"
+    "Breakdown": "التفاصيل",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "تتم المعالجة على خادمنا عبر HTTPS. يُحذف ملفك خلال ساعة واحدة.",
+    "Processing…": "جارٍ المعالجة…"
 }

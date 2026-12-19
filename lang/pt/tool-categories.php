@@ -40,4 +40,9 @@ return [
         'name' => 'Calculadoras para vendedores',
         'description' => 'Calcule taxas do Etsy, Shopify, eBay e PayPal, além de lucro, margem e markup nas vendas online.',
     ],
+
+    'images' => [
+        'name' => 'Ferramentas de imagem',
+        'description' => 'Edite imagens online: remova fundos e muito mais.',
+    ],
 ];

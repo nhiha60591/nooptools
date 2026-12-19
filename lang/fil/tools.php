@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Background Remover',
+        'title' => 'Alisin ang Background ng Larawan Online, Libre',
+        'description' => 'Alisin ang background ng isang litrato sa loob ng ilang segundo. Kumuha ng transparent na PNG o ilagay ang subject sa isang solidong kulay.',
+        'faq' => [
+            [
+                'question' => 'Ina-upload ba ang aking larawan?',
+                'answer' => 'Oo. Kailangan ng AI model para makapag-alis ng background, kaya ipinapadala ang larawan sa pamamagitan ng HTTPS sa aming server, pino-proseso doon, at binubura sa loob ng isang oras. Hindi ito ibinabahagi o ginagamit sa anupamang layunin.',
+            ],
+            [
+                'question' => 'Anong mga larawan ang pinakamainam?',
+                'answer' => 'Mga litratong may isang malinaw na subject, tulad ng tao, produkto o alagang hayop, na may background na kakaiba sa subject. Ang manipis na buhok at mga bagay na transparent ay maaaring mangailangan ng kaunting retoke.',
+            ],
+            [
+                'question' => 'Anong mga format at laki ang sinusuportahan?',
+                'answer' => 'Mga larawang PNG, JPG at WebP na hanggang 20 MB at 6000 × 6000 pixels. Palaging PNG ang resulta, at kasing laki ng iyong larawan.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Gumamit ng larawang PNG, JPG o WebP na hanggang 20 MB at 6000 × 6000 pixels',
+            'rate_limited' => 'Masyadong maraming larawan sa maikling panahon. Maghintay ng isang minuto at subukan muli',
+            'timeout' => 'Masyadong matagal ito. Subukan muli, o gumamit ng mas maliit na larawan',
+            'failed' => 'Hindi naalis ang background ng larawang ito. Subukan ang ibang larawan',
+            'network' => 'Hindi maabot ang server. Suriin ang iyong koneksyon at subukan muli',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sa Image',
         'title' => 'Base64 to Image Decoder Online',

@@ -28,6 +28,16 @@ return [
         'region' => env('AWS_DEFAULT_REGION', 'us-east-1'),
     ],
 
+    /*
+    | rembg (https://github.com/danielgatis/rembg) removes image backgrounds for
+    | the background remover tool. The timeout must stay below the job's 85 s.
+    */
+    'rembg' => [
+        'binary' => env('REMBG_BINARY', 'rembg'),
+        'model' => env('REMBG_MODEL', 'isnet-general-use'),
+        'timeout' => (int) env('REMBG_TIMEOUT', 75),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

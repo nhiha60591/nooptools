@@ -40,4 +40,9 @@ return [
         'name' => 'Sotuvchilar uchun kalkulyatorlar',
         'description' => 'Onlayn savdo uchun Etsy, Shopify, eBay va PayPal komissiyalarini, foyda, marja va ustama narxni hisoblang.',
     ],
+
+    'images' => [
+        'name' => 'Rasm vositalari',
+        'description' => 'Rasmlarni onlayn tahrirlang: fonni olib tashlash va boshqa imkoniyatlar.',
+    ],
 ];

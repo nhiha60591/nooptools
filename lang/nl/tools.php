@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Achtergrond verwijderen',
+        'title' => 'Achtergrond van afbeelding online verwijderen, gratis',
+        'description' => 'Verwijder in enkele seconden de achtergrond van een foto. Krijg een transparante PNG of plaats het onderwerp op een effen kleur.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn afbeelding geüpload?',
+                'answer' => 'Ja. Voor het verwijderen van een achtergrond is een AI-model nodig. Daarom wordt de afbeelding via HTTPS naar onze server gestuurd, daar verwerkt en binnen een uur verwijderd. Ze wordt nooit gedeeld of voor iets anders gebruikt.',
+            ],
+            [
+                'question' => 'Welke afbeeldingen werken het best?',
+                'answer' => 'Foto\'s met één duidelijk onderwerp, zoals een persoon, een product of een huisdier, voor een achtergrond die zich goed van het onderwerp onderscheidt. Fijn haar en doorzichtige voorwerpen moeten mogelijk even worden bijgewerkt.',
+            ],
+            [
+                'question' => 'Welke formaten en afmetingen worden ondersteund?',
+                'answer' => 'PNG-, JPG- en WebP-afbeeldingen tot 20 MB en 6000 × 6000 pixels. Het resultaat is altijd een PNG met dezelfde afmetingen als je afbeelding.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Gebruik een PNG-, JPG- of WebP-afbeelding tot 20 MB en 6000 × 6000 pixels',
+            'rate_limited' => 'Te veel afbeeldingen in korte tijd. Wacht een minuut en probeer het opnieuw',
+            'timeout' => 'Dit duurt te lang. Probeer het opnieuw, of probeer een kleinere afbeelding',
+            'failed' => 'Kan de achtergrond van deze afbeelding niet verwijderen. Probeer een andere afbeelding',
+            'network' => 'Kan de server niet bereiken. Controleer je verbinding en probeer het opnieuw',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 naar afbeelding',
         'title' => 'Base64 naar afbeelding-decoder online',

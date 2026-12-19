@@ -517,6 +517,33 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Háttéreltávolító',
+        'title' => 'Kép hátterének eltávolítása online, ingyen',
+        'description' => 'Távolítsa el a fotó hátterét másodpercek alatt. Kérjen átlátszó PNG-t, vagy helyezze a témát egyszínű háttérre.',
+        'faq' => [
+            [
+                'question' => 'Feltöltődik a képem?',
+                'answer' => 'Igen. A háttér eltávolításához mesterséges intelligencia modellre van szükség, ezért a képet HTTPS-en keresztül elküldjük a szerverünkre, ott feldolgozzuk, és egy órán belül töröljük. Soha nem osztjuk meg, és semmi másra nem használjuk fel.',
+            ],
+            [
+                'question' => 'Milyen képek működnek a legjobban?',
+                'answer' => 'Olyan fotók, amelyeken egyetlen jól elkülönülő téma látható, például egy személy, egy termék vagy egy házi kedvenc, és a háttér élesen elüt tőle. A finom szálú hajon és az átlátszó tárgyakon előfordulhat, hogy egy kis utólagos igazítás kell.',
+            ],
+            [
+                'question' => 'Mely formátumok és méretek támogatottak?',
+                'answer' => 'PNG, JPG és WebP képek legfeljebb 20 MB méretig és 6000 × 6000 pixelig. Az eredmény mindig PNG, a képével azonos méretben.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Használjon legfeljebb 20 MB méretű és 6000 × 6000 pixeles PNG, JPG vagy WebP képet',
+            'rate_limited' => 'Rövid idő alatt túl sok kép érkezett. Várjon egy percet, majd próbálja újra',
+            'timeout' => 'Ez túl sokáig tart. Próbálja újra, vagy használjon kisebb képet',
+            'failed' => 'Nem sikerült eltávolítani a kép hátterét. Próbáljon meg egy másik képet',
+            'network' => 'Nem sikerült elérni a szervert. Ellenőrizze a kapcsolatot, és próbálja újra',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 kép',
         'title' => 'Base64 képdekódoló online',

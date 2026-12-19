@@ -73,5 +73,7 @@
     "Settings": "Ayarlar",
     "Result": "Sonuç",
     "Where the money goes": "Paranın gittiği yerler",
-    "Breakdown": "Döküm"
+    "Breakdown": "Döküm",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Sunucumuzda HTTPS üzerinden işlenir. Dosyanız 1 saat içinde silinir.",
+    "Processing…": "İşleniyor…"
 }

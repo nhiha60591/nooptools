@@ -73,5 +73,7 @@
     "Settings": "ቅንብሮች",
     "Result": "ውጤት",
     "Where the money goes": "ገንዘቡ የሚሄደው የት ነው",
-    "Breakdown": "ዝርዝር ትንተና"
+    "Breakdown": "ዝርዝር ትንተና",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "በኤችቲቲፒኤስ (HTTPS) በኩል በእኛ አገልጋይ ላይ ይሰራል። ፋይልዎ በ1 ሰዓት ውስጥ ይሰረዛል።",
+    "Processing…": "በማሰራት ላይ…"
 }

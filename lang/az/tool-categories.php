@@ -40,4 +40,9 @@ return [
         'name' => 'Satıcılar üçün kalkulyatorlar',
         'description' => 'Onlayn satışlar üçün Etsy, Shopify, eBay və PayPal komissiyalarını, mənfəəti, marjanı və əlavə dəyər faizini (markup) hesablayın.',
     ],
+
+    'images' => [
+        'name' => 'Şəkil alətləri',
+        'description' => 'Şəkilləri onlayn redaktə edin: fonu silin və daha çoxu.',
+    ],
 ];

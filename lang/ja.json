@@ -73,5 +73,7 @@
     "Settings": "設定",
     "Result": "結果",
     "Where the money goes": "お金の使い道",
-    "Breakdown": "内訳"
+    "Breakdown": "内訳",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS経由でサーバー上で処理されます。ファイルは1時間以内に削除されます。",
+    "Processing…": "処理中…"
 }

@@ -73,5 +73,7 @@
     "Settings": "సెట్టింగ్‌లు",
     "Result": "ఫలితం",
     "Where the money goes": "డబ్బు ఎక్కడికి వెళ్తుంది",
-    "Breakdown": "వివరాల విభజన"
+    "Breakdown": "వివరాల విభజన",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "మా సర్వర్‌లో HTTPS ద్వారా ప్రాసెస్ చేయబడుతుంది. మీ ఫైల్ 1 గంటలోపు తొలగించబడుతుంది.",
+    "Processing…": "ప్రాసెస్ చేస్తోంది…"
 }

@@ -73,5 +73,7 @@
     "Settings": "Ρυθμίσεις",
     "Result": "Αποτέλεσμα",
     "Where the money goes": "Πού πηγαίνουν τα χρήματα",
-    "Breakdown": "Ανάλυση"
+    "Breakdown": "Ανάλυση",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Η επεξεργασία γίνεται στον διακομιστή μας μέσω HTTPS. Το αρχείο σας διαγράφεται μέσα σε 1 ώρα.",
+    "Processing…": "Επεξεργασία…"
 }

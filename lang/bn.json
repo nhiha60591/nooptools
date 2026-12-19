@@ -73,5 +73,7 @@
     "Settings": "সেটিংস",
     "Result": "ফলাফল",
     "Where the money goes": "টাকা কোথায় যায়",
-    "Breakdown": "বিশদ বিবরণ"
+    "Breakdown": "বিশদ বিবরণ",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "HTTPS-এর মাধ্যমে আমাদের সার্ভারে প্রসেস করা হয়। আপনার ফাইল ১ ঘণ্টার মধ্যে মুছে ফেলা হয়।",
+    "Processing…": "প্রসেস হচ্ছে…"
 }

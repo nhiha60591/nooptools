@@ -73,5 +73,7 @@
     "Settings": "සැකසුම්",
     "Result": "ප්‍රතිඵලය",
     "Where the money goes": "මුදල් යන්නේ කොතැනටද",
-    "Breakdown": "විස්තරාත්මක බිඳවැටීම"
+    "Breakdown": "විස්තරාත්මක බිඳවැටීම",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "අපගේ සේවාදායකයේ HTTPS හරහා සැකසේ. ඔබේ ගොනුව පැය 1ක් ඇතුළත මැකෙනු ඇත.",
+    "Processing…": "සැකසෙමින්…"
 }

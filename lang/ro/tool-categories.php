@@ -40,4 +40,9 @@ return [
         'name' => 'Calculatoare pentru vânzători',
         'description' => 'Calculează comisioanele Etsy, Shopify, eBay și PayPal, profitul, marja și adaosul comercial pentru vânzările online.',
     ],
+
+    'images' => [
+        'name' => 'Instrumente pentru imagini',
+        'description' => 'Editează imagini online: elimină fundalul și multe altele.',
+    ],
 ];

@@ -73,5 +73,7 @@
     "Settings": "Подешавања",
     "Result": "Резултат",
     "Where the money goes": "Куда иде новац",
-    "Breakdown": "Рашчлањивање"
+    "Breakdown": "Рашчлањивање",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Обрађује се на нашем серверу путем HTTPS-а. Ваша датотека се брише у року од 1 сата.",
+    "Processing…": "Обрада у току…"
 }

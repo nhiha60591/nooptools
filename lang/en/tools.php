@@ -372,6 +372,24 @@ return [
         ],
     ],
 
+    'background-remover' => [
+        'name' => 'Background Remover',
+        'title' => 'Remove Image Background Online, Free',
+        'description' => 'Remove the background from a photo in seconds. Get a transparent PNG or put the subject on a solid color.',
+        'faq' => [
+            ['question' => 'Is my image uploaded?', 'answer' => 'Yes. Removing a background needs an AI model, so the image is sent over HTTPS to our server, processed there and deleted within one hour. It is never shared or used for anything else.'],
+            ['question' => 'Which images work best?', 'answer' => 'Photos with one clear subject, such as a person, a product or a pet, against a background that stands apart from it. Fine hair and see-through objects may need a quick touch-up.'],
+            ['question' => 'Which formats and sizes are supported?', 'answer' => 'PNG, JPG and WebP images up to 20 MB and 6000 × 6000 pixels. The result is always a PNG, the same size as your image.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Use a PNG, JPG or WebP image up to 20 MB and 6000 × 6000 pixels',
+            'rate_limited' => 'Too many images in a short time. Please wait a minute and try again',
+            'timeout' => 'This is taking too long. Please try again, or try a smaller image',
+            'failed' => 'Could not remove the background from this image. Please try another one',
+            'network' => 'Could not reach the server. Check your connection and try again',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 to Image',
         'title' => 'Base64 to Image Decoder Online',

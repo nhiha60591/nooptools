@@ -73,5 +73,7 @@
     "Settings": "Setări",
     "Result": "Rezultat",
     "Where the money goes": "Unde se duc banii",
-    "Breakdown": "Detalii"
+    "Breakdown": "Detalii",
+    "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Procesat pe serverul nostru prin HTTPS. Fișierul tău este șters în maximum 1 oră.",
+    "Processing…": "Se procesează…"
 }
