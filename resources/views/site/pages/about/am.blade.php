@@ -1,6 +1,7 @@
 {{-- about page content (am). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} ለዕለት ተዕለት ሥራዎች የሚያገለግሉ ትናንሽ እና ነፃ መሣሪያዎች ስብስብ ነው፦ ኮድን ማቅረጽና ማረጋገጥ፣ አሃዶችን፣ ቀለሞችንና ቀኖችን መቀየር፣ ውሂብን ኢንኮድና ዲኮድ ማድረግ፣ የሙከራ እሴቶችን መፍጠር እና ጽሑፍን ማጽዳት።</p>
+<p>{{ config('app.name') }} (Noop Tools ተብሎም ይጻፋል) ራሱን የቻለ ፕሮጀክት ነው። ከnopTools ወይም ከnopCommerce ጋር ግንኙነት የለውም።</p>
 
 <h2>ሥራዎን እንዳያደናቅፍ ተብሎ የተሠራ</h2>
 <ul>

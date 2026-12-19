@@ -1,6 +1,7 @@
 {{-- about page content (sw). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} ni mkusanyiko wa zana ndogo za bure kwa kazi za kila siku: kupanga na kuthibitisha msimbo, kubadilisha vipimo, rangi na tarehe, kusimba na kusimbua data, kutengeneza thamani za majaribio na kusafisha maandishi.</p>
+<p>{{ config('app.name') }} (pia huandikwa Noop Tools) ni mradi huru. Hauhusiani na nopTools wala nopCommerce.</p>
 
 <h2>Zimeundwa zisikusumbue</h2>
 <ul>

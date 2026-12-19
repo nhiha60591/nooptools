@@ -14,6 +14,7 @@ Route::get('sitemaps/{locale}.xml', [SiteController::class, 'localeSitemap'])
     ->whereIn('locale', Locales::codes())
     ->name('sitemap.locale');
 Route::get('robots.txt', [SiteController::class, 'robots'])->name('robots');
+Route::get('llms.txt', [SiteController::class, 'llms'])->name('llms');
 
 Route::prefix('{locale}')
     ->whereIn('locale', Locales::codes())

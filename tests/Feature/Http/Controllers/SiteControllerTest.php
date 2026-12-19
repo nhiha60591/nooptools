@@ -111,6 +111,41 @@ describe('robots', function () {
     });
 });
 
+describe('llms', function () {
+    it('describes the brand and lists every tool with its English page', function () {
+        $response = $this->get('/llms.txt');
+
+        $response->assertOk()
+            ->assertHeader('Content-Type', 'text/plain; charset=UTF-8')
+            ->assertSee('# NoopTools')
+            ->assertSee('also written Noop Tools')
+            ->assertSee('not affiliated with nopTools');
+
+        foreach (array_keys(config('tools.tools')) as $slug) {
+            $response->assertSee('('.url("/en/{$slug}").')', escape: false);
+        }
+    });
+});
+
+describe('brand identity', function () {
+    it('leads the home page title with the brand and declares its alternate names and profiles', function () {
+        config(['app.profiles' => ['https://github.com/nooptools']]);
+
+        $this->get('/en')
+            ->assertOk()
+            ->assertSee('<title>NoopTools - Free online tools for everyone</title>', escape: false)
+            ->assertSee('"alternateName":["Noop Tools","NoopTools.com"]', escape: false)
+            ->assertSee('"sameAs":["https://github.com/nooptools"]', escape: false)
+            ->assertSee('"@id":"'.url('/#organization').'"', escape: false);
+    });
+
+    it('leaves sameAs out when no profiles are configured', function () {
+        config(['app.profiles' => []]);
+
+        $this->get('/en')->assertOk()->assertDontSee('"sameAs"', escape: false);
+    });
+});
+
 describe('meta tags', function () {
     it('shares a social preview image and the locale on public pages', function () {
         $response = $this->get('/ja');

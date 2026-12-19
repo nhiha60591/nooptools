@@ -1,6 +1,7 @@
 {{-- about page content (si). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} යනු එදිනෙදා කාර්යයන් සඳහා කුඩා, නොමිලේ ලබාදෙන මෙවලම් එකතුවකි: කේතය හැඩගැන්වීම සහ වලංගු කිරීම, ඒකක, වර්ණ සහ දින පරිවර්තනය, දත්ත කේතනය සහ විකේතනය, පරීක්ෂණ අගයන් ජනනය සහ පෙළ පිරිසිදු කිරීම.</p>
+<p>{{ config('app.name') }} (Noop Tools ලෙසද ලියයි) ස්වාධීන ව්‍යාපෘතියකි. එය nopTools හෝ nopCommerce සමඟ සම්බන්ධ නොවේ.</p>
 
 <h2>ඔබේ වැඩට බාධා නොවන ලෙස සාදා ඇත</h2>
 <ul>

@@ -1,6 +1,7 @@
 {{-- about page content (vi). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} là bộ sưu tập các công cụ nhỏ, miễn phí cho công việc hằng ngày: định dạng và kiểm tra mã, chuyển đổi đơn vị, màu sắc và ngày tháng, mã hóa và giải mã dữ liệu, tạo giá trị thử nghiệm và làm gọn văn bản.</p>
+<p>{{ config('app.name') }} (còn được viết là Noop Tools) là một dự án độc lập, không liên quan đến nopTools hay nopCommerce.</p>
 
 <h2>Gọn nhẹ, không làm phiền bạn</h2>
 <ul>

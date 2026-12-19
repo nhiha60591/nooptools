@@ -1,6 +1,7 @@
 {{-- about page content (az). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} gündəlik işlər üçün kiçik, pulsuz alətlər toplusudur: kodu formatlamaq və yoxlamaq, ölçü vahidlərini, rəngləri və tarixləri çevirmək, məlumatları kodlaşdırmaq və deşifrə etmək, test dəyərləri yaratmaq və mətni səliqəyə salmaq.</p>
+<p>{{ config('app.name') }} (həmçinin Noop Tools kimi yazılır) müstəqil layihədir. nopTools və ya nopCommerce ilə əlaqəsi yoxdur.</p>
 
 <h2>Sizə mane olmamaq üçün hazırlanıb</h2>
 <ul>

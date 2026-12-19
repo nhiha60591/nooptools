@@ -1,6 +1,7 @@
 {{-- about page content (he). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} הוא אוסף של כלים קטנים וחינמיים למשימות יומיומיות: עיצוב ובדיקת קוד, המרת יחידות, צבעים ותאריכים, קידוד ופענוח נתונים, יצירת ערכי בדיקה וסידור טקסט.</p>
+<p>{{ config('app.name') }} (נכתב גם Noop Tools) הוא פרויקט עצמאי, ואינו קשור ל-nopTools או ל-nopCommerce.</p>
 
 <h2>נבנו כדי לא להפריע</h2>
 <ul>

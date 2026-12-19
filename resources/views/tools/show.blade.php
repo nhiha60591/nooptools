@@ -12,6 +12,8 @@
             'operatingSystem' => 'Any',
             'inLanguage' => $locale,
             'offers' => ['@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'USD'],
+            'publisher' => ['@type' => 'Organization', '@id' => url('/#organization'), 'name' => config('app.name'), 'url' => url('/')],
+            'isPartOf' => ['@id' => url('/#website')],
         ],
         [
             '@context' => 'https://schema.org',

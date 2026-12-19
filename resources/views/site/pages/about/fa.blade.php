@@ -1,6 +1,7 @@
 {{-- about page content (fa). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} مجموعه‌ای از ابزارهای کوچک و رایگان برای کارهای روزمره است: قالب‌بندی و اعتبارسنجی کد، تبدیل واحدها، رنگ‌ها و تاریخ‌ها، رمزگذاری و رمزگشایی داده، ساخت مقادیر آزمایشی و مرتب‌کردن متن.</p>
+<p>{{ config('app.name') }} (که Noop Tools هم نوشته می‌شود) پروژه‌ای مستقل است و هیچ ارتباطی با nopTools یا nopCommerce ندارد.</p>
 
 <h2>ساخته شده تا مزاحم کارتان نشود</h2>
 <ul>

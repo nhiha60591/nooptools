@@ -1,6 +1,7 @@
 {{-- about page content (id). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} adalah kumpulan alat kecil gratis untuk pekerjaan sehari-hari: memformat dan memvalidasi kode, mengonversi satuan, warna, dan tanggal, mengenkode dan mendekode data, membuat nilai uji, dan merapikan teks.</p>
+<p>{{ config('app.name') }} (juga ditulis Noop Tools) adalah proyek independen. Proyek ini tidak berafiliasi dengan nopTools atau nopCommerce.</p>
 
 <h2>Dibuat agar tidak merepotkan</h2>
 <ul>

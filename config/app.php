@@ -28,6 +28,21 @@ return [
 
     /*
     |--------------------------------------------------------------------------
+    | Brand Identity
+    |--------------------------------------------------------------------------
+    |
+    | Other spellings people search for, and the brand's official profiles on
+    | other sites (comma-separated in BRAND_PROFILES). Both go into the
+    | schema.org data so search engines and AI answers recognise the brand.
+    |
+    */
+
+    'alternate_names' => ['Noop Tools', 'NoopTools.com'],
+
+    'profiles' => array_values(array_filter(array_map('trim', explode(',', (string) env('BRAND_PROFILES', ''))))),
+
+    /*
+    |--------------------------------------------------------------------------
     | Application Environment
     |--------------------------------------------------------------------------
     |

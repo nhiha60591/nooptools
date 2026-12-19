@@ -1,6 +1,7 @@
 {{-- about page content (en). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} is a collection of small, free tools for everyday tasks: formatting and validating code, converting units, colors and dates, encoding and decoding data, generating test values and cleaning up text.</p>
+<p>{{ config('app.name') }} (also written Noop Tools) is an independent project. It is not affiliated with nopTools or nopCommerce.</p>
 
 <h2>Built to stay out of your way</h2>
 <ul>

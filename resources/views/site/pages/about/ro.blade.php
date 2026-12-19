@@ -1,6 +1,7 @@
 {{-- about page content (ro). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} este o colecție de instrumente mici și gratuite pentru sarcini de zi cu zi: formatarea și validarea codului, conversia unităților, culorilor și datelor, codificarea și decodificarea datelor, generarea de valori de test și curățarea textului.</p>
+<p>{{ config('app.name') }} (scris și Noop Tools) este un proiect independent. Nu este afiliat cu nopTools sau nopCommerce.</p>
 
 <h2>Gândite să nu te încurce</h2>
 <ul>

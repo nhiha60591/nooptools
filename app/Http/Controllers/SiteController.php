@@ -67,6 +67,44 @@ class SiteController extends Controller
     }
 
     /**
+     * Plain-text site summary for AI assistants (llmstxt.org): what the site is,
+     * then every category and tool with its English page.
+     */
+    public function llms(): Response
+    {
+        $locale = Locales::codes()[0];
+        $name = config('app.name');
+
+        $lines = [
+            "# {$name}",
+            '',
+            "> {$name} (also written ".implode(', ', config('app.alternate_names')).') is a free collection of online tools that run entirely in the browser: text, code, encoding, conversion, generator and calculator utilities. No sign-up, no limits, and the data you enter never leaves your device. It is an independent project, not affiliated with nopTools or nopCommerce.',
+            '',
+            '- Home: '.route('site.home', ['locale' => $locale]),
+            '- About: '.route('site.about', ['locale' => $locale]),
+            '- Languages: '.count(Locales::codes()).' (replace /'.$locale.'/ in any URL with another language code)',
+        ];
+
+        foreach ($this->registry->categories() as $category) {
+            $lines[] = '';
+            $lines[] = '## '.__("tool-categories.{$category->slug}.name", [], $locale);
+            $lines[] = '';
+
+            foreach ($this->registry->inCategory($category->slug) as $tool) {
+                $lines[] = sprintf(
+                    '- [%s](%s): %s',
+                    __("tools.{$tool->slug}.name", [], $locale),
+                    route('tools.show', ['locale' => $locale, 'tool' => $tool->slug]),
+                    __("tools.{$tool->slug}.description", [], $locale),
+                );
+            }
+        }
+
+        return response(implode("\n", $lines)."\n")
+            ->header('Content-Type', 'text/plain; charset=UTF-8');
+    }
+
+    /**
      * Sitemap index pointing to one sitemap per locale.
      */
     public function sitemap(): Response

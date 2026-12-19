@@ -1,6 +1,7 @@
 {{-- about page content (ar). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} مجموعة من الأدوات الصغيرة المجانية للمهام اليومية: تنسيق الشيفرة والتحقق منها، وتحويل الوحدات والألوان والتواريخ، وترميز البيانات وفك ترميزها، وإنشاء قيم للاختبار، وتنظيف النصوص.</p>
+<p>{{ config('app.name') }} (وتُكتب أيضًا Noop Tools) مشروع مستقل، ولا يرتبط بـ nopTools أو nopCommerce.</p>
 
 <h2>مصممة كي لا تعيقك</h2>
 <ul>

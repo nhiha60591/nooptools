@@ -1,6 +1,7 @@
 {{-- about page content (zh-cn). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} 是一组小巧的免费工具，帮你完成日常任务：格式化和校验代码，转换单位、颜色和日期，编码和解码数据，生成测试数据，以及整理文本。</p>
+<p>{{ config('app.name') }}（也写作 Noop Tools）是一个独立项目，与 nopTools 或 nopCommerce 没有任何关联。</p>
 
 <h2>用完即走，不打扰你</h2>
 <ul>

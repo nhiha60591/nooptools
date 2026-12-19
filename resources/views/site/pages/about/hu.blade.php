@@ -1,6 +1,7 @@
 {{-- about page content (hu). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>A(z) {{ config('app.name') }} kis, ingyenes eszközök gyűjteménye mindennapi feladatokhoz: kód formázása és ellenőrzése, mértékegységek, színek és dátumok átváltása, adatok kódolása és dekódolása, tesztértékek generálása és szövegek rendbetétele.</p>
+<p>A {{ config('app.name') }} (Noop Tools írásmóddal is) független projekt. Nem áll kapcsolatban a nopTools-szal vagy a nopCommerce-szel.</p>
 
 <h2>Úgy készült, hogy ne legyen útban</h2>
 <ul>

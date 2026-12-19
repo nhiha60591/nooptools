@@ -1,6 +1,7 @@
 {{-- about page content (bn). Plain HTML is styled by .tool-prose; $contactEmail is available. --}}
 
 <p>{{ config('app.name') }} হলো দৈনন্দিন কাজের জন্য ছোট, বিনামূল্যের টুলের একটি সংগ্রহ: কোড ফরম্যাট ও যাচাই করা, একক, রং ও তারিখ রূপান্তর করা, ডেটা এনকোড ও ডিকোড করা, টেস্ট ভ্যালু তৈরি করা এবং টেক্সট পরিষ্কার করা।</p>
+<p>{{ config('app.name') }} (Noop Tools নামেও লেখা হয়) একটি স্বাধীন প্রকল্প। এটি nopTools বা nopCommerce-এর সঙ্গে যুক্ত নয়।</p>
 
 <h2>আপনার কাজে বাধা না দেওয়ার জন্য তৈরি</h2>
 <ul>

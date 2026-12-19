@@ -3,22 +3,31 @@
         [
             '@context' => 'https://schema.org',
             '@type' => 'WebSite',
+            '@id' => url('/#website'),
             'name' => config('app.name'),
+            'alternateName' => config('app.alternate_names'),
             'url' => route('site.home'),
+            'description' => __('Count words, convert colors and dates, tidy up text and more, right in your browser. Fast, free and private.'),
             'inLanguage' => app()->getLocale(),
+            'publisher' => ['@id' => url('/#organization')],
         ],
-        [
+        array_filter([
             '@context' => 'https://schema.org',
             '@type' => 'Organization',
+            '@id' => url('/#organization'),
             'name' => config('app.name'),
+            'alternateName' => config('app.alternate_names'),
             'url' => url('/'),
             'logo' => asset('icon-512.png'),
-        ],
+            'description' => __('Free online tools for everyone'),
+            'email' => config('app.contact_email'),
+            'sameAs' => config('app.profiles'),
+        ]),
     ];
 @endphp
 
 <x-layouts::site
-    :title="__('Free online tools for everyone') . ' - ' . config('app.name')"
+    :title="config('app.name') . ' - ' . __('Free online tools for everyone')"
     :description="__('Count words, convert colors and dates, tidy up text and more, right in your browser. Fast, free and private.')"
     :alternates="$alternates"
     :json-ld="$jsonLd"
