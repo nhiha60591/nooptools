@@ -24,6 +24,9 @@ class RemoveImageBackground implements ShouldQueue
 {
     use Queueable;
 
+    /** The first eight bytes of every PNG file. */
+    private const PNG_SIGNATURE = "\x89PNG\r\n\x1a\n";
+
     public function __construct(public string $removalId) {}
 
     public function handle(BackgroundRemovals $removals): void
@@ -31,8 +34,15 @@ class RemoveImageBackground implements ShouldQueue
         $input = $removals->inputPath($this->removalId);
 
         if ($input === null) {
+            Log::warning('Background removal upload is missing; it was pruned or is not readable by the queue worker.', ['removal' => $this->removalId]);
+            $removals->markFailed($this->removalId);
+
             return;
         }
+
+        // rembg writes to a temporary file that only becomes output.png once it is a complete PNG,
+        // so the status endpoint can never report "done" for a half-written or broken file.
+        $partial = $removals->partialOutputPath($this->removalId);
 
         $result = Process::timeout((int) config('services.rembg.timeout'))->run([
             config('services.rembg.binary'),
@@ -40,13 +50,24 @@ class RemoveImageBackground implements ShouldQueue
             '-m',
             config('services.rembg.model'),
             $removals->absolutePath($input),
-            $removals->absolutePath($removals->outputPath($this->removalId)),
+            $removals->absolutePath($partial),
         ]);
 
-        if ($result->failed() || ! $removals->disk()->exists($removals->outputPath($this->removalId))) {
-            Log::warning('rembg could not remove an image background.', ['removal' => $this->removalId, 'error' => $result->errorOutput()]);
+        $disk = $removals->disk();
+
+        if ($result->failed() || ! $disk->exists($partial) || ! str_starts_with((string) $disk->get($partial), self::PNG_SIGNATURE)) {
+            Log::warning('rembg could not remove an image background.', [
+                'removal' => $this->removalId,
+                'exit_code' => $result->exitCode(),
+                'error' => $result->errorOutput(),
+            ]);
+            $disk->delete($partial);
             $removals->markFailed($this->removalId);
+
+            return;
         }
+
+        $disk->move($partial, $removals->outputPath($this->removalId));
     }
 
     /**

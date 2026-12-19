@@ -91,13 +91,13 @@ it('returns 404 for an unknown removal', function () {
     $this->getJson(route('background-removals.show', ['removal' => '0b1d6a3e-7c2f-4a8e-9d3b-5f6e7a8b9c0d']))->assertNotFound();
 });
 
-it('runs rembg on the upload and writes the png next to it', function () {
+it('runs rembg on the upload and publishes the png only once it is complete', function () {
     Storage::fake('local');
     $id = storedRemoval();
     $disk = Storage::disk('local');
 
-    Process::fake(function (PendingProcess $process) use ($disk, $id) {
-        $disk->put("background-removals/{$id}/output.png", 'png-bytes');
+    Process::fake(function () use ($disk, $id) {
+        $disk->put("background-removals/{$id}/output.partial.png", UploadedFile::fake()->image('cutout.png', 40, 40)->getContent());
 
         return Process::result();
     });
@@ -107,9 +107,27 @@ it('runs rembg on the upload and writes the png next to it', function () {
     Process::assertRan(fn (PendingProcess $process): bool => $process->command === [
         'rembg', 'i', '-m', 'isnet-general-use',
         $disk->path("background-removals/{$id}/input.png"),
-        $disk->path("background-removals/{$id}/output.png"),
+        $disk->path("background-removals/{$id}/output.partial.png"),
     ]);
-    expect(app(BackgroundRemovals::class)->status($id))->toBe('done');
+    expect(app(BackgroundRemovals::class)->status($id))->toBe('done')
+        ->and($disk->exists("background-removals/{$id}/output.partial.png"))->toBeFalse();
+});
+
+it('marks the removal failed when rembg exits cleanly but writes something that is not a png', function () {
+    Storage::fake('local');
+    $id = storedRemoval();
+    $disk = Storage::disk('local');
+
+    Process::fake(function () use ($disk, $id) {
+        $disk->put("background-removals/{$id}/output.partial.png", 'not a png');
+
+        return Process::result();
+    });
+
+    RemoveImageBackground::dispatchSync($id);
+
+    expect(app(BackgroundRemovals::class)->status($id))->toBe('failed')
+        ->and($disk->exists("background-removals/{$id}/output.png"))->toBeFalse();
 });
 
 it('marks the removal failed when rembg fails', function () {
@@ -120,6 +138,18 @@ it('marks the removal failed when rembg fails', function () {
     RemoveImageBackground::dispatchSync($id);
 
     $this->getJson(route('background-removals.show', ['removal' => $id]))->assertJson(['status' => 'failed']);
+});
+
+it('marks the removal failed instead of leaving it pending when the upload is missing', function () {
+    Storage::fake('local');
+    Process::fake();
+    $id = storedRemoval();
+    Storage::disk('local')->delete("background-removals/{$id}/input.png");
+
+    RemoveImageBackground::dispatchSync($id);
+
+    Process::assertNothingRan();
+    expect(Storage::disk('local')->exists("background-removals/{$id}/failed"))->toBeTrue();
 });
 
 it('prunes removals uploaded more than an hour ago', function () {

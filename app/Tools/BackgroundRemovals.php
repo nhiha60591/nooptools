@@ -58,6 +58,14 @@ class BackgroundRemovals
         return $this->directory($id).'/output.png';
     }
 
+    /**
+     * Where rembg writes before the job moves the finished file to the output path.
+     */
+    public function partialOutputPath(string $id): string
+    {
+        return $this->directory($id).'/output.partial.png';
+    }
+
     public function markFailed(string $id): void
     {
         $this->disk()->put($this->directory($id).'/failed', '');
