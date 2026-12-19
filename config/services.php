@@ -34,7 +34,7 @@ return [
     */
     'rembg' => [
         'binary' => env('REMBG_BINARY', 'rembg'),
-        'model' => env('REMBG_MODEL', 'isnet-general-use'),
+        'model' => env('REMBG_MODEL', 'silueta'),
         'timeout' => (int) env('REMBG_TIMEOUT', 75),
     ],
 

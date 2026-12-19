@@ -105,7 +105,7 @@ it('runs rembg on the upload and publishes the png only once it is complete', fu
     RemoveImageBackground::dispatchSync($id);
 
     Process::assertRan(fn (PendingProcess $process): bool => $process->command === [
-        'rembg', 'i', '-m', 'isnet-general-use',
+        'rembg', 'i', '-m', 'silueta',
         $disk->path("background-removals/{$id}/input.png"),
         $disk->path("background-removals/{$id}/output.partial.png"),
     ]);

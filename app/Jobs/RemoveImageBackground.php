@@ -10,6 +10,7 @@ use Illuminate\Queue\Attributes\Timeout;
 use Illuminate\Queue\Attributes\Tries;
 use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Facades\Process;
+use Symfony\Component\Process\Exception\ProcessSignaledException;
 use Throwable;
 
 /**
@@ -44,14 +45,25 @@ class RemoveImageBackground implements ShouldQueue
         // so the status endpoint can never report "done" for a half-written or broken file.
         $partial = $removals->partialOutputPath($this->removalId);
 
-        $result = Process::timeout((int) config('services.rembg.timeout'))->run([
-            config('services.rembg.binary'),
-            'i',
-            '-m',
-            config('services.rembg.model'),
-            $removals->absolutePath($input),
-            $removals->absolutePath($partial),
-        ]);
+        try {
+            $result = Process::timeout((int) config('services.rembg.timeout'))->run([
+                config('services.rembg.binary'),
+                'i',
+                '-m',
+                config('services.rembg.model'),
+                $removals->absolutePath($input),
+                $removals->absolutePath($partial),
+            ]);
+        } catch (ProcessSignaledException $exception) {
+            Log::error('rembg was killed by signal '.$exception->getSignal().'. Signal 9 usually means the server ran out of memory: use a lighter REMBG_MODEL (silueta, u2netp) or add swap.', [
+                'removal' => $this->removalId,
+                'model' => config('services.rembg.model'),
+            ]);
+            $removals->disk()->delete($partial);
+            $removals->markFailed($this->removalId);
+
+            return;
+        }
 
         $disk = $removals->disk();
 

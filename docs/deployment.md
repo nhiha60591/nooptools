@@ -461,17 +461,17 @@ This does not undo migrations. If a migration must be undone, run `php artisan m
 
 ## Queue worker and scheduler
 
-Both are required by the background remover: each upload is a queued `RemoveImageBackground` job, and the scheduler runs `background-removals:prune` every 15 minutes to delete uploads older than an hour. Run **one** worker only: a rembg job needs about 1 GB of RAM, so on a 2 GB server jobs must run one at a time.
+Both are required by the background remover: each upload is a queued `RemoveImageBackground` job, and the scheduler runs `background-removals:prune` every 15 minutes to delete uploads older than an hour. Run **one** worker only, so rembg jobs run one at a time. On a 2 GB server keep the default `silueta` model (or `u2netp` for the least memory) and add a 2 GB swap file: heavier models such as `isnet-general-use` get killed by the out-of-memory killer (signal 9 in the log).
 
 **rembg:** the job runs the [rembg](https://github.com/danielgatis/rembg) CLI. Install it for the `deploy` user, then run it once so the model is downloaded before the first visitor waits for it:
 
 ```bash
 apt install -y pipx
 sudo -u deploy pipx install "rembg[cpu,cli]"
-sudo -u deploy /home/deploy/.local/bin/rembg i -m isnet-general-use /path/to/any.jpg /tmp/out.png
+sudo -u deploy /home/deploy/.local/bin/rembg i -m silueta /path/to/any.jpg /tmp/out.png
 ```
 
-Set `REMBG_BINARY=/home/deploy/.local/bin/rembg` in `shared/.env` (and `REMBG_MODEL` to use another rembg model, such as the lighter `u2netp`).
+Set `REMBG_BINARY=/home/deploy/.local/bin/rembg` in `shared/.env` (and `REMBG_MODEL` to use another rembg model: `u2netp` is lighter, `isnet-general-use` is sharper but needs a server with 4 GB or more).
 
 **Queue worker:** a systemd unit, `/etc/systemd/system/nooptools-queue.service`:
 
