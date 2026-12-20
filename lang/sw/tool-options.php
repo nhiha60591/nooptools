@@ -143,7 +143,10 @@ return [
 
     'note' => 'Maelezo ya uhamisho',
 
+    'tolerance' => 'Ustahimilivu wa rangi',
     'choices' => [
+        'ai' => 'AI (picha za kamera)',
+        'solid' => 'Mandharinyuma ya rangi moja (nembo)',
         'format' => 'Muundo',
         'minify' => 'Punguza ukubwa',
         2 => 'Nafasi 2',

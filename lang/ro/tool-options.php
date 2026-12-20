@@ -143,7 +143,10 @@ return [
 
     'note' => 'Mențiune transfer',
 
+    'tolerance' => 'Toleranță de culoare',
     'choices' => [
+        'ai' => 'AI (fotografii)',
+        'solid' => 'Fundal uniform (logo-uri)',
         'format' => 'Format',
         'minify' => 'Minifică',
         2 => '2 spații',

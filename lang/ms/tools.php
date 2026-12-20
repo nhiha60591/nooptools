@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Adakah imej saya dimuat naik?',
-                'answer' => 'Ya. Memadam latar belakang memerlukan model AI, jadi imej dihantar melalui HTTPS ke pelayan kami, diproses di sana dan dipadam dalam masa satu jam. Imej tidak akan dikongsi atau digunakan untuk tujuan lain.',
+                'answer' => 'Hanya untuk kaedah AI. Imej dengan latar belakang ringkas satu warna, seperti kebanyakan logo dan ikon, diproses dalam pelayar anda dan tidak pernah meninggalkan peranti anda. Foto dihantar melalui HTTPS ke pelayan kami untuk model AI dan dipadam dalam masa satu jam. Foto tidak akan dikongsi atau digunakan untuk tujuan lain.',
+            ],
+            [
+                'question' => 'Apakah fungsi Automatik, AI dan Latar belakang pepejal?',
+                'answer' => 'Latar belakang pepejal memadam satu warna latar yang sekata dengan tepi yang licin, iaitu hasil paling tajam untuk logo, ikon dan grafik. AI mengesan subjek dalam foto. Automatik menggunakan Latar belakang pepejal apabila tepi imej anda satu warna, dan AI jika tidak. Naikkan toleransi warna jika masih ada latar yang tertinggal, turunkan jika bahagian subjek hilang.',
             ],
             [
                 'question' => 'Imej yang manakah paling sesuai?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Proses ini terlalu lama. Sila cuba lagi, atau cuba imej yang lebih kecil',
             'failed' => 'Tidak dapat memadam latar belakang imej ini. Sila cuba imej lain',
             'network' => 'Tidak dapat menghubungi pelayan. Semak sambungan anda dan cuba lagi',
+            'method_solid' => 'Latar belakang pepejal · dalam pelayar anda',
+            'method_ai' => 'AI',
         ],
     ],
 

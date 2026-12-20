@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Wird mein Bild hochgeladen?',
-                'answer' => 'Ja. Zum Entfernen des Hintergrunds ist ein KI-Modell nötig. Das Bild wird daher per HTTPS an unseren Server gesendet, dort verarbeitet und innerhalb einer Stunde gelöscht. Es wird weder weitergegeben noch für andere Zwecke verwendet.',
+                'answer' => 'Nur bei der KI-Methode. Bilder mit einem schlichten, einfarbigen Hintergrund, wie die meisten Logos und Icons, werden in deinem Browser verarbeitet und verlassen dein Gerät nie. Fotos werden für das KI-Modell per HTTPS an unseren Server gesendet und innerhalb einer Stunde gelöscht. Sie werden weder weitergegeben noch für andere Zwecke verwendet.',
+            ],
+            [
+                'question' => 'Was bewirken Automatisch, KI und Einfarbiger Hintergrund?',
+                'answer' => 'Einfarbiger Hintergrund entfernt eine gleichmäßige Hintergrundfarbe mit weichen Kanten und liefert bei Logos, Icons und Grafiken das schärfste Ergebnis. KI erkennt das Motiv in einem Foto. Automatisch verwendet Einfarbiger Hintergrund, wenn die Ränder deines Bildes einfarbig sind, und sonst KI. Erhöhe die Farbtoleranz, wenn Reste des Hintergrunds bleiben, und verringere sie, wenn Teile des Motivs verschwinden.',
             ],
             [
                 'question' => 'Welche Bilder funktionieren am besten?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Das dauert zu lange. Bitte versuche es erneut oder verwende ein kleineres Bild',
             'failed' => 'Der Hintergrund dieses Bildes konnte nicht entfernt werden. Bitte versuche es mit einem anderen Bild',
             'network' => 'Der Server ist nicht erreichbar. Prüfe deine Verbindung und versuche es erneut',
+            'method_solid' => 'Einfarbiger Hintergrund · in deinem Browser',
+            'method_ai' => 'KI',
         ],
     ],
 

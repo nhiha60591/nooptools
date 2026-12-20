@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Ana ɗora hotona?',
-                'answer' => 'Eh. Cire bango yana buƙatar samfurin AI, don haka ana aika hoton ta HTTPS zuwa sabar mu, a sarrafa shi a can, a share shi cikin awa ɗaya. Ba a taɓa raba shi ko amfani da shi don wani abu daban.',
+                'answer' => 'Sai don hanyar AI kawai. Hotuna masu bango mai sauƙi na launi ɗaya, kamar yawancin tambura da gumaka, ana sarrafa su a cikin burauzarka kuma ba sa taɓa barin na\'urarka. Ana aika hotunan kyamara ta HTTPS zuwa sabar mu don samfurin AI, a share su cikin awa ɗaya. Ba a taɓa raba su ko amfani da su don wani abu daban.',
+            ],
+            [
+                'question' => 'Me Atomatik, AI da Bango mai launi ɗaya suke yi?',
+                'answer' => 'Bango mai launi ɗaya yana cire launin bango ɗaya mai daidaito tare da gefuna masu laushi, wanda ke ba da sakamako mafi kaifi ga tambura, gumaka da zane-zane. AI yana gano abin hoton a cikin hoto. Atomatik yana amfani da Bango mai launi ɗaya idan gefunan hotonka launi ɗaya ne, idan ba haka ba yana amfani da AI. Ƙara juriyar launi idan wani ɓangare na bango ya rage, ka rage ta idan wasu sassan abin hoton sun ɓace.',
             ],
             [
                 'question' => 'Waɗanne hotuna ne suka fi dacewa?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Wannan yana ɗaukar lokaci mai tsawo. Da fatan za a sake gwadawa, ko a gwada hoto mafi ƙanƙanta',
             'failed' => 'Ba a iya cire bangon wannan hoton ba. Da fatan za a gwada wani',
             'network' => 'Ba a iya haɗawa da sabar ba. Duba haɗin intanet ɗinka ka sake gwadawa',
+            'method_solid' => 'Bango mai launi ɗaya · a cikin burauzarka',
+            'method_ai' => 'AI',
         ],
     ],
 

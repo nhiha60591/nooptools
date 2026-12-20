@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Ṣé wọ́n ń gbé àwòrán mi sórí ẹ̀rọ olùpèsè (upload)?',
-                'answer' => 'Bẹ́ẹ̀ ni. Yíyọ ẹ̀yìn àwòrán kúrò nílò àwòṣe AI, nítorí náà a máa fi àwòrán náà ránṣẹ́ sí olùpèsè wa nípasẹ̀ HTTPS, a ó ṣe é níbẹ̀, a ó sì pa á rẹ́ láàrín wákàtí kan. A kì í pín in fún ẹnikẹ́ni tàbí lò ó fún ohun mìíràn.',
+                'answer' => 'Fún ọ̀nà AI nìkan. Àwọn àwòrán tí ẹ̀yìn wọn jẹ́ àwọ̀ kan ṣoṣo tó rọrùn, bí ọ̀pọ̀ àmì-ìdámọ̀ (logo) àti àmì kékeré (icon), ni a ń ṣe nínú aṣàwákiri rẹ, wọn kì í sì kúrò lórí ẹ̀rọ rẹ. A máa ń fi àwọn fọ́tò ránṣẹ́ sí olùpèsè wa nípasẹ̀ HTTPS fún àwòṣe AI, a ó sì pa wọ́n rẹ́ láàrín wákàtí kan. A kì í pín wọn fún ẹnikẹ́ni tàbí lò wọ́n fún ohun mìíràn.',
+            ],
+            [
+                'question' => 'Kí ni Àdáṣe, AI àti Ẹ̀yìn àwọ̀ kan ń ṣe?',
+                'answer' => 'Ẹ̀yìn àwọ̀ kan máa ń yọ àwọ̀ ẹ̀yìn kan tó dọ́gba kúrò pẹ̀lú etí tó dán, èyí tó ń fún àmì-ìdámọ̀, àmì kékeré àti àwòrán ayàwòrán ní àbájáde tó mọ́ jùlọ. AI máa ń wá ohun tó wà nínú fọ́tò. Àdáṣe máa ń lo Ẹ̀yìn àwọ̀ kan nígbà tí etí àwòrán rẹ bá jẹ́ àwọ̀ kan, bí bẹ́ẹ̀ kọ́ yóò lo AI. Gbé ìfaradà àwọ̀ sókè tí ẹ̀yìn díẹ̀ bá ṣẹ́kù, kí o sì dín in kù tí àwọn apá kan nínú ohun náà bá pòórá.',
             ],
             [
                 'question' => 'Àwọn àwòrán wo ló ń ṣiṣẹ́ jù?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Èyí ń gba àkókò jù. Jọ̀wọ́ tún gbìyànjú, tàbí lo àwòrán tó kéré jù',
             'failed' => 'A kò lè yọ ẹ̀yìn àwòrán yìí kúrò. Jọ̀wọ́ gbìyànjú òmíràn',
             'network' => 'A kò lè dé ọ̀dọ̀ olùpèsè. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o tún gbìyànjú',
+            'method_solid' => 'Ẹ̀yìn àwọ̀ kan · nínú aṣàwákiri rẹ',
+            'method_ai' => 'AI',
         ],
     ],
 

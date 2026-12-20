@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Mon image est-elle envoyée sur un serveur ?',
-                'answer' => 'Oui. La suppression d\'arrière-plan nécessite un modèle d\'IA : l\'image est donc envoyée en HTTPS à notre serveur, traitée sur place, puis supprimée dans l\'heure. Elle n\'est jamais partagée ni utilisée à d\'autres fins.',
+                'answer' => 'Uniquement pour la méthode IA. Les images sur un fond uni d’une seule couleur, comme la plupart des logos et icônes, sont traitées dans votre navigateur et ne quittent jamais votre appareil. Les photos sont envoyées en HTTPS à notre serveur pour le modèle d’IA, puis supprimées dans l’heure. Elles ne sont jamais partagées ni utilisées à d’autres fins.',
+            ],
+            [
+                'question' => 'À quoi servent Automatique, IA et Fond uni ?',
+                'answer' => 'Fond uni supprime une couleur de fond homogène avec des bords lisses, ce qui donne le résultat le plus net pour les logos, icônes et graphiques. IA repère le sujet dans une photo. Automatique utilise Fond uni lorsque les bords de votre image sont d’une seule couleur, et IA dans les autres cas. Augmentez la tolérance de couleur s’il reste du fond, réduisez-la si des parties du sujet disparaissent.',
             ],
             [
                 'question' => 'Quelles images donnent les meilleurs résultats ?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Le traitement prend trop de temps. Veuillez réessayer ou utiliser une image plus petite',
             'failed' => 'Impossible de supprimer l\'arrière-plan de cette image. Veuillez en essayer une autre',
             'network' => 'Impossible de joindre le serveur. Vérifiez votre connexion et réessayez',
+            'method_solid' => 'Fond uni · dans votre navigateur',
+            'method_ai' => 'IA',
         ],
     ],
 

@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Laddas min bild upp?',
-                'answer' => 'Ja. För att ta bort en bakgrund krävs en AI-modell, så bilden skickas via HTTPS till vår server, bearbetas där och raderas inom en timme. Den delas aldrig och används inte till något annat.',
+                'answer' => 'Bara med AI-metoden. Bilder med en enkel enfärgad bakgrund, som de flesta logotyper och ikoner, bearbetas i din webbläsare och lämnar aldrig din enhet. Foton skickas via HTTPS till vår server för AI-modellen och raderas inom en timme. De delas aldrig och används inte till något annat.',
+            ],
+            [
+                'question' => 'Vad gör Automatiskt, AI och Enfärgad bakgrund?',
+                'answer' => 'Enfärgad bakgrund tar bort en jämn bakgrundsfärg med mjuka kanter, vilket ger det skarpaste resultatet för logotyper, ikoner och grafik. AI hittar motivet i ett foto. Automatiskt använder Enfärgad bakgrund när bildens kanter har en enda färg, och annars AI. Höj färgtoleransen om en del av bakgrunden blir kvar, och sänk den om delar av motivet försvinner.',
             ],
             [
                 'question' => 'Vilka bilder fungerar bäst?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Det tar för lång tid. Försök igen eller testa med en mindre bild',
             'failed' => 'Det gick inte att ta bort bakgrunden från den här bilden. Prova en annan bild',
             'network' => 'Det gick inte att nå servern. Kontrollera din anslutning och försök igen',
+            'method_solid' => 'Enfärgad bakgrund · i din webbläsare',
+            'method_ai' => 'AI',
         ],
     ],
 

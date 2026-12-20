@@ -143,7 +143,10 @@ return [
 
     'note' => 'Causale del bonifico',
 
+    'tolerance' => 'Tolleranza colore',
     'choices' => [
+        'ai' => 'IA (foto)',
+        'solid' => 'Sfondo pieno (loghi)',
         'format' => 'Formato',
         'minify' => 'Minimizza',
         2 => '2 spazi',

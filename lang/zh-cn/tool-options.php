@@ -143,7 +143,10 @@ return [
 
     'note' => '转账备注',
 
+    'tolerance' => '颜色容差',
     'choices' => [
+        'ai' => 'AI（照片）',
+        'solid' => '纯色背景（Logo）',
         'format' => '格式化',
         'minify' => '压缩',
         2 => '2 个空格',

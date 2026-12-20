@@ -143,7 +143,10 @@ return [
 
     'note' => 'Verwendungszweck',
 
+    'tolerance' => 'Farbtoleranz',
     'choices' => [
+        'ai' => 'KI (Fotos)',
+        'solid' => 'Einfarbiger Hintergrund (Logos)',
         'format' => 'Formatieren',
         'minify' => 'Minifizieren',
         2 => '2 Leerzeichen',

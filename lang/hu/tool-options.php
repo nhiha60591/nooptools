@@ -143,7 +143,10 @@ return [
 
     'note' => 'Átutalási közlemény',
 
+    'tolerance' => 'Színtűrés',
     'choices' => [
+        'ai' => 'AI (fotók)',
+        'solid' => 'Egyszínű háttér (logók)',
         'format' => 'Formátum',
         'minify' => 'Tömörítés',
         2 => '2 szóköz',

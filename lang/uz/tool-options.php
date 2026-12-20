@@ -143,7 +143,10 @@ return [
 
     'note' => 'To‘lov izohi',
 
+    'tolerance' => 'Rang bardoshliligi',
     'choices' => [
+        'ai' => 'Sun’iy intellekt (fotosuratlar)',
+        'solid' => 'Bir rangli fon (logotiplar)',
         'format' => 'Format',
         'minify' => 'Minifikatsiya',
         2 => '2 ta bo‘shliq',

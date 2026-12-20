@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Ina-upload ba ang aking larawan?',
-                'answer' => 'Oo. Kailangan ng AI model para makapag-alis ng background, kaya ipinapadala ang larawan sa pamamagitan ng HTTPS sa aming server, pino-proseso doon, at binubura sa loob ng isang oras. Hindi ito ibinabahagi o ginagamit sa anupamang layunin.',
+                'answer' => 'Para lamang sa AI na paraan. Ang mga larawang may simple at iisang kulay na background, gaya ng karamihan sa mga logo at icon, ay pinoproseso sa iyong browser at hindi kailanman umaalis sa iyong device. Ang mga litrato ay ipinapadala sa pamamagitan ng HTTPS sa aming server para sa AI model at binubura sa loob ng isang oras. Hindi ito ibinabahagi o ginagamit sa anupamang layunin.',
+            ],
+            [
+                'question' => 'Ano ang ginagawa ng Awtomatiko, AI at Solidong background?',
+                'answer' => 'Inaalis ng Solidong background ang iisang pantay na kulay ng background na may makikinis na gilid, kaya ito ang pinakamatalas na resulta para sa mga logo, icon at graphics. Hinahanap ng AI ang subject sa isang litrato. Gumagamit ang Awtomatiko ng Solidong background kapag iisang kulay ang mga gilid ng larawan mo, at AI kung hindi. Taasan ang color tolerance kung may natirang background, at babaan ito kung may nawawalang bahagi ng subject.',
             ],
             [
                 'question' => 'Anong mga larawan ang pinakamainam?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Masyadong matagal ito. Subukan muli, o gumamit ng mas maliit na larawan',
             'failed' => 'Hindi naalis ang background ng larawang ito. Subukan ang ibang larawan',
             'network' => 'Hindi maabot ang server. Suriin ang iyong koneksyon at subukan muli',
+            'method_solid' => 'Solidong background · sa iyong browser',
+            'method_ai' => 'AI',
         ],
     ],
 

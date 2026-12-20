@@ -143,7 +143,10 @@ return [
 
     'note' => 'Catatan transfer',
 
+    'tolerance' => 'Toleransi warna',
     'choices' => [
+        'ai' => 'AI (foto)',
+        'solid' => 'Latar belakang solid (logo)',
         'format' => 'Format',
         'minify' => 'Minify',
         2 => '2 spasi',

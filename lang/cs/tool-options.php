@@ -143,7 +143,10 @@ return [
 
     'note' => 'Poznámka k převodu',
 
+    'tolerance' => 'Tolerance barvy',
     'choices' => [
+        'ai' => 'AI (fotografie)',
+        'solid' => 'Jednobarevné pozadí (loga)',
         'format' => 'Formát',
         'minify' => 'Zmenšit (minify)',
         2 => '2 mezery',

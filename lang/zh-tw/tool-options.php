@@ -143,7 +143,10 @@ return [
 
     'note' => '轉帳備註',
 
+    'tolerance' => '顏色容差',
     'choices' => [
+        'ai' => 'AI（照片）',
+        'solid' => '純色背景（Logo）',
         'format' => '格式',
         'minify' => '壓縮',
         2 => '2 個空格',

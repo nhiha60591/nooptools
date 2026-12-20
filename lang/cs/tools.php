@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Nahrává se můj obrázek?',
-                'answer' => 'Ano. K odstranění pozadí je potřeba model umělé inteligence, proto se obrázek odešle přes HTTPS na náš server, tam se zpracuje a do hodiny se smaže. Nikdy se nesdílí ani nepoužívá k jiným účelům.',
+                'answer' => 'Jen u metody AI. Obrázky na jednoduchém jednobarevném pozadí, jako většina log a ikon, se zpracují ve vašem prohlížeči a nikdy neopustí vaše zařízení. Fotografie se kvůli modelu AI odešlou přes HTTPS na náš server a do hodiny se smažou. Nikdy se nesdílejí ani nepoužívají k jiným účelům.',
+            ],
+            [
+                'question' => 'Co dělají režimy Automaticky, AI a Jednobarevné pozadí?',
+                'answer' => 'Jednobarevné pozadí odstraní jednu rovnoměrnou barvu pozadí s hladkými okraji, což dává nejostřejší výsledek u log, ikon a grafiky. AI najde objekt na fotografii. Automaticky použije Jednobarevné pozadí, když jsou okraje obrázku jedné barvy, jinak AI. Pokud zůstane část pozadí, zvyšte toleranci barvy, pokud mizí části objektu, snižte ji.',
             ],
             [
                 'question' => 'Které obrázky fungují nejlépe?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Trvá to příliš dlouho. Zkuste to prosím znovu nebo použijte menší obrázek',
             'failed' => 'Z tohoto obrázku se nepodařilo odstranit pozadí. Zkuste prosím jiný',
             'network' => 'Nepodařilo se spojit se serverem. Zkontrolujte připojení a zkuste to znovu',
+            'method_solid' => 'Jednobarevné pozadí · ve vašem prohlížeči',
+            'method_ai' => 'AI',
         ],
     ],
 

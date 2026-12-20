@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Ảnh của tôi có bị tải lên không?',
-                'answer' => 'Có. Việc xóa nền cần đến mô hình AI, nên ảnh được gửi qua HTTPS đến máy chủ của chúng tôi, xử lý tại đó và xóa trong vòng một giờ. Ảnh không bao giờ được chia sẻ hay dùng cho mục đích nào khác.',
+                'answer' => 'Chỉ khi dùng phương pháp AI. Ảnh có nền trơn một màu, như phần lớn logo và biểu tượng, được xử lý ngay trong trình duyệt và không bao giờ rời khỏi thiết bị của bạn. Ảnh chụp được gửi qua HTTPS đến máy chủ của chúng tôi để mô hình AI xử lý và bị xóa trong vòng một giờ. Ảnh không bao giờ được chia sẻ hay dùng cho mục đích nào khác.',
+            ],
+            [
+                'question' => 'Các chế độ Tự nhận diện, AI và Nền một màu khác nhau thế nào?',
+                'answer' => 'Nền một màu xóa một màu nền đồng đều với viền mượt, cho kết quả sắc nét nhất với logo, biểu tượng và đồ họa. AI tìm chủ thể trong ảnh chụp. Tự nhận diện dùng Nền một màu khi các cạnh ảnh của bạn cùng một màu, còn lại dùng AI. Tăng độ lệch màu nếu còn sót nền, giảm xuống nếu một phần chủ thể bị mất.',
             ],
             [
                 'question' => 'Loại ảnh nào cho kết quả tốt nhất?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Quá trình này mất quá nhiều thời gian. Vui lòng thử lại hoặc dùng ảnh nhỏ hơn',
             'failed' => 'Không thể xóa nền của ảnh này. Vui lòng thử ảnh khác',
             'network' => 'Không thể kết nối đến máy chủ. Hãy kiểm tra kết nối mạng và thử lại',
+            'method_solid' => 'Nền một màu · ngay trong trình duyệt',
+            'method_ai' => 'AI',
         ],
     ],
 

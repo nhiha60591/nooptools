@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Je, picha yangu inapakiwa?',
-                'answer' => 'Ndiyo. Kuondoa mandharinyuma kunahitaji modeli ya AI, kwa hiyo picha hutumwa kupitia HTTPS hadi kwenye seva yetu, husindikwa huko na kufutwa ndani ya saa moja. Haishirikiwi wala kutumiwa kwa jambo lingine lolote.',
+                'answer' => 'Kwa mbinu ya AI pekee. Picha zenye mandharinyuma rahisi ya rangi moja, kama nembo na aikoni nyingi, husindikwa ndani ya kivinjari chako na kamwe haziondoki kwenye kifaa chako. Picha za kamera hutumwa kupitia HTTPS hadi kwenye seva yetu kwa ajili ya modeli ya AI na kufutwa ndani ya saa moja. Hazishirikiwi wala kutumiwa kwa jambo lingine lolote.',
+            ],
+            [
+                'question' => 'Otomatiki, AI na Mandharinyuma ya rangi moja hufanya nini?',
+                'answer' => 'Mandharinyuma ya rangi moja huondoa rangi moja sawa ya mandharinyuma kwa kingo laini, na hutoa matokeo makali zaidi kwa nembo, aikoni na michoro. AI hupata kiini cha picha. Otomatiki hutumia Mandharinyuma ya rangi moja wakati kingo za picha yako ni za rangi moja, na AI vinginevyo. Ongeza ustahimilivu wa rangi ikiwa sehemu ya mandharinyuma imebaki, na upunguze ikiwa sehemu za kiini zinatoweka.',
             ],
             [
                 'question' => 'Ni picha zipi zinafaa zaidi?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Inachukua muda mrefu mno. Tafadhali jaribu tena, au jaribu picha ndogo zaidi',
             'failed' => 'Imeshindwa kuondoa mandharinyuma ya picha hii. Tafadhali jaribu nyingine',
             'network' => 'Imeshindwa kufikia seva. Angalia muunganisho wako kisha ujaribu tena',
+            'method_solid' => 'Mandharinyuma ya rangi moja · ndani ya kivinjari chako',
+            'method_ai' => 'AI',
         ],
     ],
 

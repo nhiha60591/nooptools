@@ -143,7 +143,10 @@ return [
 
     'note' => 'Bayanin canja wuri',
 
+    'tolerance' => 'Juriyar launi',
     'choices' => [
+        'ai' => 'AI (hotuna)',
+        'solid' => 'Bango mai launi ɗaya (tambura)',
         'format' => 'Tsari',
         'minify' => 'Rage',
         2 => '2 gibi',

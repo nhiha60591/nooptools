@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Apakah gambar saya diunggah?',
-                'answer' => 'Ya. Menghapus latar belakang membutuhkan model AI, jadi gambar dikirim melalui HTTPS ke server kami, diproses di sana, lalu dihapus dalam waktu satu jam. Gambar tidak pernah dibagikan atau digunakan untuk keperluan lain.',
+                'answer' => 'Hanya untuk metode AI. Gambar dengan latar belakang polos satu warna, seperti sebagian besar logo dan ikon, diproses di browser Anda dan tidak pernah meninggalkan perangkat Anda. Foto dikirim melalui HTTPS ke server kami untuk model AI dan dihapus dalam waktu satu jam. Foto tidak pernah dibagikan atau digunakan untuk keperluan lain.',
+            ],
+            [
+                'question' => 'Apa fungsi Otomatis, AI, dan Latar belakang solid?',
+                'answer' => 'Latar belakang solid menghapus satu warna latar yang rata dengan tepi yang halus, sehingga memberikan hasil paling tajam untuk logo, ikon, dan grafis. AI menemukan objek di dalam foto. Otomatis memakai Latar belakang solid jika tepi gambar Anda berwarna sama, dan AI jika tidak. Naikkan toleransi warna jika masih ada sisa latar, turunkan jika bagian objek ikut hilang.',
             ],
             [
                 'question' => 'Gambar apa yang hasilnya paling bagus?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Proses ini terlalu lama. Silakan coba lagi, atau gunakan gambar yang lebih kecil',
             'failed' => 'Tidak dapat menghapus latar belakang gambar ini. Silakan coba gambar lain',
             'network' => 'Tidak dapat terhubung ke server. Periksa koneksi Anda lalu coba lagi',
+            'method_solid' => 'Latar belakang solid · di browser Anda',
+            'method_ai' => 'AI',
         ],
     ],
 

@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Minha imagem é enviada para um servidor?',
-                'answer' => 'Sim. Remover um fundo exige um modelo de IA, então a imagem é enviada por HTTPS para o nosso servidor, processada lá e excluída em até uma hora. Ela nunca é compartilhada nem usada para qualquer outra finalidade.',
+                'answer' => 'Somente no método de IA. Imagens com fundo liso de uma só cor, como a maioria dos logotipos e ícones, são processadas no seu navegador e nunca saem do seu dispositivo. Fotos são enviadas por HTTPS para o nosso servidor para o modelo de IA e excluídas em até uma hora. Elas nunca são compartilhadas nem usadas para qualquer outra finalidade.',
+            ],
+            [
+                'question' => 'O que fazem Automático, IA e Fundo sólido?',
+                'answer' => 'Fundo sólido remove uma cor de fundo uniforme com bordas suaves, o que dá o resultado mais nítido para logotipos, ícones e gráficos. IA encontra o objeto em uma foto. Automático usa Fundo sólido quando as bordas da sua imagem são de uma só cor e IA nos demais casos. Aumente a tolerância de cor se sobrar parte do fundo e diminua se partes do objeto sumirem.',
             ],
             [
                 'question' => 'Quais imagens funcionam melhor?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Isso está demorando demais. Tente novamente ou use uma imagem menor',
             'failed' => 'Não foi possível remover o fundo desta imagem. Tente outra',
             'network' => 'Não foi possível conectar ao servidor. Verifique sua conexão e tente novamente',
+            'method_solid' => 'Fundo sólido · no seu navegador',
+            'method_ai' => 'IA',
         ],
     ],
 

@@ -143,7 +143,10 @@ return [
 
     'note' => 'Catatan pemindahan',
 
+    'tolerance' => 'Toleransi warna',
     'choices' => [
+        'ai' => 'AI (foto)',
+        'solid' => 'Latar belakang pepejal (logo)',
         'format' => 'Format',
         'minify' => 'Kecilkan',
         2 => '2 ruang',

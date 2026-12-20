@@ -143,7 +143,10 @@ return [
 
     'note' => 'Àkọsílẹ̀ ìfiránṣẹ́ owó',
 
+    'tolerance' => 'Ìfaradà àwọ̀',
     'choices' => [
+        'ai' => 'AI (fọ́tò)',
+        'solid' => 'Ẹ̀yìn àwọ̀ kan (àmì-ìdámọ̀)',
         'format' => 'Ọna kika',
         'minify' => 'Dín kù',
         2 => '2 àyè',

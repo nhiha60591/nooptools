@@ -143,7 +143,10 @@ return [
 
     'note' => 'Havale açıklaması',
 
+    'tolerance' => 'Renk toleransı',
     'choices' => [
+        'ai' => 'Yapay zekâ (fotoğraflar)',
+        'solid' => 'Düz arka plan (logolar)',
         'format' => 'Biçim',
         'minify' => 'Küçült',
         2 => '2 boşluk',

@@ -143,7 +143,10 @@ return [
 
     'note' => 'Meddelande till mottagaren',
 
+    'tolerance' => 'Färgtolerans',
     'choices' => [
+        'ai' => 'AI (foton)',
+        'solid' => 'Enfärgad bakgrund (logotyper)',
         'format' => 'Format',
         'minify' => 'Minifiera',
         2 => '2 blanksteg',

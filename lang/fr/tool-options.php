@@ -143,7 +143,10 @@ return [
 
     'note' => 'Motif du virement',
 
+    'tolerance' => 'Tolérance de couleur',
     'choices' => [
+        'ai' => 'IA (photos)',
+        'solid' => 'Fond uni (logos)',
         'format' => 'Formater',
         'minify' => 'Minifier',
         2 => '2 espaces',

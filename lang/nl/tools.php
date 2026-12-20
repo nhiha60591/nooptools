@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Wordt mijn afbeelding geüpload?',
-                'answer' => 'Ja. Voor het verwijderen van een achtergrond is een AI-model nodig. Daarom wordt de afbeelding via HTTPS naar onze server gestuurd, daar verwerkt en binnen een uur verwijderd. Ze wordt nooit gedeeld of voor iets anders gebruikt.',
+                'answer' => 'Alleen bij de AI-methode. Afbeeldingen met een effen achtergrond in één kleur, zoals de meeste logo’s en pictogrammen, worden in je browser verwerkt en verlaten je apparaat nooit. Foto’s worden via HTTPS naar onze server gestuurd voor het AI-model en binnen een uur verwijderd. Ze worden nooit gedeeld of voor iets anders gebruikt.',
+            ],
+            [
+                'question' => 'Wat doen Automatisch, AI en Effen achtergrond?',
+                'answer' => 'Effen achtergrond verwijdert één gelijkmatige achtergrondkleur met vloeiende randen en geeft het scherpste resultaat voor logo’s, pictogrammen en afbeeldingen. AI vindt het onderwerp in een foto. Automatisch gebruikt Effen achtergrond als de randen van je afbeelding één kleur hebben, en anders AI. Verhoog de kleurtolerantie als er achtergrond overblijft en verlaag hem als delen van het onderwerp verdwijnen.',
             ],
             [
                 'question' => 'Welke afbeeldingen werken het best?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Dit duurt te lang. Probeer het opnieuw, of probeer een kleinere afbeelding',
             'failed' => 'Kan de achtergrond van deze afbeelding niet verwijderen. Probeer een andere afbeelding',
             'network' => 'Kan de server niet bereiken. Controleer je verbinding en probeer het opnieuw',
+            'method_solid' => 'Effen achtergrond · in je browser',
+            'method_ai' => 'AI',
         ],
     ],
 

@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Rasmim yuklanadimi?',
-                'answer' => 'Ha. Fonni olib tashlash uchun sun\'iy intellekt modeli kerak, shuning uchun rasm HTTPS orqali serverimizga yuboriladi, o\'sha yerda qayta ishlanadi va bir soat ichida o\'chiriladi. U hech kimga berilmaydi va boshqa maqsadda ishlatilmaydi.',
+                'answer' => 'Faqat sun’iy intellekt usulida. Ko‘pchilik logotip va ikonkalar kabi oddiy, bir rangli fondagi rasmlar brauzeringizda qayta ishlanadi va hech qachon qurilmangizdan chiqmaydi. Fotosuratlar sun’iy intellekt modeli uchun HTTPS orqali serverimizga yuboriladi va bir soat ichida o‘chiriladi. Ular hech kimga berilmaydi va boshqa maqsadda ishlatilmaydi.',
+            ],
+            [
+                'question' => 'Avtomatik, Sun’iy intellekt va Bir rangli fon nima qiladi?',
+                'answer' => 'Bir rangli fon silliq qirralar bilan bitta tekis fon rangini olib tashlaydi va logotip, ikonka hamda grafikalar uchun eng aniq natijani beradi. Sun’iy intellekt fotosuratdagi obyektni topadi. Avtomatik rejim rasmingiz qirralari bir rangda bo‘lsa Bir rangli fondan, aks holda Sun’iy intellektdan foydalanadi. Fonning bir qismi qolsa rang bardoshliligini oshiring, obyektning qismlari yo‘qolsa kamaytiring.',
             ],
             [
                 'question' => 'Qaysi rasmlar eng yaxshi natija beradi?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Bu juda uzoq davom etmoqda. Iltimos, qayta urinib ko\'ring yoki kichikroq rasmdan foydalaning',
             'failed' => 'Bu rasmning fonini olib tashlab bo\'lmadi. Iltimos, boshqa rasmni sinab ko\'ring',
             'network' => 'Serverga ulanib bo\'lmadi. Internet aloqasini tekshirib, qayta urinib ko\'ring',
+            'method_solid' => 'Bir rangli fon · brauzeringizda',
+            'method_ai' => 'Sun’iy intellekt',
         ],
     ],
 

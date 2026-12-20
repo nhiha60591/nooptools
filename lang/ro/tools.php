@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Imaginea mea este încărcată?',
-                'answer' => 'Da. Eliminarea fundalului necesită un model AI, așa că imaginea este trimisă prin HTTPS către serverul nostru, prelucrată acolo și ștearsă în maximum o oră. Nu este niciodată distribuită și nici folosită în alte scopuri.',
+                'answer' => 'Doar pentru metoda AI. Imaginile pe un fundal simplu, de o singură culoare, cum sunt majoritatea logo-urilor și pictogramelor, sunt prelucrate în browserul tău și nu părăsesc niciodată dispozitivul. Fotografiile sunt trimise prin HTTPS către serverul nostru pentru modelul AI și șterse în maximum o oră. Nu sunt niciodată distribuite și nici folosite în alte scopuri.',
+            ],
+            [
+                'question' => 'Ce fac Automat, AI și Fundal uniform?',
+                'answer' => 'Fundal uniform elimină o singură culoare de fundal omogenă, cu margini netede, și oferă cel mai clar rezultat pentru logo-uri, pictograme și grafică. AI găsește subiectul într-o fotografie. Automat folosește Fundal uniform când marginile imaginii au o singură culoare și AI în rest. Mărește toleranța de culoare dacă rămâne fundal și micșoreaz-o dacă dispar părți din subiect.',
             ],
             [
                 'question' => 'Ce imagini funcționează cel mai bine?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Durează prea mult. Încearcă din nou sau folosește o imagine mai mică',
             'failed' => 'Nu am putut elimina fundalul din această imagine. Încearcă cu alta',
             'network' => 'Nu am putut contacta serverul. Verifică conexiunea și încearcă din nou',
+            'method_solid' => 'Fundal uniform · în browserul tău',
+            'method_ai' => 'AI',
         ],
     ],
 

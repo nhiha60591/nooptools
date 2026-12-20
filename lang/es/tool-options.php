@@ -143,7 +143,10 @@ return [
 
     'note' => 'Concepto de la transferencia',
 
+    'tolerance' => 'Tolerancia de color',
     'choices' => [
+        'ai' => 'IA (fotos)',
+        'solid' => 'Fondo sólido (logotipos)',
         'format' => 'Formatear',
         'minify' => 'Minificar',
         2 => '2 espacios',

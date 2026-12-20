@@ -143,7 +143,10 @@ return [
 
     'note' => 'Tytuł przelewu',
 
+    'tolerance' => 'Tolerancja koloru',
     'choices' => [
+        'ai' => 'AI (zdjęcia)',
+        'solid' => 'Jednolite tło (logo)',
         'format' => 'Format',
         'minify' => 'Minifikuj',
         2 => '2 spacje',

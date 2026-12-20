@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Resmim yükleniyor mu?',
-                'answer' => 'Evet. Arka planı kaldırmak için bir yapay zekâ modeli gerekir; bu yüzden resim HTTPS üzerinden sunucumuza gönderilir, orada işlenir ve bir saat içinde silinir. Resim asla paylaşılmaz ve başka hiçbir amaçla kullanılmaz.',
+                'answer' => 'Yalnızca yapay zekâ yönteminde. Çoğu logo ve simge gibi düz, tek renkli arka plana sahip resimler tarayıcınızda işlenir ve cihazınızdan hiç çıkmaz. Fotoğraflar yapay zekâ modeli için HTTPS üzerinden sunucumuza gönderilir ve bir saat içinde silinir. Asla paylaşılmaz ve başka hiçbir amaçla kullanılmaz.',
+            ],
+            [
+                'question' => 'Otomatik, Yapay zekâ ve Düz arka plan ne yapar?',
+                'answer' => 'Düz arka plan, tek ve eşit bir arka plan rengini yumuşak kenarlarla kaldırır; logolar, simgeler ve grafikler için en keskin sonucu verir. Yapay zekâ, fotoğraftaki nesneyi bulur. Otomatik, resminizin kenarları tek renkse Düz arka planı, değilse Yapay zekâyı kullanır. Arka planın bir kısmı kalırsa renk toleransını artırın, nesnenin bazı kısımları kaybolursa azaltın.',
             ],
             [
                 'question' => 'Hangi görseller en iyi sonucu verir?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Bu işlem çok uzun sürüyor. Lütfen tekrar deneyin veya daha küçük bir görsel kullanın',
             'failed' => 'Bu görselin arka planı kaldırılamadı. Lütfen başka bir görsel deneyin',
             'network' => 'Sunucuya ulaşılamadı. Bağlantınızı kontrol edip tekrar deneyin',
+            'method_solid' => 'Düz arka plan · tarayıcınızda',
+            'method_ai' => 'Yapay zekâ',
         ],
     ],
 

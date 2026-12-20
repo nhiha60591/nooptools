@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'La mia immagine viene caricata?',
-                'answer' => 'Sì. Per rimuovere lo sfondo serve un modello di intelligenza artificiale, quindi l\'immagine viene inviata via HTTPS al nostro server, elaborata e poi eliminata entro un\'ora. Non viene mai condivisa né usata per altri scopi.',
+                'answer' => 'Solo con il metodo IA. Le immagini su uno sfondo semplice di un solo colore, come la maggior parte di loghi e icone, vengono elaborate nel tuo browser e non lasciano mai il tuo dispositivo. Le foto vengono inviate via HTTPS al nostro server per il modello di intelligenza artificiale ed eliminate entro un’ora. Non vengono mai condivise né usate per altri scopi.',
+            ],
+            [
+                'question' => 'Cosa fanno Automatico, IA e Sfondo pieno?',
+                'answer' => 'Sfondo pieno rimuove un colore di sfondo uniforme con bordi morbidi, ottenendo il risultato più nitido per loghi, icone e grafiche. IA individua il soggetto in una foto. Automatico usa Sfondo pieno quando i bordi dell’immagine sono di un solo colore, altrimenti IA. Aumenta la tolleranza colore se resta parte dello sfondo, riducila se spariscono parti del soggetto.',
             ],
             [
                 'question' => 'Quali immagini funzionano meglio?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'L\'operazione sta richiedendo troppo tempo. Riprova oppure usa un\'immagine più piccola',
             'failed' => 'Impossibile rimuovere lo sfondo da questa immagine. Provane un\'altra',
             'network' => 'Impossibile raggiungere il server. Controlla la connessione e riprova',
+            'method_solid' => 'Sfondo pieno · nel tuo browser',
+            'method_ai' => 'IA',
         ],
     ],
 

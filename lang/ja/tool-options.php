@@ -143,7 +143,10 @@ return [
 
     'note' => '振込メモ',
 
+    'tolerance' => '色の許容範囲',
     'choices' => [
+        'ai' => 'AI(写真)',
+        'solid' => '単色背景(ロゴ)',
         'format' => '整形',
         'minify' => '圧縮',
         2 => 'スペース2つ',

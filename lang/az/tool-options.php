@@ -143,7 +143,10 @@ return [
 
     'note' => 'Köçürmə qeydi',
 
+    'tolerance' => 'Rəng tolerantlığı',
     'choices' => [
+        'ai' => 'Süni intellekt (fotolar)',
+        'solid' => 'Birrəngli fon (loqolar)',
         'format' => 'Format',
         'minify' => 'Sıxılmış',
         2 => '2 boşluq',

@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Czy mój obraz jest przesyłany?',
-                'answer' => 'Tak. Usunięcie tła wymaga modelu AI, więc obraz jest wysyłany przez HTTPS na nasz serwer, tam przetwarzany i usuwany w ciągu godziny. Nigdy nie jest udostępniany ani wykorzystywany do niczego innego.',
+                'answer' => 'Tylko przy metodzie AI. Obrazy na prostym, jednokolorowym tle, takie jak większość logo i ikon, są przetwarzane w przeglądarce i nigdy nie opuszczają Twojego urządzenia. Zdjęcia są wysyłane przez HTTPS na nasz serwer do modelu AI i usuwane w ciągu godziny. Nigdy nie są udostępniane ani wykorzystywane do niczego innego.',
+            ],
+            [
+                'question' => 'Co robią tryby Automatycznie, AI i Jednolite tło?',
+                'answer' => 'Jednolite tło usuwa jeden równomierny kolor tła z gładkimi krawędziami, co daje najostrzejszy efekt w przypadku logo, ikon i grafik. AI znajduje obiekt na zdjęciu. Automatycznie używa trybu Jednolite tło, gdy krawędzie obrazu mają jeden kolor, a w pozostałych przypadkach AI. Zwiększ tolerancję koloru, jeśli zostaje część tła, a zmniejsz ją, jeśli znikają fragmenty obiektu.',
             ],
             [
                 'question' => 'Jakie obrazy sprawdzają się najlepiej?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'To trwa zbyt długo. Spróbuj ponownie lub użyj mniejszego obrazu',
             'failed' => 'Nie udało się usunąć tła z tego obrazu. Spróbuj z innym',
             'network' => 'Nie można połączyć się z serwerem. Sprawdź połączenie i spróbuj ponownie',
+            'method_solid' => 'Jednolite tło · w przeglądarce',
+            'method_ai' => 'AI',
         ],
     ],
 

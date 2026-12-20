@@ -143,7 +143,10 @@ return [
 
     'note' => 'Tala sa paglilipat',
 
+    'tolerance' => 'Color tolerance',
     'choices' => [
+        'ai' => 'AI (mga litrato)',
+        'solid' => 'Solidong background (mga logo)',
         'format' => 'Format',
         'minify' => 'Paikliitin',
         2 => '2 spaces',

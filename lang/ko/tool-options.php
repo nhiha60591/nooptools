@@ -143,7 +143,10 @@ return [
 
     'note' => '송금 메모',
 
+    'tolerance' => '색상 허용 범위',
     'choices' => [
+        'ai' => 'AI (사진)',
+        'solid' => '단색 배경 (로고)',
         'format' => '형식',
         'minify' => '압축',
         2 => '2칸 공백',

@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Şəklim yüklənir?',
-                'answer' => 'Bəli. Fonu silmək üçün süni intellekt modeli lazımdır, ona görə şəkil HTTPS vasitəsilə serverimizə göndərilir, orada emal olunur və bir saat ərzində silinir. Şəkil heç vaxt paylaşılmır və başqa məqsədlər üçün istifadə edilmir.',
+                'answer' => 'Yalnız süni intellekt üsulu üçün. Əksər loqo və ikonlar kimi sadə, birrəngli fonu olan şəkillər brauzerinizdə emal olunur və cihazınızdan heç vaxt çıxmır. Fotolar isə süni intellekt modeli üçün HTTPS vasitəsilə serverimizə göndərilir və bir saat ərzində silinir. Onlar heç vaxt paylaşılmır və başqa məqsədlər üçün istifadə edilmir.',
+            ],
+            [
+                'question' => 'Avtomatik, Süni intellekt və Birrəngli fon nə edir?',
+                'answer' => 'Birrəngli fon hamar kənarlarla bir bərabər fon rəngini silir və loqo, ikon və qrafikalar üçün ən aydın nəticəni verir. Süni intellekt fotoda obyekti tapır. Avtomatik rejim şəklinizin kənarları bir rəngdə olduqda Birrəngli fondan, əks halda Süni intellektdən istifadə edir. Fonun bir hissəsi qalırsa rəng tolerantlığını artırın, obyektin hissələri itirsə azaldın.',
             ],
             [
                 'question' => 'Hansı şəkillər daha yaxşı nəticə verir?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Bu, çox uzun çəkir. Yenidən cəhd edin və ya daha kiçik şəkil seçin',
             'failed' => 'Bu şəklin fonunu silmək mümkün olmadı. Başqa şəkil yoxlayın',
             'network' => 'Serverə qoşulmaq mümkün olmadı. İnternet bağlantınızı yoxlayın və yenidən cəhd edin',
+            'method_solid' => 'Birrəngli fon · brauzerinizdə',
+            'method_ai' => 'Süni intellekt',
         ],
     ],
 

@@ -143,7 +143,10 @@ return [
 
     'note' => 'Omschrijving overboeking',
 
+    'tolerance' => 'Kleurtolerantie',
     'choices' => [
+        'ai' => 'AI (foto’s)',
+        'solid' => 'Effen achtergrond (logo’s)',
         'format' => 'Opmaak',
         'minify' => 'Minificeren',
         2 => '2 spaties',

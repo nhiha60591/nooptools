@@ -524,7 +524,11 @@ return [
         'faq' => [
             [
                 'question' => 'Feltöltődik a képem?',
-                'answer' => 'Igen. A háttér eltávolításához mesterséges intelligencia modellre van szükség, ezért a képet HTTPS-en keresztül elküldjük a szerverünkre, ott feldolgozzuk, és egy órán belül töröljük. Soha nem osztjuk meg, és semmi másra nem használjuk fel.',
+                'answer' => 'Csak a mesterséges intelligenciás módszernél. Az egyszerű, egyszínű hátterű képeket, például a legtöbb logót és ikont, a böngészője dolgozza fel, és soha nem hagyják el az eszközét. A fotókat a mesterséges intelligencia modellhez HTTPS-en keresztül elküldjük a szerverünkre, és egy órán belül töröljük. Soha nem osztjuk meg, és semmi másra nem használjuk fel őket.',
+            ],
+            [
+                'question' => 'Mit csinál az Automatikus, az AI és az Egyszínű háttér mód?',
+                'answer' => 'Az Egyszínű háttér egyetlen egyenletes háttérszínt távolít el sima szélekkel, ami logóknál, ikonoknál és grafikáknál a legélesebb eredményt adja. Az AI megtalálja a témát a fotón. Az Automatikus az Egyszínű hátteret használja, ha a kép szélei egyszínűek, egyébként az AI-t. Növelje a színtűrést, ha háttér marad, és csökkentse, ha a téma egyes részei eltűnnek.',
             ],
             [
                 'question' => 'Milyen képek működnek a legjobban?',
@@ -541,6 +545,8 @@ return [
             'timeout' => 'Ez túl sokáig tart. Próbálja újra, vagy használjon kisebb képet',
             'failed' => 'Nem sikerült eltávolítani a kép hátterét. Próbáljon meg egy másik képet',
             'network' => 'Nem sikerült elérni a szervert. Ellenőrizze a kapcsolatot, és próbálja újra',
+            'method_solid' => 'Egyszínű háttér · a böngészőjében',
+            'method_ai' => 'AI',
         ],
     ],
 
