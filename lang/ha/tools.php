@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Mai Canza Kuɗi',
+        'title' => 'Mai Canza Kuɗi: USD, EUR, GBP, JPY, VND da Kuɗaɗe 60',
+        'description' => 'Canza kuɗi tsakanin kuɗaɗen duniya 60, ciki har da dalar Amurka, yuro, fam, yen da dong na Vietnam, da farashin musaya da ake sabuntawa kowace rana.',
+        'faq' => [
+            ['question' => 'Sau nawa ake sabunta farashin musaya?', 'answer' => 'Sau ɗaya a rana. Waɗannan farashin tsakiyar kasuwa ne, tsakanin farashin saye da na sayarwa, don haka bankinka ko katinka na iya amfani da farashi da ya ɗan bambanta.'],
+            ['question' => 'Zan iya raba canjin?', 'answer' => 'Eh. Adireshin shafin yana adana adadi da kuɗaɗe, don haka za ka iya yi masa alama ko aika hanyar haɗin.'],
+        ],
+        'labels' => [
+            'amount' => 'Adadi',
+            'rate_updated' => 'Farashin tsakiyar kasuwa · an sabunta :date',
+            'common_amounts' => 'Adadin da aka saba',
+            'other_currencies' => 'A wasu kuɗaɗe',
+            'invalid' => 'Ba adadi ba ne: :value',
+            'rates_unavailable' => 'Ba a iya loda farashin musaya ba. Duba haɗin intanet ɗinka sannan ka sake gwadawa.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Na\'urar Lissafin Kuɗaɗen Etsy',
         'title' => 'Na\'urar Lissafin Kuɗaɗen Etsy - Kuɗaɗen Etsy, Riba da Farashin Daidaito',

@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Convertisseur de devises',
+        'title' => 'Convertisseur de devises : USD, EUR, GBP, JPY, VND et 60 devises',
+        'description' => 'Convertissez de l’argent entre 60 devises, dont le dollar américain, l’euro, la livre, le yen et le dong vietnamien, avec des taux mis à jour chaque jour.',
+        'faq' => [
+            ['question' => 'À quelle fréquence les taux de change sont-ils mis à jour ?', 'answer' => 'Une fois par jour. Ce sont des taux moyens du marché, entre le prix d’achat et le prix de vente : votre banque ou votre carte peut appliquer un taux légèrement différent.'],
+            ['question' => 'Puis-je partager une conversion ?', 'answer' => 'Oui. L’adresse de la page conserve le montant et les devises : vous pouvez l’ajouter aux favoris ou envoyer le lien.'],
+        ],
+        'labels' => [
+            'amount' => 'Montant',
+            'rate_updated' => 'Taux moyen du marché · mis à jour :date',
+            'common_amounts' => 'Montants courants',
+            'other_currencies' => 'Dans d’autres devises',
+            'invalid' => 'Montant invalide : :value',
+            'rates_unavailable' => 'Impossible de charger les taux de change. Vérifiez votre connexion et réessayez.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Calculateur de frais Etsy',
         'title' => 'Calculateur de frais Etsy - Frais Etsy, bénéfice et prix seuil de rentabilité',

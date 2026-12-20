@@ -1083,6 +1083,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Currency Converter',
+        'title' => 'Currency Converter: USD, EUR, GBP, JPY, VND & 60 Currencies',
+        'description' => 'Convert money between 60 world currencies, including US dollars, euros, pounds, yen and Vietnamese dong, with exchange rates updated daily.',
+        'faq' => [
+            ['question' => 'How often are the exchange rates updated?', 'answer' => 'Once a day. They are mid-market rates, halfway between the buy and sell price, so your bank or card may give you a slightly different rate.'],
+            ['question' => 'Can I share a conversion?', 'answer' => 'Yes. The page address keeps your amount and currencies, so you can bookmark it or send the link to someone.'],
+        ],
+        'labels' => [
+            'amount' => 'Amount',
+            'rate_updated' => 'Mid-market rate · updated :date',
+            'common_amounts' => 'Common amounts',
+            'other_currencies' => 'In other currencies',
+            'invalid' => 'Not an amount: :value',
+            'rates_unavailable' => 'Exchange rates could not be loaded. Check your connection and try again.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy Fee Calculator',
         'title' => 'Etsy Fee Calculator - Etsy Fees, Profit & Break-Even Price',

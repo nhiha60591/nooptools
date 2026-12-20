@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Valutaomvandlare',
+        'title' => 'Valutaomvandlare: USD, EUR, GBP, JPY, VND och 60 valutor',
+        'description' => 'Räkna om pengar mellan 60 valutor, bland annat amerikansk dollar, euro, pund, yen och vietnamesisk dong, med växelkurser som uppdateras dagligen.',
+        'faq' => [
+            ['question' => 'Hur ofta uppdateras växelkurserna?', 'answer' => 'En gång om dagen. Det är mittkurser mellan köp- och säljpris, så din bank eller ditt kort kan använda en något annan kurs.'],
+            ['question' => 'Kan jag dela en omräkning?', 'answer' => 'Ja. Sidans adress innehåller belopp och valutor, så du kan bokmärka den eller skicka länken.'],
+        ],
+        'labels' => [
+            'amount' => 'Belopp',
+            'rate_updated' => 'Mittkurs · uppdaterad :date',
+            'common_amounts' => 'Vanliga belopp',
+            'other_currencies' => 'I andra valutor',
+            'invalid' => 'Inte ett belopp: :value',
+            'rates_unavailable' => 'Växelkurserna kunde inte läsas in. Kontrollera anslutningen och försök igen.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy-avgiftskalkylator',
         'title' => 'Etsy-avgiftskalkylator – Etsy-avgifter, vinst och break even-pris',

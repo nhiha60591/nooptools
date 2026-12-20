@@ -29,6 +29,10 @@
 | A calculator's example is its field values, options and result lines
 | (label keys from the tool's "labels"), placed with <x-calculator-example>.
 |
+| "layout" => "currency" is the currency converter's own layout (an amount,
+| from/to pickers and the result with common amounts and other currencies);
+| its module exports the rate helpers that tools/partials/currency uses.
+|
 | "processing" => "server" marks a tool whose module uploads the input to
 | our server (e.g. the background remover); the page says so instead of
 | "runs in your browser".
@@ -929,6 +933,15 @@ return [
             'example' => [
                 'input' => "1\n500",
                 'output' => "0.9313225746 GiB\n465.6612873 GiB",
+            ],
+        ],
+
+        'currency-converter' => [
+            'category' => 'units',
+            'layout' => 'currency',
+            'options' => [
+                'from' => ['type' => 'select', 'choices' => ['USD', 'EUR', 'GBP', 'JPY', 'CNY', 'VND', 'KRW', 'INR', 'AUD', 'CAD', 'CHF', 'HKD', 'SGD', 'NZD', 'TWD', 'THB', 'MYR', 'IDR', 'PHP', 'KHR', 'LAK', 'MMK', 'BDT', 'PKR', 'LKR', 'NPR', 'AED', 'SAR', 'QAR', 'KWD', 'ILS', 'IRR', 'TRY', 'EGP', 'MAD', 'NGN', 'KES', 'TZS', 'ETB', 'ZAR', 'SEK', 'NOK', 'DKK', 'PLN', 'CZK', 'HUF', 'RON', 'BGN', 'RSD', 'UAH', 'RUB', 'KZT', 'UZS', 'AZN', 'BRL', 'MXN', 'ARS', 'CLP', 'COP', 'PEN'], 'default' => 'USD'],
+                'to' => ['type' => 'select', 'choices' => ['USD', 'EUR', 'GBP', 'JPY', 'CNY', 'VND', 'KRW', 'INR', 'AUD', 'CAD', 'CHF', 'HKD', 'SGD', 'NZD', 'TWD', 'THB', 'MYR', 'IDR', 'PHP', 'KHR', 'LAK', 'MMK', 'BDT', 'PKR', 'LKR', 'NPR', 'AED', 'SAR', 'QAR', 'KWD', 'ILS', 'IRR', 'TRY', 'EGP', 'MAD', 'NGN', 'KES', 'TZS', 'ETB', 'ZAR', 'SEK', 'NOK', 'DKK', 'PLN', 'CZK', 'HUF', 'RON', 'BGN', 'RSD', 'UAH', 'RUB', 'KZT', 'UZS', 'AZN', 'BRL', 'MXN', 'ARS', 'CLP', 'COP', 'PEN'], 'default' => 'EUR'],
             ],
         ],
 

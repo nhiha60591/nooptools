@@ -2,6 +2,7 @@
 
 namespace App\Providers;
 
+use App\Tools\ExchangeRates;
 use App\Tools\ToolRegistry;
 use Carbon\CarbonImmutable;
 use Illuminate\Cache\RateLimiting\Limit;
@@ -20,6 +21,7 @@ class AppServiceProvider extends ServiceProvider
     public function register(): void
     {
         $this->app->singleton(ToolRegistry::class, fn (): ToolRegistry => new ToolRegistry(config('tools')));
+        $this->app->bind(ExchangeRates::class, fn (): ExchangeRates => new ExchangeRates(config('tools.tools.currency-converter.options.from.choices')));
     }
 
     /**

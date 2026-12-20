@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Valutaváltó',
+        'title' => 'Valutaváltó: USD, EUR, GBP, JPY, VND és 60 pénznem',
+        'description' => 'Váltson pénzt 60 pénznem között, köztük amerikai dollár, euró, font, jen és vietnámi dong, naponta frissülő árfolyamokkal.',
+        'faq' => [
+            ['question' => 'Milyen gyakran frissülnek az árfolyamok?', 'answer' => 'Naponta egyszer. Ezek középárfolyamok a vételi és eladási ár között, így bankja vagy kártyája kicsit eltérő árfolyamot alkalmazhat.'],
+            ['question' => 'Megoszthatok egy átváltást?', 'answer' => 'Igen. Az oldal címe tartalmazza az összeget és a pénznemeket, így könyvjelzőzheti vagy elküldheti a linket.'],
+        ],
+        'labels' => [
+            'amount' => 'Összeg',
+            'rate_updated' => 'Középárfolyam · frissítve: :date',
+            'common_amounts' => 'Gyakori összegek',
+            'other_currencies' => 'Más pénznemekben',
+            'invalid' => 'Nem összeg: :value',
+            'rates_unavailable' => 'Az árfolyamokat nem sikerült betölteni. Ellenőrizze a kapcsolatot, és próbálja újra.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy díjkalkulátor',
         'title' => 'Etsy díjkalkulátor - Etsy díjak, profit és nullszaldós ár',

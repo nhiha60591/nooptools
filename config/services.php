@@ -38,6 +38,15 @@ return [
         'timeout' => (int) env('REMBG_TIMEOUT', 75),
     ],
 
+    /*
+    | Daily exchange rates for the currency converter, as units per US dollar.
+    | The free open.er-api.com feed needs no key but asks for attribution,
+    | which the tool's page content gives.
+    */
+    'exchange_rates' => [
+        'url' => env('EXCHANGE_RATES_URL', 'https://open.er-api.com/v6/latest/USD'),
+    ],
+
     'slack' => [
         'notifications' => [
             'bot_user_oauth_token' => env('SLACK_BOT_USER_OAUTH_TOKEN'),

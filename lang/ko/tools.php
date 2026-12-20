@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => '환율 계산기',
+        'title' => '환율 계산기: USD, EUR, GBP, JPY, VND 등 60개 통화',
+        'description' => '미국 달러, 유로, 파운드, 엔, 베트남 동 등 60개 통화를 매일 업데이트되는 환율로 환산합니다.',
+        'faq' => [
+            ['question' => '환율은 얼마나 자주 업데이트되나요?', 'answer' => '하루에 한 번입니다. 살 때와 팔 때 가격의 중간인 매매기준율이므로 은행이나 카드에서는 약간 다른 환율이 적용될 수 있습니다.'],
+            ['question' => '환산 결과를 공유할 수 있나요?', 'answer' => '네. 페이지 주소에 금액과 통화가 저장되므로 북마크하거나 링크를 보낼 수 있습니다.'],
+        ],
+        'labels' => [
+            'amount' => '금액',
+            'rate_updated' => '매매기준율 · :date 업데이트',
+            'common_amounts' => '자주 쓰는 금액',
+            'other_currencies' => '다른 통화로',
+            'invalid' => '금액이 아닙니다: :value',
+            'rates_unavailable' => '환율을 불러오지 못했습니다. 연결을 확인하고 다시 시도하세요.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy 수수료 계산기',
         'title' => 'Etsy 수수료 계산기 - Etsy 수수료, 수익 및 손익분기 가격',

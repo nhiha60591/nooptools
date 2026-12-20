@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Chuyển đổi tiền tệ',
+        'title' => 'Chuyển đổi tiền tệ: USD, EUR, GBP, JPY, VND và 60 loại tiền',
+        'description' => 'Quy đổi tiền giữa 60 loại tiền tệ trên thế giới, gồm đô la Mỹ, euro, bảng Anh, yên Nhật và đồng Việt Nam, với tỷ giá cập nhật hằng ngày.',
+        'faq' => [
+            ['question' => 'Tỷ giá được cập nhật bao lâu một lần?', 'answer' => 'Mỗi ngày một lần. Đây là tỷ giá trung bình thị trường, nằm giữa giá mua và giá bán, nên ngân hàng hoặc thẻ của bạn có thể áp dụng tỷ giá hơi khác.'],
+            ['question' => 'Có thể chia sẻ kết quả quy đổi không?', 'answer' => 'Có. Địa chỉ trang lưu số tiền và loại tiền bạn chọn, nên bạn có thể đánh dấu trang hoặc gửi đường liên kết cho người khác.'],
+        ],
+        'labels' => [
+            'amount' => 'Số tiền',
+            'rate_updated' => 'Tỷ giá trung bình thị trường · cập nhật :date',
+            'common_amounts' => 'Số tiền thường dùng',
+            'other_currencies' => 'Theo các loại tiền khác',
+            'invalid' => 'Không phải số tiền: :value',
+            'rates_unavailable' => 'Không tải được tỷ giá. Hãy kiểm tra kết nối và thử lại.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Công cụ tính phí Etsy',
         'title' => 'Công cụ tính phí Etsy - Phí Etsy, lợi nhuận và giá hòa vốn',

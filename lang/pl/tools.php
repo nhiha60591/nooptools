@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Przelicznik walut',
+        'title' => 'Przelicznik walut: USD, EUR, GBP, JPY, VND i 60 walut',
+        'description' => 'Przeliczaj pieniądze między 60 walutami świata, w tym dolarem amerykańskim, euro, funtem, jenem i wietnamskim dongiem, po kursach aktualizowanych codziennie.',
+        'faq' => [
+            ['question' => 'Jak często aktualizowane są kursy walut?', 'answer' => 'Raz dziennie. To średnie kursy rynkowe, pomiędzy ceną kupna i sprzedaży, więc bank lub karta mogą zastosować nieco inny kurs.'],
+            ['question' => 'Czy mogę udostępnić przeliczenie?', 'answer' => 'Tak. Adres strony zawiera kwotę i waluty, więc możesz dodać go do zakładek lub wysłać link.'],
+        ],
+        'labels' => [
+            'amount' => 'Kwota',
+            'rate_updated' => 'Kurs średni rynkowy · aktualizacja :date',
+            'common_amounts' => 'Popularne kwoty',
+            'other_currencies' => 'W innych walutach',
+            'invalid' => 'To nie jest kwota: :value',
+            'rates_unavailable' => 'Nie udało się wczytać kursów walut. Sprawdź połączenie i spróbuj ponownie.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Kalkulator opłat Etsy',
         'title' => 'Kalkulator opłat Etsy - opłaty Etsy, zysk i cena progu rentowności',

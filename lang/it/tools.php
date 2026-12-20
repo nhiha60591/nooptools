@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Convertitore di valuta',
+        'title' => 'Convertitore di valuta: USD, EUR, GBP, JPY, VND e 60 valute',
+        'description' => 'Converti denaro tra 60 valute mondiali, tra cui dollaro USA, euro, sterlina, yen e dong vietnamita, con tassi di cambio aggiornati ogni giorno.',
+        'faq' => [
+            ['question' => 'Ogni quanto vengono aggiornati i tassi di cambio?', 'answer' => 'Una volta al giorno. Sono tassi medi di mercato, a metà tra prezzo di acquisto e di vendita, quindi la tua banca o carta può applicare un tasso leggermente diverso.'],
+            ['question' => 'Posso condividere una conversione?', 'answer' => 'Sì. L’indirizzo della pagina conserva importo e valute, quindi puoi salvarlo nei preferiti o inviare il link.'],
+        ],
+        'labels' => [
+            'amount' => 'Importo',
+            'rate_updated' => 'Tasso medio di mercato · aggiornato :date',
+            'common_amounts' => 'Importi comuni',
+            'other_currencies' => 'In altre valute',
+            'invalid' => 'Importo non valido: :value',
+            'rates_unavailable' => 'Impossibile caricare i tassi di cambio. Controlla la connessione e riprova.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Calcolatore commissioni Etsy',
         'title' => 'Calcolatore commissioni Etsy - Commissioni, profitto e prezzo di pareggio',

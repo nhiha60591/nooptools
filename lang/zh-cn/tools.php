@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => '货币换算器',
+        'title' => '货币换算器：USD、EUR、GBP、JPY、VND 等 60 种货币',
+        'description' => '在 60 种世界货币之间换算金额，包括美元、欧元、英镑、日元和越南盾，汇率每日更新。',
+        'faq' => [
+            ['question' => '汇率多久更新一次？', 'answer' => '每天一次。这是买入价和卖出价之间的中间价，银行或银行卡实际使用的汇率可能略有不同。'],
+            ['question' => '可以分享换算结果吗？', 'answer' => '可以。页面地址会保存金额和货币，你可以收藏或把链接发给别人。'],
+        ],
+        'labels' => [
+            'amount' => '金额',
+            'rate_updated' => '市场中间价 · 更新于 :date',
+            'common_amounts' => '常用金额',
+            'other_currencies' => '换算成其他货币',
+            'invalid' => '不是金额：:value',
+            'rates_unavailable' => '无法加载汇率。请检查网络连接后重试。',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy 手续费计算器',
         'title' => 'Etsy 手续费计算器 - Etsy 费用、利润与保本价格',

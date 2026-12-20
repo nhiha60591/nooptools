@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Döviz Çevirici',
+        'title' => 'Döviz Çevirici: USD, EUR, GBP, JPY, VND ve 60 para birimi',
+        'description' => 'ABD doları, euro, sterlin, yen ve Vietnam dongu dahil 60 para birimi arasında, her gün güncellenen kurlarla para çevirin.',
+        'faq' => [
+            ['question' => 'Döviz kurları ne sıklıkla güncellenir?', 'answer' => 'Günde bir kez. Bunlar alış ve satış fiyatının ortasındaki piyasa ortalama kurlarıdır; bankanız veya kartınız biraz farklı bir kur uygulayabilir.'],
+            ['question' => 'Bir çeviriyi paylaşabilir miyim?', 'answer' => 'Evet. Sayfa adresi tutarı ve para birimlerini saklar; yer imlerine ekleyebilir veya bağlantıyı gönderebilirsiniz.'],
+        ],
+        'labels' => [
+            'amount' => 'Tutar',
+            'rate_updated' => 'Piyasa ortalama kuru · güncelleme :date',
+            'common_amounts' => 'Sık kullanılan tutarlar',
+            'other_currencies' => 'Diğer para birimlerinde',
+            'invalid' => 'Tutar değil: :value',
+            'rates_unavailable' => 'Döviz kurları yüklenemedi. Bağlantınızı kontrol edip tekrar deneyin.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy Ücret Hesaplayıcı',
         'title' => 'Etsy Ücret Hesaplayıcı - Etsy Ücretleri, Kâr ve Başabaş Fiyatı',

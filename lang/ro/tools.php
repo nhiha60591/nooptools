@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Convertor valutar',
+        'title' => 'Convertor valutar: USD, EUR, GBP, JPY, VND și 60 de monede',
+        'description' => 'Convertește bani între 60 de monede ale lumii, inclusiv dolarul american, euro, lira sterlină, yenul și dongul vietnamez, cu cursuri actualizate zilnic.',
+        'faq' => [
+            ['question' => 'Cât de des sunt actualizate cursurile de schimb?', 'answer' => 'O dată pe zi. Sunt cursuri medii de piață, între prețul de cumpărare și cel de vânzare, așa că banca sau cardul tău pot aplica un curs puțin diferit.'],
+            ['question' => 'Pot distribui o conversie?', 'answer' => 'Da. Adresa paginii păstrează suma și monedele, așa că o poți salva la favorite sau trimite linkul.'],
+        ],
+        'labels' => [
+            'amount' => 'Sumă',
+            'rate_updated' => 'Curs mediu de piață · actualizat :date',
+            'common_amounts' => 'Sume uzuale',
+            'other_currencies' => 'În alte monede',
+            'invalid' => 'Nu este o sumă: :value',
+            'rates_unavailable' => 'Cursurile de schimb nu au putut fi încărcate. Verifică conexiunea și încearcă din nou.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Calculator taxe Etsy',
         'title' => 'Calculator taxe Etsy - Taxe Etsy, profit și preț de prag de rentabilitate',

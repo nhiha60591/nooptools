@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Valyuta çevirici',
+        'title' => 'Valyuta çevirici: USD, EUR, GBP, JPY, VND və 60 valyuta',
+        'description' => 'ABŞ dolları, avro, funt, yen və Vyetnam donqu daxil olmaqla dünyanın 60 valyutası arasında pulu hər gün yenilənən məzənnələrlə çevirin.',
+        'faq' => [
+            ['question' => 'Məzənnələr nə qədər tez-tez yenilənir?', 'answer' => 'Gündə bir dəfə. Bunlar alış və satış qiyməti arasındakı orta bazar məzənnələridir, ona görə bankınız və ya kartınız bir az fərqli məzənnə tətbiq edə bilər.'],
+            ['question' => 'Çevirməni paylaşa bilərəmmi?', 'answer' => 'Bəli. Səhifə ünvanı məbləği və valyutaları saxlayır, ona görə onu əlfəcinlərə əlavə edə və ya keçidi göndərə bilərsiniz.'],
+        ],
+        'labels' => [
+            'amount' => 'Məbləğ',
+            'rate_updated' => 'Orta bazar məzənnəsi · yeniləndi :date',
+            'common_amounts' => 'Ümumi məbləğlər',
+            'other_currencies' => 'Digər valyutalarda',
+            'invalid' => 'Məbləğ deyil: :value',
+            'rates_unavailable' => 'Məzənnələri yükləmək mümkün olmadı. Bağlantınızı yoxlayıb yenidən cəhd edin.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy Komissiya Kalkulyatoru',
         'title' => 'Etsy Komissiya Kalkulyatoru - Etsy Komissiyaları, Mənfəət və Zərərsizlik Qiyməti',

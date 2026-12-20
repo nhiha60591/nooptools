@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Currency Converter',
+        'title' => 'Currency Converter: USD, EUR, GBP, JPY, VND at 60 na pera',
+        'description' => 'Mag-convert ng pera sa pagitan ng 60 currency sa mundo, kasama ang US dollar, euro, pound, yen at Vietnamese dong, gamit ang exchange rate na ina-update araw-araw.',
+        'faq' => [
+            ['question' => 'Gaano kadalas ina-update ang exchange rates?', 'answer' => 'Isang beses kada araw. Mid-market rates ito, nasa pagitan ng presyo ng pagbili at pagbenta, kaya maaaring bahagyang iba ang rate ng iyong bangko o card.'],
+            ['question' => 'Puwede ko bang ibahagi ang conversion?', 'answer' => 'Oo. Nakatago sa address ng page ang halaga at mga currency, kaya puwede mo itong i-bookmark o ipadala ang link.'],
+        ],
+        'labels' => [
+            'amount' => 'Halaga',
+            'rate_updated' => 'Mid-market rate · na-update :date',
+            'common_amounts' => 'Karaniwang halaga',
+            'other_currencies' => 'Sa ibang currency',
+            'invalid' => 'Hindi halaga: :value',
+            'rates_unavailable' => 'Hindi ma-load ang exchange rates. Suriin ang iyong koneksyon at subukang muli.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy Fee Calculator',
         'title' => 'Etsy Fee Calculator - Mga Bayad sa Etsy, Tubo at Break-Even na Presyo',

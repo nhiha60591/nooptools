@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Olùyípadà Owó',
+        'title' => 'Olùyípadà Owó: USD, EUR, GBP, JPY, VND àti Owó 60',
+        'description' => 'Yí owó padà láàrin owó 60 àgbáyé, pẹ̀lú dọ́là Amẹ́ríkà, yúrò, pọ́n-ùn, yẹ́nì àti dọ́ngì Vietnam, pẹ̀lú ìwọ̀n pàṣípààrọ̀ tí a ń ṣe àtúnṣe rẹ̀ lójoojúmọ́.',
+        'faq' => [
+            ['question' => 'Ìgbà mélòó ni a ń ṣe àtúnṣe ìwọ̀n pàṣípààrọ̀?', 'answer' => 'Ẹ̀ẹ̀kan lójúmọ́. Ìwọ̀n àárín ọjà ni wọ́n, láàrin iye rírà àti títà, nítorí náà báńkì tàbí káàdì rẹ lè lo ìwọ̀n tó yàtọ̀ díẹ̀.'],
+            ['question' => 'Ṣé mo lè pín ìyípadà?', 'answer' => 'Bẹ́ẹ̀ni. Àdírẹ́sì ojú-ìwé náà ń pa iye àti owó mọ́, nítorí náà o lè fi àmì sí i tàbí fi ìjápọ̀ ránṣẹ́.'],
+        ],
+        'labels' => [
+            'amount' => 'Iye owó',
+            'rate_updated' => 'Ìwọ̀n àárín ọjà · àtúnṣe :date',
+            'common_amounts' => 'Àwọn iye tó wọ́pọ̀',
+            'other_currencies' => 'Ní àwọn owó mìíràn',
+            'invalid' => 'Kì í ṣe iye owó: :value',
+            'rates_unavailable' => 'A kò lè gbé ìwọ̀n pàṣípààrọ̀ wọlé. Ṣàyẹ̀wò ìsopọ̀ rẹ kí o sì tún gbìyànjú.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Oníṣirò Owó Etsy',
         'title' => 'Oníṣirò Owó Etsy - Owó Etsy, Èrè àti Iye Owó Ìdọ́gba',

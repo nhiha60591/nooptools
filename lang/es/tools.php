@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Conversor de divisas',
+        'title' => 'Conversor de divisas: USD, EUR, GBP, JPY, VND y 60 monedas',
+        'description' => 'Convierte dinero entre 60 monedas del mundo, como el dólar estadounidense, el euro, la libra, el yen y el dong vietnamita, con tipos de cambio actualizados a diario.',
+        'faq' => [
+            ['question' => '¿Cada cuánto se actualizan los tipos de cambio?', 'answer' => 'Una vez al día. Son tipos medios de mercado, entre el precio de compra y el de venta, así que tu banco o tarjeta puede aplicar un tipo algo distinto.'],
+            ['question' => '¿Puedo compartir una conversión?', 'answer' => 'Sí. La dirección de la página guarda el importe y las monedas, así que puedes guardarla en favoritos o enviar el enlace.'],
+        ],
+        'labels' => [
+            'amount' => 'Importe',
+            'rate_updated' => 'Tipo medio de mercado · actualizado :date',
+            'common_amounts' => 'Importes habituales',
+            'other_currencies' => 'En otras monedas',
+            'invalid' => 'No es un importe: :value',
+            'rates_unavailable' => 'No se pudieron cargar los tipos de cambio. Revisa tu conexión e inténtalo de nuevo.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Calculadora de comisiones de Etsy',
         'title' => 'Calculadora de comisiones de Etsy: comisiones, beneficio y precio de equilibrio',

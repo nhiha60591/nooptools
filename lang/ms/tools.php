@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Penukar Mata Wang',
+        'title' => 'Penukar Mata Wang: USD, EUR, GBP, JPY, VND & 60 Mata Wang',
+        'description' => 'Tukar wang antara 60 mata wang dunia, termasuk dolar AS, euro, paun, yen dan dong Vietnam, dengan kadar pertukaran yang dikemas kini setiap hari.',
+        'faq' => [
+            ['question' => 'Berapa kerap kadar pertukaran dikemas kini?', 'answer' => 'Sekali sehari. Ini kadar tengah pasaran, antara harga beli dan jual, jadi bank atau kad anda mungkin menggunakan kadar yang sedikit berbeza.'],
+            ['question' => 'Bolehkah saya berkongsi penukaran?', 'answer' => 'Boleh. Alamat halaman menyimpan amaun dan mata wang, jadi anda boleh menanda buku atau menghantar pautannya.'],
+        ],
+        'labels' => [
+            'amount' => 'Amaun',
+            'rate_updated' => 'Kadar tengah pasaran · dikemas kini :date',
+            'common_amounts' => 'Amaun biasa',
+            'other_currencies' => 'Dalam mata wang lain',
+            'invalid' => 'Bukan amaun: :value',
+            'rates_unavailable' => 'Kadar pertukaran tidak dapat dimuatkan. Semak sambungan anda dan cuba lagi.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Kalkulator Yuran Etsy',
         'title' => 'Kalkulator Yuran Etsy - Yuran Etsy, Keuntungan & Harga Pulang Modal',

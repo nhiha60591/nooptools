@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Kibadilishaji cha Sarafu',
+        'title' => 'Kibadilishaji cha Sarafu: USD, EUR, GBP, JPY, VND na Sarafu 60',
+        'description' => 'Badilisha pesa kati ya sarafu 60 za dunia, zikiwemo dola ya Marekani, yuro, pauni, yeni na dongi ya Vietnam, kwa viwango vya ubadilishaji vinavyosasishwa kila siku.',
+        'faq' => [
+            ['question' => 'Viwango vya ubadilishaji husasishwa mara ngapi?', 'answer' => 'Mara moja kwa siku. Hivi ni viwango vya wastani vya soko, kati ya bei ya kununua na ya kuuza, kwa hiyo benki au kadi yako inaweza kutumia kiwango tofauti kidogo.'],
+            ['question' => 'Je, naweza kushiriki ubadilishaji?', 'answer' => 'Ndiyo. Anwani ya ukurasa inahifadhi kiasi na sarafu, kwa hiyo unaweza kuialamisha au kutuma kiungo.'],
+        ],
+        'labels' => [
+            'amount' => 'Kiasi',
+            'rate_updated' => 'Kiwango cha wastani cha soko · kimesasishwa :date',
+            'common_amounts' => 'Viasi vya kawaida',
+            'other_currencies' => 'Katika sarafu nyingine',
+            'invalid' => 'Si kiasi: :value',
+            'rates_unavailable' => 'Viwango vya ubadilishaji havikuweza kupakiwa. Angalia muunganisho wako kisha ujaribu tena.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Kikokotoo cha Ada za Etsy',
         'title' => 'Kikokotoo cha Ada za Etsy - Ada za Etsy, Faida na Bei ya Kutopata Hasara',

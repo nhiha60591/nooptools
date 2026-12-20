@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Konverter Mata Uang',
+        'title' => 'Konverter Mata Uang: USD, EUR, GBP, JPY, VND & 60 Mata Uang',
+        'description' => 'Konversi uang antara 60 mata uang dunia, termasuk dolar AS, euro, pound, yen, dan dong Vietnam, dengan kurs yang diperbarui setiap hari.',
+        'faq' => [
+            ['question' => 'Seberapa sering kurs diperbarui?', 'answer' => 'Sekali sehari. Ini adalah kurs tengah pasar, di antara harga beli dan jual, jadi bank atau kartu Anda mungkin memakai kurs yang sedikit berbeda.'],
+            ['question' => 'Bisakah saya membagikan konversi?', 'answer' => 'Bisa. Alamat halaman menyimpan jumlah dan mata uang, jadi Anda bisa menandainya atau mengirim tautannya.'],
+        ],
+        'labels' => [
+            'amount' => 'Jumlah',
+            'rate_updated' => 'Kurs tengah pasar · diperbarui :date',
+            'common_amounts' => 'Jumlah umum',
+            'other_currencies' => 'Dalam mata uang lain',
+            'invalid' => 'Bukan jumlah uang: :value',
+            'rates_unavailable' => 'Kurs tidak dapat dimuat. Periksa koneksi Anda lalu coba lagi.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Kalkulator Biaya Etsy',
         'title' => 'Kalkulator Biaya Etsy - Biaya Etsy, Laba & Harga Titik Impas',

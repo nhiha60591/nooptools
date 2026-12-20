@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Valuta-omrekenaar',
+        'title' => 'Valuta-omrekenaar: USD, EUR, GBP, JPY, VND en 60 valuta',
+        'description' => 'Reken geld om tussen 60 valuta, waaronder de Amerikaanse dollar, euro, pond, yen en Vietnamese dong, met dagelijks bijgewerkte wisselkoersen.',
+        'faq' => [
+            ['question' => 'Hoe vaak worden de wisselkoersen bijgewerkt?', 'answer' => 'Eén keer per dag. Het zijn middenkoersen, tussen de aan- en verkoopprijs, dus je bank of kaart kan een iets andere koers gebruiken.'],
+            ['question' => 'Kan ik een omrekening delen?', 'answer' => 'Ja. Het paginaadres bevat bedrag en valuta, dus je kunt het als bladwijzer opslaan of de link versturen.'],
+        ],
+        'labels' => [
+            'amount' => 'Bedrag',
+            'rate_updated' => 'Middenkoers · bijgewerkt :date',
+            'common_amounts' => 'Veelgebruikte bedragen',
+            'other_currencies' => 'In andere valuta',
+            'invalid' => 'Geen bedrag: :value',
+            'rates_unavailable' => 'De wisselkoersen konden niet worden geladen. Controleer je verbinding en probeer het opnieuw.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy-kostencalculator',
         'title' => 'Etsy-kostencalculator - Etsy-kosten, winst en break-evenprijs',

@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\BackgroundRemovalController;
+use App\Http\Controllers\ExchangeRateController;
 use App\Http\Controllers\PageController;
 use App\Http\Controllers\SiteController;
 use App\Http\Controllers\ToolController;
@@ -23,6 +24,9 @@ Route::prefix('tools/background-remover')->name('background-removals.')->group(f
     Route::get('{removal}', [BackgroundRemovalController::class, 'show'])->whereUuid('removal')->name('show');
     Route::get('{removal}/image', [BackgroundRemovalController::class, 'image'])->whereUuid('removal')->name('image');
 });
+
+/* Daily exchange rates for the currency converter, which converts in the browser. */
+Route::get('tools/currency-converter/rates', ExchangeRateController::class)->name('exchange-rates');
 
 Route::prefix('{locale}')
     ->whereIn('locale', Locales::codes())

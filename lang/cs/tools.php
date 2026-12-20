@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Převodník měn',
+        'title' => 'Převodník měn: USD, EUR, GBP, JPY, VND a 60 měn',
+        'description' => 'Převádějte peníze mezi 60 světovými měnami včetně amerického dolaru, eura, libry, jenu a vietnamského dongu podle denně aktualizovaných kurzů.',
+        'faq' => [
+            ['question' => 'Jak často se kurzy aktualizují?', 'answer' => 'Jednou denně. Jde o střední tržní kurzy mezi nákupní a prodejní cenou, takže vaše banka nebo karta může použít mírně odlišný kurz.'],
+            ['question' => 'Mohu převod sdílet?', 'answer' => 'Ano. Adresa stránky obsahuje částku i měny, takže si ji můžete uložit do záložek nebo poslat odkaz.'],
+        ],
+        'labels' => [
+            'amount' => 'Částka',
+            'rate_updated' => 'Střední tržní kurz · aktualizováno :date',
+            'common_amounts' => 'Běžné částky',
+            'other_currencies' => 'V jiných měnách',
+            'invalid' => 'Není částka: :value',
+            'rates_unavailable' => 'Kurzy se nepodařilo načíst. Zkontrolujte připojení a zkuste to znovu.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Kalkulačka poplatků Etsy',
         'title' => 'Kalkulačka poplatků Etsy - poplatky, zisk a bod zzvratu',

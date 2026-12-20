@@ -174,3 +174,26 @@ it('shows the Vietnam bank QR generator as a form, with the amount and transacti
         ->assertSee('maxlength="50"', escape: false)
         ->assertDontSee('id="tool-input"', escape: false);
 });
+
+it('shows the currency converter as an amount and currency pickers instead of text panes', function () {
+    $this->get('/en/currency-converter')
+        ->assertOk()
+        ->assertSee('toolCurrency(', escape: false)
+        ->assertSee('x-model="amountText"', escape: false)
+        ->assertSee('<option value="VND" >🇻🇳 VND – Vietnamese Dong</option>', escape: false)
+        ->assertSee('Common amounts')
+        ->assertDontSee('x-model="input"', escape: false);
+});
+
+it('names currencies in the page language and converts to the local currency by default', function () {
+    $this->get('/vi/currency-converter')
+        ->assertOk()
+        ->assertSee('<option value="VND" selected>🇻🇳 VND – Đồng Việt Nam</option>', escape: false)
+        ->assertSee('\u0022to\u0022:\u0022VND\u0022', escape: false);
+});
+
+it('converts to the configured currency when the locale has no local one other than the source', function () {
+    $this->get('/en/currency-converter')
+        ->assertOk()
+        ->assertSee('\u0022to\u0022:\u0022EUR\u0022', escape: false);
+});

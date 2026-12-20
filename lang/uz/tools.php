@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Valyuta konvertori',
+        'title' => 'Valyuta konvertori: USD, EUR, GBP, JPY, VND va 60 valyuta',
+        'description' => 'AQSH dollari, yevro, funt, iyena va Vyetnam dongi kabi dunyoning 60 ta valyutasi orasida pulni har kuni yangilanadigan kurslar bilan almashtiring.',
+        'faq' => [
+            ['question' => 'Valyuta kurslari qanchalik tez-tez yangilanadi?', 'answer' => 'Kuniga bir marta. Bular sotib olish va sotish narxi o‘rtasidagi o‘rtacha bozor kurslari, shuning uchun bankingiz yoki kartangiz biroz boshqacha kurs qo‘llashi mumkin.'],
+            ['question' => 'Hisobni ulashsam bo‘ladimi?', 'answer' => 'Ha. Sahifa manzili summa va valyutalarni saqlaydi, shuning uchun uni xatcho‘pga qo‘shishingiz yoki havolani yuborishingiz mumkin.'],
+        ],
+        'labels' => [
+            'amount' => 'Summa',
+            'rate_updated' => 'O‘rtacha bozor kursi · yangilangan :date',
+            'common_amounts' => 'Ko‘p ishlatiladigan summalar',
+            'other_currencies' => 'Boshqa valyutalarda',
+            'invalid' => 'Summa emas: :value',
+            'rates_unavailable' => 'Valyuta kurslarini yuklab bo‘lmadi. Ulanishni tekshirib, qayta urinib ko‘ring.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy komissiya kalkulyatori',
         'title' => 'Etsy komissiya kalkulyatori - Etsy komissiyalari, foyda va zararsizlik narxi',

@@ -1576,6 +1576,24 @@ return [
         ],
     ],
 
+    'currency-converter' => [
+        'name' => 'Währungsrechner',
+        'title' => 'Währungsrechner: USD, EUR, GBP, JPY, VND & 60 Währungen',
+        'description' => 'Rechne Geld zwischen 60 Währungen um, darunter US-Dollar, Euro, Pfund, Yen und Vietnamesischer Dong, mit täglich aktualisierten Wechselkursen.',
+        'faq' => [
+            ['question' => 'Wie oft werden die Wechselkurse aktualisiert?', 'answer' => 'Einmal am Tag. Es sind Mittelkurse zwischen An- und Verkaufspreis, daher kann deine Bank oder Karte einen etwas anderen Kurs verwenden.'],
+            ['question' => 'Kann ich eine Umrechnung teilen?', 'answer' => 'Ja. Die Seitenadresse enthält Betrag und Währungen, sodass du sie als Lesezeichen speichern oder den Link senden kannst.'],
+        ],
+        'labels' => [
+            'amount' => 'Betrag',
+            'rate_updated' => 'Mittelkurs · aktualisiert :date',
+            'common_amounts' => 'Gängige Beträge',
+            'other_currencies' => 'In anderen Währungen',
+            'invalid' => 'Kein Betrag: :value',
+            'rates_unavailable' => 'Die Wechselkurse konnten nicht geladen werden. Prüfe deine Verbindung und versuche es erneut.',
+        ],
+    ],
+
     'etsy-fee-calculator' => [
         'name' => 'Etsy-Gebührenrechner',
         'title' => 'Etsy-Gebührenrechner – Etsy-Gebühren, Gewinn & Break-even-Preis',

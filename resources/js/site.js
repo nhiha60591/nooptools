@@ -316,6 +316,144 @@ function toolCalculator(config) {
 }
 
 /**
+ * Currency converter layout: an amount and two currencies in, the converted
+ * amount, unit rates, a table of common amounts and other currencies out.
+ * The module exports the rate helpers. The choice is mirrored in the query
+ * string (?amount=100&from=USD&to=EUR) so a conversion can be shared.
+ */
+function toolCurrency(config) {
+    const query = new URLSearchParams(window.location.search);
+    const offered = (code) => (code && code.toUpperCase() in config.names ? code.toUpperCase() : null);
+
+    return {
+        amountText: query.get('amount') ?? String(config.amount),
+        from: offered(query.get('from')) ?? config.from,
+        to: offered(query.get('to')) ?? config.to,
+        rates: null,
+        updatedAt: null,
+        error: '',
+        copied: false,
+        loading: true,
+        module: null,
+
+        async init() {
+            const t = translator(config.labels);
+
+            try {
+                this.module = await toolModules[`./tools/${config.slug}.js`]();
+                const table = await this.module.loadRates(t);
+
+                this.rates = table.rates;
+                this.updatedAt = table.updated_at;
+            } catch (exception) {
+                this.error = exception instanceof Error ? exception.message : String(exception);
+            }
+
+            this.loading = false;
+            this.$watch('amountText', () => this.remember());
+            this.$watch('from', () => this.remember());
+            this.$watch('to', () => this.remember());
+        },
+
+        get ready() {
+            return this.rates !== null && this.from in this.rates && this.to in this.rates;
+        },
+
+        get amount() {
+            return this.module ? this.module.parseAmount(this.amountText) : NaN;
+        },
+
+        get isValidAmount() {
+            return Number.isFinite(this.amount);
+        },
+
+        get result() {
+            return this.ready && this.isValidAmount ? this.convert(this.amount, this.from, this.to) : null;
+        },
+
+        get table() {
+            if (!this.ready) {
+                return [];
+            }
+
+            return this.module.commonAmounts(this.rates, this.from).map((value) => ({ value, converted: this.convert(value, this.from, this.to) }));
+        },
+
+        get reverseTable() {
+            if (!this.ready) {
+                return [];
+            }
+
+            return this.module.commonAmounts(this.rates, this.to).map((value) => ({ value, converted: this.convert(value, this.to, this.from) }));
+        },
+
+        get others() {
+            if (!this.ready || !this.isValidAmount) {
+                return [];
+            }
+
+            return this.module.POPULAR.filter((code) => code !== this.from && code in this.rates).map((code) => ({
+                code,
+                value: this.convert(this.amount, this.from, code),
+            }));
+        },
+
+        convert(value, from, to) {
+            return this.module.convert(this.rates, value, from, to);
+        },
+
+        money(value, code) {
+            return this.module ? this.module.formatNumber(value, code, config.locale) : '';
+        },
+
+        rate(from, to) {
+            return this.ready ? `1 ${from} = ${this.module.formatRate(this.convert(1, from, to), config.locale)} ${to}` : '';
+        },
+
+        name(code) {
+            return config.names[code] ?? code;
+        },
+
+        flag(code) {
+            return this.module ? this.module.flag(code) : '';
+        },
+
+        get updatedText() {
+            if (!this.updatedAt) {
+                return '';
+            }
+
+            const date = new Intl.DateTimeFormat(config.locale, { dateStyle: 'medium', timeStyle: 'short' }).format(new Date(this.updatedAt * 1000));
+
+            return translator(config.labels)('rate_updated', { date });
+        },
+
+        swap() {
+            [this.from, this.to] = [this.to, this.from];
+        },
+
+        remember() {
+            const url = new URL(window.location.href);
+
+            url.searchParams.set('amount', this.amountText);
+            url.searchParams.set('from', this.from);
+            url.searchParams.set('to', this.to);
+            window.history.replaceState(window.history.state, '', url);
+        },
+
+        async copy() {
+            if (this.result === null) {
+                return;
+            }
+
+            await navigator.clipboard.writeText(`${this.money(this.amount, this.from)} ${this.from} = ${this.money(this.result, this.to)} ${this.to}`);
+            this.copied = true;
+            setTimeout(() => (this.copied = false), 1500);
+        },
+    };
+}
+
+/**
  * @param {File} file
  * @returns {Promise<string>}
  */
@@ -472,6 +610,7 @@ function cookieConsent() {
 document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolWorkspace', toolWorkspace);
     window.Alpine.data('toolCalculator', toolCalculator);
+    window.Alpine.data('toolCurrency', toolCurrency);
     window.Alpine.data('toolSearch', toolSearch);
     window.Alpine.data('toolPalette', toolPalette);
     window.Alpine.data('cookieConsent', cookieConsent);
