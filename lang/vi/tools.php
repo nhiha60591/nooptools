@@ -1581,8 +1581,14 @@ return [
         'title' => 'Chuyển đổi tiền tệ: USD, EUR, GBP, JPY, VND và 60 loại tiền',
         'description' => 'Quy đổi tiền giữa 60 loại tiền tệ trên thế giới, gồm đô la Mỹ, euro, bảng Anh, yên Nhật và đồng Việt Nam, với tỷ giá cập nhật hằng ngày.',
         'faq' => [
-            ['question' => 'Tỷ giá được cập nhật bao lâu một lần?', 'answer' => 'Mỗi ngày một lần. Đây là tỷ giá trung bình thị trường, nằm giữa giá mua và giá bán, nên ngân hàng hoặc thẻ của bạn có thể áp dụng tỷ giá hơi khác.'],
-            ['question' => 'Có thể chia sẻ kết quả quy đổi không?', 'answer' => 'Có. Địa chỉ trang lưu số tiền và loại tiền bạn chọn, nên bạn có thể đánh dấu trang hoặc gửi đường liên kết cho người khác.'],
+            [
+                'question' => 'Tỷ giá được cập nhật bao lâu một lần?',
+                'answer' => 'Mỗi ngày một lần. Đây là tỷ giá trung bình thị trường, nằm giữa giá mua và giá bán, nên ngân hàng hoặc thẻ của bạn có thể áp dụng tỷ giá hơi khác.',
+            ],
+            [
+                'question' => 'Có thể chia sẻ kết quả quy đổi không?',
+                'answer' => 'Có. Địa chỉ trang lưu số tiền và loại tiền bạn chọn, nên bạn có thể đánh dấu trang hoặc gửi đường liên kết cho người khác.',
+            ],
         ],
         'labels' => [
             'amount' => 'Số tiền',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Lợi nhuận',
             'margin' => 'Biên lợi nhuận',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Máy tính khoản vay',
+        'title' => 'Máy tính khoản vay - Tiền trả hàng tháng, lãi suất và thời gian trả hết nợ',
+        'description' => 'Tính số tiền trả hàng tháng, tổng tiền lãi và tổng chi phí của khoản vay, đồng thời xem việc trả thêm giúp rút ngắn thời hạn vay như thế nào.',
+        'faq' => [
+            [
+                'question' => 'Số tiền trả hàng tháng được tính như thế nào?',
+                'answer' => 'Công cụ dùng công thức trả góp (amortization) tiêu chuẩn: số tiền trả = P × r ÷ (1 − (1 + r)^−n), trong đó P là số tiền vay, r là lãi suất hàng tháng (lãi suất năm ÷ 12) và n là số tháng.',
+            ],
+            [
+                'question' => 'Trả thêm mỗi tháng có tác dụng gì?',
+                'answer' => 'Mọi khoản trả thêm đều được tính thẳng vào tiền gốc, nên mỗi tháng phát sinh ít lãi hơn. Khoản vay kết thúc sớm hơn và tổng chi phí thấp hơn.',
+            ],
+            [
+                'question' => 'Công cụ có tính phí, bảo hiểm hay thuế không?',
+                'answer' => 'Không. Công cụ chỉ tính tiền gốc và tiền lãi với lãi suất cố định. Hãy cộng riêng các loại phí vay, bảo hiểm hoặc thuế bất động sản.',
+            ],
+            [
+                'question' => 'Nếu lãi suất là 0% thì sao?',
+                'answer' => 'Số tiền vay được chia đều cho số tháng và không tính lãi.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Số tiền vay',
+            'rate' => 'Lãi suất hàng năm',
+            'term_years' => 'Thời hạn vay (năm)',
+            'term_months' => 'Thời hạn vay (tháng)',
+            'extra' => 'Trả thêm hàng tháng',
+        ],
+        'labels' => [
+            'term_required' => 'Nhập thời hạn vay tối thiểu 1 tháng',
+            'term_too_long' => 'Thời hạn vay tối đa là 100 năm',
+            'monthly_payment' => 'Tiền trả hàng tháng',
+            'includes_extra' => 'Bao gồm :amount trả thêm',
+            'total_interest' => 'Tổng tiền lãi',
+            'of_total' => 'Chiếm :percent tổng số tiền đã trả',
+            'interest_saved' => 'Ít hơn :amount tiền lãi',
+            'total_paid' => 'Tổng số tiền đã trả',
+            'payoff_time' => 'Thời gian trả hết nợ',
+            'payments' => ':count kỳ trả hàng tháng',
+            'time_saved' => 'Sớm hơn :time',
+            'principal' => 'Số tiền vay',
+            'interest' => 'Tiền lãi',
+            'note' => 'Giả định lãi suất cố định, trả hàng tháng và không có phí.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Máy tính khoản vay thế chấp mua nhà',
+        'title' => 'Máy tính khoản vay thế chấp - Tiền trả hàng tháng kèm thuế và bảo hiểm',
+        'description' => 'Tính số tiền trả thế chấp hàng tháng từ giá nhà, tiền trả trước, lãi suất và thời hạn vay, bao gồm thuế bất động sản, bảo hiểm và phí HOA.',
+        'faq' => [
+            [
+                'question' => 'Khoản trả hàng tháng bao gồm những gì?',
+                'answer' => 'Tiền gốc và lãi của khoản vay, cộng một phần mười hai thuế bất động sản và bảo hiểm nhà hàng năm, cộng phí HOA hàng tháng (nếu có).',
+            ],
+            [
+                'question' => 'Tôi cần trả trước bao nhiêu?',
+                'answer' => 'Tùy vào bên cho vay và loại khoản vay. Mức 20% khá phổ biến vì thường tránh được bảo hiểm thế chấp tư nhân (PMI), nhưng nhiều khoản vay chấp nhận mức thấp hơn.',
+            ],
+            [
+                'question' => 'Có tính PMI không?',
+                'answer' => 'Không. Nếu tiền trả trước dưới 20%, bên cho vay có thể thêm PMI. Hãy cộng chi phí hàng năm của PMI vào ô bảo hiểm nhà để tính cả khoản này.',
+            ],
+            [
+                'question' => 'Công cụ có dùng được cho khoản vay thế chấp lãi suất điều chỉnh không?',
+                'answer' => 'Công cụ này giả định lãi suất cố định trong suốt kỳ hạn vay. Với khoản vay thế chấp lãi suất thả nổi, công cụ chỉ hiển thị số tiền trả hàng tháng theo lãi suất hiện tại.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Giá nhà',
+            'down_payment' => 'Tiền trả trước',
+            'rate' => 'Lãi suất hàng năm',
+            'term_years' => 'Thời hạn vay (năm)',
+            'property_tax' => 'Thuế bất động sản mỗi năm',
+            'insurance' => 'Bảo hiểm nhà mỗi năm',
+            'hoa' => 'Phí HOA mỗi tháng',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Tiền trả trước tối đa là 100%',
+            'term_required' => 'Nhập thời hạn vay tối thiểu 1 năm',
+            'monthly_payment' => 'Số tiền trả hàng tháng',
+            'principal_interest' => 'Gốc và lãi',
+            'of_payment' => ':percent số tiền trả hàng tháng',
+            'loan_amount' => 'Số tiền vay',
+            'down_payment_amount' => ':amount tiền trả trước',
+            'total_interest' => 'Tổng tiền lãi',
+            'over_term' => 'Trong :count kỳ trả hàng tháng',
+            'property_tax' => 'Thuế bất động sản',
+            'insurance' => 'Bảo hiểm nhà',
+            'hoa' => 'Phí HOA',
+            'taxes_fees' => 'Thuế, bảo hiểm và phí HOA',
+            'note' => 'Giả định lãi suất cố định. Chưa bao gồm bảo hiểm thế chấp (PMI) và chi phí tất toán.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Công cụ tính lãi kép',
+        'title' => 'Công cụ tính lãi kép - Tăng trưởng tiền tiết kiệm và đầu tư',
+        'description' => 'Xem số tiền ban đầu và khoản đóng góp hàng tháng tăng trưởng thế nào nhờ lãi kép, ghép lãi theo năm, quý, tháng hoặc ngày.',
+        'faq' => [
+            [
+                'question' => 'Lãi kép là gì?',
+                'answer' => 'Là tiền lãi được cộng vào số dư và sau đó tiếp tục sinh lãi. Theo thời gian, lãi trên lãi tăng nhanh hơn so với số tiền bạn gửi vào.',
+            ],
+            [
+                'question' => 'Tần suất ghép lãi thay đổi điều gì?',
+                'answer' => 'Là mức độ thường xuyên tiền lãi được cộng vào. Cộng càng thường xuyên thì với cùng lãi suất bạn càng nhận được nhiều tiền hơn: 7% ghép lãi hàng tháng tương đương lãi suất thực 7,23% một năm.',
+            ],
+            [
+                'question' => 'Khoản đóng góp được cộng vào khi nào?',
+                'answer' => 'Vào cuối mỗi tháng. Mỗi khoản đóng góp sau đó sinh lãi trong những tháng còn lại.',
+            ],
+            [
+                'question' => 'Công cụ có tính thuế hoặc lạm phát không?',
+                'answer' => 'Không. Kết quả là số dư trước thuế, phí và lạm phát.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Số tiền ban đầu',
+            'contribution' => 'Đóng góp hàng tháng',
+            'rate' => 'Lãi suất hàng năm',
+            'years' => 'Số năm',
+        ],
+        'labels' => [
+            'years_too_long' => 'Nhập tối đa 100 năm',
+            'final_balance' => 'Số dư cuối kỳ',
+            'interest_earned' => 'Tiền lãi nhận được',
+            'of_balance' => ':percent của số dư cuối kỳ',
+            'total_contributions' => 'Tổng số tiền đóng góp',
+            'effective_rate' => 'Lãi suất thực hằng năm',
+            'effective_rate_hint' => 'Lãi suất đã tính cả lãi kép',
+            'principal' => 'Số tiền ban đầu',
+            'contributions' => 'Khoản đóng góp hằng tháng',
+            'interest' => 'Tiền lãi',
+            'note' => 'Các khoản đóng góp được cộng vào cuối mỗi tháng. Chưa tính thuế, phí và lạm phát.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Công cụ tính mục tiêu tiết kiệm',
+        'title' => 'Công cụ tính mục tiêu tiết kiệm - Cần tiết kiệm bao nhiêu mỗi tháng',
+        'description' => 'Tìm hiểu bạn cần tiết kiệm bao nhiêu mỗi tháng để đạt mục tiêu tiết kiệm đúng hạn, có tính số tiền bạn đang có và tiền lãi sinh ra.',
+        'faq' => [
+            [
+                'question' => 'Khoản gửi hằng tháng được tính như thế nào?',
+                'answer' => 'Khoản tiết kiệm hiện tại của bạn sinh lãi cho đến hạn chót. Công cụ sẽ tìm khoản gửi đều hằng tháng đủ để bù phần còn lại của mục tiêu, bao gồm cả tiền lãi mà các khoản gửi đó sinh ra.',
+            ],
+            [
+                'question' => 'Nếu không có lãi suất thì sao?',
+                'answer' => 'Hãy nhập 0%. Khi đó khoản gửi hằng tháng bằng số tiền còn thiếu chia cho số tháng.',
+            ],
+            [
+                'question' => 'Tại sao khoản gửi hằng tháng bằng 0?',
+                'answer' => 'Khoản tiết kiệm hiện tại của bạn tự đạt mục tiêu nhờ tiền lãi sinh ra, nên không cần gửi thêm.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Mục tiêu tiết kiệm',
+            'current' => 'Số tiền tiết kiệm hiện tại',
+            'rate' => 'Lãi suất hằng năm',
+            'years' => 'Số năm để đạt mục tiêu',
+        ],
+        'labels' => [
+            'years_required' => 'Nhập ít nhất 1 năm',
+            'years_too_long' => 'Nhập tối đa 100 năm',
+            'monthly_deposit' => 'Khoản gửi hằng tháng',
+            'for_months' => 'Trong :count tháng',
+            'total_deposits' => 'Tổng số tiền gửi',
+            'interest_earned' => 'Tiền lãi nhận được',
+            'final_balance' => 'Số dư cuối kỳ',
+            'reached_without_deposits' => 'Khoản tiết kiệm hiện tại của bạn tự đạt mục tiêu',
+            'current' => 'Tiết kiệm hiện tại',
+            'deposits' => 'Các khoản gửi hằng tháng',
+            'interest' => 'Tiền lãi',
+            'note' => 'Lãi được nhập gốc hằng tháng và tiền gửi được thực hiện vào cuối mỗi tháng.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Công cụ tính ROI',
+        'title' => 'Công cụ tính ROI - Tỷ suất hoàn vốn và ROI hằng năm',
+        'description' => 'Tính tỷ suất hoàn vốn đầu tư, khoản lãi hoặc lỗ và ROI hằng năm từ số tiền đầu tư, số tiền thu về và thời gian nắm giữ.',
+        'faq' => [
+            [
+                'question' => 'ROI được tính như thế nào?',
+                'answer' => 'ROI = (số tiền thu về − số tiền đầu tư) ÷ số tiền đầu tư. Khoản đầu tư 10.000 thu về 15.000 có ROI là 50%.',
+            ],
+            [
+                'question' => 'ROI hằng năm là gì?',
+                'answer' => 'Tốc độ tăng trưởng mỗi năm cho ra cùng kết quả, còn gọi là CAGR: (thu về ÷ đầu tư)^(1 ÷ số năm) − 1. Nhờ đó bạn có thể so sánh các khoản đầu tư có thời gian nắm giữ khác nhau.',
+            ],
+            [
+                'question' => 'ROI có thể âm không?',
+                'answer' => 'Có. Nếu số tiền thu về ít hơn số tiền bạn bỏ ra, ROI sẽ âm và cho biết tỷ lệ phần trăm bạn đã lỗ.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Số tiền đầu tư',
+            'returned' => 'Số tiền thu về',
+            'years' => 'Số năm nắm giữ',
+        ],
+        'labels' => [
+            'invested_required' => 'Nhập số tiền đầu tư',
+            'roi' => 'ROI',
+            'gain' => 'Lợi nhuận',
+            'annualized_roi' => 'ROI hằng năm',
+            'annualized_hint' => 'Nhập số năm nắm giữ để xem kết quả',
+            'multiple' => 'Bội số vốn',
+            'returned' => 'Số tiền thu về',
+            'invested' => 'Số tiền đầu tư',
         ],
     ],
 ];

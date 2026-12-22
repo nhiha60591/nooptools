@@ -1581,8 +1581,14 @@ return [
         'title' => 'Currency Converter: USD, EUR, GBP, JPY, VND at 60 na pera',
         'description' => 'Mag-convert ng pera sa pagitan ng 60 currency sa mundo, kasama ang US dollar, euro, pound, yen at Vietnamese dong, gamit ang exchange rate na ina-update araw-araw.',
         'faq' => [
-            ['question' => 'Gaano kadalas ina-update ang exchange rates?', 'answer' => 'Isang beses kada araw. Mid-market rates ito, nasa pagitan ng presyo ng pagbili at pagbenta, kaya maaaring bahagyang iba ang rate ng iyong bangko o card.'],
-            ['question' => 'Puwede ko bang ibahagi ang conversion?', 'answer' => 'Oo. Nakatago sa address ng page ang halaga at mga currency, kaya puwede mo itong i-bookmark o ipadala ang link.'],
+            [
+                'question' => 'Gaano kadalas ina-update ang exchange rates?',
+                'answer' => 'Isang beses kada araw. Mid-market rates ito, nasa pagitan ng presyo ng pagbili at pagbenta, kaya maaaring bahagyang iba ang rate ng iyong bangko o card.',
+            ],
+            [
+                'question' => 'Puwede ko bang ibahagi ang conversion?',
+                'answer' => 'Oo. Nakatago sa address ng page ang halaga at mga currency, kaya puwede mo itong i-bookmark o ipadala ang link.',
+            ],
         ],
         'labels' => [
             'amount' => 'Halaga',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Tubo',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Loan Calculator',
+        'title' => 'Loan Calculator - Buwanang Bayad, Interes at Tagal ng Pagbabayad',
+        'description' => 'Kalkulahin ang buwanang bayad, kabuuang interes at kabuuang halaga ng isang loan, at tingnan kung paano ito pinaiikli ng mga karagdagang bayad.',
+        'faq' => [
+            [
+                'question' => 'Paano kinakalkula ang buwanang bayad?',
+                'answer' => 'Gumagamit ito ng karaniwang formula ng amortization: bayad = P × r ÷ (1 − (1 + r)^−n), kung saan ang P ay ang halaga ng loan, ang r ay ang buwanang rate (taunang rate ÷ 12) at ang n ay ang bilang ng buwan.',
+            ],
+            [
+                'question' => 'Ano ang epekto ng karagdagang buwanang bayad?',
+                'answer' => 'Ang bawat karagdagang halaga ay direktang napupunta sa principal, kaya mas kaunting interes ang naiipon bawat buwan. Mas maaga matatapos ang loan at mas mababa ang kabuuang gastos.',
+            ],
+            [
+                'question' => 'Kasama ba ang mga bayarin, insurance o buwis?',
+                'answer' => 'Hindi. Sakop nito ang principal at interes sa fixed na rate. Idagdag nang hiwalay ang anumang bayarin sa loan, insurance o buwis sa ari-arian.',
+            ],
+            [
+                'question' => 'Paano kung 0% ang interest rate?',
+                'answer' => 'Hahatiin lang ang halaga ng loan sa bilang ng buwan, at walang sisingilin na interes.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Halaga ng loan',
+            'rate' => 'Taunang interest rate',
+            'term_years' => 'Tagal ng loan (taon)',
+            'term_months' => 'Tagal ng loan (buwan)',
+            'extra' => 'Karagdagang buwanang bayad',
+        ],
+        'labels' => [
+            'term_required' => 'Maglagay ng tagal ng loan na hindi bababa sa 1 buwan',
+            'term_too_long' => 'Ang tagal ng loan ay maaaring hanggang 100 taon lang',
+            'monthly_payment' => 'Buwanang bayad',
+            'includes_extra' => 'Kasama ang karagdagang :amount',
+            'total_interest' => 'Kabuuang interes',
+            'of_total' => 'Katumbas ng :percent ng kabuuang binayaran',
+            'interest_saved' => 'Mas mababa ng :amount ang interes',
+            'total_paid' => 'Kabuuang binayaran',
+            'payoff_time' => 'Tagal ng pagbabayad',
+            'payments' => ':count buwanang bayad',
+            'time_saved' => 'Mas maaga ng :time',
+            'principal' => 'Halaga ng loan',
+            'interest' => 'Interes',
+            'note' => 'Ipinapalagay ang fixed na interest rate, buwanang bayad at walang bayarin.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Mortgage Calculator',
+        'title' => 'Mortgage Calculator - Buwanang Bayad kasama ang Buwis at Insurance',
+        'description' => 'Kalkulahin ang iyong buwanang bayad sa mortgage mula sa presyo ng bahay, down payment, rate at termino, kasama ang buwis sa ari-arian, insurance at HOA dues.',
+        'faq' => [
+            [
+                'question' => 'Ano ang kasama sa buwanang bayad?',
+                'answer' => 'Ang principal at interes ng loan, dagdag ang one-twelfth ng taunang buwis sa ari-arian at insurance ng bahay, pati ang anumang buwanang HOA dues.',
+            ],
+            [
+                'question' => 'Magkano ang kailangan kong down payment?',
+                'answer' => 'Depende ito sa nagpapautang at sa uri ng loan. Karaniwan ang 20% dahil kadalasan nitong naiiwasan ang private mortgage insurance (PMI), ngunit maraming loan ang tumatanggap ng mas mababa.',
+            ],
+            [
+                'question' => 'Kasama ba ang PMI?',
+                'answer' => 'Hindi. Kung mas mababa sa 20% ang down payment mo, maaaring magdagdag ng PMI ang nagpapautang. Idagdag ang taunang gastos nito sa field ng insurance ng bahay para maisama ito.',
+            ],
+            [
+                'question' => 'Gumagana ba ito para sa adjustable-rate mortgage?',
+                'answer' => 'Ipinapalagay nito ang nakapirming rate sa buong termino. Para sa adjustable-rate mortgage, ipinapakita lang nito ang bayad para sa kasalukuyang rate.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Presyo ng bahay',
+            'down_payment' => 'Paunang bayad (down payment)',
+            'rate' => 'Taunang interest rate',
+            'term_years' => 'Termino ng loan (taon)',
+            'property_tax' => 'Buwis sa ari-arian kada taon',
+            'insurance' => 'Insurance ng bahay kada taon',
+            'hoa' => 'HOA dues kada buwan',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Ang down payment ay hindi maaaring lumampas sa 100%',
+            'term_required' => 'Maglagay ng termino ng loan na hindi bababa sa 1 taon',
+            'monthly_payment' => 'Buwanang bayad',
+            'principal_interest' => 'Principal at interest',
+            'of_payment' => ':percent ng bayad',
+            'loan_amount' => 'Halaga ng loan',
+            'down_payment_amount' => ':amount na down payment',
+            'total_interest' => 'Kabuuang interest',
+            'over_term' => 'Sa loob ng :count buwanang bayad',
+            'property_tax' => 'Buwis sa ari-arian',
+            'insurance' => 'Insurance ng bahay',
+            'hoa' => 'HOA dues',
+            'taxes_fees' => 'Buwis, insurance at HOA',
+            'note' => 'Ipinapalagay nito ang nakapirming interest rate. Hindi kasama ang PMI at closing costs.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calculator ng Compound Interest',
+        'title' => 'Calculator ng Compound Interest - Paglago ng Ipon at Investment',
+        'description' => 'Tingnan kung paano lumalago ang panimulang halaga at buwanang kontribusyon sa compound interest, na kino-compound taun-taon, kada quarter, buwan-buwan o araw-araw.',
+        'faq' => [
+            [
+                'question' => 'Ano ang compound interest?',
+                'answer' => 'Interest na idinaragdag sa iyong balanse at kumikita rin mismo ng interest. Sa paglipas ng panahon, mas mabilis lumago ang interest sa interest kaysa sa mga deposito.',
+            ],
+            [
+                'question' => 'Ano ang binabago ng compounding frequency?',
+                'answer' => 'Kung gaano kadalas idinaragdag ang interest. Kapag mas madalas itong idagdag, mas malaki ang kita mo sa parehong rate: ang 7% na kino-compound buwan-buwan ay katumbas ng epektibong 7.23% kada taon.',
+            ],
+            [
+                'question' => 'Kailan idinaragdag ang mga kontribusyon?',
+                'answer' => 'Sa katapusan ng bawat buwan. Kumikita ng interest ang bawat kontribusyon sa natitirang mga buwan.',
+            ],
+            [
+                'question' => 'Kasama ba ang buwis o inflation?',
+                'answer' => 'Hindi. Ang resulta ay ang balanse bago ang buwis, bayarin at inflation.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Panimulang halaga',
+            'contribution' => 'Buwanang kontribusyon',
+            'rate' => 'Taunang interest rate',
+            'years' => 'Taon',
+        ],
+        'labels' => [
+            'years_too_long' => 'Maglagay ng hindi hihigit sa 100 taon',
+            'final_balance' => 'Pinal na balanse',
+            'interest_earned' => 'Kinitang interest',
+            'of_balance' => 'Ang :percent ng pinal na balanse',
+            'total_contributions' => 'Kabuuang kontribusyon',
+            'effective_rate' => 'Epektibong taunang rate',
+            'effective_rate_hint' => 'Rate na kasama ang compounding',
+            'principal' => 'Panimulang halaga',
+            'contributions' => 'Buwanang kontribusyon',
+            'interest' => 'Interes',
+            'note' => 'Idinaragdag ang mga kontribusyon sa katapusan ng bawat buwan. Hindi kasama ang buwis, bayarin at implasyon.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Savings Goal Calculator',
+        'title' => 'Savings Goal Calculator - Magkano ang Dapat Ipon Bawat Buwan',
+        'description' => 'Alamin kung magkano ang dapat mong ipunin kada buwan para maabot ang savings goal bago ang deadline, kasama ang naipon mo na at ang interes nito.',
+        'faq' => [
+            [
+                'question' => 'Paano kinukuwenta ang buwanang deposito?',
+                'answer' => 'Lumalaki ang kasalukuyan mong ipon dahil sa interes hanggang sa deadline. Hinahanap ng calculator ang pantay na buwanang deposito na sasapat sa natitirang bahagi ng goal, kasama ang interes na kikitain ng mga deposito.',
+            ],
+            [
+                'question' => 'Paano kung walang interes?',
+                'answer' => 'Ilagay ang 0%. Ang buwanang deposito ay ang halagang kailangan pa na hinati sa bilang ng buwan.',
+            ],
+            [
+                'question' => 'Bakit 0 ang buwanang deposito?',
+                'answer' => 'Naaabot na ng kasalukuyan mong ipon ang goal nang mag-isa dahil sa kinikita nitong interes, kaya hindi na kailangan ng mga deposito.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Savings goal',
+            'current' => 'Kasalukuyang ipon',
+            'rate' => 'Taunang interest rate',
+            'years' => 'Taon para maabot ang goal',
+        ],
+        'labels' => [
+            'years_required' => 'Maglagay ng hindi bababa sa 1 taon',
+            'years_too_long' => 'Maglagay ng hindi hihigit sa 100 taon',
+            'monthly_deposit' => 'Buwanang deposito',
+            'for_months' => 'Para sa :count buwan',
+            'total_deposits' => 'Kabuuang deposito',
+            'interest_earned' => 'Kinitang interes',
+            'final_balance' => 'Pinal na balanse',
+            'reached_without_deposits' => 'Naaabot na ng kasalukuyan mong ipon ang goal nang mag-isa',
+            'current' => 'Kasalukuyang ipon',
+            'deposits' => 'Buwanang deposito',
+            'interest' => 'Interes',
+            'note' => 'Buwan-buwan ang compounding ng interes at ginagawa ang mga deposito sa katapusan ng bawat buwan.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI Calculator',
+        'title' => 'ROI Calculator - Return on Investment at Annualized ROI',
+        'description' => 'Kalkulahin ang return on investment, ang tubo o lugi, at ang annualized ROI mula sa halagang inilagak, halagang naibalik at tagal ng paghawak.',
+        'faq' => [
+            [
+                'question' => 'Paano kinukuwenta ang ROI?',
+                'answer' => 'ROI = (halagang naibalik − halagang inilagak) ÷ halagang inilagak. Ang investment na 10,000 na nagbalik ng 15,000 ay may ROI na 50%.',
+            ],
+            [
+                'question' => 'Ano ang annualized ROI?',
+                'answer' => 'Ang taunang growth rate na magbibigay ng parehong resulta, tinatawag ding CAGR: (naibalik ÷ inilagak)^(1 ÷ taon) − 1. Magagamit ito para maikumpara ang mga investment na magkakaiba ang tagal ng paghawak.',
+            ],
+            [
+                'question' => 'Maaari bang negatibo ang ROI?',
+                'answer' => 'Oo. Kung mas kaunti ang nabawi mo kaysa sa inilagay mo, negatibo ang ROI at ipinapakita nito ang porsiyentong nawala sa iyo.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Halagang inilagak',
+            'returned' => 'Halagang nabalik',
+            'years' => 'Taon na hawak',
+        ],
+        'labels' => [
+            'invested_required' => 'Ilagay ang halagang inilagak',
+            'roi' => 'ROI',
+            'gain' => 'Kita',
+            'annualized_roi' => 'Annualized ROI',
+            'annualized_hint' => 'Ilagay ang taon na hawak para makita ito',
+            'multiple' => 'Money multiple',
+            'returned' => 'Halagang nabalik',
+            'invested' => 'Halagang inilagak',
         ],
     ],
 ];

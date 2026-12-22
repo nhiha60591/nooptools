@@ -1581,8 +1581,14 @@ return [
         'title' => 'Valyuta çevirici: USD, EUR, GBP, JPY, VND və 60 valyuta',
         'description' => 'ABŞ dolları, avro, funt, yen və Vyetnam donqu daxil olmaqla dünyanın 60 valyutası arasında pulu hər gün yenilənən məzənnələrlə çevirin.',
         'faq' => [
-            ['question' => 'Məzənnələr nə qədər tez-tez yenilənir?', 'answer' => 'Gündə bir dəfə. Bunlar alış və satış qiyməti arasındakı orta bazar məzənnələridir, ona görə bankınız və ya kartınız bir az fərqli məzənnə tətbiq edə bilər.'],
-            ['question' => 'Çevirməni paylaşa bilərəmmi?', 'answer' => 'Bəli. Səhifə ünvanı məbləği və valyutaları saxlayır, ona görə onu əlfəcinlərə əlavə edə və ya keçidi göndərə bilərsiniz.'],
+            [
+                'question' => 'Məzənnələr nə qədər tez-tez yenilənir?',
+                'answer' => 'Gündə bir dəfə. Bunlar alış və satış qiyməti arasındakı orta bazar məzənnələridir, ona görə bankınız və ya kartınız bir az fərqli məzənnə tətbiq edə bilər.',
+            ],
+            [
+                'question' => 'Çevirməni paylaşa bilərəmmi?',
+                'answer' => 'Bəli. Səhifə ünvanı məbləği və valyutaları saxlayır, ona görə onu əlfəcinlərə əlavə edə və ya keçidi göndərə bilərsiniz.',
+            ],
         ],
         'labels' => [
             'amount' => 'Məbləğ',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Mənfəət',
             'margin' => 'Marja',
             'markup' => 'Əlavə qiymət',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kredit kalkulyatoru',
+        'title' => 'Kredit kalkulyatoru - aylıq ödəniş, faiz və ödəmə müddəti',
+        'description' => 'Kreditin aylıq ödənişini, ümumi faizini və ümumi dəyərini hesablayın, əlavə ödənişlərin onu necə qısaltdığını görün.',
+        'faq' => [
+            [
+                'question' => 'Aylıq ödəniş necə hesablanır?',
+                'answer' => 'Standart amortizasiya düsturundan istifadə olunur: ödəniş = P × r ÷ (1 − (1 + r)^−n), burada P kredit məbləği, r aylıq faiz dərəcəsi (illik faiz ÷ 12), n isə ay sayıdır.',
+            ],
+            [
+                'question' => 'Əlavə aylıq ödəniş nəyi dəyişir?',
+                'answer' => 'Hər əlavə məbləğ birbaşa əsas borca gedir, buna görə hər ay daha az faiz yığılır. Kredit daha tez bitir və ümumilikdə daha az başa gəlir.',
+            ],
+            [
+                'question' => 'Rüsumlar, sığorta və ya vergilər daxildirmi?',
+                'answer' => 'Xeyr. Yalnız sabit faizlə əsas borc və faiz nəzərə alınır. Kredit rüsumlarını, sığortanı və ya əmlak vergilərini ayrıca əlavə edin.',
+            ],
+            [
+                'question' => 'Faiz dərəcəsi 0% olarsa nə olur?',
+                'answer' => 'Kredit məbləği sadəcə ay sayına bölünür və faiz hesablanmır.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kredit məbləği',
+            'rate' => 'İllik faiz dərəcəsi',
+            'term_years' => 'Kredit müddəti (il)',
+            'term_months' => 'Kredit müddəti (ay)',
+            'extra' => 'Əlavə aylıq ödəniş',
+        ],
+        'labels' => [
+            'term_required' => 'Kredit müddətini ən azı 1 ay daxil edin',
+            'term_too_long' => 'Kredit müddəti ən çox 100 il ola bilər',
+            'monthly_payment' => 'Aylıq ödəniş',
+            'includes_extra' => 'Daxildir: :amount əlavə',
+            'total_interest' => 'Ümumi faiz',
+            'of_total' => 'Ödənilən ümumi məbləğin :percent hissəsi',
+            'interest_saved' => 'Faiz :amount azdır',
+            'total_paid' => 'Ödənilən ümumi məbləğ',
+            'payoff_time' => 'Ödəmə müddəti',
+            'payments' => 'Aylıq ödəniş sayı: :count',
+            'time_saved' => 'Daha tez: :time',
+            'principal' => 'Kredit məbləği',
+            'interest' => 'Faiz',
+            'note' => 'Sabit faiz dərəcəsi, aylıq ödənişlər və rüsumların olmaması nəzərdə tutulur.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'İpoteka kalkulyatoru',
+        'title' => 'İpoteka kalkulyatoru - vergi və sığorta ilə aylıq ödəniş',
+        'description' => 'Evin qiymətinə, ilkin ödənişə, faizə və müddətə görə aylıq ipoteka ödənişinizi əmlak vergisi, sığorta və kondominium (HOA) ödənişləri ilə birlikdə hesablayın.',
+        'faq' => [
+            [
+                'question' => 'Aylıq ödənişə nələr daxildir?',
+                'answer' => 'Kreditin əsas borcu və faizi, üstəlik illik əmlak vergisinin və ev sığortasının on ikidə biri, həmçinin aylıq HOA ödənişləri varsa.',
+            ],
+            [
+                'question' => 'Nə qədər ilkin ödəniş lazımdır?',
+                'answer' => 'Bu, kreditorlardan və kredit növündən asılıdır. 20% geniş yayılıb, çünki adətən özəl ipoteka sığortasından (PMI) yayınmağa imkan verir, lakin bir çox kreditlər daha azını qəbul edir.',
+            ],
+            [
+                'question' => 'PMI daxildirmi?',
+                'answer' => 'Xeyr. İlkin ödənişiniz 20%-dən azdırsa, kreditor PMI əlavə edə bilər. Onu daxil etmək üçün illik məbləği ev sığortası sahəsinə əlavə edin.',
+            ],
+            [
+                'question' => 'Dəyişkən faizli ipotekalar üçün işləyirmi?',
+                'answer' => 'Sabit faiz dərəcəsini bütün müddət üçün qəbul edir. Dəyişkən faizli ipoteka üçün yalnız cari faiz dərəcəsinə uyğun ödənişi göstərir.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Evin qiyməti',
+            'down_payment' => 'İlkin ödəniş',
+            'rate' => 'İllik faiz dərəcəsi',
+            'term_years' => 'Kreditin müddəti (il)',
+            'property_tax' => 'İllik əmlak vergisi',
+            'insurance' => 'İllik ev sığortası',
+            'hoa' => 'Aylıq HOA haqqı',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'İlkin ödəniş ən çox 100% ola bilər',
+            'term_required' => 'Kreditin müddətini ən azı 1 il daxil edin',
+            'monthly_payment' => 'Aylıq ödəniş',
+            'principal_interest' => 'Əsas borc və faiz',
+            'of_payment' => ':percent ödənişin payıdır',
+            'loan_amount' => 'Kredit məbləği',
+            'down_payment_amount' => ':amount ilkin ödəniş',
+            'total_interest' => 'Ümumi faiz',
+            'over_term' => 'Cəmi :count aylıq ödəniş üzrə',
+            'property_tax' => 'Əmlak vergisi',
+            'insurance' => 'Ev sığortası',
+            'hoa' => 'HOA haqqı',
+            'taxes_fees' => 'Vergilər, sığorta və HOA',
+            'note' => 'Sabit faiz dərəcəsi qəbul edilir. PMI və bağlanış xərcləri daxil deyil.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Mürəkkəb faiz kalkulyatoru',
+        'title' => 'Mürəkkəb faiz kalkulyatoru - əmanət və investisiya artımı',
+        'description' => 'İlkin məbləğin və aylıq əlavələrin mürəkkəb faizlə necə artdığını görün: illik, rüblük, aylıq və ya gündəlik hesablanma ilə.',
+        'faq' => [
+            [
+                'question' => 'Mürəkkəb faiz nədir?',
+                'answer' => 'Balansınıza əlavə olunan və sonra özü də faiz gətirən faizdir. Zamanla faizin faizi depozitlərdən daha sürətlə artır.',
+            ],
+            [
+                'question' => 'Hesablanma tezliyi nəyi dəyişir?',
+                'answer' => 'Faizin nə qədər tez-tez əlavə olunmasını. Nə qədər tez əlavə olunarsa, eyni faiz dərəcəsində bir o qədər çox qazanırsınız: aylıq hesablanan 7% illik effektiv 7,23% edir.',
+            ],
+            [
+                'question' => 'Əlavələr nə vaxt edilir?',
+                'answer' => 'Hər ayın sonunda. Hər əlavə qalan aylar üçün faiz qazanır.',
+            ],
+            [
+                'question' => 'Vergilər və ya inflyasiya nəzərə alınır?',
+                'answer' => 'Xeyr. Nəticə vergilərdən, komissiyalardan və inflyasiyadan əvvəlki balansdır.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'İlkin məbləğ',
+            'contribution' => 'Aylıq əlavə',
+            'rate' => 'İllik faiz dərəcəsi',
+            'years' => 'İllər',
+        ],
+        'labels' => [
+            'years_too_long' => 'Ən çox 100 il daxil edin',
+            'final_balance' => 'Yekun balans',
+            'interest_earned' => 'Qazanılan faiz',
+            'of_balance' => 'Yekun balansın :percent hissəsi',
+            'total_contributions' => 'Cəmi əlavə edilən məbləğ',
+            'effective_rate' => 'Effektiv illik faiz dərəcəsi',
+            'effective_rate_hint' => 'Mürəkkəb faiz nəzərə alınmaqla dərəcə',
+            'principal' => 'Başlanğıc məbləğ',
+            'contributions' => 'Aylıq əlavə ödənişlər',
+            'interest' => 'Faiz',
+            'note' => 'Əlavə ödənişlər hər ayın sonunda edilir. Vergilər, komissiyalar və inflyasiya nəzərə alınmır.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Yığım məqsədi kalkulyatoru',
+        'title' => 'Yığım məqsədi kalkulyatoru - hər ay nə qədər yığmalı',
+        'description' => 'Son tarixə qədər yığım məqsədinə çatmaq üçün hər ay nə qədər yığmalı olduğunuzu, mövcud yığımınızı və onun qazandırdığı faizi nəzərə alaraq hesablayın.',
+        'faq' => [
+            [
+                'question' => 'Aylıq depozit necə hesablanır?',
+                'answer' => 'Mövcud yığımınız son tarixə qədər faizlə artır. Kalkulyator məqsədin qalan hissəsini, həmin depozitlərin qazandırdığı faiz də daxil olmaqla, ödəyən bərabər aylıq depoziti tapır.',
+            ],
+            [
+                'question' => 'Faiz yoxdursa nə etməli?',
+                'answer' => '0% daxil edin. Onda aylıq depozit hələ lazım olan məbləğin ay sayına bölünməsinə bərabər olur.',
+            ],
+            [
+                'question' => 'Aylıq depozit niyə 0-dır?',
+                'answer' => 'Mövcud yığımınız qazandığı faizlə özü-özünə məqsədə çatır, ona görə depozit lazım deyil.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Yığım məqsədi',
+            'current' => 'Mövcud yığım',
+            'rate' => 'İllik faiz dərəcəsi',
+            'years' => 'Məqsədə çatmaq üçün il sayı',
+        ],
+        'labels' => [
+            'years_required' => 'Ən azı 1 il daxil edin',
+            'years_too_long' => 'Ən çoxu 100 il daxil edin',
+            'monthly_deposit' => 'Aylıq depozit',
+            'for_months' => ':count ay üçün',
+            'total_deposits' => 'Cəmi depozitlər',
+            'interest_earned' => 'Qazanılan faiz',
+            'final_balance' => 'Yekun balans',
+            'reached_without_deposits' => 'Mövcud yığımınız məqsədə özü çatır',
+            'current' => 'Mövcud yığım',
+            'deposits' => 'Aylıq depozitlər',
+            'interest' => 'Faiz',
+            'note' => 'Faiz hər ay mürəkkəb hesablanır, depozitlər isə hər ayın sonunda edilir.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI kalkulyatoru',
+        'title' => 'ROI kalkulyatoru - investisiya gəliri və illik ROI',
+        'description' => 'İnvestisiya edilən məbləğ, geri qayıdan məbləğ və saxlama müddətinə əsasən investisiya gəlirini, qazancı və ya zərəri və illik ROI-ni hesablayın.',
+        'faq' => [
+            [
+                'question' => 'ROI necə hesablanır?',
+                'answer' => 'ROI = (geri qayıdan məbləğ − investisiya edilən məbləğ) ÷ investisiya edilən məbləğ. 15 000 geri qaytaran 10 000 investisiyanın ROI-si 50%-dir.',
+            ],
+            [
+                'question' => 'İllik ROI nədir?',
+                'answer' => 'Eyni nəticəni verən illik artım dərəcəsidir, CAGR də adlanır: (geri qayıdan ÷ investisiya edilən)^(1 ÷ il) − 1. Bu, müxtəlif müddətə saxlanılan investisiyaları müqayisə etməyə imkan verir.',
+            ],
+            [
+                'question' => 'ROI mənfi ola bilərmi?',
+                'answer' => 'Bəli. Əgər qaytardığınız məbləğ qoyduğunuzdan azdırsa, ROI mənfi olur və itirdiyiniz payı göstərir.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'İnvestisiya məbləği',
+            'returned' => 'Qaytarılan məbləğ',
+            'years' => 'Saxlanma müddəti (il)',
+        ],
+        'labels' => [
+            'invested_required' => 'İnvestisiya məbləğini daxil edin',
+            'roi' => 'ROI',
+            'gain' => 'Qazanc',
+            'annualized_roi' => 'İllik ROI',
+            'annualized_hint' => 'Görmək üçün saxlanma müddətini (il) daxil edin',
+            'multiple' => 'Pul çarpanı',
+            'returned' => 'Qaytarılan məbləğ',
+            'invested' => 'İnvestisiya məbləği',
         ],
     ],
 ];

@@ -54,6 +54,13 @@ describe('category', function () {
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['rem-to-px', 'timestamp-converter', 'inches-to-pixels', 'length-converter', 'weight-converter', 'volume-converter', 'area-converter', 'time-converter', 'temperature-converter', 'speed-converter', 'data-storage-converter', 'currency-converter']);
     });
 
+    it('groups the finance calculators in their own category', function () {
+        $this->get('/en/finance')
+            ->assertOk()
+            ->assertSee('Finance calculators')
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['loan-calculator', 'mortgage-calculator', 'compound-interest-calculator', 'savings-goal-calculator', 'roi-calculator']);
+    });
+
     it('returns 404 for an unknown category', function () {
         $this->get('/en/not-a-category')->assertNotFound();
     });

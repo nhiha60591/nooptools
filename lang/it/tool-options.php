@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banca',
 
+    'term_unit' => 'Durata del prestito in',
+
+    'compounding' => 'Capitalizzazione',
+
     'account' => 'Numero di conto',
 
     'amount' => 'Importo (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Causale del bonifico',
 
     'tolerance' => 'Tolleranza colore',
+
     'choices' => [
         'ai' => 'IA (foto)',
         'solid' => 'Sfondo pieno (loghi)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Cerchio',
         'static' => 'Statico',
         'dynamic' => 'Dinamico',
+        'years' => 'Anni',
+        'months' => 'Mesi',
+        'annually' => 'Annuale',
+        'quarterly' => 'Trimestrale',
+        'monthly' => 'Mensile',
+        'daily' => 'Giornaliera',
     ],
 ];

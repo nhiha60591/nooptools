@@ -1581,8 +1581,14 @@ return [
         'title' => 'Valutaváltó: USD, EUR, GBP, JPY, VND és 60 pénznem',
         'description' => 'Váltson pénzt 60 pénznem között, köztük amerikai dollár, euró, font, jen és vietnámi dong, naponta frissülő árfolyamokkal.',
         'faq' => [
-            ['question' => 'Milyen gyakran frissülnek az árfolyamok?', 'answer' => 'Naponta egyszer. Ezek középárfolyamok a vételi és eladási ár között, így bankja vagy kártyája kicsit eltérő árfolyamot alkalmazhat.'],
-            ['question' => 'Megoszthatok egy átváltást?', 'answer' => 'Igen. Az oldal címe tartalmazza az összeget és a pénznemeket, így könyvjelzőzheti vagy elküldheti a linket.'],
+            [
+                'question' => 'Milyen gyakran frissülnek az árfolyamok?',
+                'answer' => 'Naponta egyszer. Ezek középárfolyamok a vételi és eladási ár között, így bankja vagy kártyája kicsit eltérő árfolyamot alkalmazhat.',
+            ],
+            [
+                'question' => 'Megoszthatok egy átváltást?',
+                'answer' => 'Igen. Az oldal címe tartalmazza az összeget és a pénznemeket, így könyvjelzőzheti vagy elküldheti a linket.',
+            ],
         ],
         'labels' => [
             'amount' => 'Összeg',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Nyereség',
             'margin' => 'Árrés',
             'markup' => 'Felár',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Hitelkalkulátor',
+        'title' => 'Hitelkalkulátor - havi törlesztőrészlet, kamat és futamidő',
+        'description' => 'Számítsd ki a hitel havi törlesztőrészletét, a teljes kamatot és a teljes költséget, és nézd meg, hogyan rövidítik le a futamidőt a extra befizetések.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítódik a havi törlesztőrészlet?',
+                'answer' => 'A szokásos annuitásos képletet használja: törlesztőrészlet = P × r ÷ (1 − (1 + r)^−n), ahol P a hitelösszeg, r a havi kamatláb (éves kamatláb ÷ 12), n pedig a hónapok száma.',
+            ],
+            [
+                'question' => 'Mit változtat a havi extra törlesztés?',
+                'answer' => 'Minden extra összeg közvetlenül a tőketartozást csökkenti, így havonta kevesebb kamat halmozódik fel. A hitel hamarabb lejár, és összesen kevesebbe kerül.',
+            ],
+            [
+                'question' => 'Tartalmazza a díjakat, a biztosítást vagy az adókat?',
+                'answer' => 'Nem. Csak a tőkét és a kamatot számolja fix kamatlábbal. A hitelkezelési díjakat, a biztosítást és az ingatlanadót add hozzá külön.',
+            ],
+            [
+                'question' => 'Mi van, ha a kamatláb 0%?',
+                'answer' => 'A hitelösszeget egyszerűen elosztja a hónapok számával, kamatot pedig nem számít fel.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Hitelösszeg',
+            'rate' => 'Éves kamatláb',
+            'term_years' => 'Futamidő (év)',
+            'term_months' => 'Futamidő (hónap)',
+            'extra' => 'Havi extra törlesztés',
+        ],
+        'labels' => [
+            'term_required' => 'Adj meg legalább 1 hónapos futamidőt',
+            'term_too_long' => 'A futamidő legfeljebb 100 év lehet',
+            'monthly_payment' => 'Havi törlesztőrészlet',
+            'includes_extra' => 'Ebből :amount extra',
+            'total_interest' => 'Teljes kamat',
+            'of_total' => 'a teljes kifizetett összeg :percent-a',
+            'interest_saved' => '​:amount kevesebb kamat',
+            'total_paid' => 'Összes kifizetett összeg',
+            'payoff_time' => 'Visszafizetési idő',
+            'payments' => ':count havi törlesztőrészlet',
+            'time_saved' => '​:time hamarabb',
+            'principal' => 'Hitelösszeg',
+            'interest' => 'Kamat',
+            'note' => 'Fix kamatlábat, havi törlesztést és díjmentes hitelt feltételez.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Jelzáloghitel-kalkulátor',
+        'title' => 'Jelzáloghitel-kalkulátor - havi törlesztőrészlet adókkal és biztosítással',
+        'description' => 'Számítsd ki a havi jelzáloghitel-törlesztőrészletet az ingatlan árából, az önrészből, a kamatlábból és a futamidőből, az ingatlanadót, a biztosítást és a közös költséget is beleértve.',
+        'faq' => [
+            [
+                'question' => 'Mit tartalmaz a havi törlesztőrészlet?',
+                'answer' => 'A hitel tőke- és kamatrészét, valamint az éves ingatlanadó és lakásbiztosítás egytizenketted részét, továbbá az esetleges havi közös költséget.',
+            ],
+            [
+                'question' => 'Mekkora önrészre van szükségem?',
+                'answer' => 'Ez a hitelezőtől és a hitel típusától függ. A 20% gyakori, mert így általában elkerülhető a jelzálog-biztosítás (PMI), de sok hitel ennél kevesebbet is elfogad.',
+            ],
+            [
+                'question' => 'A PMI benne van?',
+                'answer' => 'Nem. Ha az önrészed 20% alatti, a hitelező PMI-t számolhat fel. Ennek éves költségét add hozzá a lakásbiztosítás mezőhöz, hogy beleszámítson.',
+            ],
+            [
+                'question' => 'Működik változó kamatozású jelzáloghitelnél is?',
+                'answer' => 'Végig fix kamatlábat feltételez a teljes futamidőre. Változó kamatozású jelzáloghitelnél csak az aktuális kamatlábhoz tartozó törlesztőrészletet mutatja.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Ingatlan ára',
+            'down_payment' => 'Önrész',
+            'rate' => 'Éves kamatláb',
+            'term_years' => 'Futamidő (év)',
+            'property_tax' => 'Éves ingatlanadó',
+            'insurance' => 'Éves lakásbiztosítás',
+            'hoa' => 'Társasház közös költsége havonta',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Az önrész legfeljebb 100% lehet',
+            'term_required' => 'Adjon meg legalább 1 éves futamidőt',
+            'monthly_payment' => 'Havi törlesztőrészlet',
+            'principal_interest' => 'Tőke és kamat',
+            'of_payment' => 'A törlesztőrészlet :percent-a',
+            'loan_amount' => 'Hitelösszeg',
+            'down_payment_amount' => 'Önrész: :amount',
+            'total_interest' => 'Teljes kamat',
+            'over_term' => 'A(z) :count havi törlesztőrészlet alatt',
+            'property_tax' => 'Ingatlanadó',
+            'insurance' => 'Lakásbiztosítás',
+            'hoa' => 'Közös költség',
+            'taxes_fees' => 'Adók, biztosítás és közös költség',
+            'note' => 'Fix kamatlábat feltételez. A hitelfedezeti biztosítás (PMI) és a szerződéskötési költségek nincsenek benne.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kamatos kamat kalkulátor',
+        'title' => 'Kamatos kamat kalkulátor - megtakarítás és befektetés növekedése',
+        'description' => 'Nézze meg, hogyan nő a kezdőösszeg és a havi befizetések értéke kamatos kamattal, éves, negyedéves, havi vagy napi tőkésítés mellett.',
+        'faq' => [
+            [
+                'question' => 'Mi az a kamatos kamat?',
+                'answer' => 'A kamat, amelyet hozzáadnak az egyenlegéhez, és ezután maga is kamatozik. Idővel a kamatra járó kamat gyorsabban nő, mint a befizetések.',
+            ],
+            [
+                'question' => 'Mit változtat a tőkésítés gyakorisága?',
+                'answer' => 'Azt, hogy milyen gyakran írják jóvá a kamatot. Minél gyakrabban történik, annál többet keres ugyanazon a kamatlábon: a havi tőkésítésű 7% effektív értéke évi 7,23%.',
+            ],
+            [
+                'question' => 'Mikor kerülnek jóváírásra a befizetések?',
+                'answer' => 'Minden hónap végén. Ezután minden befizetés a hátralévő hónapokra kamatozik.',
+            ],
+            [
+                'question' => 'Tartalmazza az adókat vagy az inflációt?',
+                'answer' => 'Nem. Az eredmény az adók, díjak és az infláció előtti egyenleg.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Kezdőösszeg',
+            'contribution' => 'Havi befizetés',
+            'rate' => 'Éves kamatláb',
+            'years' => 'Évek',
+        ],
+        'labels' => [
+            'years_too_long' => 'Legfeljebb 100 évet adjon meg',
+            'final_balance' => 'Végső egyenleg',
+            'interest_earned' => 'Megkeresett kamat',
+            'of_balance' => 'a végső egyenleg :percent-a',
+            'total_contributions' => 'Összes befizetés',
+            'effective_rate' => 'Effektív éves kamatláb',
+            'effective_rate_hint' => 'A kamatos kamattal számolt kamatláb',
+            'principal' => 'Kezdőösszeg',
+            'contributions' => 'Havi befizetések',
+            'interest' => 'Kamat',
+            'note' => 'A befizetések minden hónap végén kerülnek jóváírásra. Az adókat, a díjakat és az inflációt nem számítjuk bele.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Megtakarítási cél kalkulátor',
+        'title' => 'Megtakarítási cél kalkulátor – mennyit kell havonta félretenni',
+        'description' => 'Számold ki, mennyit kell havonta megtakarítanod, hogy határidőre elérd a megtakarítási célodat, figyelembe véve a meglévő összeget és annak kamatát.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítjuk ki a havi betétet?',
+                'answer' => 'A jelenlegi megtakarításod kamatozik a határidőig. A kalkulátor megkeresi azt az egyenlő havi betétet, amely fedezi a cél hátralévő részét, a betétek után járó kamattal együtt.',
+            ],
+            [
+                'question' => 'Mi van, ha nincs kamat?',
+                'answer' => 'Adj meg 0%-ot. Ekkor a havi betét a még hiányzó összeg osztva a hónapok számával.',
+            ],
+            [
+                'question' => 'Miért 0 a havi betét?',
+                'answer' => 'A jelenlegi megtakarításod a kamatával együtt magától is eléri a célt, ezért nincs szükség betétekre.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Megtakarítási cél',
+            'current' => 'Jelenlegi megtakarítás',
+            'rate' => 'Éves kamatláb',
+            'years' => 'Évek száma a cél eléréséig',
+        ],
+        'labels' => [
+            'years_required' => 'Adj meg legalább 1 évet',
+            'years_too_long' => 'Legfeljebb 100 évet adhatsz meg',
+            'monthly_deposit' => 'Havi betét',
+            'for_months' => ':count hónapon át',
+            'total_deposits' => 'Összes betét',
+            'interest_earned' => 'Megkeresett kamat',
+            'final_balance' => 'Végső egyenleg',
+            'reached_without_deposits' => 'A jelenlegi megtakarításod magától eléri a célt',
+            'current' => 'Jelenlegi megtakarítás',
+            'deposits' => 'Havi betétek',
+            'interest' => 'Kamat',
+            'note' => 'A kamat havonta tőkésedik, a betétek minden hónap végén történnek.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI kalkulátor',
+        'title' => 'ROI kalkulátor – befektetés megtérülése és éves ROI',
+        'description' => 'Számítsd ki a befektetés megtérülését, a nyereséget vagy veszteséget és az évesített ROI-t a befektetett összeg, a visszakapott összeg és a tartási idő alapján.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítjuk ki a ROI-t?',
+                'answer' => 'ROI = (visszakapott összeg − befektetett összeg) ÷ befektetett összeg. Az a 10 000-es befektetés, amely 15 000-et hoz vissza, 50%-os ROI-t ér el.',
+            ],
+            [
+                'question' => 'Mi az az évesített ROI?',
+                'answer' => 'Az az éves növekedési ráta, amely ugyanezt az eredményt adja, más néven CAGR: (visszakapott ÷ befektetett)^(1 ÷ évek) − 1. Segítségével összehasonlíthatók a különböző ideig tartott befektetések.',
+            ],
+            [
+                'question' => 'Lehet negatív a ROI?',
+                'answer' => 'Igen. Ha kevesebbet kap vissza, mint amennyit befektetett, a ROI negatív, és a veszteség arányát mutatja.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Befektetett összeg',
+            'returned' => 'Visszakapott összeg',
+            'years' => 'Tartási idő (év)',
+        ],
+        'labels' => [
+            'invested_required' => 'Adja meg a befektetett összeget',
+            'roi' => 'ROI',
+            'gain' => 'Nyereség',
+            'annualized_roi' => 'Évesített ROI',
+            'annualized_hint' => 'Az megjelenítéséhez adja meg a tartási időt években',
+            'multiple' => 'Pénzszorzó',
+            'returned' => 'Visszakapott összeg',
+            'invested' => 'Befektetett összeg',
         ],
     ],
 ];

@@ -135,6 +135,10 @@ return [
 
     'bank' => '银行',
 
+    'term_unit' => '贷款期限单位',
+
+    'compounding' => '复利计息',
+
     'account' => '账号',
 
     'amount' => '金额(VND)',
@@ -144,6 +148,7 @@ return [
     'note' => '转账备注',
 
     'tolerance' => '颜色容差',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '纯色背景（Logo）',
@@ -389,5 +394,11 @@ return [
         'circle' => '圆形',
         'static' => '静态',
         'dynamic' => '动态',
+        'years' => '年',
+        'months' => '月',
+        'annually' => '每年',
+        'quarterly' => '每季度',
+        'monthly' => '每月',
+        'daily' => '每日',
     ],
 ];

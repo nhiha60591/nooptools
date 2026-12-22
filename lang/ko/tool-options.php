@@ -135,6 +135,10 @@ return [
 
     'bank' => '은행',
 
+    'term_unit' => '대출 기간 단위',
+
+    'compounding' => '복리 계산 주기',
+
     'account' => '계좌번호',
 
     'amount' => '금액(VND)',
@@ -144,6 +148,7 @@ return [
     'note' => '송금 메모',
 
     'tolerance' => '색상 허용 범위',
+
     'choices' => [
         'ai' => 'AI (사진)',
         'solid' => '단색 배경 (로고)',
@@ -389,5 +394,11 @@ return [
         'circle' => '원형',
         'static' => '정적',
         'dynamic' => '동적',
+        'years' => '년',
+        'months' => '개월',
+        'annually' => '매년',
+        'quarterly' => '분기별',
+        'monthly' => '매월',
+        'daily' => '매일',
     ],
 ];

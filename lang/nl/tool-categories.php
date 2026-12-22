@@ -45,4 +45,9 @@ return [
         'name' => 'Afbeeldingstools',
         'description' => 'Bewerk afbeeldingen online: verwijder achtergronden en meer.',
     ],
+
+    'finance' => [
+        'name' => 'Financiële rekenhulpen',
+        'description' => 'Bereken lening- en hypotheekbetalingen, samengestelde rente, spaardoelen en rendement op investeringen.',
+    ],
 ];

@@ -1581,8 +1581,14 @@ return [
         'title' => 'Konverter Mata Uang: USD, EUR, GBP, JPY, VND & 60 Mata Uang',
         'description' => 'Konversi uang antara 60 mata uang dunia, termasuk dolar AS, euro, pound, yen, dan dong Vietnam, dengan kurs yang diperbarui setiap hari.',
         'faq' => [
-            ['question' => 'Seberapa sering kurs diperbarui?', 'answer' => 'Sekali sehari. Ini adalah kurs tengah pasar, di antara harga beli dan jual, jadi bank atau kartu Anda mungkin memakai kurs yang sedikit berbeda.'],
-            ['question' => 'Bisakah saya membagikan konversi?', 'answer' => 'Bisa. Alamat halaman menyimpan jumlah dan mata uang, jadi Anda bisa menandainya atau mengirim tautannya.'],
+            [
+                'question' => 'Seberapa sering kurs diperbarui?',
+                'answer' => 'Sekali sehari. Ini adalah kurs tengah pasar, di antara harga beli dan jual, jadi bank atau kartu Anda mungkin memakai kurs yang sedikit berbeda.',
+            ],
+            [
+                'question' => 'Bisakah saya membagikan konversi?',
+                'answer' => 'Bisa. Alamat halaman menyimpan jumlah dan mata uang, jadi Anda bisa menandainya atau mengirim tautannya.',
+            ],
         ],
         'labels' => [
             'amount' => 'Jumlah',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Keuntungan',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kalkulator Pinjaman',
+        'title' => 'Kalkulator Pinjaman - Cicilan Bulanan, Bunga & Lama Pelunasan',
+        'description' => 'Hitung cicilan bulanan, total bunga, dan total biaya pinjaman, serta lihat bagaimana pembayaran tambahan mempersingkat masa pinjaman.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cicilan bulanan dihitung?',
+                'answer' => 'Kalkulator ini memakai rumus amortisasi standar: cicilan = P × r ÷ (1 − (1 + r)^−n), dengan P adalah jumlah pinjaman, r suku bunga bulanan (suku bunga tahunan ÷ 12), dan n jumlah bulan.',
+            ],
+            [
+                'question' => 'Apa fungsi pembayaran tambahan bulanan?',
+                'answer' => 'Setiap jumlah tambahan langsung masuk ke pokok pinjaman, sehingga bunga yang timbul setiap bulan menjadi lebih kecil. Pinjaman lunas lebih cepat dan total biayanya lebih murah.',
+            ],
+            [
+                'question' => 'Apakah sudah termasuk biaya, asuransi, atau pajak?',
+                'answer' => 'Tidak. Kalkulator ini hanya menghitung pokok dan bunga dengan suku bunga tetap. Tambahkan biaya pinjaman, asuransi, atau pajak properti secara terpisah.',
+            ],
+            [
+                'question' => 'Bagaimana jika suku bunganya 0%?',
+                'answer' => 'Jumlah pinjaman cukup dibagi dengan jumlah bulan, dan tidak ada bunga yang dikenakan.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Jumlah pinjaman',
+            'rate' => 'Suku bunga tahunan',
+            'term_years' => 'Jangka waktu pinjaman (tahun)',
+            'term_months' => 'Jangka waktu pinjaman (bulan)',
+            'extra' => 'Pembayaran tambahan bulanan',
+        ],
+        'labels' => [
+            'term_required' => 'Masukkan jangka waktu pinjaman minimal 1 bulan',
+            'term_too_long' => 'Jangka waktu pinjaman maksimal 100 tahun',
+            'monthly_payment' => 'Cicilan bulanan',
+            'includes_extra' => 'Termasuk tambahan :amount',
+            'total_interest' => 'Total bunga',
+            'of_total' => 'Sebesar :percent dari total pembayaran',
+            'interest_saved' => 'Bunga lebih hemat :amount',
+            'total_paid' => 'Total pembayaran',
+            'payoff_time' => 'Lama pelunasan',
+            'payments' => ':count kali cicilan bulanan',
+            'time_saved' => 'Lebih cepat :time',
+            'principal' => 'Jumlah pinjaman',
+            'interest' => 'Bunga',
+            'note' => 'Dengan asumsi suku bunga tetap, cicilan bulanan, dan tanpa biaya.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Kalkulator KPR',
+        'title' => 'Kalkulator KPR - Cicilan Bulanan dengan Pajak & Asuransi',
+        'description' => 'Hitung cicilan KPR bulanan Anda dari harga rumah, uang muka, suku bunga, dan jangka waktu, termasuk pajak properti, asuransi, dan iuran HOA.',
+        'faq' => [
+            [
+                'question' => 'Apa saja yang termasuk dalam cicilan bulanan?',
+                'answer' => 'Pokok dan bunga pinjaman, ditambah seperduabelas dari pajak properti dan asuransi rumah tahunan, ditambah iuran HOA bulanan jika ada.',
+            ],
+            [
+                'question' => 'Berapa uang muka yang saya butuhkan?',
+                'answer' => 'Tergantung pada pemberi pinjaman dan jenis pinjaman. 20% umum digunakan karena biasanya menghindari asuransi hipotek swasta (PMI), tetapi banyak pinjaman menerima uang muka yang lebih kecil.',
+            ],
+            [
+                'question' => 'Apakah PMI sudah termasuk?',
+                'answer' => 'Tidak. Jika uang muka Anda di bawah 20%, pemberi pinjaman mungkin menambahkan PMI. Tambahkan biaya tahunannya ke kolom asuransi rumah agar ikut dihitung.',
+            ],
+            [
+                'question' => 'Apakah bisa digunakan untuk KPR suku bunga mengambang?',
+                'answer' => 'Kalkulator ini mengasumsikan suku bunga tetap selama seluruh jangka waktu. Untuk KPR suku bunga mengambang, kalkulator hanya menampilkan cicilan untuk suku bunga saat ini.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga rumah',
+            'down_payment' => 'Uang muka',
+            'rate' => 'Suku bunga tahunan',
+            'term_years' => 'Jangka waktu pinjaman (tahun)',
+            'property_tax' => 'Pajak properti per tahun',
+            'insurance' => 'Asuransi rumah per tahun',
+            'hoa' => 'Iuran HOA per bulan',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Uang muka maksimal 100%',
+            'term_required' => 'Masukkan jangka waktu pinjaman minimal 1 tahun',
+            'monthly_payment' => 'Cicilan bulanan',
+            'principal_interest' => 'Pokok & bunga',
+            'of_payment' => ':percent dari cicilan',
+            'loan_amount' => 'Jumlah pinjaman',
+            'down_payment_amount' => 'Uang muka :amount',
+            'total_interest' => 'Total bunga',
+            'over_term' => 'Selama :count kali cicilan bulanan',
+            'property_tax' => 'Pajak properti',
+            'insurance' => 'Asuransi rumah',
+            'hoa' => 'Iuran HOA',
+            'taxes_fees' => 'Pajak, asuransi & HOA',
+            'note' => 'Mengasumsikan suku bunga tetap. PMI dan biaya penutupan tidak termasuk.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kalkulator Bunga Majemuk',
+        'title' => 'Kalkulator Bunga Majemuk - Pertumbuhan Tabungan & Investasi',
+        'description' => 'Lihat bagaimana jumlah awal dan setoran bulanan bertumbuh dengan bunga majemuk, yang dimajemukkan setiap tahun, kuartal, bulan, atau hari.',
+        'faq' => [
+            [
+                'question' => 'Apa itu bunga majemuk?',
+                'answer' => 'Bunga yang ditambahkan ke saldo Anda lalu ikut menghasilkan bunga. Seiring waktu, bunga atas bunga bertumbuh lebih cepat daripada setoran.',
+            ],
+            [
+                'question' => 'Apa yang berubah dengan frekuensi pemajemukan?',
+                'answer' => 'Seberapa sering bunga ditambahkan. Semakin sering bunga ditambahkan, semakin besar penghasilan Anda pada suku bunga yang sama: 7% yang dimajemukkan bulanan setara dengan 7,23% efektif per tahun.',
+            ],
+            [
+                'question' => 'Kapan setoran ditambahkan?',
+                'answer' => 'Pada akhir setiap bulan. Setiap setoran kemudian menghasilkan bunga selama bulan-bulan yang tersisa.',
+            ],
+            [
+                'question' => 'Apakah sudah termasuk pajak atau inflasi?',
+                'answer' => 'Tidak. Hasilnya adalah saldo sebelum pajak, biaya, dan inflasi.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Jumlah awal',
+            'contribution' => 'Setoran bulanan',
+            'rate' => 'Suku bunga tahunan',
+            'years' => 'Tahun',
+        ],
+        'labels' => [
+            'years_too_long' => 'Masukkan maksimal 100 tahun',
+            'final_balance' => 'Saldo akhir',
+            'interest_earned' => 'Bunga yang diperoleh',
+            'of_balance' => ':percent dari saldo akhir',
+            'total_contributions' => 'Total setoran',
+            'effective_rate' => 'Suku bunga efektif tahunan',
+            'effective_rate_hint' => 'Suku bunga dengan memperhitungkan bunga majemuk',
+            'principal' => 'Jumlah awal',
+            'contributions' => 'Setoran bulanan',
+            'interest' => 'Bunga',
+            'note' => 'Setoran ditambahkan pada akhir setiap bulan. Pajak, biaya, dan inflasi tidak diperhitungkan.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Kalkulator Target Tabungan',
+        'title' => 'Kalkulator Target Tabungan - Berapa yang Harus Ditabung Setiap Bulan',
+        'description' => 'Cari tahu berapa yang harus ditabung setiap bulan untuk mencapai target tabungan sebelum tenggat waktu, dengan memperhitungkan tabungan Anda saat ini dan bunga yang dihasilkannya.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana setoran bulanan dihitung?',
+                'answer' => 'Tabungan Anda saat ini bertumbuh dengan bunga hingga tenggat waktu. Kalkulator mencari setoran bulanan yang sama besar untuk menutup sisa target, termasuk bunga yang dihasilkan setoran tersebut.',
+            ],
+            [
+                'question' => 'Bagaimana jika tidak ada bunga?',
+                'answer' => 'Masukkan 0%. Setoran bulanan kemudian adalah jumlah yang masih dibutuhkan dibagi jumlah bulan.',
+            ],
+            [
+                'question' => 'Mengapa setoran bulanannya 0?',
+                'answer' => 'Tabungan Anda saat ini sudah mencapai target dengan sendirinya berkat bunga yang dihasilkan, sehingga tidak perlu setoran.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Target tabungan',
+            'current' => 'Tabungan saat ini',
+            'rate' => 'Suku bunga tahunan',
+            'years' => 'Jangka waktu mencapai target (tahun)',
+        ],
+        'labels' => [
+            'years_required' => 'Masukkan minimal 1 tahun',
+            'years_too_long' => 'Masukkan maksimal 100 tahun',
+            'monthly_deposit' => 'Setoran bulanan',
+            'for_months' => 'Selama :count bulan',
+            'total_deposits' => 'Total setoran',
+            'interest_earned' => 'Bunga yang diperoleh',
+            'final_balance' => 'Saldo akhir',
+            'reached_without_deposits' => 'Tabungan Anda saat ini sudah mencapai target dengan sendirinya',
+            'current' => 'Tabungan saat ini',
+            'deposits' => 'Setoran bulanan',
+            'interest' => 'Bunga',
+            'note' => 'Bunga dimajemukkan setiap bulan dan setoran dilakukan pada akhir setiap bulan.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Kalkulator ROI',
+        'title' => 'Kalkulator ROI - Return on Investment & ROI Tahunan',
+        'description' => 'Hitung return on investment, keuntungan atau kerugian, dan ROI tahunan dari jumlah yang diinvestasikan, jumlah yang diterima kembali, dan lama investasi ditahan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menghitung ROI?',
+                'answer' => 'ROI = (jumlah yang diterima kembali − jumlah yang diinvestasikan) ÷ jumlah yang diinvestasikan. Investasi sebesar 10.000 yang kembali menjadi 15.000 memiliki ROI 50%.',
+            ],
+            [
+                'question' => 'Apa itu ROI tahunan?',
+                'answer' => 'Tingkat pertumbuhan per tahun yang menghasilkan hasil yang sama, juga disebut CAGR: (dikembalikan ÷ diinvestasikan)^(1 ÷ tahun) − 1. Dengan ini Anda dapat membandingkan investasi dengan jangka waktu yang berbeda.',
+            ],
+            [
+                'question' => 'Apakah ROI bisa negatif?',
+                'answer' => 'Bisa. Jika uang yang Anda terima kembali lebih sedikit daripada yang Anda investasikan, ROI bernilai negatif dan menunjukkan persentase kerugian Anda.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Jumlah yang diinvestasikan',
+            'returned' => 'Jumlah yang diterima kembali',
+            'years' => 'Lama investasi (tahun)',
+        ],
+        'labels' => [
+            'invested_required' => 'Masukkan jumlah yang diinvestasikan',
+            'roi' => 'ROI',
+            'gain' => 'Keuntungan',
+            'annualized_roi' => 'ROI tahunan',
+            'annualized_hint' => 'Masukkan lama investasi (tahun) untuk melihatnya',
+            'multiple' => 'Kelipatan uang',
+            'returned' => 'Jumlah yang diterima kembali',
+            'invested' => 'Jumlah yang diinvestasikan',
         ],
     ],
 ];

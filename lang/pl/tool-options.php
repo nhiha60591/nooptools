@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Okres kredytowania w',
+
+    'compounding' => 'Kapitalizacja odsetek',
+
     'account' => 'Numer konta',
 
     'amount' => 'Kwota (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Tytuł przelewu',
 
     'tolerance' => 'Tolerancja koloru',
+
     'choices' => [
         'ai' => 'AI (zdjęcia)',
         'solid' => 'Jednolite tło (logo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Koło',
         'static' => 'Statyczny',
         'dynamic' => 'Dynamiczny',
+        'years' => 'Latach',
+        'months' => 'Miesiącach',
+        'annually' => 'Rocznie',
+        'quarterly' => 'Kwartalnie',
+        'monthly' => 'Miesięcznie',
+        'daily' => 'Codziennie',
     ],
 ];

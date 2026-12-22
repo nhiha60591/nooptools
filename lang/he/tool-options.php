@@ -135,6 +135,10 @@ return [
 
     'bank' => 'בנק',
 
+    'term_unit' => 'תקופת ההלוואה ב',
+
+    'compounding' => 'ריבית דריבית',
+
     'account' => 'מספר חשבון',
 
     'amount' => 'סכום (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'הערה להעברה',
 
     'tolerance' => 'סבילות צבע',
+
     'choices' => [
         'ai' => 'AI (תמונות צילום)',
         'solid' => 'רקע אחיד (לוגואים)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'עיגול',
         'static' => 'סטטי',
         'dynamic' => 'דינמי',
+        'years' => 'שנים',
+        'months' => 'חודשים',
+        'annually' => 'שנתית',
+        'quarterly' => 'רבעונית',
+        'monthly' => 'חודשית',
+        'daily' => 'יומית',
     ],
 ];

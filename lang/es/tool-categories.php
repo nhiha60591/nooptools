@@ -45,4 +45,9 @@ return [
         'name' => 'Herramientas de imagen',
         'description' => 'Edita imágenes en línea: elimina fondos y mucho más.',
     ],
+
+    'finance' => [
+        'name' => 'Calculadoras financieras',
+        'description' => 'Calcula cuotas de préstamos e hipotecas, interés compuesto, metas de ahorro y retorno de la inversión.',
+    ],
 ];

@@ -1581,8 +1581,14 @@ return [
         'title' => 'Penukar Mata Wang: USD, EUR, GBP, JPY, VND & 60 Mata Wang',
         'description' => 'Tukar wang antara 60 mata wang dunia, termasuk dolar AS, euro, paun, yen dan dong Vietnam, dengan kadar pertukaran yang dikemas kini setiap hari.',
         'faq' => [
-            ['question' => 'Berapa kerap kadar pertukaran dikemas kini?', 'answer' => 'Sekali sehari. Ini kadar tengah pasaran, antara harga beli dan jual, jadi bank atau kad anda mungkin menggunakan kadar yang sedikit berbeza.'],
-            ['question' => 'Bolehkah saya berkongsi penukaran?', 'answer' => 'Boleh. Alamat halaman menyimpan amaun dan mata wang, jadi anda boleh menanda buku atau menghantar pautannya.'],
+            [
+                'question' => 'Berapa kerap kadar pertukaran dikemas kini?',
+                'answer' => 'Sekali sehari. Ini kadar tengah pasaran, antara harga beli dan jual, jadi bank atau kad anda mungkin menggunakan kadar yang sedikit berbeza.',
+            ],
+            [
+                'question' => 'Bolehkah saya berkongsi penukaran?',
+                'answer' => 'Boleh. Alamat halaman menyimpan amaun dan mata wang, jadi anda boleh menanda buku atau menghantar pautannya.',
+            ],
         ],
         'labels' => [
             'amount' => 'Amaun',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Keuntungan',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kalkulator Pinjaman',
+        'title' => 'Kalkulator Pinjaman - Bayaran Bulanan, Faedah & Tempoh Pelunasan',
+        'description' => 'Kira bayaran bulanan, jumlah faedah dan jumlah kos pinjaman, serta lihat bagaimana bayaran tambahan memendekkan tempoh pinjaman.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah bayaran bulanan dikira?',
+                'answer' => 'Ia menggunakan formula pelunasan piawai: bayaran = P × r ÷ (1 − (1 + r)^−n), dengan P ialah jumlah pinjaman, r kadar bulanan (kadar tahunan ÷ 12) dan n bilangan bulan.',
+            ],
+            [
+                'question' => 'Apakah kesan bayaran tambahan bulanan?',
+                'answer' => 'Setiap jumlah tambahan terus mengurangkan pokok pinjaman, jadi faedah yang terkumpul setiap bulan lebih rendah. Pinjaman selesai lebih awal dan jumlah kosnya lebih rendah.',
+            ],
+            [
+                'question' => 'Adakah ia termasuk yuran, insurans atau cukai?',
+                'answer' => 'Tidak. Ia hanya merangkumi pokok dan faedah pada kadar tetap. Tambahkan yuran pinjaman, insurans atau cukai harta secara berasingan.',
+            ],
+            [
+                'question' => 'Bagaimana jika kadar faedah ialah 0%?',
+                'answer' => 'Jumlah pinjaman hanya dibahagikan dengan bilangan bulan dan tiada faedah dikenakan.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Jumlah pinjaman',
+            'rate' => 'Kadar faedah tahunan',
+            'term_years' => 'Tempoh pinjaman (tahun)',
+            'term_months' => 'Tempoh pinjaman (bulan)',
+            'extra' => 'Bayaran tambahan bulanan',
+        ],
+        'labels' => [
+            'term_required' => 'Masukkan tempoh pinjaman sekurang-kurangnya 1 bulan',
+            'term_too_long' => 'Tempoh pinjaman maksimum ialah 100 tahun',
+            'monthly_payment' => 'Bayaran bulanan',
+            'includes_extra' => 'Termasuk tambahan :amount',
+            'total_interest' => 'Jumlah faedah',
+            'of_total' => 'Sebanyak :percent daripada jumlah yang dibayar',
+            'interest_saved' => 'Faedah lebih rendah :amount',
+            'total_paid' => 'Jumlah dibayar',
+            'payoff_time' => 'Tempoh pelunasan',
+            'payments' => ':count bayaran bulanan',
+            'time_saved' => ':time lebih awal',
+            'principal' => 'Jumlah pinjaman',
+            'interest' => 'Faedah',
+            'note' => 'Andaian: kadar faedah tetap, bayaran bulanan dan tanpa yuran.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Kalkulator Gadai Janji',
+        'title' => 'Kalkulator Gadai Janji - Bayaran Bulanan dengan Cukai & Insurans',
+        'description' => 'Kira bayaran gadai janji bulanan anda berdasarkan harga rumah, bayaran muka, kadar dan tempoh, termasuk cukai harta, insurans dan yuran HOA.',
+        'faq' => [
+            [
+                'question' => 'Apakah yang termasuk dalam bayaran bulanan?',
+                'answer' => 'Pokok dan faedah pinjaman, ditambah satu per dua belas daripada cukai harta tahunan dan insurans rumah, serta sebarang yuran HOA bulanan.',
+            ],
+            [
+                'question' => 'Berapakah bayaran muka yang diperlukan?',
+                'answer' => 'Ia bergantung pada pemberi pinjaman dan jenis pinjaman. 20% adalah lazim kerana biasanya dapat mengelakkan insurans gadai janji swasta (PMI), tetapi banyak pinjaman menerima jumlah yang lebih rendah.',
+            ],
+            [
+                'question' => 'Adakah PMI disertakan?',
+                'answer' => 'Tidak. Jika bayaran muka anda kurang daripada 20%, pemberi pinjaman mungkin menambah PMI. Tambahkan kos tahunannya pada medan insurans rumah untuk memasukkannya.',
+            ],
+            [
+                'question' => 'Adakah ia sesuai untuk gadai janji berkadar boleh laras?',
+                'answer' => 'Ia mengandaikan kadar tetap sepanjang tempoh pinjaman. Bagi gadai janji kadar boleh laras, ia hanya menunjukkan bayaran untuk kadar semasa.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga rumah',
+            'down_payment' => 'Bayaran pendahuluan',
+            'rate' => 'Kadar faedah tahunan',
+            'term_years' => 'Tempoh pinjaman (tahun)',
+            'property_tax' => 'Cukai harta setahun',
+            'insurance' => 'Insurans rumah setahun',
+            'hoa' => 'Yuran HOA sebulan',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Bayaran pendahuluan paling tinggi ialah 100%',
+            'term_required' => 'Masukkan tempoh pinjaman sekurang-kurangnya 1 tahun',
+            'monthly_payment' => 'Bayaran bulanan',
+            'principal_interest' => 'Pokok & faedah',
+            'of_payment' => ':percent daripada bayaran',
+            'loan_amount' => 'Jumlah pinjaman',
+            'down_payment_amount' => ':amount bayaran pendahuluan',
+            'total_interest' => 'Jumlah faedah',
+            'over_term' => 'Sepanjang :count bayaran bulanan',
+            'property_tax' => 'Cukai harta',
+            'insurance' => 'Insurans rumah',
+            'hoa' => 'Yuran HOA',
+            'taxes_fees' => 'Cukai, insurans & HOA',
+            'note' => 'Mengandaikan kadar faedah tetap. PMI dan kos penutupan tidak termasuk.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kalkulator Faedah Kompaun',
+        'title' => 'Kalkulator Faedah Kompaun - Pertumbuhan Simpanan & Pelaburan',
+        'description' => 'Lihat bagaimana jumlah permulaan dan caruman bulanan berkembang dengan faedah kompaun, dikompaunkan setiap tahun, suku tahun, bulan atau hari.',
+        'faq' => [
+            [
+                'question' => 'Apakah faedah kompaun?',
+                'answer' => 'Faedah yang ditambah pada baki anda dan kemudian turut memperoleh faedah. Lama-kelamaan, faedah atas faedah berkembang lebih pantas daripada deposit.',
+            ],
+            [
+                'question' => 'Apakah yang berubah dengan kekerapan pengkompaunan?',
+                'answer' => 'Kekerapan faedah ditambah. Semakin kerap ia ditambah, semakin banyak yang anda peroleh pada kadar yang sama: 7% dikompaun setiap bulan ialah 7.23% setahun yang efektif.',
+            ],
+            [
+                'question' => 'Bilakah caruman ditambah?',
+                'answer' => 'Pada hujung setiap bulan. Setiap caruman kemudian memperoleh faedah untuk bulan-bulan yang berbaki.',
+            ],
+            [
+                'question' => 'Adakah ia termasuk cukai atau inflasi?',
+                'answer' => 'Tidak. Hasilnya ialah baki sebelum cukai, yuran dan inflasi.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Jumlah permulaan',
+            'contribution' => 'Caruman bulanan',
+            'rate' => 'Kadar faedah tahunan',
+            'years' => 'Tahun',
+        ],
+        'labels' => [
+            'years_too_long' => 'Masukkan paling banyak 100 tahun',
+            'final_balance' => 'Baki akhir',
+            'interest_earned' => 'Faedah diperoleh',
+            'of_balance' => 'Sebanyak :percent daripada baki akhir',
+            'total_contributions' => 'Jumlah caruman',
+            'effective_rate' => 'Kadar tahunan efektif',
+            'effective_rate_hint' => 'Kadar dengan pengkompaunan disertakan',
+            'principal' => 'Jumlah permulaan',
+            'contributions' => 'Caruman bulanan',
+            'interest' => 'Faedah',
+            'note' => 'Caruman ditambah pada akhir setiap bulan. Cukai, yuran dan inflasi tidak diambil kira.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Kalkulator Matlamat Simpanan',
+        'title' => 'Kalkulator Matlamat Simpanan - Berapa Perlu Disimpan Setiap Bulan',
+        'description' => 'Ketahui berapa yang perlu disimpan setiap bulan untuk mencapai matlamat simpanan menjelang tarikh akhir, dengan mengambil kira simpanan sedia ada dan faedah yang diperolehnya.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana deposit bulanan dikira?',
+                'answer' => 'Simpanan semasa anda bertambah dengan faedah sehingga tarikh akhir. Kalkulator ini mencari deposit bulanan yang sama banyak untuk menampung baki matlamat, termasuk faedah yang diperoleh daripada deposit tersebut.',
+            ],
+            [
+                'question' => 'Bagaimana jika tiada faedah?',
+                'answer' => 'Masukkan 0%. Deposit bulanan ialah jumlah yang masih diperlukan dibahagi dengan bilangan bulan.',
+            ],
+            [
+                'question' => 'Mengapa deposit bulanan ialah 0?',
+                'answer' => 'Simpanan semasa anda mencapai matlamat dengan sendirinya bersama faedah yang diperoleh, jadi tiada deposit diperlukan.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Matlamat simpanan',
+            'current' => 'Simpanan semasa',
+            'rate' => 'Kadar faedah tahunan',
+            'years' => 'Tahun untuk mencapai matlamat',
+        ],
+        'labels' => [
+            'years_required' => 'Masukkan sekurang-kurangnya 1 tahun',
+            'years_too_long' => 'Masukkan paling banyak 100 tahun',
+            'monthly_deposit' => 'Deposit bulanan',
+            'for_months' => 'Selama :count bulan',
+            'total_deposits' => 'Jumlah deposit',
+            'interest_earned' => 'Faedah diperoleh',
+            'final_balance' => 'Baki akhir',
+            'reached_without_deposits' => 'Simpanan semasa anda mencapai matlamat dengan sendirinya',
+            'current' => 'Simpanan semasa',
+            'deposits' => 'Deposit bulanan',
+            'interest' => 'Faedah',
+            'note' => 'Faedah dikompaun setiap bulan dan deposit dibuat pada akhir setiap bulan.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Kalkulator ROI',
+        'title' => 'Kalkulator ROI - Pulangan Atas Pelaburan & ROI Tahunan',
+        'description' => 'Kira pulangan atas pelaburan, untung atau rugi dan ROI tahunan berdasarkan jumlah dilaburkan, jumlah dipulangkan dan tempoh pegangan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana ROI dikira?',
+                'answer' => 'ROI = (jumlah dipulangkan − jumlah dilaburkan) ÷ jumlah dilaburkan. Pelaburan sebanyak 10,000 yang memberi pulangan 15,000 mempunyai ROI 50%.',
+            ],
+            [
+                'question' => 'Apakah ROI tahunan?',
+                'answer' => 'Kadar pertumbuhan tahunan yang memberikan hasil yang sama, juga dipanggil CAGR: (dipulangkan ÷ dilaburkan)^(1 ÷ tahun) − 1. Ia membolehkan anda membandingkan pelaburan yang dipegang untuk tempoh yang berbeza.',
+            ],
+            [
+                'question' => 'Bolehkah ROI bernilai negatif?',
+                'answer' => 'Ya. Jika wang yang anda terima semula kurang daripada yang anda laburkan, ROI akan negatif dan menunjukkan peratusan kerugian anda.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Jumlah dilaburkan',
+            'returned' => 'Jumlah pulangan',
+            'years' => 'Tahun dipegang',
+        ],
+        'labels' => [
+            'invested_required' => 'Masukkan jumlah yang dilaburkan',
+            'roi' => 'ROI',
+            'gain' => 'Keuntungan',
+            'annualized_roi' => 'ROI tahunan',
+            'annualized_hint' => 'Masukkan tahun dipegang untuk melihatnya',
+            'multiple' => 'Gandaan wang',
+            'returned' => 'Jumlah pulangan',
+            'invested' => 'Jumlah dilaburkan',
         ],
     ],
 ];

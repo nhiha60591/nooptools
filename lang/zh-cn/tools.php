@@ -1581,8 +1581,14 @@ return [
         'title' => '货币换算器：USD、EUR、GBP、JPY、VND 等 60 种货币',
         'description' => '在 60 种世界货币之间换算金额，包括美元、欧元、英镑、日元和越南盾，汇率每日更新。',
         'faq' => [
-            ['question' => '汇率多久更新一次？', 'answer' => '每天一次。这是买入价和卖出价之间的中间价，银行或银行卡实际使用的汇率可能略有不同。'],
-            ['question' => '可以分享换算结果吗？', 'answer' => '可以。页面地址会保存金额和货币，你可以收藏或把链接发给别人。'],
+            [
+                'question' => '汇率多久更新一次？',
+                'answer' => '每天一次。这是买入价和卖出价之间的中间价，银行或银行卡实际使用的汇率可能略有不同。',
+            ],
+            [
+                'question' => '可以分享换算结果吗？',
+                'answer' => '可以。页面地址会保存金额和货币，你可以收藏或把链接发给别人。',
+            ],
         ],
         'labels' => [
             'amount' => '金额',
@@ -1779,6 +1785,220 @@ return [
             'profit' => '利润',
             'margin' => '毛利率',
             'markup' => '加价率',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => '贷款计算器',
+        'title' => '贷款计算器 - 月供、利息与还清时间',
+        'description' => '计算贷款的月供、总利息和总费用,并查看额外还款如何缩短还款期限。',
+        'faq' => [
+            [
+                'question' => '月供是如何计算的?',
+                'answer' => '采用标准的等额本息公式:月供 = P × r ÷ (1 − (1 + r)^−n),其中 P 为贷款金额,r 为月利率(年利率 ÷ 12),n 为还款月数。',
+            ],
+            [
+                'question' => '每月额外还款有什么作用?',
+                'answer' => '每笔额外还款都会直接用于偿还本金,因此每月产生的利息会减少。贷款会更早还清,总支出也更低。',
+            ],
+            [
+                'question' => '是否包含手续费、保险或税费?',
+                'answer' => '不包含。这里只计算固定利率下的本金和利息。贷款手续费、保险或房产税等请另行计算。',
+            ],
+            [
+                'question' => '如果利率为 0% 怎么办?',
+                'answer' => '直接将贷款金额除以还款月数,不产生任何利息。',
+            ],
+        ],
+        'fields' => [
+            'amount' => '贷款金额',
+            'rate' => '年利率',
+            'term_years' => '贷款期限(年)',
+            'term_months' => '贷款期限(月)',
+            'extra' => '每月额外还款',
+        ],
+        'labels' => [
+            'term_required' => '请输入至少 1 个月的贷款期限',
+            'term_too_long' => '贷款期限最长为 100 年',
+            'monthly_payment' => '月供',
+            'includes_extra' => '包含额外还款 :amount',
+            'total_interest' => '总利息',
+            'of_total' => '占总还款额的 :percent',
+            'interest_saved' => '少付利息 :amount',
+            'total_paid' => '总还款额',
+            'payoff_time' => '还清时间',
+            'payments' => '共 :count 期月供',
+            'time_saved' => '提前 :time',
+            'principal' => '贷款金额',
+            'interest' => '利息',
+            'note' => '假设利率固定、按月还款且无任何费用。',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => '房贷计算器',
+        'title' => '房贷计算器 - 含房产税和保险的每月还款额计算',
+        'description' => '根据房价、首付、利率和贷款期限计算每月房贷还款额,可包含房产税、房屋保险和物业费(HOA)。',
+        'faq' => [
+            [
+                'question' => '每月还款额包含哪些内容?',
+                'answer' => '包含贷款的本金和利息,加上全年房产税和房屋保险的十二分之一,以及每月的 HOA 物业费(如有)。',
+            ],
+            [
+                'question' => '需要多少首付?',
+                'answer' => '这取决于贷款机构和贷款类型。20% 是常见的首付比例,因为通常可以免交私人抵押贷款保险(PMI),但许多贷款接受更低的首付。',
+            ],
+            [
+                'question' => '是否包含 PMI?',
+                'answer' => '不包含。如果首付低于 20%,贷款机构可能会加收 PMI。若要计入,请把 PMI 的年费用加到房屋保险一栏中。',
+            ],
+            [
+                'question' => '适用于浮动利率房贷吗?',
+                'answer' => '本工具假设整个贷款期内利率固定。对于浮动利率房贷,只会显示按当前利率计算的还款额。',
+            ],
+        ],
+        'fields' => [
+            'price' => '房价',
+            'down_payment' => '首付',
+            'rate' => '年利率',
+            'term_years' => '贷款期限(年)',
+            'property_tax' => '每年房产税',
+            'insurance' => '每年房屋保险',
+            'hoa' => '每月 HOA 物业费',
+        ],
+        'labels' => [
+            'down_payment_too_high' => '首付最高不能超过 100%',
+            'term_required' => '请输入至少 1 年的贷款期限',
+            'monthly_payment' => '每月还款额',
+            'principal_interest' => '本金和利息',
+            'of_payment' => '占还款额的 :percent',
+            'loan_amount' => '贷款金额',
+            'down_payment_amount' => '首付 :amount',
+            'total_interest' => '利息总额',
+            'over_term' => '共 :count 期月供',
+            'property_tax' => '房产税',
+            'insurance' => '房屋保险',
+            'hoa' => 'HOA 物业费',
+            'taxes_fees' => '税费、保险和 HOA',
+            'note' => '假设利率固定,不含 PMI 和过户成本(closing costs)。',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => '复利计算器',
+        'title' => '复利计算器 - 储蓄与投资增长',
+        'description' => '查看初始本金和每月追加投入如何通过复利增长,支持按年、按季、按月或按日计息。',
+        'faq' => [
+            [
+                'question' => '什么是复利?',
+                'answer' => '指利息会计入本金,然后继续产生利息。随着时间推移,利滚利的增长速度会超过存入的本金。',
+            ],
+            [
+                'question' => '复利计息频率有什么影响?',
+                'answer' => '指利息计入本金的频率。在相同利率下,计息越频繁,收益越多:7% 的利率按月计息,实际年利率为 7.23%。',
+            ],
+            [
+                'question' => '追加投入在何时计入?',
+                'answer' => '每月月末。之后每笔存入的资金会在剩余的月份里继续产生利息。',
+            ],
+            [
+                'question' => '是否包含税费或通货膨胀?',
+                'answer' => '不包含。结果为扣除税费、手续费和通货膨胀之前的余额。',
+            ],
+        ],
+        'fields' => [
+            'principal' => '初始金额',
+            'contribution' => '每月存入',
+            'rate' => '年利率',
+            'years' => '年数',
+        ],
+        'labels' => [
+            'years_too_long' => '最多输入 100 年',
+            'final_balance' => '最终余额',
+            'interest_earned' => '所得利息',
+            'of_balance' => '占最终余额的 :percent',
+            'total_contributions' => '存入总额',
+            'effective_rate' => '实际年利率',
+            'effective_rate_hint' => '包含复利后的利率',
+            'principal' => '初始金额',
+            'contributions' => '每月存入',
+            'interest' => '利息',
+            'note' => '每月存款在月末计入。不包含税费、手续费和通货膨胀。',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => '储蓄目标计算器',
+        'title' => '储蓄目标计算器 - 每月需要存多少钱',
+        'description' => '计算在截止日期前达成储蓄目标每月需要存多少钱,并将已有存款及其利息一并计算在内。',
+        'faq' => [
+            [
+                'question' => '每月存款额是如何计算的?',
+                'answer' => '您现有的存款会按利息增长到截止日期。计算器会求出每月等额存款,用来补足目标中剩余的部分,其中包含这些存款所产生的利息。',
+            ],
+            [
+                'question' => '如果没有利息怎么办?',
+                'answer' => '输入 0%。此时每月存款额就是尚需金额除以月数。',
+            ],
+            [
+                'question' => '为什么每月存款额是 0?',
+                'answer' => '您现有的存款加上所得利息即可自行达到目标,因此无需再存入。',
+            ],
+        ],
+        'fields' => [
+            'goal' => '储蓄目标',
+            'current' => '当前存款',
+            'rate' => '年利率',
+            'years' => '达成目标的年数',
+        ],
+        'labels' => [
+            'years_required' => '至少输入 1 年',
+            'years_too_long' => '最多输入 100 年',
+            'monthly_deposit' => '每月存款',
+            'for_months' => '共 :count 个月',
+            'total_deposits' => '存款总额',
+            'interest_earned' => '所得利息',
+            'final_balance' => '最终余额',
+            'reached_without_deposits' => '您现有的存款即可自行达到目标',
+            'current' => '当前存款',
+            'deposits' => '每月存款',
+            'interest' => '利息',
+            'note' => '利息按月复利计算,存款在每月月底存入。',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => '投资回报率计算器',
+        'title' => '投资回报率计算器 - 投资回报率与年化回报率',
+        'description' => '根据投入金额、回收金额和持有时间,计算投资回报率、收益或亏损以及年化回报率。',
+        'faq' => [
+            [
+                'question' => '投资回报率(ROI)是如何计算的?',
+                'answer' => 'ROI = (回收金额 − 投入金额) ÷ 投入金额。投入 10,000 元、回收 15,000 元的投资,其 ROI 为 50%。',
+            ],
+            [
+                'question' => '什么是年化回报率?',
+                'answer' => '即能得到相同结果的每年增长率,也称为 CAGR:(回收金额 ÷ 投入金额)^(1 ÷ 年数) − 1。借助它,可以比较持有时间长短不同的投资。',
+            ],
+            [
+                'question' => 'ROI 可以为负数吗?',
+                'answer' => '可以。如果收回的金额少于投入的金额,ROI 即为负数,表示你亏损的比例。',
+            ],
+        ],
+        'fields' => [
+            'invested' => '投入金额',
+            'returned' => '回收金额',
+            'years' => '持有年数',
+        ],
+        'labels' => [
+            'invested_required' => '请输入投入金额',
+            'roi' => '投资回报率',
+            'gain' => '收益',
+            'annualized_roi' => '年化回报率',
+            'annualized_hint' => '输入持有年数后即可查看',
+            'multiple' => '资金倍数',
+            'returned' => '回收金额',
+            'invested' => '投入金额',
         ],
     ],
 ];

@@ -45,4 +45,9 @@ return [
         'name' => 'Zana za picha',
         'description' => 'Hariri picha mtandaoni: ondoa mandharinyuma na zaidi.',
     ],
+
+    'finance' => [
+        'name' => 'Vikokotoo vya fedha',
+        'description' => 'Kokotoa malipo ya mkopo na rehani, riba ya mkusanyiko, malengo ya akiba na faida ya uwekezaji.',
+    ],
 ];

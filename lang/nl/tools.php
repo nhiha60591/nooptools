@@ -1581,8 +1581,14 @@ return [
         'title' => 'Valuta-omrekenaar: USD, EUR, GBP, JPY, VND en 60 valuta',
         'description' => 'Reken geld om tussen 60 valuta, waaronder de Amerikaanse dollar, euro, pond, yen en Vietnamese dong, met dagelijks bijgewerkte wisselkoersen.',
         'faq' => [
-            ['question' => 'Hoe vaak worden de wisselkoersen bijgewerkt?', 'answer' => 'Eén keer per dag. Het zijn middenkoersen, tussen de aan- en verkoopprijs, dus je bank of kaart kan een iets andere koers gebruiken.'],
-            ['question' => 'Kan ik een omrekening delen?', 'answer' => 'Ja. Het paginaadres bevat bedrag en valuta, dus je kunt het als bladwijzer opslaan of de link versturen.'],
+            [
+                'question' => 'Hoe vaak worden de wisselkoersen bijgewerkt?',
+                'answer' => 'Eén keer per dag. Het zijn middenkoersen, tussen de aan- en verkoopprijs, dus je bank of kaart kan een iets andere koers gebruiken.',
+            ],
+            [
+                'question' => 'Kan ik een omrekening delen?',
+                'answer' => 'Ja. Het paginaadres bevat bedrag en valuta, dus je kunt het als bladwijzer opslaan of de link versturen.',
+            ],
         ],
         'labels' => [
             'amount' => 'Bedrag',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Winst',
             'margin' => 'Marge',
             'markup' => 'Opslag',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Leningcalculator',
+        'title' => 'Leningcalculator - Maandlast, rente en looptijd',
+        'description' => 'Bereken de maandlast, de totale rente en de totale kosten van een lening en zie hoe extra aflossingen de looptijd verkorten.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt de maandlast berekend?',
+                'answer' => 'Er wordt de standaard annuïteitenformule gebruikt: betaling = P × r ÷ (1 − (1 + r)^−n), waarbij P het geleende bedrag is, r de maandelijkse rente (jaarrente ÷ 12) en n het aantal maanden.',
+            ],
+            [
+                'question' => 'Wat doet een extra maandelijkse betaling?',
+                'answer' => 'Elk extra bedrag gaat direct naar de hoofdsom, waardoor er elke maand minder rente wordt opgebouwd. De lening is eerder afgelost en kost in totaal minder.',
+            ],
+            [
+                'question' => 'Zijn kosten, verzekeringen of belastingen inbegrepen?',
+                'answer' => 'Nee. De berekening omvat de hoofdsom en rente bij een vaste rente. Tel eventuele leningkosten, verzekeringen of onroerendezaakbelasting er apart bij op.',
+            ],
+            [
+                'question' => 'Wat als de rente 0% is?',
+                'answer' => 'Het geleende bedrag wordt simpelweg gedeeld door het aantal maanden en er wordt geen rente in rekening gebracht.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Leenbedrag',
+            'rate' => 'Jaarlijkse rente',
+            'term_years' => 'Looptijd (jaren)',
+            'term_months' => 'Looptijd (maanden)',
+            'extra' => 'Extra maandelijkse aflossing',
+        ],
+        'labels' => [
+            'term_required' => 'Voer een looptijd van minimaal 1 maand in',
+            'term_too_long' => 'De looptijd mag maximaal 100 jaar zijn',
+            'monthly_payment' => 'Maandlast',
+            'includes_extra' => 'Inclusief :amount extra',
+            'total_interest' => 'Totale rente',
+            'of_total' => 'Dat is :percent van het totaal betaalde bedrag',
+            'interest_saved' => 'Een rentebesparing van :amount',
+            'total_paid' => 'Totaal betaald',
+            'payoff_time' => 'Aflostijd',
+            'payments' => 'Aantal maandelijkse betalingen: :count',
+            'time_saved' => ':time eerder',
+            'principal' => 'Leenbedrag',
+            'interest' => 'Rente',
+            'note' => 'Uitgaande van een vaste rente, maandelijkse betalingen en geen kosten.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Hypotheekcalculator',
+        'title' => 'Hypotheekcalculator - Maandlast inclusief belastingen en verzekering',
+        'description' => 'Bereken je maandelijkse hypotheeklast op basis van de woningprijs, eigen inbreng, rente en looptijd, inclusief onroerendezaakbelasting, verzekering en VvE-bijdrage.',
+        'faq' => [
+            [
+                'question' => 'Wat is inbegrepen in de maandlast?',
+                'answer' => 'Aflossing en rente op de lening, plus een twaalfde van de jaarlijkse onroerendezaakbelasting en woonverzekering, plus eventuele maandelijkse VvE-bijdrage.',
+            ],
+            [
+                'question' => 'Hoeveel eigen inbreng heb ik nodig?',
+                'answer' => 'Dat hangt af van de geldverstrekker en het type lening. 20% is gebruikelijk omdat je dan meestal geen private hypotheekverzekering (PMI) nodig hebt, maar bij veel leningen volstaat minder.',
+            ],
+            [
+                'question' => 'Is PMI inbegrepen?',
+                'answer' => 'Nee. Als je eigen inbreng onder de 20% ligt, kan je geldverstrekker PMI toevoegen. Tel de jaarlijkse kosten op bij het veld voor de woonverzekering om ze mee te rekenen.',
+            ],
+            [
+                'question' => 'Werkt dit ook voor hypotheken met een variabele rente?',
+                'answer' => 'Er wordt uitgegaan van een vaste rente voor de hele looptijd. Bij een hypotheek met variabele rente toont de calculator alleen de betaling bij de huidige rente.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Woningprijs',
+            'down_payment' => 'Eigen inbreng',
+            'rate' => 'Jaarlijks rentepercentage',
+            'term_years' => 'Looptijd van de lening (jaren)',
+            'property_tax' => 'Onroerendezaakbelasting per jaar',
+            'insurance' => 'Opstal- en woonverzekering per jaar',
+            'hoa' => 'VvE-bijdrage per maand',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'De eigen inbreng kan maximaal 100% zijn',
+            'term_required' => 'Voer een looptijd van minimaal 1 jaar in',
+            'monthly_payment' => 'Maandelijkse betaling',
+            'principal_interest' => 'Aflossing en rente',
+            'of_payment' => ':percent van de betaling',
+            'loan_amount' => 'Leenbedrag',
+            'down_payment_amount' => ':amount eigen inbreng',
+            'total_interest' => 'Totale rente',
+            'over_term' => 'Over :count maandelijkse betalingen',
+            'property_tax' => 'Onroerendezaakbelasting',
+            'insurance' => 'Woonverzekering',
+            'hoa' => 'VvE-bijdrage',
+            'taxes_fees' => 'Belastingen, verzekering en VvE',
+            'note' => 'Er wordt uitgegaan van een vaste rente. Hypotheekverzekering (PMI) en afsluitkosten zijn niet inbegrepen.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Samengestelde rente berekenen',
+        'title' => 'Samengestelde rente berekenen - spaar- en beleggingsgroei',
+        'description' => 'Bekijk hoe een startbedrag en maandelijkse inleg groeien met samengestelde rente, jaarlijks, per kwartaal, maandelijks of dagelijks samengesteld.',
+        'faq' => [
+            [
+                'question' => 'Wat is samengestelde rente?',
+                'answer' => 'Rente die aan je saldo wordt toegevoegd en daarna zelf ook rente oplevert. Na verloop van tijd groeit de rente op rente sneller dan de stortingen.',
+            ],
+            [
+                'question' => 'Wat verandert de samenstellingsfrequentie?',
+                'answer' => 'Hoe vaak de rente wordt bijgeschreven. Hoe vaker dat gebeurt, hoe meer je verdient bij hetzelfde rentepercentage: 7% maandelijks samengesteld is een effectieve 7,23% per jaar.',
+            ],
+            [
+                'question' => 'Wanneer wordt de inleg toegevoegd?',
+                'answer' => 'Aan het einde van elke maand. Elke inleg levert dan rente op over de resterende maanden.',
+            ],
+            [
+                'question' => 'Zijn belastingen of inflatie meegerekend?',
+                'answer' => 'Nee. Het resultaat is het saldo vóór belastingen, kosten en inflatie.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Startbedrag',
+            'contribution' => 'Maandelijkse inleg',
+            'rate' => 'Jaarlijks rentepercentage',
+            'years' => 'Jaren',
+        ],
+        'labels' => [
+            'years_too_long' => 'Voer maximaal 100 jaar in',
+            'final_balance' => 'Eindsaldo',
+            'interest_earned' => 'Verdiende rente',
+            'of_balance' => 'Dit is :percent van het eindsaldo',
+            'total_contributions' => 'Totale stortingen',
+            'effective_rate' => 'Effectief jaarrendement',
+            'effective_rate_hint' => 'Rente inclusief samengestelde rente',
+            'principal' => 'Startbedrag',
+            'contributions' => 'Maandelijkse stortingen',
+            'interest' => 'Rente',
+            'note' => 'Stortingen worden aan het einde van elke maand toegevoegd. Belastingen, kosten en inflatie zijn niet meegerekend.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Spaardoel berekenen',
+        'title' => 'Spaardoel berekenen - Hoeveel moet ik per maand sparen?',
+        'description' => 'Bereken hoeveel je per maand moet sparen om vóór een bepaalde datum je spaardoel te halen, rekening houdend met wat je al hebt gespaard en de rente die dit oplevert.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt de maandelijkse inleg berekend?',
+                'answer' => 'Je huidige spaargeld groeit met rente tot de einddatum. De rekentool zoekt de vaste maandelijkse inleg die de rest van het doel dekt, inclusief de rente die deze stortingen opbrengen.',
+            ],
+            [
+                'question' => 'Wat als ik geen rente krijg?',
+                'answer' => 'Vul 0% in. De maandelijkse inleg is dan het nog benodigde bedrag gedeeld door het aantal maanden.',
+            ],
+            [
+                'question' => 'Waarom is de maandelijkse inleg 0?',
+                'answer' => 'Je huidige spaargeld haalt het doel met de rente die het oplevert op eigen kracht, dus er zijn geen stortingen nodig.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Spaardoel',
+            'current' => 'Huidig spaargeld',
+            'rate' => 'Jaarlijkse rente',
+            'years' => 'Aantal jaren om het doel te bereiken',
+        ],
+        'labels' => [
+            'years_required' => 'Vul minimaal 1 jaar in',
+            'years_too_long' => 'Vul maximaal 100 jaar in',
+            'monthly_deposit' => 'Maandelijkse inleg',
+            'for_months' => 'Gedurende :count maanden',
+            'total_deposits' => 'Totale stortingen',
+            'interest_earned' => 'Ontvangen rente',
+            'final_balance' => 'Eindsaldo',
+            'reached_without_deposits' => 'Je huidige spaargeld haalt het doel op eigen kracht',
+            'current' => 'Huidig spaargeld',
+            'deposits' => 'Maandelijkse stortingen',
+            'interest' => 'Rente',
+            'note' => 'De rente wordt maandelijks samengesteld en stortingen vinden plaats aan het einde van elke maand.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI-calculator',
+        'title' => 'ROI-calculator - Rendement op investering & geannualiseerde ROI',
+        'description' => 'Bereken het rendement op investering, de winst of het verlies en de geannualiseerde ROI op basis van het geïnvesteerde bedrag, het terugontvangen bedrag en de looptijd.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt ROI berekend?',
+                'answer' => 'ROI = (terugontvangen bedrag − geïnvesteerd bedrag) ÷ geïnvesteerd bedrag. Een investering van 10.000 die 15.000 oplevert, heeft een ROI van 50%.',
+            ],
+            [
+                'question' => 'Wat is geannualiseerde ROI?',
+                'answer' => 'Het jaarlijkse groeipercentage dat hetzelfde resultaat geeft, ook wel CAGR genoemd: (terugontvangen ÷ geïnvesteerd)^(1 ÷ jaren) − 1. Zo kun je investeringen met verschillende looptijden vergelijken.',
+            ],
+            [
+                'question' => 'Kan ROI negatief zijn?',
+                'answer' => 'Ja. Als je minder terugkrijgt dan je hebt ingelegd, is de ROI negatief en laat die zien welk deel je bent kwijtgeraakt.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Geïnvesteerd bedrag',
+            'returned' => 'Terugontvangen bedrag',
+            'years' => 'Aantal jaren aangehouden',
+        ],
+        'labels' => [
+            'invested_required' => 'Vul het geïnvesteerde bedrag in',
+            'roi' => 'ROI',
+            'gain' => 'Winst',
+            'annualized_roi' => 'Geannualiseerde ROI',
+            'annualized_hint' => 'Vul het aantal jaren in om dit te zien',
+            'multiple' => 'Vermogensmultiple',
+            'returned' => 'Terugontvangen bedrag',
+            'invested' => 'Geïnvesteerd bedrag',
         ],
     ],
 ];

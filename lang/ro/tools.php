@@ -1581,8 +1581,14 @@ return [
         'title' => 'Convertor valutar: USD, EUR, GBP, JPY, VND și 60 de monede',
         'description' => 'Convertește bani între 60 de monede ale lumii, inclusiv dolarul american, euro, lira sterlină, yenul și dongul vietnamez, cu cursuri actualizate zilnic.',
         'faq' => [
-            ['question' => 'Cât de des sunt actualizate cursurile de schimb?', 'answer' => 'O dată pe zi. Sunt cursuri medii de piață, între prețul de cumpărare și cel de vânzare, așa că banca sau cardul tău pot aplica un curs puțin diferit.'],
-            ['question' => 'Pot distribui o conversie?', 'answer' => 'Da. Adresa paginii păstrează suma și monedele, așa că o poți salva la favorite sau trimite linkul.'],
+            [
+                'question' => 'Cât de des sunt actualizate cursurile de schimb?',
+                'answer' => 'O dată pe zi. Sunt cursuri medii de piață, între prețul de cumpărare și cel de vânzare, așa că banca sau cardul tău pot aplica un curs puțin diferit.',
+            ],
+            [
+                'question' => 'Pot distribui o conversie?',
+                'answer' => 'Da. Adresa paginii păstrează suma și monedele, așa că o poți salva la favorite sau trimite linkul.',
+            ],
         ],
         'labels' => [
             'amount' => 'Sumă',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Profit',
             'margin' => 'Marjă',
             'markup' => 'Adaos',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Calculator de credit',
+        'title' => 'Calculator de credit - Rată lunară, dobândă și durata de rambursare',
+        'description' => 'Calculează rata lunară, dobânda totală și costul total al unui credit și vezi cum plățile suplimentare îl scurtează.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează rata lunară?',
+                'answer' => 'Se folosește formula standard de amortizare: rată = P × r ÷ (1 − (1 + r)^−n), unde P este suma creditului, r dobânda lunară (dobânda anuală ÷ 12), iar n numărul de luni.',
+            ],
+            [
+                'question' => 'Ce efect are o plată lunară suplimentară?',
+                'answer' => 'Fiecare sumă suplimentară merge direct în principal, deci se acumulează mai puțină dobândă în fiecare lună. Creditul se termină mai devreme și costă mai puțin în total.',
+            ],
+            [
+                'question' => 'Include comisioane, asigurări sau taxe?',
+                'answer' => 'Nu. Include doar principalul și dobânda la o rată fixă. Adaugă separat eventualele comisioane, asigurări sau impozite pe proprietate.',
+            ],
+            [
+                'question' => 'Ce se întâmplă dacă dobânda este 0%?',
+                'answer' => 'Suma creditului se împarte pur și simplu la numărul de luni și nu se percepe dobândă.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Suma creditului',
+            'rate' => 'Dobânda anuală',
+            'term_years' => 'Durata creditului (ani)',
+            'term_months' => 'Durata creditului (luni)',
+            'extra' => 'Plată lunară suplimentară',
+        ],
+        'labels' => [
+            'term_required' => 'Introdu o durată a creditului de cel puțin 1 lună',
+            'term_too_long' => 'Durata creditului poate fi de maximum 100 de ani',
+            'monthly_payment' => 'Rata lunară',
+            'includes_extra' => 'Include :amount suplimentar',
+            'total_interest' => 'Dobânda totală',
+            'of_total' => 'Reprezintă :percent din totalul plătit',
+            'interest_saved' => 'Cu :amount mai puțină dobândă',
+            'total_paid' => 'Total plătit',
+            'payoff_time' => 'Durata de rambursare',
+            'payments' => ':count rate lunare',
+            'time_saved' => 'Cu :time mai devreme',
+            'principal' => 'Suma creditului',
+            'interest' => 'Dobândă',
+            'note' => 'Presupune o dobândă fixă, plăți lunare și fără comisioane.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Calculator de credit ipotecar',
+        'title' => 'Calculator de credit ipotecar - Rată lunară cu taxe și asigurare',
+        'description' => 'Calculează rata lunară a creditului ipotecar pe baza prețului locuinței, avansului, dobânzii și duratei, inclusiv impozitul pe proprietate, asigurarea și cheltuielile de asociație.',
+        'faq' => [
+            [
+                'question' => 'Ce include rata lunară?',
+                'answer' => 'Principalul și dobânda creditului, plus o douăsprezecime din impozitul anual pe proprietate și din asigurarea locuinței, plus eventualele cheltuieli lunare de asociație.',
+            ],
+            [
+                'question' => 'Cât avans îmi trebuie?',
+                'answer' => 'Depinde de creditor și de tipul creditului. 20% este frecvent, deoarece de obicei evită asigurarea ipotecară privată (PMI), dar multe credite acceptă mai puțin.',
+            ],
+            [
+                'question' => 'Este inclusă asigurarea PMI?',
+                'answer' => 'Nu. Dacă avansul este sub 20%, creditorul poate adăuga PMI. Adaugă costul anual al acesteia în câmpul pentru asigurarea locuinței ca să o incluzi.',
+            ],
+            [
+                'question' => 'Funcționează pentru credite ipotecare cu dobândă variabilă?',
+                'answer' => 'Presupune o rată fixă pe toată durata creditului. Pentru un credit ipotecar cu dobândă variabilă, arată rata lunară doar pentru dobânda curentă.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prețul locuinței',
+            'down_payment' => 'Avans',
+            'rate' => 'Rata anuală a dobânzii',
+            'term_years' => 'Durata creditului (ani)',
+            'property_tax' => 'Impozit pe proprietate pe an',
+            'insurance' => 'Asigurarea locuinței pe an',
+            'hoa' => 'Taxa de asociație pe lună',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Avansul poate fi cel mult 100%',
+            'term_required' => 'Introdu o durată a creditului de cel puțin 1 an',
+            'monthly_payment' => 'Rata lunară',
+            'principal_interest' => 'Capital și dobândă',
+            'of_payment' => ':percent din rată',
+            'loan_amount' => 'Suma creditului',
+            'down_payment_amount' => 'Avans de :amount',
+            'total_interest' => 'Dobânda totală',
+            'over_term' => 'Pe parcursul a :count rate lunare',
+            'property_tax' => 'Impozit pe proprietate',
+            'insurance' => 'Asigurarea locuinței',
+            'hoa' => 'Taxa de asociație',
+            'taxes_fees' => 'Impozite, asigurare și asociație',
+            'note' => 'Presupune o rată fixă a dobânzii. Asigurarea PMI și costurile de închidere nu sunt incluse.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calculator de dobândă compusă',
+        'title' => 'Calculator de dobândă compusă - economii și creșterea investițiilor',
+        'description' => 'Vezi cum cresc o sumă inițială și contribuțiile lunare prin dobândă compusă, capitalizată anual, trimestrial, lunar sau zilnic.',
+        'faq' => [
+            [
+                'question' => 'Ce este dobânda compusă?',
+                'answer' => 'Dobânda care se adaugă la sold și apoi produce la rândul ei dobândă. În timp, dobânda la dobândă crește mai repede decât depunerile.',
+            ],
+            [
+                'question' => 'Ce schimbă frecvența capitalizării?',
+                'answer' => 'Cât de des se adaugă dobânda. Cu cât se adaugă mai des, cu atât câștigi mai mult la aceeași rată: 7% capitalizat lunar înseamnă o dobândă efectivă de 7,23% pe an.',
+            ],
+            [
+                'question' => 'Când se adaugă contribuțiile?',
+                'answer' => 'La sfârșitul fiecărei luni. Fiecare contribuție produce apoi dobândă pentru lunile rămase.',
+            ],
+            [
+                'question' => 'Include impozitele sau inflația?',
+                'answer' => 'Nu. Rezultatul este soldul înainte de impozite, comisioane și inflație.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Suma inițială',
+            'contribution' => 'Contribuție lunară',
+            'rate' => 'Rata anuală a dobânzii',
+            'years' => 'Ani',
+        ],
+        'labels' => [
+            'years_too_long' => 'Introdu cel mult 100 de ani',
+            'final_balance' => 'Sold final',
+            'interest_earned' => 'Dobândă câștigată',
+            'of_balance' => ':percent din soldul final',
+            'total_contributions' => 'Total contribuții',
+            'effective_rate' => 'Rata anuală efectivă',
+            'effective_rate_hint' => 'Rata cu dobânda compusă inclusă',
+            'principal' => 'Suma inițială',
+            'contributions' => 'Contribuții lunare',
+            'interest' => 'Dobândă',
+            'note' => 'Contribuțiile se adaugă la sfârșitul fiecărei luni. Impozitele, comisioanele și inflația nu sunt incluse.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Calculator pentru obiectiv de economisire',
+        'title' => 'Calculator pentru obiectiv de economisire - Cât să economisești în fiecare lună',
+        'description' => 'Află cât trebuie să economisești lunar pentru a atinge un obiectiv de economisire până la un termen limită, ținând cont de ce ai deja și de dobânda obținută.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează depunerea lunară?',
+                'answer' => 'Economiile tale actuale cresc cu dobândă până la termenul limită. Calculatorul găsește depunerea lunară egală care acoperă restul obiectivului, inclusiv dobânda adusă de aceste depuneri.',
+            ],
+            [
+                'question' => 'Ce fac dacă nu am dobândă?',
+                'answer' => 'Introdu 0%. Depunerea lunară este atunci suma necesară în continuare împărțită la numărul de luni.',
+            ],
+            [
+                'question' => 'De ce este depunerea lunară 0?',
+                'answer' => 'Economiile tale actuale ating obiectivul singure, datorită dobânzii obținute, deci nu sunt necesare depuneri.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Obiectiv de economisire',
+            'current' => 'Economii actuale',
+            'rate' => 'Rata anuală a dobânzii',
+            'years' => 'Ani pentru atingerea obiectivului',
+        ],
+        'labels' => [
+            'years_required' => 'Introdu cel puțin 1 an',
+            'years_too_long' => 'Introdu cel mult 100 de ani',
+            'monthly_deposit' => 'Depunere lunară',
+            'for_months' => 'Pentru :count luni',
+            'total_deposits' => 'Total depuneri',
+            'interest_earned' => 'Dobândă obținută',
+            'final_balance' => 'Sold final',
+            'reached_without_deposits' => 'Economiile tale actuale ating obiectivul singure',
+            'current' => 'Economii actuale',
+            'deposits' => 'Depuneri lunare',
+            'interest' => 'Dobândă',
+            'note' => 'Dobânda este capitalizată lunar, iar depunerile se fac la sfârșitul fiecărei luni.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Calculator ROI',
+        'title' => 'Calculator ROI - Rentabilitatea investiției și ROI anualizat',
+        'description' => 'Calculează rentabilitatea investiției, câștigul sau pierderea și ROI-ul anualizat pornind de la suma investită, suma recuperată și perioada de deținere.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează ROI?',
+                'answer' => 'ROI = (suma recuperată − suma investită) ÷ suma investită. O investiție de 10.000 care aduce 15.000 are un ROI de 50%.',
+            ],
+            [
+                'question' => 'Ce este ROI-ul anualizat?',
+                'answer' => 'Rata anuală de creștere care dă același rezultat, numită și CAGR: (recuperat ÷ investit)^(1 ÷ ani) − 1. Îți permite să compari investiții deținute pe perioade diferite.',
+            ],
+            [
+                'question' => 'Poate fi ROI negativ?',
+                'answer' => 'Da. Dacă recuperezi mai puțin decât ai investit, ROI-ul este negativ și arată procentul pierdut.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Suma investită',
+            'returned' => 'Suma recuperată',
+            'years' => 'Ani de deținere',
+        ],
+        'labels' => [
+            'invested_required' => 'Introdu suma investită',
+            'roi' => 'ROI',
+            'gain' => 'Câștig',
+            'annualized_roi' => 'ROI anualizat',
+            'annualized_hint' => 'Introdu anii de deținere pentru a-l vedea',
+            'multiple' => 'Multiplu al banilor',
+            'returned' => 'Suma recuperată',
+            'invested' => 'Suma investită',
         ],
     ],
 ];

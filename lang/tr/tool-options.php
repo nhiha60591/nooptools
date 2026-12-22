@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banka',
 
+    'term_unit' => 'Kredi vadesi birimi',
+
+    'compounding' => 'Bileşik faiz hesaplama sıklığı',
+
     'account' => 'Hesap numarası',
 
     'amount' => 'Tutar (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Havale açıklaması',
 
     'tolerance' => 'Renk toleransı',
+
     'choices' => [
         'ai' => 'Yapay zekâ (fotoğraflar)',
         'solid' => 'Düz arka plan (logolar)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Daire',
         'static' => 'Statik',
         'dynamic' => 'Dinamik',
+        'years' => 'Yıl',
+        'months' => 'Ay',
+        'annually' => 'Yıllık',
+        'quarterly' => 'Üç aylık',
+        'monthly' => 'Aylık',
+        'daily' => 'Günlük',
     ],
 ];

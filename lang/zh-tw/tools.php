@@ -1581,8 +1581,14 @@ return [
         'title' => '貨幣換算器：USD、EUR、GBP、JPY、VND 等 60 種貨幣',
         'description' => '在 60 種世界貨幣之間換算金額，包括美元、歐元、英鎊、日圓和越南盾，匯率每日更新。',
         'faq' => [
-            ['question' => '匯率多久更新一次？', 'answer' => '每天一次。這是買入價和賣出價之間的中間價，銀行或信用卡實際使用的匯率可能略有不同。'],
-            ['question' => '可以分享換算結果嗎？', 'answer' => '可以。頁面網址會保存金額和貨幣，你可以加入書籤或把連結傳給別人。'],
+            [
+                'question' => '匯率多久更新一次？',
+                'answer' => '每天一次。這是買入價和賣出價之間的中間價，銀行或信用卡實際使用的匯率可能略有不同。',
+            ],
+            [
+                'question' => '可以分享換算結果嗎？',
+                'answer' => '可以。頁面網址會保存金額和貨幣，你可以加入書籤或把連結傳給別人。',
+            ],
         ],
         'labels' => [
             'amount' => '金額',
@@ -1779,6 +1785,220 @@ return [
             'profit' => '利潤',
             'margin' => '毛利率',
             'markup' => '加成率',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => '貸款計算機',
+        'title' => '貸款計算機 - 每月還款額、利息與還清時間',
+        'description' => '計算貸款的每月還款額、總利息與總成本，並了解額外還款如何縮短還款期。',
+        'faq' => [
+            [
+                'question' => '每月還款額是怎麼計算的？',
+                'answer' => '採用標準的本息攤還公式：還款額 = P × r ÷ (1 − (1 + r)^−n)，其中 P 為貸款金額，r 為月利率（年利率 ÷ 12），n 為還款月數。',
+            ],
+            [
+                'question' => '每月額外還款有什麼作用？',
+                'answer' => '額外還的每一筆錢都會直接用來償還本金，因此每個月累積的利息會減少，貸款能更早還清，總成本也更低。',
+            ],
+            [
+                'question' => '是否包含手續費、保險或稅金？',
+                'answer' => '不包含。本計算機僅計算固定利率下的本金與利息。貸款手續費、保險或房屋稅請另行加上。',
+            ],
+            [
+                'question' => '如果利率是 0% 呢？',
+                'answer' => '貸款金額會直接除以月數，且不收取任何利息。',
+            ],
+        ],
+        'fields' => [
+            'amount' => '貸款金額',
+            'rate' => '年利率',
+            'term_years' => '貸款期間（年）',
+            'term_months' => '貸款期間（月）',
+            'extra' => '每月額外還款',
+        ],
+        'labels' => [
+            'term_required' => '請輸入至少 1 個月的貸款期間',
+            'term_too_long' => '貸款期間最長為 100 年',
+            'monthly_payment' => '每月還款額',
+            'includes_extra' => '含額外還款 :amount',
+            'total_interest' => '總利息',
+            'of_total' => '佔總還款額的 :percent',
+            'interest_saved' => '少付 :amount 利息',
+            'total_paid' => '總還款額',
+            'payoff_time' => '還清時間',
+            'payments' => '共 :count 期月付款',
+            'time_saved' => '提早 :time',
+            'principal' => '貸款金額',
+            'interest' => '利息',
+            'note' => '假設利率固定、按月還款且無任何費用。',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => '房貸計算機',
+        'title' => '房貸計算機 - 含稅金與保險的每月還款額',
+        'description' => '根據房價、頭期款、利率與貸款期間計算每月房貸還款額，並納入房屋稅、保險與社區管理費。',
+        'faq' => [
+            [
+                'question' => '每月還款額包含哪些項目？',
+                'answer' => '包含貸款的本金與利息，加上每年房屋稅與房屋保險的十二分之一，以及每月的社區管理費（如有）。',
+            ],
+            [
+                'question' => '我需要準備多少頭期款？',
+                'answer' => '視貸款機構與貸款類型而定。20% 是常見的比例，因為通常可免付私人房貸保險（PMI），但許多貸款接受較低的頭期款。',
+            ],
+            [
+                'question' => '有包含 PMI 嗎？',
+                'answer' => '沒有。若頭期款低於 20%，貸款機構可能會加收 PMI。請將其年費加到房屋保險欄位中即可計入。',
+            ],
+            [
+                'question' => '可以用於機動利率房貸嗎？',
+                'answer' => '假設整個貸款期間利率固定。若是浮動利率房貸，則只會顯示目前利率下的月付金。',
+            ],
+        ],
+        'fields' => [
+            'price' => '房屋價格',
+            'down_payment' => '頭期款',
+            'rate' => '年利率',
+            'term_years' => '貸款年限（年）',
+            'property_tax' => '每年房屋稅',
+            'insurance' => '每年住宅保險費',
+            'hoa' => '每月管理費',
+        ],
+        'labels' => [
+            'down_payment_too_high' => '頭期款最多為 100%',
+            'term_required' => '請輸入至少 1 年的貸款年限',
+            'monthly_payment' => '每月還款金額',
+            'principal_interest' => '本金與利息',
+            'of_payment' => '占還款金額的 :percent',
+            'loan_amount' => '貸款金額',
+            'down_payment_amount' => '頭期款 :amount',
+            'total_interest' => '利息總額',
+            'over_term' => '共 :count 期月付金',
+            'property_tax' => '房屋稅',
+            'insurance' => '住宅保險',
+            'hoa' => '管理費',
+            'taxes_fees' => '稅金、保險與管理費',
+            'note' => '假設利率固定，不含房貸保險 (PMI) 與交易費用。',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => '複利計算機',
+        'title' => '複利計算機 - 儲蓄與投資成長試算',
+        'description' => '看看起始本金與每月投入的金額如何透過複利成長，可選擇每年、每季、每月或每日複利。',
+        'faq' => [
+            [
+                'question' => '什麼是複利？',
+                'answer' => '利息會加入本金餘額，之後這筆利息本身也會再產生利息。時間一長，利滾利的成長速度會超過存入的金額。',
+            ],
+            [
+                'question' => '複利頻率會造成什麼差異？',
+                'answer' => '指利息加入本金的頻率。頻率越高，在相同利率下賺得越多：年利率 7% 按月複利，實際年報酬率為 7.23%。',
+            ],
+            [
+                'question' => '投入金額是在何時加入？',
+                'answer' => '在每個月底加入。之後每筆投入的金額會在剩餘的月份中持續產生利息。',
+            ],
+            [
+                'question' => '是否包含稅金或通貨膨脹？',
+                'answer' => '不包含。結果為扣除稅金、手續費與通貨膨脹之前的餘額。',
+            ],
+        ],
+        'fields' => [
+            'principal' => '起始金額',
+            'contribution' => '每月投入金額',
+            'rate' => '年利率',
+            'years' => '年數',
+        ],
+        'labels' => [
+            'years_too_long' => '最多請輸入 100 年',
+            'final_balance' => '最終餘額',
+            'interest_earned' => '累積利息',
+            'of_balance' => '占最終餘額的 :percent',
+            'total_contributions' => '總存入金額',
+            'effective_rate' => '有效年利率',
+            'effective_rate_hint' => '已計入複利的利率',
+            'principal' => '起始金額',
+            'contributions' => '每月存入金額',
+            'interest' => '利息',
+            'note' => '存款於每月月底存入,不含稅金、手續費及通貨膨脹。',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => '儲蓄目標計算機',
+        'title' => '儲蓄目標計算機 - 每月要存多少錢',
+        'description' => '計算在期限內達成儲蓄目標,每月需要存多少錢,並納入目前已有的存款及其所產生的利息。',
+        'faq' => [
+            [
+                'question' => '每月存款金額是怎麼計算的?',
+                'answer' => '您目前的存款會隨利息成長至期限為止。計算機會找出能補足其餘目標的每月固定存款金額,並包含這些存款所產生的利息。',
+            ],
+            [
+                'question' => '如果沒有利息怎麼辦?',
+                'answer' => '請輸入 0%。此時每月存款金額就是尚需金額除以月數。',
+            ],
+            [
+                'question' => '為什麼每月存款金額是 0?',
+                'answer' => '您目前的存款加上所產生的利息,本身就能達成目標,因此不需要再存款。',
+            ],
+        ],
+        'fields' => [
+            'goal' => '儲蓄目標',
+            'current' => '目前存款',
+            'rate' => '年利率',
+            'years' => '達成目標的年數',
+        ],
+        'labels' => [
+            'years_required' => '請至少輸入 1 年',
+            'years_too_long' => '請最多輸入 100 年',
+            'monthly_deposit' => '每月存款',
+            'for_months' => '共 :count 個月',
+            'total_deposits' => '總存款',
+            'interest_earned' => '賺得利息',
+            'final_balance' => '最終餘額',
+            'reached_without_deposits' => '您目前的存款本身就能達成目標',
+            'current' => '目前存款',
+            'deposits' => '每月存款',
+            'interest' => '利息',
+            'note' => '利息按月複利計算,存款於每月月底存入。',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => '投資報酬率計算機',
+        'title' => '投資報酬率計算機 - ROI 與年化報酬率',
+        'description' => '根據投入金額、回收金額與持有時間,計算投資報酬率、損益及年化投資報酬率。',
+        'faq' => [
+            [
+                'question' => '投資報酬率是怎麼計算的?',
+                'answer' => '投資報酬率 = (回收金額 − 投入金額) ÷ 投入金額。投入 10,000 並回收 15,000,投資報酬率為 50%。',
+            ],
+            [
+                'question' => '什麼是年化投資報酬率?',
+                'answer' => '能得到相同結果的每年成長率,也稱為 CAGR:(回收金額 ÷ 投入金額)^(1 ÷ 年數) − 1。可用來比較持有時間長短不同的投資。',
+            ],
+            [
+                'question' => '投資報酬率(ROI)可以是負數嗎?',
+                'answer' => '可以。如果收回的金額少於投入的金額,ROI 就會是負數,顯示的是虧損的比例。',
+            ],
+        ],
+        'fields' => [
+            'invested' => '投入金額',
+            'returned' => '回收金額',
+            'years' => '持有年數',
+        ],
+        'labels' => [
+            'invested_required' => '請輸入投入金額',
+            'roi' => 'ROI',
+            'gain' => '獲利',
+            'annualized_roi' => '年化 ROI',
+            'annualized_hint' => '輸入持有年數即可查看',
+            'multiple' => '資金倍數',
+            'returned' => '回收金額',
+            'invested' => '投入金額',
         ],
     ],
 ];

@@ -1581,8 +1581,14 @@ return [
         'title' => 'Valyuta konvertori: USD, EUR, GBP, JPY, VND va 60 valyuta',
         'description' => 'AQSH dollari, yevro, funt, iyena va Vyetnam dongi kabi dunyoning 60 ta valyutasi orasida pulni har kuni yangilanadigan kurslar bilan almashtiring.',
         'faq' => [
-            ['question' => 'Valyuta kurslari qanchalik tez-tez yangilanadi?', 'answer' => 'Kuniga bir marta. Bular sotib olish va sotish narxi o‘rtasidagi o‘rtacha bozor kurslari, shuning uchun bankingiz yoki kartangiz biroz boshqacha kurs qo‘llashi mumkin.'],
-            ['question' => 'Hisobni ulashsam bo‘ladimi?', 'answer' => 'Ha. Sahifa manzili summa va valyutalarni saqlaydi, shuning uchun uni xatcho‘pga qo‘shishingiz yoki havolani yuborishingiz mumkin.'],
+            [
+                'question' => 'Valyuta kurslari qanchalik tez-tez yangilanadi?',
+                'answer' => 'Kuniga bir marta. Bular sotib olish va sotish narxi o‘rtasidagi o‘rtacha bozor kurslari, shuning uchun bankingiz yoki kartangiz biroz boshqacha kurs qo‘llashi mumkin.',
+            ],
+            [
+                'question' => 'Hisobni ulashsam bo‘ladimi?',
+                'answer' => 'Ha. Sahifa manzili summa va valyutalarni saqlaydi, shuning uchun uni xatcho‘pga qo‘shishingiz yoki havolani yuborishingiz mumkin.',
+            ],
         ],
         'labels' => [
             'amount' => 'Summa',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Foyda',
             'margin' => 'Marja',
             'markup' => 'Ustama',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kredit kalkulyatori',
+        'title' => 'Kredit kalkulyatori - oylik to\'lov, foiz va so\'ndirish muddati',
+        'description' => 'Kreditning oylik to\'lovi, umumiy foizi va umumiy narxini hisoblang hamda qo\'shimcha to\'lovlar uni qanchalik qisqartirishini ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'Oylik to\'lov qanday hisoblanadi?',
+                'answer' => 'U standart amortizatsiya formulasidan foydalanadi: to\'lov = P × r ÷ (1 − (1 + r)^−n), bunda P – kredit summasi, r – oylik stavka (yillik stavka ÷ 12), n – oylar soni.',
+            ],
+            [
+                'question' => 'Qo\'shimcha oylik to\'lov nima beradi?',
+                'answer' => 'Har bir qo\'shimcha summa to\'g\'ridan-to\'g\'ri asosiy qarzga ketadi, shuning uchun har oy kamroq foiz hisoblanadi. Kredit erta tugaydi va umumiy qiymati kamayadi.',
+            ],
+            [
+                'question' => 'Unga komissiyalar, sug\'urta yoki soliqlar kiradimi?',
+                'answer' => 'Yo\'q. U belgilangan stavkadagi asosiy qarz va foizni qamrab oladi. Kredit komissiyalari, sug\'urta yoki mol-mulk soliqlarini alohida qo\'shing.',
+            ],
+            [
+                'question' => 'Foiz stavkasi 0% bo\'lsa-chi?',
+                'answer' => 'Kredit summasi shunchaki oylar soniga bo\'linadi va hech qanday foiz hisoblanmaydi.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kredit summasi',
+            'rate' => 'Yillik foiz stavkasi',
+            'term_years' => 'Kredit muddati (yil)',
+            'term_months' => 'Kredit muddati (oy)',
+            'extra' => 'Qo\'shimcha oylik to\'lov',
+        ],
+        'labels' => [
+            'term_required' => 'Kredit muddatini kamida 1 oy kiriting',
+            'term_too_long' => 'Kredit muddati ko\'pi bilan 100 yil bo\'lishi mumkin',
+            'monthly_payment' => 'Oylik to\'lov',
+            'includes_extra' => 'Shundan :amount qo\'shimcha',
+            'total_interest' => 'Umumiy foiz',
+            'of_total' => 'Jami to\'lovning :percent qismi',
+            'interest_saved' => 'Foiz :amount kam',
+            'total_paid' => 'Jami to\'langan summa',
+            'payoff_time' => 'So\'ndirish muddati',
+            'payments' => ':count ta oylik to\'lov',
+            'time_saved' => ':time erta',
+            'principal' => 'Kredit summasi',
+            'interest' => 'Foiz',
+            'note' => 'Belgilangan foiz stavkasi, oylik to\'lovlar va komissiyalar yo\'qligi nazarda tutilgan.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Ipoteka kalkulyatori',
+        'title' => 'Ipoteka kalkulyatori - soliq va sug\'urta bilan oylik to\'lov',
+        'description' => 'Uy narxi, dastlabki badal, stavka va muddatdan kelib chiqib oylik ipoteka to\'lovingizni hisoblang, mol-mulk solig\'i, sug\'urta va HOA badallari bilan birga.',
+        'faq' => [
+            [
+                'question' => 'Oylik to\'lovga nimalar kiradi?',
+                'answer' => 'Kreditning asosiy qarzi va foizi, shuningdek yillik mol-mulk solig\'i va uy sug\'urtasining o\'n ikkidan bir qismi hamda mavjud oylik HOA badallari.',
+            ],
+            [
+                'question' => 'Qancha dastlabki badal kerak?',
+                'answer' => 'Bu kreditor va kredit turiga bog\'liq. 20% keng tarqalgan, chunki odatda xususiy ipoteka sug\'urtasi (PMI) talab etilmaydi, lekin ko\'p kreditlar kamroq badalni ham qabul qiladi.',
+            ],
+            [
+                'question' => 'PMI kiradimi?',
+                'answer' => 'Yo\'q. Dastlabki badal 20% dan kam bo\'lsa, kreditor PMI qo\'shishi mumkin. Uni kiritish uchun yillik narxini uy sug\'urtasi maydoniga qo\'shing.',
+            ],
+            [
+                'question' => 'U o\'zgaruvchan stavkali ipotekalar uchun ishlaydimi?',
+                'answer' => 'U butun muddat davomida qat\'iy foiz stavkasini nazarda tutadi. O\'zgaruvchan stavkali ipoteka uchun faqat joriy stavka bo\'yicha to\'lovni ko\'rsatadi.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Uy narxi',
+            'down_payment' => 'Dastlabki badal',
+            'rate' => 'Yillik foiz stavkasi',
+            'term_years' => 'Kredit muddati (yil)',
+            'property_tax' => 'Yillik ko\'chmas mulk solig\'i',
+            'insurance' => 'Yillik uy sug\'urtasi',
+            'hoa' => 'Oylik HOA to\'lovlari',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Dastlabki badal ko\'pi bilan 100% bo\'lishi mumkin',
+            'term_required' => 'Kredit muddatini kamida 1 yil kiriting',
+            'monthly_payment' => 'Oylik to\'lov',
+            'principal_interest' => 'Asosiy qarz va foiz',
+            'of_payment' => 'To\'lovning :percent qismi',
+            'loan_amount' => 'Kredit summasi',
+            'down_payment_amount' => 'Dastlabki badal: :amount',
+            'total_interest' => 'Jami foiz',
+            'over_term' => 'Jami :count ta oylik to\'lov bo\'yicha',
+            'property_tax' => 'Ko\'chmas mulk solig\'i',
+            'insurance' => 'Uy sug\'urtasi',
+            'hoa' => 'HOA to\'lovlari',
+            'taxes_fees' => 'Soliqlar, sug\'urta va HOA',
+            'note' => 'Foiz stavkasi qat\'iy deb hisoblanadi. PMI va bitim xarajatlari kiritilmagan.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Murakkab foiz kalkulyatori',
+        'title' => 'Murakkab foiz kalkulyatori - jamg\'arma va investitsiya o\'sishi',
+        'description' => 'Boshlang\'ich summa va oylik badallar murakkab foiz bilan qanday o\'sishini ko\'ring: yillik, choraklik, oylik yoki kunlik hisoblash bilan.',
+        'faq' => [
+            [
+                'question' => 'Murakkab foiz nima?',
+                'answer' => 'Hisobingizdagi qoldiqqa qo\'shiladigan va keyin o\'zi ham foiz keltiradigan foiz. Vaqt o\'tishi bilan foizga foiz omonatlarga qaraganda tezroq o\'sadi.',
+            ],
+            [
+                'question' => 'Hisoblash chastotasi nimani o\'zgartiradi?',
+                'answer' => 'Foiz qanchalik tez-tez qo\'shilishini. U qancha tez-tez qo\'shilsa, bir xil stavkada shuncha ko\'p daromad olasiz: oylik hisoblanadigan 7% yiliga samarali 7,23% bo\'ladi.',
+            ],
+            [
+                'question' => 'Badallar qachon qo\'shiladi?',
+                'answer' => 'Har oyning oxirida. Keyin har bir badal qolgan oylar uchun foiz keltiradi.',
+            ],
+            [
+                'question' => 'Soliqlar yoki inflyatsiya hisobga olinadimi?',
+                'answer' => 'Yo\'q. Natija soliqlar, komissiyalar va inflyatsiyadan oldingi qoldiqdir.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Boshlang\'ich summa',
+            'contribution' => 'Oylik badal',
+            'rate' => 'Yillik foiz stavkasi',
+            'years' => 'Yillar',
+        ],
+        'labels' => [
+            'years_too_long' => 'Ko\'pi bilan 100 yil kiriting',
+            'final_balance' => 'Yakuniy qoldiq',
+            'interest_earned' => 'Olingan foiz',
+            'of_balance' => 'yakuniy balansning :percent qismi',
+            'total_contributions' => 'Jami badallar',
+            'effective_rate' => 'Samarali yillik foiz stavkasi',
+            'effective_rate_hint' => 'Murakkab foiz hisobga olingan stavka',
+            'principal' => 'Boshlang\'ich summa',
+            'contributions' => 'Oylik badallar',
+            'interest' => 'Foiz',
+            'note' => 'Badallar har oyning oxirida qo\'shiladi. Soliqlar, to\'lovlar va inflyatsiya hisobga olinmaydi.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Jamg\'arma maqsadi kalkulyatori',
+        'title' => 'Jamg\'arma maqsadi kalkulyatori - har oy qancha jamg\'arish kerak',
+        'description' => 'Muddatga qadar jamg\'arma maqsadiga erishish uchun har oy qancha jamg\'arish kerakligini toping. Mavjud mablag\' va u keltiradigan foiz ham hisobga olinadi.',
+        'faq' => [
+            [
+                'question' => 'Oylik badal qanday hisoblanadi?',
+                'answer' => 'Mavjud jamg\'armangiz muddatgacha foiz bilan o\'sadi. Kalkulyator maqsadning qolgan qismini, shu badallar keltiradigan foizni ham hisobga olgan holda, qoplaydigan teng oylik badalni topadi.',
+            ],
+            [
+                'question' => 'Agar foiz bo\'lmasa-chi?',
+                'answer' => '0% kiriting. Unda oylik badal hali kerak bo\'lgan summani oylar soniga bo\'lganga teng bo\'ladi.',
+            ],
+            [
+                'question' => 'Nega oylik badal 0 chiqdi?',
+                'answer' => 'Mavjud jamg\'armangiz o\'zi keltiradigan foiz bilan maqsadga yetadi, shuning uchun badallar kerak emas.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Jamg\'arma maqsadi',
+            'current' => 'Mavjud jamg\'arma',
+            'rate' => 'Yillik foiz stavkasi',
+            'years' => 'Maqsadga erishish uchun yillar soni',
+        ],
+        'labels' => [
+            'years_required' => 'Kamida 1 yil kiriting',
+            'years_too_long' => 'Ko\'pi bilan 100 yil kiriting',
+            'monthly_deposit' => 'Oylik badal',
+            'for_months' => 'Oylar soni: :count',
+            'total_deposits' => 'Jami badallar',
+            'interest_earned' => 'Olingan foiz',
+            'final_balance' => 'Yakuniy balans',
+            'reached_without_deposits' => 'Mavjud jamg\'armangiz o\'zi maqsadga yetadi',
+            'current' => 'Mavjud jamg\'arma',
+            'deposits' => 'Oylik badallar',
+            'interest' => 'Foiz',
+            'note' => 'Foiz har oy murakkab hisoblanadi, badallar esa har oyning oxirida kiritiladi.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI kalkulyatori',
+        'title' => 'ROI kalkulyatori - investitsiya daromadliligi va yillik ROI',
+        'description' => 'Investitsiya qilingan summa, qaytgan summa va ushlab turish muddatidan investitsiya daromadliligini, foyda yoki zararni va yillik ROIni hisoblang.',
+        'faq' => [
+            [
+                'question' => 'ROI qanday hisoblanadi?',
+                'answer' => 'ROI = (qaytgan summa − investitsiya qilingan summa) ÷ investitsiya qilingan summa. 10 000 investitsiya 15 000 qaytarsa, ROI 50% bo\'ladi.',
+            ],
+            [
+                'question' => 'Yillik ROI nima?',
+                'answer' => 'Xuddi shu natijani beradigan yillik o\'sish sur\'ati, CAGR deb ham ataladi: (qaytgan ÷ investitsiya qilingan)^(1 ÷ yillar) − 1. U turli muddatga ushlab turilgan investitsiyalarni solishtirish imkonini beradi.',
+            ],
+            [
+                'question' => 'ROI manfiy bo‘lishi mumkinmi?',
+                'answer' => 'Ha. Agar qaytgan summa kiritilgan summadan kam bo‘lsa, ROI manfiy bo‘ladi va yo‘qotilgan ulushni ko‘rsatadi.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Investitsiya summasi',
+            'returned' => 'Qaytgan summa',
+            'years' => 'Ushlab turilgan yillar',
+        ],
+        'labels' => [
+            'invested_required' => 'Investitsiya summasini kiriting',
+            'roi' => 'ROI',
+            'gain' => 'Foyda',
+            'annualized_roi' => 'Yillik ROI',
+            'annualized_hint' => 'Ko‘rish uchun ushlab turilgan yillarni kiriting',
+            'multiple' => 'Pul ko‘paytmasi',
+            'returned' => 'Qaytgan summa',
+            'invested' => 'Investitsiya summasi',
         ],
     ],
 ];

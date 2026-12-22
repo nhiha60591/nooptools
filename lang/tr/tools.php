@@ -1581,8 +1581,14 @@ return [
         'title' => 'Döviz Çevirici: USD, EUR, GBP, JPY, VND ve 60 para birimi',
         'description' => 'ABD doları, euro, sterlin, yen ve Vietnam dongu dahil 60 para birimi arasında, her gün güncellenen kurlarla para çevirin.',
         'faq' => [
-            ['question' => 'Döviz kurları ne sıklıkla güncellenir?', 'answer' => 'Günde bir kez. Bunlar alış ve satış fiyatının ortasındaki piyasa ortalama kurlarıdır; bankanız veya kartınız biraz farklı bir kur uygulayabilir.'],
-            ['question' => 'Bir çeviriyi paylaşabilir miyim?', 'answer' => 'Evet. Sayfa adresi tutarı ve para birimlerini saklar; yer imlerine ekleyebilir veya bağlantıyı gönderebilirsiniz.'],
+            [
+                'question' => 'Döviz kurları ne sıklıkla güncellenir?',
+                'answer' => 'Günde bir kez. Bunlar alış ve satış fiyatının ortasındaki piyasa ortalama kurlarıdır; bankanız veya kartınız biraz farklı bir kur uygulayabilir.',
+            ],
+            [
+                'question' => 'Bir çeviriyi paylaşabilir miyim?',
+                'answer' => 'Evet. Sayfa adresi tutarı ve para birimlerini saklar; yer imlerine ekleyebilir veya bağlantıyı gönderebilirsiniz.',
+            ],
         ],
         'labels' => [
             'amount' => 'Tutar',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Kâr',
             'margin' => 'Marj',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kredi Hesaplama',
+        'title' => 'Kredi Hesaplama - Aylık Taksit, Faiz ve Ödeme Süresi',
+        'description' => 'Bir kredinin aylık taksitini, toplam faizini ve toplam maliyetini hesaplayın; ek ödemelerin krediyi nasıl kısalttığını görün.',
+        'faq' => [
+            [
+                'question' => 'Aylık taksit nasıl hesaplanır?',
+                'answer' => 'Standart amortisman formülünü kullanır: taksit = P × r ÷ (1 − (1 + r)^−n). Burada P kredi tutarı, r aylık faiz oranı (yıllık oran ÷ 12) ve n ay sayısıdır.',
+            ],
+            [
+                'question' => 'Aylık ek ödeme ne işe yarar?',
+                'answer' => 'Ek tutarın tamamı doğrudan anaparadan düşer, bu yüzden her ay daha az faiz işler. Kredi daha erken biter ve toplamda daha az öder­siniz.',
+            ],
+            [
+                'question' => 'Masrafları, sigortayı veya vergileri içerir mi?',
+                'answer' => 'Hayır. Sabit faiz oranıyla yalnızca anapara ve faizi kapsar. Kredi masraflarını, sigortayı veya emlak vergisini ayrıca ekleyin.',
+            ],
+            [
+                'question' => 'Faiz oranı %0 ise ne olur?',
+                'answer' => 'Kredi tutarı doğrudan ay sayısına bölünür ve faiz uygulanmaz.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kredi tutarı',
+            'rate' => 'Yıllık faiz oranı',
+            'term_years' => 'Kredi vadesi (yıl)',
+            'term_months' => 'Kredi vadesi (ay)',
+            'extra' => 'Aylık ek ödeme',
+        ],
+        'labels' => [
+            'term_required' => 'En az 1 aylık bir kredi vadesi girin',
+            'term_too_long' => 'Kredi vadesi en fazla 100 yıl olabilir',
+            'monthly_payment' => 'Aylık taksit',
+            'includes_extra' => 'Ek :amount dahil',
+            'total_interest' => 'Toplam faiz',
+            'of_total' => 'Toplam ödemenin :percent kadarı',
+            'interest_saved' => ':amount daha az faiz',
+            'total_paid' => 'Toplam ödeme',
+            'payoff_time' => 'Ödeme süresi',
+            'payments' => 'Aylık :count taksit',
+            'time_saved' => ':time daha erken',
+            'principal' => 'Kredi tutarı',
+            'interest' => 'Faiz',
+            'note' => 'Sabit faiz oranı, aylık ödemeler ve masraf olmadığı varsayılır.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Konut Kredisi Hesaplama',
+        'title' => 'Konut Kredisi Hesaplama - Vergi ve Sigortalı Aylık Taksit',
+        'description' => 'Konut fiyatı, peşinat, faiz oranı ve vadeye göre emlak vergisi, sigorta ve aidat dahil aylık konut kredisi taksidinizi hesaplayın.',
+        'faq' => [
+            [
+                'question' => 'Aylık taksite neler dahildir?',
+                'answer' => 'Kredinin anapara ve faizi, ayrıca yıllık emlak vergisi ile konut sigortasının on ikide biri ve varsa aylık site aidatı.',
+            ],
+            [
+                'question' => 'Ne kadar peşinat gerekir?',
+                'answer' => 'Kredi verene ve kredi türüne bağlıdır. %20 yaygındır çünkü genellikle özel ipotek sigortasından (PMI) kaçınmayı sağlar, ancak birçok kredi daha azını kabul eder.',
+            ],
+            [
+                'question' => 'PMI dahil mi?',
+                'answer' => 'Hayır. Peşinatınız %20\'nin altındaysa kredi veren PMI ekleyebilir. Dahil etmek için yıllık maliyetini konut sigortası alanına ekleyin.',
+            ],
+            [
+                'question' => 'Değişken faizli konut kredilerinde çalışır mı?',
+                'answer' => 'Tüm vade boyunca sabit faiz oranı varsayılır. Değişken faizli konut kredisinde yalnızca güncel orana göre taksit tutarı gösterilir.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Konut fiyatı',
+            'down_payment' => 'Peşinat',
+            'rate' => 'Yıllık faiz oranı',
+            'term_years' => 'Kredi vadesi (yıl)',
+            'property_tax' => 'Yıllık emlak vergisi',
+            'insurance' => 'Yıllık konut sigortası',
+            'hoa' => 'Aylık site/aidat ücreti (HOA)',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Peşinat en fazla %100 olabilir',
+            'term_required' => 'En az 1 yıllık bir kredi vadesi girin',
+            'monthly_payment' => ': Aylık taksit',
+            'principal_interest' => 'Anapara ve faiz',
+            'of_payment' => 'Taksitin :percent',
+            'loan_amount' => 'Kredi tutarı',
+            'down_payment_amount' => ':amount peşinat',
+            'total_interest' => 'Toplam faiz',
+            'over_term' => 'Toplam :count aylık taksit boyunca',
+            'property_tax' => 'Emlak vergisi',
+            'insurance' => 'Konut sigortası',
+            'hoa' => 'Site/aidat ücreti (HOA)',
+            'taxes_fees' => 'Vergiler, sigorta ve HOA',
+            'note' => 'Sabit faiz oranı varsayılır. Özel mortgage sigortası (PMI) ve kapanış masrafları dahil değildir.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Bileşik Faiz Hesaplama',
+        'title' => 'Bileşik Faiz Hesaplama - Birikim ve Yatırım Getirisi',
+        'description' => 'Başlangıç tutarının ve aylık katkıların bileşik faizle nasıl büyüdüğünü görün; yıllık, üç aylık, aylık veya günlük bileşikleme seçin.',
+        'faq' => [
+            [
+                'question' => 'Bileşik faiz nedir?',
+                'answer' => 'Bakiyenize eklenen ve sonrasında kendisi de faiz getiren faizdir. Zamanla faizin faizi, yatırdığınız tutarlardan daha hızlı büyür.',
+            ],
+            [
+                'question' => 'Bileşikleme sıklığı neyi değiştirir?',
+                'answer' => 'Faizin ne sıklıkla eklendiğini. Ne kadar sık eklenirse aynı oranla o kadar çok kazanırsınız: Aylık bileşiklenen %7, yıllık efektif %7,23 eder.',
+            ],
+            [
+                'question' => 'Katkılar ne zaman eklenir?',
+                'answer' => 'Her ayın sonunda. Her katkı, kalan aylar boyunca faiz getirir.',
+            ],
+            [
+                'question' => 'Vergileri veya enflasyonu içeriyor mu?',
+                'answer' => 'Hayır. Sonuç; vergi, masraf ve enflasyon öncesi bakiyedir.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Başlangıç tutarı',
+            'contribution' => 'Aylık katkı',
+            'rate' => 'Yıllık faiz oranı',
+            'years' => 'Yıl',
+        ],
+        'labels' => [
+            'years_too_long' => 'En fazla 100 yıl girin',
+            'final_balance' => 'Son bakiye',
+            'interest_earned' => 'Kazanılan faiz',
+            'of_balance' => 'Son bakiyenin :percent kadarı',
+            'total_contributions' => 'Toplam katkı',
+            'effective_rate' => 'Efektif yıllık faiz oranı',
+            'effective_rate_hint' => 'Bileşik getiri dahil oran',
+            'principal' => 'Başlangıç tutarı',
+            'contributions' => 'Aylık katkı',
+            'interest' => 'Faiz',
+            'note' => 'Katkılar her ayın sonunda eklenir. Vergiler, ücretler ve enflasyon dahil değildir.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Birikim Hedefi Hesaplama',
+        'title' => 'Birikim Hedefi Hesaplama - Her Ay Ne Kadar Biriktirmeli?',
+        'description' => 'Mevcut birikiminizi ve onun getireceği faizi de hesaba katarak, belirli bir tarihe kadar birikim hedefinize ulaşmak için her ay ne kadar biriktirmeniz gerektiğini öğrenin.',
+        'faq' => [
+            [
+                'question' => 'Aylık yatırılacak tutar nasıl hesaplanır?',
+                'answer' => 'Mevcut birikiminiz son tarihe kadar faizle büyür. Hesaplayıcı, bu tutarların kazandığı faiz de dahil olmak üzere hedefin geri kalanını karşılayan eşit aylık tutarı bulur.',
+            ],
+            [
+                'question' => 'Faiz yoksa ne yapmalıyım?',
+                'answer' => '%0 girin. Bu durumda aylık tutar, hâlâ ihtiyaç duyulan miktarın ay sayısına bölünmesiyle bulunur.',
+            ],
+            [
+                'question' => 'Aylık tutar neden 0 çıkıyor?',
+                'answer' => 'Mevcut birikiminiz kazandığı faizle kendi başına hedefe ulaşıyor, bu yüzden ek para yatırmanız gerekmiyor.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Birikim hedefi',
+            'current' => 'Mevcut birikim',
+            'rate' => 'Yıllık faiz oranı',
+            'years' => 'Hedefe ulaşma süresi (yıl)',
+        ],
+        'labels' => [
+            'years_required' => 'En az 1 yıl girin',
+            'years_too_long' => 'En fazla 100 yıl girin',
+            'monthly_deposit' => 'Aylık yatırılacak tutar',
+            'for_months' => ':count ay boyunca',
+            'total_deposits' => 'Toplam yatırılan tutar',
+            'interest_earned' => 'Kazanılan faiz',
+            'final_balance' => 'Son bakiye',
+            'reached_without_deposits' => 'Mevcut birikiminiz hedefe kendi başına ulaşıyor',
+            'current' => 'Mevcut birikim',
+            'deposits' => 'Aylık yatırımlar',
+            'interest' => 'Faiz',
+            'note' => 'Faiz aylık olarak bileşikleştirilir ve para her ayın sonunda yatırılır.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI Hesaplama',
+        'title' => 'ROI Hesaplama - Yatırım Getirisi ve Yıllık ROI',
+        'description' => 'Yatırılan tutar, geri dönen tutar ve elde tutma süresinden yatırım getirisini, kâr veya zararı ve yıllıklandırılmış ROI\'yi hesaplayın.',
+        'faq' => [
+            [
+                'question' => 'ROI nasıl hesaplanır?',
+                'answer' => 'ROI = (geri dönen tutar − yatırılan tutar) ÷ yatırılan tutar. 10.000 yatırıp 15.000 geri alan bir yatırımın ROI\'si %50\'dir.',
+            ],
+            [
+                'question' => 'Yıllıklandırılmış ROI nedir?',
+                'answer' => 'Aynı sonucu veren yıllık büyüme oranıdır, CAGR olarak da bilinir: (geri dönen ÷ yatırılan)^(1 ÷ yıl) − 1. Farklı sürelerle elde tutulan yatırımları karşılaştırmanızı sağlar.',
+            ],
+            [
+                'question' => 'ROI negatif olabilir mi?',
+                'answer' => 'Evet. Yatırdığınızdan daha azını geri alırsanız ROI negatif olur ve kaybettiğiniz oranı gösterir.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Yatırılan tutar',
+            'returned' => 'Geri dönen tutar',
+            'years' => 'Elde tutma süresi (yıl)',
+        ],
+        'labels' => [
+            'invested_required' => 'Yatırılan tutarı girin',
+            'roi' => 'ROI',
+            'gain' => 'Kazanç',
+            'annualized_roi' => 'Yıllık ROI',
+            'annualized_hint' => 'Görmek için elde tutma süresini yıl olarak girin',
+            'multiple' => 'Para çarpanı',
+            'returned' => 'Geri dönen tutar',
+            'invested' => 'Yatırılan tutar',
         ],
     ],
 ];

@@ -45,4 +45,9 @@ return [
         'name' => 'Kayan aikin hotuna',
         'description' => 'Gyara hotuna a kan layi: cire bangon hoto (background) da ƙari.',
     ],
+
+    'finance' => [
+        'name' => 'Na\'urorin lissafin kuɗi',
+        'description' => 'Lissafa biyan rance da jinginar gida, ribar da ke ƙaruwa a kai a kai (compound interest), burin ajiya da ribar jari (ROI).',
+    ],
 ];

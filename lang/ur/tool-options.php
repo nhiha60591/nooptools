@@ -135,6 +135,10 @@ return [
 
     'bank' => 'بینک',
 
+    'term_unit' => 'قرض کی مدت بلحاظ',
+
+    'compounding' => 'مرکب سود',
+
     'account' => 'اکاؤنٹ نمبر',
 
     'amount' => 'رقم (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'ٹرانسفر نوٹ',
 
     'tolerance' => 'رنگ کی گنجائش',
+
     'choices' => [
         'ai' => 'AI (فوٹوز)',
         'solid' => 'ٹھوس بیک گراؤنڈ (لوگو)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'دائرہ',
         'static' => 'جامد',
         'dynamic' => 'متحرک',
+        'years' => 'سال',
+        'months' => 'مہینے',
+        'annually' => 'سالانہ',
+        'quarterly' => 'سہ ماہی',
+        'monthly' => 'ماہانہ',
+        'daily' => 'روزانہ',
     ],
 ];

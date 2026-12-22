@@ -1581,8 +1581,14 @@ return [
         'title' => 'Convertitore di valuta: USD, EUR, GBP, JPY, VND e 60 valute',
         'description' => 'Converti denaro tra 60 valute mondiali, tra cui dollaro USA, euro, sterlina, yen e dong vietnamita, con tassi di cambio aggiornati ogni giorno.',
         'faq' => [
-            ['question' => 'Ogni quanto vengono aggiornati i tassi di cambio?', 'answer' => 'Una volta al giorno. Sono tassi medi di mercato, a metà tra prezzo di acquisto e di vendita, quindi la tua banca o carta può applicare un tasso leggermente diverso.'],
-            ['question' => 'Posso condividere una conversione?', 'answer' => 'Sì. L’indirizzo della pagina conserva importo e valute, quindi puoi salvarlo nei preferiti o inviare il link.'],
+            [
+                'question' => 'Ogni quanto vengono aggiornati i tassi di cambio?',
+                'answer' => 'Una volta al giorno. Sono tassi medi di mercato, a metà tra prezzo di acquisto e di vendita, quindi la tua banca o carta può applicare un tasso leggermente diverso.',
+            ],
+            [
+                'question' => 'Posso condividere una conversione?',
+                'answer' => 'Sì. L’indirizzo della pagina conserva importo e valute, quindi puoi salvarlo nei preferiti o inviare il link.',
+            ],
         ],
         'labels' => [
             'amount' => 'Importo',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Profitto',
             'margin' => 'Margine',
             'markup' => 'Ricarico',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Calcolatore di prestiti',
+        'title' => 'Calcolatore di prestiti - Rata mensile, interessi e durata di rimborso',
+        'description' => 'Calcola la rata mensile, gli interessi totali e il costo totale di un prestito e scopri come i versamenti extra lo accorciano.',
+        'faq' => [
+            [
+                'question' => 'Come viene calcolata la rata mensile?',
+                'answer' => 'Usa la formula standard di ammortamento: rata = P × r ÷ (1 − (1 + r)^−n), dove P è l\'importo del prestito, r il tasso mensile (tasso annuo ÷ 12) e n il numero di mesi.',
+            ],
+            [
+                'question' => 'Che effetto ha un versamento mensile extra?',
+                'answer' => 'Ogni importo extra va direttamente a ridurre il capitale, quindi ogni mese maturano meno interessi. Il prestito termina prima e costa meno in totale.',
+            ],
+            [
+                'question' => 'Include commissioni, assicurazione o imposte?',
+                'answer' => 'No. Considera capitale e interessi a tasso fisso. Aggiungi separatamente eventuali spese di istruttoria, assicurazione o imposte sulla casa.',
+            ],
+            [
+                'question' => 'Cosa succede se il tasso di interesse è 0%?',
+                'answer' => 'L\'importo del prestito viene semplicemente diviso per il numero di mesi e non vengono applicati interessi.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Importo del prestito',
+            'rate' => 'Tasso di interesse annuo',
+            'term_years' => 'Durata del prestito (anni)',
+            'term_months' => 'Durata del prestito (mesi)',
+            'extra' => 'Versamento mensile extra',
+        ],
+        'labels' => [
+            'term_required' => 'Inserisci una durata del prestito di almeno 1 mese',
+            'term_too_long' => 'La durata del prestito può essere al massimo di 100 anni',
+            'monthly_payment' => 'Rata mensile',
+            'includes_extra' => 'Include :amount extra',
+            'total_interest' => 'Interessi totali',
+            'of_total' => 'Il :percent del totale pagato',
+            'interest_saved' => 'Interessi ridotti di :amount',
+            'total_paid' => 'Totale pagato',
+            'payoff_time' => 'Tempo di rimborso',
+            'payments' => 'Rate mensili: :count',
+            'time_saved' => 'Con :time di anticipo',
+            'principal' => 'Importo del prestito',
+            'interest' => 'Interessi',
+            'note' => 'Si presuppone un tasso di interesse fisso, rate mensili e nessuna commissione.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Calcolatore di mutuo',
+        'title' => 'Calcolatore di mutuo - Rata mensile con imposte e assicurazione',
+        'description' => 'Calcola la rata mensile del mutuo in base al prezzo della casa, all\'anticipo, al tasso e alla durata, includendo imposta sulla proprietà, assicurazione e spese condominiali.',
+        'faq' => [
+            [
+                'question' => 'Cosa include la rata mensile?',
+                'answer' => 'Capitale e interessi del prestito, più un dodicesimo dell\'imposta annuale sulla proprietà e dell\'assicurazione sulla casa, più eventuali spese condominiali mensili.',
+            ],
+            [
+                'question' => 'Di quanto anticipo ho bisogno?',
+                'answer' => 'Dipende dal finanziatore e dal tipo di prestito. Il 20% è comune perché di solito evita l\'assicurazione sul mutuo privato (PMI), ma molti prestiti accettano meno.',
+            ],
+            [
+                'question' => 'La PMI è inclusa?',
+                'answer' => 'No. Se l\'anticipo è inferiore al 20%, il finanziatore potrebbe aggiungere la PMI. Per includerla, aggiungi il suo costo annuo al campo dell\'assicurazione sulla casa.',
+            ],
+            [
+                'question' => 'Funziona per i mutui a tasso variabile?',
+                'answer' => 'Presuppone un tasso fisso per tutta la durata. Per un mutuo a tasso variabile, mostra la rata calcolata solo sul tasso attuale.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prezzo della casa',
+            'down_payment' => 'Anticipo',
+            'rate' => 'Tasso di interesse annuo',
+            'term_years' => 'Durata del mutuo (anni)',
+            'property_tax' => 'IMU all\'anno',
+            'insurance' => 'Assicurazione casa all\'anno',
+            'hoa' => 'Spese condominiali al mese',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'L\'anticipo può essere al massimo il 100%',
+            'term_required' => 'Inserisci una durata del mutuo di almeno 1 anno',
+            'monthly_payment' => 'Rata mensile',
+            'principal_interest' => 'Capitale e interessi',
+            'of_payment' => ':percent della rata',
+            'loan_amount' => 'Importo del mutuo',
+            'down_payment_amount' => 'Anticipo di :amount',
+            'total_interest' => 'Interessi totali',
+            'over_term' => 'In :count rate mensili',
+            'property_tax' => 'Imposta sulla proprietà',
+            'insurance' => 'Assicurazione casa',
+            'hoa' => 'Spese condominiali',
+            'taxes_fees' => 'Tasse, assicurazione e spese condominiali',
+            'note' => 'Presuppone un tasso di interesse fisso. Assicurazione sul mutuo (PMI) e spese di chiusura non sono incluse.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calcolatore di interesse composto',
+        'title' => 'Calcolatore di interesse composto - Crescita di risparmi e investimenti',
+        'description' => 'Scopri come crescono un importo iniziale e i versamenti mensili con l\'interesse composto, capitalizzato annualmente, trimestralmente, mensilmente o giornalmente.',
+        'faq' => [
+            [
+                'question' => 'Che cos\'è l\'interesse composto?',
+                'answer' => 'Interesse che viene aggiunto al tuo saldo e poi produce a sua volta altri interessi. Con il tempo, gli interessi sugli interessi crescono più velocemente dei versamenti.',
+            ],
+            [
+                'question' => 'Cosa cambia la frequenza di capitalizzazione?',
+                'answer' => 'Ogni quanto vengono aggiunti gli interessi. Più spesso vengono aggiunti, più guadagni allo stesso tasso: il 7% capitalizzato mensilmente equivale a un tasso effettivo annuo del 7,23%.',
+            ],
+            [
+                'question' => 'Quando vengono aggiunti i versamenti?',
+                'answer' => 'Alla fine di ogni mese. Ogni versamento produce poi interessi per i mesi rimanenti.',
+            ],
+            [
+                'question' => 'Include tasse o inflazione?',
+                'answer' => 'No. Il risultato è il saldo al lordo di tasse, commissioni e inflazione.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Importo iniziale',
+            'contribution' => 'Versamento mensile',
+            'rate' => 'Tasso di interesse annuo',
+            'years' => 'Anni',
+        ],
+        'labels' => [
+            'years_too_long' => 'Inserisci al massimo 100 anni',
+            'final_balance' => 'Saldo finale',
+            'interest_earned' => 'Interessi maturati',
+            'of_balance' => 'Il :percent del saldo finale',
+            'total_contributions' => 'Totale versamenti',
+            'effective_rate' => 'Tasso annuo effettivo',
+            'effective_rate_hint' => 'Tasso con la capitalizzazione inclusa',
+            'principal' => 'Importo iniziale',
+            'contributions' => 'Versamenti mensili',
+            'interest' => 'Interessi',
+            'note' => 'I versamenti vengono aggiunti alla fine di ogni mese. Tasse, commissioni e inflazione non sono inclusi.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Calcolatore obiettivo di risparmio',
+        'title' => 'Calcolatore obiettivo di risparmio - Quanto risparmiare ogni mese',
+        'description' => 'Scopri quanto risparmiare ogni mese per raggiungere un obiettivo di risparmio entro una scadenza, tenendo conto di quanto hai già e degli interessi che matura.',
+        'faq' => [
+            [
+                'question' => 'Come si calcola il versamento mensile?',
+                'answer' => 'I tuoi risparmi attuali crescono con gli interessi fino alla scadenza. Il calcolatore trova il versamento mensile costante che copre il resto dell\'obiettivo, inclusi gli interessi maturati da quei versamenti.',
+            ],
+            [
+                'question' => 'E se non ci sono interessi?',
+                'answer' => 'Inserisci 0%. Il versamento mensile sarà quindi l\'importo ancora necessario diviso per il numero di mesi.',
+            ],
+            [
+                'question' => 'Perché il versamento mensile è 0?',
+                'answer' => 'I tuoi risparmi attuali raggiungono l\'obiettivo da soli con gli interessi che maturano, quindi non servono versamenti.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Obiettivo di risparmio',
+            'current' => 'Risparmi attuali',
+            'rate' => 'Tasso di interesse annuo',
+            'years' => 'Anni per raggiungere l\'obiettivo',
+        ],
+        'labels' => [
+            'years_required' => 'Inserisci almeno 1 anno',
+            'years_too_long' => 'Inserisci al massimo 100 anni',
+            'monthly_deposit' => 'Versamento mensile',
+            'for_months' => 'Per :count mesi',
+            'total_deposits' => 'Totale versamenti',
+            'interest_earned' => 'Interessi maturati',
+            'final_balance' => 'Saldo finale',
+            'reached_without_deposits' => 'I tuoi risparmi attuali raggiungono l\'obiettivo da soli',
+            'current' => 'Risparmi attuali',
+            'deposits' => 'Versamenti mensili',
+            'interest' => 'Interessi',
+            'note' => 'Gli interessi sono capitalizzati mensilmente e i versamenti vengono effettuati alla fine di ogni mese.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Calcolatore ROI',
+        'title' => 'Calcolatore ROI - Ritorno sull\'investimento e ROI annualizzato',
+        'description' => 'Calcola il ritorno sull\'investimento, il guadagno o la perdita e il ROI annualizzato a partire dall\'importo investito, dall\'importo ottenuto e dal tempo di detenzione.',
+        'faq' => [
+            [
+                'question' => 'Come si calcola il ROI?',
+                'answer' => 'ROI = (importo ottenuto − importo investito) ÷ importo investito. Un investimento di 10.000 che rende 15.000 ha un ROI del 50%.',
+            ],
+            [
+                'question' => 'Che cos\'è il ROI annualizzato?',
+                'answer' => 'Il tasso di crescita annuo che dà lo stesso risultato, detto anche CAGR: (ottenuto ÷ investito)^(1 ÷ anni) − 1. Permette di confrontare investimenti detenuti per periodi di durata diversa.',
+            ],
+            [
+                'question' => 'Il ROI può essere negativo?',
+                'answer' => 'Sì. Se recuperi meno di quanto hai investito, il ROI è negativo e indica la percentuale che hai perso.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Importo investito',
+            'returned' => 'Importo ricevuto',
+            'years' => 'Anni di detenzione',
+        ],
+        'labels' => [
+            'invested_required' => 'Inserisci l\'importo investito',
+            'roi' => 'ROI',
+            'gain' => 'Guadagno',
+            'annualized_roi' => 'ROI annualizzato',
+            'annualized_hint' => 'Inserisci gli anni di detenzione per vederlo',
+            'multiple' => 'Multiplo del capitale',
+            'returned' => 'Importo ricevuto',
+            'invested' => 'Importo investito',
         ],
     ],
 ];

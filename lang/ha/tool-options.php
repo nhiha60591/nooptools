@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banki',
 
+    'term_unit' => 'Wa\'adin lamuni a cikin',
+
+    'compounding' => 'Ribar riba (Compounding)',
+
     'account' => 'Lambar asusu',
 
     'amount' => 'Adadi (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Bayanin canja wuri',
 
     'tolerance' => 'Juriyar launi',
+
     'choices' => [
         'ai' => 'AI (hotuna)',
         'solid' => 'Bango mai launi ɗaya (tambura)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Da\'ira',
         'static' => 'Tsayayye',
         'dynamic' => 'Mai canzawa',
+        'years' => 'Shekaru',
+        'months' => 'Watanni',
+        'annually' => 'Duk shekara',
+        'quarterly' => 'Duk kwata',
+        'monthly' => 'Duk wata',
+        'daily' => 'Kullum',
     ],
 ];

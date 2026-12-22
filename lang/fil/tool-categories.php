@@ -45,4 +45,9 @@ return [
         'name' => 'Mga tool para sa larawan',
         'description' => 'Mag-edit ng mga larawan online: mag-alis ng background at marami pang iba.',
     ],
+
+    'finance' => [
+        'name' => 'Mga calculator para sa pananalapi',
+        'description' => 'Kalkulahin ang bayad sa loan at mortgage, compound interest, mga target sa ipon, at return on investment.',
+    ],
 ];

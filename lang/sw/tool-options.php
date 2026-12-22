@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Benki',
 
+    'term_unit' => 'Muda wa mkopo kwa',
+
+    'compounding' => 'Urejeshaji wa riba (compounding)',
+
     'account' => 'Nambari ya akaunti',
 
     'amount' => 'Kiasi (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Maelezo ya uhamisho',
 
     'tolerance' => 'Ustahimilivu wa rangi',
+
     'choices' => [
         'ai' => 'AI (picha za kamera)',
         'solid' => 'Mandharinyuma ya rangi moja (nembo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Duara',
         'static' => 'Tuli',
         'dynamic' => 'Badilika',
+        'years' => 'Miaka',
+        'months' => 'Miezi',
+        'annually' => 'Kila mwaka',
+        'quarterly' => 'Kila robo mwaka',
+        'monthly' => 'Kila mwezi',
+        'daily' => 'Kila siku',
     ],
 ];

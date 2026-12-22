@@ -1581,8 +1581,14 @@ return [
         'title' => 'Przelicznik walut: USD, EUR, GBP, JPY, VND i 60 walut',
         'description' => 'Przeliczaj pieniądze między 60 walutami świata, w tym dolarem amerykańskim, euro, funtem, jenem i wietnamskim dongiem, po kursach aktualizowanych codziennie.',
         'faq' => [
-            ['question' => 'Jak często aktualizowane są kursy walut?', 'answer' => 'Raz dziennie. To średnie kursy rynkowe, pomiędzy ceną kupna i sprzedaży, więc bank lub karta mogą zastosować nieco inny kurs.'],
-            ['question' => 'Czy mogę udostępnić przeliczenie?', 'answer' => 'Tak. Adres strony zawiera kwotę i waluty, więc możesz dodać go do zakładek lub wysłać link.'],
+            [
+                'question' => 'Jak często aktualizowane są kursy walut?',
+                'answer' => 'Raz dziennie. To średnie kursy rynkowe, pomiędzy ceną kupna i sprzedaży, więc bank lub karta mogą zastosować nieco inny kurs.',
+            ],
+            [
+                'question' => 'Czy mogę udostępnić przeliczenie?',
+                'answer' => 'Tak. Adres strony zawiera kwotę i waluty, więc możesz dodać go do zakładek lub wysłać link.',
+            ],
         ],
         'labels' => [
             'amount' => 'Kwota',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Zysk',
             'margin' => 'Marża',
             'markup' => 'Narzut',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kalkulator kredytu',
+        'title' => 'Kalkulator kredytu - rata miesięczna, odsetki i czas spłaty',
+        'description' => 'Oblicz miesięczną ratę, całkowite odsetki i łączny koszt kredytu oraz zobacz, jak nadpłaty skracają okres spłaty.',
+        'faq' => [
+            [
+                'question' => 'Jak obliczana jest miesięczna rata?',
+                'answer' => 'Kalkulator używa standardowego wzoru na amortyzację: rata = P × r ÷ (1 − (1 + r)^−n), gdzie P to kwota kredytu, r to miesięczna stopa procentowa (roczna stopa ÷ 12), a n to liczba miesięcy.',
+            ],
+            [
+                'question' => 'Co daje dodatkowa miesięczna wpłata?',
+                'answer' => 'Każda dodatkowa kwota trafia bezpośrednio na spłatę kapitału, więc co miesiąc naliczanych jest mniej odsetek. Kredyt kończy się szybciej i kosztuje łącznie mniej.',
+            ],
+            [
+                'question' => 'Czy uwzględnia opłaty, ubezpieczenie lub podatki?',
+                'answer' => 'Nie. Obejmuje kapitał i odsetki przy stałym oprocentowaniu. Opłaty za kredyt, ubezpieczenie czy podatek od nieruchomości dolicz osobno.',
+            ],
+            [
+                'question' => 'Co jeśli oprocentowanie wynosi 0%?',
+                'answer' => 'Kwota kredytu jest po prostu dzielona przez liczbę miesięcy, a odsetki nie są naliczane.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kwota kredytu',
+            'rate' => 'Roczne oprocentowanie',
+            'term_years' => 'Okres kredytowania (lata)',
+            'term_months' => 'Okres kredytowania (miesiące)',
+            'extra' => 'Dodatkowa miesięczna wpłata',
+        ],
+        'labels' => [
+            'term_required' => 'Wpisz okres kredytowania wynoszący co najmniej 1 miesiąc',
+            'term_too_long' => 'Okres kredytowania może wynosić maksymalnie 100 lat',
+            'monthly_payment' => 'Miesięczna rata',
+            'includes_extra' => 'Zawiera :amount nadpłaty',
+            'total_interest' => 'Łączne odsetki',
+            'of_total' => 'Stanowi :percent całkowitej wpłaconej kwoty',
+            'interest_saved' => 'Odsetki niższe o :amount',
+            'total_paid' => 'Łącznie do zapłaty',
+            'payoff_time' => 'Czas spłaty',
+            'payments' => 'Liczba rat miesięcznych: :count',
+            'time_saved' => 'Krócej o :time',
+            'principal' => 'Kwota kredytu',
+            'interest' => 'Odsetki',
+            'note' => 'Zakłada stałe oprocentowanie, miesięczne raty i brak opłat.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Kalkulator kredytu hipotecznego',
+        'title' => 'Kalkulator kredytu hipotecznego - rata miesięczna z podatkami i ubezpieczeniem',
+        'description' => 'Oblicz miesięczną ratę kredytu hipotecznego na podstawie ceny nieruchomości, wkładu własnego, oprocentowania i okresu kredytowania, z uwzględnieniem podatku od nieruchomości, ubezpieczenia i opłat do wspólnoty.',
+        'faq' => [
+            [
+                'question' => 'Co zawiera miesięczna rata?',
+                'answer' => 'Kapitał i odsetki od kredytu, plus jedną dwunastą rocznego podatku od nieruchomości i ubezpieczenia domu, plus ewentualne miesięczne opłaty do wspólnoty (HOA).',
+            ],
+            [
+                'question' => 'Ile wkładu własnego potrzebuję?',
+                'answer' => 'To zależy od banku i rodzaju kredytu. Często spotykane jest 20%, ponieważ zwykle pozwala uniknąć ubezpieczenia kredytu hipotecznego (PMI), ale wiele kredytów wymaga mniej.',
+            ],
+            [
+                'question' => 'Czy PMI jest uwzględnione?',
+                'answer' => 'Nie. Jeśli wkład własny jest niższy niż 20%, bank może doliczyć PMI. Aby je uwzględnić, dodaj jego roczny koszt do pola ubezpieczenia domu.',
+            ],
+            [
+                'question' => 'Czy działa dla kredytów hipotecznych ze zmiennym oprocentowaniem?',
+                'answer' => 'Zakłada stałe oprocentowanie przez cały okres kredytu. W przypadku kredytu ze zmienną stopą pokazuje ratę tylko dla aktualnego oprocentowania.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena nieruchomości',
+            'down_payment' => 'Wkład własny',
+            'rate' => 'Roczne oprocentowanie',
+            'term_years' => 'Okres kredytowania (lata)',
+            'property_tax' => 'Podatek od nieruchomości rocznie',
+            'insurance' => 'Ubezpieczenie nieruchomości rocznie',
+            'hoa' => 'Opłaty wspólnoty (HOA) miesięcznie',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Wkład własny może wynosić maksymalnie 100%',
+            'term_required' => 'Podaj okres kredytowania wynoszący co najmniej 1 rok',
+            'monthly_payment' => 'Rata miesięczna',
+            'principal_interest' => 'Kapitał i odsetki',
+            'of_payment' => ':percent raty',
+            'loan_amount' => 'Kwota kredytu',
+            'down_payment_amount' => 'Wkład własny: :amount',
+            'total_interest' => 'Łączne odsetki',
+            'over_term' => 'W ciągu :count rat miesięcznych',
+            'property_tax' => 'Podatek od nieruchomości',
+            'insurance' => 'Ubezpieczenie nieruchomości',
+            'hoa' => 'Opłaty wspólnoty (HOA)',
+            'taxes_fees' => 'Podatki, ubezpieczenie i HOA',
+            'note' => 'Zakłada stałe oprocentowanie. Nie uwzględnia ubezpieczenia PMI ani kosztów zamknięcia transakcji.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kalkulator procentu składanego',
+        'title' => 'Kalkulator procentu składanego - wzrost oszczędności i inwestycji',
+        'description' => 'Sprawdź, jak kwota początkowa i miesięczne wpłaty rosną dzięki procentowi składanemu, z kapitalizacją roczną, kwartalną, miesięczną lub dzienną.',
+        'faq' => [
+            [
+                'question' => 'Czym jest procent składany?',
+                'answer' => 'To odsetki, które są dodawane do salda, a następnie same przynoszą odsetki. Z czasem odsetki od odsetek rosną szybciej niż wpłaty.',
+            ],
+            [
+                'question' => 'Co zmienia częstotliwość kapitalizacji?',
+                'answer' => 'To, jak często odsetki są doliczane. Im częściej, tym więcej zarabiasz przy tej samej stopie: 7% z kapitalizacją miesięczną to efektywnie 7,23% rocznie.',
+            ],
+            [
+                'question' => 'Kiedy są dodawane wpłaty?',
+                'answer' => 'Na koniec każdego miesiąca. Każda wpłata przynosi następnie odsetki przez pozostałe miesiące.',
+            ],
+            [
+                'question' => 'Czy uwzględnia podatki lub inflację?',
+                'answer' => 'Nie. Wynik to saldo przed opodatkowaniem, opłatami i inflacją.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Kwota początkowa',
+            'contribution' => 'Miesięczna wpłata',
+            'rate' => 'Roczne oprocentowanie',
+            'years' => 'Lata',
+        ],
+        'labels' => [
+            'years_too_long' => 'Podaj maksymalnie 100 lat',
+            'final_balance' => 'Saldo końcowe',
+            'interest_earned' => 'Zarobione odsetki',
+            'of_balance' => 'Odsetki stanowią :percent salda końcowego',
+            'total_contributions' => 'Suma wpłat',
+            'effective_rate' => 'Efektywna roczna stopa procentowa',
+            'effective_rate_hint' => 'Stopa z uwzględnieniem kapitalizacji',
+            'principal' => 'Kwota początkowa',
+            'contributions' => 'Wpłaty miesięczne',
+            'interest' => 'Odsetki',
+            'note' => 'Wpłaty są dodawane na koniec każdego miesiąca. Podatki, opłaty i inflacja nie są uwzględnione.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Kalkulator celu oszczędnościowego',
+        'title' => 'Kalkulator celu oszczędnościowego - ile odkładać co miesiąc',
+        'description' => 'Sprawdź, ile odkładać co miesiąc, aby osiągnąć cel oszczędnościowy w wyznaczonym terminie, z uwzględnieniem tego, co już masz, i odsetek, które przynosi.',
+        'faq' => [
+            [
+                'question' => 'Jak obliczana jest miesięczna wpłata?',
+                'answer' => 'Twoje obecne oszczędności rosną z odsetkami do końca terminu. Kalkulator wylicza stałą miesięczną wpłatę, która pokryje resztę celu, wraz z odsetkami od tych wpłat.',
+            ],
+            [
+                'question' => 'Co zrobić, jeśli nie ma oprocentowania?',
+                'answer' => 'Wpisz 0%. Miesięczna wpłata to wtedy kwota, której jeszcze brakuje, podzielona przez liczbę miesięcy.',
+            ],
+            [
+                'question' => 'Dlaczego miesięczna wpłata wynosi 0?',
+                'answer' => 'Twoje obecne oszczędności same osiągną cel dzięki naliczanym odsetkom, więc wpłaty nie są potrzebne.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Cel oszczędnościowy',
+            'current' => 'Obecne oszczędności',
+            'rate' => 'Roczna stopa procentowa',
+            'years' => 'Liczba lat do osiągnięcia celu',
+        ],
+        'labels' => [
+            'years_required' => 'Wpisz co najmniej 1 rok',
+            'years_too_long' => 'Wpisz najwyżej 100 lat',
+            'monthly_deposit' => 'Miesięczna wpłata',
+            'for_months' => 'Przez :count mies.',
+            'total_deposits' => 'Suma wpłat',
+            'interest_earned' => 'Zarobione odsetki',
+            'final_balance' => 'Saldo końcowe',
+            'reached_without_deposits' => 'Twoje obecne oszczędności same osiągną cel',
+            'current' => 'Obecne oszczędności',
+            'deposits' => 'Wpłaty miesięczne',
+            'interest' => 'Odsetki',
+            'note' => 'Odsetki są kapitalizowane co miesiąc, a wpłaty dokonywane na koniec każdego miesiąca.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Kalkulator ROI',
+        'title' => 'Kalkulator ROI - zwrot z inwestycji i annualizowany ROI',
+        'description' => 'Oblicz zwrot z inwestycji, zysk lub stratę oraz annualizowany ROI na podstawie kwoty zainwestowanej, kwoty zwrotu i czasu trwania inwestycji.',
+        'faq' => [
+            [
+                'question' => 'Jak oblicza się ROI?',
+                'answer' => 'ROI = (kwota zwrotu − kwota zainwestowana) ÷ kwota zainwestowana. Inwestycja 10 000, która zwraca 15 000, ma ROI równy 50%.',
+            ],
+            [
+                'question' => 'Co to jest annualizowany ROI?',
+                'answer' => 'Roczna stopa wzrostu, która daje ten sam wynik, zwana także CAGR: (zwrot ÷ inwestycja)^(1 ÷ lata) − 1. Pozwala porównywać inwestycje utrzymywane przez różny czas.',
+            ],
+            [
+                'question' => 'Czy ROI może być ujemne?',
+                'answer' => 'Tak. Jeśli odzyskasz mniej, niż zainwestowałeś, ROI jest ujemne i pokazuje, jaką część kapitału straciłeś.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Zainwestowana kwota',
+            'returned' => 'Zwrócona kwota',
+            'years' => 'Okres inwestycji (w latach)',
+        ],
+        'labels' => [
+            'invested_required' => 'Wpisz zainwestowaną kwotę',
+            'roi' => 'ROI',
+            'gain' => 'Zysk',
+            'annualized_roi' => 'Annualizowany ROI',
+            'annualized_hint' => 'Wpisz okres inwestycji w latach, aby go zobaczyć',
+            'multiple' => 'Mnożnik kapitału',
+            'returned' => 'Zwrócona kwota',
+            'invested' => 'Zainwestowana kwota',
         ],
     ],
 ];

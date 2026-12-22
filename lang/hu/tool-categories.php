@@ -45,4 +45,9 @@ return [
         'name' => 'Képszerkesztő eszközök',
         'description' => 'Szerkessz képeket online: háttér eltávolítása és még sok más.',
     ],
+
+    'finance' => [
+        'name' => 'Pénzügyi kalkulátorok',
+        'description' => 'Számítsd ki a hitel- és jelzáloghitel-törlesztőrészleteket, a kamatos kamatot, a megtakarítási célokat és a befektetés megtérülését.',
+    ],
 ];

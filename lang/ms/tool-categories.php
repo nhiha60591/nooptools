@@ -45,4 +45,9 @@ return [
         'name' => 'Alat imej',
         'description' => 'Edit imej dalam talian: buang latar belakang dan banyak lagi.',
     ],
+
+    'finance' => [
+        'name' => 'Kalkulator kewangan',
+        'description' => 'Kira bayaran pinjaman dan gadai janji, faedah kompaun, sasaran simpanan dan pulangan atas pelaburan.',
+    ],
 ];

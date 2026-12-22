@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banka',
 
+    'term_unit' => 'Doba splácení v',
+
+    'compounding' => 'Připisování úroků',
+
     'account' => 'Číslo účtu',
 
     'amount' => 'Částka (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Poznámka k převodu',
 
     'tolerance' => 'Tolerance barvy',
+
     'choices' => [
         'ai' => 'AI (fotografie)',
         'solid' => 'Jednobarevné pozadí (loga)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Kruh',
         'static' => 'Statický',
         'dynamic' => 'Dynamický',
+        'years' => 'Letech',
+        'months' => 'Měsících',
+        'annually' => 'Ročně',
+        'quarterly' => 'Čtvrtletně',
+        'monthly' => 'Měsíčně',
+        'daily' => 'Denně',
     ],
 ];

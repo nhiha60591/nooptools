@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banco',
 
+    'term_unit' => 'Prazo do empréstimo em',
+
+    'compounding' => 'Capitalização',
+
     'account' => 'Número da conta',
 
     'amount' => 'Valor (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Descrição da transferência',
 
     'tolerance' => 'Tolerância de cor',
+
     'choices' => [
         'ai' => 'IA (fotos)',
         'solid' => 'Fundo sólido (logotipos)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Círculo',
         'static' => 'Estático',
         'dynamic' => 'Dinâmico',
+        'years' => 'Anos',
+        'months' => 'Meses',
+        'annually' => 'Anual',
+        'quarterly' => 'Trimestral',
+        'monthly' => 'Mensal',
+        'daily' => 'Diária',
     ],
 ];

@@ -45,4 +45,9 @@ return [
         'name' => 'Strumenti per immagini',
         'description' => 'Modifica le immagini online: rimuovi lo sfondo e molto altro.',
     ],
+
+    'finance' => [
+        'name' => 'Calcolatori finanziari',
+        'description' => 'Calcola rate di prestiti e mutui, interesse composto, obiettivi di risparmio e ritorno sull\'investimento.',
+    ],
 ];

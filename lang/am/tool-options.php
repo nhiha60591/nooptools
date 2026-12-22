@@ -135,6 +135,10 @@ return [
 
     'bank' => 'ባንክ',
 
+    'term_unit' => 'የብድር ጊዜ በ',
+
+    'compounding' => 'ስብስብ ወለድ',
+
     'account' => 'የሂሳብ ቁጥር',
 
     'amount' => 'መጠን (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'የማስተላለፍ ማስታወሻ',
 
     'tolerance' => 'የቀለም መቻቻል',
+
     'choices' => [
         'ai' => 'AI (ፎቶዎች)',
         'solid' => 'አንድ ወጥ ጀርባ (ሎጎዎች)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'ክብ',
         'static' => 'ቋሚ',
         'dynamic' => 'ተለዋዋጭ',
+        'years' => 'ዓመታት',
+        'months' => 'ወራት',
+        'annually' => 'በየዓመቱ',
+        'quarterly' => 'በየሩብ ዓመቱ',
+        'monthly' => 'በየወሩ',
+        'daily' => 'በየቀኑ',
     ],
 ];

@@ -45,4 +45,9 @@ return [
         'name' => 'Bildtools',
         'description' => 'Bilder online bearbeiten: Hintergründe entfernen und mehr.',
     ],
+
+    'finance' => [
+        'name' => 'Finanzrechner',
+        'description' => 'Berechne Kredit- und Hypothekenraten, Zinseszins, Sparziele und Kapitalrendite (ROI).',
+    ],
 ];

@@ -1581,8 +1581,14 @@ return [
         'title' => 'Převodník měn: USD, EUR, GBP, JPY, VND a 60 měn',
         'description' => 'Převádějte peníze mezi 60 světovými měnami včetně amerického dolaru, eura, libry, jenu a vietnamského dongu podle denně aktualizovaných kurzů.',
         'faq' => [
-            ['question' => 'Jak často se kurzy aktualizují?', 'answer' => 'Jednou denně. Jde o střední tržní kurzy mezi nákupní a prodejní cenou, takže vaše banka nebo karta může použít mírně odlišný kurz.'],
-            ['question' => 'Mohu převod sdílet?', 'answer' => 'Ano. Adresa stránky obsahuje částku i měny, takže si ji můžete uložit do záložek nebo poslat odkaz.'],
+            [
+                'question' => 'Jak často se kurzy aktualizují?',
+                'answer' => 'Jednou denně. Jde o střední tržní kurzy mezi nákupní a prodejní cenou, takže vaše banka nebo karta může použít mírně odlišný kurz.',
+            ],
+            [
+                'question' => 'Mohu převod sdílet?',
+                'answer' => 'Ano. Adresa stránky obsahuje částku i měny, takže si ji můžete uložit do záložek nebo poslat odkaz.',
+            ],
         ],
         'labels' => [
             'amount' => 'Částka',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Zisk',
             'margin' => 'Marže',
             'markup' => 'Přirážka',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kalkulačka půjčky',
+        'title' => 'Kalkulačka půjčky – měsíční splátka, úrok a doba splácení',
+        'description' => 'Vypočítejte měsíční splátku, celkový úrok a celkové náklady půjčky a zjistěte, jak ji mimořádné splátky zkrátí.',
+        'faq' => [
+            [
+                'question' => 'Jak se počítá měsíční splátka?',
+                'answer' => 'Používá standardní anuitní vzorec: splátka = P × r ÷ (1 − (1 + r)^−n), kde P je výše půjčky, r měsíční úroková sazba (roční sazba ÷ 12) a n počet měsíců.',
+            ],
+            [
+                'question' => 'Co udělá mimořádná měsíční splátka?',
+                'answer' => 'Každá mimořádná částka jde přímo na splacení jistiny, takže se každý měsíc naúročí méně. Půjčka skončí dříve a celkově vyjde levněji.',
+            ],
+            [
+                'question' => 'Zahrnuje poplatky, pojištění nebo daně?',
+                'answer' => 'Ne. Počítá jistinu a úrok při pevné sazbě. Poplatky za půjčku, pojištění nebo daň z nemovitosti přičtěte zvlášť.',
+            ],
+            [
+                'question' => 'Co když je úroková sazba 0 %?',
+                'answer' => 'Výše půjčky se jednoduše vydělí počtem měsíců a neúčtuje se žádný úrok.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Výše půjčky',
+            'rate' => 'Roční úroková sazba',
+            'term_years' => 'Doba splácení (roky)',
+            'term_months' => 'Doba splácení (měsíce)',
+            'extra' => 'Mimořádná měsíční splátka',
+        ],
+        'labels' => [
+            'term_required' => 'Zadejte dobu splácení alespoň 1 měsíc',
+            'term_too_long' => 'Doba splácení může být nejvýše 100 let',
+            'monthly_payment' => 'Měsíční splátka',
+            'includes_extra' => 'Včetně mimořádné splátky :amount',
+            'total_interest' => 'Celkový úrok',
+            'of_total' => 'Podíl na celkové zaplacené částce: :percent',
+            'interest_saved' => 'O :amount méně na úrocích',
+            'total_paid' => 'Celkem zaplaceno',
+            'payoff_time' => 'Doba splácení',
+            'payments' => 'Počet měsíčních splátek: :count',
+            'time_saved' => 'O :time dříve',
+            'principal' => 'Výše půjčky',
+            'interest' => 'Úrok',
+            'note' => 'Předpokládá pevnou úrokovou sazbu, měsíční splátky a žádné poplatky.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Hypoteční kalkulačka',
+        'title' => 'Hypoteční kalkulačka – měsíční splátka včetně daní a pojištění',
+        'description' => 'Vypočítejte měsíční splátku hypotéky z ceny nemovitosti, vlastních zdrojů, sazby a doby splácení, včetně daně z nemovitosti, pojištění a poplatků společenství vlastníků.',
+        'faq' => [
+            [
+                'question' => 'Co zahrnuje měsíční splátka?',
+                'answer' => 'Jistinu a úrok z úvěru, plus jednu dvanáctinu roční daně z nemovitosti a pojištění domu, plus případné měsíční poplatky společenství vlastníků.',
+            ],
+            [
+                'question' => 'Kolik vlastních prostředků potřebuji?',
+                'answer' => 'Záleží na věřiteli a typu úvěru. Běžných je 20 %, protože se tím obvykle vyhnete soukromému hypotečnímu pojištění (PMI), ale mnoho úvěrů vyžaduje méně.',
+            ],
+            [
+                'question' => 'Je zahrnuto PMI?',
+                'answer' => 'Ne. Pokud je vaše akontace pod 20 %, může věřitel přidat PMI. Chcete-li ho zahrnout, přičtěte jeho roční cenu do pole pojištění domu.',
+            ],
+            [
+                'question' => 'Funguje to i pro hypotéky s variabilní sazbou?',
+                'answer' => 'Počítá s pevnou sazbou po celou dobu splácení. U hypotéky s pohyblivou sazbou zobrazí splátku pouze pro aktuální sazbu.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena nemovitosti',
+            'down_payment' => 'Vlastní zdroje',
+            'rate' => 'Roční úroková sazba',
+            'term_years' => 'Doba splácení (roky)',
+            'property_tax' => 'Daň z nemovitosti za rok',
+            'insurance' => 'Pojištění nemovitosti za rok',
+            'hoa' => 'Poplatky společenství vlastníků za měsíc',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Vlastní zdroje mohou být nejvýše 100 %',
+            'term_required' => 'Zadejte dobu splácení alespoň 1 rok',
+            'monthly_payment' => 'Měsíční splátka',
+            'principal_interest' => 'Jistina a úrok',
+            'of_payment' => 'Podíl na splátce: :percent',
+            'loan_amount' => 'Výše úvěru',
+            'down_payment_amount' => 'Vlastní zdroje: :amount',
+            'total_interest' => 'Úroky celkem',
+            'over_term' => 'Za :count měsíčních splátek',
+            'property_tax' => 'Daň z nemovitosti',
+            'insurance' => 'Pojištění nemovitosti',
+            'hoa' => 'Poplatky společenství vlastníků',
+            'taxes_fees' => 'Daně, pojištění a poplatky společenství',
+            'note' => 'Počítá s pevnou úrokovou sazbou. Pojištění schopnosti splácet a náklady na uzavření úvěru nejsou zahrnuty.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kalkulačka složeného úročení',
+        'title' => 'Kalkulačka složeného úročení – růst úspor a investic',
+        'description' => 'Zjistěte, jak se počáteční částka a měsíční vklady zhodnotí složeným úročením s ročním, čtvrtletním, měsíčním nebo denním připisováním úroků.',
+        'faq' => [
+            [
+                'question' => 'Co je složené úročení?',
+                'answer' => 'Úrok, který se připíše k vašemu zůstatku a sám se pak úročí. S časem úroky z úroků rostou rychleji než samotné vklady.',
+            ],
+            [
+                'question' => 'Co mění četnost připisování úroků?',
+                'answer' => 'Jak často se úrok připisuje. Čím častěji, tím více vyděláte při stejné sazbě: 7 % připisovaných měsíčně odpovídá efektivní roční sazbě 7,23 %.',
+            ],
+            [
+                'question' => 'Kdy se připisují vklady?',
+                'answer' => 'Na konci každého měsíce. Každý vklad se pak úročí po zbývající měsíce.',
+            ],
+            [
+                'question' => 'Zahrnuje daně nebo inflaci?',
+                'answer' => 'Ne. Výsledkem je zůstatek před zdaněním, poplatky a inflací.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Počáteční částka',
+            'contribution' => 'Měsíční vklad',
+            'rate' => 'Roční úroková sazba',
+            'years' => 'Roky',
+        ],
+        'labels' => [
+            'years_too_long' => 'Zadejte nejvýše 100 let',
+            'final_balance' => 'Konečný zůstatek',
+            'interest_earned' => 'Získané úroky',
+            'of_balance' => ':percent konečného zůstatku',
+            'total_contributions' => 'Celkové vklady',
+            'effective_rate' => 'Efektivní roční sazba',
+            'effective_rate_hint' => 'Sazba včetně složeného úročení',
+            'principal' => 'Počáteční částka',
+            'contributions' => 'Měsíční vklady',
+            'interest' => 'Úrok',
+            'note' => 'Vklady se připisují na konci každého měsíce. Daně, poplatky a inflace nejsou zahrnuty.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Kalkulačka spořicího cíle',
+        'title' => 'Kalkulačka spořicího cíle - kolik spořit každý měsíc',
+        'description' => 'Zjistěte, kolik musíte každý měsíc spořit, abyste do určitého termínu dosáhli svého cíle, a to včetně toho, co už našetřeno máte, a úroku, který vám přinese.',
+        'faq' => [
+            [
+                'question' => 'Jak se počítá měsíční vklad?',
+                'answer' => 'Vaše současné úspory se až do termínu zhodnocují úrokem. Kalkulačka najde pravidelný měsíční vklad, který pokryje zbytek cíle, včetně úroku, který tyto vklady vynesou.',
+            ],
+            [
+                'question' => 'Co když nemám žádný úrok?',
+                'answer' => 'Zadejte 0 %. Měsíční vklad pak odpovídá chybějící částce vydělené počtem měsíců.',
+            ],
+            [
+                'question' => 'Proč je měsíční vklad 0?',
+                'answer' => 'Vaše současné úspory dosáhnou cíle samy díky úroku, který vynesou, takže žádné vklady nejsou potřeba.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Spořicí cíl',
+            'current' => 'Současné úspory',
+            'rate' => 'Roční úroková sazba',
+            'years' => 'Počet let k dosažení cíle',
+        ],
+        'labels' => [
+            'years_required' => 'Zadejte alespoň 1 rok',
+            'years_too_long' => 'Zadejte nejvýše 100 let',
+            'monthly_deposit' => 'Měsíční vklad',
+            'for_months' => 'Za :count měsíců',
+            'total_deposits' => 'Celkové vklady',
+            'interest_earned' => 'Získaný úrok',
+            'final_balance' => 'Konečný zůstatek',
+            'reached_without_deposits' => 'Vaše současné úspory dosáhnou cíle samy',
+            'current' => 'Současné úspory',
+            'deposits' => 'Měsíční vklady',
+            'interest' => 'Úrok',
+            'note' => 'Úrok se připisuje měsíčně a vklady se provádějí na konci každého měsíce.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Kalkulačka ROI',
+        'title' => 'Kalkulačka ROI - návratnost investice a roční ROI',
+        'description' => 'Spočítejte návratnost investice, zisk nebo ztrátu a roční ROI z investované částky, získané částky a doby držení.',
+        'faq' => [
+            [
+                'question' => 'Jak se počítá ROI?',
+                'answer' => 'ROI = (získaná částka − investovaná částka) ÷ investovaná částka. Investice 10 000, která vynese 15 000, má ROI 50 %.',
+            ],
+            [
+                'question' => 'Co je roční ROI?',
+                'answer' => 'Roční tempo růstu, které dá stejný výsledek, také nazývané CAGR: (získáno ÷ investováno)^(1 ÷ roky) − 1. Umožňuje porovnávat investice držené různě dlouho.',
+            ],
+            [
+                'question' => 'Může být ROI záporná?',
+                'answer' => 'Ano. Pokud získáte zpět méně, než jste vložili, je ROI záporná a ukazuje podíl, který jste ztratili.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Investovaná částka',
+            'returned' => 'Získaná částka',
+            'years' => 'Doba držení (roky)',
+        ],
+        'labels' => [
+            'invested_required' => 'Zadejte investovanou částku',
+            'roi' => 'ROI',
+            'gain' => 'Zisk',
+            'annualized_roi' => 'Anualizované ROI',
+            'annualized_hint' => 'Zadejte dobu držení v letech, aby se zobrazilo',
+            'multiple' => 'Násobek investice',
+            'returned' => 'Získaná částka',
+            'invested' => 'Investovaná částka',
         ],
     ],
 ];

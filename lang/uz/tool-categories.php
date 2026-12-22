@@ -45,4 +45,9 @@ return [
         'name' => 'Rasm vositalari',
         'description' => 'Rasmlarni onlayn tahrirlang: fonni olib tashlash va boshqa imkoniyatlar.',
     ],
+
+    'finance' => [
+        'name' => 'Moliyaviy kalkulyatorlar',
+        'description' => 'Kredit va ipoteka to‘lovlarini, murakkab foizlarni, jamg‘arma maqsadlarini va investitsiya daromadini hisoblang.',
+    ],
 ];

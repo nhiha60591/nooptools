@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banca',
 
+    'term_unit' => 'Durata creditului în',
+
+    'compounding' => 'Capitalizare',
+
     'account' => 'Număr de cont',
 
     'amount' => 'Sumă (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Mențiune transfer',
 
     'tolerance' => 'Toleranță de culoare',
+
     'choices' => [
         'ai' => 'AI (fotografii)',
         'solid' => 'Fundal uniform (logo-uri)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Cerc',
         'static' => 'Static',
         'dynamic' => 'Dinamic',
+        'years' => 'Ani',
+        'months' => 'Luni',
+        'annually' => 'Anual',
+        'quarterly' => 'Trimestrial',
+        'monthly' => 'Lunar',
+        'daily' => 'Zilnic',
     ],
 ];

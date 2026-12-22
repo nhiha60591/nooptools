@@ -1581,8 +1581,14 @@ return [
         'title' => 'Kibadilishaji cha Sarafu: USD, EUR, GBP, JPY, VND na Sarafu 60',
         'description' => 'Badilisha pesa kati ya sarafu 60 za dunia, zikiwemo dola ya Marekani, yuro, pauni, yeni na dongi ya Vietnam, kwa viwango vya ubadilishaji vinavyosasishwa kila siku.',
         'faq' => [
-            ['question' => 'Viwango vya ubadilishaji husasishwa mara ngapi?', 'answer' => 'Mara moja kwa siku. Hivi ni viwango vya wastani vya soko, kati ya bei ya kununua na ya kuuza, kwa hiyo benki au kadi yako inaweza kutumia kiwango tofauti kidogo.'],
-            ['question' => 'Je, naweza kushiriki ubadilishaji?', 'answer' => 'Ndiyo. Anwani ya ukurasa inahifadhi kiasi na sarafu, kwa hiyo unaweza kuialamisha au kutuma kiungo.'],
+            [
+                'question' => 'Viwango vya ubadilishaji husasishwa mara ngapi?',
+                'answer' => 'Mara moja kwa siku. Hivi ni viwango vya wastani vya soko, kati ya bei ya kununua na ya kuuza, kwa hiyo benki au kadi yako inaweza kutumia kiwango tofauti kidogo.',
+            ],
+            [
+                'question' => 'Je, naweza kushiriki ubadilishaji?',
+                'answer' => 'Ndiyo. Anwani ya ukurasa inahifadhi kiasi na sarafu, kwa hiyo unaweza kuialamisha au kutuma kiungo.',
+            ],
         ],
         'labels' => [
             'amount' => 'Kiasi',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Faida',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kikokotoo cha Mkopo',
+        'title' => 'Kikokotoo cha Mkopo - Malipo ya Kila Mwezi, Riba na Muda wa Kulipa',
+        'description' => 'Kokotoa malipo ya kila mwezi, jumla ya riba na gharama ya jumla ya mkopo, na uone jinsi malipo ya ziada yanavyoufupisha.',
+        'faq' => [
+            [
+                'question' => 'Malipo ya kila mwezi yanakokotolewaje?',
+                'answer' => 'Hutumia fomula ya kawaida ya amortization: malipo = P × r ÷ (1 − (1 + r)^−n), ambapo P ni kiasi cha mkopo, r ni riba ya kila mwezi (riba ya mwaka ÷ 12) na n ni idadi ya miezi.',
+            ],
+            [
+                'question' => 'Malipo ya ziada ya kila mwezi hufanya nini?',
+                'answer' => 'Kila kiasi cha ziada huenda moja kwa moja kwenye kiasi kikuu cha mkopo, hivyo riba inayokusanyika kila mwezi hupungua. Mkopo huisha mapema na hugharimu kidogo zaidi kwa jumla.',
+            ],
+            [
+                'question' => 'Je, inajumuisha ada, bima au kodi?',
+                'answer' => 'Hapana. Inahusu kiasi kikuu na riba kwa kiwango kisichobadilika. Ongeza ada za mkopo, bima au kodi ya mali kando.',
+            ],
+            [
+                'question' => 'Itakuwaje ikiwa kiwango cha riba ni 0%?',
+                'answer' => 'Kiasi cha mkopo hugawanywa tu kwa idadi ya miezi, na hakuna riba inayotozwa.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kiasi cha mkopo',
+            'rate' => 'Kiwango cha riba cha mwaka',
+            'term_years' => 'Muda wa mkopo (miaka)',
+            'term_months' => 'Muda wa mkopo (miezi)',
+            'extra' => 'Malipo ya ziada ya kila mwezi',
+        ],
+        'labels' => [
+            'term_required' => 'Weka muda wa mkopo usiopungua mwezi 1',
+            'term_too_long' => 'Muda wa mkopo unaweza kuwa miaka 100 kwa kiwango cha juu',
+            'monthly_payment' => 'Malipo ya kila mwezi',
+            'includes_extra' => 'Inajumuisha :amount za ziada',
+            'total_interest' => 'Jumla ya riba',
+            'of_total' => 'Asilimia :percent ya jumla iliyolipwa',
+            'interest_saved' => 'Riba pungufu ya :amount',
+            'total_paid' => 'Jumla iliyolipwa',
+            'payoff_time' => 'Muda wa kumaliza kulipa',
+            'payments' => 'Malipo :count ya kila mwezi',
+            'time_saved' => 'Mapema kwa :time',
+            'principal' => 'Kiasi cha mkopo',
+            'interest' => 'Riba',
+            'note' => 'Inadhania kiwango cha riba kisichobadilika, malipo ya kila mwezi na bila ada.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Kikokotoo cha Rehani',
+        'title' => 'Kikokotoo cha Rehani - Malipo ya Kila Mwezi pamoja na Kodi na Bima',
+        'description' => 'Kokotoa malipo yako ya kila mwezi ya rehani kutokana na bei ya nyumba, malipo ya awali, riba na muda, ikijumuisha kodi ya mali, bima na ada za HOA.',
+        'faq' => [
+            [
+                'question' => 'Nini kinajumuishwa kwenye malipo ya kila mwezi?',
+                'answer' => 'Kiasi kikuu na riba ya mkopo, pamoja na moja ya kumi na mbili ya kodi ya mali ya mwaka na bima ya nyumba, pamoja na ada yoyote ya kila mwezi ya HOA.',
+            ],
+            [
+                'question' => 'Ninahitaji malipo ya awali kiasi gani?',
+                'answer' => 'Inategemea mkopeshaji na aina ya mkopo. 20% ni ya kawaida kwa sababu mara nyingi huepusha bima binafsi ya rehani (PMI), lakini mikopo mingi hukubali kidogo zaidi.',
+            ],
+            [
+                'question' => 'Je, PMI imejumuishwa?',
+                'answer' => 'Hapana. Ikiwa malipo yako ya awali ni chini ya 20%, mkopeshaji wako anaweza kuongeza PMI. Ongeza gharama yake ya mwaka kwenye sehemu ya bima ya nyumba ili kuijumuisha.',
+            ],
+            [
+                'question' => 'Je, inafanya kazi kwa rehani za riba inayobadilika?',
+                'answer' => 'Inadhania kiwango kisichobadilika kwa muda wote wa mkopo. Kwa rehani yenye kiwango kinachobadilika, inaonyesha malipo ya kiwango cha sasa pekee.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bei ya nyumba',
+            'down_payment' => 'Malipo ya awali',
+            'rate' => 'Kiwango cha riba kwa mwaka',
+            'term_years' => 'Muda wa mkopo (miaka)',
+            'property_tax' => 'Kodi ya mali kwa mwaka',
+            'insurance' => 'Bima ya nyumba kwa mwaka',
+            'hoa' => 'Ada za HOA kwa mwezi',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Malipo ya awali yanaweza kuwa asilimia 100 kwa upeo',
+            'term_required' => 'Weka muda wa mkopo wa angalau mwaka 1',
+            'monthly_payment' => 'Malipo ya kila mwezi',
+            'principal_interest' => 'Mtaji na riba',
+            'of_payment' => 'Asilimia :percent ya malipo',
+            'loan_amount' => 'Kiasi cha mkopo',
+            'down_payment_amount' => 'Malipo ya awali ya :amount',
+            'total_interest' => 'Jumla ya riba',
+            'over_term' => 'Katika malipo :count ya kila mwezi',
+            'property_tax' => 'Kodi ya mali',
+            'insurance' => 'Bima ya nyumba',
+            'hoa' => 'Ada za HOA',
+            'taxes_fees' => 'Kodi, bima na HOA',
+            'note' => 'Inadhania kiwango cha riba kisichobadilika. PMI na gharama za kufunga mkopo hazijajumuishwa.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Kikokotoo cha Riba Shindanishi',
+        'title' => 'Kikokotoo cha Riba Shindanishi - Ukuaji wa Akiba na Uwekezaji',
+        'description' => 'Tazama jinsi kiasi cha kuanzia na michango ya kila mwezi vinavyokua kwa riba shindanishi, inayokokotolewa kila mwaka, kila robo mwaka, kila mwezi au kila siku.',
+        'faq' => [
+            [
+                'question' => 'Riba shindanishi ni nini?',
+                'answer' => 'Ni riba inayoongezwa kwenye salio lako kisha nayo kuzaa riba. Kadri muda unavyopita, riba juu ya riba hukua haraka kuliko amana.',
+            ],
+            [
+                'question' => 'Mzunguko wa kukokotoa riba hubadilisha nini?',
+                'answer' => 'Ni mara ngapi riba huongezwa. Kadri inavyoongezwa mara nyingi, ndivyo unavyopata zaidi kwa kiwango kilekile: 7% inayokokotolewa kila mwezi ni 7.23% halisi kwa mwaka.',
+            ],
+            [
+                'question' => 'Michango huongezwa lini?',
+                'answer' => 'Mwishoni mwa kila mwezi. Kila mchango kisha huzaa riba kwa miezi iliyobaki.',
+            ],
+            [
+                'question' => 'Je, inajumuisha kodi au mfumuko wa bei?',
+                'answer' => 'Hapana. Matokeo ni salio kabla ya kodi, ada na mfumuko wa bei.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Kiasi cha kuanzia',
+            'contribution' => 'Mchango wa kila mwezi',
+            'rate' => 'Kiwango cha riba kwa mwaka',
+            'years' => 'Miaka',
+        ],
+        'labels' => [
+            'years_too_long' => 'Weka miaka 100 kwa upeo',
+            'final_balance' => 'Salio la mwisho',
+            'interest_earned' => 'Riba iliyopatikana',
+            'of_balance' => 'Asilimia :percent ya salio la mwisho',
+            'total_contributions' => 'Jumla ya michango',
+            'effective_rate' => 'Kiwango cha mwaka kinachofaa',
+            'effective_rate_hint' => 'Kiwango kikijumuisha riba kiwanja',
+            'principal' => 'Kiasi cha kuanzia',
+            'contributions' => 'Michango ya kila mwezi',
+            'interest' => 'Riba',
+            'note' => 'Michango huongezwa mwishoni mwa kila mwezi. Kodi, ada na mfumuko wa bei havijajumuishwa.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Kikokotoo cha Lengo la Akiba',
+        'title' => 'Kikokotoo cha Lengo la Akiba - Kiasi cha Kuweka Akiba Kila Mwezi',
+        'description' => 'Jua kiasi cha kuweka akiba kila mwezi ili kufikia lengo la akiba kufikia tarehe ya mwisho, ukihesabu ulicho nacho tayari na riba kinachopata.',
+        'faq' => [
+            [
+                'question' => 'Amana ya kila mwezi inakokotolewaje?',
+                'answer' => 'Akiba yako ya sasa hukua kwa riba hadi tarehe ya mwisho. Kikokotoo hupata amana sawa ya kila mwezi inayofidia sehemu iliyobaki ya lengo, ikijumuisha riba ambayo amana hizo hupata.',
+            ],
+            [
+                'question' => 'Je, nikiwa sina riba?',
+                'answer' => 'Weka 0%. Amana ya kila mwezi basi ni kiasi kinachohitajika bado kikigawanywa kwa idadi ya miezi.',
+            ],
+            [
+                'question' => 'Kwa nini amana ya kila mwezi ni 0?',
+                'answer' => 'Akiba yako ya sasa hufikia lengo yenyewe kwa riba inayopata, kwa hivyo hakuna amana zinazohitajika.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Lengo la akiba',
+            'current' => 'Akiba ya sasa',
+            'rate' => 'Kiwango cha riba cha mwaka',
+            'years' => 'Miaka ya kufikia lengo',
+        ],
+        'labels' => [
+            'years_required' => 'Weka angalau mwaka 1',
+            'years_too_long' => 'Weka miaka isiyozidi 100',
+            'monthly_deposit' => 'Amana ya kila mwezi',
+            'for_months' => 'Kwa miezi :count',
+            'total_deposits' => 'Jumla ya amana',
+            'interest_earned' => 'Riba iliyopatikana',
+            'final_balance' => 'Salio la mwisho',
+            'reached_without_deposits' => 'Akiba yako ya sasa hufikia lengo yenyewe',
+            'current' => 'Akiba ya sasa',
+            'deposits' => 'Amana za kila mwezi',
+            'interest' => 'Riba',
+            'note' => 'Riba huongezwa kila mwezi (riba kiwanja) na amana huwekwa mwishoni mwa kila mwezi.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Kikokotoo cha ROI',
+        'title' => 'Kikokotoo cha ROI - Faida ya Uwekezaji na ROI ya Mwaka',
+        'description' => 'Kokotoa faida ya uwekezaji, faida au hasara na ROI ya mwaka kutokana na kiasi kilichowekezwa, kiasi kilichorudi na muda uliowekeza.',
+        'faq' => [
+            [
+                'question' => 'ROI inakokotolewaje?',
+                'answer' => 'ROI = (kiasi kilichorudi − kiasi kilichowekezwa) ÷ kiasi kilichowekezwa. Uwekezaji wa 10,000 unaorudisha 15,000 una ROI ya 50%.',
+            ],
+            [
+                'question' => 'ROI ya mwaka ni nini?',
+                'answer' => 'Kiwango cha ukuaji cha kila mwaka kinachotoa matokeo yaleyale, pia huitwa CAGR: (kilichorudi ÷ kilichowekezwa)^(1 ÷ miaka) − 1. Hukuwezesha kulinganisha uwekezaji uliodumu kwa muda tofauti.',
+            ],
+            [
+                'question' => 'Je, ROI inaweza kuwa hasi?',
+                'answer' => 'Ndiyo. Ukipata kidogo kuliko ulichowekeza, ROI huwa hasi na huonyesha asilimia ya hasara uliyopata.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Kiasi kilichowekezwa',
+            'returned' => 'Kiasi kilichorudi',
+            'years' => 'Miaka ya umiliki',
+        ],
+        'labels' => [
+            'invested_required' => 'Weka kiasi kilichowekezwa',
+            'roi' => 'ROI',
+            'gain' => 'Faida',
+            'annualized_roi' => 'ROI ya mwaka',
+            'annualized_hint' => 'Weka miaka ya umiliki ili kuiona',
+            'multiple' => 'Kigezo cha ukuaji wa pesa',
+            'returned' => 'Kiasi kilichorudi',
+            'invested' => 'Kiasi kilichowekezwa',
         ],
     ],
 ];

@@ -139,6 +139,15 @@ it('draws a calculator worked example like the calculator, with numbers in the p
         ->assertSee('−12,00');
 });
 
+it('shows the loan term field for the chosen unit and its worked example as whole numbers', function () {
+    $this->get('/en/loan-calculator')
+        ->assertOk()
+        ->assertSee('x-show="[&quot;years&quot;].includes(options.term_unit)"', escape: false)
+        ->assertSee('x-show="[&quot;months&quot;].includes(options.term_unit)"', escape: false)
+        ->assertSeeInOrder(['Worked example', 'Loan amount', '20,000.00', 'Annual interest rate', '6.5%', 'Loan term (years)', '5', 'Loan term in', 'Years', 'Monthly payment', '391.32', 'Interest', '3,479.38'])
+        ->assertDontSee('5.00');
+});
+
 it('shows 2FA codes as cards with a countdown instead of an output text area', function () {
     $this->get('/en/2fa-code-generator')
         ->assertOk()

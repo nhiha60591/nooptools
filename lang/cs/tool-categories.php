@@ -45,4 +45,9 @@ return [
         'name' => 'Nástroje pro obrázky',
         'description' => 'Upravujte obrázky online: odstraňte pozadí a další.',
     ],
+
+    'finance' => [
+        'name' => 'Finanční kalkulačky',
+        'description' => 'Vypočítejte splátky půjček a hypoték, složené úročení, spořicí cíle a návratnost investic.',
+    ],
 ];

@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banco',
 
+    'term_unit' => 'Plazo del préstamo en',
+
+    'compounding' => 'Capitalización',
+
     'account' => 'Número de cuenta',
 
     'amount' => 'Importe (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Concepto de la transferencia',
 
     'tolerance' => 'Tolerancia de color',
+
     'choices' => [
         'ai' => 'IA (fotos)',
         'solid' => 'Fondo sólido (logotipos)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Círculo',
         'static' => 'Estático',
         'dynamic' => 'Dinámico',
+        'years' => 'Años',
+        'months' => 'Meses',
+        'annually' => 'Anual',
+        'quarterly' => 'Trimestral',
+        'monthly' => 'Mensual',
+        'daily' => 'Diaria',
     ],
 ];

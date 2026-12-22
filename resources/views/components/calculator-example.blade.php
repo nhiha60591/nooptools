@@ -15,9 +15,11 @@
                 return '—';
             }
 
-            $text = $line['unit'] === 'percent'
-                ? \Illuminate\Support\Number::percentage($line['value'], maxPrecision: 2, locale: $locale)
-                : \Illuminate\Support\Number::format($line['value'], precision: 2, locale: $locale);
+            $text = match ($line['unit']) {
+                'percent' => \Illuminate\Support\Number::percentage($line['value'], maxPrecision: 2, locale: $locale),
+                'count' => \Illuminate\Support\Number::format($line['value'], maxPrecision: 2, locale: $locale),
+                default => \Illuminate\Support\Number::format($line['value'], precision: 2, locale: $locale),
+            };
 
             return str_replace('-', '−', (string) $text);
         };

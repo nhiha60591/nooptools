@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Hitel futamideje (mértékegység)',
+
+    'compounding' => 'Kamatoztatás',
+
     'account' => 'Számlaszám',
 
     'amount' => 'Összeg (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Átutalási közlemény',
 
     'tolerance' => 'Színtűrés',
+
     'choices' => [
         'ai' => 'AI (fotók)',
         'solid' => 'Egyszínű háttér (logók)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Kör',
         'static' => 'Statikus',
         'dynamic' => 'Dinamikus',
+        'years' => 'Év',
+        'months' => 'Hónap',
+        'annually' => 'Évente',
+        'quarterly' => 'Negyedévente',
+        'monthly' => 'Havonta',
+        'daily' => 'Naponta',
     ],
 ];

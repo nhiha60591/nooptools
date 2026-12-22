@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Kredit müddətinin vahidi',
+
+    'compounding' => 'Faizin kapitallaşması',
+
     'account' => 'Hesab nömrəsi',
 
     'amount' => 'Məbləğ (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Köçürmə qeydi',
 
     'tolerance' => 'Rəng tolerantlığı',
+
     'choices' => [
         'ai' => 'Süni intellekt (fotolar)',
         'solid' => 'Birrəngli fon (loqolar)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Dairə',
         'static' => 'Statik',
         'dynamic' => 'Dinamik',
+        'years' => 'İl',
+        'months' => 'Ay',
+        'annually' => 'İllik',
+        'quarterly' => 'Rüblük',
+        'monthly' => 'Aylıq',
+        'daily' => 'Gündəlik',
     ],
 ];

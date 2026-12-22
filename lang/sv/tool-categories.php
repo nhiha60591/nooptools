@@ -45,4 +45,9 @@ return [
         'name' => 'Bildverktyg',
         'description' => 'Redigera bilder online: ta bort bakgrunder och mycket mer.',
     ],
+
+    'finance' => [
+        'name' => 'Finansräknare',
+        'description' => 'Beräkna låne- och bolånebetalningar, ränta på ränta, sparmål och avkastning på investeringar.',
+    ],
 ];

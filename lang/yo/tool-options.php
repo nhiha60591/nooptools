@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Báńkì',
 
+    'term_unit' => 'Àkókò ìsanwó awin ní',
+
+    'compounding' => 'Ìṣirò èlé onípele (compounding)',
+
     'account' => 'Nọ́ńbà àkáǹtì',
 
     'amount' => 'Iye owó (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Àkọsílẹ̀ ìfiránṣẹ́ owó',
 
     'tolerance' => 'Ìfaradà àwọ̀',
+
     'choices' => [
         'ai' => 'AI (fọ́tò)',
         'solid' => 'Ẹ̀yìn àwọ̀ kan (àmì-ìdámọ̀)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Àyíká',
         'static' => 'Aláìyípadà',
         'dynamic' => 'Aláyípadà',
+        'years' => 'Ọdún',
+        'months' => 'Oṣù',
+        'annually' => 'Lọ́dọọdún',
+        'quarterly' => 'Ní ìdámẹ́rin ọdún kọ̀ọ̀kan',
+        'monthly' => 'Lóṣooṣù',
+        'daily' => 'Lójoojúmọ́',
     ],
 ];

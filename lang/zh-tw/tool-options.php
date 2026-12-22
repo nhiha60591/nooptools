@@ -135,6 +135,10 @@ return [
 
     'bank' => '銀行',
 
+    'term_unit' => '貸款期限單位',
+
+    'compounding' => '複利計算頻率',
+
     'account' => '帳號',
 
     'amount' => '金額(VND)',
@@ -144,6 +148,7 @@ return [
     'note' => '轉帳備註',
 
     'tolerance' => '顏色容差',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '純色背景（Logo）',
@@ -389,5 +394,11 @@ return [
         'circle' => '圓形',
         'static' => '靜態',
         'dynamic' => '動態',
+        'years' => '年',
+        'months' => '月',
+        'annually' => '每年',
+        'quarterly' => '每季',
+        'monthly' => '每月',
+        'daily' => '每日',
     ],
 ];

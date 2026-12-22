@@ -45,4 +45,9 @@ return [
         'name' => 'Narzędzia do obrazów',
         'description' => 'Edytuj obrazy online: usuwaj tła i wykonuj inne operacje.',
     ],
+
+    'finance' => [
+        'name' => 'Kalkulatory finansowe',
+        'description' => 'Oblicz raty kredytu i kredytu hipotecznego, odsetki składane, cele oszczędnościowe oraz zwrot z inwestycji.',
+    ],
 ];

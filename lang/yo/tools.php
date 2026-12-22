@@ -1581,8 +1581,14 @@ return [
         'title' => 'Olùyípadà Owó: USD, EUR, GBP, JPY, VND àti Owó 60',
         'description' => 'Yí owó padà láàrin owó 60 àgbáyé, pẹ̀lú dọ́là Amẹ́ríkà, yúrò, pọ́n-ùn, yẹ́nì àti dọ́ngì Vietnam, pẹ̀lú ìwọ̀n pàṣípààrọ̀ tí a ń ṣe àtúnṣe rẹ̀ lójoojúmọ́.',
         'faq' => [
-            ['question' => 'Ìgbà mélòó ni a ń ṣe àtúnṣe ìwọ̀n pàṣípààrọ̀?', 'answer' => 'Ẹ̀ẹ̀kan lójúmọ́. Ìwọ̀n àárín ọjà ni wọ́n, láàrin iye rírà àti títà, nítorí náà báńkì tàbí káàdì rẹ lè lo ìwọ̀n tó yàtọ̀ díẹ̀.'],
-            ['question' => 'Ṣé mo lè pín ìyípadà?', 'answer' => 'Bẹ́ẹ̀ni. Àdírẹ́sì ojú-ìwé náà ń pa iye àti owó mọ́, nítorí náà o lè fi àmì sí i tàbí fi ìjápọ̀ ránṣẹ́.'],
+            [
+                'question' => 'Ìgbà mélòó ni a ń ṣe àtúnṣe ìwọ̀n pàṣípààrọ̀?',
+                'answer' => 'Ẹ̀ẹ̀kan lójúmọ́. Ìwọ̀n àárín ọjà ni wọ́n, láàrin iye rírà àti títà, nítorí náà báńkì tàbí káàdì rẹ lè lo ìwọ̀n tó yàtọ̀ díẹ̀.',
+            ],
+            [
+                'question' => 'Ṣé mo lè pín ìyípadà?',
+                'answer' => 'Bẹ́ẹ̀ni. Àdírẹ́sì ojú-ìwé náà ń pa iye àti owó mọ́, nítorí náà o lè fi àmì sí i tàbí fi ìjápọ̀ ránṣẹ́.',
+            ],
         ],
         'labels' => [
             'amount' => 'Iye owó',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Èrè',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Awin',
+        'title' => 'Ẹ̀rọ Ìṣirò Awin - Owó Oṣooṣù, Èlé àti Àkókò Ìsanwó Parí',
+        'description' => 'Ṣe ìṣirò owó oṣooṣù, àpapọ̀ èlé àti àpapọ̀ iye owó awin, kí o sì wo bí àfikún ìsanwó ṣe ń dín àkókò rẹ̀ kù.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣe ìṣirò owó oṣooṣù?',
+                'answer' => 'Ó ń lo ilànà ìṣirò amortization àjùmọ̀lò: owó oṣooṣù = P × r ÷ (1 − (1 + r)^−n), níbi tí P jẹ́ iye awin, r jẹ́ ìdíwọ̀n oṣooṣù (ìdíwọ̀n ọdọọdún ÷ 12), n sì jẹ́ iye oṣù.',
+            ],
+            [
+                'question' => 'Kí ni àfikún ìsanwó oṣooṣù ń ṣe?',
+                'answer' => 'Gbogbo àfikún owó ń lọ taara sí owó àkọ́kọ́ (principal), nítorí náà èlé díẹ̀ ni ó ń kó jọ lóṣooṣù. Awin náà yóò parí ní kíákíá, yóò sì náni díẹ̀ ní àpapọ̀.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ ó ní owó iṣẹ́, ìdánilójú (insurance) tàbí owó orí nínú?',
+                'answer' => 'Rárá. Ó ní owó àkọ́kọ́ àti èlé ní ìdíwọ̀n tí kì í yí padà nìkan. Fi owó iṣẹ́ awin, insurance tàbí owó orí ilẹ̀ àti ilé kún un lọ́tọ̀.',
+            ],
+            [
+                'question' => 'Kí ni yóò ṣẹlẹ̀ tí ìdíwọ̀n èlé bá jẹ́ 0%?',
+                'answer' => 'A kàn pín iye awin náà sí iye oṣù, a kò sì gba èlé kankan.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Iye awin',
+            'rate' => 'Ìdíwọ̀n èlé ọdọọdún',
+            'term_years' => 'Àkókò awin (ọdún)',
+            'term_months' => 'Àkókò awin (oṣù)',
+            'extra' => 'Àfikún ìsanwó oṣooṣù',
+        ],
+        'labels' => [
+            'term_required' => 'Fi àkókò awin tí kò dín ní oṣù 1 sí i',
+            'term_too_long' => 'Àkókò awin kò gbọdọ̀ ju ọdún 100 lọ',
+            'monthly_payment' => 'Owó oṣooṣù',
+            'includes_extra' => 'Ó ní :amount àfikún nínú',
+            'total_interest' => 'Àpapọ̀ èlé',
+            'of_total' => '​:percent nínú àpapọ̀ owó tí a san',
+            'interest_saved' => 'Èlé tí ó dín kù ní :amount',
+            'total_paid' => 'Àpapọ̀ owó tí a san',
+            'payoff_time' => 'Àkókò ìsanwó parí',
+            'payments' => '​:count ìsanwó oṣooṣù',
+            'time_saved' => 'Ó tètè parí ní :time',
+            'principal' => 'Iye awin',
+            'interest' => 'Èlé',
+            'note' => 'Ó gbà pé ìdíwọ̀n èlé kì í yí padà, ìsanwó jẹ́ oṣooṣù, kò sì sí owó iṣẹ́.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Mọ́gèjì',
+        'title' => 'Ẹ̀rọ Ìṣirò Mọ́gèjì - Owó Oṣooṣù pẹ̀lú Owó Orí àti Insurance',
+        'description' => 'Ṣe ìṣirò owó mọ́gèjì oṣooṣù rẹ láti iye owó ilé, owó ìbẹ̀rẹ̀ tí a san, ìdíwọ̀n èlé àti àkókò, pẹ̀lú owó orí ohun ìní, insurance àti owó HOA.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ó wà nínú owó oṣooṣù?',
+                'answer' => 'Owó àkọ́kọ́ àti èlé awin náà, pẹ̀lú ìdá kejìlá owó orí ohun ìní àti insurance ilé ọdọọdún, àti owó HOA oṣooṣù tí ó bá wà.',
+            ],
+            [
+                'question' => 'Owó ìbẹ̀rẹ̀ (down payment) mélòó ni mo nílò?',
+                'answer' => 'Ó dá lórí olùgbéwin àti irú awin. 20% wọ́pọ̀ nítorí pé ó máa ń yẹra fún private mortgage insurance (PMI), ṣùgbọ́n ọ̀pọ̀ awin ń gba èyí tí ó kéré jù bẹ́ẹ̀ lọ.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ PMI wà nínú rẹ̀?',
+                'answer' => 'Rárá. Tí owó ìbẹ̀rẹ̀ rẹ bá kéré ju 20%, olùgbéwin rẹ lè fi PMI kún un. Fi owó ọdọọdún rẹ̀ kún àpótí insurance ilé kí ó lè wà nínú ìṣirò.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ ó ṣiṣẹ́ fún mọ́gèjì onídíwọ̀n èlé tí ń yí padà?',
+                'answer' => 'Ó ṣe ìṣirò pé iye èlé kò yípadà ní gbogbo àkókò ìsanwó. Fún ìdógò ilé onílé àtúnṣe, ó ń fi owó oṣooṣù hàn fún iye èlé lọ́wọ́lọ́wọ́ nìkan.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Iye owó ilé',
+            'down_payment' => 'Owó ìbẹ̀rẹ̀ tí a san',
+            'rate' => 'Iye èlé ọdọọdún',
+            'term_years' => 'Àkókò awin (ọdún)',
+            'property_tax' => 'Owó orí ohun-ìní lọ́dọọdún',
+            'insurance' => 'Ìdánilójú ilé lọ́dọọdún',
+            'hoa' => 'Owó HOA lóṣooṣù',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Owó ìbẹ̀rẹ̀ tí a san kò le ju 100% lọ',
+            'term_required' => 'Tẹ àkókò awin tí kò dín ní ọdún kan',
+            'monthly_payment' => 'Owó ìsanwó oṣooṣù',
+            'principal_interest' => 'Owó orí àti èlé',
+            'of_payment' => 'Ìdá :percent nínú ìsanwó náà',
+            'loan_amount' => 'Iye awin',
+            'down_payment_amount' => 'Owó ìbẹ̀rẹ̀ tí a san: :amount',
+            'total_interest' => 'Àpapọ̀ èlé',
+            'over_term' => 'Láàrín ìsanwó oṣooṣù :count',
+            'property_tax' => 'Owó orí ohun-ìní',
+            'insurance' => 'Ìdánilójú ilé',
+            'hoa' => 'Owó HOA',
+            'taxes_fees' => 'Owó orí, ìdánilójú àti HOA',
+            'note' => 'Ó ṣe ìṣirò pé iye èlé kò yípadà. PMI àti owó ìparí àdéhùn kò sí níbẹ̀.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Èlé Oníròyìn',
+        'title' => 'Ẹ̀rọ Ìṣirò Èlé Oníròyìn - Ìdàgbàsókè Ìfipamọ́ àti Ìdókòwò',
+        'description' => 'Wo bí owó ìbẹ̀rẹ̀ àti owó oṣooṣù tí o ń fi kún un ṣe ń dàgbà pẹ̀lú èlé oníròyìn, tí a ń fi kún lọ́dọọdún, ní ìdámẹ́rin ọdún, lóṣooṣù tàbí lójoojúmọ́.',
+        'faq' => [
+            [
+                'question' => 'Kí ni èlé oníròyìn?',
+                'answer' => 'Èlé tí a fi kún owó rẹ, tí ó sì tún ń mú èlé jáde fúnra rẹ̀. Bí àkókò ti ń lọ, èlé lórí èlé ń dàgbà yára ju owó tí a fi sí i lọ.',
+            ],
+            [
+                'question' => 'Kí ni ìgbà tí a ń fi èlé kún un ń yí padà?',
+                'answer' => 'Ó ń yí iye ìgbà tí a ń fi èlé kún un padà. Bí a bá ṣe ń fi kún un sí i tó, bẹ́ẹ̀ ni o ń jèrè sí i ní iye kan náà: 7% tí a ń fi kún lóṣooṣù jẹ́ 7.23% lọ́dún ní tòótọ́.',
+            ],
+            [
+                'question' => 'Ìgbà wo ni a ń fi owó tí a ń fi kún un sí?',
+                'answer' => 'Ní òpin oṣù kọ̀ọ̀kan. Owó kọ̀ọ̀kan yóò sì máa mú èlé jáde fún àwọn oṣù tó kù.',
+            ],
+            [
+                'question' => 'Ṣé ó ní owó orí tàbí ìdíyelé owó nínú?',
+                'answer' => 'Rárá. Èsì náà ni owó tó wà ṣáájú owó orí, owó ọ̀yà àti ìdíyelé owó.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Owó ìbẹ̀rẹ̀',
+            'contribution' => 'Owó oṣooṣù tí a ń fi kún un',
+            'rate' => 'Iye èlé ọdọọdún',
+            'years' => 'Ọdún',
+        ],
+        'labels' => [
+            'years_too_long' => 'Tẹ ọdún tí kò ju 100 lọ',
+            'final_balance' => 'Owó ìkẹyìn',
+            'interest_earned' => 'Èlé tí a jèrè',
+            'of_balance' => '%:percent ti iye owó ìkẹyìn',
+            'total_contributions' => 'Àpapọ̀ owó tí a fi kún un',
+            'effective_rate' => 'Ìwọ̀n èlé ọdọọdún tó gbéṣẹ́',
+            'effective_rate_hint' => 'Ìwọ̀n èlé pẹ̀lú èlé onípọ̀ sí i',
+            'principal' => 'Owó ìbẹ̀rẹ̀',
+            'contributions' => 'Owó tí a ń fi kún un lóṣooṣù',
+            'interest' => 'Èlé',
+            'note' => 'A máa ń fi owó ìtìlẹ́yìn kún un ní òpin oṣù kọ̀ọ̀kan. A kò ka owó orí, owó ìdíyelé àti ìdíyelé owó tó ń lọ sókè mọ́ ọn.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Ibi-Ìfowópamọ́',
+        'title' => 'Ẹ̀rọ Ìṣirò Ibi-Ìfowópamọ́ - Iye Tí Wàá Fi Pamọ́ Lóṣooṣù',
+        'description' => 'Ṣe àwárí iye tí o gbọdọ̀ fi pamọ́ lóṣooṣù láti dé ibi-ìfowópamọ́ rẹ ní ọjọ́ tí a ti yàn, pẹ̀lú ohun tí o ti ní àti èlé tó ń mú wá.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò owó tí a ń fi pamọ́ lóṣooṣù?',
+                'answer' => 'Owó ìfowópamọ́ rẹ lọ́wọ́lọ́wọ́ ń pọ̀ sí i pẹ̀lú èlé títí di ọjọ́ tí a yàn. Ẹ̀rọ ìṣirò náà ń wá iye owó oṣooṣù kan náà tó máa bo ìyókù ibi-àfojúsùn, pẹ̀lú èlé tí àwọn owó yẹn ń mú wá.',
+            ],
+            [
+                'question' => 'Kí ni bí n kò bá ní èlé?',
+                'answer' => 'Tẹ 0%. Nígbà náà, owó oṣooṣù ni iye tí ó ṣì kù láti rí, tí a pín sí iye oṣù.',
+            ],
+            [
+                'question' => 'Kí ló dé tí owó oṣooṣù fi jẹ́ 0?',
+                'answer' => 'Owó ìfowópamọ́ rẹ lọ́wọ́lọ́wọ́ yóò dé ibi-àfojúsùn fúnra rẹ̀ pẹ̀lú èlé tó ń mú wá, nítorí náà kò sí owó tí a nílò láti fi kún un.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Ibi-àfojúsùn ìfowópamọ́',
+            'current' => 'Owó ìfowópamọ́ lọ́wọ́lọ́wọ́',
+            'rate' => 'Ìwọ̀n èlé ọdọọdún',
+            'years' => 'Ọdún mélòó láti dé ibi-àfojúsùn',
+        ],
+        'labels' => [
+            'years_required' => 'Tẹ ó kéré tán ọdún 1',
+            'years_too_long' => 'Tẹ ó pọ̀ jù ọdún 100',
+            'monthly_deposit' => 'Owó oṣooṣù',
+            'for_months' => 'Fún oṣù :count',
+            'total_deposits' => 'Àpapọ̀ owó tí a fi sílẹ̀',
+            'interest_earned' => 'Èlé tí a rí',
+            'final_balance' => 'Iye owó ìkẹyìn',
+            'reached_without_deposits' => 'Owó ìfowópamọ́ rẹ lọ́wọ́lọ́wọ́ yóò dé ibi-àfojúsùn fúnra rẹ̀',
+            'current' => 'Owó ìfowópamọ́ lọ́wọ́lọ́wọ́',
+            'deposits' => 'Owó oṣooṣù',
+            'interest' => 'Èlé',
+            'note' => 'A máa ń ṣe èlé onípọ̀ sí i lóṣooṣù, a sì máa ń fi owó sílẹ̀ ní òpin oṣù kọ̀ọ̀kan.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò ROI',
+        'title' => 'Ẹ̀rọ Ìṣirò ROI - Ìpadàbọ̀ Owó Ìdókòwò àti ROI Ọdọọdún',
+        'description' => 'Ṣírò ìpadàbọ̀ owó ìdókòwò, èrè tàbí àdánù àti ROI ọdọọdún láti inú owó tí a fi sí i, owó tó padà wá àti àkókò tí a fi dúró.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò ROI?',
+                'answer' => 'ROI = (owó tó padà wá − owó tí a fi sí i) ÷ owó tí a fi sí i. Ìdókòwò 10,000 tó mú 15,000 padà wá ní ROI 50%.',
+            ],
+            [
+                'question' => 'Kí ni ROI ọdọọdún?',
+                'answer' => 'Ìwọ̀n ìdàgbàsókè ọdọọdún tó fúnni ní èsì kan náà, tí a tún ń pè ní CAGR: (tó padà wá ÷ tí a fi sí i)^(1 ÷ ọdún) − 1. Ó jẹ́ kí o lè fi àwọn ìdókòwò tí a dúró fún àkókò yàtọ̀ síra wé ara wọn.',
+            ],
+            [
+                'question' => 'Ṣé ROI lè jẹ́ òdì (negative)?',
+                'answer' => 'Bẹ́ẹ̀ ni. Tí o bá gba owó tó kéré ju èyí tí o fi sínú ìdókòwò lọ, ROI yóò jẹ́ òdì, yóò sì fi ìpín owó tí o pàdánù hàn.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Iye owó tí a fi dókòwò',
+            'returned' => 'Iye owó tí a gbà padà',
+            'years' => 'Iye ọdún tí a fi dúró',
+        ],
+        'labels' => [
+            'invested_required' => 'Tẹ iye owó tí a fi dókòwò sii',
+            'roi' => 'ROI',
+            'gain' => 'Ère',
+            'annualized_roi' => 'ROI ọdọọdún',
+            'annualized_hint' => 'Tẹ iye ọdún tí a fi dúró sii kí o lè rí i',
+            'multiple' => 'Ìlọ́po owó',
+            'returned' => 'Iye owó tí a gbà padà',
+            'invested' => 'Iye owó tí a fi dókòwò',
         ],
     ],
 ];

@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Jangka waktu pinjaman dalam',
+
+    'compounding' => 'Pemajemukan',
+
     'account' => 'Nomor rekening',
 
     'amount' => 'Jumlah (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Catatan transfer',
 
     'tolerance' => 'Toleransi warna',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang solid (logo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Lingkaran',
         'static' => 'Statis',
         'dynamic' => 'Dinamis',
+        'years' => 'Tahun',
+        'months' => 'Bulan',
+        'annually' => 'Tahunan',
+        'quarterly' => 'Triwulanan',
+        'monthly' => 'Bulanan',
+        'daily' => 'Harian',
     ],
 ];

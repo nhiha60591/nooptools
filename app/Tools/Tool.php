@@ -10,9 +10,9 @@ use Illuminate\Support\Facades\View;
  *
  * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool, form?: bool, when?: array<string, list<string>>, max_length?: int, currency?: string, inputmode?: string}
  * @phpstan-type ToolExample array{input: string, output: string}
- * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
+ * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent'|'count', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
  * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}
- * @phpstan-type ToolField array{default: int|float, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent', when?: array<string, list<string>>}
+ * @phpstan-type ToolField array{default: int|float, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent'|'count', when?: array<string, list<string>>}
  */
 final readonly class Tool
 {

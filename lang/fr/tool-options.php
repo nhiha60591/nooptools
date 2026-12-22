@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Banque',
 
+    'term_unit' => 'Durée du prêt en',
+
+    'compounding' => 'Capitalisation',
+
     'account' => 'Numéro de compte',
 
     'amount' => 'Montant (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Motif du virement',
 
     'tolerance' => 'Tolérance de couleur',
+
     'choices' => [
         'ai' => 'IA (photos)',
         'solid' => 'Fond uni (logos)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Cercle',
         'static' => 'Statique',
         'dynamic' => 'Dynamique',
+        'years' => 'Années',
+        'months' => 'Mois',
+        'annually' => 'Annuelle',
+        'quarterly' => 'Trimestrielle',
+        'monthly' => 'Mensuelle',
+        'daily' => 'Quotidienne',
     ],
 ];

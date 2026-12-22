@@ -45,4 +45,9 @@ return [
         'name' => 'Àwọn irinṣẹ́ àwòrán',
         'description' => 'Ṣàtúnṣe àwọn àwòrán lórí íńtánẹ́ẹ̀tì: yọ ẹ̀yìn àwòrán kúrò àti ọ̀pọ̀lọpọ̀ nǹkan mìíràn.',
     ],
+
+    'finance' => [
+        'name' => 'Àwọn ẹ̀rọ ìṣirò ìnáwó',
+        'description' => 'Ṣírò owó ìsanwó awin àti awin ilé (mọ́gìjì), èlé oníròyìn, àfojúsùn ìfipamọ́ owó àti èrè lórí ìdókòwò.',
+    ],
 ];

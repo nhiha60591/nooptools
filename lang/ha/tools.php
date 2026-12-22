@@ -1581,8 +1581,14 @@ return [
         'title' => 'Mai Canza Kuɗi: USD, EUR, GBP, JPY, VND da Kuɗaɗe 60',
         'description' => 'Canza kuɗi tsakanin kuɗaɗen duniya 60, ciki har da dalar Amurka, yuro, fam, yen da dong na Vietnam, da farashin musaya da ake sabuntawa kowace rana.',
         'faq' => [
-            ['question' => 'Sau nawa ake sabunta farashin musaya?', 'answer' => 'Sau ɗaya a rana. Waɗannan farashin tsakiyar kasuwa ne, tsakanin farashin saye da na sayarwa, don haka bankinka ko katinka na iya amfani da farashi da ya ɗan bambanta.'],
-            ['question' => 'Zan iya raba canjin?', 'answer' => 'Eh. Adireshin shafin yana adana adadi da kuɗaɗe, don haka za ka iya yi masa alama ko aika hanyar haɗin.'],
+            [
+                'question' => 'Sau nawa ake sabunta farashin musaya?',
+                'answer' => 'Sau ɗaya a rana. Waɗannan farashin tsakiyar kasuwa ne, tsakanin farashin saye da na sayarwa, don haka bankinka ko katinka na iya amfani da farashi da ya ɗan bambanta.',
+            ],
+            [
+                'question' => 'Zan iya raba canjin?',
+                'answer' => 'Eh. Adireshin shafin yana adana adadi da kuɗaɗe, don haka za ka iya yi masa alama ko aika hanyar haɗin.',
+            ],
         ],
         'labels' => [
             'amount' => 'Adadi',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Riba',
             'margin' => 'Margin',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Na\'urar Lissafin Rance',
+        'title' => 'Na\'urar Lissafin Rance - Biyan Wata-wata, Riba da Lokacin Gama Biya',
+        'description' => 'Lissafa biyan wata-wata, jimillar riba da jimillar kuɗin rance, sannan ka ga yadda ƙarin biyan kuɗi ke rage lokacinsa.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya ake lissafin biyan wata-wata?',
+                'answer' => 'Tana amfani da ma\'aunin amortization na yau da kullum: biyan kuɗi = P × r ÷ (1 − (1 + r)^−n), inda P ke nufin adadin rance, r ƙimar riba ta wata (ribar shekara ÷ 12) kuma n yawan watanni.',
+            ],
+            [
+                'question' => 'Me ƙarin biyan kuɗi na wata-wata yake yi?',
+                'answer' => 'Kowane ƙarin kuɗi yana shiga kai tsaye cikin asalin rance, don haka ribar da ke taruwa kowane wata tana raguwa. Rancen yana ƙarewa da wuri kuma yana kashe kuɗi kaɗan gaba ɗaya.',
+            ],
+            [
+                'question' => 'Shin ta ƙunshi kuɗin hidima, inshora ko haraji?',
+                'answer' => 'A\'a. Ta ƙunshi asalin rance da riba a ƙayyadadden adadi kawai. Ƙara kuɗin hidimar rance, inshora ko harajin kadara daban.',
+            ],
+            [
+                'question' => 'Idan ribar ta kasance 0% fa?',
+                'answer' => 'Ana raba adadin rance ne kawai da yawan watanni, kuma ba a ɗora wata riba ba.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Adadin rance',
+            'rate' => 'Ribar shekara',
+            'term_years' => 'Wa\'adin rance (shekaru)',
+            'term_months' => 'Wa\'adin rance (watanni)',
+            'extra' => 'Ƙarin biyan kuɗi na wata-wata',
+        ],
+        'labels' => [
+            'term_required' => 'Shigar da wa\'adin rance na akalla wata 1',
+            'term_too_long' => 'Wa\'adin rance bai wuce shekara 100 ba',
+            'monthly_payment' => 'Biyan wata-wata',
+            'includes_extra' => 'Ya haɗa da ƙarin :amount',
+            'total_interest' => 'Jimillar riba',
+            'of_total' => 'Kashi :percent na jimillar da aka biya',
+            'interest_saved' => 'Ribar da ta ragu da :amount',
+            'total_paid' => 'Jimillar da aka biya',
+            'payoff_time' => 'Lokacin gama biya',
+            'payments' => 'Biyan wata-wata :count',
+            'time_saved' => 'Da wuri da :time',
+            'principal' => 'Adadin rance',
+            'interest' => 'Riba',
+            'note' => 'Tana ɗaukar ƙayyadaddiyar riba, biyan wata-wata da rashin kuɗin hidima.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Na\'urar Lissafin Jinginar Gida',
+        'title' => 'Na\'urar Lissafin Jinginar Gida - Biyan Wata-wata tare da Haraji da Inshora',
+        'description' => 'Lissafa biyan jinginar gidanka na wata-wata daga farashin gida, kuɗin farko da ka biya, riba da wa\'adi, har da harajin kadara, inshora da kuɗin HOA.',
+        'faq' => [
+            [
+                'question' => 'Me ke cikin biyan wata-wata?',
+                'answer' => 'Asalin rance da riba, tare da kashi ɗaya cikin goma sha biyu na harajin kadara na shekara da inshorar gida, da duk wani kuɗin HOA na wata-wata.',
+            ],
+            [
+                'question' => 'Nawa ne kuɗin farko da ake buƙata?',
+                'answer' => 'Ya danganta da mai ba da rance da nau\'in rancen. 20% ya zama ruwan dare domin yawanci yana kauce wa inshorar jinginar gida ta kai (PMI), amma rance da yawa suna karɓar ƙasa da haka.',
+            ],
+            [
+                'question' => 'Shin PMI na ciki?',
+                'answer' => 'A\'a. Idan kuɗin farkonka bai kai 20% ba, mai ba da rance zai iya ƙara PMI. Ƙara kuɗinsa na shekara a filin inshorar gida don haɗa shi.',
+            ],
+            [
+                'question' => 'Shin yana aiki ga jinginar gida mai riba mai canzawa?',
+                'answer' => 'Yana ɗaukar cewa kuɗin ruwa ba ya canzawa a tsawon lokacin rancen. Ga rancen gida mai kuɗin ruwa mai canzawa, yana nuna biyan kuɗi na kuɗin ruwa na yanzu kawai.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Farashin gida',
+            'down_payment' => 'Kuɗin gaba da za a biya',
+            'rate' => 'Kuɗin ruwa na shekara',
+            'term_years' => 'Tsawon lokacin rance (shekaru)',
+            'property_tax' => 'Harajin kadara a kowace shekara',
+            'insurance' => 'Inshorar gida a kowace shekara',
+            'hoa' => 'Kuɗin HOA a kowane wata',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Kuɗin gaba zai iya kaiwa 100% a mafi yawa',
+            'term_required' => 'Shigar da tsawon rance na aƙalla shekara 1',
+            'monthly_payment' => 'Biyan kuɗi na wata-wata',
+            'principal_interest' => 'Asalin rance da ruwa',
+            'of_payment' => 'Kashi :percent na biyan kuɗin',
+            'loan_amount' => 'Adadin rance',
+            'down_payment_amount' => 'Kuɗin gaba na :amount',
+            'total_interest' => 'Jimillar kuɗin ruwa',
+            'over_term' => 'A tsawon biyan kuɗi na wata-wata :count',
+            'property_tax' => 'Harajin kadara',
+            'insurance' => 'Inshorar gida',
+            'hoa' => 'Kuɗin HOA',
+            'taxes_fees' => 'Haraji, inshora da HOA',
+            'note' => 'Yana ɗaukar cewa kuɗin ruwa ba ya canzawa. Ba a haɗa da PMI da kuɗaɗen rufe ciniki ba.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Na\'urar Lissafin Ruwa Mai Haɓaka',
+        'title' => 'Na\'urar Lissafin Ruwa Mai Haɓaka - Haɓakar Ajiya da Jari',
+        'description' => 'Duba yadda adadin farawa da gudummawar wata-wata ke haɓaka da ruwa mai haɓaka, a kowace shekara, kwata, wata ko rana.',
+        'faq' => [
+            [
+                'question' => 'Menene ruwa mai haɓaka?',
+                'answer' => 'Ruwa ne da ake ƙarawa a kan kuɗinka, sannan shi ma ya fara samar da ruwa. Da shigewar lokaci, ruwan da ke kan ruwa yana haɓaka fiye da kuɗin da ka saka.',
+            ],
+            [
+                'question' => 'Me mitar haɓakawa take canzawa?',
+                'answer' => 'Sau nawa ake ƙara ruwa. Idan ana ƙara shi sau da yawa, kana samun riba fiye da haka a kan kuɗin ruwa ɗaya: 7% da ake haɓakawa kowane wata daidai yake da 7.23% a shekara.',
+            ],
+            [
+                'question' => 'Yaushe ake ƙara gudummawa?',
+                'answer' => 'A ƙarshen kowane wata. Kowace gudummawa za ta samar da ruwa a watannin da suka rage.',
+            ],
+            [
+                'question' => 'Shin yana haɗa da haraji ko hauhawar farashi?',
+                'answer' => 'A\'a. Sakamakon shi ne kuɗin kafin haraji, kuɗaɗen aiki da hauhawar farashi.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Adadin farawa',
+            'contribution' => 'Gudummawar wata-wata',
+            'rate' => 'Kuɗin ruwa na shekara',
+            'years' => 'Shekaru',
+        ],
+        'labels' => [
+            'years_too_long' => 'Shigar da shekaru 100 a mafi yawa',
+            'final_balance' => 'Kuɗin ƙarshe',
+            'interest_earned' => 'Ruwan da aka samu',
+            'of_balance' => 'Kashi :percent na ma\'aunin ƙarshe',
+            'total_contributions' => 'Jimillar gudummawa',
+            'effective_rate' => 'Ribar shekara mai tasiri',
+            'effective_rate_hint' => 'Riba tare da ribar riba-kan-riba',
+            'principal' => 'Adadin farawa',
+            'contributions' => 'Gudummawar wata-wata',
+            'interest' => 'Riba',
+            'note' => 'Ana ƙara gudummawa a ƙarshen kowane wata. Ba a haɗa haraji, kuɗaɗen aiki da hauhawar farashi ba.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Na\'urar Lissafin Burin Tanadi',
+        'title' => 'Na\'urar Lissafin Burin Tanadi - Nawa za a Ajiye Kowane Wata',
+        'description' => 'Gano nawa za ka ajiye kowane wata don cimma burin tanadi kafin wa\'adi, tare da la\'akari da abin da kake da shi da ribar da yake samu.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin ajiyar wata-wata?',
+                'answer' => 'Tanadin da kake da shi yanzu yana girma da riba har zuwa wa\'adi. Na\'urar tana gano ajiyar wata-wata daidai wa daida da zai cike sauran burin, har da ribar da waɗannan ajiya ke samu.',
+            ],
+            [
+                'question' => 'Idan ba ni da riba fa?',
+                'answer' => 'Shigar da 0%. Sai ajiyar wata-wata ta zama adadin da ake buƙata a raba shi da yawan watanni.',
+            ],
+            [
+                'question' => 'Me yasa ajiyar wata-wata take 0?',
+                'answer' => 'Tanadin da kake da shi yanzu yana kai burin da kansa ta ribar da yake samu, don haka ba a buƙatar ajiya.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Burin tanadi',
+            'current' => 'Tanadin yanzu',
+            'rate' => 'Ribar shekara',
+            'years' => 'Shekarun cimma buri',
+        ],
+        'labels' => [
+            'years_required' => 'Shigar da aƙalla shekara 1',
+            'years_too_long' => 'Shigar da shekaru ba su wuce 100 ba',
+            'monthly_deposit' => 'Ajiyar wata-wata',
+            'for_months' => 'Tsawon watanni :count',
+            'total_deposits' => 'Jimillar ajiya',
+            'interest_earned' => 'Ribar da aka samu',
+            'final_balance' => 'Ma\'aunin ƙarshe',
+            'reached_without_deposits' => 'Tanadin da kake da shi yanzu yana kai burin da kansa',
+            'current' => 'Tanadin yanzu',
+            'deposits' => 'Ajiyar wata-wata',
+            'interest' => 'Riba',
+            'note' => 'Ana ƙara riba kowane wata, kuma ana yin ajiya a ƙarshen kowane wata.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Na\'urar Lissafin ROI',
+        'title' => 'Na\'urar Lissafin ROI - Ribar Jari da ROI na Shekara',
+        'description' => 'Lissafa ribar jari, riba ko asara da ROI na shekara daga adadin da aka zuba, adadin da ya dawo da lokacin da aka riƙe.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin ROI?',
+                'answer' => 'ROI = (adadin da ya dawo − adadin da aka zuba) ÷ adadin da aka zuba. Jarin 10,000 da ya dawo da 15,000 yana da ROI na 50%.',
+            ],
+            [
+                'question' => 'Menene ROI na shekara?',
+                'answer' => 'Adadin girma na shekara da ke ba da sakamako ɗaya, ana kuma kiransa CAGR: (abin da ya dawo ÷ abin da aka zuba)^(1 ÷ shekaru) − 1. Yana ba ka damar kwatanta jari da aka riƙe na tsawon lokaci daban-daban.',
+            ],
+            [
+                'question' => 'Shin ROI zai iya zama mara kyau (negative)?',
+                'answer' => 'Eh. Idan abin da ka dawo da shi ya yi ƙasa da abin da ka zuba, ROI zai zama mara kyau (negative) kuma yana nuna kaso na asarar da ka yi.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Adadin kuɗin da aka zuba',
+            'returned' => 'Adadin kuɗin da aka dawo da shi',
+            'years' => 'Shekarun da aka riƙe',
+        ],
+        'labels' => [
+            'invested_required' => 'Shigar da adadin kuɗin da aka zuba',
+            'roi' => 'ROI',
+            'gain' => 'Riba',
+            'annualized_roi' => 'ROI na shekara-shekara',
+            'annualized_hint' => 'Shigar da shekarun da aka riƙe domin ganin sa',
+            'multiple' => 'Ninkin kuɗi',
+            'returned' => 'Adadin kuɗin da aka dawo da shi',
+            'invested' => 'Adadin kuɗin da aka zuba',
         ],
     ],
 ];

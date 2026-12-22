@@ -45,4 +45,9 @@ return [
         'name' => 'Instrumente pentru imagini',
         'description' => 'Editează imagini online: elimină fundalul și multe altele.',
     ],
+
+    'finance' => [
+        'name' => 'Calculatoare financiare',
+        'description' => 'Calculează ratele pentru credite și ipoteci, dobânda compusă, obiectivele de economisire și randamentul investițiilor.',
+    ],
 ];

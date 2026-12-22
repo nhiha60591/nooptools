@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Ngân hàng',
 
+    'term_unit' => 'Thời hạn vay tính theo',
+
+    'compounding' => 'Cách tính lãi kép',
+
     'account' => 'Số tài khoản',
 
     'amount' => 'Số tiền (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Nội dung chuyển khoản',
 
     'tolerance' => 'Độ lệch màu',
+
     'choices' => [
         'ai' => 'AI (ảnh chụp)',
         'solid' => 'Nền một màu (logo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Hình tròn',
         'static' => 'Tĩnh',
         'dynamic' => 'Động',
+        'years' => 'Năm',
+        'months' => 'Tháng',
+        'annually' => 'Hằng năm',
+        'quarterly' => 'Hằng quý',
+        'monthly' => 'Hằng tháng',
+        'daily' => 'Hằng ngày',
     ],
 ];

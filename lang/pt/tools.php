@@ -1581,8 +1581,14 @@ return [
         'title' => 'Conversor de moedas: USD, EUR, GBP, JPY, VND e 60 moedas',
         'description' => 'Converta dinheiro entre 60 moedas do mundo, incluindo dólar americano, euro, libra, iene e dong vietnamita, com câmbio atualizado diariamente.',
         'faq' => [
-            ['question' => 'Com que frequência as cotações são atualizadas?', 'answer' => 'Uma vez por dia. São taxas médias de mercado, entre o preço de compra e o de venda, então seu banco ou cartão pode usar uma taxa um pouco diferente.'],
-            ['question' => 'Posso compartilhar uma conversão?', 'answer' => 'Sim. O endereço da página guarda o valor e as moedas, então você pode salvá-lo nos favoritos ou enviar o link.'],
+            [
+                'question' => 'Com que frequência as cotações são atualizadas?',
+                'answer' => 'Uma vez por dia. São taxas médias de mercado, entre o preço de compra e o de venda, então seu banco ou cartão pode usar uma taxa um pouco diferente.',
+            ],
+            [
+                'question' => 'Posso compartilhar uma conversão?',
+                'answer' => 'Sim. O endereço da página guarda o valor e as moedas, então você pode salvá-lo nos favoritos ou enviar o link.',
+            ],
         ],
         'labels' => [
             'amount' => 'Valor',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Lucro',
             'margin' => 'Margem',
             'markup' => 'Markup',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Calculadora de Empréstimo',
+        'title' => 'Calculadora de Empréstimo - Parcela Mensal, Juros e Prazo de Quitação',
+        'description' => 'Calcule a parcela mensal, o total de juros e o custo total de um empréstimo e veja como pagamentos extras o encurtam.',
+        'faq' => [
+            [
+                'question' => 'Como a parcela mensal é calculada?',
+                'answer' => 'Usa a fórmula padrão de amortização (Tabela Price): parcela = P × r ÷ (1 − (1 + r)^−n), em que P é o valor do empréstimo, r a taxa mensal (taxa anual ÷ 12) e n o número de meses.',
+            ],
+            [
+                'question' => 'O que um pagamento extra mensal faz?',
+                'answer' => 'Todo valor extra vai direto para o principal, então se acumulam menos juros a cada mês. O empréstimo termina mais cedo e custa menos no total.',
+            ],
+            [
+                'question' => 'Inclui tarifas, seguro ou impostos?',
+                'answer' => 'Não. Considera apenas o principal e os juros a uma taxa fixa. Some separadamente as tarifas do empréstimo, o seguro ou os impostos sobre o imóvel.',
+            ],
+            [
+                'question' => 'E se a taxa de juros for 0%?',
+                'answer' => 'O valor do empréstimo é simplesmente dividido pelo número de meses, sem cobrança de juros.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Valor do empréstimo',
+            'rate' => 'Taxa de juros anual',
+            'term_years' => 'Prazo do empréstimo (anos)',
+            'term_months' => 'Prazo do empréstimo (meses)',
+            'extra' => 'Pagamento extra mensal',
+        ],
+        'labels' => [
+            'term_required' => 'Informe um prazo de pelo menos 1 mês',
+            'term_too_long' => 'O prazo do empréstimo pode ser de no máximo 100 anos',
+            'monthly_payment' => 'Parcela mensal',
+            'includes_extra' => 'Inclui :amount extra',
+            'total_interest' => 'Total de juros',
+            'of_total' => 'Ou seja, :percent do total pago',
+            'interest_saved' => 'Economia de :amount em juros',
+            'total_paid' => 'Total pago',
+            'payoff_time' => 'Prazo de quitação',
+            'payments' => ':count parcelas mensais',
+            'time_saved' => ':time mais cedo',
+            'principal' => 'Valor do empréstimo',
+            'interest' => 'Juros',
+            'note' => 'Considera taxa de juros fixa, parcelas mensais e nenhuma tarifa.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Calculadora de Financiamento Imobiliário',
+        'title' => 'Calculadora de Financiamento Imobiliário - Parcela Mensal com Impostos e Seguro',
+        'description' => 'Calcule a parcela mensal do seu financiamento imobiliário a partir do valor do imóvel, entrada, taxa e prazo, incluindo IPTU, seguro e taxa de condomínio.',
+        'faq' => [
+            [
+                'question' => 'O que está incluído na parcela mensal?',
+                'answer' => 'Amortização e juros do empréstimo, mais um doze avos do IPTU anual e do seguro residencial, mais a taxa de condomínio mensal, se houver.',
+            ],
+            [
+                'question' => 'De quanto preciso para a entrada?',
+                'answer' => 'Depende do banco e do tipo de financiamento. 20% é um valor comum porque normalmente evita o seguro hipotecário privado (PMI), mas muitos financiamentos aceitam menos.',
+            ],
+            [
+                'question' => 'O PMI está incluído?',
+                'answer' => 'Não. Se a sua entrada for inferior a 20%, o credor pode cobrar PMI. Some o custo anual dele ao campo de seguro residencial para incluí-lo.',
+            ],
+            [
+                'question' => 'Funciona para financiamentos com taxa variável?',
+                'answer' => 'Ele pressupõe uma taxa fixa durante todo o prazo. Em um financiamento com taxa variável, mostra a parcela apenas para a taxa atual.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Valor do imóvel',
+            'down_payment' => 'Entrada',
+            'rate' => 'Taxa de juros anual',
+            'term_years' => 'Prazo do financiamento (anos)',
+            'property_tax' => 'IPTU por ano',
+            'insurance' => 'Seguro residencial por ano',
+            'hoa' => 'Taxa de condomínio por mês',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'A entrada pode ser de no máximo 100%',
+            'term_required' => 'Informe um prazo de financiamento de pelo menos 1 ano',
+            'monthly_payment' => 'Parcela mensal',
+            'principal_interest' => 'Amortização e juros',
+            'of_payment' => 'Corresponde a :percent da parcela',
+            'loan_amount' => 'Valor financiado',
+            'down_payment_amount' => ':amount de entrada',
+            'total_interest' => 'Total de juros',
+            'over_term' => 'Em :count parcelas mensais',
+            'property_tax' => 'IPTU',
+            'insurance' => 'Seguro residencial',
+            'hoa' => 'Taxa de condomínio',
+            'taxes_fees' => 'Impostos, seguro e condomínio',
+            'note' => 'Pressupõe uma taxa de juros fixa. PMI e custos de fechamento não estão incluídos.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calculadora de Juros Compostos',
+        'title' => 'Calculadora de Juros Compostos - Crescimento de Poupança e Investimentos',
+        'description' => 'Veja como um valor inicial e aportes mensais crescem com juros compostos, capitalizados anualmente, trimestralmente, mensalmente ou diariamente.',
+        'faq' => [
+            [
+                'question' => 'O que são juros compostos?',
+                'answer' => 'Juros que são somados ao seu saldo e passam a render juros também. Com o tempo, os juros sobre juros crescem mais rápido que os depósitos.',
+            ],
+            [
+                'question' => 'O que muda com a frequência de capitalização?',
+                'answer' => 'Com que frequência os juros são somados. Quanto mais frequente, mais você ganha à mesma taxa: 7% capitalizados mensalmente equivalem a uma taxa efetiva de 7,23% ao ano.',
+            ],
+            [
+                'question' => 'Quando os aportes são adicionados?',
+                'answer' => 'No final de cada mês. Cada aporte rende juros pelos meses restantes.',
+            ],
+            [
+                'question' => 'Inclui impostos ou inflação?',
+                'answer' => 'Não. O resultado é o saldo antes de impostos, taxas e inflação.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Valor inicial',
+            'contribution' => 'Aporte mensal',
+            'rate' => 'Taxa de juros anual',
+            'years' => 'Anos',
+        ],
+        'labels' => [
+            'years_too_long' => 'Informe no máximo 100 anos',
+            'final_balance' => 'Saldo final',
+            'interest_earned' => 'Juros ganhos',
+            'of_balance' => ':percent do saldo final',
+            'total_contributions' => 'Total de aportes',
+            'effective_rate' => 'Taxa anual efetiva',
+            'effective_rate_hint' => 'Taxa com a capitalização incluída',
+            'principal' => 'Valor inicial',
+            'contributions' => 'Aportes mensais',
+            'interest' => 'Juros',
+            'note' => 'Os aportes são feitos no final de cada mês. Impostos, taxas e inflação não estão incluídos.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Calculadora de Meta de Poupança',
+        'title' => 'Calculadora de Meta de Poupança - Quanto Guardar por Mês',
+        'description' => 'Descubra quanto guardar por mês para atingir uma meta de poupança até um prazo, considerando o que você já tem e os juros que rende.',
+        'faq' => [
+            [
+                'question' => 'Como é calculado o depósito mensal?',
+                'answer' => 'Sua poupança atual cresce com juros até o prazo final. A calculadora encontra o depósito mensal fixo que cobre o restante da meta, incluindo os juros que esses depósitos rendem.',
+            ],
+            [
+                'question' => 'E se não houver juros?',
+                'answer' => 'Informe 0%. O depósito mensal será então o valor que ainda falta dividido pelo número de meses.',
+            ],
+            [
+                'question' => 'Por que o depósito mensal é 0?',
+                'answer' => 'Sua poupança atual atinge a meta sozinha com os juros que rende, então não são necessários depósitos.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Meta de poupança',
+            'current' => 'Poupança atual',
+            'rate' => 'Taxa de juros anual',
+            'years' => 'Anos para atingir a meta',
+        ],
+        'labels' => [
+            'years_required' => 'Informe pelo menos 1 ano',
+            'years_too_long' => 'Informe no máximo 100 anos',
+            'monthly_deposit' => 'Depósito mensal',
+            'for_months' => 'Por :count meses',
+            'total_deposits' => 'Total de depósitos',
+            'interest_earned' => 'Juros ganhos',
+            'final_balance' => 'Saldo final',
+            'reached_without_deposits' => 'Sua poupança atual atinge a meta sozinha',
+            'current' => 'Poupança atual',
+            'deposits' => 'Depósitos mensais',
+            'interest' => 'Juros',
+            'note' => 'Os juros são capitalizados mensalmente e os depósitos são feitos no final de cada mês.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Calculadora de ROI',
+        'title' => 'Calculadora de ROI - Retorno sobre o Investimento e ROI Anualizado',
+        'description' => 'Calcule o retorno sobre o investimento, o ganho ou a perda e o ROI anualizado a partir do valor investido, do valor recebido e do tempo de aplicação.',
+        'faq' => [
+            [
+                'question' => 'Como o ROI é calculado?',
+                'answer' => 'ROI = (valor recebido − valor investido) ÷ valor investido. Um investimento de 10.000 que retorna 15.000 tem um ROI de 50%.',
+            ],
+            [
+                'question' => 'O que é ROI anualizado?',
+                'answer' => 'A taxa de crescimento anual que gera o mesmo resultado, também chamada de CAGR: (recebido ÷ investido)^(1 ÷ anos) − 1. Ela permite comparar investimentos mantidos por períodos diferentes.',
+            ],
+            [
+                'question' => 'O ROI pode ser negativo?',
+                'answer' => 'Sim. Se você receber de volta menos do que investiu, o ROI será negativo e mostrará o percentual que você perdeu.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Valor investido',
+            'returned' => 'Valor recebido',
+            'years' => 'Anos de aplicação',
+        ],
+        'labels' => [
+            'invested_required' => 'Informe o valor investido',
+            'roi' => 'ROI',
+            'gain' => 'Ganho',
+            'annualized_roi' => 'ROI anualizado',
+            'annualized_hint' => 'Informe os anos de aplicação para ver',
+            'multiple' => 'Múltiplo do capital',
+            'returned' => 'Valor recebido',
+            'invested' => 'Valor investido',
         ],
     ],
 ];

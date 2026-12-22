@@ -45,4 +45,9 @@ return [
         'name' => 'Alat gambar',
         'description' => 'Edit gambar online: hapus latar belakang dan lainnya.',
     ],
+
+    'finance' => [
+        'name' => 'Kalkulator keuangan',
+        'description' => 'Hitung cicilan pinjaman dan KPR, bunga majemuk, target tabungan, dan return on investment (ROI).',
+    ],
 ];

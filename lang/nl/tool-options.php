@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Looptijd van de lening in',
+
+    'compounding' => 'Samengestelde rente',
+
     'account' => 'Rekeningnummer',
 
     'amount' => 'Bedrag (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Omschrijving overboeking',
 
     'tolerance' => 'Kleurtolerantie',
+
     'choices' => [
         'ai' => 'AI (foto’s)',
         'solid' => 'Effen achtergrond (logo’s)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Cirkel',
         'static' => 'Statisch',
         'dynamic' => 'Dynamisch',
+        'years' => 'Jaren',
+        'months' => 'Maanden',
+        'annually' => 'Jaarlijks',
+        'quarterly' => 'Per kwartaal',
+        'monthly' => 'Maandelijks',
+        'daily' => 'Dagelijks',
     ],
 ];

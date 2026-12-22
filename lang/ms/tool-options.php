@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Tempoh pinjaman dalam',
+
+    'compounding' => 'Pengkompaunan',
+
     'account' => 'Nombor akaun',
 
     'amount' => 'Jumlah (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Catatan pemindahan',
 
     'tolerance' => 'Toleransi warna',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang pepejal (logo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Bulatan',
         'static' => 'Statik',
         'dynamic' => 'Dinamik',
+        'years' => 'Tahun',
+        'months' => 'Bulan',
+        'annually' => 'Tahunan',
+        'quarterly' => 'Suku tahunan',
+        'monthly' => 'Bulanan',
+        'daily' => 'Harian',
     ],
 ];

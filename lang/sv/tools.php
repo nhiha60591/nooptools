@@ -1581,8 +1581,14 @@ return [
         'title' => 'Valutaomvandlare: USD, EUR, GBP, JPY, VND och 60 valutor',
         'description' => 'Räkna om pengar mellan 60 valutor, bland annat amerikansk dollar, euro, pund, yen och vietnamesisk dong, med växelkurser som uppdateras dagligen.',
         'faq' => [
-            ['question' => 'Hur ofta uppdateras växelkurserna?', 'answer' => 'En gång om dagen. Det är mittkurser mellan köp- och säljpris, så din bank eller ditt kort kan använda en något annan kurs.'],
-            ['question' => 'Kan jag dela en omräkning?', 'answer' => 'Ja. Sidans adress innehåller belopp och valutor, så du kan bokmärka den eller skicka länken.'],
+            [
+                'question' => 'Hur ofta uppdateras växelkurserna?',
+                'answer' => 'En gång om dagen. Det är mittkurser mellan köp- och säljpris, så din bank eller ditt kort kan använda en något annan kurs.',
+            ],
+            [
+                'question' => 'Kan jag dela en omräkning?',
+                'answer' => 'Ja. Sidans adress innehåller belopp och valutor, så du kan bokmärka den eller skicka länken.',
+            ],
         ],
         'labels' => [
             'amount' => 'Belopp',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Vinst',
             'margin' => 'Marginal',
             'markup' => 'Pålägg',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Låneberäkning',
+        'title' => 'Låneberäkning - Månadsbetalning, ränta och återbetalningstid',
+        'description' => 'Beräkna månadsbetalning, total ränta och total kostnad för ett lån, och se hur extra inbetalningar förkortar lånetiden.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas månadsbetalningen?',
+                'answer' => 'Den använder standardformeln för annuitetslån: betalning = P × r ÷ (1 − (1 + r)^−n), där P är lånebeloppet, r månadsräntan (årsränta ÷ 12) och n antalet månader.',
+            ],
+            [
+                'question' => 'Vad gör en extra månadsbetalning?',
+                'answer' => 'Varje extra belopp går direkt till amorteringen, så det bildas mindre ränta varje månad. Lånet blir avbetalt snabbare och kostar mindre totalt.',
+            ],
+            [
+                'question' => 'Ingår avgifter, försäkring eller skatter?',
+                'answer' => 'Nej. Beräkningen omfattar amortering och ränta med fast ränta. Lägg till eventuella låneavgifter, försäkringar eller fastighetsskatt separat.',
+            ],
+            [
+                'question' => 'Vad händer om räntan är 0 %?',
+                'answer' => 'Lånebeloppet delas helt enkelt med antalet månader och ingen ränta tas ut.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Lånebelopp',
+            'rate' => 'Årsränta',
+            'term_years' => 'Lånetid (år)',
+            'term_months' => 'Lånetid (månader)',
+            'extra' => 'Extra månadsbetalning',
+        ],
+        'labels' => [
+            'term_required' => 'Ange en lånetid på minst 1 månad',
+            'term_too_long' => 'Lånetiden får vara högst 100 år',
+            'monthly_payment' => 'Månadsbetalning',
+            'includes_extra' => 'Inkluderar :amount extra',
+            'total_interest' => 'Total ränta',
+            'of_total' => 'Utgör :percent av det totala beloppet',
+            'interest_saved' => 'Spar :amount i ränta',
+            'total_paid' => 'Totalt betalat',
+            'payoff_time' => 'Återbetalningstid',
+            'payments' => 'Antal månadsbetalningar: :count',
+            'time_saved' => 'Klart :time tidigare',
+            'principal' => 'Lånebelopp',
+            'interest' => 'Ränta',
+            'note' => 'Förutsätter fast ränta, månatliga betalningar och inga avgifter.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Bolånekalkylator',
+        'title' => 'Bolånekalkylator - Månadsbetalning inklusive skatt och försäkring',
+        'description' => 'Beräkna din månatliga bolånebetalning utifrån bostadspris, kontantinsats, ränta och löptid, inklusive fastighetsskatt, försäkring och avgift till bostadsrättsförening.',
+        'faq' => [
+            [
+                'question' => 'Vad ingår i månadsbetalningen?',
+                'answer' => 'Amortering och ränta på lånet, plus en tolftedel av den årliga fastighetsskatten och hemförsäkringen, plus eventuell månadsavgift till bostadsrättsförening.',
+            ],
+            [
+                'question' => 'Hur stor kontantinsats behöver jag?',
+                'answer' => 'Det beror på långivaren och typen av lån. 20 % är vanligt eftersom det oftast undviker privat bolåneförsäkring (PMI), men många lån godkänner mindre.',
+            ],
+            [
+                'question' => 'Ingår PMI?',
+                'answer' => 'Nej. Om din kontantinsats är under 20 % kan långivaren lägga till PMI. Lägg till den årliga kostnaden i fältet för hemförsäkring för att ta med den.',
+            ],
+            [
+                'question' => 'Fungerar den för bolån med rörlig ränta?',
+                'answer' => 'Den förutsätter en fast ränta under hela löptiden. För ett bolån med rörlig ränta visas endast betalningen för den aktuella räntan.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bostadspris',
+            'down_payment' => 'Kontantinsats',
+            'rate' => 'Årlig ränta',
+            'term_years' => 'Låneperiod (år)',
+            'property_tax' => 'Fastighetsskatt per år',
+            'insurance' => 'Hemförsäkring per år',
+            'hoa' => 'Bostadsrättsavgift per månad',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Kontantinsatsen kan vara högst 100 %',
+            'term_required' => 'Ange en låneperiod på minst 1 år',
+            'monthly_payment' => 'Månadsbetalning',
+            'principal_interest' => 'Amortering och ränta',
+            'of_payment' => 'Andel av betalningen: :percent',
+            'loan_amount' => 'Lånebelopp',
+            'down_payment_amount' => 'Kontantinsats: :amount',
+            'total_interest' => 'Total ränta',
+            'over_term' => 'Över :count månatliga betalningar',
+            'property_tax' => 'Fastighetsskatt',
+            'insurance' => 'Hemförsäkring',
+            'hoa' => 'Bostadsrättsavgift',
+            'taxes_fees' => 'Skatter, försäkring och avgifter',
+            'note' => 'Förutsätter en fast ränta. Bolånegaranti (PMI) och kostnader vid köpet ingår inte.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Ränta på ränta-kalkylator',
+        'title' => 'Ränta på ränta-kalkylator – spar- och investeringstillväxt',
+        'description' => 'Se hur ett startbelopp och månadssparande växer med ränta på ränta, med årlig, kvartalsvis, månatlig eller daglig kapitalisering.',
+        'faq' => [
+            [
+                'question' => 'Vad är ränta på ränta?',
+                'answer' => 'Ränta som läggs till ditt saldo och sedan själv ger ränta. Med tiden växer räntan på räntan snabbare än insättningarna.',
+            ],
+            [
+                'question' => 'Vad ändrar kapitaliseringsfrekvensen?',
+                'answer' => 'Hur ofta räntan läggs till. Ju oftare den läggs till, desto mer får du vid samma ränta: 7 % med månatlig kapitalisering motsvarar en effektiv årsränta på 7,23 %.',
+            ],
+            [
+                'question' => 'När läggs insättningarna till?',
+                'answer' => 'I slutet av varje månad. Varje insättning ger sedan ränta under de månader som återstår.',
+            ],
+            [
+                'question' => 'Ingår skatt eller inflation?',
+                'answer' => 'Nej. Resultatet är saldot före skatt, avgifter och inflation.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Startbelopp',
+            'contribution' => 'Månatligt sparande',
+            'rate' => 'Årlig ränta',
+            'years' => 'År',
+        ],
+        'labels' => [
+            'years_too_long' => 'Ange högst 100 år',
+            'final_balance' => 'Slutsaldo',
+            'interest_earned' => 'Intjänad ränta',
+            'of_balance' => 'Du har :percent av slutsaldot',
+            'total_contributions' => 'Totala insättningar',
+            'effective_rate' => 'Effektiv årsränta',
+            'effective_rate_hint' => 'Ränta inklusive ränta på ränta',
+            'principal' => 'Startbelopp',
+            'contributions' => 'Månatliga insättningar',
+            'interest' => 'Ränta',
+            'note' => 'Insättningarna görs i slutet av varje månad. Skatt, avgifter och inflation ingår inte.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Sparmålskalkylator',
+        'title' => 'Sparmålskalkylator - Hur mycket du ska spara varje månad',
+        'description' => 'Räkna ut hur mycket du behöver spara varje månad för att nå ett sparmål till en viss tidpunkt, med hänsyn till det du redan har sparat och räntan på det.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas den månatliga insättningen?',
+                'answer' => 'Ditt nuvarande sparande växer med ränta fram till slutdatumet. Kalkylatorn räknar ut den lika stora månadsinsättning som täcker resten av målet, inklusive räntan som insättningarna ger.',
+            ],
+            [
+                'question' => 'Vad gör jag om jag inte får någon ränta?',
+                'answer' => 'Ange 0 %. Då blir månadsinsättningen beloppet som återstår delat med antalet månader.',
+            ],
+            [
+                'question' => 'Varför är månadsinsättningen 0?',
+                'answer' => 'Ditt nuvarande sparande når målet av sig självt med den ränta det ger, så inga insättningar behövs.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Sparmål',
+            'current' => 'Nuvarande sparande',
+            'rate' => 'Årlig ränta',
+            'years' => 'Antal år till målet',
+        ],
+        'labels' => [
+            'years_required' => 'Ange minst 1 år',
+            'years_too_long' => 'Ange högst 100 år',
+            'monthly_deposit' => 'Månatlig insättning',
+            'for_months' => 'Under :count månader',
+            'total_deposits' => 'Totala insättningar',
+            'interest_earned' => 'Intjänad ränta',
+            'final_balance' => 'Slutsaldo',
+            'reached_without_deposits' => 'Ditt nuvarande sparande når målet av sig självt',
+            'current' => 'Nuvarande sparande',
+            'deposits' => 'Månatliga insättningar',
+            'interest' => 'Ränta',
+            'note' => 'Räntan kapitaliseras månadsvis och insättningarna görs i slutet av varje månad.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI-kalkylator',
+        'title' => 'ROI-kalkylator - Avkastning på investering och annualiserad ROI',
+        'description' => 'Beräkna avkastningen på investeringen, vinsten eller förlusten och den annualiserade ROI:n utifrån investerat belopp, återfått belopp och innehavstid.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas ROI?',
+                'answer' => 'ROI = (återfått belopp − investerat belopp) ÷ investerat belopp. En investering på 10 000 som ger tillbaka 15 000 har en ROI på 50 %.',
+            ],
+            [
+                'question' => 'Vad är annualiserad ROI?',
+                'answer' => 'Den årliga tillväxttakt som ger samma resultat, även kallad CAGR: (återfått ÷ investerat)^(1 ÷ år) − 1. Med den kan du jämföra investeringar som du har haft olika länge.',
+            ],
+            [
+                'question' => 'Kan ROI vara negativ?',
+                'answer' => 'Ja. Om du får tillbaka mindre än du satte in blir ROI negativ och visar hur stor andel du förlorade.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Investerat belopp',
+            'returned' => 'Återfått belopp',
+            'years' => 'Antal år innehav',
+        ],
+        'labels' => [
+            'invested_required' => 'Ange det investerade beloppet',
+            'roi' => 'ROI',
+            'gain' => 'Vinst',
+            'annualized_roi' => 'Årlig ROI',
+            'annualized_hint' => 'Ange antal år för att se den',
+            'multiple' => 'Multipel på insatt kapital',
+            'returned' => 'Återfått belopp',
+            'invested' => 'Investerat belopp',
         ],
     ],
 ];

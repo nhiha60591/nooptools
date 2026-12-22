@@ -45,4 +45,9 @@ return [
         'name' => 'Ferramentas de imagem',
         'description' => 'Edite imagens online: remova fundos e muito mais.',
     ],
+
+    'finance' => [
+        'name' => 'Calculadoras financeiras',
+        'description' => 'Calcule parcelas de empréstimos e financiamentos, juros compostos, metas de poupança e retorno sobre o investimento.',
+    ],
 ];

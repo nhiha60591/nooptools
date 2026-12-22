@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bangko',
 
+    'term_unit' => 'Termino ng utang sa',
+
+    'compounding' => 'Compounding',
+
     'account' => 'Numero ng account',
 
     'amount' => 'Halaga (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Tala sa paglilipat',
 
     'tolerance' => 'Color tolerance',
+
     'choices' => [
         'ai' => 'AI (mga litrato)',
         'solid' => 'Solidong background (mga logo)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Bilog',
         'static' => 'Static',
         'dynamic' => 'Dynamic',
+        'years' => 'Taon',
+        'months' => 'Buwan',
+        'annually' => 'Taun-taon',
+        'quarterly' => 'Kada kuwarter',
+        'monthly' => 'Buwan-buwan',
+        'daily' => 'Araw-araw',
     ],
 ];

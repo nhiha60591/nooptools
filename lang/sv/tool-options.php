@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Lånetid i',
+
+    'compounding' => 'Ränteberäkning',
+
     'account' => 'Kontonummer',
 
     'amount' => 'Belopp (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Meddelande till mottagaren',
 
     'tolerance' => 'Färgtolerans',
+
     'choices' => [
         'ai' => 'AI (foton)',
         'solid' => 'Enfärgad bakgrund (logotyper)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Cirkel',
         'static' => 'Statisk',
         'dynamic' => 'Dynamisk',
+        'years' => 'År',
+        'months' => 'Månader',
+        'annually' => 'Årligen',
+        'quarterly' => 'Kvartalsvis',
+        'monthly' => 'Månadsvis',
+        'daily' => 'Dagligen',
     ],
 ];

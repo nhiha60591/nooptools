@@ -45,4 +45,9 @@ return [
         'name' => 'Görsel araçları',
         'description' => 'Görselleri online düzenleyin: arka planı kaldırın ve daha fazlasını yapın.',
     ],
+
+    'finance' => [
+        'name' => 'Finans hesaplayıcıları',
+        'description' => 'Kredi ve konut kredisi ödemelerini, bileşik faizi, birikim hedeflerini ve yatırım getirisini hesaplayın.',
+    ],
 ];

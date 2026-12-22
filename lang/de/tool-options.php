@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Kreditlaufzeit in',
+
+    'compounding' => 'Zinseszins',
+
     'account' => 'Kontonummer',
 
     'amount' => 'Betrag (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'Verwendungszweck',
 
     'tolerance' => 'Farbtoleranz',
+
     'choices' => [
         'ai' => 'KI (Fotos)',
         'solid' => 'Einfarbiger Hintergrund (Logos)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Kreis',
         'static' => 'Statisch',
         'dynamic' => 'Dynamisch',
+        'years' => 'Jahren',
+        'months' => 'Monaten',
+        'annually' => 'Jährlich',
+        'quarterly' => 'Vierteljährlich',
+        'monthly' => 'Monatlich',
+        'daily' => 'Täglich',
     ],
 ];

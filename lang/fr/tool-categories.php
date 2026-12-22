@@ -45,4 +45,9 @@ return [
         'name' => 'Outils d\'image',
         'description' => 'Modifiez vos images en ligne : supprimez l\'arrière-plan et bien plus encore.',
     ],
+
+    'finance' => [
+        'name' => 'Calculateurs financiers',
+        'description' => 'Calculez les mensualités de prêt et de crédit immobilier, les intérêts composés, vos objectifs d\'épargne et le retour sur investissement.',
+    ],
 ];

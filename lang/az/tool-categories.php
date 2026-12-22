@@ -45,4 +45,9 @@ return [
         'name' => 'Şəkil alətləri',
         'description' => 'Şəkilləri onlayn redaktə edin: fonu silin və daha çoxu.',
     ],
+
+    'finance' => [
+        'name' => 'Maliyyə kalkulyatorları',
+        'description' => 'Kredit və ipoteka ödənişlərini, mürəkkəb faizi, yığım hədəflərini və investisiyanın gəlirliliyini hesablayın.',
+    ],
 ];

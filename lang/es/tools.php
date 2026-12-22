@@ -1581,8 +1581,14 @@ return [
         'title' => 'Conversor de divisas: USD, EUR, GBP, JPY, VND y 60 monedas',
         'description' => 'Convierte dinero entre 60 monedas del mundo, como el dólar estadounidense, el euro, la libra, el yen y el dong vietnamita, con tipos de cambio actualizados a diario.',
         'faq' => [
-            ['question' => '¿Cada cuánto se actualizan los tipos de cambio?', 'answer' => 'Una vez al día. Son tipos medios de mercado, entre el precio de compra y el de venta, así que tu banco o tarjeta puede aplicar un tipo algo distinto.'],
-            ['question' => '¿Puedo compartir una conversión?', 'answer' => 'Sí. La dirección de la página guarda el importe y las monedas, así que puedes guardarla en favoritos o enviar el enlace.'],
+            [
+                'question' => '¿Cada cuánto se actualizan los tipos de cambio?',
+                'answer' => 'Una vez al día. Son tipos medios de mercado, entre el precio de compra y el de venta, así que tu banco o tarjeta puede aplicar un tipo algo distinto.',
+            ],
+            [
+                'question' => '¿Puedo compartir una conversión?',
+                'answer' => 'Sí. La dirección de la página guarda el importe y las monedas, así que puedes guardarla en favoritos o enviar el enlace.',
+            ],
         ],
         'labels' => [
             'amount' => 'Importe',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Beneficio',
             'margin' => 'Margen',
             'markup' => 'Recargo (markup)',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Calculadora de préstamos',
+        'title' => 'Calculadora de préstamos - Cuota mensual, intereses y plazo de amortización',
+        'description' => 'Calcula la cuota mensual, los intereses totales y el coste total de un préstamo, y comprueba cómo los pagos adicionales lo acortan.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula la cuota mensual?',
+                'answer' => 'Usa la fórmula estándar de amortización: cuota = P × r ÷ (1 − (1 + r)^−n), donde P es el importe del préstamo, r el tipo de interés mensual (tipo anual ÷ 12) y n el número de meses.',
+            ],
+            [
+                'question' => '¿Qué efecto tiene un pago mensual adicional?',
+                'answer' => 'Cada importe adicional se destina directamente al capital, de modo que cada mes se generan menos intereses. El préstamo termina antes y cuesta menos en total.',
+            ],
+            [
+                'question' => '¿Incluye comisiones, seguros o impuestos?',
+                'answer' => 'No. Solo contempla capital e intereses con un tipo fijo. Añade por separado las comisiones del préstamo, los seguros o los impuestos sobre la propiedad.',
+            ],
+            [
+                'question' => '¿Qué pasa si el tipo de interés es del 0 %?',
+                'answer' => 'El importe del préstamo se divide simplemente entre el número de meses y no se cobran intereses.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Importe del préstamo',
+            'rate' => 'Tipo de interés anual',
+            'term_years' => 'Plazo del préstamo (años)',
+            'term_months' => 'Plazo del préstamo (meses)',
+            'extra' => 'Pago mensual adicional',
+        ],
+        'labels' => [
+            'term_required' => 'Introduce un plazo de al menos 1 mes',
+            'term_too_long' => 'El plazo del préstamo puede ser de 100 años como máximo',
+            'monthly_payment' => 'Cuota mensual',
+            'includes_extra' => 'Incluye :amount adicionales',
+            'total_interest' => 'Intereses totales',
+            'of_total' => 'El :percent del total pagado',
+            'interest_saved' => 'Ahorras :amount en intereses',
+            'total_paid' => 'Total pagado',
+            'payoff_time' => 'Tiempo de amortización',
+            'payments' => ':count cuotas mensuales',
+            'time_saved' => 'Terminas :time antes',
+            'principal' => 'Importe del préstamo',
+            'interest' => 'Intereses',
+            'note' => 'Se supone un tipo de interés fijo, pagos mensuales y sin comisiones.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Calculadora de hipoteca',
+        'title' => 'Calculadora de hipoteca - Cuota mensual con impuestos y seguro',
+        'description' => 'Calcula la cuota mensual de tu hipoteca a partir del precio de la vivienda, la entrada, el tipo de interés y el plazo, incluyendo el impuesto sobre bienes inmuebles, el seguro y los gastos de comunidad.',
+        'faq' => [
+            [
+                'question' => '¿Qué incluye la cuota mensual?',
+                'answer' => 'El capital y los intereses del préstamo, más una doceava parte del impuesto anual sobre bienes inmuebles y del seguro del hogar, más las cuotas mensuales de la comunidad (HOA), si las hay.',
+            ],
+            [
+                'question' => '¿Cuánto necesito de entrada?',
+                'answer' => 'Depende del prestamista y del tipo de préstamo. El 20 % es lo habitual porque normalmente evita el seguro hipotecario privado (PMI), pero muchos préstamos aceptan menos.',
+            ],
+            [
+                'question' => '¿Incluye el PMI?',
+                'answer' => 'No. Si tu entrada es inferior al 20 %, el prestamista puede añadir el PMI. Suma su coste anual al campo del seguro del hogar para incluirlo.',
+            ],
+            [
+                'question' => '¿Sirve para hipotecas de tipo variable?',
+                'answer' => 'Supone un tipo fijo durante todo el plazo. En una hipoteca de tipo variable, muestra la cuota solo con el tipo actual.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Precio de la vivienda',
+            'down_payment' => 'Entrada',
+            'rate' => 'Tipo de interés anual',
+            'term_years' => 'Plazo del préstamo (años)',
+            'property_tax' => 'Impuesto sobre bienes inmuebles al año',
+            'insurance' => 'Seguro del hogar al año',
+            'hoa' => 'Cuota de comunidad (HOA) al mes',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'La entrada puede ser como máximo el 100 %',
+            'term_required' => 'Introduce un plazo del préstamo de al menos 1 año',
+            'monthly_payment' => 'Cuota mensual',
+            'principal_interest' => 'Capital e intereses',
+            'of_payment' => ':percent de la cuota',
+            'loan_amount' => 'Importe del préstamo',
+            'down_payment_amount' => ':amount de entrada',
+            'total_interest' => 'Intereses totales',
+            'over_term' => 'En :count cuotas mensuales',
+            'property_tax' => 'Impuesto sobre bienes inmuebles',
+            'insurance' => 'Seguro del hogar',
+            'hoa' => 'Cuota de comunidad (HOA)',
+            'taxes_fees' => 'Impuestos, seguro y comunidad',
+            'note' => 'Supone un tipo de interés fijo. No se incluyen el PMI ni los gastos de cierre.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calculadora de interés compuesto',
+        'title' => 'Calculadora de interés compuesto - Crecimiento de ahorros e inversiones',
+        'description' => 'Descubre cómo crecen un importe inicial y las aportaciones mensuales con el interés compuesto, capitalizado anual, trimestral, mensual o diariamente.',
+        'faq' => [
+            [
+                'question' => '¿Qué es el interés compuesto?',
+                'answer' => 'Es el interés que se suma a tu saldo y que a su vez genera más intereses. Con el tiempo, los intereses sobre intereses crecen más rápido que los depósitos.',
+            ],
+            [
+                'question' => '¿Qué cambia la frecuencia de capitalización?',
+                'answer' => 'Con qué frecuencia se suman los intereses. Cuanto más a menudo se suman, más ganas con el mismo tipo: un 7 % capitalizado mensualmente equivale a un 7,23 % efectivo anual.',
+            ],
+            [
+                'question' => '¿Cuándo se añaden las aportaciones?',
+                'answer' => 'Al final de cada mes. Cada aportación genera intereses durante los meses que quedan.',
+            ],
+            [
+                'question' => '¿Incluye impuestos o inflación?',
+                'answer' => 'No. El resultado es el saldo antes de impuestos, comisiones e inflación.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Monto inicial',
+            'contribution' => 'Aportación mensual',
+            'rate' => 'Tasa de interés anual',
+            'years' => 'Años',
+        ],
+        'labels' => [
+            'years_too_long' => 'Introduce un máximo de 100 años',
+            'final_balance' => 'Saldo final',
+            'interest_earned' => 'Intereses generados',
+            'of_balance' => ':percent del saldo final',
+            'total_contributions' => 'Aportaciones totales',
+            'effective_rate' => 'Tasa anual efectiva',
+            'effective_rate_hint' => 'Tasa con la capitalización incluida',
+            'principal' => 'Monto inicial',
+            'contributions' => 'Aportaciones mensuales',
+            'interest' => 'Intereses',
+            'note' => 'Las aportaciones se suman al final de cada mes. No se incluyen impuestos, comisiones ni inflación.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Calculadora de metas de ahorro',
+        'title' => 'Calculadora de metas de ahorro: cuánto ahorrar cada mes',
+        'description' => 'Descubre cuánto debes ahorrar cada mes para alcanzar una meta de ahorro en una fecha límite, teniendo en cuenta lo que ya tienes y los intereses que genera.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula el depósito mensual?',
+                'answer' => 'Tus ahorros actuales crecen con intereses hasta la fecha límite. La calculadora halla el depósito mensual constante que cubre el resto de la meta, incluidos los intereses que generan esos depósitos.',
+            ],
+            [
+                'question' => '¿Y si no tengo intereses?',
+                'answer' => 'Introduce 0 %. El depósito mensual será entonces el monto que aún falta dividido entre el número de meses.',
+            ],
+            [
+                'question' => '¿Por qué el depósito mensual es 0?',
+                'answer' => 'Tus ahorros actuales alcanzan la meta por sí solos con los intereses que generan, así que no se necesitan depósitos.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Meta de ahorro',
+            'current' => 'Ahorros actuales',
+            'rate' => 'Tasa de interés anual',
+            'years' => 'Años para alcanzar la meta',
+        ],
+        'labels' => [
+            'years_required' => 'Introduce al menos 1 año',
+            'years_too_long' => 'Introduce un máximo de 100 años',
+            'monthly_deposit' => 'Depósito mensual',
+            'for_months' => 'Durante :count meses',
+            'total_deposits' => 'Depósitos totales',
+            'interest_earned' => 'Intereses generados',
+            'final_balance' => 'Saldo final',
+            'reached_without_deposits' => 'Tus ahorros actuales alcanzan la meta por sí solos',
+            'current' => 'Ahorros actuales',
+            'deposits' => 'Depósitos mensuales',
+            'interest' => 'Interés',
+            'note' => 'El interés se capitaliza mensualmente y los depósitos se realizan al final de cada mes.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Calculadora de ROI',
+        'title' => 'Calculadora de ROI - Retorno de la inversión y ROI anualizado',
+        'description' => 'Calcula el retorno de la inversión, la ganancia o pérdida y el ROI anualizado a partir del importe invertido, el importe recuperado y el tiempo de tenencia.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula el ROI?',
+                'answer' => 'ROI = (importe recuperado − importe invertido) ÷ importe invertido. Una inversión de 10.000 que devuelve 15.000 tiene un ROI del 50 %.',
+            ],
+            [
+                'question' => '¿Qué es el ROI anualizado?',
+                'answer' => 'La tasa de crecimiento anual que da el mismo resultado, también llamada TCAC (CAGR): (recuperado ÷ invertido)^(1 ÷ años) − 1. Permite comparar inversiones mantenidas durante periodos distintos.',
+            ],
+            [
+                'question' => '¿Puede el ROI ser negativo?',
+                'answer' => 'Sí. Si recuperas menos de lo que invertiste, el ROI es negativo e indica el porcentaje que perdiste.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Importe invertido',
+            'returned' => 'Importe recuperado',
+            'years' => 'Años de tenencia',
+        ],
+        'labels' => [
+            'invested_required' => 'Introduce el importe invertido',
+            'roi' => 'ROI',
+            'gain' => 'Ganancia',
+            'annualized_roi' => 'ROI anualizado',
+            'annualized_hint' => 'Introduce los años de tenencia para verlo',
+            'multiple' => 'Múltiplo del capital',
+            'returned' => 'Importe recuperado',
+            'invested' => 'Importe invertido',
         ],
     ],
 ];

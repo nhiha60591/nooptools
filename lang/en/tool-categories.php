@@ -37,4 +37,8 @@ return [
         'name' => 'Image tools',
         'description' => 'Edit images online: remove backgrounds and more.',
     ],
+    'finance' => [
+        'name' => 'Finance calculators',
+        'description' => 'Calculate loan and mortgage payments, compound interest, savings goals and return on investment.',
+    ],
 ];

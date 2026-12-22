@@ -135,6 +135,10 @@ return [
 
     'bank' => 'Bank',
 
+    'term_unit' => 'Kredit muddati birligi',
+
+    'compounding' => 'Foizlarni kapitallashtirish',
+
     'account' => 'Hisob raqami',
 
     'amount' => 'Summa (VND)',
@@ -144,6 +148,7 @@ return [
     'note' => 'To‘lov izohi',
 
     'tolerance' => 'Rang bardoshliligi',
+
     'choices' => [
         'ai' => 'Sun’iy intellekt (fotosuratlar)',
         'solid' => 'Bir rangli fon (logotiplar)',
@@ -389,5 +394,11 @@ return [
         'circle' => 'Doira',
         'static' => 'Statik',
         'dynamic' => 'Dinamik',
+        'years' => 'Yil',
+        'months' => 'Oy',
+        'annually' => 'Yillik',
+        'quarterly' => 'Choraklik',
+        'monthly' => 'Oylik',
+        'daily' => 'Kunlik',
     ],
 ];

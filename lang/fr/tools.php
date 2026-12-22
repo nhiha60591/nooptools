@@ -1581,8 +1581,14 @@ return [
         'title' => 'Convertisseur de devises : USD, EUR, GBP, JPY, VND et 60 devises',
         'description' => 'Convertissez de l’argent entre 60 devises, dont le dollar américain, l’euro, la livre, le yen et le dong vietnamien, avec des taux mis à jour chaque jour.',
         'faq' => [
-            ['question' => 'À quelle fréquence les taux de change sont-ils mis à jour ?', 'answer' => 'Une fois par jour. Ce sont des taux moyens du marché, entre le prix d’achat et le prix de vente : votre banque ou votre carte peut appliquer un taux légèrement différent.'],
-            ['question' => 'Puis-je partager une conversion ?', 'answer' => 'Oui. L’adresse de la page conserve le montant et les devises : vous pouvez l’ajouter aux favoris ou envoyer le lien.'],
+            [
+                'question' => 'À quelle fréquence les taux de change sont-ils mis à jour ?',
+                'answer' => 'Une fois par jour. Ce sont des taux moyens du marché, entre le prix d’achat et le prix de vente : votre banque ou votre carte peut appliquer un taux légèrement différent.',
+            ],
+            [
+                'question' => 'Puis-je partager une conversion ?',
+                'answer' => 'Oui. L’adresse de la page conserve le montant et les devises : vous pouvez l’ajouter aux favoris ou envoyer le lien.',
+            ],
         ],
         'labels' => [
             'amount' => 'Montant',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Bénéfice',
             'margin' => 'Marge',
             'markup' => 'Majoration',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Calculateur de prêt',
+        'title' => 'Calculateur de prêt - Mensualité, intérêts et durée de remboursement',
+        'description' => 'Calculez la mensualité, le total des intérêts et le coût total d\'un prêt, et découvrez comment des versements supplémentaires le raccourcissent.',
+        'faq' => [
+            [
+                'question' => 'Comment la mensualité est-elle calculée ?',
+                'answer' => 'Elle utilise la formule d\'amortissement standard : mensualité = P × r ÷ (1 − (1 + r)^−n), où P est le montant du prêt, r le taux mensuel (taux annuel ÷ 12) et n le nombre de mois.',
+            ],
+            [
+                'question' => 'Quel est l\'effet d\'un versement mensuel supplémentaire ?',
+                'answer' => 'Chaque somme supplémentaire est directement affectée au capital, ce qui réduit les intérêts cumulés chaque mois. Le prêt se termine plus tôt et coûte moins cher au total.',
+            ],
+            [
+                'question' => 'Les frais, l\'assurance ou les taxes sont-ils inclus ?',
+                'answer' => 'Non. Le calcul porte uniquement sur le capital et les intérêts à taux fixe. Ajoutez séparément les frais de dossier, l\'assurance ou les taxes foncières.',
+            ],
+            [
+                'question' => 'Que se passe-t-il si le taux d\'intérêt est de 0 % ?',
+                'answer' => 'Le montant du prêt est simplement divisé par le nombre de mois, et aucun intérêt n\'est appliqué.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Montant du prêt',
+            'rate' => 'Taux d\'intérêt annuel',
+            'term_years' => 'Durée du prêt (années)',
+            'term_months' => 'Durée du prêt (mois)',
+            'extra' => 'Versement mensuel supplémentaire',
+        ],
+        'labels' => [
+            'term_required' => 'Saisissez une durée de prêt d\'au moins 1 mois',
+            'term_too_long' => 'La durée du prêt ne peut pas dépasser 100 ans',
+            'monthly_payment' => 'Mensualité',
+            'includes_extra' => 'Dont :amount supplémentaires',
+            'total_interest' => 'Total des intérêts',
+            'of_total' => 'soit :percent du total payé',
+            'interest_saved' => ':amount d\'intérêts en moins',
+            'total_paid' => 'Total payé',
+            'payoff_time' => 'Durée de remboursement',
+            'payments' => ':count mensualités',
+            'time_saved' => ':time plus tôt',
+            'principal' => 'Montant du prêt',
+            'interest' => 'Intérêts',
+            'note' => 'Suppose un taux d\'intérêt fixe, des mensualités et aucuns frais.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Calculateur de prêt immobilier',
+        'title' => 'Calculateur de prêt immobilier - Mensualité avec taxes et assurance',
+        'description' => 'Calculez votre mensualité de prêt immobilier à partir du prix du bien, de l\'apport, du taux et de la durée, avec la taxe foncière, l\'assurance habitation et les charges de copropriété.',
+        'faq' => [
+            [
+                'question' => 'Qu\'est-ce qui est inclus dans la mensualité ?',
+                'answer' => 'Le capital et les intérêts du prêt, plus un douzième de la taxe foncière annuelle et de l\'assurance habitation, plus les éventuelles charges de copropriété mensuelles.',
+            ],
+            [
+                'question' => 'De quel apport ai-je besoin ?',
+                'answer' => 'Cela dépend du prêteur et du type de prêt. 20 % est un montant courant, car il permet généralement d\'éviter l\'assurance hypothécaire privée (PMI), mais de nombreux prêts acceptent moins.',
+            ],
+            [
+                'question' => 'L\'assurance PMI est-elle incluse ?',
+                'answer' => 'Non. Si votre apport est inférieur à 20 %, votre prêteur peut ajouter une assurance PMI. Ajoutez son coût annuel au champ d\'assurance habitation pour l\'inclure.',
+            ],
+            [
+                'question' => 'Cela fonctionne-t-il pour les prêts à taux variable ?',
+                'answer' => 'Le calcul suppose un taux fixe pendant toute la durée du prêt. Pour un prêt à taux variable, il affiche la mensualité au taux actuel uniquement.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prix du bien',
+            'down_payment' => 'Apport',
+            'rate' => 'Taux d\'intérêt annuel',
+            'term_years' => 'Durée du prêt (années)',
+            'property_tax' => 'Taxe foncière par an',
+            'insurance' => 'Assurance habitation par an',
+            'hoa' => 'Charges de copropriété par mois',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'L\'apport ne peut pas dépasser 100 %',
+            'term_required' => 'Saisissez une durée de prêt d\'au moins 1 an',
+            'monthly_payment' => 'Mensualité',
+            'principal_interest' => 'Capital et intérêts',
+            'of_payment' => '​:percent de la mensualité',
+            'loan_amount' => 'Montant du prêt',
+            'down_payment_amount' => 'Apport de :amount',
+            'total_interest' => 'Total des intérêts',
+            'over_term' => 'Sur :count mensualités',
+            'property_tax' => 'Taxe foncière',
+            'insurance' => 'Assurance habitation',
+            'hoa' => 'Charges de copropriété',
+            'taxes_fees' => 'Taxes, assurance et charges de copropriété',
+            'note' => 'Suppose un taux d\'intérêt fixe. L\'assurance PMI et les frais de dossier ne sont pas inclus.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Calculateur d\'intérêts composés',
+        'title' => 'Calculateur d\'intérêts composés - Croissance de l\'épargne et des placements',
+        'description' => 'Découvrez comment un capital de départ et des versements mensuels fructifient grâce aux intérêts composés, capitalisés chaque année, trimestre, mois ou jour.',
+        'faq' => [
+            [
+                'question' => 'Qu\'est-ce que les intérêts composés ?',
+                'answer' => 'Des intérêts qui sont ajoutés à votre solde et qui produisent ensuite eux-mêmes des intérêts. Avec le temps, les intérêts sur les intérêts croissent plus vite que les versements.',
+            ],
+            [
+                'question' => 'Que change la fréquence de capitalisation ?',
+                'answer' => 'La fréquence à laquelle les intérêts sont ajoutés. Plus elle est élevée, plus vous gagnez au même taux : 7 % capitalisés chaque mois équivalent à un taux effectif de 7,23 % par an.',
+            ],
+            [
+                'question' => 'Quand les versements sont-ils ajoutés ?',
+                'answer' => 'À la fin de chaque mois. Chaque versement rapporte ensuite des intérêts pour les mois restants.',
+            ],
+            [
+                'question' => 'Les impôts ou l\'inflation sont-ils pris en compte ?',
+                'answer' => 'Non. Le résultat correspond au solde avant impôts, frais et inflation.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Montant de départ',
+            'contribution' => 'Versement mensuel',
+            'rate' => 'Taux d\'intérêt annuel',
+            'years' => 'Années',
+        ],
+        'labels' => [
+            'years_too_long' => 'Saisissez 100 ans au maximum',
+            'final_balance' => 'Solde final',
+            'interest_earned' => 'Intérêts gagnés',
+            'of_balance' => ':percent du solde final',
+            'total_contributions' => 'Total des versements',
+            'effective_rate' => 'Taux annuel effectif',
+            'effective_rate_hint' => 'Taux intérêts composés inclus',
+            'principal' => 'Montant de départ',
+            'contributions' => 'Versements mensuels',
+            'interest' => 'Intérêts',
+            'note' => 'Les versements sont ajoutés à la fin de chaque mois. Les impôts, les frais et l\'inflation ne sont pas pris en compte.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Calculateur d\'objectif d\'épargne',
+        'title' => 'Calculateur d\'objectif d\'épargne - Combien épargner chaque mois',
+        'description' => 'Calculez combien épargner chaque mois pour atteindre un objectif d\'épargne à une date donnée, en tenant compte de ce que vous avez déjà et des intérêts qu\'il rapporte.',
+        'faq' => [
+            [
+                'question' => 'Comment le versement mensuel est-il calculé ?',
+                'answer' => 'Votre épargne actuelle fructifie avec les intérêts jusqu\'à l\'échéance. Le calculateur détermine le versement mensuel constant qui couvre le reste de l\'objectif, intérêts de ces versements compris.',
+            ],
+            [
+                'question' => 'Et si je n\'ai aucun intérêt ?',
+                'answer' => 'Saisissez 0 %. Le versement mensuel correspond alors au montant restant à épargner divisé par le nombre de mois.',
+            ],
+            [
+                'question' => 'Pourquoi le versement mensuel est-il de 0 ?',
+                'answer' => 'Votre épargne actuelle atteint l\'objectif à elle seule grâce aux intérêts qu\'elle rapporte, aucun versement n\'est donc nécessaire.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Objectif d\'épargne',
+            'current' => 'Épargne actuelle',
+            'rate' => 'Taux d\'intérêt annuel',
+            'years' => 'Années pour atteindre l\'objectif',
+        ],
+        'labels' => [
+            'years_required' => 'Saisissez au moins 1 an',
+            'years_too_long' => 'Saisissez 100 ans au maximum',
+            'monthly_deposit' => 'Versement mensuel',
+            'for_months' => 'Pendant :count mois',
+            'total_deposits' => 'Total des versements',
+            'interest_earned' => 'Intérêts gagnés',
+            'final_balance' => 'Solde final',
+            'reached_without_deposits' => 'Votre épargne actuelle atteint l\'objectif à elle seule',
+            'current' => 'Épargne actuelle',
+            'deposits' => 'Versements mensuels',
+            'interest' => 'Intérêts',
+            'note' => 'Les intérêts sont capitalisés chaque mois et les versements sont effectués à la fin de chaque mois.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'Calculateur de ROI',
+        'title' => 'Calculateur de ROI - Retour sur investissement et ROI annualisé',
+        'description' => 'Calculez le retour sur investissement, le gain ou la perte et le ROI annualisé à partir du montant investi, du montant récupéré et de la durée de détention.',
+        'faq' => [
+            [
+                'question' => 'Comment calcule-t-on le ROI ?',
+                'answer' => 'ROI = (montant récupéré − montant investi) ÷ montant investi. Un investissement de 10 000 qui rapporte 15 000 a un ROI de 50 %.',
+            ],
+            [
+                'question' => 'Qu\'est-ce que le ROI annualisé ?',
+                'answer' => 'Le taux de croissance annuel qui donne le même résultat, aussi appelé TCAC : (montant récupéré ÷ montant investi)^(1 ÷ années) − 1. Il permet de comparer des investissements détenus pendant des durées différentes.',
+            ],
+            [
+                'question' => 'Le ROI peut-il être négatif ?',
+                'answer' => 'Oui. Si vous récupérez moins que ce que vous avez investi, le ROI est négatif et indique la part que vous avez perdue.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Montant investi',
+            'returned' => 'Montant récupéré',
+            'years' => 'Années de détention',
+        ],
+        'labels' => [
+            'invested_required' => 'Saisissez le montant investi',
+            'roi' => 'ROI',
+            'gain' => 'Gain',
+            'annualized_roi' => 'ROI annualisé',
+            'annualized_hint' => 'Saisissez la durée de détention en années pour l\'afficher',
+            'multiple' => 'Multiple du capital',
+            'returned' => 'Montant récupéré',
+            'invested' => 'Montant investi',
         ],
     ],
 ];

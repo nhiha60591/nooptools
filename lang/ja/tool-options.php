@@ -135,6 +135,10 @@ return [
 
     'bank' => '銀行',
 
+    'term_unit' => 'ローン期間の単位',
+
+    'compounding' => '複利計算',
+
     'account' => '口座番号',
 
     'amount' => '金額(VND)',
@@ -144,6 +148,7 @@ return [
     'note' => '振込メモ',
 
     'tolerance' => '色の許容範囲',
+
     'choices' => [
         'ai' => 'AI(写真)',
         'solid' => '単色背景(ロゴ)',
@@ -389,5 +394,11 @@ return [
         'circle' => '円',
         'static' => '静的',
         'dynamic' => '動的',
+        'years' => '年',
+        'months' => 'か月',
+        'annually' => '年1回',
+        'quarterly' => '四半期ごと',
+        'monthly' => '毎月',
+        'daily' => '毎日',
     ],
 ];

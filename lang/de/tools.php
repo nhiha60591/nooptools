@@ -1581,8 +1581,14 @@ return [
         'title' => 'Währungsrechner: USD, EUR, GBP, JPY, VND & 60 Währungen',
         'description' => 'Rechne Geld zwischen 60 Währungen um, darunter US-Dollar, Euro, Pfund, Yen und Vietnamesischer Dong, mit täglich aktualisierten Wechselkursen.',
         'faq' => [
-            ['question' => 'Wie oft werden die Wechselkurse aktualisiert?', 'answer' => 'Einmal am Tag. Es sind Mittelkurse zwischen An- und Verkaufspreis, daher kann deine Bank oder Karte einen etwas anderen Kurs verwenden.'],
-            ['question' => 'Kann ich eine Umrechnung teilen?', 'answer' => 'Ja. Die Seitenadresse enthält Betrag und Währungen, sodass du sie als Lesezeichen speichern oder den Link senden kannst.'],
+            [
+                'question' => 'Wie oft werden die Wechselkurse aktualisiert?',
+                'answer' => 'Einmal am Tag. Es sind Mittelkurse zwischen An- und Verkaufspreis, daher kann deine Bank oder Karte einen etwas anderen Kurs verwenden.',
+            ],
+            [
+                'question' => 'Kann ich eine Umrechnung teilen?',
+                'answer' => 'Ja. Die Seitenadresse enthält Betrag und Währungen, sodass du sie als Lesezeichen speichern oder den Link senden kannst.',
+            ],
         ],
         'labels' => [
             'amount' => 'Betrag',
@@ -1779,6 +1785,220 @@ return [
             'profit' => 'Gewinn',
             'margin' => 'Marge',
             'markup' => 'Aufschlag',
+        ],
+    ],
+
+    'loan-calculator' => [
+        'name' => 'Kreditrechner',
+        'title' => 'Kreditrechner - Monatsrate, Zinsen & Laufzeit',
+        'description' => 'Berechnen Sie die monatliche Rate, die Gesamtzinsen und die Gesamtkosten eines Kredits und sehen Sie, wie Sonderzahlungen die Laufzeit verkürzen.',
+        'faq' => [
+            [
+                'question' => 'Wie wird die monatliche Rate berechnet?',
+                'answer' => 'Es wird die Standardformel für Annuitäten verwendet: Rate = P × r ÷ (1 − (1 + r)^−n). Dabei ist P der Kreditbetrag, r der monatliche Zinssatz (Jahreszins ÷ 12) und n die Anzahl der Monate.',
+            ],
+            [
+                'question' => 'Was bewirkt eine zusätzliche monatliche Zahlung?',
+                'answer' => 'Jeder zusätzliche Betrag fließt direkt in die Tilgung, sodass monatlich weniger Zinsen anfallen. Der Kredit ist früher abbezahlt und kostet insgesamt weniger.',
+            ],
+            [
+                'question' => 'Sind Gebühren, Versicherungen oder Steuern enthalten?',
+                'answer' => 'Nein. Berücksichtigt werden Tilgung und Zinsen bei einem festen Zinssatz. Kreditgebühren, Versicherungen oder Grundsteuer müssen Sie separat hinzurechnen.',
+            ],
+            [
+                'question' => 'Was passiert bei einem Zinssatz von 0 %?',
+                'answer' => 'Der Kreditbetrag wird einfach durch die Anzahl der Monate geteilt, und es fallen keine Zinsen an.',
+            ],
+        ],
+        'fields' => [
+            'amount' => 'Kreditbetrag',
+            'rate' => 'Jährlicher Zinssatz',
+            'term_years' => 'Kreditlaufzeit (Jahre)',
+            'term_months' => 'Kreditlaufzeit (Monate)',
+            'extra' => 'Zusätzliche monatliche Zahlung',
+        ],
+        'labels' => [
+            'term_required' => 'Geben Sie eine Kreditlaufzeit von mindestens 1 Monat ein',
+            'term_too_long' => 'Die Kreditlaufzeit darf höchstens 100 Jahre betragen',
+            'monthly_payment' => 'Monatliche Rate',
+            'includes_extra' => 'Inklusive :amount Sonderzahlung',
+            'total_interest' => 'Gesamtzinsen',
+            'of_total' => ':percent der Gesamtzahlung',
+            'interest_saved' => ':amount weniger Zinsen',
+            'total_paid' => 'Gesamtzahlung',
+            'payoff_time' => 'Laufzeit bis zur Tilgung',
+            'payments' => ':count monatliche Zahlungen',
+            'time_saved' => ':time früher',
+            'principal' => 'Kreditbetrag',
+            'interest' => 'Zinsen',
+            'note' => 'Es wird von einem festen Zinssatz, monatlichen Zahlungen und keinen Gebühren ausgegangen.',
+        ],
+    ],
+
+    'mortgage-calculator' => [
+        'name' => 'Hypothekenrechner',
+        'title' => 'Hypothekenrechner - Monatliche Rate mit Steuern & Versicherung',
+        'description' => 'Berechnen Sie Ihre monatliche Hypothekenrate aus Kaufpreis, Anzahlung, Zinssatz und Laufzeit, einschließlich Grundsteuer, Versicherung und Hausgeld (HOA).',
+        'faq' => [
+            [
+                'question' => 'Was ist in der monatlichen Rate enthalten?',
+                'answer' => 'Tilgung und Zinsen des Darlehens, dazu ein Zwölftel der jährlichen Grundsteuer und der Gebäudeversicherung sowie ein eventuelles monatliches Hausgeld (HOA).',
+            ],
+            [
+                'question' => 'Wie viel Anzahlung brauche ich?',
+                'answer' => 'Das hängt vom Kreditgeber und der Darlehensart ab. 20 % sind üblich, weil dann meist keine private Hypothekenversicherung (PMI) nötig ist, aber viele Darlehen akzeptieren weniger.',
+            ],
+            [
+                'question' => 'Ist PMI enthalten?',
+                'answer' => 'Nein. Liegt Ihre Anzahlung unter 20 %, kann Ihr Kreditgeber PMI verlangen. Tragen Sie die jährlichen Kosten dafür im Feld für die Gebäudeversicherung ein, um sie einzurechnen.',
+            ],
+            [
+                'question' => 'Funktioniert der Rechner auch für Hypotheken mit variablem Zinssatz?',
+                'answer' => 'Er geht von einem festen Zinssatz über die gesamte Laufzeit aus. Bei einer Hypothek mit variablem Zinssatz zeigt er nur die Rate für den aktuellen Zinssatz.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Kaufpreis der Immobilie',
+            'down_payment' => 'Anzahlung',
+            'rate' => 'Jährlicher Zinssatz',
+            'term_years' => 'Darlehenslaufzeit (Jahre)',
+            'property_tax' => 'Grundsteuer pro Jahr',
+            'insurance' => 'Gebäudeversicherung pro Jahr',
+            'hoa' => 'Hausgeld (HOA) pro Monat',
+        ],
+        'labels' => [
+            'down_payment_too_high' => 'Die Anzahlung darf höchstens 100 % betragen',
+            'term_required' => 'Geben Sie eine Darlehenslaufzeit von mindestens 1 Jahr ein',
+            'monthly_payment' => 'Monatliche Rate',
+            'principal_interest' => 'Tilgung & Zinsen',
+            'of_payment' => ':percent der Rate',
+            'loan_amount' => 'Darlehensbetrag',
+            'down_payment_amount' => ':amount Anzahlung',
+            'total_interest' => 'Gesamtzinsen',
+            'over_term' => 'Über :count monatliche Raten',
+            'property_tax' => 'Grundsteuer',
+            'insurance' => 'Gebäudeversicherung',
+            'hoa' => 'Hausgeld (HOA)',
+            'taxes_fees' => 'Steuern, Versicherung & Hausgeld',
+            'note' => 'Es wird ein fester Zinssatz angenommen. PMI und Abschlusskosten sind nicht enthalten.',
+        ],
+    ],
+
+    'compound-interest-calculator' => [
+        'name' => 'Zinseszinsrechner',
+        'title' => 'Zinseszinsrechner - Wachstum von Sparguthaben & Geldanlagen',
+        'description' => 'Sehen Sie, wie ein Startbetrag und monatliche Einzahlungen durch Zinseszins wachsen, bei jährlicher, vierteljährlicher, monatlicher oder täglicher Verzinsung.',
+        'faq' => [
+            [
+                'question' => 'Was ist Zinseszins?',
+                'answer' => 'Zinsen, die Ihrem Guthaben gutgeschrieben werden und dann selbst wieder Zinsen bringen. Mit der Zeit wachsen die Zinsen auf Zinsen schneller als die Einzahlungen.',
+            ],
+            [
+                'question' => 'Was ändert die Zinsperiode?',
+                'answer' => 'Wie oft Zinsen gutgeschrieben werden. Je häufiger, desto mehr verdienen Sie beim gleichen Zinssatz: 7 % bei monatlicher Verzinsung entsprechen effektiv 7,23 % pro Jahr.',
+            ],
+            [
+                'question' => 'Wann werden Einzahlungen gutgeschrieben?',
+                'answer' => 'Am Ende jedes Monats. Jede Einzahlung wird dann für die verbleibenden Monate verzinst.',
+            ],
+            [
+                'question' => 'Sind Steuern oder Inflation berücksichtigt?',
+                'answer' => 'Nein. Das Ergebnis ist das Guthaben vor Steuern, Gebühren und Inflation.',
+            ],
+        ],
+        'fields' => [
+            'principal' => 'Startkapital',
+            'contribution' => 'Monatliche Sparrate',
+            'rate' => 'Jährlicher Zinssatz',
+            'years' => 'Jahre',
+        ],
+        'labels' => [
+            'years_too_long' => 'Geben Sie höchstens 100 Jahre ein',
+            'final_balance' => 'Endguthaben',
+            'interest_earned' => 'Erzielte Zinsen',
+            'of_balance' => ':percent des Endguthabens',
+            'total_contributions' => 'Einzahlungen gesamt',
+            'effective_rate' => 'Effektiver Jahreszins',
+            'effective_rate_hint' => 'Zinssatz inklusive Zinseszins',
+            'principal' => 'Startkapital',
+            'contributions' => 'Monatliche Einzahlungen',
+            'interest' => 'Zinsen',
+            'note' => 'Einzahlungen werden jeweils am Monatsende gutgeschrieben. Steuern, Gebühren und Inflation sind nicht berücksichtigt.',
+        ],
+    ],
+
+    'savings-goal-calculator' => [
+        'name' => 'Sparziel-Rechner',
+        'title' => 'Sparziel-Rechner - Wie viel monatlich sparen?',
+        'description' => 'Finden Sie heraus, wie viel Sie monatlich sparen müssen, um ein Sparziel bis zu einem Stichtag zu erreichen – unter Berücksichtigung Ihres vorhandenen Guthabens und der Zinsen darauf.',
+        'faq' => [
+            [
+                'question' => 'Wie wird die monatliche Sparrate berechnet?',
+                'answer' => 'Ihr aktuelles Erspartes wächst bis zum Stichtag mit Zinsen. Der Rechner ermittelt die gleichbleibende monatliche Sparrate, die den Rest des Ziels abdeckt, einschließlich der Zinsen auf diese Einzahlungen.',
+            ],
+            [
+                'question' => 'Was ist, wenn es keine Zinsen gibt?',
+                'answer' => 'Geben Sie 0 % ein. Die monatliche Sparrate ist dann der noch benötigte Betrag geteilt durch die Anzahl der Monate.',
+            ],
+            [
+                'question' => 'Warum beträgt die monatliche Sparrate 0?',
+                'answer' => 'Ihr aktuelles Erspartes erreicht das Ziel mit den erzielten Zinsen von allein, daher sind keine Einzahlungen nötig.',
+            ],
+        ],
+        'fields' => [
+            'goal' => 'Sparziel',
+            'current' => 'Aktuelles Erspartes',
+            'rate' => 'Jährlicher Zinssatz',
+            'years' => 'Jahre bis zum Sparziel',
+        ],
+        'labels' => [
+            'years_required' => 'Geben Sie mindestens 1 Jahr ein',
+            'years_too_long' => 'Geben Sie höchstens 100 Jahre ein',
+            'monthly_deposit' => 'Monatliche Sparrate',
+            'for_months' => 'Für :count Monate',
+            'total_deposits' => 'Einzahlungen gesamt',
+            'interest_earned' => 'Erzielte Zinsen',
+            'final_balance' => 'Endguthaben',
+            'reached_without_deposits' => 'Ihr aktuelles Erspartes erreicht das Ziel von allein',
+            'current' => 'Aktuelles Erspartes',
+            'deposits' => 'Monatliche Einzahlungen',
+            'interest' => 'Zinsen',
+            'note' => 'Die Zinsen werden monatlich aufgezinst, und die Einzahlungen erfolgen jeweils am Ende des Monats.',
+        ],
+    ],
+
+    'roi-calculator' => [
+        'name' => 'ROI-Rechner',
+        'title' => 'ROI-Rechner – Rendite (Return on Investment) & annualisierter ROI',
+        'description' => 'Berechne die Rendite, den Gewinn oder Verlust und den annualisierten ROI aus dem investierten Betrag, dem zurückerhaltenen Betrag und der Haltedauer.',
+        'faq' => [
+            [
+                'question' => 'Wie wird der ROI berechnet?',
+                'answer' => 'ROI = (zurückerhaltener Betrag − investierter Betrag) ÷ investierter Betrag. Eine Investition von 10.000, die 15.000 zurückbringt, hat einen ROI von 50 %.',
+            ],
+            [
+                'question' => 'Was ist der annualisierte ROI?',
+                'answer' => 'Die jährliche Wachstumsrate, die zum gleichen Ergebnis führt, auch CAGR genannt: (zurückerhalten ÷ investiert)^(1 ÷ Jahre) − 1. Damit lassen sich Investments mit unterschiedlicher Haltedauer vergleichen.',
+            ],
+            [
+                'question' => 'Kann der ROI negativ sein?',
+                'answer' => 'Ja. Wenn du weniger zurückerhältst, als du eingezahlt hast, ist der ROI negativ und zeigt den Anteil, den du verloren hast.',
+            ],
+        ],
+        'fields' => [
+            'invested' => 'Investierter Betrag',
+            'returned' => 'Zurückerhaltener Betrag',
+            'years' => 'Haltedauer in Jahren',
+        ],
+        'labels' => [
+            'invested_required' => 'Gib den investierten Betrag ein',
+            'roi' => 'ROI',
+            'gain' => 'Gewinn',
+            'annualized_roi' => 'Annualisierter ROI',
+            'annualized_hint' => 'Gib die Haltedauer in Jahren ein, um ihn zu sehen',
+            'multiple' => 'Kapitalmultiplikator',
+            'returned' => 'Zurückerhaltener Betrag',
+            'invested' => 'Investierter Betrag',
         ],
     ],
 ];

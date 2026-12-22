@@ -45,4 +45,9 @@ return [
         'name' => 'Công cụ xử lý ảnh',
         'description' => 'Chỉnh sửa ảnh trực tuyến: xóa nền ảnh và nhiều tính năng khác.',
     ],
+
+    'finance' => [
+        'name' => 'Công cụ tính toán tài chính',
+        'description' => 'Tính khoản thanh toán khoản vay và thế chấp, lãi kép, mục tiêu tiết kiệm và lợi tức đầu tư.',
+    ],
 ];

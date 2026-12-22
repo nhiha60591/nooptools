@@ -23,6 +23,8 @@
 | "fields" (labels in lang/{locale}/tools.php under "fields") and a result
 | panel; its module exports calculate(values, options, context) instead.
 | A field with "when" only shows while those options have those values.
+| A field's "unit" is "money" (the default), "percent" or "count" (a plain
+| number such as a term in years).
 |
 | "example" is an optional worked example (input and expected output) that
 | those views place with <x-tool-example :tool="$tool" />.
@@ -51,6 +53,7 @@ return [
         'fun' => ['icon' => 'face-smile', 'color' => 'pink'],
         'sellers' => ['icon' => 'shopping-bag', 'color' => 'orange'],
         'images' => ['icon' => 'photo', 'color' => 'indigo'],
+        'finance' => ['icon' => 'banknotes', 'color' => 'cyan'],
     ],
 
     'tools' => [
@@ -1089,6 +1092,149 @@ return [
                     ['label' => 'price', 'value' => 100, 'unit' => 'money', 'kind' => 'total'],
                     ['label' => 'cost', 'value' => -40, 'unit' => 'money', 'kind' => 'cost'],
                     ['label' => 'profit', 'value' => 60, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'loan-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'amount' => ['default' => 20000, 'unit' => 'money'],
+                'rate' => ['default' => 6.5, 'max' => 100, 'unit' => 'percent'],
+                'term_years' => ['default' => 5, 'min' => 1, 'max' => 100, 'step' => 1, 'unit' => 'count', 'when' => ['term_unit' => ['years']]],
+                'term_months' => ['default' => 60, 'min' => 1, 'max' => 1200, 'step' => 1, 'unit' => 'count', 'when' => ['term_unit' => ['months']]],
+                'extra' => ['default' => 0, 'unit' => 'money'],
+            ],
+            'options' => [
+                'term_unit' => ['type' => 'select', 'choices' => ['years', 'months'], 'default' => 'years'],
+            ],
+            'example' => [
+                'values' => ['amount' => 20000, 'rate' => 6.5, 'term_years' => 5],
+                'options' => ['term_unit' => 'years'],
+                'summary' => [
+                    ['label' => 'monthly_payment', 'value' => 391.32, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'total_interest', 'value' => 3479.38, 'unit' => 'money'],
+                    ['label' => 'total_paid', 'value' => 23479.38, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'principal', 'value' => 20000, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'interest', 'value' => 3479.38, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'total_paid', 'value' => 23479.38, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'mortgage-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'price' => ['default' => 400000, 'unit' => 'money'],
+                'down_payment' => ['default' => 20, 'max' => 100, 'unit' => 'percent'],
+                'rate' => ['default' => 6.5, 'max' => 100, 'unit' => 'percent'],
+                'term_years' => ['default' => 30, 'min' => 1, 'max' => 50, 'step' => 1, 'unit' => 'count'],
+                'property_tax' => ['default' => 4800, 'unit' => 'money'],
+                'insurance' => ['default' => 1500, 'unit' => 'money'],
+                'hoa' => ['default' => 0, 'unit' => 'money'],
+            ],
+            'options' => [],
+            'example' => [
+                'values' => ['price' => 400000, 'down_payment' => 20, 'rate' => 6.5, 'term_years' => 30, 'property_tax' => 4800, 'insurance' => 1500, 'hoa' => 0],
+                'options' => [],
+                'summary' => [
+                    ['label' => 'monthly_payment', 'value' => 2547.62, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'principal_interest', 'value' => 2022.62, 'unit' => 'money'],
+                    ['label' => 'loan_amount', 'value' => 320000, 'unit' => 'money'],
+                    ['label' => 'total_interest', 'value' => 408142.36, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'principal_interest', 'value' => 2022.62, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'property_tax', 'value' => 400, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'insurance', 'value' => 125, 'unit' => 'money', 'kind' => 'fee'],
+                    ['label' => 'monthly_payment', 'value' => 2547.62, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'compound-interest-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'principal' => ['default' => 10000, 'unit' => 'money'],
+                'contribution' => ['default' => 200, 'unit' => 'money'],
+                'rate' => ['default' => 7, 'max' => 100, 'unit' => 'percent'],
+                'years' => ['default' => 10, 'max' => 100, 'step' => 1, 'unit' => 'count'],
+            ],
+            'options' => [
+                'compounding' => ['type' => 'select', 'choices' => ['annually', 'quarterly', 'monthly', 'daily'], 'default' => 'monthly'],
+            ],
+            'example' => [
+                'values' => ['principal' => 10000, 'contribution' => 200, 'rate' => 7, 'years' => 10],
+                'options' => ['compounding' => 'monthly'],
+                'summary' => [
+                    ['label' => 'final_balance', 'value' => 54713.58, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'interest_earned', 'value' => 20713.58, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'total_contributions', 'value' => 34000, 'unit' => 'money'],
+                    ['label' => 'effective_rate', 'value' => 7.23, 'unit' => 'percent'],
+                ],
+                'rows' => [
+                    ['label' => 'principal', 'value' => 10000, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'contributions', 'value' => 24000, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'interest', 'value' => 20713.58, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'final_balance', 'value' => 54713.58, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'savings-goal-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'goal' => ['default' => 50000, 'unit' => 'money'],
+                'current' => ['default' => 5000, 'unit' => 'money'],
+                'rate' => ['default' => 4, 'max' => 100, 'unit' => 'percent'],
+                'years' => ['default' => 5, 'min' => 1, 'max' => 100, 'step' => 1, 'unit' => 'count'],
+            ],
+            'options' => [],
+            'example' => [
+                'values' => ['goal' => 50000, 'current' => 5000, 'rate' => 4, 'years' => 5],
+                'options' => [],
+                'summary' => [
+                    ['label' => 'monthly_deposit', 'value' => 662.08, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'total_deposits', 'value' => 39724.61, 'unit' => 'money'],
+                    ['label' => 'interest_earned', 'value' => 5275.39, 'unit' => 'money'],
+                    ['label' => 'final_balance', 'value' => 50000, 'unit' => 'money'],
+                ],
+                'rows' => [
+                    ['label' => 'current', 'value' => 5000, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'deposits', 'value' => 39724.61, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'interest', 'value' => 5275.39, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'final_balance', 'value' => 50000, 'unit' => 'money', 'kind' => 'result'],
+                ],
+            ],
+        ],
+
+        'roi-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'invested' => ['default' => 10000, 'unit' => 'money'],
+                'returned' => ['default' => 15000, 'unit' => 'money'],
+                'years' => ['default' => 3, 'max' => 100, 'step' => 0.5, 'unit' => 'count'],
+            ],
+            'options' => [],
+            'example' => [
+                'values' => ['invested' => 10000, 'returned' => 15000, 'years' => 3],
+                'options' => [],
+                'summary' => [
+                    ['label' => 'roi', 'value' => 50, 'unit' => 'percent', 'tone' => 'positive'],
+                    ['label' => 'gain', 'value' => 5000, 'unit' => 'money', 'tone' => 'positive'],
+                    ['label' => 'annualized_roi', 'value' => 14.47, 'unit' => 'percent'],
+                ],
+                'rows' => [
+                    ['label' => 'returned', 'value' => 15000, 'unit' => 'money', 'kind' => 'total'],
+                    ['label' => 'invested', 'value' => -10000, 'unit' => 'money', 'kind' => 'cost'],
+                    ['label' => 'gain', 'value' => 5000, 'unit' => 'money', 'kind' => 'result'],
                 ],
             ],
         ],
