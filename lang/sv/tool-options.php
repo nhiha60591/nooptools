@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Ränteberäkning',
 
+    'quality' => 'Kvalitet (%)',
+
+    'width' => 'Bredd (px)',
+
+    'height' => 'Höjd (px)',
+
+    'fit' => 'Anpassning',
+
+    'rotate' => 'Rotera',
+
+    'flip_horizontal' => 'Vänd horisontellt',
+
+    'flip_vertical' => 'Vänd vertikalt',
+
     'account' => 'Kontonummer',
 
     'amount' => 'Belopp (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Kvartalsvis',
         'monthly' => 'Månadsvis',
         'daily' => 'Dagligen',
+        'smart' => 'Smart (JPG eller WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Behåll proportioner',
+        'stretch' => 'Sträck ut för att fylla',
+        'rotate_0' => 'Ingen rotation',
+        'rotate_90' => '90° medurs',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° moturs',
     ],
 ];

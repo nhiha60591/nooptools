@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Afbeeldingen comprimeren',
+        'title' => 'Afbeeldingen online comprimeren - JPG-, PNG- en WebP-bestanden verkleinen',
+        'description' => 'Maak JPG-, PNG- en WebP-afbeeldingen kleiner in je browser. Kies een kwaliteit en zie hoeveel ruimte je bespaart. Er wordt niets geüpload.',
+        'faq' => [
+            [
+                'question' => 'Wordt mijn afbeelding geüpload?',
+                'answer' => 'Nee. De afbeelding wordt in je browser gecomprimeerd en verlaat je apparaat nooit.',
+            ],
+            [
+                'question' => 'Wat doet Slim?',
+                'answer' => 'JPG-foto\'s blijven JPG en al het andere, zoals PNG-screenshots en afbeeldingen, wordt opgeslagen als WebP. WebP is veel kleiner dan PNG en behoudt transparantie.',
+            ],
+            [
+                'question' => 'Welke kwaliteit moet ik gebruiken?',
+                'answer' => '70–80% is een goede balans voor foto\'s op het web: het bestand is veel kleiner en het verschil is nauwelijks te zien. Ga lager voor miniaturen en hoger voor afbeeldingen waar mensen op inzoomen.',
+            ],
+            [
+                'question' => 'Waarom wordt mijn afbeelding niet kleiner?',
+                'answer' => 'De afbeelding is al goed gecomprimeerd. Als opnieuw comprimeren geen ruimte bespaart, krijg je het origineel terug.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Je browser kan deze afbeelding niet openen. Probeer een PNG-, JPG-, GIF- of WebP-bestand',
+            'size_change' => 'was :from (:percent)',
+            'already_small' => 'al goed gecomprimeerd, origineel behouden',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Afbeeldingen verkleinen of vergroten',
+        'title' => 'Afbeeldingen online verkleinen - breedte en hoogte in pixels aanpassen',
+        'description' => 'Pas een JPG-, PNG- of WebP-afbeelding aan naar een exacte breedte en hoogte in pixels, desgewenst met behoud van de verhoudingen. Werkt in je browser.',
+        'faq' => [
+            [
+                'question' => 'Hoe behoud ik de verhoudingen?',
+                'answer' => 'Vul alleen de breedte of alleen de hoogte in en laat de andere op 0 staan. Die wordt automatisch berekend. Als beide zijn ingevuld en Verhoudingen behouden is gekozen, past de afbeelding binnen dat formaat.',
+            ],
+            [
+                'question' => 'Kan ik een afbeelding groter maken?',
+                'answer' => 'Ja, tot 10.000 pixels per zijde. Vergroten voegt geen detail toe, dus een kleine afbeelding ziet er zachter uit.',
+            ],
+            [
+                'question' => 'Welk formaat krijg ik?',
+                'answer' => 'Hetzelfde als je afbeelding: JPG blijft JPG, PNG blijft PNG en WebP blijft WebP. Andere formaten, zoals GIF, worden opgeslagen als PNG.',
+            ],
+            [
+                'question' => 'Wordt mijn afbeelding geüpload?',
+                'answer' => 'Nee. De afbeelding wordt in je browser aangepast en verlaat je apparaat nooit.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Je browser kan deze afbeelding niet openen. Probeer een PNG-, JPG-, GIF- of WebP-bestand',
+            'size_required' => 'Voer een breedte, een hoogte of beide in',
+            'too_large' => 'Het resultaat mag maximaal :max pixels per zijde zijn',
+            'original_size' => 'was :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Afbeeldingsconverter',
+        'title' => 'Afbeeldingsconverter - PNG, JPG en WebP online converteren',
+        'description' => 'Converteer afbeeldingen tussen PNG, JPG en WebP in je browser: WebP naar PNG, PNG naar JPG, JPG naar WebP en meer. Er wordt niets geüpload.',
+        'faq' => [
+            [
+                'question' => 'Welke formaten kan ik converteren?',
+                'answer' => 'Elke afbeelding die je browser kan openen, waaronder PNG, JPG, GIF, WebP, SVG, BMP en AVIF, naar PNG, JPG of WebP.',
+            ],
+            [
+                'question' => 'Wat gebeurt er met transparantie?',
+                'answer' => 'PNG en WebP behouden die. JPG kan geen transparantie opslaan, dus transparante delen worden gevuld met de achtergrondkleur die je kiest.',
+            ],
+            [
+                'question' => 'Wat verandert Kwaliteit?',
+                'answer' => 'Hoe sterk JPG en WebP worden gecomprimeerd. Lagere kwaliteit geeft een kleiner bestand. PNG is verliesvrij, dus kwaliteit is hierop niet van toepassing.',
+            ],
+            [
+                'question' => 'Worden geanimeerde GIF\'s ondersteund?',
+                'answer' => 'Alleen het eerste frame wordt geconverteerd.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Je browser kan deze afbeelding niet openen. Probeer een PNG-, JPG-, GIF- of WebP-bestand',
+            'format_unsupported' => 'je browser kan deze indeling niet opslaan, opgeslagen als PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Afbeelding draaien en spiegelen',
+        'title' => 'Afbeelding online draaien - draai 90° en spiegel afbeeldingen',
+        'description' => 'Draai een afbeelding 90°, 180° of 270° en spiegel hem horizontaal of verticaal. Werkt in je browser, er wordt niets geüpload.',
+        'faq' => [
+            [
+                'question' => 'Waarom staat mijn foto op zijn kant?',
+                'answer' => 'Telefoons slaan los van de foto op hoe ze werden vastgehouden, en sommige apps negeren dat. Draai de foto hier en download hem om het voorgoed te herstellen.',
+            ],
+            [
+                'question' => 'Hoe spiegel ik een afbeelding?',
+                'answer' => 'Zet Horizontaal spiegelen aan om links en rechts om te wisselen, zoals in een spiegel. Verticaal spiegelen zet de afbeelding ondersteboven.',
+            ],
+            [
+                'question' => 'Gaat de kwaliteit achteruit door draaien?',
+                'answer' => 'PNG-afbeeldingen behouden elke pixel. JPG en WebP worden opnieuw opgeslagen in hoge kwaliteit, dus het verschil is nauwelijks te zien.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Je browser kan deze afbeelding niet openen. Probeer een PNG-, JPG-, GIF- of WebP-bestand',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 naar afbeelding',
         'title' => 'Base64 naar afbeelding-decoder online',

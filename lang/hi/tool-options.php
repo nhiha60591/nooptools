@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'चक्रवृद्धि',
 
+    'quality' => 'गुणवत्ता (%)',
+
+    'width' => 'चौड़ाई (px)',
+
+    'height' => 'ऊँचाई (px)',
+
+    'fit' => 'फ़िट',
+
+    'rotate' => 'घुमाएँ',
+
+    'flip_horizontal' => 'क्षैतिज रूप से पलटें',
+
+    'flip_vertical' => 'लंबवत रूप से पलटें',
+
     'account' => 'खाता संख्या',
 
     'amount' => 'राशि (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'तिमाही',
         'monthly' => 'मासिक',
         'daily' => 'दैनिक',
+        'smart' => 'स्मार्ट (JPG या WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'अनुपात बनाए रखें',
+        'stretch' => 'भरने के लिए खींचें',
+        'rotate_0' => 'कोई घुमाव नहीं',
+        'rotate_90' => '90° दक्षिणावर्त',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° वामावर्त',
     ],
 ];

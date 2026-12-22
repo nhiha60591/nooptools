@@ -139,6 +139,20 @@ return [
 
     'compounding' => '複利計算頻率',
 
+    'quality' => '品質 (%)',
+
+    'width' => '寬度 (px)',
+
+    'height' => '高度 (px)',
+
+    'fit' => '縮放方式',
+
+    'rotate' => '旋轉',
+
+    'flip_horizontal' => '水平翻轉',
+
+    'flip_vertical' => '垂直翻轉',
+
     'account' => '帳號',
 
     'amount' => '金額(VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => '每季',
         'monthly' => '每月',
         'daily' => '每日',
+        'smart' => '智慧選擇 (JPG 或 WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => '保持比例',
+        'stretch' => '拉伸填滿',
+        'rotate_0' => '不旋轉',
+        'rotate_90' => '順時針 90°',
+        'rotate_180' => '180°',
+        'rotate_270' => '逆時針 90°',
     ],
 ];

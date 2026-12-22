@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => '圖片壓縮工具',
+        'title' => '線上壓縮圖片 - 縮小 JPG、PNG 與 WebP 檔案大小',
+        'description' => '在瀏覽器中縮小 JPG、PNG 和 WebP 圖片的檔案大小。選擇品質，立即看到節省多少空間。不會上傳任何內容。',
+        'faq' => [
+            [
+                'question' => '我的圖片會被上傳嗎？',
+                'answer' => '不會。圖片在您的瀏覽器中壓縮，不會離開您的裝置。',
+            ],
+            [
+                'question' => '「智慧」模式有什麼作用？',
+                'answer' => '它會讓 JPG 照片維持 JPG 格式，其他圖片（例如 PNG 螢幕截圖和圖形）則儲存為 WebP。WebP 比 PNG 小得多，而且支援透明背景。',
+            ],
+            [
+                'question' => '應該選擇多少品質？',
+                'answer' => '對網頁上的照片來說，70–80% 是很好的平衡：檔案小很多，畫質差異也很難察覺。縮圖可以再調低，需要放大檢視的圖片則可調高。',
+            ],
+            [
+                'question' => '為什麼我的圖片沒有變小？',
+                'answer' => '這張圖片已經壓縮得很好了。如果再次壓縮也無法節省空間，就會直接還給您原始檔案。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器無法開啟這張圖片。請改用 PNG、JPG、GIF 或 WebP 檔案',
+            'size_change' => '原本為 :from（:percent）',
+            'already_small' => '已壓縮得很好，保留原始檔案',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => '圖片尺寸調整工具',
+        'title' => '線上調整圖片大小 - 以像素變更寬度與高度',
+        'description' => '將 JPG、PNG 或 WebP 圖片調整為精確的像素寬度和高度，也可以保持原有比例。在瀏覽器中執行。',
+        'faq' => [
+            [
+                'question' => '如何保持圖片比例？',
+                'answer' => '只輸入寬度或只輸入高度，另一個維持為 0，系統會自動為您計算。若同時設定兩者並選擇「保持比例」，圖片會縮放至符合該尺寸範圍內。',
+            ],
+            [
+                'question' => '可以把圖片放大嗎？',
+                'answer' => '可以，每邊最多 10,000 像素。放大無法增加細節，所以小圖片放大後看起來會比較模糊。',
+            ],
+            [
+                'question' => '輸出的是哪種格式？',
+                'answer' => '與您的圖片相同：JPG 維持 JPG，PNG 維持 PNG，WebP 維持 WebP。其他格式（例如 GIF）則會儲存為 PNG。',
+            ],
+            [
+                'question' => '我的圖片會被上傳嗎？',
+                'answer' => '不會。圖片在您的瀏覽器中調整大小，不會離開您的裝置。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器無法開啟這張圖片。請改用 PNG、JPG、GIF 或 WebP 檔案',
+            'size_required' => '請輸入寬度、高度，或兩者都輸入',
+            'too_large' => '結果每邊最多只能是 :max 像素',
+            'original_size' => '原本為 :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => '圖片格式轉換工具',
+        'title' => '圖片格式轉換 - 線上轉換 PNG、JPG 與 WebP',
+        'description' => '在瀏覽器中轉換 PNG、JPG 和 WebP 圖片格式：WebP 轉 PNG、PNG 轉 JPG、JPG 轉 WebP 等。不會上傳任何內容。',
+        'faq' => [
+            [
+                'question' => '可以轉換哪些格式？',
+                'answer' => '瀏覽器能開啟的任何圖片都可以，包括 PNG、JPG、GIF、WebP、SVG、BMP 和 AVIF，並可轉換為 PNG、JPG 或 WebP。',
+            ],
+            [
+                'question' => '透明背景會怎麼處理？',
+                'answer' => 'PNG 和 WebP 會保留透明背景。JPG 無法儲存透明度，因此透明區域會以您選擇的背景色填滿。',
+            ],
+            [
+                'question' => '「品質」會改變什麼？',
+                'answer' => '它決定 JPG 和 WebP 的壓縮強度。品質越低，檔案越小。PNG 是無損格式，因此不適用品質設定。',
+            ],
+            [
+                'question' => '支援動態 GIF 嗎？',
+                'answer' => '只會轉換第一個影格。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器無法開啟這張圖片，請改用 PNG、JPG、GIF 或 WebP 檔案',
+            'format_unsupported' => '您的瀏覽器無法儲存這種格式，已儲存為 PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => '旋轉與翻轉圖片',
+        'title' => '線上旋轉圖片 - 旋轉 90° 與翻轉圖片',
+        'description' => '將圖片旋轉 90°、180° 或 270°，並可水平或垂直翻轉成鏡像。在瀏覽器中執行，不會上傳任何檔案。',
+        'faq' => [
+            [
+                'question' => '為什麼我的照片是橫的？',
+                'answer' => '手機會將拍攝時的持握方向與圖片分開儲存，而有些應用程式會忽略這項資訊。在這裡旋轉照片並下載，就能徹底修正。',
+            ],
+            [
+                'question' => '如何製作圖片的鏡像？',
+                'answer' => '開啟「水平翻轉」可左右對調，就像照鏡子一樣。「垂直翻轉」則會讓圖片上下顛倒。',
+            ],
+            [
+                'question' => '旋轉會降低畫質嗎？',
+                'answer' => 'PNG 圖片會保留每一個像素。JPG 和 WebP 會以高品質重新儲存，因此幾乎看不出差異。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的瀏覽器無法開啟這張圖片，請改用 PNG、JPG、GIF 或 WebP 檔案',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 轉圖片',
         'title' => '線上 Base64 轉圖片解碼器',

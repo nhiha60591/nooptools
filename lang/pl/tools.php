@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Kompresor obrazów',
+        'title' => 'Kompresja obrazów online – zmniejsz rozmiar plików JPG, PNG i WebP',
+        'description' => 'Zmniejszaj obrazy JPG, PNG i WebP w przeglądarce. Wybierz jakość i zobacz, ile miejsca zaoszczędzisz. Nic nie jest przesyłane.',
+        'faq' => [
+            [
+                'question' => 'Czy mój obraz jest przesyłany?',
+                'answer' => 'Nie. Obraz jest kompresowany w przeglądarce i nigdy nie opuszcza Twojego urządzenia.',
+            ],
+            [
+                'question' => 'Co robi tryb Inteligentny?',
+                'answer' => 'Zdjęcia JPG pozostają w formacie JPG, a wszystko inne, np. zrzuty ekranu PNG i grafiki, zapisuje jako WebP. WebP jest znacznie mniejszy niż PNG i zachowuje przezroczystość.',
+            ],
+            [
+                'question' => 'Jakiej jakości powinienem użyć?',
+                'answer' => '70–80% to dobry kompromis dla zdjęć w internecie: plik jest znacznie mniejszy, a różnicy trudno dostrzec. Dla miniatur wybierz niższą jakość, a dla obrazów, które będą powiększane – wyższą.',
+            ],
+            [
+                'question' => 'Dlaczego mój obraz nie jest mniejszy?',
+                'answer' => 'Jest już dobrze skompresowany. Gdy ponowna kompresja nie zaoszczędziłaby miejsca, otrzymasz oryginał.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Twoja przeglądarka nie może otworzyć tego obrazu. Spróbuj użyć pliku PNG, JPG, GIF lub WebP',
+            'size_change' => 'było :from (:percent)',
+            'already_small' => 'już dobrze skompresowany, zachowano oryginał',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Zmiana rozmiaru obrazów',
+        'title' => 'Zmiana rozmiaru obrazów online – szerokość i wysokość w pikselach',
+        'description' => 'Zmień rozmiar obrazu JPG, PNG lub WebP na dokładną szerokość i wysokość w pikselach, z zachowaniem proporcji, jeśli chcesz. Działa w przeglądarce.',
+        'faq' => [
+            [
+                'question' => 'Jak zachować proporcje?',
+                'answer' => 'Wpisz tylko szerokość lub tylko wysokość, a drugą zostaw na 0. Zostanie obliczona automatycznie. Gdy ustawisz obie wartości i wybierzesz Zachowaj proporcje, obraz zmieści się w tym rozmiarze.',
+            ],
+            [
+                'question' => 'Czy mogę powiększyć obraz?',
+                'answer' => 'Tak, do 10 000 pikseli na każdym boku. Powiększanie nie dodaje szczegółów, więc mały obraz będzie wyglądał mniej ostro.',
+            ],
+            [
+                'question' => 'Jaki format otrzymam?',
+                'answer' => 'Taki sam jak Twój obraz: JPG pozostaje JPG, PNG pozostaje PNG, a WebP pozostaje WebP. Inne formaty, np. GIF, są zapisywane jako PNG.',
+            ],
+            [
+                'question' => 'Czy mój obraz jest przesyłany?',
+                'answer' => 'Nie. Rozmiar jest zmieniany w przeglądarce, a obraz nigdy nie opuszcza Twojego urządzenia.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Twoja przeglądarka nie może otworzyć tego obrazu. Spróbuj użyć pliku PNG, JPG, GIF lub WebP',
+            'size_required' => 'Podaj szerokość, wysokość lub obie wartości',
+            'too_large' => 'Wynik może mieć najwyżej :max pikseli na każdym boku',
+            'original_size' => 'było :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Konwerter obrazów',
+        'title' => 'Konwerter obrazów – konwertuj PNG, JPG i WebP online',
+        'description' => 'Konwertuj obrazy między formatami PNG, JPG i WebP w przeglądarce: WebP na PNG, PNG na JPG, JPG na WebP i inne. Nic nie jest przesyłane.',
+        'faq' => [
+            [
+                'question' => 'Jakie formaty mogę konwertować?',
+                'answer' => 'Dowolny obraz, który otworzy Twoja przeglądarka, w tym PNG, JPG, GIF, WebP, SVG, BMP i AVIF, na PNG, JPG lub WebP.',
+            ],
+            [
+                'question' => 'Co dzieje się z przezroczystością?',
+                'answer' => 'PNG i WebP ją zachowują. JPG nie obsługuje przezroczystości, więc przezroczyste obszary są wypełniane wybranym kolorem tła.',
+            ],
+            [
+                'question' => 'Co zmienia Jakość?',
+                'answer' => 'Stopień kompresji JPG i WebP. Niższa jakość oznacza mniejszy plik. PNG jest bezstratny, więc jakość go nie dotyczy.',
+            ],
+            [
+                'question' => 'Czy animowane GIF-y są obsługiwane?',
+                'answer' => 'Konwertowana jest tylko pierwsza klatka.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Twoja przeglądarka nie może otworzyć tego obrazu. Spróbuj użyć pliku PNG, JPG, GIF lub WebP',
+            'format_unsupported' => 'Twoja przeglądarka nie może zapisać tego formatu, obraz zapisano jako PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Obracanie i odbijanie obrazu',
+        'title' => 'Obracanie obrazu online - obróć o 90° i odbij zdjęcie',
+        'description' => 'Obróć obraz o 90°, 180° lub 270° i odbij go w poziomie lub w pionie, aby uzyskać lustrzane odbicie. Działa w przeglądarce, nic nie jest przesyłane na serwer.',
+        'faq' => [
+            [
+                'question' => 'Dlaczego moje zdjęcie jest obrócone na bok?',
+                'answer' => 'Telefony zapisują informację o tym, jak były trzymane, osobno od samego zdjęcia, a niektóre aplikacje ją ignorują. Obróć zdjęcie tutaj i pobierz je, aby naprawić to na stałe.',
+            ],
+            [
+                'question' => 'Jak zrobić lustrzane odbicie obrazu?',
+                'answer' => 'Włącz opcję Odbij w poziomie, aby zamienić lewą i prawą stronę, jak w lustrze. Opcja Odbij w pionie odwraca obraz do góry nogami.',
+            ],
+            [
+                'question' => 'Czy obracanie obniża jakość?',
+                'answer' => 'Obrazy PNG zachowują każdy piksel. Pliki JPG i WebP są zapisywane ponownie w wysokiej jakości, więc różnicę bardzo trudno zauważyć.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Twoja przeglądarka nie może otworzyć tego obrazu. Spróbuj użyć pliku PNG, JPG, GIF lub WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 na obraz',
         'title' => 'Dekoder Base64 na obraz online',

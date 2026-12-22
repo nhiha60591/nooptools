@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Kompresor Gambar',
+        'title' => 'Kompres Gambar Online - Perkecil Ukuran File JPG, PNG & WebP',
+        'description' => 'Perkecil ukuran gambar JPG, PNG, dan WebP langsung di browser Anda. Pilih kualitas dan lihat berapa banyak ruang yang dihemat. Tidak ada yang diunggah.',
+        'faq' => [
+            [
+                'question' => 'Apakah gambar saya diunggah?',
+                'answer' => 'Tidak. Gambar dikompresi di browser Anda dan tidak pernah meninggalkan perangkat Anda.',
+            ],
+            [
+                'question' => 'Apa fungsi Pintar?',
+                'answer' => 'Foto JPG tetap disimpan sebagai JPG, sedangkan yang lain, seperti tangkapan layar dan grafik PNG, disimpan sebagai WebP. WebP jauh lebih kecil daripada PNG dan mendukung transparansi.',
+            ],
+            [
+                'question' => 'Kualitas berapa yang sebaiknya saya gunakan?',
+                'answer' => '70–80% adalah keseimbangan yang baik untuk foto di web: ukuran file jauh lebih kecil dan perbedaannya sulit terlihat. Pilih lebih rendah untuk thumbnail, lebih tinggi untuk gambar yang akan di-zoom.',
+            ],
+            [
+                'question' => 'Mengapa ukuran gambar saya tidak mengecil?',
+                'answer' => 'Gambar sudah terkompresi dengan baik. Jika kompresi ulang tidak menghemat ruang, Anda akan mendapatkan gambar aslinya kembali.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak dapat membuka gambar ini. Coba file PNG, JPG, GIF, atau WebP',
+            'size_change' => 'semula :from (:percent)',
+            'already_small' => 'sudah terkompresi dengan baik, gambar asli dipertahankan',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Pengubah Ukuran Gambar',
+        'title' => 'Ubah Ukuran Gambar Online - Ganti Lebar & Tinggi dalam Piksel',
+        'description' => 'Ubah ukuran gambar JPG, PNG, atau WebP ke lebar dan tinggi tertentu dalam piksel, dengan proporsi yang tetap terjaga jika diinginkan. Berjalan di browser Anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menjaga proporsi?',
+                'answer' => 'Isi lebar saja atau tinggi saja dan biarkan yang lain 0. Nilainya dihitung otomatis. Jika keduanya diisi dan Pertahankan proporsi dipilih, gambar akan muat di dalam ukuran tersebut.',
+            ],
+            [
+                'question' => 'Bisakah saya memperbesar gambar?',
+                'answer' => 'Bisa, hingga 10.000 piksel di setiap sisi. Memperbesar tidak dapat menambah detail, sehingga gambar kecil akan tampak lebih buram.',
+            ],
+            [
+                'question' => 'Format apa yang saya dapatkan?',
+                'answer' => 'Sama dengan gambar Anda: JPG tetap JPG, PNG tetap PNG, dan WebP tetap WebP. Format lain, seperti GIF, disimpan sebagai PNG.',
+            ],
+            [
+                'question' => 'Apakah gambar saya diunggah?',
+                'answer' => 'Tidak. Ukurannya diubah di browser Anda dan tidak pernah meninggalkan perangkat Anda.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak dapat membuka gambar ini. Coba file PNG, JPG, GIF, atau WebP',
+            'size_required' => 'Masukkan lebar, tinggi, atau keduanya',
+            'too_large' => 'Hasilnya maksimal :max piksel di setiap sisi',
+            'original_size' => 'semula :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Pengonversi Gambar',
+        'title' => 'Pengonversi Gambar - Konversi PNG, JPG & WebP Online',
+        'description' => 'Konversi gambar antara PNG, JPG, dan WebP di browser Anda: WebP ke PNG, PNG ke JPG, JPG ke WebP, dan lainnya. Tidak ada yang diunggah.',
+        'faq' => [
+            [
+                'question' => 'Format apa saja yang bisa dikonversi?',
+                'answer' => 'Semua gambar yang bisa dibuka browser Anda, termasuk PNG, JPG, GIF, WebP, SVG, BMP, dan AVIF, ke PNG, JPG, atau WebP.',
+            ],
+            [
+                'question' => 'Bagaimana dengan transparansi?',
+                'answer' => 'PNG dan WebP mempertahankannya. JPG tidak dapat menyimpan transparansi, sehingga area transparan diisi dengan warna latar yang Anda pilih.',
+            ],
+            [
+                'question' => 'Apa yang diubah oleh Kualitas?',
+                'answer' => 'Seberapa kuat JPG dan WebP dikompresi. Kualitas lebih rendah menghasilkan file lebih kecil. PNG bersifat lossless, jadi kualitas tidak berlaku untuknya.',
+            ],
+            [
+                'question' => 'Apakah GIF animasi didukung?',
+                'answer' => 'Hanya frame pertama yang dikonversi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak dapat membuka gambar ini. Coba file PNG, JPG, GIF, atau WebP',
+            'format_unsupported' => 'browser Anda tidak dapat menyimpan format ini, disimpan sebagai PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Putar & Balik Gambar',
+        'title' => 'Putar Gambar Online - Putar 90° & Balik Gambar',
+        'description' => 'Putar gambar 90°, 180°, atau 270° dan balik secara horizontal atau vertikal untuk membuat efek cermin. Berjalan di browser Anda, tidak ada yang diunggah.',
+        'faq' => [
+            [
+                'question' => 'Kenapa foto saya miring?',
+                'answer' => 'Ponsel menyimpan informasi arah saat ponsel dipegang secara terpisah dari gambarnya, dan beberapa aplikasi mengabaikannya. Putar foto di sini lalu unduh agar tampil benar secara permanen.',
+            ],
+            [
+                'question' => 'Bagaimana cara membuat gambar cermin?',
+                'answer' => 'Aktifkan Balik horizontal untuk menukar sisi kiri dan kanan, seperti di cermin. Balik vertikal membuat gambar terbalik ke bawah.',
+            ],
+            [
+                'question' => 'Apakah memutar gambar menurunkan kualitas?',
+                'answer' => 'Gambar PNG mempertahankan setiap piksel. JPG dan WebP disimpan ulang dengan kualitas tinggi, sehingga perbedaannya sangat sulit terlihat.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browser Anda tidak dapat membuka gambar ini. Coba file PNG, JPG, GIF, atau WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 ke Gambar',
         'title' => 'Dekoder Base64 ke Gambar Online',

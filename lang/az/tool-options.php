@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Faizin kapitallaşması',
 
+    'quality' => 'Keyfiyyət (%)',
+
+    'width' => 'En (px)',
+
+    'height' => 'Hündürlük (px)',
+
+    'fit' => 'Uyğunlaşdırma',
+
+    'rotate' => 'Döndər',
+
+    'flip_horizontal' => 'Üfüqi çevir',
+
+    'flip_vertical' => 'Şaquli çevir',
+
     'account' => 'Hesab nömrəsi',
 
     'amount' => 'Məbləğ (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Rüblük',
         'monthly' => 'Aylıq',
         'daily' => 'Gündəlik',
+        'smart' => 'Ağıllı (JPG və ya WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Proporsiyaları saxla',
+        'stretch' => 'Doldurmaq üçün uzat',
+        'rotate_0' => 'Döndərmə yoxdur',
+        'rotate_90' => 'Saat əqrəbi istiqamətində 90°',
+        'rotate_180' => '180°',
+        'rotate_270' => 'Saat əqrəbinin əksi istiqamətində 90°',
     ],
 ];

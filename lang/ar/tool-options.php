@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'التركيب',
 
+    'quality' => 'الجودة (%)',
+
+    'width' => 'العرض (بكسل)',
+
+    'height' => 'الارتفاع (بكسل)',
+
+    'fit' => 'احتواء',
+
+    'rotate' => 'تدوير',
+
+    'flip_horizontal' => 'قلب أفقي',
+
+    'flip_vertical' => 'قلب رأسي',
+
     'account' => 'رقم الحساب',
 
     'amount' => 'المبلغ (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'ربع سنوي',
         'monthly' => 'شهريًا',
         'daily' => 'يوميًا',
+        'smart' => 'ذكي (JPG أو WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'الحفاظ على النسب',
+        'stretch' => 'تمديد للملء',
+        'rotate_0' => 'بدون تدوير',
+        'rotate_90' => '90° مع عقارب الساعة',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° عكس عقارب الساعة',
     ],
 ];

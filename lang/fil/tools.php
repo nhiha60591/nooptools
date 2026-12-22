@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Image Compressor',
+        'title' => 'I-compress ang mga Larawan Online - Paliitin ang File Size ng JPG, PNG at WebP',
+        'description' => 'Paliitin ang mga larawang JPG, PNG at WebP sa iyong browser. Pumili ng kalidad at tingnan kung gaano karaming espasyo ang natipid mo. Walang ina-upload.',
+        'faq' => [
+            [
+                'question' => 'Ina-upload ba ang aking larawan?',
+                'answer' => 'Hindi. Kino-compress ang larawan sa iyong browser at hindi ito umaalis sa iyong device.',
+            ],
+            [
+                'question' => 'Ano ang ginagawa ng Smart?',
+                'answer' => 'Pinananatili nitong JPG ang mga larawang JPG at sine-save bilang WebP ang lahat ng iba pa, gaya ng mga PNG screenshot at graphics. Mas maliit nang husto ang WebP kaysa sa PNG at pinananatili nito ang transparency.',
+            ],
+            [
+                'question' => 'Anong kalidad ang dapat kong gamitin?',
+                'answer' => 'Ang 70–80% ay magandang balanse para sa mga larawan sa web: mas maliit nang malaki ang file at halos hindi mapapansin ang pagkakaiba. Gumamit ng mas mababa para sa mga thumbnail, at mas mataas para sa mga larawang iZo-zoom ng mga tao.',
+            ],
+            [
+                'question' => 'Bakit hindi lumiit ang aking larawan?',
+                'answer' => 'Maayos na itong na-compress. Kapag hindi na makakatipid ng espasyo ang muling pag-compress, ibabalik sa iyo ang orihinal.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi mabuksan ng iyong browser ang larawang ito. Subukan ang PNG, JPG, GIF o WebP na file',
+            'size_change' => 'dati :from (:percent)',
+            'already_small' => 'maayos na ang compression, pinanatili ang orihinal',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Image Resizer',
+        'title' => 'I-resize ang mga Larawan Online - Baguhin ang Lapad at Taas sa Pixel',
+        'description' => 'I-resize ang larawang JPG, PNG o WebP sa eksaktong lapad at taas sa pixel, at panatilihin ang proporsyon nito kung gusto mo. Tumatakbo sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Paano ko papanatilihin ang proporsyon?',
+                'answer' => 'Ilagay lang ang lapad o ang taas at iwanang 0 ang isa. Awtomatiko itong kakalkulahin. Kung pareho ang nakatakda at napili ang Keep proportions, kakasya ang larawan sa loob ng sukat na iyon.',
+            ],
+            [
+                'question' => 'Puwede ko bang palakihin ang larawan?',
+                'answer' => 'Oo, hanggang 10,000 pixel sa bawat gilid. Hindi makakadagdag ng detalye ang pagpapalaki, kaya magmumukhang malabo ang maliit na larawan.',
+            ],
+            [
+                'question' => 'Anong format ang makukuha ko?',
+                'answer' => 'Pareho ng sa iyong larawan: nananatiling JPG ang JPG, PNG ang PNG at WebP ang WebP. Ang ibang format, gaya ng GIF, ay sine-save bilang PNG.',
+            ],
+            [
+                'question' => 'Ina-upload ba ang aking larawan?',
+                'answer' => 'Hindi. Nire-resize ito sa iyong browser at hindi ito umaalis sa iyong device.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi mabuksan ng iyong browser ang larawang ito. Subukan ang PNG, JPG, GIF o WebP na file',
+            'size_required' => 'Maglagay ng lapad, taas o pareho',
+            'too_large' => 'Ang resulta ay maaaring hanggang :max pixel lang sa bawat gilid',
+            'original_size' => 'dati :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Image Converter',
+        'title' => 'Image Converter - I-convert ang PNG, JPG at WebP Online',
+        'description' => 'I-convert ang mga larawan sa pagitan ng PNG, JPG at WebP sa iyong browser: WebP to PNG, PNG to JPG, JPG to WebP at iba pa. Walang ina-upload.',
+        'faq' => [
+            [
+                'question' => 'Anong mga format ang maaari kong i-convert?',
+                'answer' => 'Anumang larawang mabubuksan ng iyong browser, kasama ang PNG, JPG, GIF, WebP, SVG, BMP at AVIF, patungong PNG, JPG o WebP.',
+            ],
+            [
+                'question' => 'Ano ang mangyayari sa transparency?',
+                'answer' => 'Pinananatili ito ng PNG at WebP. Hindi kayang mag-imbak ng transparency ng JPG, kaya pupunuan ng napili mong kulay ng background ang mga transparent na bahagi.',
+            ],
+            [
+                'question' => 'Ano ang binabago ng Quality?',
+                'answer' => 'Kung gaano kalakas ang compression ng JPG at WebP. Mas maliit na file ang resulta ng mas mababang kalidad. Lossless ang PNG, kaya hindi ito apektado ng quality.',
+            ],
+            [
+                'question' => 'Sinusuportahan ba ang mga animated na GIF?',
+                'answer' => 'Ang unang frame lang ang kino-convert.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi mabuksan ng iyong browser ang larawang ito. Subukan ang PNG, JPG, GIF o WebP na file',
+            'format_unsupported' => 'hindi ma-save ng iyong browser ang format na ito, na-save bilang PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'I-rotate at I-flip ang Larawan',
+        'title' => 'I-rotate ang Larawan Online - I-rotate nang 90° at I-flip ang mga Larawan',
+        'description' => 'I-rotate ang larawan nang 90°, 180° o 270° at i-flip ito nang pahalang o patayo para gawing salamin ang itsura nito. Tumatakbo sa iyong browser, walang ina-upload.',
+        'faq' => [
+            [
+                'question' => 'Bakit nakatagilid ang litrato ko?',
+                'answer' => 'Hiwalay na iniimbak ng mga telepono kung paano ito hinawakan sa mismong larawan, at binabalewala ito ng ilang app. I-rotate ang litrato dito at i-download ito para maayos ito nang tuluyan.',
+            ],
+            [
+                'question' => 'Paano ko gagawing salamin ang itsura ng larawan?',
+                'answer' => 'I-on ang I-flip nang pahalang para magpalit ang kaliwa at kanan, gaya ng sa salamin. Ang I-flip nang patayo naman ay ibabaliktad ito.',
+            ],
+            [
+                'question' => 'Nababawasan ba ang kalidad kapag nag-rotate?',
+                'answer' => 'Nananatili ang bawat pixel sa mga PNG na larawan. Ang JPG at WebP ay muling sine-save sa mataas na kalidad, kaya halos hindi mapapansin ang pagkakaiba.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi mabuksan ng iyong browser ang larawang ito. Subukan ang PNG, JPG, GIF o WebP na file',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sa Image',
         'title' => 'Base64 to Image Decoder Online',

@@ -393,6 +393,71 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Image Compressor',
+        'title' => 'Compress Images Online - Reduce JPG, PNG & WebP File Size',
+        'description' => 'Make JPG, PNG and WebP images smaller in your browser. Pick a quality and see how much space you save. Nothing is uploaded.',
+        'faq' => [
+            ['question' => 'Is my image uploaded?', 'answer' => 'No. The image is compressed in your browser and never leaves your device.'],
+            ['question' => 'What does Smart do?', 'answer' => 'It keeps JPG photos as JPG and saves everything else, such as PNG screenshots and graphics, as WebP. WebP is much smaller than PNG and keeps transparency.'],
+            ['question' => 'Which quality should I use?', 'answer' => '70–80% is a good balance for photos on the web: the file is far smaller and the difference is hard to see. Go lower for thumbnails, higher for images people will zoom into.'],
+            ['question' => 'Why is my image not smaller?', 'answer' => 'It is already well compressed. When compressing it again would not save space, you get the original back.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot open this image. Try a PNG, JPG, GIF or WebP file',
+            'size_change' => 'was :from (:percent)',
+            'already_small' => 'already well compressed, original kept',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Image Resizer',
+        'title' => 'Resize Images Online - Change Width & Height in Pixels',
+        'description' => 'Resize a JPG, PNG or WebP image to an exact width and height in pixels, keeping its proportions if you like. Runs in your browser.',
+        'faq' => [
+            ['question' => 'How do I keep the proportions?', 'answer' => 'Enter only the width or only the height and leave the other at 0. It is worked out for you. With both set and Keep proportions chosen, the image fits inside that size.'],
+            ['question' => 'Can I make an image larger?', 'answer' => 'Yes, up to 10,000 pixels on each side. Enlarging cannot add detail, so a small image will look softer.'],
+            ['question' => 'Which format do I get?', 'answer' => 'The same as your image: JPG stays JPG, PNG stays PNG and WebP stays WebP. Other formats, such as GIF, are saved as PNG.'],
+            ['question' => 'Is my image uploaded?', 'answer' => 'No. It is resized in your browser and never leaves your device.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot open this image. Try a PNG, JPG, GIF or WebP file',
+            'size_required' => 'Enter a width, a height or both',
+            'too_large' => 'The result can be at most :max pixels on each side',
+            'original_size' => 'was :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Image Converter',
+        'title' => 'Image Converter - Convert PNG, JPG & WebP Online',
+        'description' => 'Convert images between PNG, JPG and WebP in your browser: WebP to PNG, PNG to JPG, JPG to WebP and more. Nothing is uploaded.',
+        'faq' => [
+            ['question' => 'Which formats can I convert?', 'answer' => 'Any image your browser can open, including PNG, JPG, GIF, WebP, SVG, BMP and AVIF, to PNG, JPG or WebP.'],
+            ['question' => 'What happens to transparency?', 'answer' => 'PNG and WebP keep it. JPG cannot store transparency, so transparent areas are filled with the background color you pick.'],
+            ['question' => 'What does Quality change?', 'answer' => 'How strongly JPG and WebP are compressed. Lower quality gives a smaller file. PNG is lossless, so quality does not apply to it.'],
+            ['question' => 'Are animated GIFs supported?', 'answer' => 'Only the first frame is converted.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot open this image. Try a PNG, JPG, GIF or WebP file',
+            'format_unsupported' => 'your browser cannot save this format, saved as PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Rotate & Flip Image',
+        'title' => 'Rotate Image Online - Rotate 90° & Flip Images',
+        'description' => 'Rotate an image 90°, 180° or 270° and flip it horizontally or vertically to mirror it. Runs in your browser, nothing is uploaded.',
+        'faq' => [
+            ['question' => 'Why is my photo sideways?', 'answer' => 'Phones store which way they were held separately from the picture, and some apps ignore it. Rotate the photo here and download it to fix it for good.'],
+            ['question' => 'How do I mirror an image?', 'answer' => 'Turn on Flip horizontally to swap left and right, as in a mirror. Flip vertically turns it upside down.'],
+            ['question' => 'Does rotating reduce quality?', 'answer' => 'PNG images keep every pixel. JPG and WebP are saved again at high quality, so the difference is very hard to see.'],
+        ],
+        'labels' => [
+            'unsupported' => 'Your browser cannot open this image. Try a PNG, JPG, GIF or WebP file',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 to Image',
         'title' => 'Base64 to Image Decoder Online',

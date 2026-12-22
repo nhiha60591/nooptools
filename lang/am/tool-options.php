@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'ስብስብ ወለድ',
 
+    'quality' => 'ጥራት (%)',
+
+    'width' => 'ስፋት (px)',
+
+    'height' => 'ቁመት (px)',
+
+    'fit' => 'አመጣጠን',
+
+    'rotate' => 'አሽከርክር',
+
+    'flip_horizontal' => 'በአግድም ገልብጥ',
+
+    'flip_vertical' => 'በቁመት ገልብጥ',
+
     'account' => 'የሂሳብ ቁጥር',
 
     'amount' => 'መጠን (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'በየሩብ ዓመቱ',
         'monthly' => 'በየወሩ',
         'daily' => 'በየቀኑ',
+        'smart' => 'ስማርት (JPG ወይም WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'ተመጣጣኝነትን ጠብቅ',
+        'stretch' => 'እስኪሞላ ዘርጋ',
+        'rotate_0' => 'ያለ ማሽከርከር',
+        'rotate_90' => '90° በሰዓት አቅጣጫ',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° በተቃራኒ የሰዓት አቅጣጫ',
     ],
 ];

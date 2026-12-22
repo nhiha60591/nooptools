@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'ריבית דריבית',
 
+    'quality' => 'איכות (%)',
+
+    'width' => 'רוחב (px)',
+
+    'height' => 'גובה (px)',
+
+    'fit' => 'התאמה',
+
+    'rotate' => 'סיבוב',
+
+    'flip_horizontal' => 'הפיכה אופקית',
+
+    'flip_vertical' => 'הפיכה אנכית',
+
     'account' => 'מספר חשבון',
 
     'amount' => 'סכום (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'רבעונית',
         'monthly' => 'חודשית',
         'daily' => 'יומית',
+        'smart' => 'חכם (JPG או WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'שמירה על יחס גובה-רוחב',
+        'stretch' => 'מתיחה למילוי',
+        'rotate_0' => 'ללא סיבוב',
+        'rotate_90' => '90° עם כיוון השעון',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° נגד כיוון השעון',
     ],
 ];

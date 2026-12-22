@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Kapitalizacja odsetek',
 
+    'quality' => 'Jakość (%)',
+
+    'width' => 'Szerokość (px)',
+
+    'height' => 'Wysokość (px)',
+
+    'fit' => 'Dopasowanie',
+
+    'rotate' => 'Obrót',
+
+    'flip_horizontal' => 'Odbij w poziomie',
+
+    'flip_vertical' => 'Odbij w pionie',
+
     'account' => 'Numer konta',
 
     'amount' => 'Kwota (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Kwartalnie',
         'monthly' => 'Miesięcznie',
         'daily' => 'Codziennie',
+        'smart' => 'Automatycznie (JPG lub WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Zachowaj proporcje',
+        'stretch' => 'Rozciągnij, aby wypełnić',
+        'rotate_0' => 'Bez obrotu',
+        'rotate_90' => '90° w prawo',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° w lewo',
     ],
 ];

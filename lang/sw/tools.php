@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Kibana Picha',
+        'title' => 'Punguza Ukubwa wa Picha Mtandaoni - Punguza Ukubwa wa Faili za JPG, PNG na WebP',
+        'description' => 'Fanya picha za JPG, PNG na WebP kuwa ndogo ndani ya kivinjari chako. Chagua ubora na uone nafasi unayookoa. Hakuna kinachopakiwa.',
+        'faq' => [
+            [
+                'question' => 'Je, picha yangu inapakiwa?',
+                'answer' => 'Hapana. Picha inabanwa ndani ya kivinjari chako na haitoki kamwe kwenye kifaa chako.',
+            ],
+            [
+                'question' => 'Chaguo la Smart hufanya nini?',
+                'answer' => 'Huweka picha za JPG kama JPG na kuhifadhi zingine zote, kama picha za skrini za PNG na michoro, kama WebP. WebP ni ndogo zaidi kuliko PNG na huhifadhi uwazi.',
+            ],
+            [
+                'question' => 'Nitumie ubora gani?',
+                'answer' => '70–80% ni uwiano mzuri kwa picha za kwenye wavuti: faili inakuwa ndogo zaidi na tofauti ni ngumu kuiona. Tumia kiwango cha chini kwa picha ndogo za kidole gumba, na cha juu kwa picha ambazo watu watazikuza.',
+            ],
+            [
+                'question' => 'Kwa nini picha yangu haijapungua ukubwa?',
+                'answer' => 'Tayari imebanwa vizuri. Kubana tena kusipookoa nafasi, unarudishiwa picha asili.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiwezi kufungua picha hii. Jaribu faili ya PNG, JPG, GIF au WebP',
+            'size_change' => 'ilikuwa :from (:percent)',
+            'already_small' => 'tayari imebanwa vizuri, asili imehifadhiwa',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Kibadilisha Ukubwa wa Picha',
+        'title' => 'Badilisha Ukubwa wa Picha Mtandaoni - Badilisha Upana na Urefu kwa Pikseli',
+        'description' => 'Badilisha ukubwa wa picha ya JPG, PNG au WebP hadi upana na urefu kamili kwa pikseli, huku ukidumisha uwiano wake ukipenda. Inafanya kazi ndani ya kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Ninawezaje kudumisha uwiano?',
+                'answer' => 'Weka upana pekee au urefu pekee na uache mwingine kuwa 0. Utakokotolewa kwa ajili yako. Ukiweka vyote viwili na kuchagua Dumisha uwiano, picha itatoshea ndani ya ukubwa huo.',
+            ],
+            [
+                'question' => 'Je, naweza kukuza picha?',
+                'answer' => 'Ndiyo, hadi pikseli 10,000 kila upande. Kukuza hakuwezi kuongeza maelezo, kwa hiyo picha ndogo itaonekana laini zaidi.',
+            ],
+            [
+                'question' => 'Nitapata umbizo gani?',
+                'answer' => 'Lilelile la picha yako: JPG inabaki JPG, PNG inabaki PNG na WebP inabaki WebP. Miundo mingine, kama GIF, huhifadhiwa kama PNG.',
+            ],
+            [
+                'question' => 'Je, picha yangu inapakiwa?',
+                'answer' => 'Hapana. Ukubwa unabadilishwa ndani ya kivinjari chako na picha haitoki kamwe kwenye kifaa chako.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiwezi kufungua picha hii. Jaribu faili ya PNG, JPG, GIF au WebP',
+            'size_required' => 'Weka upana, urefu au vyote viwili',
+            'too_large' => 'Matokeo yanaweza kuwa na pikseli :max tu kila upande',
+            'original_size' => 'ilikuwa :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Kibadilishaji cha Picha',
+        'title' => 'Kibadilishaji cha Picha - Badilisha PNG, JPG na WebP Mtandaoni',
+        'description' => 'Badilisha picha kati ya PNG, JPG na WebP ndani ya kivinjari chako: WebP kuwa PNG, PNG kuwa JPG, JPG kuwa WebP na zaidi. Hakuna kinachopakiwa.',
+        'faq' => [
+            [
+                'question' => 'Ni miundo gani naweza kubadilisha?',
+                'answer' => 'Picha yoyote ambayo kivinjari chako kinaweza kufungua, ikiwemo PNG, JPG, GIF, WebP, SVG, BMP na AVIF, kuwa PNG, JPG au WebP.',
+            ],
+            [
+                'question' => 'Nini hutokea kwa uwazi?',
+                'answer' => 'PNG na WebP huuhifadhi. JPG haiwezi kuhifadhi uwazi, hivyo maeneo yenye uwazi hujazwa rangi ya mandharinyuma unayochagua.',
+            ],
+            [
+                'question' => 'Ubora hubadilisha nini?',
+                'answer' => 'Kiwango ambacho JPG na WebP zinabanwa. Ubora wa chini hutoa faili ndogo zaidi. PNG haipotezi data, hivyo ubora hauihusu.',
+            ],
+            [
+                'question' => 'Je, GIF zenye mwendo zinaungwa mkono?',
+                'answer' => 'Fremu ya kwanza pekee ndiyo hubadilishwa.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiwezi kufungua picha hii. Jaribu faili ya PNG, JPG, GIF au WebP',
+            'format_unsupported' => 'kivinjari chako hakiwezi kuhifadhi muundo huu, imehifadhiwa kama PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Zungusha na Geuza Picha',
+        'title' => 'Zungusha Picha Mtandaoni - Zungusha Digrii 90° na Geuza Picha',
+        'description' => 'Zungusha picha digrii 90°, 180° au 270° na uigeuze kwa mlalo au wima ili kuifanya kama kioo. Inafanya kazi kwenye kivinjari chako, hakuna kinachopakiwa.',
+        'faq' => [
+            [
+                'question' => 'Kwa nini picha yangu imelala upande?',
+                'answer' => 'Simu huhifadhi mwelekeo zilivyoshikwa kando na picha, na baadhi ya programu huupuuza. Zungusha picha hapa kisha uipakue ili kuirekebisha moja kwa moja.',
+            ],
+            [
+                'question' => 'Ninawezaje kuifanya picha kama kioo?',
+                'answer' => 'Washa Geuza kwa mlalo ili kubadilishana kushoto na kulia, kama kwenye kioo. Geuza kwa wima huigeuza juu chini.',
+            ],
+            [
+                'question' => 'Je, kuzungusha kunapunguza ubora?',
+                'answer' => 'Picha za PNG huhifadhi kila pikseli. JPG na WebP huhifadhiwa tena kwa ubora wa juu, hivyo tofauti ni vigumu sana kuonekana.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Kivinjari chako hakiwezi kufungua picha hii. Jaribu faili ya PNG, JPG, GIF au WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 kuwa Picha',
         'title' => 'Kifafanuzi cha Base64 kuwa Picha Mtandaoni',

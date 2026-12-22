@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Bildkomprimierer',
+        'title' => 'Bilder online komprimieren – JPG-, PNG- & WebP-Dateigröße verringern',
+        'description' => 'Verkleinere JPG-, PNG- und WebP-Bilder direkt im Browser. Wähle eine Qualität und sieh, wie viel Speicherplatz du sparst. Es wird nichts hochgeladen.',
+        'faq' => [
+            [
+                'question' => 'Wird mein Bild hochgeladen?',
+                'answer' => 'Nein. Das Bild wird in deinem Browser komprimiert und verlässt nie dein Gerät.',
+            ],
+            [
+                'question' => 'Was bewirkt „Smart“?',
+                'answer' => 'Es behält JPG-Fotos als JPG bei und speichert alles andere, etwa PNG-Screenshots und Grafiken, als WebP. WebP ist deutlich kleiner als PNG und unterstützt Transparenz.',
+            ],
+            [
+                'question' => 'Welche Qualität sollte ich wählen?',
+                'answer' => '70–80 % sind ein guter Kompromiss für Fotos im Web: Die Datei wird deutlich kleiner und der Unterschied ist kaum sichtbar. Wähle für Vorschaubilder einen niedrigeren und für Bilder, in die man hineinzoomt, einen höheren Wert.',
+            ],
+            [
+                'question' => 'Warum wird mein Bild nicht kleiner?',
+                'answer' => 'Es ist bereits gut komprimiert. Wenn eine erneute Komprimierung keinen Platz sparen würde, erhältst du das Original zurück.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser kann dieses Bild nicht öffnen. Versuche es mit einer PNG-, JPG-, GIF- oder WebP-Datei',
+            'size_change' => 'vorher :from (:percent)',
+            'already_small' => 'bereits gut komprimiert, Original beibehalten',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Bildgrößen ändern',
+        'title' => 'Bilder online skalieren – Breite & Höhe in Pixel ändern',
+        'description' => 'Ändere die Größe eines JPG-, PNG- oder WebP-Bilds auf eine exakte Breite und Höhe in Pixeln, auf Wunsch unter Beibehaltung der Proportionen. Läuft in deinem Browser.',
+        'faq' => [
+            [
+                'question' => 'Wie behalte ich die Proportionen bei?',
+                'answer' => 'Gib nur die Breite oder nur die Höhe ein und lass den anderen Wert auf 0. Er wird automatisch berechnet. Sind beide Werte gesetzt und „Proportionen beibehalten“ aktiviert, passt das Bild in diese Größe.',
+            ],
+            [
+                'question' => 'Kann ich ein Bild vergrößern?',
+                'answer' => 'Ja, bis zu 10.000 Pixel pro Seite. Beim Vergrößern entstehen keine zusätzlichen Details, ein kleines Bild wirkt daher weicher.',
+            ],
+            [
+                'question' => 'Welches Format erhalte ich?',
+                'answer' => 'Dasselbe wie bei deinem Bild: JPG bleibt JPG, PNG bleibt PNG und WebP bleibt WebP. Andere Formate wie GIF werden als PNG gespeichert.',
+            ],
+            [
+                'question' => 'Wird mein Bild hochgeladen?',
+                'answer' => 'Nein. Die Größe wird in deinem Browser geändert, das Bild verlässt nie dein Gerät.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser kann dieses Bild nicht öffnen. Versuche es mit einer PNG-, JPG-, GIF- oder WebP-Datei',
+            'size_required' => 'Gib eine Breite, eine Höhe oder beides ein',
+            'too_large' => 'Das Ergebnis darf höchstens :max Pixel pro Seite haben',
+            'original_size' => 'vorher :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Bildkonverter',
+        'title' => 'Bildkonverter – PNG, JPG & WebP online umwandeln',
+        'description' => 'Wandle Bilder direkt im Browser zwischen PNG, JPG und WebP um: WebP zu PNG, PNG zu JPG, JPG zu WebP und mehr. Es wird nichts hochgeladen.',
+        'faq' => [
+            [
+                'question' => 'Welche Formate kann ich umwandeln?',
+                'answer' => 'Jedes Bild, das dein Browser öffnen kann, darunter PNG, JPG, GIF, WebP, SVG, BMP und AVIF, in PNG, JPG oder WebP.',
+            ],
+            [
+                'question' => 'Was passiert mit der Transparenz?',
+                'answer' => 'PNG und WebP behalten sie bei. JPG kann keine Transparenz speichern, daher werden transparente Bereiche mit der gewählten Hintergrundfarbe gefüllt.',
+            ],
+            [
+                'question' => 'Was ändert die Qualität?',
+                'answer' => 'Wie stark JPG und WebP komprimiert werden. Eine niedrigere Qualität ergibt eine kleinere Datei. PNG ist verlustfrei, daher gilt die Qualität dort nicht.',
+            ],
+            [
+                'question' => 'Werden animierte GIFs unterstützt?',
+                'answer' => 'Es wird nur das erste Einzelbild umgewandelt.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser kann dieses Bild nicht öffnen. Versuche es mit einer PNG-, JPG-, GIF- oder WebP-Datei',
+            'format_unsupported' => 'Dein Browser kann dieses Format nicht speichern, daher wurde es als PNG gespeichert',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Bild drehen & spiegeln',
+        'title' => 'Bild online drehen - Bilder um 90° drehen & spiegeln',
+        'description' => 'Drehe ein Bild um 90°, 180° oder 270° und spiegle es horizontal oder vertikal. Läuft in deinem Browser, es wird nichts hochgeladen.',
+        'faq' => [
+            [
+                'question' => 'Warum ist mein Foto seitlich gedreht?',
+                'answer' => 'Smartphones speichern die Haltung, in der sie gehalten wurden, getrennt vom Bild, und manche Apps ignorieren diese Angabe. Drehe das Foto hier und lade es herunter, um das Problem dauerhaft zu beheben.',
+            ],
+            [
+                'question' => 'Wie spiegle ich ein Bild?',
+                'answer' => 'Aktiviere „Horizontal spiegeln“, um links und rechts zu vertauschen, wie in einem Spiegel. „Vertikal spiegeln“ stellt das Bild auf den Kopf.',
+            ],
+            [
+                'question' => 'Verringert das Drehen die Qualität?',
+                'answer' => 'PNG-Bilder behalten jedes Pixel. JPG und WebP werden erneut in hoher Qualität gespeichert, sodass der Unterschied kaum zu sehen ist.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dein Browser kann dieses Bild nicht öffnen. Versuche es mit einer PNG-, JPG-, GIF- oder WebP-Datei',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 zu Bild',
         'title' => 'Base64 in Bild umwandeln – online',

@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Bildkomprimering',
+        'title' => 'Komprimera bilder online – minska filstorleken på JPG, PNG och WebP',
+        'description' => 'Gör JPG-, PNG- och WebP-bilder mindre direkt i webbläsaren. Välj kvalitet och se hur mycket utrymme du sparar. Inget laddas upp.',
+        'faq' => [
+            [
+                'question' => 'Laddas min bild upp?',
+                'answer' => 'Nej. Bilden komprimeras i din webbläsare och lämnar aldrig din enhet.',
+            ],
+            [
+                'question' => 'Vad gör Smart?',
+                'answer' => 'Läget behåller JPG-foton som JPG och sparar allt annat, till exempel PNG-skärmdumpar och grafik, som WebP. WebP blir mycket mindre än PNG och behåller transparens.',
+            ],
+            [
+                'question' => 'Vilken kvalitet ska jag använda?',
+                'answer' => '70–80 % är en bra balans för foton på webben: filen blir betydligt mindre och skillnaden syns knappt. Gå lägre för miniatyrbilder och högre för bilder som folk ska zooma in på.',
+            ],
+            [
+                'question' => 'Varför blir min bild inte mindre?',
+                'answer' => 'Den är redan välkomprimerad. Om en ny komprimering inte skulle spara något utrymme får du originalet tillbaka.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare kan inte öppna den här bilden. Prova en PNG-, JPG-, GIF- eller WebP-fil',
+            'size_change' => 'var :from (:percent)',
+            'already_small' => 'redan välkomprimerad, originalet behölls',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Ändra bildstorlek',
+        'title' => 'Ändra bildstorlek online – ändra bredd och höjd i pixlar',
+        'description' => 'Ändra storleken på en JPG-, PNG- eller WebP-bild till exakt bredd och höjd i pixlar, med bibehållna proportioner om du vill. Körs i webbläsaren.',
+        'faq' => [
+            [
+                'question' => 'Hur behåller jag proportionerna?',
+                'answer' => 'Ange bara bredd eller bara höjd och låt det andra värdet vara 0. Det räknas ut åt dig. Om båda är angivna och Behåll proportioner är valt ryms bilden inom den storleken.',
+            ],
+            [
+                'question' => 'Kan jag göra en bild större?',
+                'answer' => 'Ja, upp till 10 000 pixlar på varje sida. Förstoring kan inte lägga till detaljer, så en liten bild ser mjukare ut.',
+            ],
+            [
+                'question' => 'Vilket format får jag?',
+                'answer' => 'Samma som din bild: JPG förblir JPG, PNG förblir PNG och WebP förblir WebP. Andra format, till exempel GIF, sparas som PNG.',
+            ],
+            [
+                'question' => 'Laddas min bild upp?',
+                'answer' => 'Nej. Storleken ändras i din webbläsare och bilden lämnar aldrig din enhet.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare kan inte öppna den här bilden. Prova en PNG-, JPG-, GIF- eller WebP-fil',
+            'size_required' => 'Ange en bredd, en höjd eller båda',
+            'too_large' => 'Resultatet får vara högst :max pixlar på varje sida',
+            'original_size' => 'var :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Bildkonverterare',
+        'title' => 'Bildkonverterare – konvertera PNG, JPG och WebP online',
+        'description' => 'Konvertera bilder mellan PNG, JPG och WebP i webbläsaren: WebP till PNG, PNG till JPG, JPG till WebP och mer. Inget laddas upp.',
+        'faq' => [
+            [
+                'question' => 'Vilka format kan jag konvertera?',
+                'answer' => 'Alla bilder som din webbläsare kan öppna, bland annat PNG, JPG, GIF, WebP, SVG, BMP och AVIF, till PNG, JPG eller WebP.',
+            ],
+            [
+                'question' => 'Vad händer med transparens?',
+                'answer' => 'PNG och WebP behåller den. JPG kan inte lagra transparens, så genomskinliga områden fylls med den bakgrundsfärg du väljer.',
+            ],
+            [
+                'question' => 'Vad ändrar Kvalitet?',
+                'answer' => 'Hur hårt JPG och WebP komprimeras. Lägre kvalitet ger en mindre fil. PNG är förlustfritt, så kvalitet gäller inte för det formatet.',
+            ],
+            [
+                'question' => 'Stöds animerade GIF-filer?',
+                'answer' => 'Bara den första bildrutan konverteras.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare kan inte öppna den här bilden. Prova en PNG-, JPG-, GIF- eller WebP-fil',
+            'format_unsupported' => 'din webbläsare kan inte spara det här formatet, sparades som PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Rotera och vänd bild',
+        'title' => 'Rotera bild online – rotera 90° och vänd bilder',
+        'description' => 'Rotera en bild 90°, 180° eller 270° och vänd den horisontellt eller vertikalt för att spegla den. Körs i webbläsaren, inget laddas upp.',
+        'faq' => [
+            [
+                'question' => 'Varför ligger mitt foto på sidan?',
+                'answer' => 'Telefoner sparar hur de hölls separat från själva bilden, och vissa appar ignorerar det. Rotera fotot här och ladda ned det så är det fixat för gott.',
+            ],
+            [
+                'question' => 'Hur speglar jag en bild?',
+                'answer' => 'Aktivera Vänd horisontellt för att byta vänster och höger, som i en spegel. Vänd vertikalt vänder den upp och ned.',
+            ],
+            [
+                'question' => 'Försämras kvaliteten när man roterar?',
+                'answer' => 'PNG-bilder behåller varje pixel. JPG och WebP sparas om med hög kvalitet, så skillnaden är mycket svår att se.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Din webbläsare kan inte öppna den här bilden. Prova en PNG-, JPG-, GIF- eller WebP-fil',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 till bild',
         'title' => 'Base64 till bildavkodare online',

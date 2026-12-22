@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Compounding',
 
+    'quality' => 'Kalidad (%)',
+
+    'width' => 'Lapad (px)',
+
+    'height' => 'Taas (px)',
+
+    'fit' => 'Pagkakasukat',
+
+    'rotate' => 'I-rotate',
+
+    'flip_horizontal' => 'I-flip nang pahalang',
+
+    'flip_vertical' => 'I-flip nang patayo',
+
     'account' => 'Numero ng account',
 
     'amount' => 'Halaga (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Kada kuwarter',
         'monthly' => 'Buwan-buwan',
         'daily' => 'Araw-araw',
+        'smart' => 'Smart (JPG o WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Panatilihin ang proporsyon',
+        'stretch' => 'I-stretch para mapuno',
+        'rotate_0' => 'Walang rotation',
+        'rotate_90' => '90° pakanan',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° pakaliwa',
     ],
 ];

@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Pemampat Imej',
+        'title' => 'Mampatkan Imej Dalam Talian - Kecilkan Saiz Fail JPG, PNG & WebP',
+        'description' => 'Kecilkan imej JPG, PNG dan WebP dalam pelayar anda. Pilih kualiti dan lihat berapa banyak ruang yang dijimatkan. Tiada apa yang dimuat naik.',
+        'faq' => [
+            [
+                'question' => 'Adakah imej saya dimuat naik?',
+                'answer' => 'Tidak. Imej dimampatkan dalam pelayar anda dan tidak pernah keluar dari peranti anda.',
+            ],
+            [
+                'question' => 'Apakah fungsi Pintar?',
+                'answer' => 'Ia mengekalkan foto JPG sebagai JPG dan menyimpan yang lain, seperti tangkapan skrin PNG dan grafik, sebagai WebP. WebP jauh lebih kecil daripada PNG dan mengekalkan ketelusan.',
+            ],
+            [
+                'question' => 'Kualiti manakah yang patut saya gunakan?',
+                'answer' => '70–80% ialah keseimbangan yang baik untuk foto di web: fail jauh lebih kecil dan perbezaannya sukar dilihat. Gunakan nilai lebih rendah untuk imej kecil (thumbnail), dan lebih tinggi untuk imej yang akan dizum oleh pengguna.',
+            ],
+            [
+                'question' => 'Mengapa imej saya tidak menjadi lebih kecil?',
+                'answer' => 'Imej ini sudah dimampatkan dengan baik. Apabila memampatkannya semula tidak menjimatkan ruang, anda akan mendapat semula imej asal.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak dapat membuka imej ini. Cuba fail PNG, JPG, GIF atau WebP',
+            'size_change' => 'asalnya :from (:percent)',
+            'already_small' => 'sudah dimampatkan dengan baik, imej asal dikekalkan',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Pengubah Saiz Imej',
+        'title' => 'Ubah Saiz Imej Dalam Talian - Tukar Lebar & Tinggi dalam Piksel',
+        'description' => 'Ubah saiz imej JPG, PNG atau WebP kepada lebar dan tinggi tepat dalam piksel, dengan nisbah dikekalkan jika anda mahu. Berjalan dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana untuk mengekalkan nisbah?',
+                'answer' => 'Masukkan lebar sahaja atau tinggi sahaja dan biarkan yang satu lagi pada 0. Ia akan dikira untuk anda. Jika kedua-duanya ditetapkan dan Kekalkan nisbah dipilih, imej akan muat di dalam saiz tersebut.',
+            ],
+            [
+                'question' => 'Bolehkah saya membesarkan imej?',
+                'answer' => 'Boleh, sehingga 10,000 piksel pada setiap sisi. Pembesaran tidak dapat menambah butiran, jadi imej kecil akan kelihatan lebih kabur.',
+            ],
+            [
+                'question' => 'Format apakah yang saya akan dapat?',
+                'answer' => 'Sama seperti imej anda: JPG kekal JPG, PNG kekal PNG dan WebP kekal WebP. Format lain, seperti GIF, disimpan sebagai PNG.',
+            ],
+            [
+                'question' => 'Adakah imej saya dimuat naik?',
+                'answer' => 'Tidak. Ia diubah saiznya dalam pelayar anda dan tidak pernah keluar dari peranti anda.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak dapat membuka imej ini. Cuba fail PNG, JPG, GIF atau WebP',
+            'size_required' => 'Masukkan lebar, tinggi atau kedua-duanya',
+            'too_large' => 'Hasilnya paling besar :max piksel pada setiap sisi',
+            'original_size' => 'asalnya :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Penukar Imej',
+        'title' => 'Penukar Imej - Tukar PNG, JPG & WebP Dalam Talian',
+        'description' => 'Tukar imej antara PNG, JPG dan WebP dalam pelayar anda: WebP ke PNG, PNG ke JPG, JPG ke WebP dan banyak lagi. Tiada apa yang dimuat naik.',
+        'faq' => [
+            [
+                'question' => 'Format apakah yang boleh saya tukar?',
+                'answer' => 'Mana-mana imej yang boleh dibuka oleh pelayar anda, termasuk PNG, JPG, GIF, WebP, SVG, BMP dan AVIF, kepada PNG, JPG atau WebP.',
+            ],
+            [
+                'question' => 'Apa yang berlaku pada ketelusan?',
+                'answer' => 'PNG dan WebP mengekalkannya. JPG tidak boleh menyimpan ketelusan, jadi kawasan telus diisi dengan warna latar belakang yang anda pilih.',
+            ],
+            [
+                'question' => 'Apakah yang diubah oleh Kualiti?',
+                'answer' => 'Tahap pemampatan JPG dan WebP. Kualiti lebih rendah menghasilkan fail lebih kecil. PNG ialah tanpa kehilangan (lossless), jadi kualiti tidak terpakai padanya.',
+            ],
+            [
+                'question' => 'Adakah GIF animasi disokong?',
+                'answer' => 'Hanya bingkai pertama yang ditukar.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak dapat membuka imej ini. Cuba fail PNG, JPG, GIF atau WebP',
+            'format_unsupported' => 'pelayar anda tidak dapat menyimpan format ini, disimpan sebagai PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Putar & Balikkan Imej',
+        'title' => 'Putar Imej Dalam Talian - Putar 90° & Balikkan Imej',
+        'description' => 'Putar imej sebanyak 90°, 180° atau 270° dan balikkannya secara mendatar atau menegak untuk menghasilkan imej cermin. Berjalan dalam pelayar anda, tiada apa-apa dimuat naik.',
+        'faq' => [
+            [
+                'question' => 'Mengapa foto saya condong ke tepi?',
+                'answer' => 'Telefon menyimpan arah ia dipegang secara berasingan daripada gambar, dan sesetengah aplikasi mengabaikannya. Putar foto di sini dan muat turunnya untuk membetulkannya secara kekal.',
+            ],
+            [
+                'question' => 'Bagaimana cara untuk menjadikan imej seperti cermin?',
+                'answer' => 'Hidupkan Balik secara mendatar untuk menukar kiri dan kanan, seperti dalam cermin. Balik secara menegak akan menyongsangkannya.',
+            ],
+            [
+                'question' => 'Adakah memutar mengurangkan kualiti?',
+                'answer' => 'Imej PNG mengekalkan setiap piksel. JPG dan WebP disimpan semula pada kualiti tinggi, jadi perbezaannya sangat sukar dilihat.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Pelayar anda tidak dapat membuka imej ini. Cuba fail PNG, JPG, GIF atau WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 ke Imej',
         'title' => 'Penyahkod Base64 ke Imej Dalam Talian',

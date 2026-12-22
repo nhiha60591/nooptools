@@ -139,6 +139,20 @@ return [
 
     'compounding' => '複利計算',
 
+    'quality' => '画質 (%)',
+
+    'width' => '幅 (px)',
+
+    'height' => '高さ (px)',
+
+    'fit' => 'フィット',
+
+    'rotate' => '回転',
+
+    'flip_horizontal' => '左右反転',
+
+    'flip_vertical' => '上下反転',
+
     'account' => '口座番号',
 
     'amount' => '金額(VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => '四半期ごと',
         'monthly' => '毎月',
         'daily' => '毎日',
+        'smart' => 'スマート (JPG または WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => '縦横比を維持',
+        'stretch' => '引き伸ばして埋める',
+        'rotate_0' => '回転なし',
+        'rotate_90' => '時計回りに90°',
+        'rotate_180' => '180°',
+        'rotate_270' => '反時計回りに90°',
     ],
 ];

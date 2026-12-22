@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Zinseszins',
 
+    'quality' => 'Qualität (%)',
+
+    'width' => 'Breite (px)',
+
+    'height' => 'Höhe (px)',
+
+    'fit' => 'Anpassung',
+
+    'rotate' => 'Drehen',
+
+    'flip_horizontal' => 'Horizontal spiegeln',
+
+    'flip_vertical' => 'Vertikal spiegeln',
+
     'account' => 'Kontonummer',
 
     'amount' => 'Betrag (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Vierteljährlich',
         'monthly' => 'Monatlich',
         'daily' => 'Täglich',
+        'smart' => 'Automatisch (JPG oder WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Seitenverhältnis beibehalten',
+        'stretch' => 'Zum Füllen strecken',
+        'rotate_0' => 'Keine Drehung',
+        'rotate_90' => '90° im Uhrzeigersinn',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° gegen den Uhrzeigersinn',
     ],
 ];

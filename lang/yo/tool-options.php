@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Ìṣirò èlé onípele (compounding)',
 
+    'quality' => 'Dídára (%)',
+
+    'width' => 'Fífẹ̀ (px)',
+
+    'height' => 'Gíga (px)',
+
+    'fit' => 'Ìbámu',
+
+    'rotate' => 'Yí po',
+
+    'flip_horizontal' => 'Yí ní ààlà petele',
+
+    'flip_vertical' => 'Yí ní ààlà inaro',
+
     'account' => 'Nọ́ńbà àkáǹtì',
 
     'amount' => 'Iye owó (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Ní ìdámẹ́rin ọdún kọ̀ọ̀kan',
         'monthly' => 'Lóṣooṣù',
         'daily' => 'Lójoojúmọ́',
+        'smart' => 'Ọlọ́gbọ́n (JPG tàbí WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Pa ìwọ̀n ìbáramu mọ́',
+        'stretch' => 'Nà án láti kún',
+        'rotate_0' => 'Kò sí yíyí po',
+        'rotate_90' => '90° ní ìtọ́sọ́nà aago',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° lòdì sí ìtọ́sọ́nà aago',
     ],
 ];

@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Ribar riba (Compounding)',
 
+    'quality' => 'Inganci (%)',
+
+    'width' => 'Faɗi (px)',
+
+    'height' => 'Tsayi (px)',
+
+    'fit' => 'Daidaitawa',
+
+    'rotate' => 'Juya',
+
+    'flip_horizontal' => 'Juya a kwance',
+
+    'flip_vertical' => 'Juya a tsaye',
+
     'account' => 'Lambar asusu',
 
     'amount' => 'Adadi (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Duk kwata',
         'monthly' => 'Duk wata',
         'daily' => 'Kullum',
+        'smart' => 'Mai wayo (JPG ko WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Kiyaye gwargwado',
+        'stretch' => 'Miƙa don cika wuri',
+        'rotate_0' => 'Babu juyawa',
+        'rotate_90' => '90° ta hanyar agogo',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° akasin agogo',
     ],
 ];

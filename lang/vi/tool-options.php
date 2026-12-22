@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Cách tính lãi kép',
 
+    'quality' => 'Chất lượng (%)',
+
+    'width' => 'Chiều rộng (px)',
+
+    'height' => 'Chiều cao (px)',
+
+    'fit' => 'Kiểu khớp',
+
+    'rotate' => 'Xoay',
+
+    'flip_horizontal' => 'Lật ngang',
+
+    'flip_vertical' => 'Lật dọc',
+
     'account' => 'Số tài khoản',
 
     'amount' => 'Số tiền (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Hằng quý',
         'monthly' => 'Hằng tháng',
         'daily' => 'Hằng ngày',
+        'smart' => 'Tự động (JPG hoặc WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Giữ nguyên tỷ lệ',
+        'stretch' => 'Kéo giãn cho vừa khung',
+        'rotate_0' => 'Không xoay',
+        'rotate_90' => '90° theo chiều kim đồng hồ',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° ngược chiều kim đồng hồ',
     ],
 ];

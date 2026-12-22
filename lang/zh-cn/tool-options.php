@@ -139,6 +139,20 @@ return [
 
     'compounding' => '复利计息',
 
+    'quality' => '质量(%)',
+
+    'width' => '宽度(px)',
+
+    'height' => '高度(px)',
+
+    'fit' => '适应方式',
+
+    'rotate' => '旋转',
+
+    'flip_horizontal' => '水平翻转',
+
+    'flip_vertical' => '垂直翻转',
+
     'account' => '账号',
 
     'amount' => '金额(VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => '每季度',
         'monthly' => '每月',
         'daily' => '每日',
+        'smart' => '智能(JPG 或 WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => '保持比例',
+        'stretch' => '拉伸填充',
+        'rotate_0' => '不旋转',
+        'rotate_90' => '顺时针 90°',
+        'rotate_180' => '180°',
+        'rotate_270' => '逆时针 90°',
     ],
 ];

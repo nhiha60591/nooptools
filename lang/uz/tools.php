@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Rasm kompressori',
+        'title' => 'Rasmlarni onlayn siqish - JPG, PNG va WebP fayl hajmini kamaytirish',
+        'description' => 'JPG, PNG va WebP rasmlarini brauzeringizda kichraytiring. Sifatni tanlang va qancha joy tejalishini ko‘ring. Hech narsa yuklanmaydi.',
+        'faq' => [
+            [
+                'question' => 'Rasmim yuklanadimi?',
+                'answer' => 'Yo‘q. Rasm brauzeringizda siqiladi va qurilmangizdan chiqmaydi.',
+            ],
+            [
+                'question' => '“Aqlli” rejim nima qiladi?',
+                'answer' => 'U JPG suratlarni JPG holida saqlaydi, qolganlarini, masalan PNG skrinshotlar va grafikalarni, WebP formatida saqlaydi. WebP PNG’dan ancha kichik bo‘ladi va shaffoflikni saqlaydi.',
+            ],
+            [
+                'question' => 'Qaysi sifatni tanlash kerak?',
+                'answer' => 'Veb uchun suratlarda 70–80% yaxshi muvozanat: fayl ancha kichik bo‘ladi, farqni esa deyarli sezmaysiz. Kichik rasmlar (thumbnail) uchun pastroq, yaqinlashtirib ko‘riladigan rasmlar uchun yuqoriroq tanlang.',
+            ],
+            [
+                'question' => 'Nega rasmim kichraymadi?',
+                'answer' => 'U allaqachon yaxshi siqilgan. Qayta siqish joy tejamasa, asl fayl o‘zi qaytariladi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeringiz bu rasmni och olmaydi. PNG, JPG, GIF yoki WebP faylini sinab ko‘ring',
+            'size_change' => 'avval :from edi (:percent)',
+            'already_small' => 'allaqachon yaxshi siqilgan, asl fayl saqlandi',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Rasm o‘lchamini o‘zgartirish',
+        'title' => 'Rasm o‘lchamini onlayn o‘zgartirish - eni va bo‘yini piksellarda sozlash',
+        'description' => 'JPG, PNG yoki WebP rasmini piksellarda aniq eni va bo‘yiga o‘zgartiring, xohlasangiz nisbatlarini saqlab. Brauzeringizda ishlaydi.',
+        'faq' => [
+            [
+                'question' => 'Nisbatlarni qanday saqlayman?',
+                'answer' => 'Faqat enini yoki faqat bo‘yini kiriting, ikkinchisini 0 qoldiring. U o‘zi hisoblanadi. Ikkalasi ham kiritilgan va “Nisbatlarni saqlash” tanlangan bo‘lsa, rasm shu o‘lcham ichiga sig‘diriladi.',
+            ],
+            [
+                'question' => 'Rasmni kattalashtirsa bo‘ladimi?',
+                'answer' => 'Ha, har bir tomoni bo‘yicha 10 000 pikselgacha. Kattalashtirish tafsilot qo‘sha olmaydi, shuning uchun kichik rasm xiraroq ko‘rinadi.',
+            ],
+            [
+                'question' => 'Qaysi formatda olaman?',
+                'answer' => 'Rasmingiz bilan bir xil: JPG JPG bo‘lib, PNG PNG bo‘lib, WebP WebP bo‘lib qoladi. GIF kabi boshqa formatlar PNG sifatida saqlanadi.',
+            ],
+            [
+                'question' => 'Rasmim yuklanadimi?',
+                'answer' => 'Yo‘q. Rasm brauzeringizda o‘zgartiriladi va qurilmangizdan chiqmaydi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeringiz bu rasmni och olmaydi. PNG, JPG, GIF yoki WebP faylini sinab ko‘ring',
+            'size_required' => 'Enini, bo‘yini yoki ikkalasini kiriting',
+            'too_large' => 'Natija har bir tomoni bo‘yicha ko‘pi bilan :max piksel bo‘lishi mumkin',
+            'original_size' => 'avval :size edi',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Rasm konvertori',
+        'title' => 'Rasm konvertori - PNG, JPG va WebP’ni onlayn o‘zgartirish',
+        'description' => 'Rasmlarni PNG, JPG va WebP o‘rtasida brauzeringizda konvertatsiya qiling: WebP’dan PNG’ga, PNG’dan JPG’ga, JPG’dan WebP’ga va boshqalar. Hech narsa yuklanmaydi.',
+        'faq' => [
+            [
+                'question' => 'Qaysi formatlarni konvertatsiya qilish mumkin?',
+                'answer' => 'Brauzeringiz ocha oladigan istalgan rasm, jumladan PNG, JPG, GIF, WebP, SVG, BMP va AVIF, PNG, JPG yoki WebP’ga.',
+            ],
+            [
+                'question' => 'Shaffoflikka nima bo‘ladi?',
+                'answer' => 'PNG va WebP uni saqlaydi. JPG shaffoflikni saqlay olmaydi, shuning uchun shaffof joylar siz tanlagan fon rangi bilan to‘ldiriladi.',
+            ],
+            [
+                'question' => 'Sifat nimani o‘zgartiradi?',
+                'answer' => 'JPG va WebP qanchalik kuchli siqilishini. Sifat past bo‘lsa, fayl kichikroq bo‘ladi. PNG yo‘qotishsiz, shuning uchun unga sifat tegishli emas.',
+            ],
+            [
+                'question' => 'Animatsiyali GIF’lar qo‘llab-quvvatlanadimi?',
+                'answer' => 'Faqat birinchi kadr konvertatsiya qilinadi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeringiz bu rasmni ocha olmaydi. PNG, JPG, GIF yoki WebP faylini sinab ko‘ring',
+            'format_unsupported' => 'brauzeringiz bu formatda saqlay olmaydi, PNG sifatida saqlandi',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Rasmni aylantirish va aks ettirish',
+        'title' => 'Rasmni onlayn aylantirish - rasmni 90° ga burish va aks ettirish',
+        'description' => 'Rasmni 90°, 180° yoki 270° ga aylantiring va uni gorizontal yoki vertikal aks ettiring. Brauzeringizda ishlaydi, hech narsa yuklanmaydi.',
+        'faq' => [
+            [
+                'question' => 'Nega fotosuratim yon tomonga burilib qolgan?',
+                'answer' => 'Telefonlar qurilma qaysi tomonga tutilganini rasmdan alohida saqlaydi, ba’zi ilovalar esa buni hisobga olmaydi. Fotosuratni shu yerda aylantirib, yuklab oling, shunda u butunlay tuzaladi.',
+            ],
+            [
+                'question' => 'Rasmni qanday qilib aks ettiraman?',
+                'answer' => 'Chap va o‘ngni ko‘zgudagidek almashtirish uchun “Gorizontal aks ettirish” opsiyasini yoqing. “Vertikal aks ettirish” rasmni teskari aylantiradi.',
+            ],
+            [
+                'question' => 'Aylantirish sifatni pasaytiradimi?',
+                'answer' => 'PNG rasmlar har bir pikselni saqlab qoladi. JPG va WebP yuqori sifatda qayta saqlanadi, shuning uchun farqni sezish juda qiyin.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeringiz bu rasmni ocha olmaydi. PNG, JPG, GIF yoki WebP faylini sinab ko‘ring',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 dan rasmga',
         'title' => 'Base64 dan rasmga dekoder onlayn',

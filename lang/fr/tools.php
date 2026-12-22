@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Compresseur d\'images',
+        'title' => 'Compresser des images en ligne - Réduire le poids des fichiers JPG, PNG et WebP',
+        'description' => 'Réduisez la taille de vos images JPG, PNG et WebP directement dans votre navigateur. Choisissez une qualité et voyez l\'espace gagné. Rien n\'est envoyé.',
+        'faq' => [
+            [
+                'question' => 'Mon image est-elle envoyée sur un serveur ?',
+                'answer' => 'Non. L\'image est compressée dans votre navigateur et ne quitte jamais votre appareil.',
+            ],
+            [
+                'question' => 'Que fait le mode Intelligent ?',
+                'answer' => 'Il conserve les photos JPG au format JPG et enregistre tout le reste, comme les captures d\'écran et les graphiques PNG, au format WebP. Le WebP est bien plus léger que le PNG et conserve la transparence.',
+            ],
+            [
+                'question' => 'Quelle qualité choisir ?',
+                'answer' => 'Entre 70 et 80 % est un bon compromis pour les photos sur le web : le fichier est beaucoup plus léger et la différence est difficile à voir. Choisissez moins pour des miniatures, plus pour des images que l\'on va agrandir.',
+            ],
+            [
+                'question' => 'Pourquoi mon image n\'est-elle pas plus légère ?',
+                'answer' => 'Elle est déjà bien compressée. Quand une nouvelle compression ne ferait pas gagner de place, vous récupérez l\'original.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Votre navigateur ne peut pas ouvrir cette image. Essayez un fichier PNG, JPG, GIF ou WebP',
+            'size_change' => 'avant : :from (:percent)',
+            'already_small' => 'déjà bien compressée, original conservé',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Redimensionneur d\'images',
+        'title' => 'Redimensionner des images en ligne - Modifier la largeur et la hauteur en pixels',
+        'description' => 'Redimensionnez une image JPG, PNG ou WebP à une largeur et une hauteur exactes en pixels, en conservant ses proportions si vous le souhaitez. Fonctionne dans votre navigateur.',
+        'faq' => [
+            [
+                'question' => 'Comment conserver les proportions ?',
+                'answer' => 'Saisissez uniquement la largeur ou uniquement la hauteur et laissez l\'autre à 0. Elle est calculée automatiquement. Si les deux sont renseignées et que Conserver les proportions est activé, l\'image tient dans cette taille.',
+            ],
+            [
+                'question' => 'Puis-je agrandir une image ?',
+                'answer' => 'Oui, jusqu\'à 10 000 pixels de chaque côté. L\'agrandissement ne peut pas ajouter de détails : une petite image paraîtra plus floue.',
+            ],
+            [
+                'question' => 'Quel format obtiens-je ?',
+                'answer' => 'Le même que votre image : un JPG reste un JPG, un PNG reste un PNG et un WebP reste un WebP. Les autres formats, comme le GIF, sont enregistrés en PNG.',
+            ],
+            [
+                'question' => 'Mon image est-elle envoyée sur un serveur ?',
+                'answer' => 'Non. Elle est redimensionnée dans votre navigateur et ne quitte jamais votre appareil.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Votre navigateur ne peut pas ouvrir cette image. Essayez un fichier PNG, JPG, GIF ou WebP',
+            'size_required' => 'Saisissez une largeur, une hauteur ou les deux',
+            'too_large' => 'Le résultat ne peut pas dépasser :max pixels de chaque côté',
+            'original_size' => 'avant : :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Convertisseur d\'images',
+        'title' => 'Convertisseur d\'images - Convertir du PNG, JPG et WebP en ligne',
+        'description' => 'Convertissez vos images entre PNG, JPG et WebP dans votre navigateur : WebP en PNG, PNG en JPG, JPG en WebP et plus encore. Rien n\'est envoyé.',
+        'faq' => [
+            [
+                'question' => 'Quels formats puis-je convertir ?',
+                'answer' => 'Toute image que votre navigateur peut ouvrir, dont PNG, JPG, GIF, WebP, SVG, BMP et AVIF, vers PNG, JPG ou WebP.',
+            ],
+            [
+                'question' => 'Que devient la transparence ?',
+                'answer' => 'Le PNG et le WebP la conservent. Le JPG ne gère pas la transparence : les zones transparentes sont donc remplies avec la couleur d\'arrière-plan que vous choisissez.',
+            ],
+            [
+                'question' => 'Que change la qualité ?',
+                'answer' => 'Le niveau de compression du JPG et du WebP. Une qualité plus basse donne un fichier plus léger. Le PNG est sans perte, la qualité ne s\'applique donc pas.',
+            ],
+            [
+                'question' => 'Les GIF animés sont-ils pris en charge ?',
+                'answer' => 'Seule la première image est convertie.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Votre navigateur ne peut pas ouvrir cette image. Essayez un fichier PNG, JPG, GIF ou WebP',
+            'format_unsupported' => 'votre navigateur ne peut pas enregistrer ce format, image enregistrée en PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Pivoter et retourner une image',
+        'title' => 'Pivoter une image en ligne - Rotation à 90° et retournement d\'images',
+        'description' => 'Faites pivoter une image de 90°, 180° ou 270° et retournez-la horizontalement ou verticalement pour créer un effet miroir. Fonctionne dans votre navigateur, rien n\'est envoyé.',
+        'faq' => [
+            [
+                'question' => 'Pourquoi ma photo est-elle couchée ?',
+                'answer' => 'Les téléphones enregistrent l\'orientation dans laquelle ils étaient tenus séparément de l\'image, et certaines applications l\'ignorent. Faites pivoter la photo ici et téléchargez-la pour corriger le problème définitivement.',
+            ],
+            [
+                'question' => 'Comment faire un effet miroir sur une image ?',
+                'answer' => 'Activez Retourner horizontalement pour inverser la gauche et la droite, comme dans un miroir. Retourner verticalement la met à l\'envers.',
+            ],
+            [
+                'question' => 'La rotation réduit-elle la qualité ?',
+                'answer' => 'Les images PNG conservent chaque pixel. Les JPG et WebP sont enregistrés à nouveau en haute qualité, la différence est donc très difficile à voir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Votre navigateur ne peut pas ouvrir cette image. Essayez un fichier PNG, JPG, GIF ou WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 en image',
         'title' => 'Décodeur Base64 en image en ligne',

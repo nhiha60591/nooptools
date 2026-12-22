@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'تناوب مرکب‌سازی سود',
 
+    'quality' => 'کیفیت (٪)',
+
+    'width' => 'عرض (px)',
+
+    'height' => 'ارتفاع (px)',
+
+    'fit' => 'تناسب اندازه',
+
+    'rotate' => 'چرخش',
+
+    'flip_horizontal' => 'وارونه‌سازی افقی',
+
+    'flip_vertical' => 'وارونه‌سازی عمودی',
+
     'account' => 'شماره حساب',
 
     'amount' => 'مبلغ (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'فصلی',
         'monthly' => 'ماهانه',
         'daily' => 'روزانه',
+        'smart' => 'هوشمند (JPG یا WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'حفظ تناسب',
+        'stretch' => 'کشیدن برای پر کردن',
+        'rotate_0' => 'بدون چرخش',
+        'rotate_90' => '۹۰ درجه ساعت‌گرد',
+        'rotate_180' => '۱۸۰ درجه',
+        'rotate_270' => '۹۰ درجه پادساعت‌گرد',
     ],
 ];

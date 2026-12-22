@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Képtömörítő',
+        'title' => 'Képek tömörítése online – JPG, PNG és WebP fájlméret csökkentése',
+        'description' => 'JPG, PNG és WebP képek méretének csökkentése a böngészőben. Válassz minőséget, és nézd meg, mennyi helyet spórolsz. Semmi sem kerül feltöltésre.',
+        'faq' => [
+            [
+                'question' => 'Feltöltődik a képem?',
+                'answer' => 'Nem. A kép tömörítése a böngészőben történik, és soha nem hagyja el az eszközödet.',
+            ],
+            [
+                'question' => 'Mit csinál az Intelligens mód?',
+                'answer' => 'A JPG fotókat JPG-ként tartja meg, mindent mást, például PNG képernyőképeket és grafikákat, WebP-ként ment el. A WebP sokkal kisebb, mint a PNG, és megőrzi az átlátszóságot.',
+            ],
+            [
+                'question' => 'Melyik minőséget válasszam?',
+                'answer' => 'Weben használt fotókhoz a 70–80% jó egyensúlyt ad: a fájl jóval kisebb lesz, a különbség pedig alig látszik. Bélyegképekhez válassz alacsonyabbat, olyan képekhez, amelyeket nagyítani fognak, magasabbat.',
+            ],
+            [
+                'question' => 'Miért nem lett kisebb a képem?',
+                'answer' => 'Már eleve jól tömörített. Ha az újratömörítés nem takarítana meg helyet, az eredeti képet kapod vissza.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngésződ nem tudja megnyitni ezt a képet. Próbálj PNG, JPG, GIF vagy WebP fájlt',
+            'size_change' => 'eredetileg :from (:percent)',
+            'already_small' => 'már jól tömörített, az eredeti marad',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Képátméretező',
+        'title' => 'Képek átméretezése online – szélesség és magasság módosítása pixelben',
+        'description' => 'JPG, PNG vagy WebP kép átméretezése pontos szélességre és magasságra pixelben, igény szerint az arányok megtartásával. A böngésződben fut.',
+        'faq' => [
+            [
+                'question' => 'Hogyan tartom meg az arányokat?',
+                'answer' => 'Csak a szélességet vagy csak a magasságot add meg, a másikat hagyd 0-n. A program kiszámolja helyetted. Ha mindkettő meg van adva, és az Arányok megtartása be van kapcsolva, a kép beleillik az adott méretbe.',
+            ],
+            [
+                'question' => 'Nagyíthatom a képet?',
+                'answer' => 'Igen, oldalanként legfeljebb 10 000 pixelig. A nagyítás nem tud új részleteket hozzáadni, ezért egy kis kép homályosabb lesz.',
+            ],
+            [
+                'question' => 'Milyen formátumot kapok?',
+                'answer' => 'Ugyanazt, mint az eredeti: a JPG JPG marad, a PNG PNG marad, a WebP pedig WebP marad. Más formátumokat, például a GIF-et, PNG-ként menti.',
+            ],
+            [
+                'question' => 'Feltöltődik a képem?',
+                'answer' => 'Nem. Az átméretezés a böngészőben történik, és a kép soha nem hagyja el az eszközödet.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngésződ nem tudja megnyitni ezt a képet. Próbálj PNG, JPG, GIF vagy WebP fájlt',
+            'size_required' => 'Add meg a szélességet, a magasságot, vagy mindkettőt',
+            'too_large' => 'Az eredmény oldalanként legfeljebb :max pixel lehet',
+            'original_size' => 'eredetileg :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Képkonvertáló',
+        'title' => 'Képkonvertáló – PNG, JPG és WebP konvertálása online',
+        'description' => 'Képek konvertálása PNG, JPG és WebP között a böngészőben: WebP-ből PNG, PNG-ből JPG, JPG-ből WebP és más átalakítások. Semmi sem kerül feltöltésre.',
+        'faq' => [
+            [
+                'question' => 'Mely formátumokat konvertálhatom?',
+                'answer' => 'Bármilyen képet, amelyet a böngésződ meg tud nyitni, például PNG, JPG, GIF, WebP, SVG, BMP és AVIF formátumút, PNG, JPG vagy WebP formátumba.',
+            ],
+            [
+                'question' => 'Mi történik az átlátszósággal?',
+                'answer' => 'A PNG és a WebP megőrzi. A JPG nem tud átlátszóságot tárolni, ezért az átlátszó területeket a kiválasztott háttérszínnel tölti ki.',
+            ],
+            [
+                'question' => 'Mit változtat a Minőség?',
+                'answer' => 'Azt, hogy a JPG és a WebP mennyire erősen tömörített. Alacsonyabb minőség kisebb fájlt eredményez. A PNG veszteségmentes, ezért rá a minőség nem vonatkozik.',
+            ],
+            [
+                'question' => 'Támogatottak az animált GIF-ek?',
+                'answer' => 'Csak az első képkocka lesz konvertálva.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngésződ nem tudja megnyitni ezt a képet. Próbálj meg PNG, JPG, GIF vagy WebP fájlt',
+            'format_unsupported' => 'a böngésződ nem tudja menteni ezt a formátumot, PNG-ként lett mentve',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Kép forgatása és tükrözése',
+        'title' => 'Kép forgatása online – 90°-os forgatás és kép tükrözése',
+        'description' => 'Forgass el egy képet 90°-kal, 180°-kal vagy 270°-kal, és tükrözd vízszintesen vagy függőlegesen. A böngésződben fut, semmi sem kerül feltöltésre.',
+        'faq' => [
+            [
+                'question' => 'Miért áll oldalt a fényképem?',
+                'answer' => 'A telefonok a képtől külön tárolják, hogy melyik irányban tartottad őket, és néhány alkalmazás ezt figyelmen kívül hagyja. Forgasd el itt a fényképet, majd töltsd le, így végleg megoldódik a gond.',
+            ],
+            [
+                'question' => 'Hogyan tükrözhetek egy képet?',
+                'answer' => 'Kapcsold be a Vízszintes tükrözés opciót, hogy a bal és a jobb oldal felcserélődjön, mint egy tükörben. A Függőleges tükrözés fejjel lefelé fordítja a képet.',
+            ],
+            [
+                'question' => 'Rontja a minőséget a forgatás?',
+                'answer' => 'A PNG képek minden pixelt megőriznek. A JPG és a WebP fájlokat ismét magas minőségben menti az eszköz, így a különbség alig észrevehető.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A böngésződ nem tudja megnyitni ezt a képet. Próbálj meg PNG, JPG, GIF vagy WebP fájlt',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 kép',
         'title' => 'Base64 képdekódoló online',

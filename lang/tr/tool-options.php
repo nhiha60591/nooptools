@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Bileşik faiz hesaplama sıklığı',
 
+    'quality' => 'Kalite (%)',
+
+    'width' => 'Genişlik (px)',
+
+    'height' => 'Yükseklik (px)',
+
+    'fit' => 'Sığdırma',
+
+    'rotate' => 'Döndür',
+
+    'flip_horizontal' => 'Yatay çevir',
+
+    'flip_vertical' => 'Dikey çevir',
+
     'account' => 'Hesap numarası',
 
     'amount' => 'Tutar (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Üç aylık',
         'monthly' => 'Aylık',
         'daily' => 'Günlük',
+        'smart' => 'Akıllı (JPG veya WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Oranı koru',
+        'stretch' => 'Doldurmak için uzat',
+        'rotate_0' => 'Döndürme yok',
+        'rotate_90' => '90° saat yönünde',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° saat yönünün tersine',
     ],
 ];

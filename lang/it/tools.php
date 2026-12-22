@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Compressore di immagini',
+        'title' => 'Comprimi immagini online - Riduci il peso di JPG, PNG e WebP',
+        'description' => 'Riduci le dimensioni di immagini JPG, PNG e WebP direttamente nel browser. Scegli la qualità e scopri quanto spazio risparmi. Non viene caricato nulla.',
+        'faq' => [
+            [
+                'question' => 'L\'immagine viene caricata?',
+                'answer' => 'No. L\'immagine viene compressa nel browser e non lascia mai il tuo dispositivo.',
+            ],
+            [
+                'question' => 'Cosa fa la modalità Smart?',
+                'answer' => 'Mantiene le foto JPG in formato JPG e salva tutto il resto, come screenshot e grafiche PNG, in WebP. WebP è molto più leggero di PNG e mantiene la trasparenza.',
+            ],
+            [
+                'question' => 'Quale qualità devo usare?',
+                'answer' => 'Per le foto sul web, 70–80% è un buon compromesso: il file è molto più piccolo e la differenza si nota a stento. Scegli un valore più basso per le miniature, più alto per le immagini che verranno ingrandite.',
+            ],
+            [
+                'question' => 'Perché la mia immagine non diventa più piccola?',
+                'answer' => 'È già ben compressa. Quando una nuova compressione non farebbe risparmiare spazio, ottieni indietro l\'originale.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Il browser non riesce ad aprire questa immagine. Prova con un file PNG, JPG, GIF o WebP',
+            'size_change' => 'era :from (:percent)',
+            'already_small' => 'già ben compressa, originale mantenuto',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Ridimensiona immagini',
+        'title' => 'Ridimensiona immagini online - Cambia larghezza e altezza in pixel',
+        'description' => 'Ridimensiona un\'immagine JPG, PNG o WebP a una larghezza e un\'altezza esatte in pixel, mantenendo se vuoi le proporzioni. Funziona nel browser.',
+        'faq' => [
+            [
+                'question' => 'Come mantengo le proporzioni?',
+                'answer' => 'Inserisci solo la larghezza o solo l\'altezza e lascia l\'altro valore a 0: verrà calcolato automaticamente. Se imposti entrambi e scegli Mantieni proporzioni, l\'immagine rientra in quelle dimensioni.',
+            ],
+            [
+                'question' => 'Posso ingrandire un\'immagine?',
+                'answer' => 'Sì, fino a 10.000 pixel per lato. Ingrandire non aggiunge dettagli, quindi un\'immagine piccola apparirà più sfocata.',
+            ],
+            [
+                'question' => 'Che formato ottengo?',
+                'answer' => 'Lo stesso della tua immagine: JPG resta JPG, PNG resta PNG e WebP resta WebP. Gli altri formati, come GIF, vengono salvati in PNG.',
+            ],
+            [
+                'question' => 'L\'immagine viene caricata?',
+                'answer' => 'No. Viene ridimensionata nel browser e non lascia mai il tuo dispositivo.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Il browser non riesce ad aprire questa immagine. Prova con un file PNG, JPG, GIF o WebP',
+            'size_required' => 'Inserisci una larghezza, un\'altezza o entrambe',
+            'too_large' => 'Il risultato può essere al massimo di :max pixel per lato',
+            'original_size' => 'era :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Convertitore di immagini',
+        'title' => 'Convertitore di immagini - Converti PNG, JPG e WebP online',
+        'description' => 'Converti immagini tra PNG, JPG e WebP nel browser: da WebP a PNG, da PNG a JPG, da JPG a WebP e altro. Non viene caricato nulla.',
+        'faq' => [
+            [
+                'question' => 'Quali formati posso convertire?',
+                'answer' => 'Qualsiasi immagine che il browser riesca ad aprire, tra cui PNG, JPG, GIF, WebP, SVG, BMP e AVIF, in PNG, JPG o WebP.',
+            ],
+            [
+                'question' => 'Che succede alla trasparenza?',
+                'answer' => 'PNG e WebP la mantengono. JPG non supporta la trasparenza, quindi le aree trasparenti vengono riempite con il colore di sfondo che scegli.',
+            ],
+            [
+                'question' => 'Cosa cambia l\'impostazione Qualità?',
+                'answer' => 'Il livello di compressione di JPG e WebP. Una qualità più bassa produce un file più piccolo. PNG è lossless, quindi la qualità non si applica.',
+            ],
+            [
+                'question' => 'Le GIF animate sono supportate?',
+                'answer' => 'Viene convertito solo il primo fotogramma.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Il browser non riesce ad aprire questa immagine. Prova con un file PNG, JPG, GIF o WebP',
+            'format_unsupported' => 'il browser non può salvare questo formato, salvato come PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Ruota e capovolgi immagine',
+        'title' => 'Ruota immagine online - Ruota di 90° e capovolgi le immagini',
+        'description' => 'Ruota un\'immagine di 90°, 180° o 270° e capovolgila in orizzontale o in verticale per specchiarla. Funziona nel browser, non viene caricato nulla.',
+        'faq' => [
+            [
+                'question' => 'Perché la mia foto è di lato?',
+                'answer' => 'Gli smartphone salvano separatamente dall\'immagine l\'orientamento con cui sono stati tenuti, e alcune app lo ignorano. Ruota qui la foto e scaricala per correggerla in modo definitivo.',
+            ],
+            [
+                'question' => 'Come faccio a specchiare un\'immagine?',
+                'answer' => 'Attiva Capovolgi in orizzontale per scambiare destra e sinistra, come in uno specchio. Capovolgi in verticale la mette sottosopra.',
+            ],
+            [
+                'question' => 'Ruotare riduce la qualità?',
+                'answer' => 'Le immagini PNG conservano ogni pixel. JPG e WebP vengono salvati di nuovo ad alta qualità, quindi la differenza è molto difficile da notare.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Il browser non riesce ad aprire questa immagine. Prova con un file PNG, JPG, GIF o WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 in immagine',
         'title' => 'Decodificatore online da Base64 a immagine',

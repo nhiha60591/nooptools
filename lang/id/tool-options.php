@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Pemajemukan',
 
+    'quality' => 'Kualitas (%)',
+
+    'width' => 'Lebar (px)',
+
+    'height' => 'Tinggi (px)',
+
+    'fit' => 'Penyesuaian',
+
+    'rotate' => 'Putar',
+
+    'flip_horizontal' => 'Balik secara horizontal',
+
+    'flip_vertical' => 'Balik secara vertikal',
+
     'account' => 'Nomor rekening',
 
     'amount' => 'Jumlah (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Triwulanan',
         'monthly' => 'Bulanan',
         'daily' => 'Harian',
+        'smart' => 'Otomatis (JPG atau WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Pertahankan proporsi',
+        'stretch' => 'Regangkan hingga memenuhi',
+        'rotate_0' => 'Tanpa rotasi',
+        'rotate_90' => '90° searah jarum jam',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° berlawanan arah jarum jam',
     ],
 ];

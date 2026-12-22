@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Olùdín Àwòrán Kù',
+        'title' => 'Din Àwòrán Kù Lórí Ayélujára - Dín Ìwọ̀n Fáìlì JPG, PNG àti WebP Kù',
+        'description' => 'Jẹ́ kí àwọn àwòrán JPG, PNG àti WebP kéré sí i nínú aṣàwákiri rẹ. Yan dídára kí o sì wo iye àyè tí o fipamọ́. A kò gbé nǹkankan sókè.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a gbé àwòrán mi sókè?',
+                'answer' => 'Rárá. A dín àwòrán náà kù nínú aṣàwákiri rẹ, kò sì kúrò lórí ẹ̀rọ rẹ láéláé.',
+            ],
+            [
+                'question' => 'Kí ni Smart ń ṣe?',
+                'answer' => 'Ó máa ń pa àwọn fọ́tò JPG mọ́ bí JPG, ó sì máa ń fi gbogbo nǹkan mìíràn pamọ́ bí WebP, bíi àwòrán ojú ìwé PNG àti àwọn ìdánrawò. WebP kéré ju PNG lọ púpọ̀, ó sì ń pa ìhà gbangba (transparency) mọ́.',
+            ],
+            [
+                'question' => 'Dídára wo ni kí n lò?',
+                'answer' => '70–80% dára fún àwọn fọ́tò orí wẹ́ẹ̀bù: fáìlì náà kéré púpọ̀, ìyàtọ̀ náà sì ṣòro láti rí. Lọ sí ìsàlẹ̀ fún àwòrán kékeré (thumbnails), lọ sí òkè fún àwọn àwòrán tí àwọn ènìyàn yóò sún mọ́.',
+            ],
+            [
+                'question' => 'Kí ló dé tí àwòrán mi kò fi kéré sí i?',
+                'answer' => 'A ti dín in kù dáadáa tẹ́lẹ̀. Tí dídín in kù lẹ́ẹ̀kan sí i kò bá ní fi àyè pamọ́, ìwọ yóò gba èyí tí o kọ́kọ́ ní padà.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣí àwòrán yìí. Gbìyànjú fáìlì PNG, JPG, GIF tàbí WebP',
+            'size_change' => 'ó jẹ́ :from (:percent)',
+            'already_small' => 'a ti dín in kù dáadáa tẹ́lẹ̀, a pa èyí àtètèkọ́ṣe mọ́',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Olùyípadà Ìwọ̀n Àwòrán',
+        'title' => 'Yí Ìwọ̀n Àwòrán Padà Lórí Ayélujára - Yí Ìbú àti Gíga Padà ní Pixel',
+        'description' => 'Yí àwòrán JPG, PNG tàbí WebP padà sí ìbú àti gíga pàtó ní pixel, kí o sì pa ìwọ̀n rẹ̀ mọ́ tí o bá fẹ́. Ó ń ṣiṣẹ́ nínú aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè pa ìwọ̀n àwòrán mọ́?',
+                'answer' => 'Tẹ ìbú nìkan tàbí gíga nìkan, kí o fi èyí tó kù sí 0. A máa ṣírò rẹ̀ fún ọ. Tí o bá tò méjèèjì tí o sì yan Keep proportions, àwòrán náà yóò wọ inú ìwọ̀n yẹn.',
+            ],
+            [
+                'question' => 'Ṣé mo lè mú kí àwòrán tóbi sí i?',
+                'answer' => 'Bẹ́ẹ̀ ni, títí dé pixel 10,000 ní ẹ̀gbẹ́ kọ̀ọ̀kan. Ìmútóbi kò lè fi àlàyé kún un, nítorí náà àwòrán kékeré yóò dà bí èyí tí kò mọ́.',
+            ],
+            [
+                'question' => 'Ọ̀nà kíkọ wo ni èmi yóò gbà?',
+                'answer' => 'Bákan náà pẹ̀lú àwòrán rẹ: JPG wà JPG, PNG wà PNG, WebP sì wà WebP. A máa fi àwọn ọ̀nà kíkọ mìíràn, bíi GIF, pamọ́ bí PNG.',
+            ],
+            [
+                'question' => 'Ṣé a gbé àwòrán mi sókè?',
+                'answer' => 'Rárá. A yí ìwọ̀n rẹ̀ padà nínú aṣàwákiri rẹ, kò sì kúrò lórí ẹ̀rọ rẹ láéláé.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣí àwòrán yìí. Gbìyànjú fáìlì PNG, JPG, GIF tàbí WebP',
+            'size_required' => 'Tẹ ìbú, gíga tàbí méjèèjì',
+            'too_large' => 'Àbájáde lè jẹ́ pixel :max ní ẹ̀gbẹ́ kọ̀ọ̀kan ní púpọ̀ jùlọ',
+            'original_size' => 'ó jẹ́ :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Olùyípadà Àwòrán',
+        'title' => 'Olùyípadà Àwòrán - Yí PNG, JPG àti WebP Padà Lórí Ayélujára',
+        'description' => 'Yí àwọn àwòrán padà láàrin PNG, JPG àti WebP nínú aṣàwákiri rẹ: WebP sí PNG, PNG sí JPG, JPG sí WebP àti bẹ́ẹ̀ bẹ́ẹ̀ lọ. A kò gbé nǹkankan sókè.',
+        'faq' => [
+            [
+                'question' => 'Àwọn ọ̀nà kíkọ wo ni mo lè yí padà?',
+                'answer' => 'Àwòrán èyíkéyìí tí aṣàwákiri rẹ lè ṣí, pẹ̀lú PNG, JPG, GIF, WebP, SVG, BMP àti AVIF, sí PNG, JPG tàbí WebP.',
+            ],
+            [
+                'question' => 'Kí ló ń ṣẹlẹ̀ sí ìhà gbangba (transparency)?',
+                'answer' => 'PNG àti WebP ń pa á mọ́. JPG kò lè tọ́jú ìhà gbangba, nítorí náà a máa kún àwọn agbègbè tó hàn gbangba pẹ̀lú àwọ̀ ẹ̀yìn tí o yàn.',
+            ],
+            [
+                'question' => 'Kí ni Quality ń yí padà?',
+                'answer' => 'Bí a ṣe ń dín JPG àti WebP kù tó. Dídára tó kéré máa ń fún ni ní fáìlì tó kéré. PNG kò ní ìpàdánù (lossless), nítorí náà dídára kò kàn án.',
+            ],
+            [
+                'question' => 'Ṣé a ń ṣe àtìlẹ́yìn fún GIF aláràbarà?',
+                'answer' => 'Férémù àkọ́kọ́ nìkan ni a ó yí padà.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣí àwòrán yìí. Gbìyànjú fáìlì PNG, JPG, GIF tàbí WebP',
+            'format_unsupported' => 'aṣàwákiri rẹ kò lè fi ọ̀nà kíkọ yìí pamọ́, a fi pamọ́ gẹ́gẹ́ bí PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Yí Àwòrán Po & Yí i Pẹ̀rẹ̀',
+        'title' => 'Yí Àwòrán Po Lórí Íńtánẹ́ẹ̀tì - Yí Po 90° & Yí Àwòrán Pẹ̀rẹ̀',
+        'description' => 'Yí àwòrán po ní 90°, 180° tàbí 270° kí o sì yí i pẹ̀rẹ̀ ní ìbú tàbí ní gígùn láti ṣe àwòrán rẹ̀ bí dígí. Ó ń ṣiṣẹ́ nínú aṣàwákiri rẹ, a kò gbé nǹkan kankan sórí ẹ̀rọ àwọn ẹlòmíràn.',
+        'faq' => [
+            [
+                'question' => 'Kí ló dé tí fọ́tò mi fi wà ní ẹ̀gbẹ́?',
+                'answer' => 'Àwọn fóònù máa ń fi ẹ̀gbẹ́ tí a gbé wọn mú pamọ́ yàtọ̀ sí àwòrán náà, àwọn áàpù kan sì máa ń kọ̀ ọ́ sílẹ̀. Yí fọ́tò náà po níbí kí o sì gbà á sílẹ̀ láti tún un ṣe pátápátá.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè yí àwòrán padà bí dígí?',
+                'answer' => 'Tan Yí pẹ̀rẹ̀ ní ìbú láti pààrọ̀ òsì àti ọ̀tún, bí ti dígí. Yí pẹ̀rẹ̀ ní gígùn máa ń yí i dojú ìdí.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ yíyí po máa ń dín dídára kù?',
+                'answer' => 'Àwọn àwòrán PNG máa ń pa gbogbo pixel mọ́. A tún máa ń fi JPG àti WebP pamọ́ ní dídára gíga, nítorí náà ìyàtọ̀ náà ṣòro láti rí.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣí àwòrán yìí. Gbìyànjú fáìlì PNG, JPG, GIF tàbí WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sí Aworan',
         'title' => 'Olùyípadà Base64 sí Aworan Lórí Ayélujára',

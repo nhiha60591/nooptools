@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => '图片压缩',
+        'title' => '在线压缩图片 - 减小 JPG、PNG 和 WebP 文件大小',
+        'description' => '在浏览器中缩小 JPG、PNG 和 WebP 图片的体积。选择画质，即可查看节省了多少空间。不会上传任何内容。',
+        'faq' => [
+            [
+                'question' => '我的图片会被上传吗？',
+                'answer' => '不会。图片在浏览器中压缩，不会离开你的设备。',
+            ],
+            [
+                'question' => '“智能”模式有什么作用？',
+                'answer' => '它会让 JPG 照片保持 JPG 格式，其他图片（如 PNG 截图和图形）则保存为 WebP。WebP 比 PNG 小得多，并且支持透明。',
+            ],
+            [
+                'question' => '应该选择多高的画质？',
+                'answer' => '对于网页上的照片，70%–80% 是比较均衡的选择：文件小很多，而且肉眼很难看出差别。缩略图可以更低，需要放大查看的图片则可以更高。',
+            ],
+            [
+                'question' => '为什么我的图片没有变小？',
+                'answer' => '它已经被充分压缩过了。如果再次压缩无法节省空间，你会得到原始图片。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '你的浏览器无法打开此图片。请尝试 PNG、JPG、GIF 或 WebP 文件',
+            'size_change' => '原大小 :from（:percent）',
+            'already_small' => '已充分压缩，保留原图',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => '图片尺寸调整',
+        'title' => '在线调整图片大小 - 修改宽度和高度（像素）',
+        'description' => '将 JPG、PNG 或 WebP 图片调整为精确的像素宽度和高度，也可以保持原有比例。在浏览器中运行。',
+        'faq' => [
+            [
+                'question' => '如何保持比例？',
+                'answer' => '只填写宽度或只填写高度，另一项保持为 0，系统会自动计算。如果同时填写两项并选择“保持比例”，图片会适应该尺寸范围。',
+            ],
+            [
+                'question' => '可以把图片放大吗？',
+                'answer' => '可以，每边最大 10,000 像素。放大无法增加细节，因此小图会显得更模糊。',
+            ],
+            [
+                'question' => '我会得到什么格式？',
+                'answer' => '与原图相同：JPG 仍为 JPG，PNG 仍为 PNG，WebP 仍为 WebP。其他格式（如 GIF）会保存为 PNG。',
+            ],
+            [
+                'question' => '我的图片会被上传吗？',
+                'answer' => '不会。图片在浏览器中调整大小，不会离开你的设备。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '你的浏览器无法打开此图片。请尝试 PNG、JPG、GIF 或 WebP 文件',
+            'size_required' => '请输入宽度、高度或两者',
+            'too_large' => '结果的每一边最多为 :max 像素',
+            'original_size' => '原大小 :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => '图片格式转换',
+        'title' => '图片格式转换 - 在线转换 PNG、JPG 和 WebP',
+        'description' => '在浏览器中在 PNG、JPG 和 WebP 之间转换图片：WebP 转 PNG、PNG 转 JPG、JPG 转 WebP 等。不会上传任何内容。',
+        'faq' => [
+            [
+                'question' => '可以转换哪些格式？',
+                'answer' => '浏览器能打开的任何图片都可以，包括 PNG、JPG、GIF、WebP、SVG、BMP 和 AVIF，可转换为 PNG、JPG 或 WebP。',
+            ],
+            [
+                'question' => '透明度会怎么处理？',
+                'answer' => 'PNG 和 WebP 会保留透明度。JPG 无法存储透明度，因此透明区域会填充为你选择的背景色。',
+            ],
+            [
+                'question' => '“质量”会改变什么？',
+                'answer' => '决定 JPG 和 WebP 的压缩强度。质量越低，文件越小。PNG 是无损格式，因此不受质量设置影响。',
+            ],
+            [
+                'question' => '支持动态 GIF 吗？',
+                'answer' => '只会转换第一帧。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的浏览器无法打开此图片。请尝试 PNG、JPG、GIF 或 WebP 文件',
+            'format_unsupported' => '您的浏览器无法保存此格式,已保存为 PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => '图片旋转与翻转',
+        'title' => '在线旋转图片 - 90° 旋转与图片翻转',
+        'description' => '将图片旋转 90°、180° 或 270°,并可水平或垂直翻转以生成镜像。在浏览器中运行,不会上传任何内容。',
+        'faq' => [
+            [
+                'question' => '为什么我的照片是横着的?',
+                'answer' => '手机会把拍摄时的持握方向与图片分开存储,而有些应用会忽略这一信息。在此处旋转照片并下载,即可彻底修正。',
+            ],
+            [
+                'question' => '如何制作图片的镜像?',
+                'answer' => '开启“水平翻转”可左右互换,就像照镜子一样。“垂直翻转”则会把图片上下颠倒。',
+            ],
+            [
+                'question' => '旋转会降低画质吗?',
+                'answer' => 'PNG 图片会保留每一个像素。JPG 和 WebP 会以高质量重新保存,因此几乎看不出差别。',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => '您的浏览器无法打开此图片。请尝试 PNG、JPG、GIF 或 WebP 文件',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 转图片',
         'title' => 'Base64 转图片在线解码工具',

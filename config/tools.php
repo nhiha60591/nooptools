@@ -316,6 +316,53 @@ return [
             'sample' => null,
         ],
 
+        'image-compressor' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'image-output',
+            'options' => [
+                'format' => ['type' => 'select', 'choices' => ['smart', 'jpeg', 'webp'], 'default' => 'smart'],
+                'quality' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 75],
+            ],
+            'sample' => null,
+        ],
+
+        'image-resizer' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'image-output',
+            'options' => [
+                'width' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 800],
+                'height' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 0],
+                'fit' => ['type' => 'select', 'choices' => ['keep_ratio', 'stretch'], 'default' => 'keep_ratio'],
+            ],
+            'sample' => null,
+        ],
+
+        'image-converter' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'image-output',
+            'options' => [
+                'format' => ['type' => 'select', 'choices' => ['png', 'jpeg', 'webp'], 'default' => 'jpeg'],
+                'quality' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 90],
+                'background' => ['type' => 'color', 'default' => '#ffffff'],
+            ],
+            'sample' => null,
+        ],
+
+        'image-rotator' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'image-output',
+            'options' => [
+                'rotate' => ['type' => 'select', 'choices' => ['rotate_0', 'rotate_90', 'rotate_180', 'rotate_270'], 'default' => 'rotate_90'],
+                'flip_horizontal' => ['type' => 'toggle', 'default' => false],
+                'flip_vertical' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
         'base64-to-image' => [
             'category' => 'encoders',
             'preview' => 'image',

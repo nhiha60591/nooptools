@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Komprese obrázků',
+        'title' => 'Komprese obrázků online – zmenšení velikosti souborů JPG, PNG a WebP',
+        'description' => 'Zmenšete obrázky JPG, PNG a WebP přímo v prohlížeči. Vyberte kvalitu a uvidíte, kolik místa ušetříte. Nic se nenahrává.',
+        'faq' => [
+            [
+                'question' => 'Nahrává se můj obrázek?',
+                'answer' => 'Ne. Obrázek se komprimuje ve vašem prohlížeči a váš počítač ani telefon neopustí.',
+            ],
+            [
+                'question' => 'Co dělá volba Chytrá?',
+                'answer' => 'Fotografie JPG zůstanou ve formátu JPG a vše ostatní, například snímky obrazovky a grafiku v PNG, uloží jako WebP. WebP je mnohem menší než PNG a zachovává průhlednost.',
+            ],
+            [
+                'question' => 'Jakou kvalitu zvolit?',
+                'answer' => 'Pro fotografie na webu je dobrým kompromisem 70–80 %: soubor je výrazně menší a rozdíl je těžko znatelný. Pro náhledy zvolte méně, pro obrázky, které si lidé budou přibližovat, více.',
+            ],
+            [
+                'question' => 'Proč se můj obrázek nezmenšil?',
+                'answer' => 'Je už dobře komprimovaný. Pokud by další komprese místo neušetřila, dostanete zpět originál.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč tento obrázek nedokáže otevřít. Zkuste soubor PNG, JPG, GIF nebo WebP',
+            'size_change' => 'bylo :from (:percent)',
+            'already_small' => 'už je dobře komprimovaný, ponechán originál',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Změna velikosti obrázků',
+        'title' => 'Změna velikosti obrázků online – šířka a výška v pixelech',
+        'description' => 'Změňte velikost obrázku JPG, PNG nebo WebP na přesnou šířku a výšku v pixelech, případně se zachováním poměru stran. Funguje přímo v prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Jak zachovat poměr stran?',
+                'answer' => 'Zadejte jen šířku nebo jen výšku a druhý rozměr nechte na 0. Dopočítá se automaticky. Pokud zadáte oba rozměry a zvolíte Zachovat poměr stran, obrázek se vejde do této velikosti.',
+            ],
+            [
+                'question' => 'Mohu obrázek zvětšit?',
+                'answer' => 'Ano, až na 10 000 pixelů na každé straně. Zvětšením se nepřidají detaily, takže malý obrázek bude vypadat měkčeji.',
+            ],
+            [
+                'question' => 'Jaký formát dostanu?',
+                'answer' => 'Stejný jako u vašeho obrázku: JPG zůstane JPG, PNG zůstane PNG a WebP zůstane WebP. Ostatní formáty, například GIF, se uloží jako PNG.',
+            ],
+            [
+                'question' => 'Nahrává se můj obrázek?',
+                'answer' => 'Ne. Velikost se mění ve vašem prohlížeči a obrázek vaše zařízení neopustí.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč tento obrázek nedokáže otevřít. Zkuste soubor PNG, JPG, GIF nebo WebP',
+            'size_required' => 'Zadejte šířku, výšku, nebo obojí',
+            'too_large' => 'Výsledek může mít na každé straně nejvýše :max pixelů',
+            'original_size' => 'bylo :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Převodník obrázků',
+        'title' => 'Převodník obrázků – převod PNG, JPG a WebP online',
+        'description' => 'Převádějte obrázky mezi formáty PNG, JPG a WebP přímo v prohlížeči: WebP na PNG, PNG na JPG, JPG na WebP a další. Nic se nenahrává.',
+        'faq' => [
+            [
+                'question' => 'Které formáty mohu převádět?',
+                'answer' => 'Jakýkoli obrázek, který váš prohlížeč otevře, včetně PNG, JPG, GIF, WebP, SVG, BMP a AVIF, do formátu PNG, JPG nebo WebP.',
+            ],
+            [
+                'question' => 'Co se stane s průhledností?',
+                'answer' => 'PNG a WebP ji zachovají. JPG průhlednost uložit neumí, proto se průhledné oblasti vyplní zvolenou barvou pozadí.',
+            ],
+            [
+                'question' => 'Co mění kvalita?',
+                'answer' => 'Jak silně se JPG a WebP komprimují. Nižší kvalita znamená menší soubor. PNG je bezeztrátové, takže se kvalita u něj neuplatní.',
+            ],
+            [
+                'question' => 'Podporují se animované GIFy?',
+                'answer' => 'Převede se pouze první snímek.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč tento obrázek neumí otevřít. Zkuste soubor PNG, JPG, GIF nebo WebP',
+            'format_unsupported' => 'váš prohlížeč tento formát neumí uložit, obrázek byl uložen jako PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Otočení a převrácení obrázku',
+        'title' => 'Otočit obrázek online – otočení o 90° a převrácení obrázků',
+        'description' => 'Otočte obrázek o 90°, 180° nebo 270° a převraťte ho vodorovně či svisle, aby vznikl zrcadlový obraz. Funguje přímo v prohlížeči, nic se nenahrává.',
+        'faq' => [
+            [
+                'question' => 'Proč je moje fotka na boku?',
+                'answer' => 'Telefony ukládají informaci o tom, jak byly drženy, odděleně od samotného snímku a některé aplikace ji ignorují. Otočte fotku zde a stáhněte ji, tím ji opravíte natrvalo.',
+            ],
+            [
+                'question' => 'Jak obrázek zrcadlově převrátit?',
+                'answer' => 'Zapněte Převrátit vodorovně, tím se prohodí levá a pravá strana jako v zrcadle. Převrátit svisle obrázek otočí hlavou dolů.',
+            ],
+            [
+                'question' => 'Snižuje otáčení kvalitu?',
+                'answer' => 'Obrázky PNG zachovají každý pixel. JPG a WebP se ukládají znovu ve vysoké kvalitě, takže rozdíl je velmi těžké poznat.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Váš prohlížeč tento obrázek neumí otevřít. Zkuste soubor PNG, JPG, GIF nebo WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 na obrázek',
         'title' => 'Dekodér Base64 na obrázek online',

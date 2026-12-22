@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Şəkil kompressoru',
+        'title' => 'Şəkilləri onlayn sıxın - JPG, PNG və WebP fayl ölçüsünü azaldın',
+        'description' => 'JPG, PNG və WebP şəkillərini brauzerinizdə kiçildin. Keyfiyyəti seçin və nə qədər yer qənaət etdiyinizi görün. Heç nə yüklənmir.',
+        'faq' => [
+            [
+                'question' => 'Şəklim yüklənir?',
+                'answer' => 'Xeyr. Şəkil brauzerinizdə sıxılır və heç vaxt cihazınızı tərk etmir.',
+            ],
+            [
+                'question' => 'Ağıllı rejim nə edir?',
+                'answer' => 'JPG fotoları JPG olaraq saxlayır, qalan hər şeyi, məsələn PNG ekran görüntülərini və qrafikləri WebP formatında yadda saxlayır. WebP PNG-dən xeyli kiçikdir və şəffaflığı qoruyur.',
+            ],
+            [
+                'question' => 'Hansı keyfiyyətdən istifadə etməliyəm?',
+                'answer' => 'Vebdəki fotolar üçün 70–80% yaxşı balansdır: fayl xeyli kiçik olur, fərq isə çətin seçilir. Miniatürlər üçün daha aşağı, yaxınlaşdırılacaq şəkillər üçün daha yüksək dəyər seçin.',
+            ],
+            [
+                'question' => 'Şəklim niyə kiçilmir?',
+                'answer' => 'O, artıq yaxşı sıxılıb. Yenidən sıxmaq yer qənaət etməyəcəksə, orijinal şəkil geri qaytarılır.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz bu şəkli aça bilmir. PNG, JPG, GIF və ya WebP faylı sınayın',
+            'size_change' => 'əvvəl :from idi (:percent)',
+            'already_small' => 'artıq yaxşı sıxılıb, orijinal saxlanıldı',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Şəkil ölçüsünü dəyişən',
+        'title' => 'Şəkilləri onlayn yenidən ölçüləndirin - eni və hündürlüyü piksellə dəyişin',
+        'description' => 'JPG, PNG və ya WebP şəklini piksellə dəqiq en və hündürlüyə ölçüləndirin, istəsəniz nisbətləri saxlayın. Brauzerinizdə işləyir.',
+        'faq' => [
+            [
+                'question' => 'Nisbətləri necə saxlayım?',
+                'answer' => 'Yalnız eni və ya yalnız hündürlüyü daxil edin, o birini 0 saxlayın. O, sizin üçün hesablanacaq. Hər ikisi daxil edilibsə və Nisbətləri saxla seçilibsə, şəkil həmin ölçünün içinə sığır.',
+            ],
+            [
+                'question' => 'Şəkli böyüdə bilərəm?',
+                'answer' => 'Bəli, hər tərəfdən 10 000 piksellə qədər. Böyütmə təfərrüat əlavə edə bilməz, ona görə kiçik şəkil daha bulanıq görünəcək.',
+            ],
+            [
+                'question' => 'Hansı format əldə edəcəyəm?',
+                'answer' => 'Şəklinizlə eyni: JPG JPG olaraq, PNG PNG olaraq, WebP isə WebP olaraq qalır. GIF kimi digər formatlar PNG olaraq yadda saxlanılır.',
+            ],
+            [
+                'question' => 'Şəklim yüklənir?',
+                'answer' => 'Xeyr. O, brauzerinizdə ölçüləndirilir və heç vaxt cihazınızı tərk etmir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz bu şəkli aça bilmir. PNG, JPG, GIF və ya WebP faylı sınayın',
+            'size_required' => 'En, hündürlük və ya hər ikisini daxil edin',
+            'too_large' => 'Nəticə hər tərəfdən ən çox :max piksel ola bilər',
+            'original_size' => 'əvvəl :size idi',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Şəkil çeviricisi',
+        'title' => 'Şəkil çeviricisi - PNG, JPG və WebP formatlarını onlayn çevirin',
+        'description' => 'Şəkilləri brauzerinizdə PNG, JPG və WebP arasında çevirin: WebP-dən PNG-yə, PNG-dən JPG-yə, JPG-dən WebP-yə və s. Heç nə yüklənmir.',
+        'faq' => [
+            [
+                'question' => 'Hansı formatları çevirə bilərəm?',
+                'answer' => 'Brauzerinizin aça bildiyi hər hansı şəkli, o cümlədən PNG, JPG, GIF, WebP, SVG, BMP və AVIF formatlarını PNG, JPG və ya WebP formatına çevirə bilərsiniz.',
+            ],
+            [
+                'question' => 'Şəffaflığa nə olur?',
+                'answer' => 'PNG və WebP onu saxlayır. JPG şəffaflığı saxlaya bilmir, ona görə şəffaf sahələr seçdiyiniz fon rəngi ilə doldurulur.',
+            ],
+            [
+                'question' => 'Keyfiyyət nəyi dəyişir?',
+                'answer' => 'JPG və WebP formatlarının nə qədər güclü sıxılacağını. Aşağı keyfiyyət daha kiçik fayl verir. PNG itkisizdir, ona görə keyfiyyət ona aid deyil.',
+            ],
+            [
+                'question' => 'Animasiyalı GIF-lər dəstəklənir?',
+                'answer' => 'Yalnız ilk kadr çevrilir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz bu şəkli aça bilmir. PNG, JPG, GIF və ya WebP faylı sınayın',
+            'format_unsupported' => 'brauzeriniz bu formatda saxlaya bilmir, PNG kimi saxlanıldı',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Şəkli fırlat və çevir',
+        'title' => 'Şəkli onlayn fırlat - 90° fırlat və şəkilləri çevir',
+        'description' => 'Şəkli 90°, 180° və ya 270° fırladın, güzgü effekti üçün üfüqi və ya şaquli çevirin. Brauzerinizdə işləyir, heç nə yüklənmir.',
+        'faq' => [
+            [
+                'question' => 'Şəklim niyə yan çevrilib?',
+                'answer' => 'Telefonlar onların hansı istiqamətdə tutulduğunu şəkildən ayrı saxlayır, bəzi tətbiqlər isə bunu nəzərə almır. Şəkli burada fırladın və birdəfəlik düzəltmək üçün yükləyin.',
+            ],
+            [
+                'question' => 'Şəkli güzgü kimi necə çevirə bilərəm?',
+                'answer' => 'Sol və sağı güzgüdəki kimi dəyişmək üçün Üfüqi çevir seçimini aktivləşdirin. Şaquli çevir şəkli tərsinə çevirir.',
+            ],
+            [
+                'question' => 'Fırlatmaq keyfiyyəti azaldırmı?',
+                'answer' => 'PNG şəkilləri hər pikseli saxlayır. JPG və WebP yüksək keyfiyyətlə yenidən saxlanılır, ona görə fərqi görmək çox çətindir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Brauzeriniz bu şəkli aça bilmir. PNG, JPG, GIF və ya WebP faylı sınayın',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64-dən Şəkilə',
         'title' => 'Onlayn Base64-dən Şəkil Dekoderi',

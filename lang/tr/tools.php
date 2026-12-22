@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Resim Sıkıştırıcı',
+        'title' => 'Resimleri Online Sıkıştır - JPG, PNG ve WebP Dosya Boyutunu Küçült',
+        'description' => 'JPG, PNG ve WebP resimlerini tarayıcınızda küçültün. Bir kalite seçin ve ne kadar yer kazandığınızı görün. Hiçbir şey yüklenmez.',
+        'faq' => [
+            [
+                'question' => 'Resmim yükleniyor mu?',
+                'answer' => 'Hayır. Resim tarayıcınızda sıkıştırılır ve cihazınızdan hiçbir zaman çıkmaz.',
+            ],
+            [
+                'question' => 'Akıllı seçeneği ne yapar?',
+                'answer' => 'JPG fotoğrafları JPG olarak tutar, PNG ekran görüntüleri ve grafikler gibi diğer her şeyi WebP olarak kaydeder. WebP, PNG\'den çok daha küçüktür ve saydamlığı korur.',
+            ],
+            [
+                'question' => 'Hangi kaliteyi kullanmalıyım?',
+                'answer' => 'Web\'deki fotoğraflar için %70–80 iyi bir dengedir: dosya çok daha küçülür ve fark zor fark edilir. Küçük resimler için daha düşük, yakınlaştırılacak resimler için daha yüksek bir değer seçin.',
+            ],
+            [
+                'question' => 'Resmim neden küçülmedi?',
+                'answer' => 'Zaten iyi sıkıştırılmış. Yeniden sıkıştırmak yer kazandırmayacaksa orijinal dosya size geri verilir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız bu resmi açamıyor. PNG, JPG, GIF veya WebP dosyası deneyin',
+            'size_change' => 'önceki boyut :from (:percent)',
+            'already_small' => 'zaten iyi sıkıştırılmış, orijinal korundu',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Resim Boyutlandırıcı',
+        'title' => 'Resimleri Online Yeniden Boyutlandır - Genişlik ve Yüksekliği Piksel Olarak Değiştir',
+        'description' => 'JPG, PNG veya WebP resmini istediğiniz genişlik ve yüksekliğe piksel olarak getirin, isterseniz oranlarını koruyun. Tarayıcınızda çalışır.',
+        'faq' => [
+            [
+                'question' => 'Oranları nasıl korurum?',
+                'answer' => 'Yalnızca genişliği veya yalnızca yüksekliği girin, diğerini 0 bırakın. Diğer değer sizin için hesaplanır. İkisi de girilmiş ve Oranları koru seçiliyse, resim bu boyutun içine sığdırılır.',
+            ],
+            [
+                'question' => 'Resmi büyütebilir miyim?',
+                'answer' => 'Evet, her kenarda 10.000 piksele kadar. Büyütmek ayrıntı ekleyemez, bu yüzden küçük bir resim daha yumuşak görünür.',
+            ],
+            [
+                'question' => 'Hangi formatta alırım?',
+                'answer' => 'Resminizle aynı formatta: JPG, JPG olarak; PNG, PNG olarak; WebP, WebP olarak kalır. GIF gibi diğer formatlar PNG olarak kaydedilir.',
+            ],
+            [
+                'question' => 'Resmim yükleniyor mu?',
+                'answer' => 'Hayır. Resim tarayıcınızda yeniden boyutlandırılır ve cihazınızdan hiçbir zaman çıkmaz.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız bu resmi açamıyor. PNG, JPG, GIF veya WebP dosyası deneyin',
+            'size_required' => 'Genişlik, yükseklik veya her ikisini girin',
+            'too_large' => 'Sonuç her kenarda en fazla :max piksel olabilir',
+            'original_size' => 'önceki boyut :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Resim Dönüştürücü',
+        'title' => 'Resim Dönüştürücü - PNG, JPG ve WebP\'yi Online Dönüştür',
+        'description' => 'Resimleri tarayıcınızda PNG, JPG ve WebP arasında dönüştürün: WebP\'den PNG\'ye, PNG\'den JPG\'ye, JPG\'den WebP\'ye ve daha fazlası. Hiçbir şey yüklenmez.',
+        'faq' => [
+            [
+                'question' => 'Hangi formatları dönüştürebilirim?',
+                'answer' => 'PNG, JPG, GIF, WebP, SVG, BMP ve AVIF dahil tarayıcınızın açabildiği her resmi PNG, JPG veya WebP formatına dönüştürebilirsiniz.',
+            ],
+            [
+                'question' => 'Saydamlığa ne olur?',
+                'answer' => 'PNG ve WebP saydamlığı korur. JPG saydamlığı saklayamaz, bu yüzden saydam alanlar seçtiğiniz arka plan rengiyle doldurulur.',
+            ],
+            [
+                'question' => 'Kalite neyi değiştirir?',
+                'answer' => 'JPG ve WebP\'nin ne kadar güçlü sıkıştırılacağını. Düşük kalite daha küçük dosya verir. PNG kayıpsız olduğu için kalite ayarı ona uygulanmaz.',
+            ],
+            [
+                'question' => 'Animasyonlu GIF\'ler destekleniyor mu?',
+                'answer' => 'Yalnızca ilk kare dönüştürülür.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız bu görseli açamıyor. PNG, JPG, GIF veya WebP dosyası deneyin',
+            'format_unsupported' => 'tarayıcınız bu biçimde kaydedemiyor, PNG olarak kaydedildi',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Görseli Döndür ve Çevir',
+        'title' => 'Resim Döndürme Online - Görseli 90° Döndür ve Çevir',
+        'description' => 'Bir görseli 90°, 180° veya 270° döndürün, yatay ya da dikey çevirerek aynalayın. Tarayıcınızda çalışır, hiçbir şey yüklenmez.',
+        'faq' => [
+            [
+                'question' => 'Fotoğrafım neden yan duruyor?',
+                'answer' => 'Telefonlar cihazın hangi yönde tutulduğunu fotoğraftan ayrı olarak saklar ve bazı uygulamalar bu bilgiyi yok sayar. Fotoğrafı burada döndürüp indirerek sorunu kalıcı olarak çözebilirsiniz.',
+            ],
+            [
+                'question' => 'Bir görseli nasıl aynalarım?',
+                'answer' => 'Soldaki ile sağdakini ayna gibi değiştirmek için Yatay çevir seçeneğini açın. Dikey çevir görseli baş aşağı çevirir.',
+            ],
+            [
+                'question' => 'Döndürmek kaliteyi düşürür mü?',
+                'answer' => 'PNG görseller her pikseli korur. JPG ve WebP yüksek kalitede yeniden kaydedilir, bu yüzden fark çok zor fark edilir.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tarayıcınız bu görseli açamıyor. PNG, JPG, GIF veya WebP dosyası deneyin',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64\'ten Görsele',
         'title' => 'Çevrimiçi Base64\'ten Görsele Çözücü',

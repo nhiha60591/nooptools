@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Compresor de imagini',
+        'title' => 'Comprimă imagini online - Redu dimensiunea fișierelor JPG, PNG și WebP',
+        'description' => 'Micșorează imaginile JPG, PNG și WebP direct în browser. Alege calitatea și vezi cât spațiu economisești. Nu se încarcă nimic.',
+        'faq' => [
+            [
+                'question' => 'Imaginea mea este încărcată pe un server?',
+                'answer' => 'Nu. Imaginea este comprimată în browser și nu părăsește niciodată dispozitivul tău.',
+            ],
+            [
+                'question' => 'Ce face opțiunea Inteligent?',
+                'answer' => 'Păstrează fotografiile JPG ca JPG și salvează restul, de exemplu capturile de ecran și grafica PNG, ca WebP. WebP este mult mai mic decât PNG și păstrează transparența.',
+            ],
+            [
+                'question' => 'Ce calitate ar trebui să folosesc?',
+                'answer' => '70–80% este un echilibru bun pentru fotografiile de pe web: fișierul este mult mai mic, iar diferența abia se vede. Alege o valoare mai mică pentru miniaturi și una mai mare pentru imaginile pe care lumea le va mări.',
+            ],
+            [
+                'question' => 'De ce imaginea mea nu s-a micșorat?',
+                'answer' => 'Este deja bine comprimată. Când o nouă comprimare nu ar economisi spațiu, primești înapoi originalul.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu poate deschide această imagine. Încearcă un fișier PNG, JPG, GIF sau WebP',
+            'size_change' => 'a fost :from (:percent)',
+            'already_small' => 'deja bine comprimată, originalul a fost păstrat',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Redimensionare imagini',
+        'title' => 'Redimensionează imagini online - Schimbă lățimea și înălțimea în pixeli',
+        'description' => 'Redimensionează o imagine JPG, PNG sau WebP la o lățime și o înălțime exacte, în pixeli, păstrând proporțiile dacă vrei. Funcționează în browser.',
+        'faq' => [
+            [
+                'question' => 'Cum păstrez proporțiile?',
+                'answer' => 'Introdu doar lățimea sau doar înălțimea și lasă cealaltă valoare la 0. Va fi calculată automat. Dacă le setezi pe amândouă și ai ales Păstrează proporțiile, imaginea încape în dimensiunea respectivă.',
+            ],
+            [
+                'question' => 'Pot mări o imagine?',
+                'answer' => 'Da, până la 10.000 de pixeli pe fiecare latură. Mărirea nu poate adăuga detalii, așa că o imagine mică va arăta mai încețoșată.',
+            ],
+            [
+                'question' => 'Ce format primesc?',
+                'answer' => 'Același cu al imaginii tale: JPG rămâne JPG, PNG rămâne PNG, iar WebP rămâne WebP. Alte formate, precum GIF, se salvează ca PNG.',
+            ],
+            [
+                'question' => 'Imaginea mea este încărcată pe un server?',
+                'answer' => 'Nu. Este redimensionată în browser și nu părăsește niciodată dispozitivul tău.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu poate deschide această imagine. Încearcă un fișier PNG, JPG, GIF sau WebP',
+            'size_required' => 'Introdu o lățime, o înălțime sau ambele',
+            'too_large' => 'Rezultatul poate avea cel mult :max pixeli pe fiecare latură',
+            'original_size' => 'a fost :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Convertor de imagini',
+        'title' => 'Convertor de imagini - Convertește PNG, JPG și WebP online',
+        'description' => 'Convertește imagini între PNG, JPG și WebP în browser: WebP în PNG, PNG în JPG, JPG în WebP și altele. Nu se încarcă nimic.',
+        'faq' => [
+            [
+                'question' => 'Ce formate pot converti?',
+                'answer' => 'Orice imagine pe care o poate deschide browserul tău, inclusiv PNG, JPG, GIF, WebP, SVG, BMP și AVIF, în PNG, JPG sau WebP.',
+            ],
+            [
+                'question' => 'Ce se întâmplă cu transparența?',
+                'answer' => 'PNG și WebP o păstrează. JPG nu poate stoca transparența, așa că zonele transparente sunt umplute cu culoarea de fundal aleasă de tine.',
+            ],
+            [
+                'question' => 'Ce schimbă Calitatea?',
+                'answer' => 'Cât de puternic sunt comprimate JPG și WebP. O calitate mai mică înseamnă un fișier mai mic. PNG este fără pierderi, așa că setarea nu se aplică la el.',
+            ],
+            [
+                'question' => 'Sunt acceptate GIF-urile animate?',
+                'answer' => 'Se convertește doar primul cadru.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu poate deschide această imagine. Încearcă un fișier PNG, JPG, GIF sau WebP',
+            'format_unsupported' => 'browserul tău nu poate salva acest format, imaginea a fost salvată ca PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Rotește și răstoarnă imaginea',
+        'title' => 'Rotește imaginea online - Rotire 90° și oglindire imagini',
+        'description' => 'Rotește o imagine cu 90°, 180° sau 270° și răstoars-o orizontal sau vertical pentru a o oglindi. Funcționează în browser, nu se încarcă nimic.',
+        'faq' => [
+            [
+                'question' => 'De ce este fotografia mea întoarsă pe o parte?',
+                'answer' => 'Telefoanele păstrează separat de imagine informația despre cum au fost ținute, iar unele aplicații o ignoră. Rotește fotografia aici și descar-o pentru a o repara definitiv.',
+            ],
+            [
+                'question' => 'Cum oglindesc o imagine?',
+                'answer' => 'Activează Oglindire orizontală pentru a inversa stânga cu dreapta, ca într-o oglindă. Oglindirea verticală o întoarce cu susul în jos.',
+            ],
+            [
+                'question' => 'Scade calitatea la rotire?',
+                'answer' => 'Imaginile PNG păstrează fiecare pixel. JPG și WebP sunt salvate din nou la calitate ridicată, deci diferența este foarte greu de observat.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Browserul tău nu poate deschide această imagine. Încearcă un fișier PNG, JPG, GIF sau WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 în imagine',
         'title' => 'Decodor online de Base64 în imagine',

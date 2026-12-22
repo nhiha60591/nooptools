@@ -61,6 +61,12 @@ describe('category', function () {
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['loan-calculator', 'mortgage-calculator', 'compound-interest-calculator', 'savings-goal-calculator', 'roi-calculator']);
     });
 
+    it('groups the image tools in their own category', function () {
+        $this->get('/en/images')
+            ->assertOk()
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator']);
+    });
+
     it('returns 404 for an unknown category', function () {
         $this->get('/en/not-a-category')->assertNotFound();
     });

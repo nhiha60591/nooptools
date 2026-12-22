@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Foizlarni kapitallashtirish',
 
+    'quality' => 'Sifat (%)',
+
+    'width' => 'Eni (px)',
+
+    'height' => 'Balandligi (px)',
+
+    'fit' => 'Moslashtirish',
+
+    'rotate' => 'Burish',
+
+    'flip_horizontal' => 'Gorizontal aylantirish',
+
+    'flip_vertical' => 'Vertikal aylantirish',
+
     'account' => 'Hisob raqami',
 
     'amount' => 'Summa (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Choraklik',
         'monthly' => 'Oylik',
         'daily' => 'Kunlik',
+        'smart' => 'Aqlli (JPG yoki WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Proporsiyalarni saqlash',
+        'stretch' => 'To‘ldirish uchun cho‘zish',
+        'rotate_0' => 'Burilmasin',
+        'rotate_90' => 'Soat mili bo‘ylab 90°',
+        'rotate_180' => '180°',
+        'rotate_270' => 'Soat miliga teskari 90°',
     ],
 ];

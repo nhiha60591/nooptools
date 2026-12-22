@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Samengestelde rente',
 
+    'quality' => 'Kwaliteit (%)',
+
+    'width' => 'Breedte (px)',
+
+    'height' => 'Hoogte (px)',
+
+    'fit' => 'Passend maken',
+
+    'rotate' => 'Roteren',
+
+    'flip_horizontal' => 'Horizontaal spiegelen',
+
+    'flip_vertical' => 'Verticaal spiegelen',
+
     'account' => 'Rekeningnummer',
 
     'amount' => 'Bedrag (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Per kwartaal',
         'monthly' => 'Maandelijks',
         'daily' => 'Dagelijks',
+        'smart' => 'Slim (JPG of WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Verhoudingen behouden',
+        'stretch' => 'Uitrekken tot vulling',
+        'rotate_0' => 'Geen rotatie',
+        'rotate_90' => '90° met de klok mee',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° tegen de klok in',
     ],
 ];

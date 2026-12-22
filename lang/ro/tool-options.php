@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Capitalizare',
 
+    'quality' => 'Calitate (%)',
+
+    'width' => 'Lățime (px)',
+
+    'height' => 'Înălțime (px)',
+
+    'fit' => 'Potrivire',
+
+    'rotate' => 'Rotire',
+
+    'flip_horizontal' => 'Oglindire orizontală',
+
+    'flip_vertical' => 'Oglindire verticală',
+
     'account' => 'Număr de cont',
 
     'amount' => 'Sumă (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Trimestrial',
         'monthly' => 'Lunar',
         'daily' => 'Zilnic',
+        'smart' => 'Inteligent (JPG sau WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Păstrează proporțiile',
+        'stretch' => 'Întinde pentru a umple',
+        'rotate_0' => 'Fără rotire',
+        'rotate_90' => '90° în sensul acelor de ceasornic',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° în sens invers acelor de ceasornic',
     ],
 ];

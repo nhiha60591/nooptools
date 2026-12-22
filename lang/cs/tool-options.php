@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Připisování úroků',
 
+    'quality' => 'Kvalita (%)',
+
+    'width' => 'Šířka (px)',
+
+    'height' => 'Výška (px)',
+
+    'fit' => 'Přizpůsobení',
+
+    'rotate' => 'Otočení',
+
+    'flip_horizontal' => 'Překlopit vodorovně',
+
+    'flip_vertical' => 'Překlopit svisle',
+
     'account' => 'Číslo účtu',
 
     'amount' => 'Částka (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Čtvrtletně',
         'monthly' => 'Měsíčně',
         'daily' => 'Denně',
+        'smart' => 'Automaticky (JPG nebo WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Zachovat poměr stran',
+        'stretch' => 'Roztáhnout na celou plochu',
+        'rotate_0' => 'Bez otočení',
+        'rotate_90' => '90° po směru hodinových ručiček',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° proti směru hodinových ručiček',
     ],
 ];

@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Nén ảnh',
+        'title' => 'Nén ảnh online - Giảm dung lượng ảnh JPG, PNG & WebP',
+        'description' => 'Giảm dung lượng ảnh JPG, PNG và WebP ngay trong trình duyệt. Chọn chất lượng và xem bạn tiết kiệm được bao nhiêu dung lượng. Không tải ảnh lên máy chủ.',
+        'faq' => [
+            [
+                'question' => 'Ảnh của tôi có bị tải lên không?',
+                'answer' => 'Không. Ảnh được nén ngay trong trình duyệt và không bao giờ rời khỏi thiết bị của bạn.',
+            ],
+            [
+                'question' => 'Chế độ Thông minh hoạt động như thế nào?',
+                'answer' => 'Chế độ này giữ ảnh chụp JPG ở định dạng JPG và lưu mọi ảnh khác, chẳng hạn ảnh chụp màn hình PNG và đồ họa, dưới dạng WebP. WebP nhỏ hơn PNG nhiều và vẫn giữ được nền trong suốt.',
+            ],
+            [
+                'question' => 'Tôi nên chọn chất lượng bao nhiêu?',
+                'answer' => '70–80% là mức cân bằng tốt cho ảnh trên web: tệp nhỏ đi nhiều mà khó nhận ra sự khác biệt. Chọn thấp hơn cho ảnh thu nhỏ, cao hơn cho ảnh mà người xem sẽ phóng to.',
+            ],
+            [
+                'question' => 'Tại sao ảnh của tôi không nhỏ đi?',
+                'answer' => 'Ảnh đã được nén tốt rồi. Khi nén lại không tiết kiệm thêm dung lượng, bạn sẽ nhận lại ảnh gốc.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Trình duyệt của bạn không thể mở ảnh này. Hãy thử tệp PNG, JPG, GIF hoặc WebP',
+            'size_change' => 'trước đây :from (:percent)',
+            'already_small' => 'đã được nén tốt, giữ nguyên ảnh gốc',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Đổi kích thước ảnh',
+        'title' => 'Đổi kích thước ảnh online - Thay đổi chiều rộng & chiều cao theo pixel',
+        'description' => 'Đổi kích thước ảnh JPG, PNG hoặc WebP theo chiều rộng và chiều cao chính xác bằng pixel, có thể giữ nguyên tỷ lệ. Chạy ngay trong trình duyệt của bạn.',
+        'faq' => [
+            [
+                'question' => 'Làm sao để giữ nguyên tỷ lệ?',
+                'answer' => 'Chỉ nhập chiều rộng hoặc chỉ nhập chiều cao và để ô còn lại bằng 0. Giá trị đó sẽ được tính tự động. Nếu nhập cả hai và chọn Giữ nguyên tỷ lệ, ảnh sẽ vừa khít trong kích thước đó.',
+            ],
+            [
+                'question' => 'Tôi có thể phóng to ảnh không?',
+                'answer' => 'Có, tối đa 10.000 pixel mỗi cạnh. Phóng to không thể thêm chi tiết nên ảnh nhỏ sẽ trông mềm hơn.',
+            ],
+            [
+                'question' => 'Tôi sẽ nhận được định dạng nào?',
+                'answer' => 'Giống với ảnh gốc: JPG vẫn là JPG, PNG vẫn là PNG và WebP vẫn là WebP. Các định dạng khác, như GIF, sẽ được lưu thành PNG.',
+            ],
+            [
+                'question' => 'Ảnh của tôi có bị tải lên không?',
+                'answer' => 'Không. Ảnh được đổi kích thước ngay trong trình duyệt và không bao giờ rời khỏi thiết bị của bạn.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Trình duyệt của bạn không thể mở ảnh này. Hãy thử tệp PNG, JPG, GIF hoặc WebP',
+            'size_required' => 'Nhập chiều rộng, chiều cao hoặc cả hai',
+            'too_large' => 'Kết quả tối đa là :max pixel mỗi cạnh',
+            'original_size' => 'trước đây :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Chuyển đổi ảnh',
+        'title' => 'Chuyển đổi ảnh - Đổi PNG, JPG & WebP online',
+        'description' => 'Chuyển đổi ảnh giữa PNG, JPG và WebP ngay trong trình duyệt: WebP sang PNG, PNG sang JPG, JPG sang WebP và nhiều hơn nữa. Không tải ảnh lên máy chủ.',
+        'faq' => [
+            [
+                'question' => 'Tôi có thể chuyển đổi những định dạng nào?',
+                'answer' => 'Mọi ảnh mà trình duyệt của bạn mở được, gồm PNG, JPG, GIF, WebP, SVG, BMP và AVIF, sang PNG, JPG hoặc WebP.',
+            ],
+            [
+                'question' => 'Nền trong suốt sẽ ra sao?',
+                'answer' => 'PNG và WebP giữ được nền trong suốt. JPG không lưu được độ trong suốt nên các vùng trong suốt sẽ được tô bằng màu nền bạn chọn.',
+            ],
+            [
+                'question' => 'Chất lượng thay đổi điều gì?',
+                'answer' => 'Mức độ nén của JPG và WebP. Chất lượng thấp hơn cho tệp nhỏ hơn. PNG là định dạng không mất dữ liệu nên không áp dụng chất lượng.',
+            ],
+            [
+                'question' => 'Có hỗ trợ GIF động không?',
+                'answer' => 'Chỉ khung hình đầu tiên được chuyển đổi.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Trình duyệt của bạn không thể mở ảnh này. Hãy thử tệp PNG, JPG, GIF hoặc WebP',
+            'format_unsupported' => 'trình duyệt của bạn không thể lưu định dạng này, đã lưu dưới dạng PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Xoay & Lật Ảnh',
+        'title' => 'Xoay Ảnh Online - Xoay 90° & Lật Ảnh',
+        'description' => 'Xoay ảnh 90°, 180° hoặc 270° và lật ảnh theo chiều ngang hoặc chiều dọc để tạo ảnh phản chiếu. Chạy ngay trong trình duyệt của bạn, không có gì được tải lên.',
+        'faq' => [
+            [
+                'question' => 'Tại sao ảnh của tôi bị xoay ngang?',
+                'answer' => 'Điện thoại lưu hướng cầm máy tách biệt với bức ảnh, và một số ứng dụng bỏ qua thông tin này. Hãy xoay ảnh tại đây rồi tải xuống để khắc phục triệt để.',
+            ],
+            [
+                'question' => 'Làm thế nào để lật ảnh như trong gương?',
+                'answer' => 'Bật Lật ngang để đổi trái và phải, giống như soi gương. Lật dọc sẽ làm ảnh bị đảo ngược từ trên xuống dưới.',
+            ],
+            [
+                'question' => 'Xoay ảnh có làm giảm chất lượng không?',
+                'answer' => 'Ảnh PNG giữ nguyên từng điểm ảnh. Ảnh JPG và WebP được lưu lại với chất lượng cao, nên sự khác biệt rất khó nhận ra.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Trình duyệt của bạn không thể mở ảnh này. Hãy thử tệp PNG, JPG, GIF hoặc WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 sang ảnh',
         'title' => 'Giải mã Base64 sang ảnh trực tuyến',

@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Капитализација камате',
 
+    'quality' => 'Квалитет (%)',
+
+    'width' => 'Ширина (px)',
+
+    'height' => 'Висина (px)',
+
+    'fit' => 'Прилагођавање',
+
+    'rotate' => 'Ротирај',
+
+    'flip_horizontal' => 'Окрени хоризонтално',
+
+    'flip_vertical' => 'Окрени вертикално',
+
     'account' => 'Број рачуна',
 
     'amount' => 'Износ (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Квартално',
         'monthly' => 'Месечно',
         'daily' => 'Дневно',
+        'smart' => 'Паметно (JPG или WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Задржи пропорције',
+        'stretch' => 'Развуци до попуњавања',
+        'rotate_0' => 'Без ротације',
+        'rotate_90' => '90° у смеру казаљке на сату',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° suprotno od smera kazaljke na satu',
     ],
 ];

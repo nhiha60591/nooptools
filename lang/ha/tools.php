@@ -550,6 +550,116 @@ return [
         ],
     ],
 
+    'image-compressor' => [
+        'name' => 'Na\'urar Matse Hoto',
+        'title' => 'Matse Hotuna a Kan Layi - Rage Girman Fayil na JPG, PNG da WebP',
+        'description' => 'Rage girman hotunan JPG, PNG da WebP a cikin burauzarka. Zaɓi inganci ka ga yawan sararin da ka ajiye. Ba a ɗora komai zuwa intanet.',
+        'faq' => [
+            [
+                'question' => 'Ana ɗora hotona zuwa intanet?',
+                'answer' => 'A\'a. Ana matse hoton a cikin burauzarka kuma ba ya fita daga na\'urarka.',
+            ],
+            [
+                'question' => 'Menene Smart yake yi?',
+                'answer' => 'Yana barin hotunan JPG a matsayin JPG, sannan yana adana duk sauran, kamar hotunan allo na PNG da zane-zane, a matsayin WebP. WebP ya fi PNG ƙanƙanta sosai kuma yana riƙe da bayyanar baya (transparency).',
+            ],
+            [
+                'question' => 'Wane inganci zan yi amfani da shi?',
+                'answer' => '70–80% daidaitaccen zaɓi ne ga hotuna a gidan yanar gizo: fayil ɗin yana raguwa sosai kuma da wuya a ga bambanci. Ka sauka ƙasa don ƙananan hotuna (thumbnails), ka hau sama ga hotunan da mutane za su zuƙa (zoom).',
+            ],
+            [
+                'question' => 'Me ya sa hotona bai ƙanƙanta ba?',
+                'answer' => 'An riga an matse shi sosai. Idan sake matse shi ba zai ajiye sarari ba, za ka sami na asali.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzarka ba ta iya buɗe wannan hoton. Gwada fayil na PNG, JPG, GIF ko WebP',
+            'size_change' => 'ya kasance :from (:percent)',
+            'already_small' => 'an riga an matse shi sosai, an bar na asali',
+        ],
+    ],
+
+    'image-resizer' => [
+        'name' => 'Na\'urar Sauya Girman Hoto',
+        'title' => 'Sauya Girman Hotuna a Kan Layi - Canja Faɗi da Tsayi a Pixels',
+        'description' => 'Sauya girman hoton JPG, PNG ko WebP zuwa ainihin faɗi da tsayi a pixels, tare da riƙe daidaiton surarsa idan kana so. Yana aiki a burauzarka.',
+        'faq' => [
+            [
+                'question' => 'Ta yaya zan riƙe daidaiton sura?',
+                'answer' => 'Shigar da faɗi kawai ko tsayi kawai ka bar ɗayan a 0. Za a lissafa maka shi. Idan ka saita duka biyu kuma ka zaɓi Keep proportions, hoton zai shiga cikin wannan girman.',
+            ],
+            [
+                'question' => 'Zan iya ƙara girman hoto?',
+                'answer' => 'Eh, har zuwa pixels 10,000 a kowane gefe. Ƙara girma ba ya ƙara cikakken bayani, don haka ƙaramin hoto zai yi duhu-duhu.',
+            ],
+            [
+                'question' => 'Wane tsari zan samu?',
+                'answer' => 'Daidai da na hotonka: JPG ya zama JPG, PNG ya zama PNG, WebP kuma ya zama WebP. Sauran tsare-tsare, kamar GIF, ana adana su a matsayin PNG.',
+            ],
+            [
+                'question' => 'Ana ɗora hotona zuwa intanet?',
+                'answer' => 'A\'a. Ana sauya masa girma a cikin burauzarka kuma ba ya fita daga na\'urarka.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzarka ba ta iya buɗe wannan hoton. Gwada fayil na PNG, JPG, GIF ko WebP',
+            'size_required' => 'Shigar da faɗi, tsayi ko duka biyu',
+            'too_large' => 'Sakamakon ba zai wuce pixels :max a kowane gefe ba',
+            'original_size' => 'ya kasance :size',
+        ],
+    ],
+
+    'image-converter' => [
+        'name' => 'Na\'urar Canza Tsarin Hoto',
+        'title' => 'Na\'urar Canza Tsarin Hoto - Canza PNG, JPG da WebP a Kan Layi',
+        'description' => 'Canza hotuna tsakanin PNG, JPG da WebP a burauzarka: WebP zuwa PNG, PNG zuwa JPG, JPG zuwa WebP da ƙari. Ba a ɗora komai zuwa intanet.',
+        'faq' => [
+            [
+                'question' => 'Waɗanne tsare-tsare zan iya canzawa?',
+                'answer' => 'Kowane hoto da burauzarka za ta iya buɗewa, ciki har da PNG, JPG, GIF, WebP, SVG, BMP da AVIF, zuwa PNG, JPG ko WebP.',
+            ],
+            [
+                'question' => 'Me zai faru da bayyanar baya (transparency)?',
+                'answer' => 'PNG da WebP suna riƙe ta. JPG ba ya iya adana ta, don haka ana cika wuraren da launin bango da ka zaɓa.',
+            ],
+            [
+                'question' => 'Me Quality yake canzawa?',
+                'answer' => 'Yawan matse JPG da WebP. Ƙarancin inganci yana ba da ƙaramin fayil. PNG ba shi da asara (lossless), don haka inganci ba ya shafe shi.',
+            ],
+            [
+                'question' => 'Ana tallafawa GIF masu motsi?',
+                'answer' => 'Ana canza firam na farko kawai.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzarka ba zai iya buɗe wannan hoton ba. Gwada fayil na PNG, JPG, GIF ko WebP',
+            'format_unsupported' => 'burauzarka ba zai iya adana wannan tsari ba, an adana shi a matsayin PNG',
+        ],
+    ],
+
+    'image-rotator' => [
+        'name' => 'Juya & Jujjuya Hoto',
+        'title' => 'Juya Hoto a Intanet - Juya Hoto 90° & Jujjuya Hotuna',
+        'description' => 'Juya hoto 90°, 180° ko 270° sannan ka jujjuya shi a kwance ko a tsaye don yin kamar madubi. Yana aiki a cikin burauzarka, ba a ɗora komai ba.',
+        'faq' => [
+            [
+                'question' => 'Me yasa hotona yake a gefe?',
+                'answer' => 'Wayoyi suna adana yadda aka riƙe su daban da hoton, kuma wasu manhajoji ba sa kula da hakan. Juya hoton nan ka sauke shi don gyara shi har abada.',
+            ],
+            [
+                'question' => 'Yaya zan yi hoton madubi?',
+                'answer' => 'Kunna Jujjuya a kwance don musanya hagu da dama, kamar a madubi. Jujjuya a tsaye yana juya shi sama ƙasa.',
+            ],
+            [
+                'question' => 'Shin juyawa yana rage inganci?',
+                'answer' => 'Hotunan PNG suna riƙe kowane pixel. Ana sake adana JPG da WebP da inganci mai yawa, don haka bambancin yana da wuyar gani sosai.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Burauzarka ba zai iya buɗe wannan hoton ba. Gwada fayil na PNG, JPG, GIF ko WebP',
+        ],
+    ],
+
     'base64-to-image' => [
         'name' => 'Base64 zuwa Hoto',
         'title' => 'Mai Dakile Base64 zuwa Hoto a Intanet',

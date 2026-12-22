@@ -148,6 +148,14 @@ it('shows the loan term field for the chosen unit and its worked example as whol
         ->assertDontSee('5.00');
 });
 
+it('edits an image in the browser and shows the result as an image', function (string $slug) {
+    $this->get("/en/{$slug}")
+        ->assertOk()
+        ->assertSee('accept="image/*"', escape: false)
+        ->assertSee('alt="Preview"', escape: false)
+        ->assertSee('Runs in your browser. Your data is never sent to our servers.');
+})->with(['image-compressor', 'image-resizer', 'image-converter', 'image-rotator']);
+
 it('shows 2FA codes as cards with a countdown instead of an output text area', function () {
     $this->get('/en/2fa-code-generator')
         ->assertOk()

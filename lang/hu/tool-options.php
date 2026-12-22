@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Kamatoztatás',
 
+    'quality' => 'Minőség (%)',
+
+    'width' => 'Szélesség (px)',
+
+    'height' => 'Magasság (px)',
+
+    'fit' => 'Illesztés',
+
+    'rotate' => 'Forgatás',
+
+    'flip_horizontal' => 'Vízszintes tükrözés',
+
+    'flip_vertical' => 'Függőleges tükrözés',
+
     'account' => 'Számlaszám',
 
     'amount' => 'Összeg (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Negyedévente',
         'monthly' => 'Havonta',
         'daily' => 'Naponta',
+        'smart' => 'Automatikus (JPG vagy WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Arányok megtartása',
+        'stretch' => 'Nyújtás a kitöltéshez',
+        'rotate_0' => 'Nincs forgatás',
+        'rotate_90' => '90° az óramutató járásával megegyező irányban',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° az óramutató járásával ellentétes irányban',
     ],
 ];

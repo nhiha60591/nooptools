@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Urejeshaji wa riba (compounding)',
 
+    'quality' => 'Ubora (%)',
+
+    'width' => 'Upana (px)',
+
+    'height' => 'Urefu (px)',
+
+    'fit' => 'Kutosha',
+
+    'rotate' => 'Zungusha',
+
+    'flip_horizontal' => 'Geuza kwa mlalo',
+
+    'flip_vertical' => 'Geuza kwa wima',
+
     'account' => 'Nambari ya akaunti',
 
     'amount' => 'Kiasi (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Kila robo mwaka',
         'monthly' => 'Kila mwezi',
         'daily' => 'Kila siku',
+        'smart' => 'Kiotomatiki (JPG au WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Hifadhi uwiano',
+        'stretch' => 'Nyoosha kujaza',
+        'rotate_0' => 'Bila kuzungusha',
+        'rotate_90' => 'Digrii 90 kuelekea saa',
+        'rotate_180' => '180°',
+        'rotate_270' => 'Digrii 90 kinyume cha saa',
     ],
 ];

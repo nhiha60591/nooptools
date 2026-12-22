@@ -139,6 +139,20 @@ return [
 
     'compounding' => '복리 계산 주기',
 
+    'quality' => '품질 (%)',
+
+    'width' => '너비 (px)',
+
+    'height' => '높이 (px)',
+
+    'fit' => '맞춤',
+
+    'rotate' => '회전',
+
+    'flip_horizontal' => '좌우 반전',
+
+    'flip_vertical' => '상하 반전',
+
     'account' => '계좌번호',
 
     'amount' => '금액(VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => '분기별',
         'monthly' => '매월',
         'daily' => '매일',
+        'smart' => '스마트 (JPG 또는 WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => '비율 유지',
+        'stretch' => '꽉 채우도록 늘이기',
+        'rotate_0' => '회전 없음',
+        'rotate_90' => '시계 방향 90°',
+        'rotate_180' => '180°',
+        'rotate_270' => '반시계 방향 90°',
     ],
 ];

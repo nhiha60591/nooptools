@@ -139,6 +139,20 @@ return [
 
     'compounding' => 'Capitalisation',
 
+    'quality' => 'Qualité (%)',
+
+    'width' => 'Largeur (px)',
+
+    'height' => 'Hauteur (px)',
+
+    'fit' => 'Ajustement',
+
+    'rotate' => 'Rotation',
+
+    'flip_horizontal' => 'Retourner horizontalement',
+
+    'flip_vertical' => 'Retourner verticalement',
+
     'account' => 'Numéro de compte',
 
     'amount' => 'Montant (VND)',
@@ -400,5 +414,14 @@ return [
         'quarterly' => 'Trimestrielle',
         'monthly' => 'Mensuelle',
         'daily' => 'Quotidienne',
+        'smart' => 'Intelligent (JPG ou WebP)',
+        'jpeg' => 'JPG',
+        'webp' => 'WebP',
+        'keep_ratio' => 'Conserver les proportions',
+        'stretch' => 'Étirer pour remplir',
+        'rotate_0' => 'Aucune rotation',
+        'rotate_90' => '90° dans le sens horaire',
+        'rotate_180' => '180°',
+        'rotate_270' => '90° dans le sens antihoraire',
     ],
 ];
