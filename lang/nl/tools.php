@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Geïnvesteerd bedrag',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtuele piano',
+        'title' => 'Virtuele piano - Speel online piano met je toetsenbord',
+        'description' => 'Speel piano in je browser met muis, touchscreen, computertoetsenbord of MIDI-keyboard en zie de naam van elke noot en elk akkoord dat je speelt.',
+        'faq' => [
+            [
+                'question' => 'Met welke toetsen van mijn computer speel ik piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L en ; spelen de witte toetsen en W, E, T, Y, U, O en P spelen de zwarte toetsen. Met Z en X ga je een octaaf omlaag en omhoog.',
+            ],
+            [
+                'question' => 'Waarom klinken sommige akkoorden niet vanaf mijn computertoetsenbord?',
+                'answer' => 'Veel computertoetsenborden kunnen bepaalde combinaties van drie of meer toetsen tegelijk niet doorgeven. Met aanraking of een MIDI-keyboard heb je die beperking niet.',
+            ],
+            [
+                'question' => 'Kan ik een echte digitale piano aansluiten?',
+                'answer' => 'Ja, als die USB- of Bluetooth-MIDI heeft en je browser Web MIDI ondersteunt, zoals Chrome, Edge en Firefox. De verbindingsknop is verborgen als je browser dit niet ondersteunt.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotoetsenbord',
+            'playing' => 'Je speelt',
+            'octave' => 'Computertoetsen beginnen bij',
+            'octave_down' => 'Een octaaf omlaag',
+            'octave_up' => 'Een octaaf omhoog',
+            'connect_midi' => 'MIDI-keyboard verbinden',
+            'midi_connected' => 'Verbonden: :name',
+            'midi_none' => 'Geen MIDI-keyboard gevonden. Sluit er een aan en het maakt vanzelf verbinding.',
+            'midi_denied' => 'De browser heeft MIDI-toegang geblokkeerd. Sta dit toe in de sitevoorkeuren en probeer het opnieuw.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Pianoakkoorden zoeken',
+        'title' => 'Pianoakkoorden zoeken - Akkoorden, noten en omkeringen',
+        'description' => 'Zie uit welke pianotoetsen een akkoord bestaat. Kies een grondtoon, een akkoordsoort en een omkering voor de noten, het akkoordsymbool en het geluid.',
+        'faq' => [
+            [
+                'question' => 'Wat is een omkering?',
+                'answer' => 'Hetzelfde akkoord met een andere noot onderaan. C majeur is C–E–G in grondligging, E–G–C in eerste omkering en G–C–E in tweede omkering.',
+            ],
+            [
+                'question' => 'Wat betekent de schuine streep in C/E?',
+                'answer' => 'De letter na de schuine streep is de laagste noot. C/E is een C-majeurakkoord met E onderaan, dus de eerste omkering.',
+            ],
+            [
+                'question' => 'Waarom heet een zwarte toets in het ene akkoord D♭ en in het andere C♯?',
+                'answer' => 'Het is dezelfde toets. De naam hangt af van het akkoord, omdat elke akkoordnoot een eigen letter gebruikt. De zoeker kiest de naam van de grondtoon met de minste kruisen en mollen.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotoetsenbord',
+            'inversion_missing' => 'Dit akkoord heeft hier geen derde omkering, dus de tweede omkering wordt getoond.',
+            'play_chord' => 'Akkoord spelen',
+            'play_notes' => 'Noot voor noot',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Pianoschalen zoeken',
+        'title' => 'Pianoschalen zoeken - Toonladders, noten en vingerzetting',
+        'description' => 'Zie de toetsen, noten en vingernummers van majeur-, mineur-, pentatonische, blues- en modale toonladders op de piano en hoor ze afspelen.',
+        'faq' => [
+            [
+                'question' => 'Wat betekenen de vingernummers?',
+                'answer' => 'Met beide handen tel je vanaf de duim: 1 is de duim, 2 de wijsvinger, 3 de middelvinger, 4 de ringvinger en 5 de pink.',
+            ],
+            [
+                'question' => 'Is dit de enige juiste vingerzetting?',
+                'answer' => 'Nee. Het is een veelgebruikte vingerzetting voor één octaaf omhoog; speel haar omgekeerd om omlaag te gaan. Docenten en boeken verschillen bij sommige toonladders en bij langere runs verandert de vinger op de hoogste noot.',
+            ],
+            [
+                'question' => 'Wat is het verschil tussen de mineurtoonladders?',
+                'answer' => 'Natuurlijk mineur gebruikt de noten van de voortekening. Harmonisch mineur verhoogt de 7e noot. Melodisch mineur verhoogt de 6e en 7e noot; traditioneel wordt die omhoog zo gespeeld en omlaag als natuurlijk mineur. Hier wordt hij beide kanten op hetzelfde gespeeld.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotoetsenbord',
+            'notes' => 'Noten',
+            'degrees' => 'Trappen',
+            'finger_numbers' => '1 is de duim en 5 is de pink.',
+            'no_fingering' => 'Vingerzetting wordt getoond voor de majeur-, natuurlijke mineur- en harmonische mineurtoonladder.',
+            'play_scale' => 'Toonladder afspelen',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Pianonoten-trainer',
+        'title' => 'Pianonoten-trainer - Oefen met het lezen van bladmuziek',
+        'description' => 'Leer pianonoten lezen. Bekijk een noot in de G- of F-sleutel, druk op de juiste toets en houd je nauwkeurigheid en reeks bij.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt de score geteld?',
+                'answer' => 'Alleen je eerste poging bij elke noot telt mee. Een hint gebruiken telt als een fout en een noot overslaan verandert de score niet.',
+            ],
+            [
+                'question' => 'Maakt het octaaf uit?',
+                'answer' => 'Ja. Elke plek op het notenbalk is precies één toets, dus de juiste letter in een ander octaaf wordt fout gerekend. Elke C op het toetsenbord heeft een label, zodat je makkelijker je weg vindt.',
+            ],
+            [
+                'question' => 'Kan ik antwoorden op mijn eigen piano?',
+                'answer' => 'Ja, met een digitale piano die via MIDI is aangesloten, in een browser die dit ondersteunt, zoals Chrome, Edge of Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotoetsenbord',
+            'staff' => 'Notenbalk met één noot om te lezen',
+            'prompt' => 'Welke toets is deze noot?',
+            'correct_answer' => 'Goed, het is :note',
+            'wrong_answer' => 'Dat was :note. Probeer het opnieuw.',
+            'score' => 'Eerste poging',
+            'accuracy' => 'Nauwkeurigheid',
+            'streak' => 'Reeks',
+            'best_streak' => 'Beste reeks',
+            'hint' => 'Toets tonen',
+            'skip' => 'Overslaan',
+            'reset' => 'Opnieuw beginnen',
+            'connect_midi' => 'MIDI-keyboard verbinden',
+            'midi_connected' => 'Verbonden: :name',
+            'midi_none' => 'Geen MIDI-keyboard gevonden. Sluit er een aan en het maakt automatisch verbinding.',
+            'midi_denied' => 'De browser heeft MIDI-toegang geblokkeerd. Sta het toe in de site-instellingen en probeer het opnieuw.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronoom',
+        'title' => 'Online metronoom - Gratis BPM-klik met tap-tempo',
+        'description' => 'Houd een vast tempo aan met een online metronoom van 30 tot 250 BPM, met een geaccentueerde eerste tel, onderverdelingen en tap-tempo.',
+        'faq' => [
+            [
+                'question' => 'Wat betekent BPM?',
+                'answer' => 'Beats per minute, oftewel slagen per minuut. Bij 60 BPM is er elke seconde één tel en bij 120 BPM twee.',
+            ],
+            [
+                'question' => 'Hoe vind ik het tempo van een nummer?',
+                'answer' => 'Druk op Tap bij elke tel. Na een paar tikken toont de metronoom het gemiddelde tempo. Wacht twee seconden om opnieuw te beginnen.',
+            ],
+            [
+                'question' => 'Op welk tempo moet ik oefenen?',
+                'answer' => 'Begin op een snelheid waarbij je geen fouten maakt, ook al voelt dat langzaam. Verhoog het met 2 tot 5 BPM zodra je de passage meerdere keren achter elkaar foutloos kunt spelen.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM langzamer',
+            'faster' => '1 BPM sneller',
+            'start' => 'Start',
+            'stop' => 'Stop',
+            'tap' => 'Tempo tikken',
+        ],
+    ],
 ];

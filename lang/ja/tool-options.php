@@ -163,6 +163,30 @@ return [
 
     'tolerance' => '色の許容範囲',
 
+    'show_names' => '音名',
+
+    'show_keys' => 'パソコンのキー',
+
+    'sustain' => 'サステイン',
+
+    'root' => 'ルート',
+
+    'chord' => 'コード',
+
+    'inversion' => '転回形',
+
+    'scale' => 'スケール',
+
+    'hand' => '手',
+
+    'clef' => '音部記号',
+
+    'accidentals' => 'シャープとフラット',
+
+    'beats' => '1小節の拍数',
+
+    'subdivision' => 'クリック',
+
     'choices' => [
         'ai' => 'AI(写真)',
         'solid' => '単色背景(ロゴ)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '時計回りに90°',
         'rotate_180' => '180°',
         'rotate_270' => '反時計回りに90°',
+        'chord_major' => 'メジャー',
+        'chord_minor' => 'マイナー',
+        'chord_diminished' => 'ディミニッシュ',
+        'chord_augmented' => 'オーギュメント',
+        'chord_sus2' => 'サスペンデッド2nd(sus2)',
+        'chord_sus4' => 'サスペンデッド4th(sus4)',
+        'chord_dominant7' => 'ドミナント7th',
+        'chord_major7' => 'メジャー7th',
+        'chord_minor7' => 'マイナー7th',
+        'chord_half_diminished7' => 'ハーフディミニッシュ7th',
+        'chord_diminished7' => 'ディミニッシュ7th',
+        'chord_major6' => 'メジャー6th',
+        'chord_minor6' => 'マイナー6th',
+        'chord_add9' => 'アド9th(add9)',
+        'root_position' => '基本形',
+        'first_inversion' => '第1転回形',
+        'second_inversion' => '第2転回形',
+        'third_inversion' => '第3転回形',
+        'scale_major' => 'メジャー',
+        'scale_natural_minor' => 'ナチュラルマイナー',
+        'scale_harmonic_minor' => 'ハーモニックマイナー',
+        'scale_melodic_minor' => 'メロディックマイナー',
+        'scale_major_pentatonic' => 'メジャーペンタトニック',
+        'scale_minor_pentatonic' => 'マイナーペンタトニック',
+        'scale_blues' => 'ブルース',
+        'scale_dorian' => 'ドリアン',
+        'scale_mixolydian' => 'ミクソリディアン',
+        'right_hand' => '右手',
+        'left_hand' => '左手',
+        'treble' => 'ト音記号',
+        'bass' => 'ヘ音記号',
+        'both_clefs' => 'ト音記号とヘ音記号',
+        'quarter_notes' => '毎拍',
+        'eighth_notes' => '1拍に2つ',
+        'triplets' => '1拍に3つ(3連符)',
+        'sixteenth_notes' => '1拍に4つ',
     ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'ಬಣ್ಣ ಸಹಿಷ್ಣುತೆ',
 
+    'show_names' => 'ಸ್ವರಗಳ ಹೆಸರುಗಳು',
+
+    'show_keys' => 'ಕಂಪ್ಯೂಟರ್ ಕೀಲಿಗಳು',
+
+    'sustain' => 'ಸಸ್ಟೇನ್',
+
+    'root' => 'ಮೂಲ ಸ್ವರ',
+
+    'chord' => 'ಸ್ವರಮೇಳ (ಕಾರ್ಡ್)',
+
+    'inversion' => 'ಇನ್ವರ್ಶನ್',
+
+    'scale' => 'ಸ್ವರಶ್ರೇಣಿ (ಸ್ಕೇಲ್)',
+
+    'hand' => 'ಕೈ',
+
+    'clef' => 'ಕ್ಲೆಫ್',
+
+    'accidentals' => 'ಶಾರ್ಪ್ ಮತ್ತು ಫ್ಲ್ಯಾಟ್',
+
+    'beats' => 'ಪ್ರತಿ ಬಾರ್‌ಗೆ ಬೀಟ್‌ಗಳು',
+
+    'subdivision' => 'ಕ್ಲಿಕ್‌ಗಳು',
+
     'choices' => [
         'ai' => 'AI (ಫೋಟೋಗಳು)',
         'solid' => 'ಘನ ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ (ಲೋಗೋಗಳು)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ಗಡಿಯಾರ ದಿಕ್ಕಿನಲ್ಲಿ',
         'rotate_180' => '180°',
         'rotate_270' => '90° ಗಡಿಯಾರದ ವಿರುದ್ಧ ದಿಕ್ಕಿನಲ್ಲಿ',
+        'chord_major' => 'ಮೇಜರ್',
+        'chord_minor' => 'ಮೈನರ್',
+        'chord_diminished' => 'ಡಿಮಿನಿಶ್ಡ್',
+        'chord_augmented' => 'ಆಗ್ಮೆಂಟೆಡ್',
+        'chord_sus2' => 'ಸಸ್ಪೆಂಡೆಡ್ 2ನೇ (sus2)',
+        'chord_sus4' => 'ಸಸ್ಪೆಂಡೆಡ್ 4ನೇ (sus4)',
+        'chord_dominant7' => 'ಡಾಮಿನೆಂಟ್ 7ನೇ',
+        'chord_major7' => 'ಮೇಜರ್ 7ನೇ',
+        'chord_minor7' => 'ಮೈನರ್ 7ನೇ',
+        'chord_half_diminished7' => 'ಹಾಫ್-ಡಿಮಿನಿಶ್ಡ್ 7ನೇ',
+        'chord_diminished7' => 'ಡಿಮಿನಿಶ್ಡ್ 7ನೇ',
+        'chord_major6' => 'ಮೇಜರ್ 6ನೇ',
+        'chord_minor6' => 'ಮೈನರ್ 6ನೇ',
+        'chord_add9' => 'ಆ್ಯಡೆಡ್ 9ನೇ (add9)',
+        'root_position' => 'ಮೂಲ ಸ್ಥಾನ',
+        'first_inversion' => '1ನೇ ಇನ್ವರ್ಶನ್',
+        'second_inversion' => '2ನೇ ಇನ್ವರ್ಶನ್',
+        'third_inversion' => '3ನೇ ಇನ್ವರ್ಶನ್',
+        'scale_major' => 'ಮೇಜರ್',
+        'scale_natural_minor' => 'ನ್ಯಾಚುರಲ್ ಮೈನರ್',
+        'scale_harmonic_minor' => 'ಹಾರ್ಮೋನಿಕ್ ಮೈನರ್',
+        'scale_melodic_minor' => 'ಮೆಲೋಡಿಕ್ ಮೈನರ್',
+        'scale_major_pentatonic' => 'ಮೇಜರ್ ಪೆಂಟಾಟೋನಿಕ್',
+        'scale_minor_pentatonic' => 'ಮೈನರ್ ಪೆಂಟಾಟೋನಿಕ್',
+        'scale_blues' => 'ಬ್ಲೂಸ್',
+        'scale_dorian' => 'ಡೋರಿಯನ್',
+        'scale_mixolydian' => 'ಮಿಕ್ಸೊಲಿಡಿಯನ್',
+        'right_hand' => 'ಬಲಗೈ',
+        'left_hand' => 'ಎಡಗೈ',
+        'treble' => 'ಟ್ರೆಬಲ್',
+        'bass' => 'ಬಾಸ್',
+        'both_clefs' => 'ಟ್ರೆಬಲ್ ಮತ್ತು ಬಾಸ್',
+        'quarter_notes' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ',
+        'eighth_notes' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 2',
+        'triplets' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 3 (ಟ್ರಿಪ್ಲೆಟ್‌ಗಳು)',
+        'sixteenth_notes' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 4',
     ],
 ];

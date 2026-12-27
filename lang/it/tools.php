@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Importo investito',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Pianoforte virtuale',
+        'title' => 'Pianoforte virtuale - Suona il piano online con la tastiera del computer',
+        'description' => 'Suona il pianoforte nel browser con il mouse, il touch, la tastiera del computer o una tastiera MIDI e guarda il nome di ogni nota e accordo che suoni.',
+        'faq' => [
+            [
+                'question' => 'Quali tasti del computer suonano il pianoforte?',
+                'answer' => 'A, S, D, F, G, H, J, K, L e ; suonano i tasti bianchi, mentre W, E, T, Y, U, O e P suonano i tasti neri. Z e X abbassano e alzano di un\'ottava.',
+            ],
+            [
+                'question' => 'Perché alcuni accordi non suonano con la tastiera del computer?',
+                'answer' => 'Molte tastiere di computer non riescono a rilevare alcune combinazioni di tre o più tasti premuti insieme. Con il touch o con una tastiera MIDI non c\'è questo limite.',
+            ],
+            [
+                'question' => 'Posso collegare un vero pianoforte digitale?',
+                'answer' => 'Sì, se ha il MIDI via USB o Bluetooth e il tuo browser supporta Web MIDI, come Chrome, Edge e Firefox. Il pulsante di connessione è nascosto se il browser non lo supporta.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Tastiera del pianoforte',
+            'playing' => 'Stai suonando',
+            'octave' => 'I tasti del computer iniziano da',
+            'octave_down' => 'Un\'ottava più in basso',
+            'octave_up' => 'Un\'ottava più in alto',
+            'connect_midi' => 'Collega tastiera MIDI',
+            'midi_connected' => 'Connesso: :name',
+            'midi_none' => 'Nessuna tastiera MIDI trovata. Collegane una e si connetterà da sola.',
+            'midi_denied' => 'Il browser ha bloccato l\'accesso al MIDI. Consentilo nelle impostazioni del sito e riprova.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Trova accordi per pianoforte',
+        'title' => 'Trova accordi per pianoforte - Accordi, note e rivolti',
+        'description' => 'Scopri quali tasti del pianoforte formano qualsiasi accordo. Scegli una fondamentale, un tipo di accordo e un rivolto per ottenere le note, la sigla dell\'accordo e il suono.',
+        'faq' => [
+            [
+                'question' => 'Che cos\'è un rivolto?',
+                'answer' => 'Lo stesso accordo con una nota diversa al basso. Do maggiore è DO–MI–SOL in stato fondamentale, MI–SOL–DO nel primo rivolto e SOL–DO–MI nel secondo rivolto.',
+            ],
+            [
+                'question' => 'Che cosa significa la barra in C/E?',
+                'answer' => 'La lettera dopo la barra è la nota più bassa. C/E è un accordo di Do maggiore con MI al basso, cioè il suo primo rivolto.',
+            ],
+            [
+                'question' => 'Perché un tasto nero si chiama D♭ in un accordo e C♯ in un altro?',
+                'answer' => 'È lo stesso tasto. Il nome dipende dall\'accordo, perché ogni nota dell\'accordo usa la propria lettera. Lo strumento sceglie il nome della fondamentale che richiede meno diesis e bemolle.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Tastiera del pianoforte',
+            'inversion_missing' => 'Qui questo accordo non ha il terzo rivolto, quindi viene mostrato il secondo rivolto.',
+            'play_chord' => 'Suona l\'accordo',
+            'play_notes' => 'Una nota alla volta',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Trova scale per pianoforte',
+        'title' => 'Trova scale per pianoforte - Scale, note e diteggiatura',
+        'description' => 'Scopri i tasti, le note e i numeri delle dita delle scale maggiori, minori, pentatoniche, blues e modali sul pianoforte, e ascolta ciascuna scala suonata.',
+        'faq' => [
+            [
+                'question' => 'Che cosa significano i numeri delle dita?',
+                'answer' => 'In entrambe le mani si conta a partire dal pollice: 1 è il pollice, 2 l\'indice, 3 il medio, 4 l\'anulare e 5 il mignolo.',
+            ],
+            [
+                'question' => 'Questa è l\'unica diteggiatura corretta?',
+                'answer' => 'No. È una diteggiatura molto insegnata per un\'ottava in salita; per scendere suonala al contrario. Insegnanti e libri differiscono su alcune scale, e nei passaggi più lunghi cambia il dito sull\'ultima nota.',
+            ],
+            [
+                'question' => 'Qual è la differenza tra le scale minori?',
+                'answer' => 'La minore naturale usa le note della sua armatura di chiave. La minore armonica alza la settima nota. La minore melodica alza la sesta e la settima; tradizionalmente si suona così in salita e come minore naturale in discesa. Qui viene suonata allo stesso modo in entrambe le direzioni.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Tastiera del pianoforte',
+            'notes' => 'Note',
+            'degrees' => 'Gradi',
+            'finger_numbers' => '1 è il pollice e 5 è il mignolo.',
+            'no_fingering' => 'La diteggiatura è mostrata per le scale maggiore, minore naturale e minore armonica.',
+            'play_scale' => 'Riproduci la scala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Allenatore di note per pianoforte',
+        'title' => 'Allenatore di note per pianoforte - Esercitati a leggere la musica',
+        'description' => 'Impara a leggere le note del pianoforte. Guarda una nota sul pentagramma in chiave di violino o di basso, premi il tasto corrispondente e tieni traccia di precisione e serie.',
+        'faq' => [
+            [
+                'question' => 'Come viene calcolato il punteggio?',
+                'answer' => 'Conta solo il primo tentativo per ogni nota. Usare un suggerimento conta come errore, mentre saltare una nota non modifica il punteggio.',
+            ],
+            [
+                'question' => 'L\'ottava è importante?',
+                'answer' => 'Sì. Ogni posizione sul pentagramma corrisponde a un tasto preciso, quindi la lettera giusta in un\'altra ottava viene considerata sbagliata. Ogni Do sulla tastiera è indicato per aiutarti a orientarti.',
+            ],
+            [
+                'question' => 'Posso rispondere con il mio pianoforte?',
+                'answer' => 'Sì, con un pianoforte digitale collegato via MIDI in un browser che lo supporta, come Chrome, Edge o Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Tastiera del pianoforte',
+            'staff' => 'Pentagramma con una nota da leggere',
+            'prompt' => 'Quale tasto corrisponde a questa nota?',
+            'correct_answer' => 'Corretto, è :note',
+            'wrong_answer' => 'Era :note. Riprova.',
+            'score' => 'Primo tentativo',
+            'accuracy' => 'Precisione',
+            'streak' => 'Serie',
+            'best_streak' => 'Serie migliore',
+            'hint' => 'Mostra il tasto',
+            'skip' => 'Salta',
+            'reset' => 'Ricomincia',
+            'connect_midi' => 'Collega tastiera MIDI',
+            'midi_connected' => 'Connesso: :name',
+            'midi_none' => 'Nessuna tastiera MIDI trovata. Collegane una e si connetterà da sola.',
+            'midi_denied' => 'Il browser ha bloccato l\'accesso al MIDI. Consentilo nelle impostazioni del sito e riprova.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronomo',
+        'title' => 'Metronomo online - Click BPM gratuito con Tap Tempo',
+        'description' => 'Mantieni un tempo costante con un metronomo online da 30 a 250 BPM, con primo movimento accentato, suddivisioni e tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Che cosa significa BPM?',
+                'answer' => 'Battiti al minuto. A 60 BPM c\'è un battito ogni secondo, a 120 BPM ce ne sono due.',
+            ],
+            [
+                'question' => 'Come trovo il tempo di un brano?',
+                'answer' => 'Premi Tap a ogni battito. Dopo qualche tocco il metronomo mostra il tempo medio. Aspetta due secondi per ricominciare.',
+            ],
+            [
+                'question' => 'A quale tempo dovrei esercitarmi?',
+                'answer' => 'Parti da una velocità alla quale non sbagli, anche se ti sembra lenta. Aumentala di 2-5 BPM quando riesci a suonare il passaggio in modo pulito più volte di seguito.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM più lento',
+            'faster' => '1 BPM più veloce',
+            'start' => 'Avvia',
+            'stop' => 'Ferma',
+            'tap' => 'Tap tempo',
+        ],
+    ],
 ];

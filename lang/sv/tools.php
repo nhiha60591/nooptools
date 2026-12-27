@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Investerat belopp',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtuellt piano',
+        'title' => 'Virtuellt piano – spela piano online med tangentbordet',
+        'description' => 'Spela piano i webbläsaren med mus, touch, datorns tangentbord eller MIDI-keyboard, och se namnet på varje ton och ackord du spelar.',
+        'faq' => [
+            [
+                'question' => 'Vilka tangenter på datorn spelar piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L och ; spelar vita tangenter, och W, E, T, Y, U, O och P spelar svarta tangenter. Z och X flyttar en oktav ner och upp.',
+            ],
+            [
+                'question' => 'Varför hörs vissa ackord inte från datorns tangentbord?',
+                'answer' => 'Många tangentbord kan inte registrera vissa kombinationer av tre eller fler tangenter samtidigt. Touch eller ett MIDI-keyboard har ingen sådan begränsning.',
+            ],
+            [
+                'question' => 'Kan jag ansluta ett riktigt digitalpiano?',
+                'answer' => 'Ja, om det har USB- eller Bluetooth-MIDI och webbläsaren stöder Web MIDI, vilket Chrome, Edge och Firefox gör. Anslutningsknappen döljs om webbläsaren inte stöder det.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotangentbord',
+            'playing' => 'Du spelar',
+            'octave' => 'Datorns tangenter börjar på',
+            'octave_down' => 'En oktav ner',
+            'octave_up' => 'En oktav upp',
+            'connect_midi' => 'Anslut MIDI-keyboard',
+            'midi_connected' => 'Ansluten: :name',
+            'midi_none' => 'Inget MIDI-keyboard hittades. Anslut ett så ansluts det automatiskt.',
+            'midi_denied' => 'Webbläsaren blockerade MIDI-åtkomst. Tillåt det i webbplatsinställningarna och försök igen.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Pianoackord',
+        'title' => 'Pianoackord – ackord, toner och omvändningar',
+        'description' => 'Se vilka pianotangenter som ingår i ett ackord. Välj grundton, ackordtyp och omvändning för att få tonerna, ackordsymbolen och ljudet.',
+        'faq' => [
+            [
+                'question' => 'Vad är en omvändning?',
+                'answer' => 'Samma ackord med en annan ton underst. C-dur är C–E–G i grundläge, E–G–C i första omvändningen och G–C–E i andra omvändningen.',
+            ],
+            [
+                'question' => 'Vad betyder snedstrecket i C/E?',
+                'answer' => 'Bokstaven efter snedstrecket är den lägsta tonen. C/E är ett C-durackord med E underst, alltså första omvändningen.',
+            ],
+            [
+                'question' => 'Varför heter en svart tangent Db i ett ackord och C♯ i ett annat?',
+                'answer' => 'Det är samma tangent. Namnet beror på ackordet, eftersom varje ton i ackordet har sin egen bokstav. Verktyget väljer det grundtonsnamn som kräver färst kors och b.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianotangentbord',
+            'inversion_missing' => 'Det här ackordet har ingen tredje omvändning här, så andra omvändningen visas.',
+            'play_chord' => 'Spela ackord',
+            'play_notes' => 'En ton i taget',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Pianoskalor',
+        'title' => 'Pianoskalor – skalor, toner och fingersättning',
+        'description' => 'Se tangenter, toner och fingersiffror för dur-, moll-, pentatoniska, blues- och kyrkotonarter på piano, och lyssna på hur varje skala låter.',
+        'faq' => [
+            [
+                'question' => 'Vad betyder fingersiffrorna?',
+                'answer' => 'Båda händerna räknas från tummen: 1 är tummen, 2 pekfingret, 3 långfingret, 4 ringfingret och 5 lillfingret.',
+            ],
+            [
+                'question' => 'Är det här den enda rätta fingersättningen?',
+                'answer' => 'Nej. Det är en vanligt lärd fingersättning för en oktav uppåt; spela den baklänges för att gå ner. Lärare och böcker skiljer sig åt för vissa skalor, och längre löpningar ändrar fingret på översta tonen.',
+            ],
+            [
+                'question' => 'Vad är skillnaden mellan mollskalorna?',
+                'answer' => 'Naturlig moll använder tonerna i tonartens förtecken. Harmonisk moll höjer den sjunde tonen. Melodisk moll höjer den sjätte och sjunde; traditionellt spelas den så uppåt och som naturlig moll nedåt. Här spelas den likadant åt båda håll.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianoklaviatur',
+            'notes' => 'Toner',
+            'degrees' => 'Tonsteg',
+            'finger_numbers' => '1 är tummen och 5 är lillfingret.',
+            'no_fingering' => 'Fingersättning visas för durskalan, den naturliga mollskalan och den harmoniska mollskalan.',
+            'play_scale' => 'Spela skala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Pianotonträning',
+        'title' => 'Pianotonträning – öva på att läsa noter',
+        'description' => 'Lär dig läsa pianonoter. Se en not i G-nyckel eller F-nyckel, tryck på rätt tangent och följ din träffsäkerhet och din svit.',
+        'faq' => [
+            [
+                'question' => 'Hur räknas poängen?',
+                'answer' => 'Bara ditt första försök för varje not räknas. Att använda en ledtråd räknas som ett fel, och att hoppa över en not ändrar inte poängen.',
+            ],
+            [
+                'question' => 'Spelar oktaven roll?',
+                'answer' => 'Ja. Varje plats i notsystemet motsvarar exakt en tangent, så rätt tonnamn i en annan oktav räknas som fel. Varje C på klaviaturen är markerat så att du lättare hittar rätt.',
+            ],
+            [
+                'question' => 'Kan jag svara på mitt eget piano?',
+                'answer' => 'Ja, med ett digitalpiano som är anslutet via MIDI i en webbläsare som stöder det, till exempel Chrome, Edge eller Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianoklaviatur',
+            'staff' => 'Notsystem med en not att läsa',
+            'prompt' => 'Vilken tangent är den här noten?',
+            'correct_answer' => 'Rätt, det är :note',
+            'wrong_answer' => 'Det var :note. Försök igen.',
+            'score' => 'Första försöket',
+            'accuracy' => 'Träffsäkerhet',
+            'streak' => 'Svit',
+            'best_streak' => 'Bästa svit',
+            'hint' => 'Visa tangent',
+            'skip' => 'Hoppa över',
+            'reset' => 'Börja om',
+            'connect_midi' => 'Anslut MIDI-keyboard',
+            'midi_connected' => 'Ansluten: :name',
+            'midi_none' => 'Inget MIDI-keyboard hittades. Anslut ett så kopplas det upp automatiskt.',
+            'midi_denied' => 'Webbläsaren blockerade MIDI-åtkomst. Tillåt det i webbplatsens inställningar och försök igen.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Online-metronom – gratis BPM-klick med tap tempo',
+        'description' => 'Håll jämn takt med en online-metronom från 30 till 250 BPM, med betonad första taktslag, underdelningar och tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Vad betyder BPM?',
+                'answer' => 'Slag per minut (beats per minute). Vid 60 BPM kommer ett slag varje sekund och vid 120 BPM två.',
+            ],
+            [
+                'question' => 'Hur tar jag reda på tempot i en låt?',
+                'answer' => 'Tryck på Tap på varje taktslag. Efter några tryck visar metronomen medeltempot. Vänta två sekunder för att börja om.',
+            ],
+            [
+                'question' => 'Vilket tempo ska jag öva i?',
+                'answer' => 'Börja i en hastighet där du inte gör några misstag, även om den känns långsam. Öka med 2 till 5 BPM när du kan spela passagen rent flera gånger i rad.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM långsammare',
+            'faster' => '1 BPM snabbare',
+            'start' => 'Starta',
+            'stop' => 'Stoppa',
+            'tap' => 'Tappa tempo',
+        ],
+    ],
 ];

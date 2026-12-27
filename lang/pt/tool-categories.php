@@ -50,4 +50,9 @@ return [
         'name' => 'Calculadoras financeiras',
         'description' => 'Calcule parcelas de empréstimos e financiamentos, juros compostos, metas de poupança e retorno sobre o investimento.',
     ],
+
+    'music' => [
+        'name' => 'Ferramentas de música',
+        'description' => 'Aprenda piano: toque online, encontre acordes e escalas, pratique a leitura de notas e mantenha o ritmo.',
+    ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Tolérance de couleur',
 
+    'show_names' => 'Noms des notes',
+
+    'show_keys' => 'Touches de l\'ordinateur',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Fondamentale',
+
+    'chord' => 'Accord',
+
+    'inversion' => 'Renversement',
+
+    'scale' => 'Gamme',
+
+    'hand' => 'Main',
+
+    'clef' => 'Clé',
+
+    'accidentals' => 'Dièses et bémols',
+
+    'beats' => 'Temps par mesure',
+
+    'subdivision' => 'Clics',
+
     'choices' => [
         'ai' => 'IA (photos)',
         'solid' => 'Fond uni (logos)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° dans le sens horaire',
         'rotate_180' => '180°',
         'rotate_270' => '90° dans le sens antihoraire',
+        'chord_major' => 'Majeur',
+        'chord_minor' => 'Mineur',
+        'chord_diminished' => 'Diminué',
+        'chord_augmented' => 'Augmenté',
+        'chord_sus2' => 'Seconde suspendue (sus2)',
+        'chord_sus4' => 'Quarte suspendue (sus4)',
+        'chord_dominant7' => 'Septième de dominante',
+        'chord_major7' => 'Septième majeure',
+        'chord_minor7' => 'Septième mineure',
+        'chord_half_diminished7' => 'Septième semi-diminuée',
+        'chord_diminished7' => 'Septième diminuée',
+        'chord_major6' => 'Sixte majeure',
+        'chord_minor6' => 'Sixte mineure',
+        'chord_add9' => 'Neuvième ajoutée (add9)',
+        'root_position' => 'État fondamental',
+        'first_inversion' => '1er renversement',
+        'second_inversion' => '2e renversement',
+        'third_inversion' => '3e renversement',
+        'scale_major' => 'Majeure',
+        'scale_natural_minor' => 'Mineure naturelle',
+        'scale_harmonic_minor' => 'Mineure harmonique',
+        'scale_melodic_minor' => 'Mineure mélodique',
+        'scale_major_pentatonic' => 'Pentatonique majeure',
+        'scale_minor_pentatonic' => 'Pentatonique mineure',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorien',
+        'scale_mixolydian' => 'Mixolydien',
+        'right_hand' => 'Main droite',
+        'left_hand' => 'Main gauche',
+        'treble' => 'Clé de sol',
+        'bass' => 'Clé de fa',
+        'both_clefs' => 'Clé de sol et clé de fa',
+        'quarter_notes' => 'À chaque temps',
+        'eighth_notes' => '2 par temps',
+        'triplets' => '3 par temps (triolets)',
+        'sixteenth_notes' => '4 par temps',
     ],
 ];

@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Befektetett összeg',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtuális zongora',
+        'title' => 'Virtuális zongora - Játssz online zongorán a billentyűzeteddel',
+        'description' => 'Játssz zongorán a böngésződben egérrel, érintéssel, számítógépes billentyűzettel vagy MIDI-billentyűzettel, és nézd meg minden lejátszott hang és akkord nevét.',
+        'faq' => [
+            [
+                'question' => 'Mely számítógépes billentyűk szólaltatják meg a zongorát?',
+                'answer' => 'Az A, S, D, F, G, H, J, K, L és ; a fehér billentyűket, a W, E, T, Y, U, O és P a fekete billentyűket szólaltatja meg. A Z és az X egy oktávval lejjebb, illetve feljebb lép.',
+            ],
+            [
+                'question' => 'Miért nem szólal meg néhány akkord a számítógépes billentyűzetemen?',
+                'answer' => 'Sok számítógépes billentyűzet nem képes jelezni bizonyos három vagy több billentyű egyidejű lenyomását. Érintőképernyőn vagy MIDI-billentyűzeten nincs ilyen korlát.',
+            ],
+            [
+                'question' => 'Csatlakoztathatok valódi digitális zongorát?',
+                'answer' => 'Igen, ha van USB- vagy Bluetooth MIDI-kapcsolata, és a böngésződ támogatja a Web MIDI-t, mint a Chrome, az Edge és a Firefox. Ha a böngésző nem támogatja, a csatlakozás gomb rejtve marad.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Zongorabillentyűzet',
+            'playing' => 'Ezt játszod',
+            'octave' => 'A számítógépes billentyűk kezdőhangja',
+            'octave_down' => 'Egy oktávval lejjebb',
+            'octave_up' => 'Egy oktávval feljebb',
+            'connect_midi' => 'MIDI-billentyűzet csatlakoztatása',
+            'midi_connected' => 'Csatlakoztatva: :name',
+            'midi_none' => 'Nem található MIDI-billentyűzet. Dugj be egyet, és magától csatlakozik.',
+            'midi_denied' => 'A böngésző letiltotta a MIDI-hozzáférést. Engedélyezd az oldal beállításaiban, majd próbáld újra.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Zongora akkordkereső',
+        'title' => 'Zongora akkordkereső - Akkordok, hangok és fordítások',
+        'description' => 'Nézd meg, mely zongorabillentyűkből áll bármelyik akkord. Válassz alaphangot, akkordtípust és fordítást, és megkapod a hangokat, az akkordjelet és a hangzást.',
+        'faq' => [
+            [
+                'question' => 'Mi a fordítás?',
+                'answer' => 'Ugyanaz az akkord, de más hang van legalul. A C-dúr alaphelyzetben C–E–G, első fordításban E–G–C, második fordításban G–C–E.',
+            ],
+            [
+                'question' => 'Mit jelent a perjel a C/E jelölésben?',
+                'answer' => 'A perjel utáni betű a legmélyebb hang. A C/E egy C-dúr akkord, amelynek legalsó hangja az E, vagyis az első fordítása.',
+            ],
+            [
+                'question' => 'Miért hívják egy akkordban D♭-nek, egy másikban C♯-nak ugyanazt a fekete billentyűt?',
+                'answer' => 'Ugyanaz a billentyű. A név az akkordtól függ, mert minden akkordhang a saját betűjét használja. A kereső azt az alaphangnevet választja, amelyhez a legkevesebb kereszt és bé kell.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Zongorabillentyűzet',
+            'inversion_missing' => 'Ennek az akkordnak itt nincs 3. fordítása, ezért a 2. fordítás látható.',
+            'play_chord' => 'Akkord lejátszása',
+            'play_notes' => 'Egyesével a hangok',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Zongora hangsorkereső',
+        'title' => 'Zongora hangsorkereső - Hangsorok, hangok és ujjrend',
+        'description' => 'Nézd meg a dúr, moll, pentaton, blues és egyházi hangsorok billentyűit, hangjait és ujjszámait a zongorán, és hallgasd meg őket.',
+        'faq' => [
+            [
+                'question' => 'Mit jelölnek az ujjszámok?',
+                'answer' => 'Mindkét kézen a hüvelykujjtól számolunk: az 1-es a hüvelykujj, a 2-es a mutatóujj, a 3-as a középső ujj, a 4-es a gyűrűsujj, az 5-ös a kisujj.',
+            ],
+            [
+                'question' => 'Ez az egyetlen helyes ujjrend?',
+                'answer' => 'Nem. Ez egy széles körben tanított ujjrend egy oktávnyi felfelé menethez; lefelé fordított sorrendben játszd. A tanárok és a könyvek egyes hangsoroknál eltérnek, és hosszabb futamoknál a legfelső hangon változik az ujj.',
+            ],
+            [
+                'question' => 'Mi a különbség a moll hangsorok között?',
+                'answer' => 'A természetes moll az előjegyzésének hangjait használja. A harmonikus moll a 7. hangot emeli. A dallamos moll a 6. és a 7. hangot emeli; hagyományosan így játsszák felfelé, lefelé pedig természetes mollként. Itt mindkét irányban ugyanúgy szól.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Zongorabillentyűzet',
+            'notes' => 'Hangok',
+            'degrees' => 'Fokok',
+            'finger_numbers' => 'Az 1-es a hüvelykujj, az 5-ös a kisujj.',
+            'no_fingering' => 'Az ujjrend a dúr, a természetes moll és a harmonikus moll skáláknál látható.',
+            'play_scale' => 'Skála lejátszása',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Zongorahang-gyakorló',
+        'title' => 'Zongorahang-gyakorló – Kottaolvasás gyakorlása',
+        'description' => 'Tanulj meg zongorahangokat olvasni. Nézz meg egy hangot a violin- vagy basszuskulcsos kottavonalon, nyomd meg a hozzá tartozó billentyűt, és kövesd a pontosságodat és a sorozatodat.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számolódik a pontszám?',
+                'answer' => 'Csak az első próbálkozásod számít minden hangnál. A segítség használata hibának számít, a hang kihagyása pedig nem változtat a pontszámon.',
+            ],
+            [
+                'question' => 'Számít az oktáv?',
+                'answer' => 'Igen. A kottavonal minden helye egy pontos billentyűt jelent, ezért a helyes betű egy másik oktávban hibásnak számít. A billentyűzeten minden C fel van címkézve, hogy könnyebben tájékozódj.',
+            ],
+            [
+                'question' => 'Válaszolhatok a saját zongorámon?',
+                'answer' => 'Igen, ha digitális zongorát csatlakoztatsz MIDI-n keresztül, és olyan böngészőt használsz, amely támogatja ezt, például Chrome, Edge vagy Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Zongorabillentyűzet',
+            'staff' => 'Kottavonal egy olvasandó hanggal',
+            'prompt' => 'Melyik billentyű ez a hang?',
+            'correct_answer' => 'Helyes, ez a(z) :note',
+            'wrong_answer' => 'Ez a(z) :note volt. Próbáld újra.',
+            'score' => 'Elsőre',
+            'accuracy' => 'Pontosság',
+            'streak' => 'Sorozat',
+            'best_streak' => 'Legjobb sorozat',
+            'hint' => 'Billentyű mutatása',
+            'skip' => 'Kihagyás',
+            'reset' => 'Újrakezdés',
+            'connect_midi' => 'MIDI-billentyűzet csatlakoztatása',
+            'midi_connected' => 'Csatlakoztatva: :name',
+            'midi_none' => 'Nem található MIDI-billentyűzet. Csatlakoztass egyet, és magától kapcsolódik.',
+            'midi_denied' => 'A böngésző letiltotta a MIDI-hozzáférést. Engedélyezd a webhely beállításaiban, majd próbáld újra.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronóm',
+        'title' => 'Online metronóm – Ingyenes BPM-kattogó tap tempóval',
+        'description' => 'Tartsd egyenletesen a tempót az online metronómmal 30 és 250 BPM között, hangsúlyos első ütemrésszel, felosztásokkal és tap tempóval.',
+        'faq' => [
+            [
+                'question' => 'Mit jelent a BPM?',
+                'answer' => 'Ütés per perc (beats per minute). 60 BPM-nél másodpercenként egy ütés van, 120 BPM-nél kettő.',
+            ],
+            [
+                'question' => 'Hogyan találom meg egy dal tempóját?',
+                'answer' => 'Nyomd meg a Tap gombot minden ütemrésznél. Néhány koppintás után a metronóm megmutatja az átlagos tempót. Várj két másodpercet az újrakezdéshez.',
+            ],
+            [
+                'question' => 'Milyen tempóban gyakoroljak?',
+                'answer' => 'Kezdd olyan sebességgel, amelynél nem hibázol, még ha lassúnak is érződik. Emeld 2–5 BPM-mel, ha a szakaszt már többször egymás után tisztán el tudod játszani.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempó',
+            'slower' => '1 BPM-mel lassabb',
+            'faster' => '1 BPM-mel gyorsabb',
+            'start' => 'Indítás',
+            'stop' => 'Leállítás',
+            'tap' => 'Ütemfelismerés koppintással',
+        ],
+    ],
 ];

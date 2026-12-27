@@ -50,4 +50,9 @@ return [
         'name' => 'Àwọn ẹ̀rọ ìṣirò ìnáwó',
         'description' => 'Ṣírò owó ìsanwó awin àti awin ilé (mọ́gìjì), èlé oníròyìn, àfojúsùn ìfipamọ́ owó àti èrè lórí ìdókòwò.',
     ],
+
+    'music' => [
+        'name' => 'Àwọn irinṣẹ́ orin',
+        'description' => 'Kọ́ piano: tẹ piano lórí ayélujára, wá àwọn kọ́ọ̀dù àti skéèlì, ṣe àdánwò kíka àwọn nóòtì orin, kí o sì tọ́jú ìró àkókò orin.',
+    ],
 ];

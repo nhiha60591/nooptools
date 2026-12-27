@@ -50,4 +50,9 @@ return [
         'name' => 'Pénzügyi kalkulátorok',
         'description' => 'Számítsd ki a hitel- és jelzáloghitel-törlesztőrészleteket, a kamatos kamatot, a megtakarítási célokat és a befektetés megtérülését.',
     ],
+
+    'music' => [
+        'name' => 'Zenei eszközök',
+        'description' => 'Tanulj meg zongorázni: játssz online, keress akkordokat és skálákat, gyakorold a kottaolvasást, és tartsd a ritmust.',
+    ],
 ];

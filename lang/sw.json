@@ -75,5 +75,11 @@
     "Where the money goes": "Pesa zinakoenda",
     "Breakdown": "Mchanganuo",
     "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Inachakatwa kwenye seva yetu kupitia HTTPS. Faili lako hufutwa ndani ya saa 1.",
-    "Processing…": "Inachakata…"
+    "Processing…": "Inachakata…",
+    "Want to learn piano step by step?": "Unataka kujifunza piano hatua kwa hatua?",
+    ":name is an online video course for adult beginners. You start with chords and rhythm, and learn to read music as you go.": ":name ni kozi ya video mtandaoni kwa wanaoanza ambao ni watu wazima. Unaanza na kodi (chords) na mdundo, kisha unajifunza kusoma noti za muziki kadri unavyoendelea.",
+    "See the course": "Tazama kozi",
+    "(opens in a new tab)": "(hufunguka kwenye kichupo kipya)",
+    "Affiliate link: we may earn a commission if you buy.": "Kiungo cha ushirika: huenda tukapata kamisheni ukinunua.",
+    "Learn piano with the :name course": "Jifunze piano kupitia kozi ya :name"
 }

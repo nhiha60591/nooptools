@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'အရောင်သည်းခံနိုင်မှု',
 
+    'show_names' => 'ဂီတသံ အမည်များ',
+
+    'show_keys' => 'ကွန်ပျူတာ ခလုတ်များ',
+
+    'sustain' => 'ဆာစတိန်း',
+
+    'root' => 'ရုတ်',
+
+    'chord' => 'ကော့ဒ်',
+
+    'inversion' => 'အင်ဗာရှင်း',
+
+    'scale' => 'စကေး',
+
+    'hand' => 'လက်',
+
+    'clef' => 'ကလက်ဖ်',
+
+    'accidentals' => 'ကြွနှင့် ကျ အမှတ်အသားများ',
+
+    'beats' => 'တစ်ဘားလျှင် ဘီတ်အရေအတွက်',
+
+    'subdivision' => 'ကလစ်များ',
+
     'choices' => [
         'ai' => 'AI (ဓာတ်ပုံများ)',
         'solid' => 'အရောင်တစ်မျိုးတည်းနောက်ခံ (လိုဂိုများ)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'နာရီလက်တံအတိုင်း 90°',
         'rotate_180' => '180°',
         'rotate_270' => 'နာရီလက်တံ ပြောင်းပြန် 90°',
+        'chord_major' => 'မေဂျာ',
+        'chord_minor' => 'မိုင်နာ',
+        'chord_diminished' => 'ဒိုင်မီနစ်ရှ်',
+        'chord_augmented' => 'ေအာ့ဂ်မန့်တက်',
+        'chord_sus2' => 'ဆပ်စ်ပန်ဒက် ၂ (sus2)',
+        'chord_sus4' => 'ဆပ်စ်ပန်ဒက် ၄ (sus4)',
+        'chord_dominant7' => 'ဒေါမီနန့် ၇',
+        'chord_major7' => 'မေဂျာ ၇',
+        'chord_minor7' => 'မိုင်နာ ၇',
+        'chord_half_diminished7' => 'ဟاف်ဒိုင်မီနစ်ရှ် ၇',
+        'chord_diminished7' => 'ဒိုင်မီနစ်ရှ် ၇',
+        'chord_major6' => 'မေဂျာ ၆',
+        'chord_minor6' => 'မိုင်နာ ၆',
+        'chord_add9' => 'အက်ဒ် ၉ (add9)',
+        'root_position' => 'ရုတ်ပိုစီးရှင်း',
+        'first_inversion' => 'ပထမ အင်ဗာရှင်း',
+        'second_inversion' => 'ဒုတိယ အင်ဗာရှင်း',
+        'third_inversion' => 'တတိယ အင်ဗာရှင်း',
+        'scale_major' => 'မေဂျာ',
+        'scale_natural_minor' => 'သဘာဝ မိုင်နာ',
+        'scale_harmonic_minor' => 'ဟာမိုနစ် မိုင်နာ',
+        'scale_melodic_minor' => 'မယ်လိုဒစ် မိုင်နာ',
+        'scale_major_pentatonic' => 'မေဂျာ ပင်တာတိုးနစ်',
+        'scale_minor_pentatonic' => 'မိုင်နာ ပင်တာတိုးနစ်',
+        'scale_blues' => 'ဘလူးစ်',
+        'scale_dorian' => 'ဒိုးရီးယန်း',
+        'scale_mixolydian' => 'မစ်ဆိုလီဒီးယန်း',
+        'right_hand' => 'ညာလက်',
+        'left_hand' => 'ဘယ်လက်',
+        'treble' => 'ထရဘယ်လ်',
+        'bass' => 'ဘေ့စ်',
+        'both_clefs' => 'ထရဘယ်လ်နှင့် ဘေ့စ်',
+        'quarter_notes' => 'ဗီးတ်တိုင်း',
+        'eighth_notes' => 'တစ်ဗီးတ်လျှင် ၂ ခု',
+        'triplets' => 'တစ်ဗီးတ်လျှင် ၃ ခု (ထရစ်ပလက်များ)',
+        'sixteenth_notes' => 'တစ်ဗီးတ်လျှင် ၄ ခု',
     ],
 ];

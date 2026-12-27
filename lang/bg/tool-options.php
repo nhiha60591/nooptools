@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Цветови толеранс',
 
+    'show_names' => 'Имена на нотите',
+
+    'show_keys' => 'Клавиши на компютъра',
+
+    'sustain' => 'Сустейн',
+
+    'root' => 'Основен тон',
+
+    'chord' => 'Акорд',
+
+    'inversion' => 'Обръщане',
+
+    'scale' => 'Гама',
+
+    'hand' => 'Ръка',
+
+    'clef' => 'Ключ',
+
+    'accidentals' => 'Диези и бемоли',
+
+    'beats' => 'Удара в такт',
+
+    'subdivision' => 'Кликове',
+
     'choices' => [
         'ai' => 'AI (снимки)',
         'solid' => 'Плътен фон (лога)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° по часовниковата стрелка',
         'rotate_180' => '180°',
         'rotate_270' => '90° обратно на часовниковата стрелка',
+        'chord_major' => 'Мажорен',
+        'chord_minor' => 'Минорен',
+        'chord_diminished' => 'Умален',
+        'chord_augmented' => 'Увеличен',
+        'chord_sus2' => 'Суспендиран с втора (sus2)',
+        'chord_sus4' => 'Суспендиран с кварта (sus4)',
+        'chord_dominant7' => 'Доминантсептакорд',
+        'chord_major7' => 'Мажорен септакорд',
+        'chord_minor7' => 'Минорен септакорд',
+        'chord_half_diminished7' => 'Полуумален септакорд',
+        'chord_diminished7' => 'Умален септакорд',
+        'chord_major6' => 'Мажорен секстакорд',
+        'chord_minor6' => 'Минорен секстакорд',
+        'chord_add9' => 'С добавена нона (add9)',
+        'root_position' => 'Основен вид',
+        'first_inversion' => 'Първо обръщане',
+        'second_inversion' => 'Второ обръщане',
+        'third_inversion' => 'Трето обръщане',
+        'scale_major' => 'Мажор',
+        'scale_natural_minor' => 'Натурален минор',
+        'scale_harmonic_minor' => 'Хармоничен минор',
+        'scale_melodic_minor' => 'Мелодичен минор',
+        'scale_major_pentatonic' => 'Мажорна пентатоника',
+        'scale_minor_pentatonic' => 'Минорна пентатоника',
+        'scale_blues' => 'Блус',
+        'scale_dorian' => 'Дорийска',
+        'scale_mixolydian' => 'Миксолидийска',
+        'right_hand' => 'Дясна ръка',
+        'left_hand' => 'Лява ръка',
+        'treble' => 'Цигулчен ключ',
+        'bass' => 'Басов ключ',
+        'both_clefs' => 'Цигулчен и басов ключ',
+        'quarter_notes' => 'На всяка doba',
+        'eighth_notes' => '2 на такт',
+        'triplets' => '3 на такт (триоли)',
+        'sixteenth_notes' => '4 на такт',
     ],
 ];

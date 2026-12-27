@@ -454,6 +454,30 @@ function toolCurrency(config) {
 }
 
 /**
+ * Music layout: the module exports createTool({ options, t }), whose result is
+ * the state and actions that tools/partials/music/{slug} uses as "tool".
+ * optionsChanged() on it is called when an option changes (optional).
+ */
+function toolMusic(config) {
+    return {
+        options: { ...config.options },
+        tool: null,
+        error: '',
+
+        async init() {
+            try {
+                const module = await toolModules[`./tools/${config.slug}.js`]();
+
+                this.tool = module.createTool({ options: this.options, t: translator(config.labels) });
+                this.$watch('options', () => this.tool.optionsChanged?.());
+            } catch (exception) {
+                this.error = exception instanceof Error ? exception.message : String(exception);
+            }
+        },
+    };
+}
+
+/**
  * @param {File} file
  * @returns {Promise<string>}
  */
@@ -611,6 +635,7 @@ document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolWorkspace', toolWorkspace);
     window.Alpine.data('toolCalculator', toolCalculator);
     window.Alpine.data('toolCurrency', toolCurrency);
+    window.Alpine.data('toolMusic', toolMusic);
     window.Alpine.data('toolSearch', toolSearch);
     window.Alpine.data('toolPalette', toolPalette);
     window.Alpine.data('cookieConsent', cookieConsent);

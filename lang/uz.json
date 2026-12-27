@@ -75,5 +75,11 @@
     "Where the money goes": "Pul qayerga ketadi",
     "Breakdown": "Batafsil taqsimot",
     "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "Serverimizda HTTPS orqali qayta ishlanadi. Faylingiz 1 soat ichida o‘chiriladi.",
-    "Processing…": "Qayta ishlanmoqda…"
+    "Processing…": "Qayta ishlanmoqda…",
+    "Want to learn piano step by step?": "Pianino chalishni bosqichma-bosqich o'rganmoqchimisiz?",
+    ":name is an online video course for adult beginners. You start with chords and rhythm, and learn to read music as you go.": ":name — kattalar uchun boshlang'ich darajadagi onlayn video kurs. Siz akkordlar va ritmdan boshlaysiz, jarayonda esa notalarni o'qishni o'rganasiz.",
+    "See the course": "Kursni ko'rish",
+    "(opens in a new tab)": "(yangi varaqda ochiladi)",
+    "Affiliate link: we may earn a commission if you buy.": "Hamkorlik havolasi: xarid qilsangiz, biz komissiya olishimiz mumkin.",
+    "Learn piano with the :name course": ":name kursi bilan pianino chalishni o'rganing"
 }

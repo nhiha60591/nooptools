@@ -2111,4 +2111,155 @@ return [
             'invested' => 'İnvestisiya məbləği',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtual Piano',
+        'title' => 'Virtual Piano - Klaviaturanızla Onlayn Piano Çalın',
+        'description' => 'Brauzerinizdə siçan, toxunma, kompüter klaviaturası və ya MIDI klaviatura ilə piano çalın və çaldığınız hər notun və akkordun adını görün.',
+        'faq' => [
+            [
+                'question' => 'Piano üçün hansı kompüter düymələrindən istifadə olunur?',
+                'answer' => 'A, S, D, F, G, H, J, K, L və ; ağ klavişləri, W, E, T, Y, U, O və P isə qara klavişləri çalır. Z və X oktavanı aşağı və yuxarı keçirir.',
+            ],
+            [
+                'question' => 'Niyə bəzi akkordlar kompüter klaviaturamda səslənmir?',
+                'answer' => 'Bir çox kompüter klaviaturası eyni anda üç və ya daha çox düymənin bəzi kombinasiyalarını aşkar edə bilmir. Toxunma və ya MIDI klaviaturada belə məhdudiyyət yoxdur.',
+            ],
+            [
+                'question' => 'Real rəqəmsal piano qoşa bilərəmmi?',
+                'answer' => 'Bəli, əgər onda USB və ya Bluetooth MIDI varsa və brauzeriniz Web MIDI dəstəkləyirsə, məsələn, Chrome, Edge və Firefox. Brauzer dəstəkləmirsə, qoşulma düyməsi gizlədilir.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piano klaviaturası',
+            'playing' => 'Siz çalırsınız',
+            'octave' => 'Kompüter düymələri buradan başlayır',
+            'octave_down' => 'Bir oktava aşağı',
+            'octave_up' => 'Bir oktava yuxarı',
+            'connect_midi' => 'MIDI klaviatura qoş',
+            'midi_connected' => 'Qoşuldu: :name',
+            'midi_none' => 'MIDI klaviatura tapılmadı. Birini qoşun, avtomatik qoşulacaq.',
+            'midi_denied' => 'Brauzer MIDI girişini blokladı. Sayt ayarlarında icazə verin və yenidən cəhd edin.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Piano Akkord Axtarıcı',
+        'title' => 'Piano Akkord Axtarıcı - Akkordlar, Notlar və Çevrilmələr',
+        'description' => 'İstənilən akkordun hansı piano klavişlərindən ibarət olduğunu görün. Notları, akkord işarəsini və səsi almaq üçün kök notu, akkord növünü və çevrilməni seçin.',
+        'faq' => [
+            [
+                'question' => 'Çevrilmə nədir?',
+                'answer' => 'Eyni akkordun altında fərqli not olması. Do major əsas vəziyyətdə C–E–G, birinci çevrilmədə E–G–C, ikinci çevrilmədə G–C–E olur.',
+            ],
+            [
+                'question' => 'C/E yazılışındakı çərtmə nə deməkdir?',
+                'answer' => 'Çərtmədən sonrakı hərf ən aşağı notdur. C/E altında E olan Do major akkordudur, yəni onun birinci çevrilməsidir.',
+            ],
+            [
+                'question' => 'Niyə qara klavişə bir akkordda D♭, digərində C♯ deyilir?',
+                'answer' => 'Bu eyni klavişdir. Ad akkorddan asılıdır, çünki hər akkord notu öz hərfindən istifadə edir. Axtarıcı ən az diyez və bemol tələb edən kök adını seçir.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piano klaviaturası',
+            'inversion_missing' => 'Bu akkordun burada 3-cü çevrilməsi yoxdur, ona görə 2-ci çevrilmə göstərilir.',
+            'play_chord' => 'Akkordu çal',
+            'play_notes' => 'Notları tək-tək çal',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Piano Gam Axtarıcı',
+        'title' => 'Piano Gam Axtarıcı - Gamlar, Notlar və Barmaq Düzülüşü',
+        'description' => 'Pianoda major, minor, pentatonik, blyuz və modal gamların klavişlərini, notlarını və barmaq nömrələrini görün və hər birinin səsini dinləyin.',
+        'faq' => [
+            [
+                'question' => 'Barmaq nömrələri nə deməkdir?',
+                'answer' => 'Hər iki əldə say baş barmaqdan başlayır: 1 baş barmaq, 2 şəhadət barmağı, 3 orta barmaq, 4 adsız barmaq, 5 isə çingənə barmaqdır.',
+            ],
+            [
+                'question' => 'Yeganə düzgün barmaq düzülüşü budurmu?',
+                'answer' => 'Xeyr. Bu, bir oktava yuxarı qalxmaq üçün geniş öyrədilən düzülüşdür; aşağı enmək üçün tərsinə çalın. Müəllimlər və kitablar bəzi gamlarda fərqlənir, daha uzun keçidlərdə isə üst notda barmaq dəyişir.',
+            ],
+            [
+                'question' => 'Minor gamlar arasında fərq nədir?',
+                'answer' => 'Təbii minor öz açar işarələrinin notlarından istifadə edir. Harmonik minor 7-ci notu yüksəldir. Melodik minor 6-cı və 7-ci notları yüksəldir; ənənəvi olaraq yuxarı qalxarkən belə, aşağı enərkən təbii minor kimi çalınır. Burada hər iki istiqamətdə eyni çalınır.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piano klaviaturası',
+            'notes' => 'Notlar',
+            'degrees' => 'Pillələr',
+            'finger_numbers' => '1 - baş barmaq, 5 isə çinqıldaq barmaqdır.',
+            'no_fingering' => 'Barmaq nömrələri major, təbii minor və harmonik minor qamları üçün göstərilir.',
+            'play_scale' => 'Qamı çal',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Piano Not Məşqçisi',
+        'title' => 'Piano Not Məşqçisi - Not Oxumağı Məşq Edin',
+        'description' => 'Piano notlarını oxumağı öyrənin. Sol və ya fa açarlı not xəttində notu görün, düyməsini basın və dəqiqliyinizi və seriyanızı izləyin.',
+        'faq' => [
+            [
+                'question' => 'Xal necə hesablanır?',
+                'answer' => 'Yalnız hər notda ilk cəhdiniz sayılır. İpucundan istifadə səhv sayılır, notu keçmək isə xalı dəyişmir.',
+            ],
+            [
+                'question' => 'Oktava vacibdirmi?',
+                'answer' => 'Bəli. Not xəttindəki hər yer dəqiq bir düyməyə uyğundur, ona görə başqa oktavadakı düzgün hərf səhv sayılır. Yol tapmağınıza kömək üçün klaviaturadakı hər Do notu qeyd olunub.',
+            ],
+            [
+                'question' => 'Cavabı öz pianomda verə bilərəmmi?',
+                'answer' => 'Bəli, bunu dəstəkləyən brauzerdə (məsələn, Chrome, Edge və ya Firefox) MIDI ilə qoşulmuş rəqəmsal pianonuzla edə bilərsiniz.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piano klaviaturası',
+            'staff' => 'Oxumaq üçün bir not olan not xətti',
+            'prompt' => 'Bu not hansı düymədir?',
+            'correct_answer' => 'Düzdür, bu :note notudur',
+            'wrong_answer' => 'Bu :note idi. Yenidən cəhd edin.',
+            'score' => 'İlk cəhd',
+            'accuracy' => 'Dəqiqlik',
+            'streak' => 'Seriya',
+            'best_streak' => 'Ən yaxşı seriya',
+            'hint' => 'Düyməni göstər',
+            'skip' => 'Keç',
+            'reset' => 'Yenidən başla',
+            'connect_midi' => 'MIDI klaviaturasını qoş',
+            'midi_connected' => 'Qoşuldu: :name',
+            'midi_none' => 'MIDI klaviaturası tapılmadı. Birini qoşun, özü qoşulacaq.',
+            'midi_denied' => 'Brauzer MIDI girişini blokladı. Saytın parametrlərində icazə verin və yenidən cəhd edin.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Onlayn Metronom - Tap Tempo ilə Pulsuz BPM Klik',
+        'description' => '30-dan 250 BPM-ə qədər onlayn metronomla vurğulu birinci vuruş, bölgülər və tap tempo ilə ritmi dəqiq saxlayın.',
+        'faq' => [
+            [
+                'question' => 'BPM nə deməkdir?',
+                'answer' => 'Dəqiqədəki vuruş sayı. 60 BPM-də hər saniyə bir vuruş, 120 BPM-də isə iki vuruş olur.',
+            ],
+            [
+                'question' => 'Mahnının temposunu necə tapa bilərəm?',
+                'answer' => 'Hər vuruşda Tap düyməsini basın. Bir neçə toxunuşdan sonra metronom orta tempi göstərir. Yenidən başlamaq üçün iki saniyə gözləyin.',
+            ],
+            [
+                'question' => 'Hansı tempdə məşq etməliyəm?',
+                'answer' => 'Səhv etmədiyiniz sürətdən başlayın, yavaş görünsə belə. Parçanı ardıcıl bir neçə dəfə təmiz çala bildikdən sonra tempi 2-5 BPM artırın.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM yavaş',
+            'faster' => '1 BPM sürətli',
+            'start' => 'Başlat',
+            'stop' => 'Dayandır',
+            'tap' => 'Tempoya toxun',
+        ],
+    ],
 ];

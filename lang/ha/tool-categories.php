@@ -50,4 +50,9 @@ return [
         'name' => 'Na\'urorin lissafin kuɗi',
         'description' => 'Lissafa biyan rance da jinginar gida, ribar da ke ƙaruwa a kai a kai (compound interest), burin ajiya da ribar jari (ROI).',
     ],
+
+    'music' => [
+        'name' => 'Kayan aikin kiɗa',
+        'description' => 'Koyi piano: yi wasa a kan layi, nemi chords da scales, yi atisayen karanta nota kuma ka riƙe daidaitaccen lokaci.',
+    ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'রঙের সহনশীলতা',
 
+    'show_names' => 'নোটের নাম',
+
+    'show_keys' => 'কম্পিউটার কী',
+
+    'sustain' => 'সাসটেইন',
+
+    'root' => 'মূল সুর (রুট)',
+
+    'chord' => 'কর্ড',
+
+    'inversion' => 'ইনভার্সন',
+
+    'scale' => 'স্কেল',
+
+    'hand' => 'হাত',
+
+    'clef' => 'ক্লেফ',
+
+    'accidentals' => 'শার্প ও ফ্ল্যাট',
+
+    'beats' => 'প্রতি বারে বিট',
+
+    'subdivision' => 'ক্লিক',
+
     'choices' => [
         'ai' => 'AI (ফটো)',
         'solid' => 'একরঙা ব্যাকগ্রাউন্ড (লোগো)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'ঘড়ির কাঁটার দিকে ৯০°',
         'rotate_180' => '১৮০°',
         'rotate_270' => 'ঘড়ির কাঁটার বিপরীতে ৯০°',
+        'chord_major' => 'মেজর',
+        'chord_minor' => 'মাইনর',
+        'chord_diminished' => 'ডিমিনিশড',
+        'chord_augmented' => 'অগমেন্টেড',
+        'chord_sus2' => 'সাসপেন্ডেড ২য় (sus2)',
+        'chord_sus4' => 'সাসপেন্ডেড ৪র্থ (sus4)',
+        'chord_dominant7' => 'ডমিন্যান্ট ৭ম',
+        'chord_major7' => 'মেজর ৭ম',
+        'chord_minor7' => 'মাইনর ৭ম',
+        'chord_half_diminished7' => 'হাফ-ডিমিনিশড ৭ম',
+        'chord_diminished7' => 'ডিমিনিশড ৭ম',
+        'chord_major6' => 'মেজর ৬ষ্ঠ',
+        'chord_minor6' => 'মাইনর ৬ষ্ঠ',
+        'chord_add9' => 'অ্যাডেড ৯ম (add9)',
+        'root_position' => 'রুট পজিশন',
+        'first_inversion' => '১ম ইনভার্সন',
+        'second_inversion' => '২য় ইনভার্সন',
+        'third_inversion' => '৩য় ইনভার্সন',
+        'scale_major' => 'মেজর',
+        'scale_natural_minor' => 'ন্যাচারাল মাইনর',
+        'scale_harmonic_minor' => 'হারমোনিক মাইনর',
+        'scale_melodic_minor' => 'মেলোডিক মাইনর',
+        'scale_major_pentatonic' => 'মেজর পেন্টাটনিক',
+        'scale_minor_pentatonic' => 'মাইনর পেন্টাটনিক',
+        'scale_blues' => 'ব্লুজ',
+        'scale_dorian' => 'ডোরিয়ান',
+        'scale_mixolydian' => 'মিক্সোলিডিয়ান',
+        'right_hand' => 'ডান হাত',
+        'left_hand' => 'বাম হাত',
+        'treble' => 'ট্রেবল',
+        'bass' => 'বেস',
+        'both_clefs' => 'ট্রেবল ও বেস',
+        'quarter_notes' => 'প্রতিটি বিট',
+        'eighth_notes' => 'প্রতি বিটে ২টি',
+        'triplets' => 'প্রতি বিটে ৩টি (ট্রিপলেট)',
+        'sixteenth_notes' => 'প্রতি বিটে ৪টি',
     ],
 ];

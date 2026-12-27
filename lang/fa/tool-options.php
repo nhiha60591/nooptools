@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'تلورانس رنگ',
 
+    'show_names' => 'نام نت‌ها',
+
+    'show_keys' => 'کلیدهای کامپیوتر',
+
+    'sustain' => 'ساستین',
+
+    'root' => 'ریشه',
+
+    'chord' => 'آکورد',
+
+    'inversion' => 'وارونگی',
+
+    'scale' => 'گام',
+
+    'hand' => 'دست',
+
+    'clef' => 'کلید (کلف)',
+
+    'accidentals' => 'دیز و بمل',
+
+    'beats' => 'ضرب در هر میزان',
+
+    'subdivision' => 'کلیک‌ها',
+
     'choices' => [
         'ai' => 'هوش مصنوعی (عکس‌ها)',
         'solid' => 'پس‌زمینه تک‌رنگ (لوگوها)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '۹۰ درجه ساعت‌گرد',
         'rotate_180' => '۱۸۰ درجه',
         'rotate_270' => '۹۰ درجه پادساعت‌گرد',
+        'chord_major' => 'ماژور',
+        'chord_minor' => 'مینور',
+        'chord_diminished' => 'دیمینیشد (کاهیده)',
+        'chord_augmented' => 'آگمنتد (افزوده)',
+        'chord_sus2' => 'سوس ۲ (sus2)',
+        'chord_sus4' => 'سوس ۴ (sus4)',
+        'chord_dominant7' => 'هفتم دومینانت',
+        'chord_major7' => 'هفتم ماژور',
+        'chord_minor7' => 'هفتم مینور',
+        'chord_half_diminished7' => 'هفتم نیمه‌کاهیده',
+        'chord_diminished7' => 'هفتم دیمینیشد',
+        'chord_major6' => 'ششم ماژور',
+        'chord_minor6' => 'ششم مینور',
+        'chord_add9' => 'نهم افزوده (add9)',
+        'root_position' => 'حالت اصلی',
+        'first_inversion' => 'وارونگی اول',
+        'second_inversion' => 'وارونگی دوم',
+        'third_inversion' => 'وارونگی سوم',
+        'scale_major' => 'ماژور',
+        'scale_natural_minor' => 'مینور طبیعی',
+        'scale_harmonic_minor' => 'مینور هارمونیک',
+        'scale_melodic_minor' => 'مینور ملودیک',
+        'scale_major_pentatonic' => 'پنتاتونیک ماژور',
+        'scale_minor_pentatonic' => 'پنتاتونیک مینور',
+        'scale_blues' => 'بلوز',
+        'scale_dorian' => 'دوریan',
+        'scale_mixolydian' => 'میکسولیدین',
+        'right_hand' => 'دست راست',
+        'left_hand' => 'دست چپ',
+        'treble' => 'کلید سل',
+        'bass' => 'کلید فا',
+        'both_clefs' => 'کلید سل و فا',
+        'quarter_notes' => 'هر ضرب',
+        'eighth_notes' => '۲ نت در هر ضرب',
+        'triplets' => '۳ نت در هر ضرب (سه‌لا)',
+        'sixteenth_notes' => '۴ نت در هر ضرب',
     ],
 ];

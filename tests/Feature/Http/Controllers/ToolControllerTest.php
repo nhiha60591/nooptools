@@ -214,3 +214,37 @@ it('converts to the configured currency when the locale has no local one other t
         ->assertOk()
         ->assertSee('\u0022to\u0022:\u0022EUR\u0022', escape: false);
 });
+
+it('shows a music tool as its own view under the options instead of text panes', function (string $slug, string $control) {
+    $this->get("/en/{$slug}")
+        ->assertOk()
+        ->assertSee('toolMusic(', escape: false)
+        ->assertSee($control)
+        ->assertDontSee('toolWorkspace(', escape: false)
+        ->assertDontSee('x-model="output"', escape: false);
+})->with([
+    'virtual piano' => ['virtual-piano', 'Connect MIDI keyboard'],
+    'chord finder' => ['piano-chord-finder', 'Half-diminished 7th'],
+    'scale finder' => ['piano-scale-finder', 'Harmonic minor'],
+    'note trainer' => ['piano-note-trainer', 'Best streak'],
+    'metronome' => ['metronome', 'Tap tempo'],
+]);
+
+it('recommends the piano course in a banner and a text link that open in a new tab', function (string $slug) {
+    $response = $this->get("/en/{$slug}")
+        ->assertOk()
+        ->assertSee('Want to learn piano step by step?')
+        ->assertSee('Learn piano with the Pianoforall course')
+        ->assertSee('Affiliate link: we may earn a commission if you buy.');
+
+    $link = '/<a\s+href="'.preg_quote(e(config('affiliates.pianoforall.url')), '/').'"\s+target="_blank"\s+rel="sponsored noopener"/';
+
+    expect(preg_match_all($link, $response->getContent()))->toBe(2);
+})->with(['virtual-piano', 'piano-chord-finder', 'piano-scale-finder', 'piano-note-trainer', 'metronome']);
+
+it('shows no affiliate links on other tools', function () {
+    $this->get('/en/json-formatter')
+        ->assertOk()
+        ->assertDontSee('clickbank', escape: false)
+        ->assertDontSee('Affiliate link');
+});

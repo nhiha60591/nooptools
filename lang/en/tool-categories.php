@@ -41,4 +41,8 @@ return [
         'name' => 'Finance calculators',
         'description' => 'Calculate loan and mortgage payments, compound interest, savings goals and return on investment.',
     ],
+    'music' => [
+        'name' => 'Music tools',
+        'description' => 'Learn the piano: play online, find chords and scales, practice reading notes and keep time.',
+    ],
 ];

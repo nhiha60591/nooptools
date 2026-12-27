@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'రంగు టాలరెన్స్',
 
+    'show_names' => 'నోట్ పేర్లు',
+
+    'show_keys' => 'కంప్యూటర్ కీలు',
+
+    'sustain' => 'సస్టైన్',
+
+    'root' => 'రూట్',
+
+    'chord' => 'కార్డ్',
+
+    'inversion' => 'ఇన్వర్షన్',
+
+    'scale' => 'స్కేల్',
+
+    'hand' => 'చేయి',
+
+    'clef' => 'క్లెఫ్',
+
+    'accidentals' => 'షార్ప్‌లు మరియు ఫ్లాట్‌లు',
+
+    'beats' => 'ప్రతి బార్‌కు బీట్‌లు',
+
+    'subdivision' => 'క్లిక్‌లు',
+
     'choices' => [
         'ai' => 'AI (ఫోటోలు)',
         'solid' => 'సాలిడ్ బ్యాక్‌గ్రౌండ్ (లోగోలు)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° సవ్యదిశలో',
         'rotate_180' => '180°',
         'rotate_270' => '90° అపసవ్యదిశలో',
+        'chord_major' => 'మేజర్',
+        'chord_minor' => 'మైనర్',
+        'chord_diminished' => 'డిమినిష్డ్',
+        'chord_augmented' => 'ఆగ్మెంటెడ్',
+        'chord_sus2' => 'సస్పెండెడ్ 2వ (sus2)',
+        'chord_sus4' => 'సస్పెండెడ్ 4వ (sus4)',
+        'chord_dominant7' => 'డామినెంట్ 7వ',
+        'chord_major7' => 'మేజర్ 7వ',
+        'chord_minor7' => 'మైనర్ 7వ',
+        'chord_half_diminished7' => 'హాఫ్-డిమినిష్డ్ 7వ',
+        'chord_diminished7' => 'డిమినిష్డ్ 7వ',
+        'chord_major6' => 'మేజర్ 6వ',
+        'chord_minor6' => 'మైనర్ 6వ',
+        'chord_add9' => 'యాడెడ్ 9వ (add9)',
+        'root_position' => 'రూట్ పొజిషన్',
+        'first_inversion' => '1వ ఇన్వర్షన్',
+        'second_inversion' => '2వ ఇన్వర్షన్',
+        'third_inversion' => '3వ ఇన్వర్షన్',
+        'scale_major' => 'మేజర్',
+        'scale_natural_minor' => 'నేచురల్ మైనర్',
+        'scale_harmonic_minor' => 'హార్మోనిక్ మైనర్',
+        'scale_melodic_minor' => 'మెలోడిక్ మైనర్',
+        'scale_major_pentatonic' => 'మేజర్ పెంటాటోనిక్',
+        'scale_minor_pentatonic' => 'మైనర్ పెంటాటోనిక్',
+        'scale_blues' => 'బ్లూస్',
+        'scale_dorian' => 'డోరియన్',
+        'scale_mixolydian' => 'మిక్సోలిడియన్',
+        'right_hand' => 'కుడి చేయి',
+        'left_hand' => 'ఎడమ చేయి',
+        'treble' => 'ట్రెబుల్',
+        'bass' => 'బాస్',
+        'both_clefs' => 'ట్రెబుల్ మరియు బాస్',
+        'quarter_notes' => 'ప్రతి బీట్‌కు',
+        'eighth_notes' => 'బీట్‌కు 2',
+        'triplets' => 'బీట్‌కు 3 (ట్రిప్లెట్స్)',
+        'sixteenth_notes' => 'బీట్‌కు 4',
     ],
 ];

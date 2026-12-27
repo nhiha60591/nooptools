@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'நிறச் சகிப்புத்தன்மை',
 
+    'show_names' => 'சுரப் பெயர்கள்',
+
+    'show_keys' => 'கணினி விசைகள்',
+
+    'sustain' => 'நீட்டிப்பு',
+
+    'root' => 'மூல சுரம்',
+
+    'chord' => 'சுர இணைவு (Chord)',
+
+    'inversion' => 'தலைகீழ் நிலை',
+
+    'scale' => 'இசை அளவுகோல் (Scale)',
+
+    'hand' => 'கை',
+
+    'clef' => 'கிளெஃப் (Clef)',
+
+    'accidentals' => 'ஷார்ப் மற்றும் ஃபிளாட்',
+
+    'beats' => 'ஒரு பாருக்கான துடிப்புகள்',
+
+    'subdivision' => 'கிளிக்குகள்',
+
     'choices' => [
         'ai' => 'AI (புகைப்படங்கள்)',
         'solid' => 'ஒரே நிறப் பின்னணி (லோகோக்கள்)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° கடிகாரச் சுற்றுத் திசையில்',
         'rotate_180' => '180°',
         'rotate_270' => '90° கடிகார எதிர்திசையில்',
+        'chord_major' => 'மேஜர்',
+        'chord_minor' => 'மைனர்',
+        'chord_diminished' => 'டிமினிஷ்டு',
+        'chord_augmented' => 'ஆக்மென்டெட்',
+        'chord_sus2' => 'சஸ்பெண்டட் 2 (sus2)',
+        'chord_sus4' => 'சஸ்பெண்டட் 4 (sus4)',
+        'chord_dominant7' => 'டாமினன்ட் 7',
+        'chord_major7' => 'மேஜர் 7',
+        'chord_minor7' => 'மைனர் 7',
+        'chord_half_diminished7' => 'ஹாஃப்-டிமினிஷ்டு 7',
+        'chord_diminished7' => 'டிமினிஷ்டு 7',
+        'chord_major6' => 'மேஜர் 6',
+        'chord_minor6' => 'மைனர் 6',
+        'chord_add9' => 'சேர்க்கப்பட்ட 9 (add9)',
+        'root_position' => 'மூல நிலை',
+        'first_inversion' => 'முதல் தலைகீழ் நிலை',
+        'second_inversion' => 'இரண்டாம் தலைகீழ் நிலை',
+        'third_inversion' => 'மூன்றாம் தலைகீழ் நிலை',
+        'scale_major' => 'மேஜர்',
+        'scale_natural_minor' => 'இயற்கை மைனர்',
+        'scale_harmonic_minor' => 'ஹார்மோனிக் மைனர்',
+        'scale_melodic_minor' => 'மெலடிக் மைனர்',
+        'scale_major_pentatonic' => 'மேஜர் பென்டாடோனிக்',
+        'scale_minor_pentatonic' => 'மைனர் பென்டாடோனிக்',
+        'scale_blues' => 'புளூஸ்',
+        'scale_dorian' => 'டோரியன்',
+        'scale_mixolydian' => 'மிக்சோலிடியன்',
+        'right_hand' => 'வலது கை',
+        'left_hand' => 'இடது கை',
+        'treble' => 'ட்ரெபிள்',
+        'bass' => 'பேஸ்',
+        'both_clefs' => 'ட்ரெபிள் மற்றும் பேஸ்',
+        'quarter_notes' => 'ஒவ்வொரு பீட்டிலும்',
+        'eighth_notes' => 'பீட்டுக்கு 2',
+        'triplets' => 'பீட்டுக்கு 3 (டிரிப்லெட்கள்)',
+        'sixteenth_notes' => 'பீட்டுக்கு 4',
     ],
 ];

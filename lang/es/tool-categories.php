@@ -50,4 +50,9 @@ return [
         'name' => 'Calculadoras financieras',
         'description' => 'Calcula cuotas de préstamos e hipotecas, interés compuesto, metas de ahorro y retorno de la inversión.',
     ],
+
+    'music' => [
+        'name' => 'Herramientas de música',
+        'description' => 'Aprende piano: toca en línea, encuentra acordes y escalas, practica la lectura de notas y mantén el compás.',
+    ],
 ];

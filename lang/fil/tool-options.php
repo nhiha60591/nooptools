@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Color tolerance',
 
+    'show_names' => 'Mga pangalan ng nota',
+
+    'show_keys' => 'Mga key ng computer',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Root',
+
+    'chord' => 'Chord',
+
+    'inversion' => 'Inversion',
+
+    'scale' => 'Scale',
+
+    'hand' => 'Kamay',
+
+    'clef' => 'Clef',
+
+    'accidentals' => 'Mga sharp at flat',
+
+    'beats' => 'Bilang ng beat bawat bar',
+
+    'subdivision' => 'Mga click',
+
     'choices' => [
         'ai' => 'AI (mga litrato)',
         'solid' => 'Solidong background (mga logo)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° pakanan',
         'rotate_180' => '180°',
         'rotate_270' => '90° pakaliwa',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended 2nd (sus2)',
+        'chord_sus4' => 'Suspended 4th (sus4)',
+        'chord_dominant7' => 'Dominant 7th',
+        'chord_major7' => 'Major 7th',
+        'chord_minor7' => 'Minor 7th',
+        'chord_half_diminished7' => 'Half-diminished 7th',
+        'chord_diminished7' => 'Diminished 7th',
+        'chord_major6' => 'Major 6th',
+        'chord_minor6' => 'Minor 6th',
+        'chord_add9' => 'Added 9th (add9)',
+        'root_position' => 'Root position',
+        'first_inversion' => 'Unang inversion',
+        'second_inversion' => 'Ikalawang inversion',
+        'third_inversion' => 'Ikatlong inversion',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Natural minor',
+        'scale_harmonic_minor' => 'Harmonic minor',
+        'scale_melodic_minor' => 'Melodic minor',
+        'scale_major_pentatonic' => 'Major pentatonic',
+        'scale_minor_pentatonic' => 'Minor pentatonic',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Kanang kamay',
+        'left_hand' => 'Kaliwang kamay',
+        'treble' => 'Treble',
+        'bass' => 'Bass',
+        'both_clefs' => 'Treble at bass',
+        'quarter_notes' => 'Bawat beat',
+        'eighth_notes' => '2 kada beat',
+        'triplets' => '3 kada beat (triplets)',
+        'sixteenth_notes' => '4 kada beat',
     ],
 ];

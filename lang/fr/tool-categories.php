@@ -50,4 +50,9 @@ return [
         'name' => 'Calculateurs financiers',
         'description' => 'Calculez les mensualités de prêt et de crédit immobilier, les intérêts composés, vos objectifs d\'épargne et le retour sur investissement.',
     ],
+
+    'music' => [
+        'name' => 'Outils de musique',
+        'description' => 'Apprenez le piano : jouez en ligne, trouvez des accords et des gammes, entraînez-vous à lire les notes et gardez le tempo.',
+    ],
 ];

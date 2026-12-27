@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'סבילות צבע',
 
+    'show_names' => 'שמות הצלילים',
+
+    'show_keys' => 'מקשי מחשב',
+
+    'sustain' => 'סאסטיין',
+
+    'root' => 'תו יסוד',
+
+    'chord' => 'אקורד',
+
+    'inversion' => 'היפוך',
+
+    'scale' => 'סולם',
+
+    'hand' => 'יד',
+
+    'clef' => 'מפתח',
+
+    'accidentals' => 'דיאזים ובמולים',
+
+    'beats' => 'פעימות בתיבה',
+
+    'subdivision' => 'קליקים',
+
     'choices' => [
         'ai' => 'AI (תמונות צילום)',
         'solid' => 'רקע אחיד (לוגואים)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° עם כיוון השעון',
         'rotate_180' => '180°',
         'rotate_270' => '90° נגד כיוון השעון',
+        'chord_major' => 'מז\'ור',
+        'chord_minor' => 'מינור',
+        'chord_diminished' => 'מופחת',
+        'chord_augmented' => 'מוגדל',
+        'chord_sus2' => 'סוספנדד 2 (sus2)',
+        'chord_sus4' => 'סוספנדד 4 (sus4)',
+        'chord_dominant7' => 'ספטאקורד דומיננטי',
+        'chord_major7' => 'ספטאקורד מז\'ור',
+        'chord_minor7' => 'ספטאקורד מינור',
+        'chord_half_diminished7' => 'ספטאקורד חצי מופחת',
+        'chord_diminished7' => 'ספטאקורד מופחת',
+        'chord_major6' => 'סקסטאקורד מז\'ור',
+        'chord_minor6' => 'סקסטאקורד מינור',
+        'chord_add9' => 'תוספת נונה (add9)',
+        'root_position' => 'מצב יסוד',
+        'first_inversion' => 'היפוך ראשון',
+        'second_inversion' => 'היפוך שני',
+        'third_inversion' => 'היפוך שלישי',
+        'scale_major' => 'מז\'ור',
+        'scale_natural_minor' => 'מינור טבעי',
+        'scale_harmonic_minor' => 'מינור הרמוני',
+        'scale_melodic_minor' => 'מינור מלודי',
+        'scale_major_pentatonic' => 'פנטטוני מז\'ורי',
+        'scale_minor_pentatonic' => 'פנטטוני מינורי',
+        'scale_blues' => 'בלוז',
+        'scale_dorian' => 'דורי',
+        'scale_mixolydian' => 'מיקסולידי',
+        'right_hand' => 'יד ימין',
+        'left_hand' => 'יד שמאל',
+        'treble' => 'סול (מפתח סול)',
+        'bass' => 'בס (מפתח פה)',
+        'both_clefs' => 'מפתח סול ומפתח פה',
+        'quarter_notes' => 'כל פעמה',
+        'eighth_notes' => '2 בפעמה',
+        'triplets' => '3 בפעמה (שלישיות)',
+        'sixteenth_notes' => '4 בפעמה',
     ],
 ];

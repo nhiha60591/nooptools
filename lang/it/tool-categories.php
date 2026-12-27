@@ -50,4 +50,9 @@ return [
         'name' => 'Calcolatori finanziari',
         'description' => 'Calcola rate di prestiti e mutui, interesse composto, obiettivi di risparmio e ritorno sull\'investimento.',
     ],
+
+    'music' => [
+        'name' => 'Strumenti musicali',
+        'description' => 'Impara il pianoforte: suona online, trova accordi e scale, esercitati a leggere le note e tieni il tempo.',
+    ],
 ];

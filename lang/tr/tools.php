@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Yatırılan tutar',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Sanal Piyano',
+        'title' => 'Sanal Piyano - Klavyenizle Online Piyano Çalın',
+        'description' => 'Tarayıcınızda fare, dokunmatik ekran, bilgisayar klavyesi veya MIDI klavye ile piyano çalın; çaldığınız her notanın ve akorun adını görün.',
+        'faq' => [
+            [
+                'question' => 'Piyano çalmak için hangi bilgisayar tuşları kullanılır?',
+                'answer' => 'A, S, D, F, G, H, J, K, L ve ; tuşları beyaz tuşları, W, E, T, Y, U, O ve P tuşları siyah tuşları çalar. Z ve X tuşları oktavı aşağı ve yukarı kaydırır.',
+            ],
+            [
+                'question' => 'Bazı akorlar bilgisayar klavyemde neden ses vermiyor?',
+                'answer' => 'Birçok bilgisayar klavyesi, üç veya daha fazla tuşun bazı kombinasyonlarına aynı anda basıldığını algılayamaz. Dokunmatik ekranda veya MIDI klavyede böyle bir sınır yoktur.',
+            ],
+            [
+                'question' => 'Gerçek bir dijital piyanoyu bağlayabilir miyim?',
+                'answer' => 'Evet; piyanonuzda USB veya Bluetooth MIDI varsa ve tarayıcınız Web MIDI\'yi destekliyorsa (Chrome, Edge ve Firefox destekler) bağlayabilirsiniz. Tarayıcı desteklemiyorsa bağlan düğmesi gizlenir.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piyano klavyesi',
+            'playing' => 'Çaldığınız',
+            'octave' => 'Bilgisayar tuşları şuradan başlar:',
+            'octave_down' => 'Bir oktav aşağı',
+            'octave_up' => 'Bir oktav yukarı',
+            'connect_midi' => 'MIDI klavyeyi bağla',
+            'midi_connected' => 'Bağlandı: :name',
+            'midi_none' => 'MIDI klavye bulunamadı. Bir tane takın, otomatik olarak bağlanır.',
+            'midi_denied' => 'Tarayıcı MIDI erişimini engelledi. Site ayarlarından izin verip tekrar deneyin.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Piyano Akor Bulucu',
+        'title' => 'Piyano Akor Bulucu - Akorlar, Notalar ve Çevrimler',
+        'description' => 'Herhangi bir akorun hangi piyano tuşlarından oluştuğunu görün. Kök sesi, akor türünü ve çevrimi seçin; notaları, akor sembolünü ve sesini alın.',
+        'faq' => [
+            [
+                'question' => 'Çevrim (inversiyon) nedir?',
+                'answer' => 'Aynı akorun en altında farklı bir notanın bulunmasıdır. Do majör akoru, ana konumda Do–Mi–Sol, birinci çevrimde Mi–Sol–Do, ikinci çevrimde Sol–Do–Mi şeklindedir.',
+            ],
+            [
+                'question' => 'C/E içindeki eğik çizgi ne anlama gelir?',
+                'answer' => 'Eğik çizgiden sonraki harf en alttaki notadır. C/E, en altında Mi bulunan bir Do majör akorudur; yani birinci çevrimidir.',
+            ],
+            [
+                'question' => 'Bir siyah tuş neden bir akorda Re♭, başka bir akorda Do♯ olarak adlandırılır?',
+                'answer' => 'Tuş aynıdır. Ad, akora göre değişir; çünkü akordaki her notanın kendi harfi vardır. Akor bulucu, en az diyez ve bemol gerektiren kök adını seçer.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piyano klavyesi',
+            'inversion_missing' => 'Bu akorun burada 3. çevrimi yok, bu yüzden 2. çevrim gösteriliyor.',
+            'play_chord' => 'Akoru çal',
+            'play_notes' => 'Nota nota çal',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Piyano Gam Bulucu',
+        'title' => 'Piyano Gam Bulucu - Gamlar, Notalar ve Parmak Numaraları',
+        'description' => 'Piyanoda majör, minör, pentatonik, blues ve modal gamların tuşlarını, notalarını ve parmak numaralarını görün; her birini dinleyin.',
+        'faq' => [
+            [
+                'question' => 'Parmak numaraları ne anlama gelir?',
+                'answer' => 'Her iki elde de sayım baş parmaktan başlar: 1 baş parmak, 2 işaret parmağı, 3 orta parmak, 4 yüzük parmağı, 5 serçe parmaktır.',
+            ],
+            [
+                'question' => 'Tek doğru parmak düzeni bu mu?',
+                'answer' => 'Hayır. Bu, bir oktav çıkış için yaygın olarak öğretilen bir parmak düzenidir; inmek için tersten çalın. Bazı gamlarda öğretmenler ve kitaplar farklı düzenler önerir, daha uzun geçişlerde de en üst notadaki parmak değişir.',
+            ],
+            [
+                'question' => 'Minör gamlar arasındaki fark nedir?',
+                'answer' => 'Doğal minör, ton işaretindeki notaları kullanır. Armonik minör 7. notayı yükseltir. Melodik minör 6. ve 7. notayı yükseltir; geleneksel olarak çıkarken böyle, inerken doğal minör olarak çalınır. Burada ise iki yönde de aynı çalınır.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piyano klavyesi',
+            'notes' => 'Notalar',
+            'degrees' => 'Dereceler',
+            'finger_numbers' => '1 baş parmak, 5 ise serçe parmaktır.',
+            'no_fingering' => 'Parmak numaraları majör, doğal minör ve armonik minör gamlar için gösterilir.',
+            'play_scale' => 'Gamı çal',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Piyano Nota Çalışması',
+        'title' => 'Piyano Nota Çalışması - Nota Okumayı Pratik Edin',
+        'description' => 'Piyano notalarını okumayı öğrenin. Sol veya fa anahtarı portesinde bir nota görün, tuşuna basın ve doğruluğunuzu ile serinizi takip edin.',
+        'faq' => [
+            [
+                'question' => 'Puan nasıl hesaplanır?',
+                'answer' => 'Yalnızca her notadaki ilk denemeniz sayılır. İpucu kullanmak yanlış sayılır, notayı atlamak ise puanı değiştirmez.',
+            ],
+            [
+                'question' => 'Oktav önemli mi?',
+                'answer' => 'Evet. Porte üzerindeki her yer tam olarak tek bir tuşa karşılık gelir; bu yüzden başka bir oktavdaki doğru harf yanlış sayılır. Yolunuzu bulmanıza yardımcı olmak için klavyedeki her Do (C) tuşu etiketlenmiştir.',
+            ],
+            [
+                'question' => 'Cevabı kendi piyanomda verebilir miyim?',
+                'answer' => 'Evet, bunu destekleyen Chrome, Edge veya Firefox gibi bir tarayıcıda MIDI ile bağlanmış bir dijital piyano ile yapabilirsiniz.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Piyano klavyesi',
+            'staff' => 'Okunacak tek notalı porte',
+            'prompt' => 'Bu nota hangi tuş?',
+            'correct_answer' => 'Doğru, bu :note',
+            'wrong_answer' => 'Bu :note idi. Tekrar deneyin.',
+            'score' => 'İlk deneme',
+            'accuracy' => 'Doğruluk',
+            'streak' => 'Seri',
+            'best_streak' => 'En iyi seri',
+            'hint' => 'Tuşu göster',
+            'skip' => 'Atla',
+            'reset' => 'Baştan başla',
+            'connect_midi' => 'MIDI klavyesini bağla',
+            'midi_connected' => 'Bağlandı: :name',
+            'midi_none' => 'MIDI klavye bulunamadı. Bir tane takın, kendiliğinden bağlanır.',
+            'midi_denied' => 'Tarayıcı MIDI erişimini engelledi. Site ayarlarından izin verip tekrar deneyin.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Çevrimiçi Metronom - Tempo Tuşlu Ücretsiz BPM Metronomu',
+        'description' => '30 ile 250 BPM arasında vurgulu ilk vuruş, alt bölümler ve tempo tuşu olan çevrimiçi metronom ile düzenli tempoyu koruyun.',
+        'faq' => [
+            [
+                'question' => 'BPM ne demek?',
+                'answer' => 'Dakikadaki vuruş sayısı. 60 BPM\'de her saniye bir vuruş, 120 BPM\'de iki vuruş vardır.',
+            ],
+            [
+                'question' => 'Bir şarkının temposunu nasıl bulurum?',
+                'answer' => 'Her vuruşta Tap\'e basın. Birkaç dokunuştan sonra metronom ortalama tempoyu gösterir. Yeniden başlamak için iki saniye bekleyin.',
+            ],
+            [
+                'question' => 'Hangi tempoda çalışmalıyım?',
+                'answer' => 'Yavaş gelse bile hata yapmadığınız bir hızla başlayın. Pasajı arka arkaya birkaç kez temiz çalabildiğinizde hızı 2 ile 5 BPM artırın.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM daha yavaş',
+            'faster' => '1 BPM daha hızlı',
+            'start' => 'Başlat',
+            'stop' => 'Durdur',
+            'tap' => 'Tempoyu vurarak belirle',
+        ],
+    ],
 ];

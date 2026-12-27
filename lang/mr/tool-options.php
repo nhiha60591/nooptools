@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'रंग सहनशीलता',
 
+    'show_names' => 'स्वरांची नावे',
+
+    'show_keys' => 'कॉम्प्युटर कीज',
+
+    'sustain' => 'सस्टेन',
+
+    'root' => 'मूळ स्वर',
+
+    'chord' => 'कॉर्ड',
+
+    'inversion' => 'इन्व्हर्जन',
+
+    'scale' => 'स्केल',
+
+    'hand' => 'हात',
+
+    'clef' => 'क्लेफ',
+
+    'accidentals' => 'शार्प आणि फ्लॅट',
+
+    'beats' => 'प्रति बार बीट्स',
+
+    'subdivision' => 'क्लिक्स',
+
     'choices' => [
         'ai' => 'AI (फोटो)',
         'solid' => 'एकरंगी बॅकग्राउंड (लोगो)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° घड्याळाच्या दिशेने',
         'rotate_180' => '180°',
         'rotate_270' => '90° घड्याळाच्या उलट दिशेने',
+        'chord_major' => 'मेजर',
+        'chord_minor' => 'मायनर',
+        'chord_diminished' => 'डिमिनिश्ड',
+        'chord_augmented' => 'ऑगमेंटेड',
+        'chord_sus2' => 'सस्पेंडेड 2रा (sus2)',
+        'chord_sus4' => 'सस्पेंडेड 4था (sus4)',
+        'chord_dominant7' => 'डॉमिनंट 7वा',
+        'chord_major7' => 'मेजर 7वा',
+        'chord_minor7' => 'मायनर 7वा',
+        'chord_half_diminished7' => 'हाफ-डिमिनिश्ड 7वा',
+        'chord_diminished7' => 'डिमिनिश्ड 7वा',
+        'chord_major6' => 'मेजर 6वा',
+        'chord_minor6' => 'मायनर 6वा',
+        'chord_add9' => 'अ‍ॅडेड 9वा (add9)',
+        'root_position' => 'रूट पोझिशन',
+        'first_inversion' => 'पहिले इन्व्हर्जन',
+        'second_inversion' => 'दुसरे इन्व्हर्जन',
+        'third_inversion' => 'तिसरे इन्व्हर्जन',
+        'scale_major' => 'मेजर',
+        'scale_natural_minor' => 'नॅचरल मायनर',
+        'scale_harmonic_minor' => 'हार्मोनिक मायनर',
+        'scale_melodic_minor' => 'मेलोडिक मायनर',
+        'scale_major_pentatonic' => 'मेजर पेंटाटोनिक',
+        'scale_minor_pentatonic' => 'मायनर पेंटाटोनिक',
+        'scale_blues' => 'ब्लूज',
+        'scale_dorian' => 'डोरियन',
+        'scale_mixolydian' => 'मिक्सोलिडियन',
+        'right_hand' => 'उजवा हात',
+        'left_hand' => 'डावा हात',
+        'treble' => 'ट्रेबल',
+        'bass' => 'बास',
+        'both_clefs' => 'ट्रेबल आणि बास',
+        'quarter_notes' => 'प्रत्येक बीटवर',
+        'eighth_notes' => 'प्रति बीट २',
+        'triplets' => 'प्रति बीट ३ (ट्रिपलेट्स)',
+        'sixteenth_notes' => 'प्रति बीट ४',
     ],
 ];

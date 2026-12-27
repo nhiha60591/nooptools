@@ -50,4 +50,9 @@ return [
         'name' => 'Finansräknare',
         'description' => 'Beräkna låne- och bolånebetalningar, ränta på ränta, sparmål och avkastning på investeringar.',
     ],
+
+    'music' => [
+        'name' => 'Musikverktyg',
+        'description' => 'Lär dig spela piano: spela online, hitta ackord och skalor, öva på att läsa noter och hålla takten.',
+    ],
 ];

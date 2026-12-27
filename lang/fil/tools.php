@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Halagang inilagak',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtual Piano',
+        'title' => 'Virtual Piano - Tumugtog ng Piano Online gamit ang Iyong Keyboard',
+        'description' => 'Tumugtog ng piano sa iyong browser gamit ang mouse, touch, keyboard ng computer o MIDI keyboard, at makita ang pangalan ng bawat nota at chord na tinutugtog mo.',
+        'faq' => [
+            [
+                'question' => 'Aling mga key ng computer ang tumutugtog ng piano?',
+                'answer' => 'Ang A, S, D, F, G, H, J, K, L at ; ay tumutugtog ng mga puting key, at ang W, E, T, Y, U, O at P naman ay mga itim na key. Ang Z at X ay naglilipat ng isang octave pababa at pataas.',
+            ],
+            [
+                'question' => 'Bakit hindi tumutunog ang ilang chord mula sa keyboard ng computer ko?',
+                'answer' => 'Maraming keyboard ng computer ang hindi kayang tumanggap ng ilang kombinasyon ng tatlo o higit pang key nang sabay-sabay. Walang ganitong limitasyon ang touch o ang MIDI keyboard.',
+            ],
+            [
+                'question' => 'Maaari ba akong magkonekta ng totoong digital piano?',
+                'answer' => 'Oo, kung may USB o Bluetooth MIDI ito at sinusuportahan ng browser mo ang Web MIDI, tulad ng Chrome, Edge at Firefox. Nakatago ang button ng pagkonekta kapag hindi ito sinusuportahan ng browser.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard ng piano',
+            'playing' => 'Tinutugtog mo ang',
+            'octave' => 'Magsisimula ang mga key ng computer sa',
+            'octave_down' => 'Isang octave pababa',
+            'octave_up' => 'Isang octave pataas',
+            'connect_midi' => 'Ikonekta ang MIDI keyboard',
+            'midi_connected' => 'Nakakonekta: :name',
+            'midi_none' => 'Walang nakitang MIDI keyboard. Isaksak ang isa at kusa itong kokonekta.',
+            'midi_denied' => 'Hinarang ng browser ang access sa MIDI. Payagan ito sa mga setting ng site at subukang muli.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Piano Chord Finder',
+        'title' => 'Piano Chord Finder - Mga Chord, Nota at Inversion',
+        'description' => 'Alamin kung aling mga key ng piano ang bumubuo sa anumang chord. Pumili ng root, uri ng chord at inversion para makuha ang mga nota, ang simbolo ng chord at ang tunog.',
+        'faq' => [
+            [
+                'question' => 'Ano ang inversion?',
+                'answer' => 'Ito ang parehong chord na may ibang nota sa ibaba. Ang C major ay C–E–G sa root position, E–G–C sa first inversion at G–C–E sa second inversion.',
+            ],
+            [
+                'question' => 'Ano ang ibig sabihin ng slash sa C/E?',
+                'answer' => 'Ang letra pagkatapos ng slash ang pinakamababang nota. Ang C/E ay C major chord na may E sa ibaba, na siyang first inversion nito.',
+            ],
+            [
+                'question' => 'Bakit D♭ ang tawag sa isang itim na key sa isang chord at C♯ naman sa iba?',
+                'answer' => 'Iisang key lang ito. Nakadepende ang pangalan sa chord, dahil bawat nota ng chord ay may sarili nitong letra. Pinipili ng finder ang pangalan ng root na may pinakakaunting sharp at flat.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard ng piano',
+            'inversion_missing' => 'Walang 3rd inversion ang chord na ito rito, kaya ipinapakita ang 2nd inversion.',
+            'play_chord' => 'Tugtugin ang chord',
+            'play_notes' => 'Isang nota bawat beses',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Piano Scale Finder',
+        'title' => 'Piano Scale Finder - Mga Scale, Nota at Fingering',
+        'description' => 'Tingnan ang mga key, nota at numero ng daliri ng mga major, minor, pentatonic, blues at modal na scale sa piano, at pakinggan ang bawat isa.',
+        'faq' => [
+            [
+                'question' => 'Ano ang ibig sabihin ng mga numero ng daliri?',
+                'answer' => 'Sa magkabilang kamay, nagsisimula ang bilang sa hinlalaki: 1 ang hinlalaki, 2 ang hintuturo, 3 ang hinlalato, 4 ang palasingsingan at 5 ang hinliliit.',
+            ],
+            [
+                'question' => 'Ito lang ba ang tamang fingering?',
+                'answer' => 'Hindi. Isa itong malawakang itinuturong fingering para sa isang octave pataas; tugtugin ito nang pabaligtad para pababa. May pagkakaiba ang mga guro at libro sa ilang scale, at binabago ng mas mahahabang takbo ang daliri sa pinakamataas na nota.',
+            ],
+            [
+                'question' => 'Ano ang pagkakaiba ng mga minor na scale?',
+                'answer' => 'Ginagamit ng natural minor ang mga nota ng key signature nito. Itinataas ng harmonic minor ang ika-7 nota. Itinataas ng melodic minor ang ika-6 at ika-7; tradisyonal itong tinutugtog nang ganoon pataas at bilang natural minor pababa. Dito, pareho ang pagtugtog nito sa dalawang direksyon.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard ng piano',
+            'notes' => 'Mga nota',
+            'degrees' => 'Mga degree',
+            'finger_numbers' => 'Ang 1 ay ang hinlalaki at ang 5 ay ang hinliliit.',
+            'no_fingering' => 'Ipinapakita ang daliri (fingering) para sa major, natural minor at harmonic minor na mga eskala.',
+            'play_scale' => 'I-play ang eskala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Piano Note Trainer',
+        'title' => 'Piano Note Trainer - Magsanay Magbasa ng Sheet Music',
+        'description' => 'Matutong magbasa ng mga nota ng piano. Tingnan ang nota sa treble o bass staff, pindutin ang key nito, at subaybayan ang iyong katumpakan at streak.',
+        'faq' => [
+            [
+                'question' => 'Paano binibilang ang iskor?',
+                'answer' => 'Ang unang subok mo lang sa bawat nota ang binibilang. Ang paggamit ng hint ay itinuturing na mali, at ang pag-skip ng nota ay hindi nagbabago sa iskor.',
+            ],
+            [
+                'question' => 'Mahalaga ba ang octave?',
+                'answer' => 'Oo. Bawat puwesto sa staff ay isang eksaktong key, kaya ang tamang letra sa ibang octave ay mamarkahang mali. May label ang bawat C sa keyboard para madali mong mahanap ang daan.',
+            ],
+            [
+                'question' => 'Puwede ba akong sumagot sa sarili kong piano?',
+                'answer' => 'Oo, gamit ang digital piano na nakakonekta sa MIDI sa browser na sumusuporta nito, gaya ng Chrome, Edge o Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard ng piano',
+            'staff' => 'Staff na may isang nota na babasahin',
+            'prompt' => 'Aling key ang nota na ito?',
+            'correct_answer' => 'Tama, ito ay :note',
+            'wrong_answer' => 'Iyon ay :note. Subukan muli.',
+            'score' => 'Unang subok',
+            'accuracy' => 'Katumpakan',
+            'streak' => 'Streak',
+            'best_streak' => 'Pinakamahusay na streak',
+            'hint' => 'Ipakita ang key',
+            'skip' => 'I-skip',
+            'reset' => 'Magsimulang muli',
+            'connect_midi' => 'Ikonekta ang MIDI keyboard',
+            'midi_connected' => 'Nakakonekta: :name',
+            'midi_none' => 'Walang nakitang MIDI keyboard. Isaksak ang isa at kusa itong kokonekta.',
+            'midi_denied' => 'Hinarang ng browser ang access sa MIDI. Payagan ito sa mga setting ng site at subukan muli.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronome',
+        'title' => 'Online Metronome - Libreng BPM Click na may Tap Tempo',
+        'description' => 'Panatilihin ang tamang tiyempo gamit ang online metronome mula 30 hanggang 250 BPM, na may may-diing unang beat, mga subdivision at tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Ano ang ibig sabihin ng BPM?',
+                'answer' => 'Beats per minute. Sa 60 BPM ay may isang beat bawat segundo, at sa 120 BPM ay dalawa.',
+            ],
+            [
+                'question' => 'Paano ko malalaman ang tempo ng isang kanta?',
+                'answer' => 'Pindutin ang Tap sa bawat beat. Pagkatapos ng ilang tap, ipapakita ng metronome ang karaniwang tempo. Maghintay ng dalawang segundo para magsimulang muli.',
+            ],
+            [
+                'question' => 'Sa anong tempo ako dapat magsanay?',
+                'answer' => 'Magsimula sa bilis na wala kang pagkakamali, kahit mabagal ang pakiramdam. Dagdagan ito ng 2 hanggang 5 BPM kapag nata-tugtog mo nang malinis ang bahagi nang ilang beses nang sunod-sunod.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'Mas mabagal ng 1 BPM',
+            'faster' => 'Mas mabilis ng 1 BPM',
+            'start' => 'Simulan',
+            'stop' => 'Itigil',
+            'tap' => 'I-tap ang tempo',
+        ],
+    ],
 ];

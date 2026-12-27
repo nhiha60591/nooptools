@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Toleranță de culoare',
 
+    'show_names' => 'Numele notelor',
+
+    'show_keys' => 'Tastele calculatorului',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Fundamentală',
+
+    'chord' => 'Acord',
+
+    'inversion' => 'Răsturnare',
+
+    'scale' => 'Gamă',
+
+    'hand' => 'Mâna',
+
+    'clef' => 'Cheie',
+
+    'accidentals' => 'Diezi și bemoli',
+
+    'beats' => 'Timpi pe măsură',
+
+    'subdivision' => 'Pulsații',
+
     'choices' => [
         'ai' => 'AI (fotografii)',
         'solid' => 'Fundal uniform (logo-uri)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° în sensul acelor de ceasornic',
         'rotate_180' => '180°',
         'rotate_270' => '90° în sens invers acelor de ceasornic',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminuat',
+        'chord_augmented' => 'Augmentat',
+        'chord_sus2' => 'Cvartă suspendată 2 (sus2)',
+        'chord_sus4' => 'Cvartă suspendată 4 (sus4)',
+        'chord_dominant7' => 'Septimă dominantă',
+        'chord_major7' => 'Septimă majoră',
+        'chord_minor7' => 'Septimă minoră',
+        'chord_half_diminished7' => 'Septimă semidiminuată',
+        'chord_diminished7' => 'Septimă diminuată',
+        'chord_major6' => 'Sextă majoră',
+        'chord_minor6' => 'Sextă minoră',
+        'chord_add9' => 'Nonă adăugată (add9)',
+        'root_position' => 'Poziție fundamentală',
+        'first_inversion' => 'Răsturnarea I',
+        'second_inversion' => 'Răsturnarea a II-a',
+        'third_inversion' => 'Răsturnarea a III-a',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Minor natural',
+        'scale_harmonic_minor' => 'Minor armonic',
+        'scale_melodic_minor' => 'Minor melodic',
+        'scale_major_pentatonic' => 'Pentatonică majoră',
+        'scale_minor_pentatonic' => 'Pentatonică minoră',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorică',
+        'scale_mixolydian' => 'Mixolidică',
+        'right_hand' => 'Mâna dreaptă',
+        'left_hand' => 'Mâna stângă',
+        'treble' => 'Cheia sol',
+        'bass' => 'Cheia fa',
+        'both_clefs' => 'Cheia sol și cheia fa',
+        'quarter_notes' => 'Pe fiecare timp',
+        'eighth_notes' => '2 pe timp',
+        'triplets' => '3 pe timp (triolete)',
+        'sixteenth_notes' => '4 pe timp',
     ],
 ];

@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Zainwestowana kwota',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Wirtualne pianino',
+        'title' => 'Wirtualne pianino – graj na pianinie online za pomocą klawiatury',
+        'description' => 'Graj na pianinie w przeglądarce za pomocą myszy, ekranu dotykowego, klawiatury komputera lub klawiatury MIDI i zobacz nazwę każdej zagranej nuty i każdego akordu.',
+        'faq' => [
+            [
+                'question' => 'Które klawisze komputera grają na pianinie?',
+                'answer' => 'A, S, D, F, G, H, J, K, L i ; grają białe klawisze, a W, E, T, Y, U, O i P grają czarne klawisze. Z i X zmieniają oktawę w dół i w górę.',
+            ],
+            [
+                'question' => 'Dlaczego niektóre akordy nie brzmią z klawiatury komputera?',
+                'answer' => 'Wiele klawiatur komputerowych nie potrafi zgłosić niektórych kombinacji trzech lub więcej jednocześnie wciśniętych klawiszy. Ekran dotykowy lub klawiatura MIDI nie mają takiego ograniczenia.',
+            ],
+            [
+                'question' => 'Czy mogę podłączyć prawdziwe pianino cyfrowe?',
+                'answer' => 'Tak, jeśli ma MIDI przez USB lub Bluetooth, a Twoja przeglądarka obsługuje Web MIDI, jak Chrome, Edge i Firefox. Gdy przeglądarka go nie obsługuje, przycisk połączenia jest ukryty.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klawiatura pianina',
+            'playing' => 'Grasz',
+            'octave' => 'Klawisze komputera zaczynają się od',
+            'octave_down' => 'Oktawa w dół',
+            'octave_up' => 'Oktawa w górę',
+            'connect_midi' => 'Połącz klawiaturę MIDI',
+            'midi_connected' => 'Połączono: :name',
+            'midi_none' => 'Nie znaleziono klawiatury MIDI. Podłącz ją, a połączy się automatycznie.',
+            'midi_denied' => 'Przeglądarka zablokowała dostęp do MIDI. Zezwól na niego w ustawieniach witryny i spróbuj ponownie.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Wyszukiwarka akordów na pianinie',
+        'title' => 'Wyszukiwarka akordów na pianinie – akordy, dźwięki i przewroty',
+        'description' => 'Zobacz, z jakich klawiszy pianina składa się dowolny akord. Wybierz dźwięk podstawowy, rodzaj akordu i przewrót, aby poznać nuty, symbol akordu i usłyszeć jego brzmienie.',
+        'faq' => [
+            [
+                'question' => 'Co to jest przewrót?',
+                'answer' => 'Ten sam akord z inną nutą na dole. C-dur to C–E–G w postaci zasadniczej, E–G–C w pierwszym przewrocie i G–C–E w drugim przewrocie.',
+            ],
+            [
+                'question' => 'Co oznacza ukośnik w C/E?',
+                'answer' => 'Litera po ukośniku to najniższy dźwięk. C/E to akord C-dur z dźwiękiem E na dole, czyli jego pierwszy przewrót.',
+            ],
+            [
+                'question' => 'Dlaczego ten sam czarny klawisz w jednym akordzie nazywa się D♭, a w innym C♯?',
+                'answer' => 'To ten sam klawisz. Nazwa zależy od akordu, ponieważ każdy dźwięk akordu ma własną literę. Wyszukiwarka wybiera nazwę dźwięku podstawowego, która wymaga najmniej krzyżyków i bemoli.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klawiatura pianina',
+            'inversion_missing' => 'Ten akord nie ma tutaj trzeciego przewrotu, więc pokazano drugi przewrót.',
+            'play_chord' => 'Zagraj akord',
+            'play_notes' => 'Po jednym dźwięku',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Wyszukiwarka skal na pianinie',
+        'title' => 'Wyszukiwarka skal na pianinie – skale, dźwięki i palcowanie',
+        'description' => 'Zobacz klawisze, dźwięki i numery palców skal durowych, molowych, pentatonicznych, bluesowych i modalnych na pianinie oraz posłuchaj, jak brzmi każda z nich.',
+        'faq' => [
+            [
+                'question' => 'Co oznaczają numery palców?',
+                'answer' => 'W obu rękach liczy się od kciuka: 1 to kciuk, 2 palec wskazujący, 3 palec środkowy, 4 palec serdeczny, a 5 mały palec.',
+            ],
+            [
+                'question' => 'Czy to jedyne poprawne palcowanie?',
+                'answer' => 'Nie. To powszechnie nauczane palcowanie na jedną oktawę w górę; aby zejść w dół, zagraj je od końca. Nauczyciele i podręczniki różnią się w przypadku niektórych skal, a w dłuższych przebiegach zmienia się palec na najwyższym dźwięku.',
+            ],
+            [
+                'question' => 'Czym różnią się skale molowe?',
+                'answer' => 'Moll naturalny używa dźwięków swojej armatury. Moll harmoniczny podwyższa siódmy stopień. Moll melodyczny podwyższa szósty i siódmy stopień; tradycyjnie gra się go tak w górę, a w dół jak moll naturalny. Tutaj brzmi tak samo w obu kierunkach.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klawiatura pianina',
+            'notes' => 'Nuty',
+            'degrees' => 'Stopnie',
+            'finger_numbers' => '1 to kciuk, a 5 to mały palec.',
+            'no_fingering' => 'Palcowanie jest pokazywane dla gam durowej, molowej naturalnej i molowej harmonicznej.',
+            'play_scale' => 'Odtwórz gamę',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Trener nut na pianinie',
+        'title' => 'Trener nut na pianinie - ćwicz czytanie nut',
+        'description' => 'Naucz się czytać nuty na pianino. Zobacz nutę na pięciolinii w kluczu wiolinowym lub basowym, naciśnij odpowiedni klawisz i śledź swoją skuteczność oraz serię.',
+        'faq' => [
+            [
+                'question' => 'Jak liczony jest wynik?',
+                'answer' => 'Liczy się tylko pierwsza próba dla każdej nuty. Użycie podpowiedzi liczy się jako błąd, a pominięcie nuty nie zmienia wyniku.',
+            ],
+            [
+                'question' => 'Czy oktawa ma znaczenie?',
+                'answer' => 'Tak. Każde miejsce na pięciolinii odpowiada jednemu konkretnemu klawiszowi, więc właściwa litera w innej oktawie jest uznawana za błędną. Każde C na klawiaturze jest opisane, aby łatwiej się było odnaleźć.',
+            ],
+            [
+                'question' => 'Czy mogę odpowiadać na własnym pianinie?',
+                'answer' => 'Tak, jeśli masz pianino cyfrowe podłączone przez MIDI i używasz przeglądarki, która to obsługuje, np. Chrome, Edge lub Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klawiatura pianina',
+            'staff' => 'Pięciolinia z jedną nutą do odczytania',
+            'prompt' => 'Jaki to klawisz?',
+            'correct_answer' => 'Dobrze, to :note',
+            'wrong_answer' => 'To było :note. Spróbuj ponownie.',
+            'score' => 'Pierwsza próba',
+            'accuracy' => 'Skuteczność',
+            'streak' => 'Seria',
+            'best_streak' => 'Najlepsza seria',
+            'hint' => 'Pokaż klawisz',
+            'skip' => 'Pomiń',
+            'reset' => 'Zacznij od nowa',
+            'connect_midi' => 'Połącz klawiaturę MIDI',
+            'midi_connected' => 'Połączono: :name',
+            'midi_none' => 'Nie znaleziono klawiatury MIDI. Podłącz ją, a połączy się automatycznie.',
+            'midi_denied' => 'Przeglądarka zablokowała dostęp do MIDI. Zezwól na niego w ustawieniach witryny i spróbuj ponownie.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Metronom online - darmowy metronom BPM z funkcją tap tempo',
+        'description' => 'Utrzymuj równe tempo dzięki metronomowi online od 30 do 250 BPM, z akcentem na pierwszą miarę, podziałami rytmicznymi i funkcją tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Co oznacza BPM?',
+                'answer' => 'Uderzenia na minutę (ang. beats per minute). Przy 60 BPM jest jedno uderzenie na sekundę, a przy 120 BPM dwa.',
+            ],
+            [
+                'question' => 'Jak sprawdzić tempo utworu?',
+                'answer' => 'Naciskaj Tap na każdą miarę. Po kilku kliknięciach metronom pokaże średnie tempo. Odczekaj dwie sekundy, aby zacząć od nowa.',
+            ],
+            [
+                'question' => 'W jakim tempie powinienem ćwiczyć?',
+                'answer' => 'Zacznij od tempa, w którym nie popełniasz błędów, nawet jeśli wydaje się wolne. Zwiększ je o 2-5 BPM, gdy kilka razy z rzędu zagrasz fragment czysto.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'Wolniej o 1 BPM',
+            'faster' => 'Szybciej o 1 BPM',
+            'start' => 'Start',
+            'stop' => 'Stop',
+            'tap' => 'Wystukaj tempo',
+        ],
+    ],
 ];

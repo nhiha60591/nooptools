@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Kleurtolerantie',
 
+    'show_names' => 'Notennamen',
+
+    'show_keys' => 'Computertoetsen',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Grondtoon',
+
+    'chord' => 'Akkoord',
+
+    'inversion' => 'Omkering',
+
+    'scale' => 'Toonladder',
+
+    'hand' => 'Hand',
+
+    'clef' => 'Sleutel',
+
+    'accidentals' => 'Kruisen en mollen',
+
+    'beats' => 'Tellen per maat',
+
+    'subdivision' => 'Klikken',
+
     'choices' => [
         'ai' => 'AI (foto’s)',
         'solid' => 'Effen achtergrond (logo’s)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° met de klok mee',
         'rotate_180' => '180°',
         'rotate_270' => '90° tegen de klok in',
+        'chord_major' => 'Majeur',
+        'chord_minor' => 'Mineur',
+        'chord_diminished' => 'Verminderd',
+        'chord_augmented' => 'Overmatig',
+        'chord_sus2' => 'Gesuspendeerde 2 (sus2)',
+        'chord_sus4' => 'Gesuspendeerde 4 (sus4)',
+        'chord_dominant7' => 'Dominant septiem',
+        'chord_major7' => 'Majeur septiem',
+        'chord_minor7' => 'Mineur septiem',
+        'chord_half_diminished7' => 'Halfverminderd septiem',
+        'chord_diminished7' => 'Verminderd septiem',
+        'chord_major6' => 'Majeur sext',
+        'chord_minor6' => 'Mineur sext',
+        'chord_add9' => 'Toegevoegde none (add9)',
+        'root_position' => 'Grondligging',
+        'first_inversion' => '1e omkering',
+        'second_inversion' => '2e omkering',
+        'third_inversion' => '3e omkering',
+        'scale_major' => 'Majeur',
+        'scale_natural_minor' => 'Natuurlijk mineur',
+        'scale_harmonic_minor' => 'Harmonisch mineur',
+        'scale_melodic_minor' => 'Melodisch mineur',
+        'scale_major_pentatonic' => 'Majeur pentatonisch',
+        'scale_minor_pentatonic' => 'Mineur pentatonisch',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorisch',
+        'scale_mixolydian' => 'Mixolydisch',
+        'right_hand' => 'Rechterhand',
+        'left_hand' => 'Linkerhand',
+        'treble' => 'Vioolsleutel',
+        'bass' => 'Bassleutel',
+        'both_clefs' => 'Viool- en bassleutel',
+        'quarter_notes' => 'Elke tel',
+        'eighth_notes' => '2 per tel',
+        'triplets' => '3 per tel (triolen)',
+        'sixteenth_notes' => '4 per tel',
     ],
 ];

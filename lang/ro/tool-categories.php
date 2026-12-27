@@ -50,4 +50,9 @@ return [
         'name' => 'Calculatoare financiare',
         'description' => 'Calculează ratele pentru credite și ipoteci, dobânda compusă, obiectivele de economisire și randamentul investițiilor.',
     ],
+
+    'music' => [
+        'name' => 'Instrumente muzicale',
+        'description' => 'Învață pianul: cântă online, găsește acorduri și game, exersează citirea notelor și păstrează ritmul.',
+    ],
 ];

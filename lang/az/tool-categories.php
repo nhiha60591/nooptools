@@ -50,4 +50,9 @@ return [
         'name' => 'Maliyyə kalkulyatorları',
         'description' => 'Kredit və ipoteka ödənişlərini, mürəkkəb faizi, yığım hədəflərini və investisiyanın gəlirliliyini hesablayın.',
     ],
+
+    'music' => [
+        'name' => 'Musiqi alətləri',
+        'description' => 'Pianino öyrənin: onlayn çalın, akkordları və qammaları tapın, not oxumağı məşq edin və tempi qoruyun.',
+    ],
 ];

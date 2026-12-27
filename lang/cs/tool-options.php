@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Tolerance barvy',
 
+    'show_names' => 'Názvy not',
+
+    'show_keys' => 'Klávesy počítače',
+
+    'sustain' => 'Pedál (sustain)',
+
+    'root' => 'Základní tón',
+
+    'chord' => 'Akord',
+
+    'inversion' => 'Obrat',
+
+    'scale' => 'Stupnice',
+
+    'hand' => 'Ruka',
+
+    'clef' => 'Klíč',
+
+    'accidentals' => 'Křížky a béčka',
+
+    'beats' => 'Dob v taktu',
+
+    'subdivision' => 'Doby v dělení',
+
     'choices' => [
         'ai' => 'AI (fotografie)',
         'solid' => 'Jednobarevné pozadí (loga)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° po směru hodinových ručiček',
         'rotate_180' => '180°',
         'rotate_270' => '90° proti směru hodinových ručiček',
+        'chord_major' => 'Durový',
+        'chord_minor' => 'Mollový',
+        'chord_diminished' => 'Zmenšený',
+        'chord_augmented' => 'Zvětšený',
+        'chord_sus2' => 'Sus2 (kvarta nebo sekunda místo tercie: sekunda)',
+        'chord_sus4' => 'Sus4 (kvarta místo tercie)',
+        'chord_dominant7' => 'Dominantní septakord',
+        'chord_major7' => 'Velký durový septakord',
+        'chord_minor7' => 'Mollový septakord',
+        'chord_half_diminished7' => 'Polozmenšený septakord',
+        'chord_diminished7' => 'Zmenšený septakord',
+        'chord_major6' => 'Durový sextakord',
+        'chord_minor6' => 'Mollový sextakord',
+        'chord_add9' => 'S přidanou nónou (add9)',
+        'root_position' => 'Základní poloha',
+        'first_inversion' => '1. obrat',
+        'second_inversion' => '2. obrat',
+        'third_inversion' => '3. obrat',
+        'scale_major' => 'Durová',
+        'scale_natural_minor' => 'Přirozená mollová',
+        'scale_harmonic_minor' => 'Harmonická mollová',
+        'scale_melodic_minor' => 'Melodická mollová',
+        'scale_major_pentatonic' => 'Durová pentatonika',
+        'scale_minor_pentatonic' => 'Mollová pentatonika',
+        'scale_blues' => 'Bluesová',
+        'scale_dorian' => 'Dórská',
+        'scale_mixolydian' => 'Mixolydická',
+        'right_hand' => 'Pravá ruka',
+        'left_hand' => 'Levá ruka',
+        'treble' => 'Houslový klíč',
+        'bass' => 'Basový klíč',
+        'both_clefs' => 'Houslový a basový klíč',
+        'quarter_notes' => 'Každá doba',
+        'eighth_notes' => '2 na dobu',
+        'triplets' => '3 na dobu (triioly)',
+        'sixteenth_notes' => '4 na dobu',
     ],
 ];

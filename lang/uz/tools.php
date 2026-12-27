@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Investitsiya summasi',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtual pianino',
+        'title' => 'Virtual pianino - kompyuter klaviaturasi bilan onlayn pianino chalish',
+        'description' => 'Brauzerda sichqoncha, sensorli ekran, kompyuter klaviaturasi yoki MIDI klaviatura bilan pianino chaling va chalgan har bir nota va akkordning nomini ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'Pianinoni kompyuterning qaysi tugmalari chaladi?',
+                'answer' => 'A, S, D, F, G, H, J, K, L va ; oq klavishalarni, W, E, T, Y, U, O va P esa qora klavishalarni chaladi. Z va X oktavani pastga va yuqoriga siljitadi.',
+            ],
+            [
+                'question' => 'Nega ba\'zi akkordlar kompyuter klaviaturamda eshitilmaydi?',
+                'answer' => 'Ko\'p kompyuter klaviaturalari uch yoki undan ko\'p tugmaning ayrim birikmalarini bir vaqtda sezmaydi. Sensorli ekran yoki MIDI klaviaturada bunday cheklov yo\'q.',
+            ],
+            [
+                'question' => 'Haqiqiy raqamli pianinoni ulash mumkinmi?',
+                'answer' => 'Ha, agar u USB yoki Bluetooth MIDI\'ga ega bo\'lsa va brauzeringiz Web MIDI\'ni qo\'llab-quvvatlasa (Chrome, Edge va Firefox qo\'llab-quvvatlaydi). Brauzer qo\'llab-quvvatlamasa, ulash tugmasi yashirinadi.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianino klaviaturasi',
+            'playing' => 'Siz chalyapsiz',
+            'octave' => 'Kompyuter tugmalari boshlanadigan oktava',
+            'octave_down' => 'Bir oktava pastga',
+            'octave_up' => 'Bir oktava yuqoriga',
+            'connect_midi' => 'MIDI klaviaturani ulash',
+            'midi_connected' => 'Ulandi: :name',
+            'midi_none' => 'MIDI klaviatura topilmadi. Uni ulang, u o\'zi ulanadi.',
+            'midi_denied' => 'Brauzer MIDI\'ga ruxsatni blokladi. Sayt sozlamalarida ruxsat bering va qayta urinib ko\'ring.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Pianino akkordlarini topish',
+        'title' => 'Pianino akkordlarini topish - akkordlar, notalar va inversiyalar',
+        'description' => 'Istalgan akkord pianinoning qaysi klavishalaridan iborat ekanini ko\'ring. Nota, akkord turi va inversiyani tanlab, notalar, akkord belgisi va ovozini oling.',
+        'faq' => [
+            [
+                'question' => 'Pianino klaviaturasi',
+                'answer' => 'Inversiya nima?',
+            ],
+            [
+                'question' => 'Xuddi shu akkord, ammo pastda boshqa nota turadi. Do major asosiy holatda C–E–G, birinchi inversiyada E–G–C, ikkinchi inversiyada G–C–E bo\'ladi.',
+                'answer' => 'C/E dagi qiyshiq chiziq nimani anglatadi?',
+            ],
+            [
+                'question' => 'Qiyshiq chiziqdan keyingi harf eng past notani bildiradi. C/E — pastida E bo\'lgan Do major akkordi, ya\'ni uning birinchi inversiyasi.',
+                'answer' => 'Nega bir qora klavisha bir akkordda D♭, boshqasida C♯ deb ataladi?',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Bu bir xil klavisha. Nomi akkordga bog\'liq, chunki akkorddagi har bir nota o\'z harfidan foydalanadi. Akkord qidirgich eng kam diyez va bemol talab qiladigan asos nomini tanlaydi.',
+            'inversion_missing' => 'Bu akkordda 3-inversiya yo\'q, shuning uchun 2-inversiya ko\'rsatilgan.',
+            'play_chord' => 'Akkordni chalish',
+            'play_notes' => 'Notalarni birma-bir chalish',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Pianino gammalarini topish',
+        'title' => 'Pianino gammalarini topish - gammalar, notalar va barmoq qo\'yilishi',
+        'description' => 'Pianinoda major, minor, pentatonik, blyuz va modal gammalarning klavishalari, notalari va barmoq raqamlarini ko\'ring hamda har birini tinglang.',
+        'faq' => [
+            [
+                'question' => 'Barmoq raqamlari nimani anglatadi?',
+                'answer' => 'Ikkala qo\'lda ham hisob bosh barmoqdan boshlanadi: 1 — bosh barmoq, 2 — ko\'rsatkich barmoq, 3 — o\'rta barmoq, 4 — nomsiz barmoq, 5 — jimjiloq.',
+            ],
+            [
+                'question' => 'Faqat shu barmoq qo\'yilishi to\'g\'rimi?',
+                'answer' => 'Yo\'q. Bu bir oktava yuqoriga chiqish uchun keng o\'rgatiladigan barmoq qo\'yilishi; pastga tushish uchun uni teskari tartibda chaling. Ba\'zi gammalar bo\'yicha ustozlar va kitoblar farq qiladi, uzunroq yugurishlarda esa eng yuqori notadagi barmoq o\'zgaradi.',
+            ],
+            [
+                'question' => 'Minor gammalar o\'rtasida qanday farq bor?',
+                'answer' => 'Natural minor o\'z kalit belgilaridagi notalardan foydalanadi. Garmonik minorda 7-nota ko\'tariladi. Melodik minorda 6- va 7-notalar ko\'tariladi; an\'anaga ko\'ra u yuqoriga shunday, pastga esa natural minor kabi chalinadi. Bu yerda u ikkala yo\'nalishda bir xil chalinadi.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianino klaviaturasi',
+            'notes' => 'Notalar',
+            'degrees' => 'Pog\'onalar',
+            'finger_numbers' => '1 — bosh barmoq, 5 — jimijoq.',
+            'no_fingering' => 'Barmoq qo\'yilishi mажор, natural minor va garmonik minor gammalari uchun ko\'rsatiladi.',
+            'play_scale' => 'Gammani ijro etish',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Pianino notalari trenajori',
+        'title' => 'Pianino notalari trenajori - nota o\'qishni mashq qiling',
+        'description' => 'Pianino notalarini o\'qishni o\'rganing. Skripka yoki bas kalitidagi notani ko\'ring, uning klavishasini bosing va aniqligingiz hamda ketma-ket to\'g\'ri javoblaringizni kuzating.',
+        'faq' => [
+            [
+                'question' => 'Hisob qanday yuritiladi?',
+                'answer' => 'Faqat har bir notadagi birinchi urinishingiz hisobga olinadi. Maslahatdan foydalanish xato hisoblanadi, notani o\'tkazib yuborish esa hisobga ta\'sir qilmaydi.',
+            ],
+            [
+                'question' => 'Oktava muhimmi?',
+                'answer' => 'Ha. Nota chizig\'idagi har bir o\'rin aniq bitta klavishaga mos keladi, shuning uchun boshqa oktavadagi to\'g\'ri harf xato deb belgilanadi. Yo\'lingizni topishga yordam berish uchun klaviaturadagi har bir C belgilangan.',
+            ],
+            [
+                'question' => 'O\'z pianinomda javob bera olamanmi?',
+                'answer' => 'Ha, MIDI orqali ulangan raqamli pianino va uni qo\'llab-quvvatlaydigan brauzer, masalan Chrome, Edge yoki Firefox bilan.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Pianino klaviaturasi',
+            'staff' => 'O\'qiladigan bitta notali nota chizig\'i',
+            'prompt' => 'Bu nota qaysi klavisha?',
+            'correct_answer' => 'To\'g\'ri, bu :note',
+            'wrong_answer' => 'Bu :note edi. Qayta urinib ko\'ring.',
+            'score' => 'Birinchi urinish',
+            'accuracy' => 'Aniqlik',
+            'streak' => 'Ketma-ket to\'g\'ri javoblar',
+            'best_streak' => 'Eng yaxshi seriya',
+            'hint' => 'Klavishani ko\'rsatish',
+            'skip' => 'O\'tkazib yuborish',
+            'reset' => 'Qaytadan boshlash',
+            'connect_midi' => 'MIDI klaviaturani ulash',
+            'midi_connected' => 'Ulandi: :name',
+            'midi_none' => 'MIDI klaviatura topilmadi. Uni ulang, u o\'zi ulanadi.',
+            'midi_denied' => 'Brauzer MIDI\'ga ruxsatni blokladi. Sayt sozlamalarida ruxsat bering va qayta urinib ko\'ring.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Onlayn metronom - BPM bo\'yicha bepul klik va tap temp',
+        'description' => '30 dan 250 BPM gacha onlayn metronom bilan ritmni bir tekis saqlang: urg\'uli birinchi zarb, bo\'laklarga bo\'lish va tap temp mavjud.',
+        'faq' => [
+            [
+                'question' => 'BPM nimani anglatadi?',
+                'answer' => 'Daqiqadagi zarblar soni. 60 BPM da har soniyada bitta zarb, 120 BPM da ikkita zarb bo\'ladi.',
+            ],
+            [
+                'question' => 'Qo\'shiqning tempini qanday topaman?',
+                'answer' => 'Har bir zarbda Tap tugmasini bosing. Bir necha bosishdan keyin metronom o\'rtacha tempni ko\'rsatadi. Qaytadan boshlash uchun ikki soniya kuting.',
+            ],
+            [
+                'question' => 'Qanday tempda mashq qilishim kerak?',
+                'answer' => 'Sekin tuyulsa ham, xato qilmaydigan tezlikdan boshlang. Parchani ketma-ket bir necha marta toza ijro eta olsangiz, tempni 2–5 BPM ga oshiring.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Temp',
+            'slower' => '1 BPM sekinroq',
+            'faster' => '1 BPM tezroq',
+            'start' => 'Boshlash',
+            'stop' => 'To‘xtatish',
+            'tap' => 'Temp bo‘yicha bosish',
+        ],
+    ],
 ];

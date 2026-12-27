@@ -34,6 +34,7 @@ final readonly class Tool
         public string $layout = 'workspace',
         public array $fields = [],
         public bool $runsOnServer = false,
+        public ?string $affiliate = null,
     ) {}
 
     /**
@@ -41,11 +42,13 @@ final readonly class Tool
      *
      * "input" is true (text), false (no input, e.g. generators), "image" (an image file read as a data URL)
      * or "form" (the options marked "form" are shown as a form in the input pane instead of the options bar).
-     * "layout" is "workspace" (input and output panes), "calculator" (number fields and a result panel)
-     * or "currency" (the currency converter's amount, currency pickers and result).
+     * "layout" is "workspace" (input and output panes), "calculator" (number fields and a result panel),
+     * "currency" (the currency converter's amount, currency pickers and result) or "music" (the tool's own
+     * view in tools/partials/music, e.g. a piano keyboard).
      * "processing" is "browser" (the default) or "server" when the input is uploaded for processing.
+     * "affiliate" is the key in config/affiliates.php of a product recommended on the tool's page.
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency', fields?: array<string, ToolField>, processing?: 'browser'|'server'}  $definition
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency'|'music', fields?: array<string, ToolField>, processing?: 'browser'|'server', affiliate?: string}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -66,6 +69,7 @@ final readonly class Tool
             layout: $definition['layout'] ?? 'workspace',
             fields: $definition['fields'] ?? [],
             runsOnServer: ($definition['processing'] ?? 'browser') === 'server',
+            affiliate: $definition['affiliate'] ?? null,
         );
     }
 
@@ -128,6 +132,21 @@ final readonly class Tool
     public function isCurrencyConverter(): bool
     {
         return $this->layout === 'currency';
+    }
+
+    /**
+     * The recommended product shown on the tool's page, or null when it has none.
+     *
+     * @return array{name: string, url: string}|null
+     */
+    public function affiliateOffer(): ?array
+    {
+        return $this->affiliate === null ? null : config("affiliates.{$this->affiliate}");
+    }
+
+    public function isMusic(): bool
+    {
+        return $this->layout === 'music';
     }
 
     /**

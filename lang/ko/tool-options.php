@@ -163,6 +163,30 @@ return [
 
     'tolerance' => '색상 허용 범위',
 
+    'show_names' => '음 이름',
+
+    'show_keys' => '컴퓨터 키',
+
+    'sustain' => '서스테인',
+
+    'root' => '근음',
+
+    'chord' => '코드',
+
+    'inversion' => '전위',
+
+    'scale' => '음계',
+
+    'hand' => '손',
+
+    'clef' => '음자리표',
+
+    'accidentals' => '샵과 플랫',
+
+    'beats' => '마디당 박 수',
+
+    'subdivision' => '클릭 수',
+
     'choices' => [
         'ai' => 'AI (사진)',
         'solid' => '단색 배경 (로고)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '시계 방향 90°',
         'rotate_180' => '180°',
         'rotate_270' => '반시계 방향 90°',
+        'chord_major' => '메이저',
+        'chord_minor' => '마이너',
+        'chord_diminished' => '디미니시드',
+        'chord_augmented' => '오그멘티드',
+        'chord_sus2' => '서스펜디드 2도 (sus2)',
+        'chord_sus4' => '서스펜디드 4도 (sus4)',
+        'chord_dominant7' => '도미넌트 7th',
+        'chord_major7' => '메이저 7th',
+        'chord_minor7' => '마이너 7th',
+        'chord_half_diminished7' => '하프 디미니시드 7th',
+        'chord_diminished7' => '디미니시드 7th',
+        'chord_major6' => '메이저 6th',
+        'chord_minor6' => '마이너 6th',
+        'chord_add9' => '애드 9th (add9)',
+        'root_position' => '기본 위치',
+        'first_inversion' => '제1전위',
+        'second_inversion' => '제2전위',
+        'third_inversion' => '제3전위',
+        'scale_major' => '메이저',
+        'scale_natural_minor' => '내추럴 마이너',
+        'scale_harmonic_minor' => '하모닉 마이너',
+        'scale_melodic_minor' => '멜로딕 마이너',
+        'scale_major_pentatonic' => '메이저 펜타토닉',
+        'scale_minor_pentatonic' => '마이너 펜타토닉',
+        'scale_blues' => '블루스',
+        'scale_dorian' => '도리안',
+        'scale_mixolydian' => '믹솔리디안',
+        'right_hand' => '오른손',
+        'left_hand' => '왼손',
+        'treble' => '높은음자리표',
+        'bass' => '낮은음자리표',
+        'both_clefs' => '높은음자리표와 낮은음자리표',
+        'quarter_notes' => '매 박마다',
+        'eighth_notes' => '박당 2개',
+        'triplets' => '박당 3개(셋잇단음표)',
+        'sixteenth_notes' => '박당 4개',
     ],
 ];

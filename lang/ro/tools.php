@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Suma investită',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Pian virtual',
+        'title' => 'Pian virtual - Cântă la pian online cu tastatura ta',
+        'description' => 'Cântă la pian în browser cu mouse-ul, cu atingerea, cu tastatura calculatorului sau cu o claviatură MIDI și vezi numele fiecărei note și al fiecărui acord pe care le cânți.',
+        'faq' => [
+            [
+                'question' => 'Ce taste ale calculatorului cântă la pian?',
+                'answer' => 'A, S, D, F, G, H, J, K, L și ; cântă clapele albe, iar W, E, T, Y, U, O și P cântă clapele negre. Z și X urcă sau coboară o octavă.',
+            ],
+            [
+                'question' => 'De ce nu se aud unele acorduri de la tastatura calculatorului?',
+                'answer' => 'Multe tastaturi de calculator nu pot raporta anumite combinații de trei sau mai multe taste apăsate simultan. Atingerea sau o claviatură MIDI nu are această limită.',
+            ],
+            [
+                'question' => 'Pot conecta un pian digital real?',
+                'answer' => 'Da, dacă are MIDI prin USB sau Bluetooth, iar browserul tău acceptă Web MIDI, cum fac Chrome, Edge și Firefox. Butonul de conectare este ascuns când browserul nu îl acceptă.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Claviatură de pian',
+            'playing' => 'Cânți',
+            'octave' => 'Tastele calculatorului încep de la',
+            'octave_down' => 'O octavă mai jos',
+            'octave_up' => 'O octavă mai sus',
+            'connect_midi' => 'Conectează claviatura MIDI',
+            'midi_connected' => 'Conectat: :name',
+            'midi_none' => 'Nu a fost găsită nicio claviatură MIDI. Conecteaz-o și se va conecta singură.',
+            'midi_denied' => 'Browserul a blocat accesul MIDI. Permite-l din setările site-ului și încearcă din nou.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Căutare acorduri pian',
+        'title' => 'Căutare acorduri pian - Acorduri, note și inversiuni',
+        'description' => 'Vezi din ce clape este format orice acord la pian. Alege o fundamentală, un tip de acord și o inversiune pentru a obține notele, simbolul acordului și sunetul.',
+        'faq' => [
+            [
+                'question' => 'Ce este o inversiune?',
+                'answer' => 'Același acord, cu altă notă în bas. Do major este do–mi–sol în poziție fundamentală, mi–sol–do în prima inversiune și sol–do–mi în a doua inversiune.',
+            ],
+            [
+                'question' => 'Ce înseamnă bara oblică din C/E?',
+                'answer' => 'Litera de după bara oblică este cea mai gravă notă. C/E este un acord de do major cu mi în bas, adică prima sa inversiune.',
+            ],
+            [
+                'question' => 'De ce o clapă neagră se numește D♭ într-un acord și C♯ în altul?',
+                'answer' => 'Este aceeași clapă. Numele depinde de acord, deoarece fiecare notă a acordului folosește litera ei. Instrumentul alege numele fundamentalei care necesită cele mai puține diezi și bemoli.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Claviatură de pian',
+            'inversion_missing' => 'Acest acord nu are aici inversiunea a 3-a, așa că este afișată inversiunea a 2-a.',
+            'play_chord' => 'Cântă acordul',
+            'play_notes' => 'Câte o notă pe rând',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Căutare game pian',
+        'title' => 'Căutare game pian - Game, note și degetare',
+        'description' => 'Vezi clapele, notele și numerele degetelor pentru game majore, minore, pentatonice, blues și modale la pian și ascultă-le cântate.',
+        'faq' => [
+            [
+                'question' => 'Ce înseamnă numerele degetelor?',
+                'answer' => 'La ambele mâini se numără de la police: 1 este policele, 2 arătătorul, 3 mijlociul, 4 inelarul și 5 degetul mic.',
+            ],
+            [
+                'question' => 'Este aceasta singura degetare corectă?',
+                'answer' => 'Nu. Este o degetare predată pe scară largă pentru o octavă ascendentă; cântă-o invers pentru a coborî. Profesorii și manualele diferă la unele game, iar pasajele mai lungi schimbă degetul de pe nota cea mai înaltă.',
+            ],
+            [
+                'question' => 'Care este diferența dintre gamele minore?',
+                'answer' => 'Minorul natural folosește notele armurii sale. Minorul armonic ridică treapta a 7-a. Minorul melodic ridică treptele a 6-a și a 7-a; în mod tradițional se cântă așa la urcare și ca minor natural la coborâre. Aici se cântă la fel în ambele sensuri.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Claviatură de pian',
+            'notes' => 'Note',
+            'degrees' => 'Trepte',
+            'finger_numbers' => '1 este degetul mare, iar 5 este degetul mic.',
+            'no_fingering' => 'Digitația este afișată pentru gamele major, minor natural și minor armonic.',
+            'play_scale' => 'Redă gama',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Antrenor de note la pian',
+        'title' => 'Antrenor de note la pian - Exersează citirea partiturilor',
+        'description' => 'Învață să citești notele de pian. Vezi o notă pe portativul în cheia sol sau fa, apasă clapa corespunzătoare și urmărește-ți acuratețea și seria.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează scorul?',
+                'answer' => 'Contează doar prima încercare la fiecare notă. Folosirea unui indiciu se numără ca greșeală, iar omiterea unei note nu modifică scorul.',
+            ],
+            [
+                'question' => 'Contează octava?',
+                'answer' => 'Da. Fiecare loc de pe portativ corespunde unei singure clape, așa că litera corectă într-o altă octavă este marcată ca greșită. Fiecare do de pe claviatură este etichetat ca să te poți orienta.',
+            ],
+            [
+                'question' => 'Pot răspunde la propriul pian?',
+                'answer' => 'Da, cu un pian digital conectat prin MIDI, într-un browser care acceptă această funcție, cum ar fi Chrome, Edge sau Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Claviatură de pian',
+            'staff' => 'Portativ cu o notă de citit',
+            'prompt' => 'Ce clapă este această notă?',
+            'correct_answer' => 'Corect, este :note',
+            'wrong_answer' => 'Aceea a fost :note. Încearcă din nou.',
+            'score' => 'Prima încercare',
+            'accuracy' => 'Acuratețe',
+            'streak' => 'Serie',
+            'best_streak' => 'Cea mai bună serie',
+            'hint' => 'Arată clapa',
+            'skip' => 'Omite',
+            'reset' => 'Reia de la început',
+            'connect_midi' => 'Conectează claviatura MIDI',
+            'midi_connected' => 'Conectat: :name',
+            'midi_none' => 'Nu a fost găsită nicio claviatură MIDI. Conecteaz-o și se va conecta automat.',
+            'midi_denied' => 'Browserul a blocat accesul MIDI. Permite-l din setările site-ului și încearcă din nou.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Metronom online - Click BPM gratuit cu tap tempo',
+        'description' => 'Păstrează un ritm constant cu un metronom online de la 30 la 250 BPM, cu primul timp accentuat, subdiviziuni și tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Ce înseamnă BPM?',
+                'answer' => 'Bătăi pe minut. La 60 BPM există o bătaie pe secundă, iar la 120 BPM două.',
+            ],
+            [
+                'question' => 'Cum aflu tempoul unei melodii?',
+                'answer' => 'Apasă Tap la fiecare bătaie. După câteva apăsări, metronomul afișează tempoul mediu. Așteaptă două secunde pentru a o lua de la capăt.',
+            ],
+            [
+                'question' => 'La ce tempo ar trebui să exersez?',
+                'answer' => 'Începe la o viteză la care nu greșești, chiar dacă ți se pare lentă. Crește cu 2 până la 5 BPM după ce poți cânta pasajul curat de mai multe ori la rând.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'Cu 1 BPM mai lent',
+            'faster' => 'Cu 1 BPM mai rapid',
+            'start' => 'Start',
+            'stop' => 'Stop',
+            'tap' => 'Tap tempo',
+        ],
+    ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Rang bardoshliligi',
 
+    'show_names' => 'Nota nomlari',
+
+    'show_keys' => 'Kompyuter tugmalari',
+
+    'sustain' => 'Cho\'zish (sustain)',
+
+    'root' => 'Asosiy nota',
+
+    'chord' => 'Akkord',
+
+    'inversion' => 'Aylanma (inversiya)',
+
+    'scale' => 'Gamma',
+
+    'hand' => 'Qo\'l',
+
+    'clef' => 'Kalit',
+
+    'accidentals' => 'Diyez va bemollar',
+
+    'beats' => 'Taktdagi urg\'ular soni',
+
+    'subdivision' => 'Chertishlar',
+
     'choices' => [
         'ai' => 'Sun’iy intellekt (fotosuratlar)',
         'solid' => 'Bir rangli fon (logotiplar)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'Soat mili bo‘ylab 90°',
         'rotate_180' => '180°',
         'rotate_270' => 'Soat miliga teskari 90°',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Kamaytirilgan',
+        'chord_augmented' => 'Orttirilgan',
+        'chord_sus2' => 'Cho\'zilgan 2-lik (sus2)',
+        'chord_sus4' => 'Cho\'zilgan 4-lik (sus4)',
+        'chord_dominant7' => 'Dominant septakkord',
+        'chord_major7' => 'Major septakkord',
+        'chord_minor7' => 'Minor septakkord',
+        'chord_half_diminished7' => 'Yarim kamaytirilgan septakkord',
+        'chord_diminished7' => 'Kamaytirilgan septakkord',
+        'chord_major6' => 'Major sekstakkord',
+        'chord_minor6' => 'Minor sekstakkord',
+        'chord_add9' => 'Qo\'shilgan 9-lik (add9)',
+        'root_position' => 'Asosiy holat',
+        'first_inversion' => '1-aylanma',
+        'second_inversion' => '2-aylanma',
+        'third_inversion' => '3-aylanma',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Tabiiy minor',
+        'scale_harmonic_minor' => 'Garmonik minor',
+        'scale_melodic_minor' => 'Melodik minor',
+        'scale_major_pentatonic' => 'Major pentatonika',
+        'scale_minor_pentatonic' => 'Minor pentatonika',
+        'scale_blues' => 'Blyuz',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Miksolidian',
+        'right_hand' => 'O\'ng qo\'l',
+        'left_hand' => 'Chap qo\'l',
+        'treble' => 'Skripka kaliti',
+        'bass' => 'Bas kaliti',
+        'both_clefs' => 'Skripka va bas kalitlari',
+        'quarter_notes' => 'Har bir urg\'u',
+        'eighth_notes' => 'Har urg\'uga 2 ta',
+        'triplets' => 'Har urg\'uga 3 ta (triolalar)',
+        'sixteenth_notes' => 'Har urg\'uga 4 ta',
     ],
 ];

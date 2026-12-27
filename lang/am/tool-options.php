@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'የቀለም መቻቻል',
 
+    'show_names' => 'የኖታ ስሞች',
+
+    'show_keys' => 'የኮምፒዩተር ቁልፎች',
+
+    'sustain' => 'ሰስቴን',
+
+    'root' => 'ሩት',
+
+    'chord' => 'ኮርድ',
+
+    'inversion' => 'ኢንቨርሽን',
+
+    'scale' => 'ስኬል',
+
+    'hand' => 'እጅ',
+
+    'clef' => 'ክሌፍ',
+
+    'accidentals' => 'ሻርፖችና ፍላቶች',
+
+    'beats' => 'በአንድ ባር ውስጥ ቢቶች',
+
+    'subdivision' => 'ክሊኮች',
+
     'choices' => [
         'ai' => 'AI (ፎቶዎች)',
         'solid' => 'አንድ ወጥ ጀርባ (ሎጎዎች)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° በሰዓት አቅጣጫ',
         'rotate_180' => '180°',
         'rotate_270' => '90° በተቃራኒ የሰዓት አቅጣጫ',
+        'chord_major' => 'ሜጀር',
+        'chord_minor' => 'ማይነር',
+        'chord_diminished' => 'ዲሚኒሽድ',
+        'chord_augmented' => 'ኦግመንትድ',
+        'chord_sus2' => 'ሰስፔንድድ 2ኛ (sus2)',
+        'chord_sus4' => 'ሰስፔንድድ 4ኛ (sus4)',
+        'chord_dominant7' => 'ዶሚtemplant 7ኛ',
+        'chord_major7' => 'ሜጀር 7ኛ',
+        'chord_minor7' => 'ማይነር 7ኛ',
+        'chord_half_diminished7' => 'ግማሽ-ዲሚኒሽድ 7ኛ',
+        'chord_diminished7' => 'ዲሚኒሽድ 7ኛ',
+        'chord_major6' => 'ሜጀር 6ኛ',
+        'chord_minor6' => 'ማይነር 6ኛ',
+        'chord_add9' => 'ተጨማሪ 9ኛ (add9)',
+        'root_position' => 'የሩት ቦታ',
+        'first_inversion' => '1ኛ ኢንቨርሽን',
+        'second_inversion' => '2ኛ ኢንቨርሽን',
+        'third_inversion' => '3ኛ ኢንቨርሽን',
+        'scale_major' => 'ሜጀር',
+        'scale_natural_minor' => 'ናቹራል ማይነር',
+        'scale_harmonic_minor' => 'ሃርሞኒክ ማይነር',
+        'scale_melodic_minor' => 'ሜሎዲክ ማይነር',
+        'scale_major_pentatonic' => 'ሜጀር ፔንታቶኒክ',
+        'scale_minor_pentatonic' => 'ማይነር ፔንታቶኒክ',
+        'scale_blues' => 'ብሉዝ',
+        'scale_dorian' => 'ዶሪያን',
+        'scale_mixolydian' => 'ሚክሶሊዲያን',
+        'right_hand' => 'ቀኝ እጅ',
+        'left_hand' => 'የግራ እጅ',
+        'treble' => 'ትሬብል',
+        'bass' => 'ባስ',
+        'both_clefs' => 'ትሬብል እና ባስ',
+        'quarter_notes' => 'በእያንዳንዱ ምት',
+        'eighth_notes' => 'በአንድ ምት 2',
+        'triplets' => 'በአንድ ምት 3 (ትሪፕሌቶች)',
+        'sixteenth_notes' => 'በአንድ ምት 4',
     ],
 ];

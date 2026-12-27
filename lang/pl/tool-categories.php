@@ -50,4 +50,9 @@ return [
         'name' => 'Kalkulatory finansowe',
         'description' => 'Oblicz raty kredytu i kredytu hipotecznego, odsetki składane, cele oszczędnościowe oraz zwrot z inwestycji.',
     ],
+
+    'music' => [
+        'name' => 'Narzędzia muzyczne',
+        'description' => 'Ucz się gry na pianinie: graj online, szukaj akordów i skal, ćwicz czytanie nut i utrzymuj tempo.',
+    ],
 ];

@@ -50,4 +50,9 @@ return [
         'name' => 'Mga calculator para sa pananalapi',
         'description' => 'Kalkulahin ang bayad sa loan at mortgage, compound interest, mga target sa ipon, at return on investment.',
     ],
+
+    'music' => [
+        'name' => 'Mga tool sa musika',
+        'description' => 'Matutong tumugtog ng piano: tumugtog online, maghanap ng mga chord at scale, magsanay magbasa ng nota, at panatilihin ang tempo.',
+    ],
 ];

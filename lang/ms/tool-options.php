@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Toleransi warna',
 
+    'show_names' => 'Nama nota',
+
+    'show_keys' => 'Kekunci komputer',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Nada asas',
+
+    'chord' => 'Kord',
+
+    'inversion' => 'Songsangan',
+
+    'scale' => 'Skala',
+
+    'hand' => 'Tangan',
+
+    'clef' => 'Kunci',
+
+    'accidentals' => 'Kres dan flat',
+
+    'beats' => 'Ketukan per bar',
+
+    'subdivision' => 'Klik',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang pepejal (logo)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ikut arah jam',
         'rotate_180' => '180°',
         'rotate_270' => '90° lawan arah jam',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended ke-2 (sus2)',
+        'chord_sus4' => 'Suspended ke-4 (sus4)',
+        'chord_dominant7' => 'Dominan ke-7',
+        'chord_major7' => 'Major ke-7',
+        'chord_minor7' => 'Minor ke-7',
+        'chord_half_diminished7' => 'Half-diminished ke-7',
+        'chord_diminished7' => 'Diminished ke-7',
+        'chord_major6' => 'Major ke-6',
+        'chord_minor6' => 'Minor ke-6',
+        'chord_add9' => 'Tambahan ke-9 (add9)',
+        'root_position' => 'Kedudukan asas',
+        'first_inversion' => 'Songsangan pertama',
+        'second_inversion' => 'Songsangan kedua',
+        'third_inversion' => 'Songsangan ketiga',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Minor semula jadi',
+        'scale_harmonic_minor' => 'Minor harmonik',
+        'scale_melodic_minor' => 'Minor melodik',
+        'scale_major_pentatonic' => 'Pentatonik major',
+        'scale_minor_pentatonic' => 'Pentatonik minor',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Tangan kanan',
+        'left_hand' => 'Tangan kiri',
+        'treble' => 'Treble',
+        'bass' => 'Bes',
+        'both_clefs' => 'Treble dan bes',
+        'quarter_notes' => 'Setiap ketukan',
+        'eighth_notes' => '2 setiap ketukan',
+        'triplets' => '3 setiap ketukan (triplet)',
+        'sixteenth_notes' => '4 setiap ketukan',
     ],
 ];

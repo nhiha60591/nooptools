@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Färgtolerans',
 
+    'show_names' => 'Notnamn',
+
+    'show_keys' => 'Datortangenter',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Grundton',
+
+    'chord' => 'Ackord',
+
+    'inversion' => 'Omvändning',
+
+    'scale' => 'Skala',
+
+    'hand' => 'Hand',
+
+    'clef' => 'Klav',
+
+    'accidentals' => 'Kors och b',
+
+    'beats' => 'Slag per takt',
+
+    'subdivision' => 'Klick',
+
     'choices' => [
         'ai' => 'AI (foton)',
         'solid' => 'Enfärgad bakgrund (logotyper)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° medurs',
         'rotate_180' => '180°',
         'rotate_270' => '90° moturs',
+        'chord_major' => 'Dur',
+        'chord_minor' => 'Moll',
+        'chord_diminished' => 'Förminskat',
+        'chord_augmented' => 'Överstigande',
+        'chord_sus2' => 'Sus2 (förhållen sekund)',
+        'chord_sus4' => 'Sus4 (förhållen kvart)',
+        'chord_dominant7' => 'Dominantseptima',
+        'chord_major7' => 'Durseptima',
+        'chord_minor7' => 'Mollseptima',
+        'chord_half_diminished7' => 'Halvförminskat septimaackord',
+        'chord_diminished7' => 'Förminskat septimaackord',
+        'chord_major6' => 'Dur med sext',
+        'chord_minor6' => 'Moll med sext',
+        'chord_add9' => 'Tillagd nona (add9)',
+        'root_position' => 'Grundläge',
+        'first_inversion' => '1:a omvändningen',
+        'second_inversion' => '2:a omvändningen',
+        'third_inversion' => '3:e omvändningen',
+        'scale_major' => 'Durskala',
+        'scale_natural_minor' => 'Naturlig mollskala',
+        'scale_harmonic_minor' => 'Harmonisk mollskala',
+        'scale_melodic_minor' => 'Melodisk mollskala',
+        'scale_major_pentatonic' => 'Durpentatonisk',
+        'scale_minor_pentatonic' => 'Mollpentatonisk',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorisk',
+        'scale_mixolydian' => 'Mixolydisk',
+        'right_hand' => 'Höger hand',
+        'left_hand' => 'Vänster hand',
+        'treble' => 'Diskant',
+        'bass' => 'Bas',
+        'both_clefs' => 'Diskant och bas',
+        'quarter_notes' => 'Varje slag',
+        'eighth_notes' => '2 per slag',
+        'triplets' => '3 per slag (triol)',
+        'sixteenth_notes' => '4 per slag',
     ],
 ];

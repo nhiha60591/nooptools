@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'رنگ کی گنجائش',
 
+    'show_names' => 'نوٹس کے نام',
+
+    'show_keys' => 'کمپیوٹر کی کیز',
+
+    'sustain' => 'سسٹین',
+
+    'root' => 'روٹ',
+
+    'chord' => 'کورڈ',
+
+    'inversion' => 'انورژن',
+
+    'scale' => 'اسکیل',
+
+    'hand' => 'ہاتھ',
+
+    'clef' => 'کلیف',
+
+    'accidentals' => 'شارپ اور فلیٹ',
+
+    'beats' => 'فی بار بیٹس',
+
+    'subdivision' => 'کلکس',
+
     'choices' => [
         'ai' => 'AI (فوٹوز)',
         'solid' => 'ٹھوس بیک گراؤنڈ (لوگو)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° گھڑی کی سمت میں',
         'rotate_180' => '180°',
         'rotate_270' => '90° گھڑی کی مخالف سمت میں',
+        'chord_major' => 'میجر',
+        'chord_minor' => 'مائنر',
+        'chord_diminished' => 'ڈیمنشڈ',
+        'chord_augmented' => 'آگمنٹڈ',
+        'chord_sus2' => 'سسپنڈڈ سیکنڈ (sus2)',
+        'chord_sus4' => 'سسپنڈڈ فورتھ (sus4)',
+        'chord_dominant7' => 'ڈومیننٹ سیونتھ',
+        'chord_major7' => 'میجر سیونتھ',
+        'chord_minor7' => 'مائنر سیونتھ',
+        'chord_half_diminished7' => 'ہاف ڈیمنشڈ سیونتھ',
+        'chord_diminished7' => 'ڈیمنشڈ سیونتھ',
+        'chord_major6' => 'میجر سکسته',
+        'chord_minor6' => 'مائنر سکسته',
+        'chord_add9' => 'ایڈڈ نائنتھ (add9)',
+        'root_position' => 'روٹ پوزیشن',
+        'first_inversion' => 'پہلا انورژن',
+        'second_inversion' => 'دوسرا انورژن',
+        'third_inversion' => 'تیسرا انورژن',
+        'scale_major' => 'میجر',
+        'scale_natural_minor' => 'نیچرل مائنر',
+        'scale_harmonic_minor' => 'ہارمونک مائنر',
+        'scale_melodic_minor' => 'میلوڈک مائنر',
+        'scale_major_pentatonic' => 'میجر پینٹاٹونک',
+        'scale_minor_pentatonic' => 'مائنر پینٹاٹونک',
+        'scale_blues' => 'بلوز',
+        'scale_dorian' => 'ڈورین',
+        'scale_mixolydian' => 'مکسولیڈین',
+        'right_hand' => 'دایاں ہاتھ',
+        'left_hand' => 'بایاں ہاتھ',
+        'treble' => 'ٹریبل',
+        'bass' => 'بیس',
+        'both_clefs' => 'ٹریبل اور بیس',
+        'quarter_notes' => 'ہر بیٹ پر',
+        'eighth_notes' => 'فی بیٹ 2',
+        'triplets' => 'فی بیٹ 3 (ٹرپلٹس)',
+        'sixteenth_notes' => 'فی بیٹ 4',
     ],
 ];

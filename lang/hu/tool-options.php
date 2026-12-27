@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Színtűrés',
 
+    'show_names' => 'Hangnevek',
+
+    'show_keys' => 'Számítógép-billentyűk',
+
+    'sustain' => 'Pedál',
+
+    'root' => 'Alaphang',
+
+    'chord' => 'Akkord',
+
+    'inversion' => 'Fordítás',
+
+    'scale' => 'Skála',
+
+    'hand' => 'Kéz',
+
+    'clef' => 'Kulcs',
+
+    'accidentals' => 'Keresztek és bék',
+
+    'beats' => 'Ütem hossza (ütésszám)',
+
+    'subdivision' => 'Kattintások',
+
     'choices' => [
         'ai' => 'AI (fotók)',
         'solid' => 'Egyszínű háttér (logók)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° az óramutató járásával megegyező irányban',
         'rotate_180' => '180°',
         'rotate_270' => '90° az óramutató járásával ellentétes irányban',
+        'chord_major' => 'Dúr',
+        'chord_minor' => 'Moll',
+        'chord_diminished' => 'Szűkített',
+        'chord_augmented' => 'Bővített',
+        'chord_sus2' => 'Szuszpendált 2 (sus2)',
+        'chord_sus4' => 'Szuszpendált 4 (sus4)',
+        'chord_dominant7' => 'Domináns szeptim',
+        'chord_major7' => 'Nagy szeptim',
+        'chord_minor7' => 'Moll szeptim',
+        'chord_half_diminished7' => 'Fél szűkített szeptim',
+        'chord_diminished7' => 'Szűkített szeptim',
+        'chord_major6' => 'Dúr szext',
+        'chord_minor6' => 'Moll szext',
+        'chord_add9' => 'Hozzáadott nóna (add9)',
+        'root_position' => 'Alaphelyzet',
+        'first_inversion' => '1. fordítás',
+        'second_inversion' => '2. fordítás',
+        'third_inversion' => '3. fordítás',
+        'scale_major' => 'Dúr',
+        'scale_natural_minor' => 'Természetes moll',
+        'scale_harmonic_minor' => 'Harmonikus moll',
+        'scale_melodic_minor' => 'Dallamos moll',
+        'scale_major_pentatonic' => 'Dúr pentaton',
+        'scale_minor_pentatonic' => 'Moll pentaton',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dór',
+        'scale_mixolydian' => 'Mixolíd',
+        'right_hand' => 'Jobb kéz',
+        'left_hand' => 'Bal kéz',
+        'treble' => 'Violinkulcs',
+        'bass' => 'Basszuskulcs',
+        'both_clefs' => 'Violin- és basszuskulcs',
+        'quarter_notes' => 'Minden ütemrészen',
+        'eighth_notes' => 'Ütemrészenként 2',
+        'triplets' => 'Ütemrészenként 3 (triola)',
+        'sixteenth_notes' => 'Ütemrészenként 4',
     ],
 ];

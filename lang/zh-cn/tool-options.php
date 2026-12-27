@@ -163,6 +163,30 @@ return [
 
     'tolerance' => '颜色容差',
 
+    'show_names' => '音名',
+
+    'show_keys' => '电脑键盘按键',
+
+    'sustain' => '延音',
+
+    'root' => '根音',
+
+    'chord' => '和弦',
+
+    'inversion' => '转位',
+
+    'scale' => '音阶',
+
+    'hand' => '手',
+
+    'clef' => '谱号',
+
+    'accidentals' => '升降号',
+
+    'beats' => '每小节拍数',
+
+    'subdivision' => '细分点击',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '纯色背景（Logo）',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '顺时针 90°',
         'rotate_180' => '180°',
         'rotate_270' => '逆时针 90°',
+        'chord_major' => '大三和弦',
+        'chord_minor' => '小三和弦',
+        'chord_diminished' => '减三和弦',
+        'chord_augmented' => '增三和弦',
+        'chord_sus2' => '挂二和弦 (sus2)',
+        'chord_sus4' => '挂四和弦 (sus4)',
+        'chord_dominant7' => '属七和弦',
+        'chord_major7' => '大七和弦',
+        'chord_minor7' => '小七和弦',
+        'chord_half_diminished7' => '半减七和弦',
+        'chord_diminished7' => '减七和弦',
+        'chord_major6' => '大六和弦',
+        'chord_minor6' => '小六和弦',
+        'chord_add9' => '加九和弦 (add9)',
+        'root_position' => '原位',
+        'first_inversion' => '第一转位',
+        'second_inversion' => '第二转位',
+        'third_inversion' => '第三转位',
+        'scale_major' => '大调',
+        'scale_natural_minor' => '自然小调',
+        'scale_harmonic_minor' => '和声小调',
+        'scale_melodic_minor' => '旋律小调',
+        'scale_major_pentatonic' => '大调五声音阶',
+        'scale_minor_pentatonic' => '小调五声音阶',
+        'scale_blues' => '布鲁斯音阶',
+        'scale_dorian' => '多利亚调式',
+        'scale_mixolydian' => '混合利底亚调式',
+        'right_hand' => '右手',
+        'left_hand' => '左手',
+        'treble' => '高音谱号',
+        'bass' => '低音谱号',
+        'both_clefs' => '高音和低音谱号',
+        'quarter_notes' => '每拍一个音',
+        'eighth_notes' => '每拍 2 个音',
+        'triplets' => '每拍 3 个音(三连音)',
+        'sixteenth_notes' => '每拍 4 个音',
     ],
 ];

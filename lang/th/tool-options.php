@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'ความคลาดเคลื่อนของสี',
 
+    'show_names' => 'ชื่อโน้ต',
+
+    'show_keys' => 'ปุ่มคีย์บอร์ดคอมพิวเตอร์',
+
+    'sustain' => 'ซัสเทน',
+
+    'root' => 'โน้ตรูท',
+
+    'chord' => 'คอร์ด',
+
+    'inversion' => 'การกลับคอร์ด',
+
+    'scale' => 'สเกล',
+
+    'hand' => 'มือ',
+
+    'clef' => 'กุญแจประจำหลัก',
+
+    'accidentals' => 'เครื่องหมายชาร์ปและแฟลต',
+
+    'beats' => 'จำนวนจังหวะต่อห้อง',
+
+    'subdivision' => 'เสียงคลิก',
+
     'choices' => [
         'ai' => 'AI (รูปถ่าย)',
         'solid' => 'พื้นหลังสีทึบ (โลโก้)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ตามเข็มนาฬิกา',
         'rotate_180' => '180°',
         'rotate_270' => '90° ทวนเข็มนาฬิกา',
+        'chord_major' => 'เมเจอร์',
+        'chord_minor' => 'ไมเนอร์',
+        'chord_diminished' => 'ดิมินิชด์',
+        'chord_augmented' => 'ออกเมนเต็ด',
+        'chord_sus2' => 'ซัสเพนเด็ด 2 (sus2)',
+        'chord_sus4' => 'ซัสเพนเด็ด 4 (sus4)',
+        'chord_dominant7' => 'โดมิแนนต์ 7',
+        'chord_major7' => 'เมเจอร์ 7',
+        'chord_minor7' => 'ไมเนอร์ 7',
+        'chord_half_diminished7' => 'ฮาล์ฟดิมินิชด์ 7',
+        'chord_diminished7' => 'ดิมินิชด์ 7',
+        'chord_major6' => 'เมเจอร์ 6',
+        'chord_minor6' => 'ไมเนอร์ 6',
+        'chord_add9' => 'แอดด์ 9 (add9)',
+        'root_position' => 'ตำแหน่งราก',
+        'first_inversion' => 'กลับที่ 1',
+        'second_inversion' => 'กลับที่ 2',
+        'third_inversion' => 'กลับที่ 3',
+        'scale_major' => 'เมเจอร์',
+        'scale_natural_minor' => 'เนเชอรัลไมเนอร์',
+        'scale_harmonic_minor' => 'ฮาร์โมนิกไมเนอร์',
+        'scale_melodic_minor' => 'เมโลดิกไมเนอร์',
+        'scale_major_pentatonic' => 'เมเจอร์เพนทาโทนิก',
+        'scale_minor_pentatonic' => 'ไมเนอร์เพนทาโทนิก',
+        'scale_blues' => 'บลูส์',
+        'scale_dorian' => 'โดเรียน',
+        'scale_mixolydian' => 'มิกโซลีเดียน',
+        'right_hand' => 'มือขวา',
+        'left_hand' => 'มือซ้าย',
+        'treble' => 'กุญแจซอล (Treble)',
+        'bass' => 'กุญแจฟา (Bass)',
+        'both_clefs' => 'กุญแจซอลและกุญแจฟา',
+        'quarter_notes' => 'ทุกจังหวะ',
+        'eighth_notes' => '2 ตัวต่อจังหวะ',
+        'triplets' => '3 ตัวต่อจังหวะ (triplet)',
+        'sixteenth_notes' => '4 ตัวต่อจังหวะ',
     ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'നിറ ടോളറൻസ്',
 
+    'show_names' => 'നോട്ട് പേരുകൾ',
+
+    'show_keys' => 'കമ്പ്യൂട്ടർ കീകൾ',
+
+    'sustain' => 'സസ്റ്റെയ്ൻ',
+
+    'root' => 'റൂട്ട്',
+
+    'chord' => 'കോഡ്',
+
+    'inversion' => 'ഇൻവേർഷൻ',
+
+    'scale' => 'സ്കെയിൽ',
+
+    'hand' => 'കൈ',
+
+    'clef' => 'ക്ലെഫ്',
+
+    'accidentals' => 'ഷാർപ്പുകളും ഫ്ലാറ്റുകളും',
+
+    'beats' => 'ഒരു ബാറിലെ ബീറ്റുകൾ',
+
+    'subdivision' => 'ക്ലിക്കുകൾ',
+
     'choices' => [
         'ai' => 'AI (ഫോട്ടോകൾ)',
         'solid' => 'ഒറ്റനിറ ബാക്ക്ഗ്രൗണ്ട് (ലോഗോകൾ)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'ഘടികാരദിശയിൽ 90°',
         'rotate_180' => '180°',
         'rotate_270' => 'എതിർ ഘടികാരദിശയിൽ 90°',
+        'chord_major' => 'മേജർ',
+        'chord_minor' => 'മൈനർ',
+        'chord_diminished' => 'ഡിമിനിഷ്ഡ്',
+        'chord_augmented' => 'ഓഗ്മെന്റഡ്',
+        'chord_sus2' => 'സസ്പെൻഡഡ് 2nd (sus2)',
+        'chord_sus4' => 'സസ്പെൻഡഡ് 4th (sus4)',
+        'chord_dominant7' => 'ഡൊമിനന്റ് 7th',
+        'chord_major7' => 'മേജർ 7th',
+        'chord_minor7' => 'മൈനർ 7th',
+        'chord_half_diminished7' => 'ഹാഫ്-ഡിമിനിഷ്ഡ് 7th',
+        'chord_diminished7' => 'ഡിമിനിഷ്ഡ് 7th',
+        'chord_major6' => 'മേജർ 6th',
+        'chord_minor6' => 'മൈനർ 6th',
+        'chord_add9' => 'ആഡഡ് 9th (add9)',
+        'root_position' => 'റൂട്ട് പൊസിഷൻ',
+        'first_inversion' => '1st ഇൻവേർഷൻ',
+        'second_inversion' => '2nd ഇൻവേർഷൻ',
+        'third_inversion' => '3rd ഇൻവേർഷൻ',
+        'scale_major' => 'മേജർ',
+        'scale_natural_minor' => 'നാച്ചുറൽ മൈനർ',
+        'scale_harmonic_minor' => 'ഹാർമോണിക് മൈനർ',
+        'scale_melodic_minor' => 'മെലോഡിക് മൈനർ',
+        'scale_major_pentatonic' => 'മേജർ പെന്ററ്റോണിക്',
+        'scale_minor_pentatonic' => 'മൈനർ പെന്ററ്റോണിക്',
+        'scale_blues' => 'ബ്ലൂസ്',
+        'scale_dorian' => 'ഡോറിയൻ',
+        'scale_mixolydian' => 'മിക്സോലിഡിയൻ',
+        'right_hand' => 'വലതു കൈ',
+        'left_hand' => 'ഇടതു കൈ',
+        'treble' => 'ട്രെബിൾ',
+        'bass' => 'ബാസ്',
+        'both_clefs' => 'ട്രെബിളും ബാസും',
+        'quarter_notes' => 'ഓരോ ബീറ്റിലും',
+        'eighth_notes' => 'ബീറ്റിന് 2 വീതം',
+        'triplets' => 'ബീറ്റിന് 3 വീതം (ട്രിപ്ലെറ്റുകൾ)',
+        'sixteenth_notes' => 'ബീറ്റിന് 4 വീതം',
     ],
 ];

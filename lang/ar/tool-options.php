@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'تفاوت اللون',
 
+    'show_names' => 'أسماء النوتات',
+
+    'show_keys' => 'مفاتيح الكمبيوتر',
+
+    'sustain' => 'إطالة الصوت',
+
+    'root' => 'الجذر',
+
+    'chord' => 'الوتر',
+
+    'inversion' => 'القلب',
+
+    'scale' => 'السلّم الموسيقي',
+
+    'hand' => 'اليد',
+
+    'clef' => 'المفتاح الموسيقي',
+
+    'accidentals' => 'الدييزات والبيمولات',
+
+    'beats' => 'النبضات في كل ميزان',
+
+    'subdivision' => 'النقرات',
+
     'choices' => [
         'ai' => 'ذكاء اصطناعي (صور فوتوغرافية)',
         'solid' => 'خلفية موحدة (شعارات)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° مع عقارب الساعة',
         'rotate_180' => '180°',
         'rotate_270' => '90° عكس عقارب الساعة',
+        'chord_major' => 'كبير',
+        'chord_minor' => 'صغير',
+        'chord_diminished' => 'منقوص',
+        'chord_augmented' => 'مزيد',
+        'chord_sus2' => 'معلّق ثانٍ (sus2)',
+        'chord_sus4' => 'معلّق رابع (sus4)',
+        'chord_dominant7' => 'سابع سائد',
+        'chord_major7' => 'سابع كبير',
+        'chord_minor7' => 'سابع صغير',
+        'chord_half_diminished7' => 'سابع نصف منقوص',
+        'chord_diminished7' => 'سابع منقوص',
+        'chord_major6' => 'سادس كبير',
+        'chord_minor6' => 'سادس صغير',
+        'chord_add9' => 'تاسع مضاف (add9)',
+        'root_position' => 'الوضع الأساسي',
+        'first_inversion' => 'القلب الأول',
+        'second_inversion' => 'القلب الثاني',
+        'third_inversion' => 'القلب الثالث',
+        'scale_major' => 'كبير',
+        'scale_natural_minor' => 'صغير طبيعي',
+        'scale_harmonic_minor' => 'صغير هارموني',
+        'scale_melodic_minor' => 'صغير ميلودي',
+        'scale_major_pentatonic' => 'خماسي كبير',
+        'scale_minor_pentatonic' => 'خماسي صغير',
+        'scale_blues' => 'البلوز',
+        'scale_dorian' => 'دوري',
+        'scale_mixolydian' => 'ميكسوليدي',
+        'right_hand' => 'اليد اليمنى',
+        'left_hand' => 'اليد اليسرى',
+        'treble' => 'مفتاح صول',
+        'bass' => 'مفتاح فا',
+        'both_clefs' => 'مفتاحا صول وفا',
+        'quarter_notes' => 'كل نبضة',
+        'eighth_notes' => '2 لكل نبضة',
+        'triplets' => '3 لكل نبضة (ثلاثيات)',
+        'sixteenth_notes' => '4 لكل نبضة',
     ],
 ];

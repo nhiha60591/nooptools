@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'ਰੰਗ ਸਹਿਣਸ਼ੀਲਤਾ',
 
+    'show_names' => 'ਸੁਰਾਂ ਦੇ ਨਾਮ',
+
+    'show_keys' => 'ਕੰਪਿਊਟਰ ਕੁੰਜੀਆਂ',
+
+    'sustain' => 'ਸਸਟੇਨ',
+
+    'root' => 'ਮੂਲ ਸੁਰ',
+
+    'chord' => 'ਕੌਰਡ',
+
+    'inversion' => 'ਇਨਵਰਜ਼ਨ',
+
+    'scale' => 'ਸਕੇਲ',
+
+    'hand' => 'ਹੱਥ',
+
+    'clef' => 'ਕਲੈੱਫ',
+
+    'accidentals' => 'ਸ਼ਾਰਪ ਅਤੇ ਫ਼ਲੈਟ',
+
+    'beats' => 'ਪ੍ਰਤੀ ਬਾਰ ਬੀਟਾਂ',
+
+    'subdivision' => 'ਕਲਿੱਕ',
+
     'choices' => [
         'ai' => 'AI (ਫੋਟੋਆਂ)',
         'solid' => 'ਠੋਸ ਬੈਕਗ੍ਰਾਊਂਡ (ਲੋਗੋ)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ਘੜੀ ਦੀ ਦਿਸ਼ਾ ਵਿੱਚ',
         'rotate_180' => '180°',
         'rotate_270' => '90° ਘੜੀ ਦੀ ਉਲਟ ਦਿਸ਼ਾ ਵਿੱਚ',
+        'chord_major' => 'ਮੇਜਰ',
+        'chord_minor' => 'ਮਾਈਨਰ',
+        'chord_diminished' => 'ਡਿਮਿਨਿਸ਼ਡ',
+        'chord_augmented' => 'ਔਗਮੈਂਟਡ',
+        'chord_sus2' => 'ਸਸਪੈਂਡਡ 2nd (sus2)',
+        'chord_sus4' => 'ਸਸਪੈਂਡਡ 4th (sus4)',
+        'chord_dominant7' => 'ਡੌਮੀਨੈਂਟ 7th',
+        'chord_major7' => 'ਮੇਜਰ 7th',
+        'chord_minor7' => 'ਮਾਈਨਰ 7th',
+        'chord_half_diminished7' => 'ਹਾਫ਼-ਡਿਮਿਨਿਸ਼ਡ 7th',
+        'chord_diminished7' => 'ਡਿਮਿਨਿਸ਼ਡ 7th',
+        'chord_major6' => 'ਮੇਜਰ 6th',
+        'chord_minor6' => 'ਮਾਈਨਰ 6th',
+        'chord_add9' => 'ਐਡਡ 9th (add9)',
+        'root_position' => 'ਮੂਲ ਸਥਿਤੀ',
+        'first_inversion' => 'ਪਹਿਲਾ ਇਨਵਰਜ਼ਨ',
+        'second_inversion' => 'ਦੂਜਾ ਇਨਵਰਜ਼ਨ',
+        'third_inversion' => 'ਤੀਜਾ ਇਨਵਰਜ਼ਨ',
+        'scale_major' => 'ਮੇਜਰ',
+        'scale_natural_minor' => 'ਨੈਚੁਰਲ ਮਾਈਨਰ',
+        'scale_harmonic_minor' => 'ਹਾਰਮੋਨਿਕ ਮਾਈਨਰ',
+        'scale_melodic_minor' => 'ਮੈਲੋਡਿਕ ਮਾਈਨਰ',
+        'scale_major_pentatonic' => 'ਮੇਜਰ ਪੈਂਟਾਟੋਨਿਕ',
+        'scale_minor_pentatonic' => 'ਮਾਈਨਰ ਪੈਂਟਾਟੋਨਿਕ',
+        'scale_blues' => 'ਬਲੂਜ਼',
+        'scale_dorian' => 'ਡੋਰੀਅਨ',
+        'scale_mixolydian' => 'ਮਿਕਸੋਲੀਡੀਅਨ',
+        'right_hand' => 'ਸੱਜਾ ਹੱਥ',
+        'left_hand' => 'ਖੱਬਾ ਹੱਥ',
+        'treble' => 'ਟ੍ਰੈਬਲ',
+        'bass' => 'ਬੇਸ',
+        'both_clefs' => 'ਟ੍ਰੈਬਲ ਅਤੇ ਬੇਸ',
+        'quarter_notes' => 'ਹਰ ਬੀਟ',
+        'eighth_notes' => 'ਪ੍ਰਤੀ ਬੀਟ 2',
+        'triplets' => 'ਪ੍ਰਤੀ ਬੀਟ 3 (ਟ੍ਰਿਪਲੈੱਟ)',
+        'sixteenth_notes' => 'ਪ੍ਰਤੀ ਬੀਟ 4',
     ],
 ];

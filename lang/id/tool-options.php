@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Toleransi warna',
 
+    'show_names' => 'Nama nada',
+
+    'show_keys' => 'Tombol komputer',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Nada dasar',
+
+    'chord' => 'Akord',
+
+    'inversion' => 'Pembalikan',
+
+    'scale' => 'Tangga nada',
+
+    'hand' => 'Tangan',
+
+    'clef' => 'Kunci',
+
+    'accidentals' => 'Kres dan mol',
+
+    'beats' => 'Ketukan per birama',
+
+    'subdivision' => 'Klik',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang solid (logo)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° searah jarum jam',
         'rotate_180' => '180°',
         'rotate_270' => '90° berlawanan arah jarum jam',
+        'chord_major' => 'Mayor',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended 2 (sus2)',
+        'chord_sus4' => 'Suspended 4 (sus4)',
+        'chord_dominant7' => 'Septim dominan',
+        'chord_major7' => 'Septim mayor',
+        'chord_minor7' => 'Septim minor',
+        'chord_half_diminished7' => 'Septim half-diminished',
+        'chord_diminished7' => 'Septim diminished',
+        'chord_major6' => 'Sext mayor',
+        'chord_minor6' => 'Sext minor',
+        'chord_add9' => 'Tambahan nada ke-9 (add9)',
+        'root_position' => 'Posisi dasar',
+        'first_inversion' => 'Pembalikan pertama',
+        'second_inversion' => 'Pembalikan kedua',
+        'third_inversion' => 'Pembalikan ketiga',
+        'scale_major' => 'Mayor',
+        'scale_natural_minor' => 'Minor natural',
+        'scale_harmonic_minor' => 'Minor harmonik',
+        'scale_melodic_minor' => 'Minor melodik',
+        'scale_major_pentatonic' => 'Pentatonik mayor',
+        'scale_minor_pentatonic' => 'Pentatonik minor',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Tangan kanan',
+        'left_hand' => 'Tangan kiri',
+        'treble' => 'Treble',
+        'bass' => 'Bass',
+        'both_clefs' => 'Treble dan bass',
+        'quarter_notes' => 'Setiap ketukan',
+        'eighth_notes' => '2 per ketukan',
+        'triplets' => '3 per ketukan (triplet)',
+        'sixteenth_notes' => '4 per ketukan',
     ],
 ];

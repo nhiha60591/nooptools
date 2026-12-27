@@ -50,4 +50,9 @@ return [
         'name' => 'Finans hesaplayıcıları',
         'description' => 'Kredi ve konut kredisi ödemelerini, bileşik faizi, birikim hedeflerini ve yatırım getirisini hesaplayın.',
     ],
+
+    'music' => [
+        'name' => 'Müzik araçları',
+        'description' => 'Piyano öğrenin: çevrimiçi çalın, akor ve gam bulun, nota okuma pratiği yapın ve tempo tutun.',
+    ],
 ];

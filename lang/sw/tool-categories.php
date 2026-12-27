@@ -50,4 +50,9 @@ return [
         'name' => 'Vikokotoo vya fedha',
         'description' => 'Kokotoa malipo ya mkopo na rehani, riba ya mkusanyiko, malengo ya akiba na faida ya uwekezaji.',
     ],
+
+    'music' => [
+        'name' => 'Zana za muziki',
+        'description' => 'Jifunze piano: cheza mtandaoni, tafuta kodi na skeli za muziki, fanya mazoezi ya kusoma noti na kushika mwendo wa muziki.',
+    ],
 ];

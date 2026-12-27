@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Tolerancja koloru',
 
+    'show_names' => 'Nazwy dźwięków',
+
+    'show_keys' => 'Klawisze komputera',
+
+    'sustain' => 'Pedał sustain',
+
+    'root' => 'Dźwięk podstawowy',
+
+    'chord' => 'Akord',
+
+    'inversion' => 'Przewrót',
+
+    'scale' => 'Skala',
+
+    'hand' => 'Ręka',
+
+    'clef' => 'Klucz',
+
+    'accidentals' => 'Krzyżyki i bemole',
+
+    'beats' => 'Liczba uderzeń w takcie',
+
+    'subdivision' => 'Podział rytmiczny',
+
     'choices' => [
         'ai' => 'AI (zdjęcia)',
         'solid' => 'Jednolite tło (logo)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° w prawo',
         'rotate_180' => '180°',
         'rotate_270' => '90° w lewo',
+        'chord_major' => 'Durowy',
+        'chord_minor' => 'Molowy',
+        'chord_diminished' => 'Zmniejszony',
+        'chord_augmented' => 'Zwiększony',
+        'chord_sus2' => 'Z sekundą zamiast tercji (sus2)',
+        'chord_sus4' => 'Z kwartą zamiast tercji (sus4)',
+        'chord_dominant7' => 'Septymowy (dominantowy)',
+        'chord_major7' => 'Septymowy durowy (maj7)',
+        'chord_minor7' => 'Septymowy molowy (m7)',
+        'chord_half_diminished7' => 'Półzmniejszony septymowy',
+        'chord_diminished7' => 'Zmniejszony septymowy',
+        'chord_major6' => 'Durowy z sekstą (6)',
+        'chord_minor6' => 'Molowy z sekstą (m6)',
+        'chord_add9' => 'Z dodaną nonią (add9)',
+        'root_position' => 'Postać zasadnicza',
+        'first_inversion' => '1. przewrót',
+        'second_inversion' => '2. przewrót',
+        'third_inversion' => '3. przewrót',
+        'scale_major' => 'Durowa',
+        'scale_natural_minor' => 'Molowa naturalna',
+        'scale_harmonic_minor' => 'Molowa harmoniczna',
+        'scale_melodic_minor' => 'Molowa melodyczna',
+        'scale_major_pentatonic' => 'Pentatonika durowa',
+        'scale_minor_pentatonic' => 'Pentatonika molowa',
+        'scale_blues' => 'Bluesowa',
+        'scale_dorian' => 'Doryckia',
+        'scale_mixolydian' => 'Miksolidyjska',
+        'right_hand' => 'Prawa ręka',
+        'left_hand' => 'Lewa ręka',
+        'treble' => 'Klucz wiolinowy',
+        'bass' => 'Klucz basowy',
+        'both_clefs' => 'Klucz wiolinowy i basowy',
+        'quarter_notes' => 'Na każdą miarę',
+        'eighth_notes' => '2 na miarę',
+        'triplets' => '3 na miarę (triole)',
+        'sixteenth_notes' => '4 na miarę',
     ],
 ];

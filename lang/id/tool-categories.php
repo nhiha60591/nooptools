@@ -50,4 +50,9 @@ return [
         'name' => 'Kalkulator keuangan',
         'description' => 'Hitung cicilan pinjaman dan KPR, bunga majemuk, target tabungan, dan return on investment (ROI).',
     ],
+
+    'music' => [
+        'name' => 'Alat musik',
+        'description' => 'Belajar piano: main piano online, cari kunci akor dan tangga nada, latihan membaca not, dan jaga tempo.',
+    ],
 ];

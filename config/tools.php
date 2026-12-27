@@ -35,6 +35,13 @@
 | from/to pickers and the result with common amounts and other currencies);
 | its module exports the rate helpers that tools/partials/currency uses.
 |
+| "layout" => "music" shows the tool's own view, tools/partials/music/{slug}
+| (e.g. a piano keyboard), under its options; its module exports
+| createTool({ options, t }) with the state and actions of that view.
+|
+| "affiliate" shows a recommended product from config/affiliates.php as a
+| banner under the tool and a text link after its FAQ.
+|
 | "processing" => "server" marks a tool whose module uploads the input to
 | our server (e.g. the background remover); the page says so instead of
 | "runs in your browser".
@@ -54,6 +61,7 @@ return [
         'sellers' => ['icon' => 'shopping-bag', 'color' => 'orange'],
         'images' => ['icon' => 'photo', 'color' => 'indigo'],
         'finance' => ['icon' => 'banknotes', 'color' => 'cyan'],
+        'music' => ['icon' => 'musical-note', 'color' => 'fuchsia'],
     ],
 
     'tools' => [
@@ -1283,6 +1291,59 @@ return [
                     ['label' => 'invested', 'value' => -10000, 'unit' => 'money', 'kind' => 'cost'],
                     ['label' => 'gain', 'value' => 5000, 'unit' => 'money', 'kind' => 'result'],
                 ],
+            ],
+        ],
+
+        'virtual-piano' => [
+            'category' => 'music',
+            'layout' => 'music',
+            'affiliate' => 'pianoforall',
+            'options' => [
+                'show_names' => ['type' => 'toggle', 'default' => true],
+                'show_keys' => ['type' => 'toggle', 'default' => true],
+                'sustain' => ['type' => 'toggle', 'default' => false],
+            ],
+        ],
+
+        'piano-chord-finder' => [
+            'category' => 'music',
+            'layout' => 'music',
+            'affiliate' => 'pianoforall',
+            'options' => [
+                'root' => ['type' => 'select', 'choices' => ['C', 'C♯ / D♭', 'D', 'E♭ / D♯', 'E', 'F', 'F♯ / G♭', 'G', 'A♭ / G♯', 'A', 'B♭ / A♯', 'B'], 'default' => 'C'],
+                'chord' => ['type' => 'select', 'choices' => ['chord_major', 'chord_minor', 'chord_diminished', 'chord_augmented', 'chord_sus2', 'chord_sus4', 'chord_dominant7', 'chord_major7', 'chord_minor7', 'chord_half_diminished7', 'chord_diminished7', 'chord_major6', 'chord_minor6', 'chord_add9'], 'default' => 'chord_major'],
+                'inversion' => ['type' => 'select', 'choices' => ['root_position', 'first_inversion', 'second_inversion', 'third_inversion'], 'default' => 'root_position'],
+            ],
+        ],
+
+        'piano-scale-finder' => [
+            'category' => 'music',
+            'layout' => 'music',
+            'affiliate' => 'pianoforall',
+            'options' => [
+                'root' => ['type' => 'select', 'choices' => ['C', 'C♯ / D♭', 'D', 'E♭ / D♯', 'E', 'F', 'F♯ / G♭', 'G', 'A♭ / G♯', 'A', 'B♭ / A♯', 'B'], 'default' => 'C'],
+                'scale' => ['type' => 'select', 'choices' => ['scale_major', 'scale_natural_minor', 'scale_harmonic_minor', 'scale_melodic_minor', 'scale_major_pentatonic', 'scale_minor_pentatonic', 'scale_blues', 'scale_dorian', 'scale_mixolydian'], 'default' => 'scale_major'],
+                'hand' => ['type' => 'select', 'choices' => ['right_hand', 'left_hand'], 'default' => 'right_hand'],
+            ],
+        ],
+
+        'piano-note-trainer' => [
+            'category' => 'music',
+            'layout' => 'music',
+            'affiliate' => 'pianoforall',
+            'options' => [
+                'clef' => ['type' => 'select', 'choices' => ['treble', 'bass', 'both_clefs'], 'default' => 'treble'],
+                'accidentals' => ['type' => 'toggle', 'default' => false],
+            ],
+        ],
+
+        'metronome' => [
+            'category' => 'music',
+            'layout' => 'music',
+            'affiliate' => 'pianoforall',
+            'options' => [
+                'beats' => ['type' => 'number', 'min' => 1, 'max' => 12, 'default' => 4],
+                'subdivision' => ['type' => 'select', 'choices' => ['quarter_notes', 'eighth_notes', 'triplets', 'sixteenth_notes'], 'default' => 'quarter_notes'],
             ],
         ],
     ],

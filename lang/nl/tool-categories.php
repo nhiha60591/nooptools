@@ -50,4 +50,9 @@ return [
         'name' => 'Financiële rekenhulpen',
         'description' => 'Bereken lening- en hypotheekbetalingen, samengestelde rente, spaardoelen en rendement op investeringen.',
     ],
+
+    'music' => [
+        'name' => 'Muziektools',
+        'description' => 'Leer piano spelen: speel online, zoek akkoorden en toonladders, oefen met noten lezen en houd de maat.',
+    ],
 ];

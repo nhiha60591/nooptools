@@ -50,4 +50,9 @@ return [
         'name' => 'Finanzrechner',
         'description' => 'Berechne Kredit- und Hypothekenraten, Zinseszins, Sparziele und Kapitalrendite (ROI).',
     ],
+
+    'music' => [
+        'name' => 'Musik-Tools',
+        'description' => 'Klavier lernen: online spielen, Akkorde und Tonleitern finden, Notenlesen üben und den Takt halten.',
+    ],
 ];

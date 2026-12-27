@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'રંગ સહનશીલતા',
 
+    'show_names' => 'નોટના નામ',
+
+    'show_keys' => 'કમ્પ્યુટર કી',
+
+    'sustain' => 'સસ્ટેન',
+
+    'root' => 'મૂળ સ્વર',
+
+    'chord' => 'કોર્ડ',
+
+    'inversion' => 'ઇન્વર્ઝન',
+
+    'scale' => 'સ્કેલ',
+
+    'hand' => 'હાથ',
+
+    'clef' => 'ક્લેફ',
+
+    'accidentals' => 'શાર્પ અને ફ્લેટ',
+
+    'beats' => 'પ્રતિ બાર બીટ્સ',
+
+    'subdivision' => 'ક્લિક્સ',
+
     'choices' => [
         'ai' => 'AI (ફોટા)',
         'solid' => 'સોલિડ બેકગ્રાઉન્ડ (લોગો)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ઘડિયાળની દિશામાં',
         'rotate_180' => '180°',
         'rotate_270' => '90° ઘડિયાળની વિરુદ્ધ દિશામાં',
+        'chord_major' => 'મેજર',
+        'chord_minor' => 'માઇનર',
+        'chord_diminished' => 'ડિમિનિશ્ડ',
+        'chord_augmented' => 'ઓગમેન્ટેડ',
+        'chord_sus2' => 'સસ્પેન્ડેડ 2જો (sus2)',
+        'chord_sus4' => 'સસ્પેન્ડેડ 4થો (sus4)',
+        'chord_dominant7' => 'ડોમિનન્ટ 7મો',
+        'chord_major7' => 'મેજર 7મો',
+        'chord_minor7' => 'માઇનર 7મો',
+        'chord_half_diminished7' => 'હાફ-ડિમિનિશ્ડ 7મો',
+        'chord_diminished7' => 'ડિમિનિશ્ડ 7મો',
+        'chord_major6' => 'મેજર 6ઠ્ઠો',
+        'chord_minor6' => 'માઇનર 6ઠ્ઠો',
+        'chord_add9' => 'એડેડ 9મો (add9)',
+        'root_position' => 'રૂટ પોઝિશન',
+        'first_inversion' => 'પહેલું ઇન્વર્ઝન',
+        'second_inversion' => 'બીજું ઇન્વર્ઝન',
+        'third_inversion' => 'ત્રીજું ઇન્વર્ઝન',
+        'scale_major' => 'મેજર',
+        'scale_natural_minor' => 'નેચરલ માઇનર',
+        'scale_harmonic_minor' => 'હાર્મોનિક માઇનર',
+        'scale_melodic_minor' => 'મેલોડિક માઇનર',
+        'scale_major_pentatonic' => 'મેજર પેન્ટાટોનિક',
+        'scale_minor_pentatonic' => 'માઇનર પેન્ટાટોનિક',
+        'scale_blues' => 'બ્લૂઝ',
+        'scale_dorian' => 'ડોરિયન',
+        'scale_mixolydian' => 'મિક્સોલિડિયન',
+        'right_hand' => 'જમણો હાથ',
+        'left_hand' => 'ડાબો હાથ',
+        'treble' => 'ટ્રેબલ',
+        'bass' => 'બાસ',
+        'both_clefs' => 'ટ્રેબલ અને બાસ',
+        'quarter_notes' => 'દરેક બીટ',
+        'eighth_notes' => 'બીટ દીઠ 2',
+        'triplets' => 'બીટ દીઠ 3 (ટ્રિપલેટ્સ)',
+        'sixteenth_notes' => 'બીટ દીઠ 4',
     ],
 ];

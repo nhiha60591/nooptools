@@ -50,4 +50,9 @@ return [
         'name' => 'Finanční kalkulačky',
         'description' => 'Vypočítejte splátky půjček a hypoték, složené úročení, spořicí cíle a návratnost investic.',
     ],
+
+    'music' => [
+        'name' => 'Hudební nástroje',
+        'description' => 'Naučte se hrát na klavír: hrajte online, najděte akordy a stupnice, trénujte čtení not a udržujte tempo.',
+    ],
 ];

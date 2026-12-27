@@ -75,5 +75,11 @@
     "Where the money goes": "เงินไปอยู่ที่ไหนบ้าง",
     "Breakdown": "รายละเอียด",
     "Processed on our server over HTTPS. Your file is deleted within 1 hour.": "ประมวลผลบนเซิร์ฟเวอร์ของเราผ่าน HTTPS ไฟล์ของคุณจะถูกลบภายใน 1 ชั่วโมง",
-    "Processing…": "กำลังประมวลผล…"
+    "Processing…": "กำลังประมวลผล…",
+    "Want to learn piano step by step?": "อยากเรียนเปียโนทีละขั้นตอนไหม?",
+    ":name is an online video course for adult beginners. You start with chords and rhythm, and learn to read music as you go.": "คอร์สวิดีโอออนไลน์ :name สำหรับผู้ใหญ่ที่เริ่มต้นจากศูนย์ เริ่มจากคอร์ดและจังหวะ แล้วค่อย ๆ เรียนอ่านโน้ตไปพร้อมกัน",
+    "See the course": "ดูคอร์สเรียน",
+    "(opens in a new tab)": "(เปิดในแท็บใหม่)",
+    "Affiliate link: we may earn a commission if you buy.": "ลิงก์แอฟฟิลิเอต: เราอาจได้รับค่าคอมมิชชันหากคุณซื้อ",
+    "Learn piano with the :name course": "เรียนเปียโนกับคอร์ส :name"
 }

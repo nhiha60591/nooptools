@@ -50,4 +50,9 @@ return [
         'name' => 'Moliyaviy kalkulyatorlar',
         'description' => 'Kredit va ipoteka to‘lovlarini, murakkab foizlarni, jamg‘arma maqsadlarini va investitsiya daromadini hisoblang.',
     ],
+
+    'music' => [
+        'name' => 'Musiqa vositalari',
+        'description' => 'Pianino chalishni o\'rganing: onlayn chaling, akkord va gammalarni toping, notalarni o\'qishni mashq qiling va sur\'atni saqlang.',
+    ],
 ];

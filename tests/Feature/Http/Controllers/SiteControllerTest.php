@@ -67,6 +67,13 @@ describe('category', function () {
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator']);
     });
 
+    it('groups the music tools in their own category', function () {
+        $this->get('/en/music')
+            ->assertOk()
+            ->assertSee('Music tools')
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['virtual-piano', 'piano-chord-finder', 'piano-scale-finder', 'piano-note-trainer', 'metronome']);
+    });
+
     it('returns 404 for an unknown category', function () {
         $this->get('/en/not-a-category')->assertNotFound();
     });

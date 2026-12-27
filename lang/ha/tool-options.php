@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Juriyar launi',
 
+    'show_names' => 'Sunayen nota',
+
+    'show_keys' => 'Maɓallan kwamfuta',
+
+    'sustain' => 'Tsawaita sauti',
+
+    'root' => 'Tushe',
+
+    'chord' => 'Kord',
+
+    'inversion' => 'Juyawa',
+
+    'scale' => 'Sikeli',
+
+    'hand' => 'Hannu',
+
+    'clef' => 'Kilef',
+
+    'accidentals' => 'Sharp da flat',
+
+    'beats' => 'Bugun kari a kowane bar',
+
+    'subdivision' => 'Dannawa',
+
     'choices' => [
         'ai' => 'AI (hotuna)',
         'solid' => 'Bango mai launi ɗaya (tambura)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ta hanyar agogo',
         'rotate_180' => '180°',
         'rotate_270' => '90° akasin agogo',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended na 2 (sus2)',
+        'chord_sus4' => 'Suspended na 4 (sus4)',
+        'chord_dominant7' => 'Dominant na 7',
+        'chord_major7' => 'Major na 7',
+        'chord_minor7' => 'Minor na 7',
+        'chord_half_diminished7' => 'Half-diminished na 7',
+        'chord_diminished7' => 'Diminished na 7',
+        'chord_major6' => 'Major na 6',
+        'chord_minor6' => 'Minor na 6',
+        'chord_add9' => 'Ƙarin na 9 (add9)',
+        'root_position' => 'Matsayin tushe',
+        'first_inversion' => 'Juyawa ta 1',
+        'second_inversion' => 'Juyawa ta 2',
+        'third_inversion' => 'Juyawa ta 3',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Minor na halitta',
+        'scale_harmonic_minor' => 'Harmonic minor',
+        'scale_melodic_minor' => 'Melodic minor',
+        'scale_major_pentatonic' => 'Major pentatonic',
+        'scale_minor_pentatonic' => 'Minor pentatonic',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Hannun dama',
+        'left_hand' => 'Hannun hagu',
+        'treble' => 'Treble',
+        'bass' => 'Bass',
+        'both_clefs' => 'Treble da bass',
+        'quarter_notes' => 'Kowane bugun kari',
+        'eighth_notes' => '2 a kowane bugun kari',
+        'triplets' => '3 a kowane bugun kari (triplets)',
+        'sixteenth_notes' => '4 a kowane bugun kari',
     ],
 ];

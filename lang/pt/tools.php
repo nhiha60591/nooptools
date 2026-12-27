@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Valor investido',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano Virtual',
+        'title' => 'Piano Virtual - Toque Piano Online com o Teclado do Computador',
+        'description' => 'Toque piano no navegador com mouse, toque na tela, teclado do computador ou teclado MIDI e veja o nome de cada nota e acorde que você tocar.',
+        'faq' => [
+            [
+                'question' => 'Quais teclas do computador tocam o piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L e ; tocam as teclas brancas, e W, E, T, Y, U, O e P tocam as teclas pretas. Z e X descem e sobem uma oitava.',
+            ],
+            [
+                'question' => 'Por que alguns acordes não soam no teclado do computador?',
+                'answer' => 'Muitos teclados de computador não conseguem registrar certas combinações de três ou mais teclas ao mesmo tempo. Na tela sensível ao toque ou em um teclado MIDI não há esse limite.',
+            ],
+            [
+                'question' => 'Posso conectar um piano digital de verdade?',
+                'answer' => 'Sim, se ele tiver MIDI por USB ou Bluetooth e o seu navegador for compatível com Web MIDI, como Chrome, Edge e Firefox. O botão de conexão fica oculto quando o navegador não oferece suporte.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'playing' => 'Você está tocando',
+            'octave' => 'As teclas do computador começam em',
+            'octave_down' => 'Uma oitava abaixo',
+            'octave_up' => 'Uma oitava acima',
+            'connect_midi' => 'Conectar teclado MIDI',
+            'midi_connected' => 'Conectado: :name',
+            'midi_none' => 'Nenhum teclado MIDI encontrado. Conecte um e ele se conecta sozinho.',
+            'midi_denied' => 'O navegador bloqueou o acesso ao MIDI. Permita nas configurações do site e tente novamente.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Localizador de Acordes de Piano',
+        'title' => 'Localizador de Acordes de Piano - Acordes, Notas e Inversões',
+        'description' => 'Veja quais teclas do piano formam qualquer acorde. Escolha uma tônica, um tipo de acorde e uma inversão para obter as notas, a cifra do acorde e o som.',
+        'faq' => [
+            [
+                'question' => 'O que é uma inversão?',
+                'answer' => 'O mesmo acorde com outra nota na base. Dó maior é C–E–G em posição fundamental, E–G–C na primeira inversão e G–C–E na segunda inversão.',
+            ],
+            [
+                'question' => 'O que significa a barra em C/E?',
+                'answer' => 'A letra depois da barra é a nota mais grave. C/E é um acorde de Dó maior com Mi no baixo, que é a sua primeira inversão.',
+            ],
+            [
+                'question' => 'Por que uma tecla preta se chama D♭ em um acorde e C♯ em outro?',
+                'answer' => 'É a mesma tecla. O nome depende do acorde, pois cada nota do acorde usa a sua própria letra. O localizador escolhe o nome da tônica que exige menos sustenidos e bemóis.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'inversion_missing' => 'Este acorde não tem 3ª inversão aqui, então a 2ª inversão é exibida.',
+            'play_chord' => 'Tocar acorde',
+            'play_notes' => 'Uma nota por vez',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Localizador de Escalas de Piano',
+        'title' => 'Localizador de Escalas de Piano - Escalas, Notas e Dedilhado',
+        'description' => 'Veja as teclas, as notas e os números dos dedos das escalas maiores, menores, pentatônicas, de blues e modais no piano, e ouça cada uma tocada.',
+        'faq' => [
+            [
+                'question' => 'O que significam os números dos dedos?',
+                'answer' => 'As duas mãos contam a partir do polegar: 1 é o polegar, 2 o indicador, 3 o dedo médio, 4 o anelar e 5 o mínimo.',
+            ],
+            [
+                'question' => 'Este é o único dedilhado correto?',
+                'answer' => 'Não. É um dedilhado bastante ensinado para uma oitava subindo; toque ao contrário para descer. Professores e livros divergem em algumas escalas, e trechos mais longos mudam o dedo na nota mais aguda.',
+            ],
+            [
+                'question' => 'Qual é a diferença entre as escalas menores?',
+                'answer' => 'A menor natural usa as notas da sua armadura de clave. A menor harmônica eleva a 7ª nota. A menor melódica eleva a 6ª e a 7ª; tradicionalmente ela é tocada assim na subida e como menor natural na descida. Aqui ela é tocada igual nos dois sentidos.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'notes' => 'Notas',
+            'degrees' => 'Graus',
+            'finger_numbers' => '1 é o polegar e 5 é o dedo mínimo.',
+            'no_fingering' => 'A digitação é exibida para as escalas maior, menor natural e menor harmônica.',
+            'play_scale' => 'Tocar escala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Treino de Notas de Piano',
+        'title' => 'Treino de Notas de Piano - Pratique a Leitura de Partituras',
+        'description' => 'Aprenda a ler notas de piano. Veja uma nota na clave de sol ou de fá, pressione a tecla correspondente e acompanhe sua precisão e sequência de acertos.',
+        'faq' => [
+            [
+                'question' => 'Como a pontuação é calculada?',
+                'answer' => 'Só a sua primeira tentativa em cada nota conta. Usar uma dica conta como erro, e pular uma nota não altera a pontuação.',
+            ],
+            [
+                'question' => 'A oitava importa?',
+                'answer' => 'Sim. Cada posição na pauta corresponde a uma tecla exata, então a letra certa em outra oitava é marcada como errada. Todos os Dós do teclado são identificados para ajudar você a se orientar.',
+            ],
+            [
+                'question' => 'Posso responder no meu próprio piano?',
+                'answer' => 'Sim, com um piano digital conectado por MIDI em um navegador compatível, como Chrome, Edge ou Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'staff' => 'Pauta com uma nota para ler',
+            'prompt' => 'Qual é a tecla desta nota?',
+            'correct_answer' => 'Correto, é :note',
+            'wrong_answer' => 'Foi :note. Tente de novo.',
+            'score' => 'Primeira tentativa',
+            'accuracy' => 'Precisão',
+            'streak' => 'Sequência',
+            'best_streak' => 'Melhor sequência',
+            'hint' => 'Mostrar tecla',
+            'skip' => 'Pular',
+            'reset' => 'Recomeçar',
+            'connect_midi' => 'Conectar teclado MIDI',
+            'midi_connected' => 'Conectado: :name',
+            'midi_none' => 'Nenhum teclado MIDI encontrado. Conecte um e ele se conecta sozinho.',
+            'midi_denied' => 'O navegador bloqueou o acesso ao MIDI. Permita nas configurações do site e tente novamente.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metrônomo',
+        'title' => 'Metrônomo Online - Click de BPM Grátis com Tap Tempo',
+        'description' => 'Mantenha o ritmo com um metrônomo online de 30 a 250 BPM, com primeiro tempo acentuado, subdivisões e tap tempo.',
+        'faq' => [
+            [
+                'question' => 'O que significa BPM?',
+                'answer' => 'Batidas por minuto. A 60 BPM há uma batida por segundo, e a 120 BPM, duas.',
+            ],
+            [
+                'question' => 'Como descobrir o andamento de uma música?',
+                'answer' => 'Toque em Tap a cada batida. Após alguns toques, o metrônomo mostra o andamento médio. Espere dois segundos para recomeçar.',
+            ],
+            [
+                'question' => 'Em que andamento devo praticar?',
+                'answer' => 'Comece numa velocidade em que você não erre, mesmo que pareça lenta. Aumente de 2 a 5 BPM quando conseguir tocar o trecho sem erros várias vezes seguidas.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Andamento',
+            'slower' => '1 BPM mais lento',
+            'faster' => '1 BPM mais rápido',
+            'start' => 'Iniciar',
+            'stop' => 'Parar',
+            'tap' => 'Marcar o tempo',
+        ],
+    ],
 ];

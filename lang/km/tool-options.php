@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'កម្រិតអត់ធ្មត់ពណ៌',
 
+    'show_names' => 'ឈ្មោះណូត',
+
+    'show_keys' => 'គ្រាប់ចុចកុំព្យូទ័រ',
+
+    'sustain' => 'ទ្រ (Sustain)',
+
+    'root' => 'ណូតគោល',
+
+    'chord' => 'អកកដ',
+
+    'inversion' => 'ការត្រឡប់អកកដ',
+
+    'scale' => 'គ្រាប់ពិន្ទុ',
+
+    'hand' => 'ដៃ',
+
+    'clef' => 'កូនសោ',
+
+    'accidentals' => 'ស្រួច និងសំប៉ែត',
+
+    'beats' => 'ចង្វាក់ក្នុងមួយរង្វាស់',
+
+    'subdivision' => 'ចំនួនចុច',
+
     'choices' => [
         'ai' => 'AI (រូបថត)',
         'solid' => 'ផ្ទៃខាងក្រោយពណ៌តែមួយ (ឡូហ្គោ)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° តាមទិសទ្រនិចនាឡិកា',
         'rotate_180' => '180°',
         'rotate_270' => '90° ច្រាសទិសទ្រនិចនាឡិកា',
+        'chord_major' => 'មេហ្សើរ (Major)',
+        'chord_minor' => 'មីណើរ (Minor)',
+        'chord_diminished' => 'ឌីមីនីស (Diminished)',
+        'chord_augmented' => 'អុកម៉ង់តេ (Augmented)',
+        'chord_sus2' => 'ស្តង់ទី 2 (sus2)',
+        'chord_sus4' => 'ស្តង់ទី 4 (sus4)',
+        'chord_dominant7' => 'ដូមីណង់ទី 7',
+        'chord_major7' => 'មេហ្សើរទី 7',
+        'chord_minor7' => 'មីណើរទី 7',
+        'chord_half_diminished7' => 'ហាហ្វ៍ឌីមីនីសទី 7',
+        'chord_diminished7' => 'ឌីមីនីសទី 7',
+        'chord_major6' => 'មេហ្សើរទី 6',
+        'chord_minor6' => 'មីណើរទី 6',
+        'chord_add9' => 'បន្ថែមទី 9 (add9)',
+        'root_position' => 'ទីតាំងគោល',
+        'first_inversion' => 'ការត្រឡប់ទី 1',
+        'second_inversion' => 'ការត្រឡប់ទី 2',
+        'third_inversion' => 'ការត្រឡប់ទី 3',
+        'scale_major' => 'មេហ្សើរ (Major)',
+        'scale_natural_minor' => 'មីណើរធម្មជាតិ',
+        'scale_harmonic_minor' => 'ហាម៉ូនិកមីណើរ',
+        'scale_melodic_minor' => 'មេឡូឌិកមីណើរ',
+        'scale_major_pentatonic' => 'ប៉ង់តាតូនិកមេហ្សើរ',
+        'scale_minor_pentatonic' => 'ប៉ង់តាតូនិកមីណើរ',
+        'scale_blues' => 'ប៊្លូស៍',
+        'scale_dorian' => 'ដូរៀន',
+        'scale_mixolydian' => 'មិកស៊ូលីឌៀន',
+        'right_hand' => 'ដៃស្តាំ',
+        'left_hand' => 'ដៃឆ្វេង',
+        'treble' => 'សោសូល (Treble)',
+        'bass' => 'សោហ្វា (Bass)',
+        'both_clefs' => 'សោសូល និងសោហ្វា',
+        'quarter_notes' => 'រាល់ចង្វាក់',
+        'eighth_notes' => '២ ក្នុងមួយចង្វាក់',
+        'triplets' => '៣ ក្នុងមួយចង្វាក់ (triplets)',
+        'sixteenth_notes' => '៤ ក្នុងមួយចង្វាក់',
     ],
 ];

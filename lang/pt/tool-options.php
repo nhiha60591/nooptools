@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Tolerância de cor',
 
+    'show_names' => 'Nomes das notas',
+
+    'show_keys' => 'Teclas do computador',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Tônica',
+
+    'chord' => 'Acorde',
+
+    'inversion' => 'Inversão',
+
+    'scale' => 'Escala',
+
+    'hand' => 'Mão',
+
+    'clef' => 'Clave',
+
+    'accidentals' => 'Sustenidos e bemóis',
+
+    'beats' => 'Tempos por compasso',
+
+    'subdivision' => 'Subdivisão',
+
     'choices' => [
         'ai' => 'IA (fotos)',
         'solid' => 'Fundo sólido (logotipos)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° no sentido horário',
         'rotate_180' => '180°',
         'rotate_270' => '90° no sentido anti-horário',
+        'chord_major' => 'Maior',
+        'chord_minor' => 'Menor',
+        'chord_diminished' => 'Diminuto',
+        'chord_augmented' => 'Aumentado',
+        'chord_sus2' => 'Suspenso de 2ª (sus2)',
+        'chord_sus4' => 'Suspenso de 4ª (sus4)',
+        'chord_dominant7' => 'Sétima dominante',
+        'chord_major7' => 'Sétima maior',
+        'chord_minor7' => 'Sétima menor',
+        'chord_half_diminished7' => 'Meio-diminuto com sétima',
+        'chord_diminished7' => 'Diminuto com sétima',
+        'chord_major6' => 'Sexta maior',
+        'chord_minor6' => 'Sexta menor',
+        'chord_add9' => 'Com nona adicionada (add9)',
+        'root_position' => 'Posição fundamental',
+        'first_inversion' => '1ª inversão',
+        'second_inversion' => '2ª inversão',
+        'third_inversion' => '3ª inversão',
+        'scale_major' => 'Maior',
+        'scale_natural_minor' => 'Menor natural',
+        'scale_harmonic_minor' => 'Menor harmônica',
+        'scale_melodic_minor' => 'Menor melódica',
+        'scale_major_pentatonic' => 'Pentatônica maior',
+        'scale_minor_pentatonic' => 'Pentatônica menor',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dórico',
+        'scale_mixolydian' => 'Mixolídio',
+        'right_hand' => 'Mão direita',
+        'left_hand' => 'Mão esquerda',
+        'treble' => 'Clave de sol',
+        'bass' => 'Clave de fá',
+        'both_clefs' => 'Clave de sol e fá',
+        'quarter_notes' => 'A cada tempo',
+        'eighth_notes' => '2 por tempo',
+        'triplets' => '3 por tempo (tercinas)',
+        'sixteenth_notes' => '4 por tempo',
     ],
 ];

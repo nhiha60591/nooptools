@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Ανοχή χρώματος',
 
+    'show_names' => 'Ονόματα νότων',
+
+    'show_keys' => 'Πλήκτρα υπολογιστή',
+
+    'sustain' => 'Σοστενούτο',
+
+    'root' => 'Θεμελιώδης',
+
+    'chord' => 'Συγχορδία',
+
+    'inversion' => 'Αναστροφή',
+
+    'scale' => 'Κλίμακα',
+
+    'hand' => 'Χέρι',
+
+    'clef' => 'Κλειδί',
+
+    'accidentals' => 'Δίεση και ύφεση',
+
+    'beats' => 'Παλμοί ανά μέτρο',
+
+    'subdivision' => 'Κλικ',
+
     'choices' => [
         'ai' => 'AI (φωτογραφίες)',
         'solid' => 'Μονόχρωμο φόντο (λογότυπα)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° δεξιόστροφα',
         'rotate_180' => '180°',
         'rotate_270' => '90° αριστερόστροφα',
+        'chord_major' => 'Μείζονα',
+        'chord_minor' => 'Ελάσσονα',
+        'chord_diminished' => 'Ελαττωμένη',
+        'chord_augmented' => 'Αυξημένη',
+        'chord_sus2' => 'Αναβραδυνόμενη 2ης (sus2)',
+        'chord_sus4' => 'Αναβραδυνόμενη 4ης (sus4)',
+        'chord_dominant7' => 'Έβδομη δεσπόζουσα',
+        'chord_major7' => 'Μείζονα έβδομη',
+        'chord_minor7' => 'Ελάσσονα έβδομη',
+        'chord_half_diminished7' => 'Ημιελαττωμένη έβδομη',
+        'chord_diminished7' => 'Ελαττωμένη έβδομη',
+        'chord_major6' => 'Μείζονα με έκτη',
+        'chord_minor6' => 'Ελάσσονα με έκτη',
+        'chord_add9' => 'Με added ένατη (add9)',
+        'root_position' => 'Θεμελιώδης θέση',
+        'first_inversion' => '1η αναστροφή',
+        'second_inversion' => '2η αναστροφή',
+        'third_inversion' => '3η αναστροφή',
+        'scale_major' => 'Μείζονα',
+        'scale_natural_minor' => 'Φυσική ελάσσονα',
+        'scale_harmonic_minor' => 'Αρμονική ελάσσονα',
+        'scale_melodic_minor' => 'Μελωδική ελάσσονα',
+        'scale_major_pentatonic' => 'Μείζονα πεντατονική',
+        'scale_minor_pentatonic' => 'Ελάσσονα πεντατονική',
+        'scale_blues' => 'Μπλουζ',
+        'scale_dorian' => 'Δώρια',
+        'scale_mixolydian' => 'Μιξολυδία',
+        'right_hand' => 'Δεξί χέρι',
+        'left_hand' => 'Αριστερό χέρι',
+        'treble' => 'Κλειδί του σολ',
+        'bass' => 'Κλειδί του φα',
+        'both_clefs' => 'Κλειδί του σολ και του φα',
+        'quarter_notes' => 'Σε κάθε παλμό',
+        'eighth_notes' => '2 ανά παλμό',
+        'triplets' => '3 ανά παλμό (τρίπλες)',
+        'sixteenth_notes' => '4 ανά παλμό',
     ],
 ];

@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Renk toleransı',
 
+    'show_names' => 'Nota adları',
+
+    'show_keys' => 'Bilgisayar tuşları',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Kök',
+
+    'chord' => 'Akor',
+
+    'inversion' => 'Çevrim',
+
+    'scale' => 'Gam',
+
+    'hand' => 'El',
+
+    'clef' => 'Anahtar',
+
+    'accidentals' => 'Diyez ve bemoller',
+
+    'beats' => 'Ölçü başına vuruş',
+
+    'subdivision' => 'Tıklamalar',
+
     'choices' => [
         'ai' => 'Yapay zekâ (fotoğraflar)',
         'solid' => 'Düz arka plan (logolar)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° saat yönünde',
         'rotate_180' => '180°',
         'rotate_270' => '90° saat yönünün tersine',
+        'chord_major' => 'Majör',
+        'chord_minor' => 'Minör',
+        'chord_diminished' => 'Eksik (diminished)',
+        'chord_augmented' => 'Artık (augmented)',
+        'chord_sus2' => 'Askıda 2\'li (sus2)',
+        'chord_sus4' => 'Askıda 4\'lü (sus4)',
+        'chord_dominant7' => 'Dominant 7\'li',
+        'chord_major7' => 'Majör 7\'li',
+        'chord_minor7' => 'Minör 7\'li',
+        'chord_half_diminished7' => 'Yarı eksik 7\'li',
+        'chord_diminished7' => 'Eksik 7\'li',
+        'chord_major6' => 'Majör 6\'lı',
+        'chord_minor6' => 'Minör 6\'lı',
+        'chord_add9' => '9\'lu eklenmiş (add9)',
+        'root_position' => 'Temel durum',
+        'first_inversion' => '1. çevrim',
+        'second_inversion' => '2. çevrim',
+        'third_inversion' => '3. çevrim',
+        'scale_major' => 'Majör',
+        'scale_natural_minor' => 'Doğal minör',
+        'scale_harmonic_minor' => 'Armonik minör',
+        'scale_melodic_minor' => 'Melodik minör',
+        'scale_major_pentatonic' => 'Majör pentatonik',
+        'scale_minor_pentatonic' => 'Minör pentatonik',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Sağ el',
+        'left_hand' => 'Sol el',
+        'treble' => 'Sol anahtarı',
+        'bass' => 'Fa anahtarı',
+        'both_clefs' => 'Sol ve fa anahtarı',
+        'quarter_notes' => 'Her vuruşta',
+        'eighth_notes' => 'Vuruş başına 2',
+        'triplets' => 'Vuruş başına 3 (üçleme)',
+        'sixteenth_notes' => 'Vuruş başına 4',
     ],
 ];

@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Adadin kuɗin da aka zuba',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano na Zamani (Virtual Piano)',
+        'title' => 'Virtual Piano - Kunna Piano a Kan Layi da Allon Maɓallan Kwamfutarka',
+        'description' => 'Kunna piano a cikin browser ɗinka da linzamin kwamfuta, taɓawa, maɓallan kwamfuta ko maɓallan MIDI, ka ga sunan kowane nota da kord ɗin da ka kunna.',
+        'faq' => [
+            [
+                'question' => 'Waɗanne maɓallan kwamfuta ne ke kunna piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L da ; suna kunna farin maɓallai, W, E, T, Y, U, O da P kuma suna kunna baƙaken maɓallai. Z da X suna matsar da oktaf ƙasa da sama.',
+            ],
+            [
+                'question' => 'Me ya sa wasu kord ba sa fita daga maɓallan kwamfutata?',
+                'answer' => 'Yawancin maɓallan kwamfuta ba sa iya ɗaukar wasu haɗin maɓallai uku ko fiye da aka danna a lokaci guda. Taɓawa, ko maɓallan MIDI, ba su da irin wannan iyaka.',
+            ],
+            [
+                'question' => 'Zan iya haɗa piano na dijital na gaske?',
+                'answer' => 'Eh, idan yana da USB ko Bluetooth MIDI kuma browser ɗinka yana goyon bayan Web MIDI, kamar Chrome, Edge da Firefox. Ana ɓoye maɓallin haɗawa idan browser ɗin bai goyi bayansa ba.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Maɓallan piano',
+            'playing' => 'Kana kunnawa',
+            'octave' => 'Maɓallan kwamfuta suna farawa daga',
+            'octave_down' => 'Oktaf ɗaya ƙasa',
+            'octave_up' => 'Oktaf ɗaya sama',
+            'connect_midi' => 'Haɗa maɓallan MIDI',
+            'midi_connected' => 'An haɗa: :name',
+            'midi_none' => 'Ba a sami maɓallan MIDI ba. Ka toshe ɗaya zai haɗu da kansa.',
+            'midi_denied' => 'Browser ya hana samun damar MIDI. Ka ba da izini a saitunan shafin ka sake gwadawa.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Mai Neman Kord ɗin Piano',
+        'title' => 'Mai Neman Kord ɗin Piano - Kord, Nota da Inversion',
+        'description' => 'Ka ga waɗanne maɓallan piano ne suka haɗa kowane kord. Zaɓi tushe, nau\'in kord da inversion don samun notoci, alamar kord da sautinsa.',
+        'faq' => [
+            [
+                'question' => 'Menene inversion?',
+                'answer' => 'Kord ɗaya ne amma da wata nota daban a ƙasa. C major shi ne C–E–G a root position, E–G–C a first inversion, G–C–E kuma a second inversion.',
+            ],
+            [
+                'question' => 'Menene ma\'anar alamar slash a C/E?',
+                'answer' => 'Harafin da ke bayan slash shi ne notar da ta fi ƙasa. C/E kord ne na C major da E a ƙasa, wato first inversion ɗinsa.',
+            ],
+            [
+                'question' => 'Me ya sa ake kiran baƙin maɓalli D♭ a wani kord, C♯ kuma a wani?',
+                'answer' => 'Maɓalli ɗaya ne. Sunan yana dogara ne da kord ɗin, domin kowace notar kord tana amfani da harafinta. Mai nema yana zaɓar sunan tushe da ke da ƙarancin sharp da flat.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Maɓallan piano',
+            'inversion_missing' => 'Wannan kord ɗin ba shi da 3rd inversion a nan, don haka an nuna 2nd inversion.',
+            'play_chord' => 'Kunna kord',
+            'play_notes' => 'Nota ɗaya bayan ɗaya',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Mai Neman Scale ɗin Piano',
+        'title' => 'Mai Neman Scale ɗin Piano - Scale, Nota da Yadda Ake Amfani da Yatsu',
+        'description' => 'Ka ga maɓallai, notoci da lambobin yatsu na major, minor, pentatonic, blues da modal scales a piano, ka kuma saurari kowanne yana kunnuwa.',
+        'faq' => [
+            [
+                'question' => 'Menene ma\'anar lambobin yatsu?',
+                'answer' => 'Hannaye biyu duka ana ƙidaya daga babban yatsa: 1 babban yatsa, 2 manuniya, 3 yatsan tsakiya, 4 yatsan zobe, 5 ɗan yatsa.',
+            ],
+            [
+                'question' => 'Shin wannan ne kaɗai madaidaicin tsarin yatsu?',
+                'answer' => 'A\'a. Tsari ne da ake koyarwa sosai don oktaf ɗaya na hawa sama; ka kunna shi a baya don sauka. Malamai da littattafai suna sabawa a wasu scale, kuma dogayen kunnawa suna canza yatsan da ke kan notar sama.',
+            ],
+            [
+                'question' => 'Mene ne bambanci tsakanin minor scales?',
+                'answer' => 'Natural minor yana amfani da notocin key signature ɗinsa. Harmonic minor yana ɗaga nota ta 7. Melodic minor yana ɗaga ta 6 da ta 7; a al\'ada ana kunna shi haka wajen hawa, kuma kamar natural minor wajen sauka. A nan ana kunna shi iri ɗaya ta kowane bangare.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Madannin piano',
+            'notes' => 'Bayanan kida',
+            'degrees' => 'Matakai',
+            'finger_numbers' => '1 ita ce babban yatsa, 5 kuma ita ce ɗan ƙaramin yatsa.',
+            'no_fingering' => 'Ana nuna yadda ake amfani da yatsu ne don sikelin major, natural minor da harmonic minor.',
+            'play_scale' => 'Kunna sikelin',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Mai Horar da Bayanan Piano',
+        'title' => 'Mai Horar da Bayanan Piano - Yi Atisayen Karanta Rubutaccen Kida',
+        'description' => 'Koyi karanta bayanan kida na piano. Duba bayani a kan treble ko bass staff, danna madannin da ya dace, ka bi diddigin daidaitonka da jerin nasarorinka.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake ƙirga maki?',
+                'answer' => 'Ƙoƙarinka na farko ne kawai a kowane bayani ake ƙirgawa. Amfani da shawara yana ƙirguwa a matsayin kuskure, tsallakewa kuma ba ya canza maki.',
+            ],
+            [
+                'question' => 'Shin octave yana da muhimmanci?',
+                'answer' => 'Eh. Kowane wuri a kan staff madannin ɗaya ne tak, don haka harafin da ya dace a wani octave daban za a ƙidaya shi a matsayin kuskure. An sanya wa kowane C a kan madannai alama don taimaka maka gane hanya.',
+            ],
+            [
+                'question' => 'Zan iya amsawa a piano na kaina?',
+                'answer' => 'Eh, da digital piano da aka haɗa ta MIDI a cikin burauzar da ke goyon bayansa, kamar Chrome, Edge ko Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Madannin piano',
+            'staff' => 'Staff mai bayani ɗaya da za a karanta',
+            'prompt' => 'Wane madanni ne wannan bayanin?',
+            'correct_answer' => 'Daidai ne, shi ne :note',
+            'wrong_answer' => 'Wannan ya kasance :note. Sake gwadawa.',
+            'score' => 'Gwaji na farko',
+            'accuracy' => 'Daidaito',
+            'streak' => 'Jerin nasara',
+            'best_streak' => 'Mafi tsawon jerin nasara',
+            'hint' => 'Nuna madanni',
+            'skip' => 'Tsallake',
+            'reset' => 'Fara daga farko',
+            'connect_midi' => 'Haɗa madannin MIDI',
+            'midi_connected' => 'An haɗa: :name',
+            'midi_none' => 'Ba a sami madannin MIDI ba. Saka ɗaya kuma zai haɗu da kansa.',
+            'midi_denied' => 'Burauza ta hana samun damar MIDI. Ba da izini a saitunan shafin sannan ka sake gwadawa.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronome',
+        'title' => 'Metronome na Intanet - Danna BPM Kyauta tare da Tap Tempo',
+        'description' => 'Ka riƙe daidaitaccen lokaci da metronome na intanet daga 30 zuwa 250 BPM, tare da bugun farko mai ƙarfi, rabe-raben bugu da tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Menene BPM yake nufi?',
+                'answer' => 'Beats per minute, wato bugu a cikin minti ɗaya. A 60 BPM akwai bugu ɗaya a kowane daƙiƙa, a 120 BPM kuma biyu.',
+            ],
+            [
+                'question' => 'Yaya zan gano tempo na waƙa?',
+                'answer' => 'Danna Tap a kowane bugu. Bayan dannawa kaɗan metronome zai nuna matsakaicin tempo. Jira daƙiƙa biyu don farawa daga farko.',
+            ],
+            [
+                'question' => 'Da wane tempo zan yi atisaye?',
+                'answer' => 'Fara da gudun da ba ka yin kuskure, ko da yana jin kamar a hankali yake. Ƙara shi da 2 zuwa 5 BPM idan ka iya kunna sashen da kyau sau da yawa a jere.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Saurin kaɗa (Tempo)',
+            'slower' => 'Ƙasa da BPM 1',
+            'faster' => 'Sama da BPM 1',
+            'start' => 'Fara',
+            'stop' => 'Tsaya',
+            'tap' => 'Taɓa don saurin kaɗa',
+        ],
+    ],
 ];

@@ -50,4 +50,9 @@ return [
         'name' => 'Kalkulator kewangan',
         'description' => 'Kira bayaran pinjaman dan gadai janji, faedah kompaun, sasaran simpanan dan pulangan atas pelaburan.',
     ],
+
+    'music' => [
+        'name' => 'Alat muzik',
+        'description' => 'Belajar piano: main dalam talian, cari kord dan skala, latih membaca not dan jaga tempo.',
+    ],
 ];

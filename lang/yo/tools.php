@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Iye owó tí a fi dókòwò',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Dùrù Piano Orí Íńtánẹ́ẹ̀tì',
+        'title' => 'Dùrù Piano Orí Íńtánẹ́ẹ̀tì - Tẹ Piano Lórí Íńtánẹ́ẹ̀tì pẹ̀lú Kíbọ́ọ̀dù Rẹ',
+        'description' => 'Tẹ piano nínú aṣàwákiri rẹ pẹ̀lú èkúté, ìfọwọ́kàn, kíbọ́ọ̀dù kọ̀ǹpútà tàbí kíbọ́ọ̀dù MIDI, kí o sì rí orúkọ gbogbo nóòtì àti kọ́dì tí o tẹ.',
+        'faq' => [
+            [
+                'question' => 'Àwọn kọ́kọ́rọ́ kọ̀ǹpútà wo ni ń tẹ piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L àti ; ń tẹ àwọn kọ́kọ́rọ́ funfun, W, E, T, Y, U, O àti P sì ń tẹ àwọn kọ́kọ́rọ́ dúdú. Z àti X ń sún octave kan sísàlẹ̀ àti sókè.',
+            ],
+            [
+                'question' => 'Èé ṣe tí àwọn kọ́dì kan kò fi dún láti kíbọ́ọ̀dù kọ̀ǹpútà mi?',
+                'answer' => 'Ọ̀pọ̀ kíbọ́ọ̀dù kọ̀ǹpútà kò lè ròyìn àwọn àpapọ̀ kọ́kọ́rọ́ mẹ́ta tàbí jù bẹ́ẹ̀ lọ tí a tẹ papọ̀. Ìfọwọ́kàn tàbí kíbọ́ọ̀dù MIDI kò ní ààlà bẹ́ẹ̀.',
+            ],
+            [
+                'question' => 'Ṣé mo lè so piano ìgbàlódé gidi pọ̀?',
+                'answer' => 'Bẹ́ẹ̀ ni, tí ó bá ní USB tàbí Bluetooth MIDI tí aṣàwákiri rẹ sì ń ṣe atìlẹ́yìn Web MIDI, bíi Chrome, Edge àti Firefox. Bọ́tìnì ìsopọ̀ yóò farasin tí aṣàwákiri kò bá ṣe atìlẹ́yìn rẹ̀.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kíbọ́ọ̀dù piano',
+            'playing' => 'O ń tẹ',
+            'octave' => 'Àwọn kọ́kọ́rọ́ kọ̀ǹpútà bẹ̀rẹ̀ láti',
+            'octave_down' => 'Octave kan sísàlẹ̀',
+            'octave_up' => 'Octave kan sókè',
+            'connect_midi' => 'So kíbọ́ọ̀dù MIDI pọ̀',
+            'midi_connected' => 'Ti so pọ̀: :name',
+            'midi_none' => 'A kò rí kíbọ́ọ̀dù MIDI kankan. Fi ọ̀kan sínú rẹ̀, yóò sì so ara rẹ̀ pọ̀ fúnra rẹ̀.',
+            'midi_denied' => 'Aṣàwákiri dínà wíwọlé MIDI. Gbà á láàyè nínú àwọn ètò ojú òpó náà, kí o sì tún gbìyànjú.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Olùwá Kọ́dì Piano',
+        'title' => 'Olùwá Kọ́dì Piano - Kọ́dì, Nóòtì àti Ìyípadà',
+        'description' => 'Wo àwọn kọ́kọ́rọ́ piano tí ó para di kọ́dì èyíkéyìí. Yan gbòǹgbò, irú kọ́dì àti ìyípadà kí o lè rí àwọn nóòtì, àmì kọ́dì àti ohùn rẹ̀.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ìyípadà (inversion)?',
+                'answer' => 'Kọ́dì kan náà pẹ̀lú nóòtì míràn ní ìsàlẹ̀. C major jẹ́ C–E–G ní ipò gbòǹgbò, E–G–C ní ìyípadà kìíní àti G–C–E ní ìyípadà kejì.',
+            ],
+            [
+                'question' => 'Kí ni ìlà ìfọ́ (slash) nínú C/E túmọ̀ sí?',
+                'answer' => 'Lẹ́tà tó wà lẹ́yìn ìlà ìfọ́ ni nóòtì tí ó kéré jùlọ. C/E jẹ́ kọ́dì C major pẹ̀lú E ní ìsàlẹ̀, èyí tí í ṣe ìyípadà kìíní rẹ̀.',
+            ],
+            [
+                'question' => 'Èé ṣe tí a fi ń pe kọ́kọ́rọ́ dúdú kan ní D♭ nínú kọ́dì kan àti C♯ nínú òmíràn?',
+                'answer' => 'Kọ́kọ́rọ́ kan náà ni. Orúkọ rẹ̀ dá lórí kọ́dì, nítorí pé nóòtì kọ̀ọ̀kan nínú kọ́dì ń lo lẹ́tà tirẹ̀. Olùwá náà yan orúkọ gbòǹgbò tí ó nílò sharp àti flat tó kéré jùlọ.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kíbọ́ọ̀dù piano',
+            'inversion_missing' => 'Kọ́dì yìí kò ní ìyípadà kẹta níbí, nítorí náà a fi ìyípadà kejì hàn.',
+            'play_chord' => 'Tẹ kọ́dì',
+            'play_notes' => 'Nóòtì kọ̀ọ̀kan lẹ́ẹ̀kan',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Olùwá Skéèlì Piano',
+        'title' => 'Olùwá Skéèlì Piano - Skéèlì, Nóòtì àti Ìlò Ìka',
+        'description' => 'Wo àwọn kọ́kọ́rọ́, nóòtì àti nọ́ńbà ìka ti àwọn skéèlì major, minor, pentatonic, blues àti modal lórí piano, kí o sì gbọ́ bí a ṣe ń tẹ̀ kọ̀ọ̀kan.',
+        'faq' => [
+            [
+                'question' => 'Kí ni àwọn nọ́ńbà ìka túmọ̀ sí?',
+                'answer' => 'Ọwọ́ méjèèjì ń kà láti ọwọ́ àtàǹpàkò: 1 jẹ́ àtàǹpàkò, 2 ìka ìtọ́ka, 3 ìka àárín, 4 ìka òrùka àti 5 ìka kékeré.',
+            ],
+            [
+                'question' => 'Ṣé èyí nìkan ni ìlò ìka tó tọ́?',
+                'answer' => 'Rárá. Ó jẹ́ ìlò ìka tí a kọ́ ní fífẹ̀ fún octave kan tí ń lọ sókè; tẹ̀ ẹ́ ní ìdàkejì láti sọ̀kalẹ̀. Àwọn olùkọ́ àti ìwé yàtọ̀ lórí àwọn skéèlì kan, àwọn ìtẹ̀ gígùn sì ń yí ìka nóòtì òkè padà.',
+            ],
+            [
+                'question' => 'Kí ni ìyàtọ̀ láàrín àwọn skéèlì minor?',
+                'answer' => 'Natural minor ń lo àwọn nóòtì àmì kọ́kọ́rọ́ rẹ̀. Harmonic minor ń gbé nóòtì 7th sókè. Melodic minor ń gbé 6th àti 7th sókè; a máa ń tẹ̀ ẹ́ bẹ́ẹ̀ nígbà tí ó bá ń lọ sókè, àti bí natural minor nígbà tí ó bá ń sọ̀kalẹ̀. Níbí, a ń tẹ̀ ẹ́ bákan náà ní ọ̀nà méjèèjì.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kọ́kọ́rọ́ dùrù piano',
+            'notes' => 'Àwọn ohùn orin',
+            'degrees' => 'Àwọn ìpele',
+            'finger_numbers' => '1 ni ìka àtàǹpàkò, 5 sì ni ìka ọmọ-ìka.',
+            'no_fingering' => 'A fi ìgbékalẹ̀ ìka hàn fún àwọn ìwọ̀n major, natural minor àti harmonic minor.',
+            'play_scale' => 'Ṣe ìwọ̀n náà',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Olùkọ́ Ohùn Piano',
+        'title' => 'Olùkọ́ Ohùn Piano - Ṣe Ìdánrawò Kíka Orin Tí A Kọ sílẹ̀',
+        'description' => 'Kọ́ bí a ṣe ń ka àwọn ohùn piano. Wo ohùn kan lórí treble tàbí bass staff, tẹ kọ́kọ́rọ́ rẹ̀, kí o sì tọpa ìpéye àti ìtẹ̀síwájú rẹ.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ka àmì ìdánwò?',
+                'answer' => 'Ìgbìyànjú àkọ́kọ́ rẹ lórí ohùn kọ̀ọ̀kan nìkan ni a ń ká. Lílo ìrànlọ́wọ́ jẹ́ àṣìṣe, fífò ohùn kan sì kò yí àmì ìdánwò padà.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ octave ṣe pàtàkì?',
+                'answer' => 'Bẹ́ẹ̀ ni. Ibi kọ̀ọ̀kan lórí staff jẹ́ kọ́kọ́rọ́ kan gangan, nítorí náà lẹ́tà tó tọ́ ní octave míràn jẹ́ àṣìṣe. A ti sàmì sí gbogbo C lórí kọ́kọ́rọ́ náà láti ràn ọ́ lọ́wọ́ láti mọ ibi tí o wà.',
+            ],
+            [
+                'question' => 'Ṣé mo lè dáhùn lórí piano tèmi?',
+                'answer' => 'Bẹ́ẹ̀ ni, pẹ̀lú piano oní-nọ́ńbà tí a so mọ́ MIDI nínú aṣàwákiri tó ń ṣe àtìlẹ́yìn rẹ̀, bíi Chrome, Edge tàbí Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kọ́kọ́rọ́ dùrù piano',
+            'staff' => 'Staff pẹ̀lú ohùn kan láti kà',
+            'prompt' => 'Kọ́kọ́rọ́ wo ni ohùn yìí?',
+            'correct_answer' => 'Ó tọ́, :note ni',
+            'wrong_answer' => 'Ó jẹ́ :note. Gbìyànjú lẹ́ẹ̀kan sí i.',
+            'score' => 'Ìgbìyànjú àkọ́kọ́',
+            'accuracy' => 'Ìpéye',
+            'streak' => 'Ìtẹ̀síwájú',
+            'best_streak' => 'Ìtẹ̀síwájú tó dára jùlọ',
+            'hint' => 'Fi kọ́kọ́rọ́ hàn',
+            'skip' => 'Fò',
+            'reset' => 'Bẹ̀rẹ̀ lẹ́ẹ̀kan sí i',
+            'connect_midi' => 'So kọ́kọ́rọ́ MIDI pọ̀',
+            'midi_connected' => 'A ti so pọ̀: :name',
+            'midi_none' => 'A kò rí kọ́kọ́rọ́ MIDI kankan. Fi ọ̀kan sínú rẹ̀, yóò sì so ara rẹ̀ pọ̀ fúnra rẹ̀.',
+            'midi_denied' => 'Aṣàwákiri dínà wíwọlé MIDI. Gbà á láàyè nínú àwọn ètò ojú-òpó náà, kí o sì tún gbìyànjú.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronome',
+        'title' => 'Metronome Orí Ayélujára - Ìró BPM Ọ̀fẹ́ pẹ̀lú Tap Tempo',
+        'description' => 'Pa àkókò mọ́ ní déédé pẹ̀lú metronome orí ayélujára láti 30 sí 250 BPM, pẹ̀lú ìró àkọ́kọ́ tí a tẹnu mọ́, àwọn ìpín-ìró àti tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Kí ni BPM túmọ̀ sí?',
+                'answer' => 'Beats per minute (ìró ní ìṣẹ́jú kan). Ní 60 BPM ìró kan wà ní ìṣẹ́jú-àáyá kọ̀ọ̀kan, ní 120 BPM sì ni méjì.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè mọ tempo orin kan?',
+                'answer' => 'Tẹ Tap ní ìró kọ̀ọ̀kan. Lẹ́yìn àwọn ìtẹ̀ díẹ̀, metronome yóò fi tempo àpapọ̀ hàn. Dúró fún ìṣẹ́jú-àáyá méjì láti tún bẹ̀rẹ̀.',
+            ],
+            [
+                'question' => 'Tempo wo ni kí n fi ṣe ìdánrawò?',
+                'answer' => 'Bẹ̀rẹ̀ ní ìyára tí kò ní jẹ́ kí o ṣe àṣìṣe, kódà bí ó bá dà bí ẹni pé ó lọra. Gbé e sókè nípasẹ̀ 2 sí 5 BPM nígbà tí o bá lè gbá apá náà ní mímọ́ ní ọ̀pọ̀ ìgbà tẹ̀léra.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Ìyára orin (Tempo)',
+            'slower' => 'BPM kan lọ́ra sí i',
+            'faster' => 'BPM kan yára sí i',
+            'start' => 'Bẹ̀rẹ̀',
+            'stop' => 'Dúró',
+            'tap' => 'Tẹ láti mọ ìyára orin (Tap tempo)',
+        ],
+    ],
 ];

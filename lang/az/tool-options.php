@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Rəng tolerantlığı',
 
+    'show_names' => 'Notların adları',
+
+    'show_keys' => 'Kompüter düymələri',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Kök səs',
+
+    'chord' => 'Akkord',
+
+    'inversion' => 'Çevrilmə',
+
+    'scale' => 'Gam',
+
+    'hand' => 'Əl',
+
+    'clef' => 'Açar',
+
+    'accidentals' => 'Diyezlər və bemollar',
+
+    'beats' => 'Taktda vuruş sayı',
+
+    'subdivision' => 'Klik sayı',
+
     'choices' => [
         'ai' => 'Süni intellekt (fotolar)',
         'solid' => 'Birrəngli fon (loqolar)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'Saat əqrəbi istiqamətində 90°',
         'rotate_180' => '180°',
         'rotate_270' => 'Saat əqrəbinin əksi istiqamətində 90°',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Azaldılmış',
+        'chord_augmented' => 'Artırılmış',
+        'chord_sus2' => 'Asılı 2-ci (sus2)',
+        'chord_sus4' => 'Asılı 4-cü (sus4)',
+        'chord_dominant7' => 'Dominant septakkord',
+        'chord_major7' => 'Major septakkord',
+        'chord_minor7' => 'Minor septakkord',
+        'chord_half_diminished7' => 'Yarımazaldılmış septakkord',
+        'chord_diminished7' => 'Azaldılmış septakkord',
+        'chord_major6' => 'Major sekstakkord',
+        'chord_minor6' => 'Minor sekstakkord',
+        'chord_add9' => 'Əlavə 9-cu (add9)',
+        'root_position' => 'Əsas vəziyyət',
+        'first_inversion' => '1-ci çevrilmə',
+        'second_inversion' => '2-ci çevrilmə',
+        'third_inversion' => '3-cü çevrilmə',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Təbii minor',
+        'scale_harmonic_minor' => 'Harmonik minor',
+        'scale_melodic_minor' => 'Melodik minor',
+        'scale_major_pentatonic' => 'Major pentatonika',
+        'scale_minor_pentatonic' => 'Minor pentatonika',
+        'scale_blues' => 'Blüz',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Miksolidiya',
+        'right_hand' => 'Sağ əl',
+        'left_hand' => 'Sol əl',
+        'treble' => 'Skripka açarı',
+        'bass' => 'Bas açarı',
+        'both_clefs' => 'Skripka və bas açarı',
+        'quarter_notes' => 'Hər vuruşda',
+        'eighth_notes' => 'Vuruşa 2',
+        'triplets' => 'Vuruşa 3 (triolalar)',
+        'sixteenth_notes' => 'Vuruşa 4',
     ],
 ];

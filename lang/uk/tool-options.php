@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Допуск кольору',
 
+    'show_names' => 'Назви нот',
+
+    'show_keys' => 'Клавіші комп’ютера',
+
+    'sustain' => 'Сустейн',
+
+    'root' => 'Основний тон',
+
+    'chord' => 'Акорд',
+
+    'inversion' => 'Обернення',
+
+    'scale' => 'Гама',
+
+    'hand' => 'Рука',
+
+    'clef' => 'Ключ',
+
+    'accidentals' => 'Дієзи та бемолі',
+
+    'beats' => 'Долей у такті',
+
+    'subdivision' => 'Кліки',
+
     'choices' => [
         'ai' => 'ШІ (фотографії)',
         'solid' => 'Однотонний фон (логотипи)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° за годинниковою стрілкою',
         'rotate_180' => '180°',
         'rotate_270' => '90° проти годинникової стрілки',
+        'chord_major' => 'Мажорний',
+        'chord_minor' => 'Мінорний',
+        'chord_diminished' => 'Зменшений',
+        'chord_augmented' => 'Збільшений',
+        'chord_sus2' => 'Секундовий (sus2)',
+        'chord_sus4' => 'Квартовий (sus4)',
+        'chord_dominant7' => 'Домінантсептакорд',
+        'chord_major7' => 'Великий мажорний септакорд',
+        'chord_minor7' => 'Малий мінорний септакорд',
+        'chord_half_diminished7' => 'Напівзменшений септакорд',
+        'chord_diminished7' => 'Зменшений септакорд',
+        'chord_major6' => 'Мажорний секстакорд',
+        'chord_minor6' => 'Мінорний секстакорд',
+        'chord_add9' => 'З додатковою ноною (add9)',
+        'root_position' => 'Основне положення',
+        'first_inversion' => 'Перше обернення',
+        'second_inversion' => 'Друге обернення',
+        'third_inversion' => 'Третє обернення',
+        'scale_major' => 'Мажор',
+        'scale_natural_minor' => 'Натуральний мінор',
+        'scale_harmonic_minor' => 'Гармонічний мінор',
+        'scale_melodic_minor' => 'Мелодичний мінор',
+        'scale_major_pentatonic' => 'Мажорна пентатоніка',
+        'scale_minor_pentatonic' => 'Мінорна пентатоніка',
+        'scale_blues' => 'Блюз',
+        'scale_dorian' => 'Дорійський лад',
+        'scale_mixolydian' => 'Міксолідійський лад',
+        'right_hand' => 'Права рука',
+        'left_hand' => 'Ліва рука',
+        'treble' => 'Скрипковий ключ',
+        'bass' => 'Басовий ключ',
+        'both_clefs' => 'Скрипковий і басовий ключі',
+        'quarter_notes' => 'На кожну долю',
+        'eighth_notes' => '2 на долю',
+        'triplets' => '3 на долю (тріолі)',
+        'sixteenth_notes' => '4 на долю',
     ],
 ];

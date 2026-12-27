@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Kiasi kilichowekezwa',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano ya Mtandaoni',
+        'title' => 'Piano ya Mtandaoni - Piga Piano Mtandaoni kwa Kibodi Yako',
+        'description' => 'Piga piano kwenye kivinjari chako kwa kipanya, mguso, kibodi ya kompyuta au kibodi ya MIDI, na uone jina la kila noti na chord unayopiga.',
+        'faq' => [
+            [
+                'question' => 'Ni vitufe gani vya kompyuta vinavyopiga piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L na ; hupiga vitufe vyeupe, na W, E, T, Y, U, O na P hupiga vitufe vyeusi. Z na X husogeza oktava chini na juu.',
+            ],
+            [
+                'question' => 'Kwa nini baadhi ya chord hazisikiki kutoka kwenye kibodi yangu ya kompyuta?',
+                'answer' => 'Kibodi nyingi za kompyuta haziwezi kutambua baadhi ya mchanganyiko wa vitufe vitatu au zaidi vinavyobanwa kwa wakati mmoja. Mguso, au kibodi ya MIDI, hauna kikomo kama hicho.',
+            ],
+            [
+                'question' => 'Je, naweza kuunganisha piano halisi ya kidijitali?',
+                'answer' => 'Ndiyo, ikiwa ina MIDI ya USB au Bluetooth na kivinjari chako kinaunga mkono Web MIDI, kama Chrome, Edge na Firefox. Kitufe cha kuunganisha hufichwa kivinjari kisipoiunga mkono.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kibodi ya piano',
+            'playing' => 'Unapiga',
+            'octave' => 'Vitufe vya kompyuta vinaanzia',
+            'octave_down' => 'Oktava moja chini',
+            'octave_up' => 'Oktava moja juu',
+            'connect_midi' => 'Unganisha kibodi ya MIDI',
+            'midi_connected' => 'Imeunganishwa: :name',
+            'midi_none' => 'Hakuna kibodi ya MIDI iliyopatikana. Chomeka moja nayo itaunganishwa yenyewe.',
+            'midi_denied' => 'Kivinjari kimezuia ufikiaji wa MIDI. Iruhusu katika mipangilio ya tovuti kisha ujaribu tena.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Kitafuta Chord za Piano',
+        'title' => 'Kitafuta Chord za Piano - Chord, Noti na Ugeuzaji',
+        'description' => 'Tazama ni vitufe vipi vya piano vinavyounda chord yoyote. Chagua noti ya msingi, aina ya chord na ugeuzaji ili kupata noti, alama ya chord na sauti.',
+        'faq' => [
+            [
+                'question' => 'Ugeuzaji (inversion) ni nini?',
+                'answer' => 'Ni chord ile ile yenye noti tofauti chini kabisa. C major ni C–E–G katika nafasi ya msingi, E–G–C katika ugeuzaji wa kwanza na G–C–E katika ugeuzaji wa pili.',
+            ],
+            [
+                'question' => 'Mstari wa mshazari katika C/E unamaanisha nini?',
+                'answer' => 'Herufi iliyo baada ya mstari wa mshazari ni noti ya chini kabisa. C/E ni chord ya C major yenye E chini, yaani ugeuzaji wake wa kwanza.',
+            ],
+            [
+                'question' => 'Kwa nini kitufe cheusi huitwa D♭ katika chord moja na C♯ katika nyingine?',
+                'answer' => 'Ni kitufe kile kile. Jina hutegemea chord, kwa sababu kila noti ya chord hutumia herufi yake. Kitafuta huchagua jina la noti ya msingi linalohitaji sharp na flat chache zaidi.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kibodi ya piano',
+            'inversion_missing' => 'Chord hii haina ugeuzaji wa 3 hapa, kwa hivyo ugeuzaji wa 2 umeonyeshwa.',
+            'play_chord' => 'Piga chord',
+            'play_notes' => 'Noti moja baada ya nyingine',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Kitafuta Skeli za Piano',
+        'title' => 'Kitafuta Skeli za Piano - Skeli, Noti na Vidole',
+        'description' => 'Tazama vitufe, noti na namba za vidole vya skeli za major, minor, pentatonic, blues na modal kwenye piano, na usikie kila moja ikipigwa.',
+        'faq' => [
+            [
+                'question' => 'Namba za vidole zinamaanisha nini?',
+                'answer' => 'Mikono yote miwili huhesabu kuanzia kidole gumba: 1 ni kidole gumba, 2 kidole cha shahada, 3 kidole cha kati, 4 kidole cha pete na 5 kidole kidogo.',
+            ],
+            [
+                'question' => 'Je, hii ndiyo njia pekee sahihi ya kutumia vidole?',
+                'answer' => 'Hapana. Ni mpangilio wa vidole unaofundishwa sana kwa oktava moja ya kupanda; upige kinyume ili kushuka. Walimu na vitabu hutofautiana kuhusu baadhi ya skeli, na mfululizo mrefu hubadilisha kidole kwenye noti ya juu.',
+            ],
+            [
+                'question' => 'Kuna tofauti gani kati ya skeli za minor?',
+                'answer' => 'Natural minor hutumia noti za saini yake ya ufunguo. Harmonic minor huinua noti ya 7. Melodic minor huinua noti ya 6 na ya 7; kimapokeo hupigwa hivyo wakati wa kupanda na kama natural minor wakati wa kushuka. Hapa inapigwa vivyo hivyo pande zote mbili.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kibodi ya piano',
+            'notes' => 'Noti',
+            'degrees' => 'Daraja',
+            'finger_numbers' => '1 ni kidole gumba na 5 ni kidole kidogo.',
+            'no_fingering' => 'Mpangilio wa vidole unaonyeshwa kwa skeli ya major, natural minor na harmonic minor.',
+            'play_scale' => 'Cheza skeli',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Mkufunzi wa Noti za Piano',
+        'title' => 'Mkufunzi wa Noti za Piano - Jizoeze Kusoma Muziki wa Karatasi',
+        'description' => 'Jifunze kusoma noti za piano. Tazama noti kwenye mstari wa treble au bass, bonyeza kitufe chake na ufuatilie usahihi na mfululizo wako.',
+        'faq' => [
+            [
+                'question' => 'Alama huhesabiwaje?',
+                'answer' => 'Jaribio lako la kwanza tu kwa kila noti ndilo linalohesabiwa. Kutumia kidokezo huhesabiwa kama kosa, na kuruka noti hakubadilishi alama.',
+            ],
+            [
+                'question' => 'Je, oktava ni muhimu?',
+                'answer' => 'Ndiyo. Kila nafasi kwenye mistari ni kitufe kimoja halisi, kwa hiyo herufi sahihi katika oktava nyingine huhesabiwa kuwa kosa. Kila C kwenye kibodi imewekewa jina ili kukusaidia kupata njia.',
+            ],
+            [
+                'question' => 'Naweza kujibu kwenye piano yangu mwenyewe?',
+                'answer' => 'Ndiyo, kwa piano ya dijitali iliyounganishwa kupitia MIDI kwenye kivinjari kinachoiunga mkono, kama Chrome, Edge au Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Kibodi ya piano',
+            'staff' => 'Mistari yenye noti moja ya kusoma',
+            'prompt' => 'Hii ni kitufe gani?',
+            'correct_answer' => 'Sahihi, ni :note',
+            'wrong_answer' => 'Hiyo ilikuwa :note. Jaribu tena.',
+            'score' => 'Jaribio la kwanza',
+            'accuracy' => 'Usahihi',
+            'streak' => 'Mfululizo',
+            'best_streak' => 'Mfululizo bora',
+            'hint' => 'Onyesha kitufe',
+            'skip' => 'Ruka',
+            'reset' => 'Anza upya',
+            'connect_midi' => 'Unganisha kibodi ya MIDI',
+            'midi_connected' => 'Imeunganishwa: :name',
+            'midi_none' => 'Hakuna kibodi ya MIDI iliyopatikana. Chomeka moja nayo itaunganishwa yenyewe.',
+            'midi_denied' => 'Kivinjari kimezuia ufikiaji wa MIDI. Uruhusu kwenye mipangilio ya tovuti kisha ujaribu tena.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronome',
+        'title' => 'Metronome Mtandaoni - Mlio wa BPM Bila Malipo na Tap Tempo',
+        'description' => 'Dumisha mwendo thabiti kwa metronome ya mtandaoni kuanzia BPM 30 hadi 250, yenye mdundo wa kwanza uliosisitizwa, mgawanyo wa midundo na tap tempo.',
+        'faq' => [
+            [
+                'question' => 'BPM inamaanisha nini?',
+                'answer' => 'Midundo kwa dakika (beats per minute). Kwa BPM 60 kuna mdundo mmoja kila sekunde, na kwa BPM 120 miwili.',
+            ],
+            [
+                'question' => 'Nitajuaje tempo ya wimbo?',
+                'answer' => 'Bonyeza Tap kwenye kila mdundo. Baada ya mibonyezo michache metronome huonyesha tempo ya wastani. Subiri sekunde mbili ili kuanza upya.',
+            ],
+            [
+                'question' => 'Nijizoeze kwa tempo gani?',
+                'answer' => 'Anza kwa kasi ambayo hufanyi makosa, hata ikiwa inaonekana polepole. Iongeze kwa BPM 2 hadi 5 ukishaweza kucheza kipande hicho vizuri mara kadhaa mfululizo.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'BPM 1 polepole zaidi',
+            'faster' => 'BPM 1 haraka zaidi',
+            'start' => 'Anza',
+            'stop' => 'Simamisha',
+            'tap' => 'Gusa tempo',
+        ],
+    ],
 ];

@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Investierter Betrag',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtuelles Klavier',
+        'title' => 'Virtuelles Klavier - Online Klavier spielen mit der Tastatur',
+        'description' => 'Spiele Klavier im Browser mit Maus, Touchscreen, Computertastatur oder MIDI-Keyboard und sieh den Namen jeder Note und jedes Akkords, den du spielst.',
+        'faq' => [
+            [
+                'question' => 'Welche Computertasten spielen welche Klaviertasten?',
+                'answer' => 'A, S, D, F, G, H, J, K, L und ; spielen die weißen Tasten, W, E, T, Y, U, O und P die schwarzen Tasten. Mit Z und X wechselst du eine Oktave nach unten bzw. oben.',
+            ],
+            [
+                'question' => 'Warum erklingen manche Akkorde auf meiner Computertastatur nicht?',
+                'answer' => 'Viele Computertastaturen können bestimmte Kombinationen von drei oder mehr gleichzeitig gedrückten Tasten nicht erkennen. Per Touch oder mit einem MIDI-Keyboard gibt es diese Einschränkung nicht.',
+            ],
+            [
+                'question' => 'Kann ich ein echtes E-Piano anschließen?',
+                'answer' => 'Ja, wenn es USB- oder Bluetooth-MIDI hat und dein Browser Web MIDI unterstützt, wie Chrome, Edge und Firefox. Die Schaltfläche zum Verbinden wird ausgeblendet, wenn der Browser es nicht unterstützt.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviertastatur',
+            'playing' => 'Du spielst',
+            'octave' => 'Computertasten beginnen bei',
+            'octave_down' => 'Eine Oktave tiefer',
+            'octave_up' => 'Eine Oktave höher',
+            'connect_midi' => 'MIDI-Keyboard verbinden',
+            'midi_connected' => 'Verbunden: :name',
+            'midi_none' => 'Kein MIDI-Keyboard gefunden. Schließe eines an, dann verbindet es sich automatisch.',
+            'midi_denied' => 'Der Browser hat den MIDI-Zugriff blockiert. Erlaube ihn in den Website-Einstellungen und versuche es erneut.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Klavier-Akkordfinder',
+        'title' => 'Klavier-Akkordfinder - Akkorde, Noten & Umkehrungen',
+        'description' => 'Sieh, aus welchen Klaviertasten jeder Akkord besteht. Wähle Grundton, Akkordtyp und Umkehrung und erhalte die Noten, das Akkordsymbol und den Klang.',
+        'faq' => [
+            [
+                'question' => 'Was ist eine Umkehrung?',
+                'answer' => 'Derselbe Akkord mit einem anderen Ton als tiefstem Ton. C-Dur ist in Grundstellung C–E–G, in der ersten Umkehrung E–G–C und in der zweiten Umkehrung G–C–E.',
+            ],
+            [
+                'question' => 'Was bedeutet der Schrägstrich in C/E?',
+                'answer' => 'Der Buchstabe nach dem Schrägstrich ist der tiefste Ton. C/E ist ein C-Dur-Akkord mit E als Basston, also seine erste Umkehrung.',
+            ],
+            [
+                'question' => 'Warum heißt eine schwarze Taste in einem Akkord Des und in einem anderen Cis?',
+                'answer' => 'Es ist dieselbe Taste. Der Name hängt vom Akkord ab, weil jeder Akkordton seinen eigenen Buchstaben bekommt. Der Finder wählt den Grundton-Namen mit den wenigsten Vorzeichen.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviertastatur',
+            'inversion_missing' => 'Dieser Akkord hat hier keine dritte Umkehrung, daher wird die zweite Umkehrung angezeigt.',
+            'play_chord' => 'Akkord abspielen',
+            'play_notes' => 'Ton für Ton',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Klavier-Tonleiterfinder',
+        'title' => 'Klavier-Tonleiterfinder - Tonleitern, Noten & Fingersatz',
+        'description' => 'Sieh Tasten, Noten und Fingersätze von Dur-, Moll-, Pentatonik-, Blues- und Kirchentonleitern auf dem Klavier und höre dir jede an.',
+        'faq' => [
+            [
+                'question' => 'Was bedeuten die Fingernummern?',
+                'answer' => 'Beide Hände zählen vom Daumen aus: 1 ist der Daumen, 2 der Zeigefinger, 3 der Mittelfinger, 4 der Ringfinger und 5 der kleine Finger.',
+            ],
+            [
+                'question' => 'Ist das der einzig richtige Fingersatz?',
+                'answer' => 'Nein. Es ist ein weit verbreiteter Fingersatz für eine Oktave aufwärts; spiele ihn rückwärts, um abwärts zu spielen. Lehrer und Bücher unterscheiden sich bei manchen Tonleitern, und bei längeren Läufen ändert sich der Finger auf dem obersten Ton.',
+            ],
+            [
+                'question' => 'Was ist der Unterschied zwischen den Molltonleitern?',
+                'answer' => 'Natürlich Moll verwendet die Töne der Vorzeichen. Harmonisch Moll erhöht die 7. Stufe. Melodisch Moll erhöht die 6. und 7. Stufe; traditionell wird sie so aufwärts und abwärts als natürlich Moll gespielt. Hier wird sie in beide Richtungen gleich gespielt.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviertastatur',
+            'notes' => 'Noten',
+            'degrees' => 'Stufen',
+            'finger_numbers' => '1 ist der Daumen und 5 der kleine Finger.',
+            'no_fingering' => 'Der Fingersatz wird für die Dur-Tonleiter, die natürliche Moll-Tonleiter und die harmonische Moll-Tonleiter angezeigt.',
+            'play_scale' => 'Tonleiter abspielen',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Klavier-Notentrainer',
+        'title' => 'Klavier-Notentrainer – Notenlesen üben',
+        'description' => 'Lerne, Klaviernoten zu lesen. Sieh dir eine Note im Violin- oder Bassschlüssel an, drücke die passende Taste und verfolge deine Trefferquote und deine Serie.',
+        'faq' => [
+            [
+                'question' => 'Wie wird die Punktzahl berechnet?',
+                'answer' => 'Nur dein erster Versuch bei jeder Note zählt. Das Nutzen eines Hinweises zählt als Fehler, und das Überspringen einer Note ändert die Punktzahl nicht.',
+            ],
+            [
+                'question' => 'Spielt die Oktave eine Rolle?',
+                'answer' => 'Ja. Jede Stelle im Notensystem entspricht genau einer Taste, daher wird der richtige Buchstabe in einer anderen Oktave als falsch gewertet. Jedes C auf der Tastatur ist beschriftet, damit du dich besser orientieren kannst.',
+            ],
+            [
+                'question' => 'Kann ich auf meinem eigenen Klavier antworten?',
+                'answer' => 'Ja, mit einem über MIDI verbundenen Digitalpiano in einem Browser, der dies unterstützt, etwa Chrome, Edge oder Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviertastatur',
+            'staff' => 'Notensystem mit einer Note zum Lesen',
+            'prompt' => 'Welche Taste ist diese Note?',
+            'correct_answer' => 'Richtig, es ist :note',
+            'wrong_answer' => 'Das war :note. Versuche es noch einmal.',
+            'score' => 'Erster Versuch',
+            'accuracy' => 'Trefferquote',
+            'streak' => 'Serie',
+            'best_streak' => 'Beste Serie',
+            'hint' => 'Taste anzeigen',
+            'skip' => 'Überspringen',
+            'reset' => 'Neu starten',
+            'connect_midi' => 'MIDI-Keyboard verbinden',
+            'midi_connected' => 'Verbunden: :name',
+            'midi_none' => 'Kein MIDI-Keyboard gefunden. Schließe eines an, dann verbindet es sich automatisch.',
+            'midi_denied' => 'Der Browser hat den MIDI-Zugriff blockiert. Erlaube ihn in den Website-Einstellungen und versuche es erneut.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Online-Metronom – Kostenloser BPM-Klick mit Tap-Tempo',
+        'description' => 'Halte mit einem Online-Metronom von 30 bis 250 BPM den Takt, mit betontem ersten Schlag, Unterteilungen und Tap-Tempo.',
+        'faq' => [
+            [
+                'question' => 'Was bedeutet BPM?',
+                'answer' => 'Beats per Minute, also Schläge pro Minute. Bei 60 BPM gibt es jede Sekunde einen Schlag, bei 120 BPM zwei.',
+            ],
+            [
+                'question' => 'Wie finde ich das Tempo eines Songs heraus?',
+                'answer' => 'Drücke bei jedem Schlag auf Tap. Nach ein paar Taps zeigt das Metronom das durchschnittliche Tempo an. Warte zwei Sekunden, um neu zu beginnen.',
+            ],
+            [
+                'question' => 'In welchem Tempo sollte ich üben?',
+                'answer' => 'Beginne mit einem Tempo, bei dem du keine Fehler machst, auch wenn es langsam wirkt. Erhöhe es um 2 bis 5 BPM, sobald du die Passage mehrmals hintereinander sauber spielen kannst.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM langsamer',
+            'faster' => '1 BPM schneller',
+            'start' => 'Start',
+            'stop' => 'Stopp',
+            'tap' => 'Tap-Tempo',
+        ],
+    ],
 ];

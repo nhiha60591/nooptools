@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Ustahimilivu wa rangi',
 
+    'show_names' => 'Majina ya noti',
+
+    'show_keys' => 'Vitufe vya kompyuta',
+
+    'sustain' => 'Dumisha sauti',
+
+    'root' => 'Noti ya msingi',
+
+    'chord' => 'Kodi',
+
+    'inversion' => 'Ugeuzaji wa kodi',
+
+    'scale' => 'Skeli',
+
+    'hand' => 'Mkono',
+
+    'clef' => 'Kilef',
+
+    'accidentals' => 'Kromatiki na bemoli',
+
+    'beats' => 'Mipigo kwa kila kipimo',
+
+    'subdivision' => 'Mibofyo',
+
     'choices' => [
         'ai' => 'AI (picha za kamera)',
         'solid' => 'Mandharinyuma ya rangi moja (nembo)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'Digrii 90 kuelekea saa',
         'rotate_180' => '180°',
         'rotate_270' => 'Digrii 90 kinyume cha saa',
+        'chord_major' => 'Meja',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended ya 2 (sus2)',
+        'chord_sus4' => 'Suspended ya 4 (sus4)',
+        'chord_dominant7' => 'Dominant ya 7',
+        'chord_major7' => 'Meja ya 7',
+        'chord_minor7' => 'Minor ya 7',
+        'chord_half_diminished7' => 'Half-diminished ya 7',
+        'chord_diminished7' => 'Diminished ya 7',
+        'chord_major6' => 'Meja ya 6',
+        'chord_minor6' => 'Minor ya 6',
+        'chord_add9' => 'Ya 9 iliyoongezwa (add9)',
+        'root_position' => 'Nafasi ya msingi',
+        'first_inversion' => 'Ugeuzaji wa 1',
+        'second_inversion' => 'Ugeuzaji wa 2',
+        'third_inversion' => 'Ugeuzaji wa 3',
+        'scale_major' => 'Meja',
+        'scale_natural_minor' => 'Minor asilia',
+        'scale_harmonic_minor' => 'Minor harmoniki',
+        'scale_melodic_minor' => 'Minor melodiki',
+        'scale_major_pentatonic' => 'Pentatonic meja',
+        'scale_minor_pentatonic' => 'Pentatonic minor',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Mkono wa kulia',
+        'left_hand' => 'Mkono wa kushoto',
+        'treble' => 'Treble',
+        'bass' => 'Besi',
+        'both_clefs' => 'Treble na besi',
+        'quarter_notes' => 'Kila mpigo',
+        'eighth_notes' => '2 kwa kila mpigo',
+        'triplets' => '3 kwa kila mpigo (triplets)',
+        'sixteenth_notes' => '4 kwa kila mpigo',
     ],
 ];

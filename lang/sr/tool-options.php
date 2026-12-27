@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Толеранција боје',
 
+    'show_names' => 'Називи нота',
+
+    'show_keys' => 'Тастери рачунара',
+
+    'sustain' => 'Сустејн',
+
+    'root' => 'Основни тон',
+
+    'chord' => 'Акорд',
+
+    'inversion' => 'Преврат',
+
+    'scale' => 'Лествица',
+
+    'hand' => 'Рука',
+
+    'clef' => 'Кључ',
+
+    'accidentals' => 'Крстови и бемоли',
+
+    'beats' => 'Бројева удара у такту',
+
+    'subdivision' => 'Откуцаји',
+
     'choices' => [
         'ai' => 'AI (фотографије)',
         'solid' => 'Једнобојна позадина (логотипи)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° у смеру казаљке на сату',
         'rotate_180' => '180°',
         'rotate_270' => '90° suprotno od smera kazaljke na satu',
+        'chord_major' => 'Дур',
+        'chord_minor' => 'Мол',
+        'chord_diminished' => 'Умањени',
+        'chord_augmented' => 'Прекомерни',
+        'chord_sus2' => 'Суспендовани секундни (sus2)',
+        'chord_sus4' => 'Суспендовани квартни (sus4)',
+        'chord_dominant7' => 'Доминантни септакорд',
+        'chord_major7' => 'Велики дур септакорд',
+        'chord_minor7' => 'Мол септакорд',
+        'chord_half_diminished7' => 'Полуумањени септакорд',
+        'chord_diminished7' => 'Умањени септакорд',
+        'chord_major6' => 'Дур с додатом сekstом',
+        'chord_minor6' => 'Мол са секстом',
+        'chord_add9' => 'Додата нона (add9)',
+        'root_position' => 'Основни положај',
+        'first_inversion' => 'Први преврат',
+        'second_inversion' => 'Други преврат',
+        'third_inversion' => 'Трећи преврат',
+        'scale_major' => 'Дур',
+        'scale_natural_minor' => 'Природни мол',
+        'scale_harmonic_minor' => 'Хармонски мол',
+        'scale_melodic_minor' => 'Melodijski мол',
+        'scale_major_pentatonic' => 'Дурска пентатоника',
+        'scale_minor_pentatonic' => 'Молска пентатоника',
+        'scale_blues' => 'Блуз',
+        'scale_dorian' => 'Дорски',
+        'scale_mixolydian' => 'Миксолидијски',
+        'right_hand' => 'Десна рука',
+        'left_hand' => 'Лева рука',
+        'treble' => 'Виолински кључ',
+        'bass' => 'Бас кључ',
+        'both_clefs' => 'Виолински и бас кључ',
+        'quarter_notes' => 'На сваки такт',
+        'eighth_notes' => '2 по такту',
+        'triplets' => '3 по такту (триоле)',
+        'sixteenth_notes' => '4 по такту',
     ],
 ];

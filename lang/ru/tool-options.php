@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Допуск цвета',
 
+    'show_names' => 'Названия нот',
+
+    'show_keys' => 'Клавиши компьютера',
+
+    'sustain' => 'Сустейн',
+
+    'root' => 'Основной тон',
+
+    'chord' => 'Аккорд',
+
+    'inversion' => 'Обращение',
+
+    'scale' => 'Лад',
+
+    'hand' => 'Рука',
+
+    'clef' => 'Ключ',
+
+    'accidentals' => 'Диезы и бемоли',
+
+    'beats' => 'Долей в такте',
+
+    'subdivision' => 'Щелчки',
+
     'choices' => [
         'ai' => 'ИИ (фотографии)',
         'solid' => 'Однотонный фон (логотипы)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° по часовой стрелке',
         'rotate_180' => '180°',
         'rotate_270' => '90° против часовой стрелки',
+        'chord_major' => 'Мажорный',
+        'chord_minor' => 'Минорный',
+        'chord_diminished' => 'Уменьшённый',
+        'chord_augmented' => 'Увеличенный',
+        'chord_sus2' => 'Секундовый (sus2)',
+        'chord_sus4' => 'Квартовый (sus4)',
+        'chord_dominant7' => 'Доминантсептаккорд',
+        'chord_major7' => 'Большой мажорный септаккорд',
+        'chord_minor7' => 'Минорный септаккорд',
+        'chord_half_diminished7' => 'Полууменьшённый септаккорд',
+        'chord_diminished7' => 'Уменьшённый септаккорд',
+        'chord_major6' => 'Мажорный секстаккорд (6)',
+        'chord_minor6' => 'Минорный секстаккорд (m6)',
+        'chord_add9' => 'С добавленной нmonой (add9)',
+        'root_position' => 'Основной вид',
+        'first_inversion' => '1-е обращение',
+        'second_inversion' => '2-е обращение',
+        'third_inversion' => '3-е обращение',
+        'scale_major' => 'Мажор',
+        'scale_natural_minor' => 'Натуральный минор',
+        'scale_harmonic_minor' => 'Гармонический минор',
+        'scale_melodic_minor' => 'Мелодический минор',
+        'scale_major_pentatonic' => 'Мажорная пентатоника',
+        'scale_minor_pentatonic' => 'Минорная пентатоника',
+        'scale_blues' => 'Блюз',
+        'scale_dorian' => 'Дорийский',
+        'scale_mixolydian' => 'Миксолидийский',
+        'right_hand' => 'Правая рука',
+        'left_hand' => 'Левая рука',
+        'treble' => 'Скрипичный ключ',
+        'bass' => 'Басовый ключ',
+        'both_clefs' => 'Скрипичный и басовый ключи',
+        'quarter_notes' => 'На каждую долю',
+        'eighth_notes' => '2 на долю',
+        'triplets' => '3 на долю (триоли)',
+        'sixteenth_notes' => '4 на долю',
     ],
 ];

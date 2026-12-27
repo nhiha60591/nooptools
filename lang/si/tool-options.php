@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'වර්ණ ඉවසීම',
 
+    'show_names' => 'ස්වර නාම',
+
+    'show_keys' => 'පරිගණක යතුරු',
+
+    'sustain' => 'සස්ටේන්',
+
+    'root' => 'මූල ස්වරය',
+
+    'chord' => 'ස්වර සමූහය (Chord)',
+
+    'inversion' => 'ඉන්වර්ෂන්',
+
+    'scale' => 'ස්වර මාලාව (Scale)',
+
+    'hand' => 'අත',
+
+    'clef' => 'ක්ලෙෆ්',
+
+    'accidentals' => 'ෂාර්ප් සහ ෆ්ලැට්',
+
+    'beats' => 'බාර් එකකට බීට් ගණන',
+
+    'subdivision' => 'ක්ලික්',
+
     'choices' => [
         'ai' => 'AI (ඡායාරූප)',
         'solid' => 'ඒකවර්ණ පසුබිම (ලාංඡන)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => 'වාමාවර්ත නොව දක්ෂිණාවර්තව 90°',
         'rotate_180' => '180°',
         'rotate_270' => 'වාමාවර්තව 90°',
+        'chord_major' => 'මේජර්',
+        'chord_minor' => 'マイナー',
+        'chord_diminished' => 'ඩිමිනිෂ්ඩ්',
+        'chord_augmented' => 'ඔග්මන්ටඩ්',
+        'chord_sus2' => 'සස්පෙන්ඩඩ් 2 (sus2)',
+        'chord_sus4' => 'සස්පෙන්ඩඩ් 4 (sus4)',
+        'chord_dominant7' => 'ඩොමිනන්ට් 7',
+        'chord_major7' => 'මේජර් 7',
+        'chord_minor7' => '마이너 7',
+        'chord_half_diminished7' => 'හාෆ්-ඩිමිනිෂ්ඩ් 7',
+        'chord_diminished7' => 'ඩිමිනිෂ්ඩ් 7',
+        'chord_major6' => 'මේජර් 6',
+        'chord_minor6' => '마이너 6',
+        'chord_add9' => 'ඇඩඩ් 9 (add9)',
+        'root_position' => 'මූල ස්ථානය',
+        'first_inversion' => 'පළමු ඉන්වර්ෂන්',
+        'second_inversion' => 'දෙවන ඉන්වර්ෂන්',
+        'third_inversion' => 'තුන්වන ඉන්වර්ෂන්',
+        'scale_major' => 'මේජර්',
+        'scale_natural_minor' => 'නැචුරල් මයිනර්',
+        'scale_harmonic_minor' => 'හාමොනික් මයිනර්',
+        'scale_melodic_minor' => 'මෙලොඩික් මයිනර්',
+        'scale_major_pentatonic' => 'මේජර් පෙන්ටැටොනික්',
+        'scale_minor_pentatonic' => 'මයිනර් පෙන්ටැටොනික්',
+        'scale_blues' => 'බ්ලූස්',
+        'scale_dorian' => 'ඩෝරියන්',
+        'scale_mixolydian' => 'මික්සොලිඩියන්',
+        'right_hand' => 'දකුණු අත',
+        'left_hand' => 'වම් අත',
+        'treble' => 'ට්‍රෙබල්',
+        'bass' => 'බාස්',
+        'both_clefs' => 'ට්‍රෙබල් සහ බාස්',
+        'quarter_notes' => 'සෑම බීට් එකකටම',
+        'eighth_notes' => 'බීට් එකකට 2',
+        'triplets' => 'බීට් එකකට 3 (ට්‍රිපලට්)',
+        'sixteenth_notes' => 'බීට් එකකට 4',
     ],
 ];

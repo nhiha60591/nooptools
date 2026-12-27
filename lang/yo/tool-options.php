@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Ìfaradà àwọ̀',
 
+    'show_names' => 'Orúkọ nóòtì',
+
+    'show_keys' => 'Àwọn kọ́kọ́ kọ̀ǹpútà',
+
+    'sustain' => 'Ìdúró ohùn',
+
+    'root' => 'Gbòǹgbò',
+
+    'chord' => 'Kọ́ọ̀dù',
+
+    'inversion' => 'Ìyípadà kọ́ọ̀dù',
+
+    'scale' => 'Ìwọ̀n orin',
+
+    'hand' => 'Ọwọ́',
+
+    'clef' => 'Kíléfì',
+
+    'accidentals' => 'Sharp àti flat',
+
+    'beats' => 'Ìlù fún ìgbà kọ̀ọ̀kan',
+
+    'subdivision' => 'Àwọn kíìkì',
+
     'choices' => [
         'ai' => 'AI (fọ́tò)',
         'solid' => 'Ẹ̀yìn àwọ̀ kan (àmì-ìdámọ̀)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° ní ìtọ́sọ́nà aago',
         'rotate_180' => '180°',
         'rotate_270' => '90° lòdì sí ìtọ́sọ́nà aago',
+        'chord_major' => 'Major',
+        'chord_minor' => 'Minor',
+        'chord_diminished' => 'Diminished',
+        'chord_augmented' => 'Augmented',
+        'chord_sus2' => 'Suspended 2nd (sus2)',
+        'chord_sus4' => 'Suspended 4th (sus4)',
+        'chord_dominant7' => 'Dominant 7th',
+        'chord_major7' => 'Major 7th',
+        'chord_minor7' => 'Minor 7th',
+        'chord_half_diminished7' => 'Half-diminished 7th',
+        'chord_diminished7' => 'Diminished 7th',
+        'chord_major6' => 'Major 6th',
+        'chord_minor6' => 'Minor 6th',
+        'chord_add9' => 'Added 9th (add9)',
+        'root_position' => 'Ipò gbòǹgbò',
+        'first_inversion' => 'Ìyípadà 1st',
+        'second_inversion' => 'Ìyípadà 2nd',
+        'third_inversion' => 'Ìyípadà 3rd',
+        'scale_major' => 'Major',
+        'scale_natural_minor' => 'Natural minor',
+        'scale_harmonic_minor' => 'Harmonic minor',
+        'scale_melodic_minor' => 'Melodic minor',
+        'scale_major_pentatonic' => 'Major pentatonic',
+        'scale_minor_pentatonic' => 'Minor pentatonic',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorian',
+        'scale_mixolydian' => 'Mixolydian',
+        'right_hand' => 'Ọwọ́ ọ̀tún',
+        'left_hand' => 'Ọwọ́ òsì',
+        'treble' => 'Treble',
+        'bass' => 'Bass',
+        'both_clefs' => 'Treble àti bass',
+        'quarter_notes' => 'Ìlù kọ̀ọ̀kan',
+        'eighth_notes' => '2 fún ìlù kọ̀ọ̀kan',
+        'triplets' => '3 fún ìlù kọ̀ọ̀kan (triplets)',
+        'sixteenth_notes' => '4 fún ìlù kọ̀ọ̀kan',
     ],
 ];

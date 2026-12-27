@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Investovaná částka',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Virtuální klavír',
+        'title' => 'Virtuální klavír - hrajte na klavír online pomocí klávesnice',
+        'description' => 'Hrajte na klavír v prohlížeči myší, dotykem, klávesnicí počítače nebo MIDI klávesnicí a sledujte název každé tóny i akordu, který zahrajete.',
+        'faq' => [
+            [
+                'question' => 'Které klávesy počítače hrají na klavír?',
+                'answer' => 'A, S, D, F, G, H, J, K, L a ; hrají bílé klávesy a W, E, T, Y, U, O a P hrají černé klávesy. Klávesy Z a X posouvají o oktávu dolů a nahoru.',
+            ],
+            [
+                'question' => 'Proč se některé akordy z klávesnice počítače nepřehrají?',
+                'answer' => 'Mnoho klávesnic počítače nedokáže zaznamenat určité kombinace tří a více současně stisknutých kláves. Dotyk ani MIDI klávesnice takové omezení nemají.',
+            ],
+            [
+                'question' => 'Mohu připojit skutečné digitální piano?',
+                'answer' => 'Ano, pokud má USB nebo Bluetooth MIDI a váš prohlížeč podporuje Web MIDI, jako Chrome, Edge a Firefox. Pokud prohlížeč tuto funkci nepodporuje, tlačítko pro připojení se skryje.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klavírní klávesnice',
+            'playing' => 'Právě hrajete',
+            'octave' => 'Klávesy počítače začínají na',
+            'octave_down' => 'O oktávu níže',
+            'octave_up' => 'O oktávu výše',
+            'connect_midi' => 'Připojit MIDI klávesnici',
+            'midi_connected' => 'Připojeno: :name',
+            'midi_none' => 'Nebyla nalezena žádná MIDI klávesnice. Připojte ji a připojí se sama.',
+            'midi_denied' => 'Prohlížeč zablokoval přístup k MIDI. Povolte jej v nastavení webu a zkuste to znovu.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Hledání klavírních akordů',
+        'title' => 'Hledání klavírních akordů - akordy, tóny a obraty',
+        'description' => 'Zjistěte, z jakých kláves klavíru se skládá libovolný akord. Vyberte základní tón, typ akordu a obrat a získáte tóny, značku akordu i zvuk.',
+        'faq' => [
+            [
+                'question' => 'Co je to obrat?',
+                'answer' => 'Stejný akord s jiným tónem dole. C dur je v základním tvaru C–E–G, v prvním obratu E–G–C a ve druhém obratu G–C–E.',
+            ],
+            [
+                'question' => 'Co znamená lomítko v C/E?',
+                'answer' => 'Písmeno za lomítkem je nejnižší tón. C/E je akord C dur s tónem E dole, tedy jeho první obrat.',
+            ],
+            [
+                'question' => 'Proč se jedna černá klávesa v jednom akordu jmenuje D♭ a v jiném C♯?',
+                'answer' => 'Je to stejná klávesa. Název závisí na akordu, protože každý tón akordu používá své vlastní písmeno. Vyhledávač zvolí název základního tónu, který potřebuje nejméně křížků a béček.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klavírní klávesnice',
+            'inversion_missing' => 'Tento akord zde nemá třetí obrat, proto se zobrazuje druhý obrat.',
+            'play_chord' => 'Přehrát akord',
+            'play_notes' => 'Tón po tónu',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Hledání klavírních stupnic',
+        'title' => 'Hledání klavírních stupnic - stupnice, tóny a prstoklad',
+        'description' => 'Podívejte se na klávesy, tóny a čísla prstů durových, mollových, pentatonických, bluesových a modálních stupnic na klavíru a poslechněte si každou z nich.',
+        'faq' => [
+            [
+                'question' => 'Co znamenají čísla prstů?',
+                'answer' => 'Obě ruce počítají od palce: 1 je palec, 2 ukazováček, 3 prostředníček, 4 prsteník a 5 malíček.',
+            ],
+            [
+                'question' => 'Je to jediný správný prstoklad?',
+                'answer' => 'Ne. Je to běžně vyučovaný prstoklad pro jednu oktávu nahoru; pro cestu dolů jej hrajte pozpátku. U některých stupnic se učitelé i učebnice liší a u delších běhů se na horním tónu mění prst.',
+            ],
+            [
+                'question' => 'Jaký je rozdíl mezi mollovými stupnicemi?',
+                'answer' => 'Přirozená moll používá tóny své předznamenání. Harmonická moll zvyšuje 7. tón. Melodická moll zvyšuje 6. a 7. tón; tradičně se tak hraje nahoru a dolů jako přirozená moll. Zde se hraje oběma směry stejně.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviatura klavíru',
+            'notes' => 'Noty',
+            'degrees' => 'Stupně',
+            'finger_numbers' => '1 je palec a 5 je malíček.',
+            'no_fingering' => 'Prstoklad se zobrazuje pro durovou, přirozenou mollovou a harmonickou mollovou stupnici.',
+            'play_scale' => 'Přehrát stupnici',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Trenér not pro klavír',
+        'title' => 'Trenér not pro klavír – procvičujte čtení not',
+        'description' => 'Naučte se číst klavírní noty. Zobrazí se nota v houslovém nebo basovém klíči, stisknete její klávesu a sledujete svou úspěšnost a sérii.',
+        'faq' => [
+            [
+                'question' => 'Jak se počítá skóre?',
+                'answer' => 'Počítá se jen váš první pokus u každé noty. Nápověda se počítá jako chyba a přeskočení noty skóre nemění.',
+            ],
+            [
+                'question' => 'Záleží na oktávě?',
+                'answer' => 'Ano. Každé místo v notové osnově odpovídá jedné konkrétní klávese, takže správné písmeno v jiné oktávě je označeno jako chybné. Každé C na klaviatuře je popsané, abyste se lépe orientovali.',
+            ],
+            [
+                'question' => 'Mohu odpovídat na vlastní klavír?',
+                'answer' => 'Ano, s digitálním pianem připojeným přes MIDI v prohlížeči, který to podporuje, například Chrome, Edge nebo Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Klaviatura klavíru',
+            'staff' => 'Notová osnova s jednou notou ke čtení',
+            'prompt' => 'Která klávesa je tato nota?',
+            'correct_answer' => 'Správně, je to :note',
+            'wrong_answer' => 'To bylo :note. Zkuste to znovu.',
+            'score' => 'První pokus',
+            'accuracy' => 'Úspěšnost',
+            'streak' => 'Série',
+            'best_streak' => 'Nejlepší série',
+            'hint' => 'Ukázat klávesu',
+            'skip' => 'Přeskočit',
+            'reset' => 'Začít znovu',
+            'connect_midi' => 'Připojit MIDI klávesy',
+            'midi_connected' => 'Připojeno: :name',
+            'midi_none' => 'Nebyla nalezena žádná MIDI klaviatura. Připojte ji a připojí se automaticky.',
+            'midi_denied' => 'Prohlížeč zablokoval přístup k MIDI. Povolte jej v nastavení webu a zkuste to znovu.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Online metronom – bezplatné klikání podle BPM s tap tempem',
+        'description' => 'Udržujte stabilní tempo s online metronomem od 30 do 250 BPM s akcentovanou první dobou, děleními a tap tempem.',
+        'faq' => [
+            [
+                'question' => 'Co znamená BPM?',
+                'answer' => 'Údery za minutu (beats per minute). Při 60 BPM zazní jedna doba za sekundu, při 120 BPM dvě.',
+            ],
+            [
+                'question' => 'Jak zjistím tempo písně?',
+                'answer' => 'Klepejte na tlačítko Tap na každou dobu. Po několika klepnutích metronom ukáže průměrné tempo. Počkejte dvě sekundy a začnete znovu.',
+            ],
+            [
+                'question' => 'V jakém tempu mám cvičit?',
+                'answer' => 'Začněte tempem, ve kterém neděláte chyby, i když vám připadá pomalé. Zrychlete o 2 až 5 BPM, jakmile pasáž několikrát po sobě zahrajete čistě.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'O 1 BPM pomaleji',
+            'faster' => 'O 1 BPM rychleji',
+            'start' => 'Start',
+            'stop' => 'Stop',
+            'tap' => 'Klepání tempa',
+        ],
+    ],
 ];

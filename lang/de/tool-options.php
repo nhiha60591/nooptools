@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Farbtoleranz',
 
+    'show_names' => 'Notennamen',
+
+    'show_keys' => 'Computertasten',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Grundton',
+
+    'chord' => 'Akkord',
+
+    'inversion' => 'Umkehrung',
+
+    'scale' => 'Tonleiter',
+
+    'hand' => 'Hand',
+
+    'clef' => 'Notenschlüssel',
+
+    'accidentals' => 'Kreuze und Bs',
+
+    'beats' => 'Schläge pro Takt',
+
+    'subdivision' => 'Klicks',
+
     'choices' => [
         'ai' => 'KI (Fotos)',
         'solid' => 'Einfarbiger Hintergrund (Logos)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° im Uhrzeigersinn',
         'rotate_180' => '180°',
         'rotate_270' => '90° gegen den Uhrzeigersinn',
+        'chord_major' => 'Dur',
+        'chord_minor' => 'Moll',
+        'chord_diminished' => 'Vermindert',
+        'chord_augmented' => 'Übermäßig',
+        'chord_sus2' => 'Sus2 (Sekundvorhalt)',
+        'chord_sus4' => 'Sus4 (Quartvorhalt)',
+        'chord_dominant7' => 'Dominantseptakkord',
+        'chord_major7' => 'Großer Septakkord (Maj7)',
+        'chord_minor7' => 'Mollseptakkord',
+        'chord_half_diminished7' => 'Halbvermindert (m7b5)',
+        'chord_diminished7' => 'Vermindert 7',
+        'chord_major6' => 'Dur-Sexte (6)',
+        'chord_minor6' => 'Moll-Sexte (m6)',
+        'chord_add9' => 'Add9 (hinzugefügte None)',
+        'root_position' => 'Grundstellung',
+        'first_inversion' => '1. Umkehrung (Sextakkord)',
+        'second_inversion' => '2. Umkehrung (Quartsextakkord)',
+        'third_inversion' => '3. Umkehrung',
+        'scale_major' => 'Dur',
+        'scale_natural_minor' => 'Natürliches Moll',
+        'scale_harmonic_minor' => 'Harmonisches Moll',
+        'scale_melodic_minor' => 'Melodisches Moll',
+        'scale_major_pentatonic' => 'Dur-Pentatonik',
+        'scale_minor_pentatonic' => 'Moll-Pentatonik',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorisch',
+        'scale_mixolydian' => 'Mixolydisch',
+        'right_hand' => 'Rechte Hand',
+        'left_hand' => 'Linke Hand',
+        'treble' => 'Violinschlüssel',
+        'bass' => 'Bassschlüssel',
+        'both_clefs' => 'Violin- und Bassschlüssel',
+        'quarter_notes' => 'Jeder Schlag',
+        'eighth_notes' => '2 pro Schlag',
+        'triplets' => '3 pro Schlag (Triolen)',
+        'sixteenth_notes' => '4 pro Schlag',
     ],
 ];

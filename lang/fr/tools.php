@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Montant investi',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano virtuel',
+        'title' => 'Piano virtuel - Jouez du piano en ligne avec votre clavier',
+        'description' => 'Jouez du piano dans votre navigateur avec la souris, l\'écran tactile, le clavier de l\'ordinateur ou un clavier MIDI, et découvrez le nom de chaque note et de chaque accord que vous jouez.',
+        'faq' => [
+            [
+                'question' => 'Quelles touches de l\'ordinateur permettent de jouer du piano ?',
+                'answer' => 'A, S, D, F, G, H, J, K, L et ; jouent les touches blanches, et W, E, T, Y, U, O et P jouent les touches noires. Z et X descendent et montent d\'une octave.',
+            ],
+            [
+                'question' => 'Pourquoi certains accords ne sonnent-ils pas avec le clavier de mon ordinateur ?',
+                'answer' => 'De nombreux claviers d\'ordinateur ne peuvent pas détecter certaines combinaisons de trois touches ou plus appuyées en même temps. L\'écran tactile ou un clavier MIDI n\'a pas cette limite.',
+            ],
+            [
+                'question' => 'Puis-je brancher un vrai piano numérique ?',
+                'answer' => 'Oui, s\'il dispose du MIDI par USB ou Bluetooth et que votre navigateur prend en charge Web MIDI, comme Chrome, Edge et Firefox. Le bouton de connexion est masqué lorsque le navigateur ne le prend pas en charge.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Clavier de piano',
+            'playing' => 'Vous jouez',
+            'octave' => 'Les touches de l\'ordinateur commencent à',
+            'octave_down' => 'Une octave plus bas',
+            'octave_up' => 'Une octave plus haut',
+            'connect_midi' => 'Connecter un clavier MIDI',
+            'midi_connected' => 'Connecté : :name',
+            'midi_none' => 'Aucun clavier MIDI détecté. Branchez-en un et il se connectera automatiquement.',
+            'midi_denied' => 'Le navigateur a bloqué l\'accès au MIDI. Autorisez-le dans les paramètres du site et réessayez.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Chercheur d\'accords de piano',
+        'title' => 'Chercheur d\'accords de piano - Accords, notes et renversements',
+        'description' => 'Découvrez quelles touches du piano composent n\'importe quel accord. Choisissez une fondamentale, un type d\'accord et un renversement pour obtenir les notes, le symbole de l\'accord et le son.',
+        'faq' => [
+            [
+                'question' => 'Qu\'est-ce qu\'un renversement ?',
+                'answer' => 'Le même accord avec une note différente en bas. Do majeur est do–mi–sol à l\'état fondamental, mi–sol–do au premier renversement et sol–do–mi au deuxième renversement.',
+            ],
+            [
+                'question' => 'Que signifie la barre oblique dans C/E ?',
+                'answer' => 'La lettre après la barre oblique est la note la plus grave. C/E est un accord de do majeur avec mi à la basse, c\'est-à-dire son premier renversement.',
+            ],
+            [
+                'question' => 'Pourquoi une touche noire s\'appelle-t-elle ré♭ dans un accord et do♯ dans un autre ?',
+                'answer' => 'C\'est la même touche. Le nom dépend de l\'accord, car chaque note de l\'accord utilise sa propre lettre. L\'outil choisit le nom de fondamentale qui demande le moins de dièses et de bémols.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Clavier de piano',
+            'inversion_missing' => 'Cet accord n\'a pas de 3e renversement ici, le 2e renversement est donc affiché.',
+            'play_chord' => 'Jouer l\'accord',
+            'play_notes' => 'Note par note',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Chercheur de gammes de piano',
+        'title' => 'Chercheur de gammes de piano - Gammes, notes et doigtés',
+        'description' => 'Découvrez les touches, les notes et les numéros de doigts des gammes majeures, mineures, pentatoniques, blues et modales au piano, et écoutez chacune d\'elles.',
+        'faq' => [
+            [
+                'question' => 'Que signifient les numéros de doigts ?',
+                'answer' => 'Pour les deux mains, on compte à partir du pouce : 1 est le pouce, 2 l\'index, 3 le majeur, 4 l\'annulaire et 5 l\'auriculaire.',
+            ],
+            [
+                'question' => 'Est-ce le seul doigté correct ?',
+                'answer' => 'Non. C\'est un doigté largement enseigné pour une octave montante ; jouez-le à l\'envers pour descendre. Les professeurs et les méthodes diffèrent pour certaines gammes, et sur de plus longs passages le doigt de la note la plus haute change.',
+            ],
+            [
+                'question' => 'Quelle est la différence entre les gammes mineures ?',
+                'answer' => 'La gamme mineure naturelle utilise les notes de son armure. La mineure harmonique élève la 7e note. La mineure mélodique élève les 6e et 7e notes ; traditionnellement, on la joue ainsi en montant et en mineure naturelle en descendant. Ici, elle est jouée de la même façon dans les deux sens.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Clavier de piano',
+            'notes' => 'Notes',
+            'degrees' => 'Degrés',
+            'finger_numbers' => '1 est le pouce et 5 est l\'auriculaire.',
+            'no_fingering' => 'Le doigté est affiché pour les gammes majeure, mineure naturelle et mineure harmonique.',
+            'play_scale' => 'Jouer la gamme',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Entraîneur de notes de piano',
+        'title' => 'Entraîneur de notes de piano - Apprenez à lire les partitions',
+        'description' => 'Apprenez à lire les notes de piano. Observez une note sur la portée en clé de sol ou de fa, appuyez sur la touche correspondante et suivez votre précision et votre série.',
+        'faq' => [
+            [
+                'question' => 'Comment le score est-il calculé ?',
+                'answer' => 'Seule votre première tentative sur chaque note compte. Utiliser un indice compte comme une erreur, et passer une note ne change pas le score.',
+            ],
+            [
+                'question' => 'L\'octave a-t-elle de l\'importance ?',
+                'answer' => 'Oui. Chaque emplacement sur la portée correspond à une touche précise : la bonne note dans une autre octave est donc considérée comme fausse. Tous les do du clavier sont indiqués pour vous aider à vous repérer.',
+            ],
+            [
+                'question' => 'Puis-je répondre sur mon propre piano ?',
+                'answer' => 'Oui, avec un piano numérique branché en MIDI, dans un navigateur compatible comme Chrome, Edge ou Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Clavier de piano',
+            'staff' => 'Portée avec une note à lire',
+            'prompt' => 'Quelle est cette note sur le clavier ?',
+            'correct_answer' => 'Correct, c\'est :note',
+            'wrong_answer' => 'C\'était :note. Réessayez.',
+            'score' => 'Du premier coup',
+            'accuracy' => 'Précision',
+            'streak' => 'Série',
+            'best_streak' => 'Meilleure série',
+            'hint' => 'Afficher la touche',
+            'skip' => 'Passer',
+            'reset' => 'Recommencer',
+            'connect_midi' => 'Connecter un clavier MIDI',
+            'midi_connected' => 'Connecté : :name',
+            'midi_none' => 'Aucun clavier MIDI détecté. Branchez-en un et il se connectera tout seul.',
+            'midi_denied' => 'Le navigateur a bloqué l\'accès au MIDI. Autorisez-le dans les paramètres du site et réessayez.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Métronome',
+        'title' => 'Métronome en ligne - Clic BPM gratuit avec tap tempo',
+        'description' => 'Gardez un rythme régulier avec un métronome en ligne de 30 à 250 BPM, avec premier temps accentué, subdivisions et tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Que signifie BPM ?',
+                'answer' => 'Battements par minute. À 60 BPM, il y a un temps par seconde, et à 120 BPM, deux.',
+            ],
+            [
+                'question' => 'Comment trouver le tempo d\'un morceau ?',
+                'answer' => 'Appuyez sur Tap à chaque temps. Après quelques appuis, le métronome affiche le tempo moyen. Attendez deux secondes pour recommencer.',
+            ],
+            [
+                'question' => 'À quel tempo dois-je m\'entraîner ?',
+                'answer' => 'Commencez à une vitesse où vous ne faites aucune erreur, même si elle vous paraît lente. Augmentez de 2 à 5 BPM dès que vous jouez le passage correctement plusieurs fois de suite.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM de moins',
+            'faster' => '1 BPM de plus',
+            'start' => 'Démarrer',
+            'stop' => 'Arrêter',
+            'tap' => 'Tap tempo',
+        ],
+    ],
 ];

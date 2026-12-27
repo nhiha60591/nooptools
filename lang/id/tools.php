@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Jumlah yang diinvestasikan',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano Virtual',
+        'title' => 'Piano Virtual - Main Piano Online dengan Keyboard Anda',
+        'description' => 'Mainkan piano di browser dengan mouse, layar sentuh, keyboard komputer, atau keyboard MIDI, dan lihat nama setiap nada serta akor yang Anda mainkan.',
+        'faq' => [
+            [
+                'question' => 'Tombol komputer mana yang memainkan piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L dan ; memainkan tuts putih, sedangkan W, E, T, Y, U, O dan P memainkan tuts hitam. Z dan X menggeser satu oktaf ke bawah dan ke atas.',
+            ],
+            [
+                'question' => 'Mengapa beberapa akor tidak berbunyi dari keyboard komputer saya?',
+                'answer' => 'Banyak keyboard komputer tidak dapat mendeteksi kombinasi tertentu dari tiga tombol atau lebih yang ditekan bersamaan. Layar sentuh atau keyboard MIDI tidak memiliki batasan seperti itu.',
+            ],
+            [
+                'question' => 'Bisakah saya menyambungkan piano digital sungguhan?',
+                'answer' => 'Bisa, jika piano tersebut memiliki MIDI USB atau Bluetooth dan browser Anda mendukung Web MIDI, seperti Chrome, Edge, dan Firefox. Tombol sambungkan disembunyikan jika browser tidak mendukungnya.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard piano',
+            'playing' => 'Anda sedang memainkan',
+            'octave' => 'Tombol komputer dimulai dari',
+            'octave_down' => 'Turun satu oktaf',
+            'octave_up' => 'Naik satu oktaf',
+            'connect_midi' => 'Sambungkan keyboard MIDI',
+            'midi_connected' => 'Tersambung: :name',
+            'midi_none' => 'Keyboard MIDI tidak ditemukan. Colokkan satu dan akan tersambung dengan sendirinya.',
+            'midi_denied' => 'Browser memblokir akses MIDI. Izinkan di pengaturan situs lalu coba lagi.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Pencari Akor Piano',
+        'title' => 'Pencari Akor Piano - Akor, Nada & Inversi',
+        'description' => 'Lihat tuts piano apa saja yang membentuk akor apa pun. Pilih nada dasar, jenis akor, dan inversi untuk mendapatkan nada, simbol akor, dan suaranya.',
+        'faq' => [
+            [
+                'question' => 'Apa itu inversi?',
+                'answer' => 'Akor yang sama dengan nada berbeda di posisi paling bawah. C mayor adalah C–E–G pada posisi dasar, E–G–C pada inversi pertama, dan G–C–E pada inversi kedua.',
+            ],
+            [
+                'question' => 'Apa arti garis miring pada C/E?',
+                'answer' => 'Huruf setelah garis miring adalah nada terendah. C/E adalah akor C mayor dengan E di bagian bawah, yaitu inversi pertamanya.',
+            ],
+            [
+                'question' => 'Mengapa satu tuts hitam disebut D♭ di satu akor dan C♯ di akor lain?',
+                'answer' => 'Tuts-nya sama. Namanya bergantung pada akor, karena setiap nada akor memakai hurufnya sendiri. Pencari ini memilih nama nada dasar yang membutuhkan paling sedikit kres dan mol.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard piano',
+            'inversion_missing' => 'Akor ini tidak memiliki inversi ketiga di sini, jadi inversi kedua yang ditampilkan.',
+            'play_chord' => 'Mainkan akor',
+            'play_notes' => 'Satu nada per satu',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Pencari Tangga Nada Piano',
+        'title' => 'Pencari Tangga Nada Piano - Tangga Nada, Nada & Jari',
+        'description' => 'Lihat tuts, nada, dan nomor jari tangga nada mayor, minor, pentatonik, blues, dan modal di piano, lalu dengarkan masing-masing dimainkan.',
+        'faq' => [
+            [
+                'question' => 'Apa arti nomor jari?',
+                'answer' => 'Kedua tangan dihitung dari ibu jari: 1 ibu jari, 2 jari telunjuk, 3 jari tengah, 4 jari manis, dan 5 jari kelingking.',
+            ],
+            [
+                'question' => 'Apakah ini satu-satunya penjarian yang benar?',
+                'answer' => 'Bukan. Ini penjarian yang banyak diajarkan untuk satu oktaf naik; mainkan terbalik untuk turun. Guru dan buku berbeda pendapat pada beberapa tangga nada, dan permainan yang lebih panjang mengubah jari pada nada teratas.',
+            ],
+            [
+                'question' => 'Apa perbedaan antara tangga nada minor?',
+                'answer' => 'Minor natural memakai nada-nada dari tanda mukanya. Minor harmonik menaikkan nada ke-7. Minor melodik menaikkan nada ke-6 dan ke-7; secara tradisional dimainkan demikian saat naik dan sebagai minor natural saat turun. Di sini dimainkan sama di kedua arah.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard piano',
+            'notes' => 'Not',
+            'degrees' => 'Derajat',
+            'finger_numbers' => '1 adalah ibu jari dan 5 adalah jari kelingking.',
+            'no_fingering' => 'Penjarian ditampilkan untuk tangga nada mayor, minor natural, dan minor harmonik.',
+            'play_scale' => 'Putar tangga nada',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Pelatih Not Piano',
+        'title' => 'Pelatih Not Piano - Latihan Membaca Partitur',
+        'description' => 'Belajar membaca not piano. Lihat not pada paranada G atau F, tekan tuts yang sesuai, lalu pantau akurasi dan rentetan jawaban benar Anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana skor dihitung?',
+                'answer' => 'Hanya percobaan pertama pada setiap not yang dihitung. Menggunakan petunjuk dihitung sebagai salah, dan melewati not tidak mengubah skor.',
+            ],
+            [
+                'question' => 'Apakah oktaf berpengaruh?',
+                'answer' => 'Ya. Setiap posisi pada paranada adalah satu tuts yang tepat, sehingga huruf yang benar di oktaf lain dianggap salah. Setiap nada C pada keyboard diberi label untuk membantu Anda menemukan posisinya.',
+            ],
+            [
+                'question' => 'Bisakah saya menjawab di piano saya sendiri?',
+                'answer' => 'Bisa, dengan piano digital yang terhubung lewat MIDI di browser yang mendukungnya, seperti Chrome, Edge, atau Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Keyboard piano',
+            'staff' => 'Paranada dengan satu not untuk dibaca',
+            'prompt' => 'Tuts manakah not ini?',
+            'correct_answer' => 'Benar, itu :note',
+            'wrong_answer' => 'Tadi itu :note. Coba lagi.',
+            'score' => 'Percobaan pertama',
+            'accuracy' => 'Akurasi',
+            'streak' => 'Rentetan benar',
+            'best_streak' => 'Rentetan terbaik',
+            'hint' => 'Tampilkan tuts',
+            'skip' => 'Lewati',
+            'reset' => 'Mulai ulang',
+            'connect_midi' => 'Hubungkan keyboard MIDI',
+            'midi_connected' => 'Terhubung: :name',
+            'midi_none' => 'Keyboard MIDI tidak ditemukan. Colokkan satu, maka akan terhubung dengan sendirinya.',
+            'midi_denied' => 'Browser memblokir akses MIDI. Izinkan di pengaturan situs lalu coba lagi.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Metronom Online - Klik BPM Gratis dengan Tap Tempo',
+        'description' => 'Jaga tempo tetap stabil dengan metronom online dari 30 hingga 250 BPM, dengan ketukan pertama beraksen, subdivisi, dan tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Apa arti BPM?',
+                'answer' => 'Beats per minute, yaitu jumlah ketukan per menit. Pada 60 BPM ada satu ketukan setiap detik, dan pada 120 BPM ada dua.',
+            ],
+            [
+                'question' => 'Bagaimana cara mengetahui tempo sebuah lagu?',
+                'answer' => 'Tekan Tap pada setiap ketukan. Setelah beberapa ketukan, metronom menampilkan tempo rata-rata. Tunggu dua detik untuk memulai lagi.',
+            ],
+            [
+                'question' => 'Pada tempo berapa sebaiknya saya berlatih?',
+                'answer' => 'Mulailah dari kecepatan yang membuat Anda tidak membuat kesalahan, meskipun terasa lambat. Naikkan 2 hingga 5 BPM setelah Anda bisa memainkan bagian tersebut dengan bersih beberapa kali berturut-turut.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'Lebih lambat 1 BPM',
+            'faster' => 'Lebih cepat 1 BPM',
+            'start' => 'Mulai',
+            'stop' => 'Berhenti',
+            'tap' => 'Tap tempo',
+        ],
+    ],
 ];

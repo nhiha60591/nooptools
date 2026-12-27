@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Importe invertido',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano virtual',
+        'title' => 'Piano virtual - Toca el piano online con el teclado del ordenador',
+        'description' => 'Toca el piano en el navegador con el ratón, la pantalla táctil, el teclado del ordenador o un teclado MIDI, y mira el nombre de cada nota y acorde que tocas.',
+        'faq' => [
+            [
+                'question' => '¿Qué teclas del ordenador tocan el piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L y ; tocan las teclas blancas, y W, E, T, Y, U, O y P tocan las teclas negras. Z y X bajan y suben una octava.',
+            ],
+            [
+                'question' => '¿Por qué algunos acordes no suenan con el teclado del ordenador?',
+                'answer' => 'Muchos teclados de ordenador no pueden registrar ciertas combinaciones de tres o más teclas a la vez. La pantalla táctil o un teclado MIDI no tienen ese límite.',
+            ],
+            [
+                'question' => '¿Puedo conectar un piano digital real?',
+                'answer' => 'Sí, si tiene MIDI por USB o Bluetooth y tu navegador es compatible con Web MIDI, como Chrome, Edge y Firefox. El botón de conectar se oculta cuando el navegador no lo admite.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'playing' => 'Estás tocando',
+            'octave' => 'Las teclas del ordenador empiezan en',
+            'octave_down' => 'Bajar una octava',
+            'octave_up' => 'Subir una octava',
+            'connect_midi' => 'Conectar teclado MIDI',
+            'midi_connected' => 'Conectado: :name',
+            'midi_none' => 'No se ha encontrado ningún teclado MIDI. Conecta uno y se conectará solo.',
+            'midi_denied' => 'El navegador ha bloqueado el acceso a MIDI. Permítelo en los ajustes del sitio e inténtalo de nuevo.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Buscador de acordes de piano',
+        'title' => 'Buscador de acordes de piano - Acordes, notas e inversiones',
+        'description' => 'Descubre qué teclas del piano forman cualquier acorde. Elige una fundamental, un tipo de acorde y una inversión para ver las notas, el cifrado del acorde y escucharlo.',
+        'faq' => [
+            [
+                'question' => '¿Qué es una inversión?',
+                'answer' => 'El mismo acorde con una nota distinta en el bajo. Do mayor es C–E–G en estado fundamental, E–G–C en primera inversión y G–C–E en segunda inversión.',
+            ],
+            [
+                'question' => '¿Qué significa la barra en C/E?',
+                'answer' => 'La letra después de la barra es la nota más grave. C/E es un acorde de Do mayor con Mi en el bajo, es decir, su primera inversión.',
+            ],
+            [
+                'question' => '¿Por qué una tecla negra se llama D♭ en un acorde y C♯ en otro?',
+                'answer' => 'Es la misma tecla. El nombre depende del acorde, porque cada nota del acorde usa su propia letra. El buscador elige el nombre de la fundamental que necesita menos sostenidos y bemoles.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'inversion_missing' => 'Este acorde no tiene tercera inversión aquí, así que se muestra la segunda inversión.',
+            'play_chord' => 'Tocar acorde',
+            'play_notes' => 'Nota por nota',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Buscador de escalas de piano',
+        'title' => 'Buscador de escalas de piano - Escalas, notas y digitación',
+        'description' => 'Mira las teclas, las notas y los números de los dedos de las escalas mayores, menores, pentatónicas, de blues y modales en el piano, y escucha cada una.',
+        'faq' => [
+            [
+                'question' => '¿Qué significan los números de los dedos?',
+                'answer' => 'En ambas manos se cuenta desde el pulgar: 1 es el pulgar, 2 el índice, 3 el corazón, 4 el anular y 5 el meñique.',
+            ],
+            [
+                'question' => '¿Es esta la única digitación correcta?',
+                'answer' => 'No. Es una digitación muy extendida para una octava ascendente; tócala al revés para descender. Profesores y libros difieren en algunas escalas, y en pasajes más largos cambia el dedo de la nota más aguda.',
+            ],
+            [
+                'question' => '¿Cuál es la diferencia entre las escalas menores?',
+                'answer' => 'La menor natural usa las notas de su armadura. La menor armónica sube el 7.º grado. La menor melódica sube el 6.º y el 7.º; tradicionalmente se toca así al subir y como menor natural al bajar. Aquí suena igual en ambos sentidos.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'notes' => 'Notas',
+            'degrees' => 'Grados',
+            'finger_numbers' => 'El 1 es el pulgar y el 5 es el meñique.',
+            'no_fingering' => 'La digitación se muestra para las escalas mayor, menor natural y menor armónica.',
+            'play_scale' => 'Reproducir escala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Entrenador de notas de piano',
+        'title' => 'Entrenador de notas de piano: practica la lectura de partituras',
+        'description' => 'Aprende a leer notas de piano. Mira una nota en el pentagrama de clave de sol o de fa, pulsa su tecla y sigue tu precisión y tu racha.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se cuenta la puntuación?',
+                'answer' => 'Solo cuenta tu primer intento en cada nota. Usar una pista cuenta como fallo, y saltar una nota no cambia la puntuación.',
+            ],
+            [
+                'question' => '¿Importa la octava?',
+                'answer' => 'Sí. Cada posición del pentagrama corresponde a una tecla exacta, así que la letra correcta en otra octava se marca como incorrecta. Todos los Do del teclado están etiquetados para ayudarte a orientarte.',
+            ],
+            [
+                'question' => '¿Puedo responder con mi propio piano?',
+                'answer' => 'Sí, con un piano digital conectado por MIDI en un navegador compatible, como Chrome, Edge o Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Teclado de piano',
+            'staff' => 'Pentagrama con una nota para leer',
+            'prompt' => '¿Qué tecla es esta nota?',
+            'correct_answer' => 'Correcto, es :note',
+            'wrong_answer' => 'Esa era :note. Inténtalo de nuevo.',
+            'score' => 'Primer intento',
+            'accuracy' => 'Precisión',
+            'streak' => 'Racha',
+            'best_streak' => 'Mejor racha',
+            'hint' => 'Mostrar tecla',
+            'skip' => 'Saltar',
+            'reset' => 'Empezar de nuevo',
+            'connect_midi' => 'Conectar teclado MIDI',
+            'midi_connected' => 'Conectado: :name',
+            'midi_none' => 'No se encontró ningún teclado MIDI. Conecta uno y se conectará solo.',
+            'midi_denied' => 'El navegador bloqueó el acceso a MIDI. Permítelo en la configuración del sitio e inténtalo de nuevo.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metrónomo',
+        'title' => 'Metrónomo online: marca los BPM gratis con tap tempo',
+        'description' => 'Mantén un tempo constante con un metrónomo online de 30 a 250 BPM, con primer tiempo acentuado, subdivisiones y tap tempo.',
+        'faq' => [
+            [
+                'question' => '¿Qué significa BPM?',
+                'answer' => 'Pulsaciones por minuto (beats per minute). A 60 BPM hay un pulso cada segundo, y a 120 BPM, dos.',
+            ],
+            [
+                'question' => '¿Cómo averiguo el tempo de una canción?',
+                'answer' => 'Pulsa Tap en cada pulso. Tras unos toques, el metrónomo muestra el tempo medio. Espera dos segundos para empezar de nuevo.',
+            ],
+            [
+                'question' => '¿A qué tempo debería practicar?',
+                'answer' => 'Empieza a una velocidad a la que no cometas errores, aunque te parezca lenta. Súbela de 2 a 5 BPM cuando puedas tocar el pasaje limpiamente varias veces seguidas.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => '1 BPM más lento',
+            'faster' => '1 BPM más rápido',
+            'start' => 'Iniciar',
+            'stop' => 'Detener',
+            'tap' => 'Marcar tempo con toques',
+        ],
+    ],
 ];

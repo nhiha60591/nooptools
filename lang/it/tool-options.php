@@ -163,6 +163,30 @@ return [
 
     'tolerance' => 'Tolleranza colore',
 
+    'show_names' => 'Nomi delle note',
+
+    'show_keys' => 'Tasti del computer',
+
+    'sustain' => 'Sustain',
+
+    'root' => 'Tonica',
+
+    'chord' => 'Accordo',
+
+    'inversion' => 'Rivolto',
+
+    'scale' => 'Scala',
+
+    'hand' => 'Mano',
+
+    'clef' => 'Chiave',
+
+    'accidentals' => 'Diesis e bemolli',
+
+    'beats' => 'Battiti per battuta',
+
+    'subdivision' => 'Suddivisione',
+
     'choices' => [
         'ai' => 'IA (foto)',
         'solid' => 'Sfondo pieno (loghi)',
@@ -423,5 +447,41 @@ return [
         'rotate_90' => '90° in senso orario',
         'rotate_180' => '180°',
         'rotate_270' => '90° in senso antiorario',
+        'chord_major' => 'Maggiore',
+        'chord_minor' => 'Minore',
+        'chord_diminished' => 'Diminuito',
+        'chord_augmented' => 'Aumentato',
+        'chord_sus2' => 'Seconda sospesa (sus2)',
+        'chord_sus4' => 'Quarta sospesa (sus4)',
+        'chord_dominant7' => 'Settima di dominante',
+        'chord_major7' => 'Settima maggiore',
+        'chord_minor7' => 'Settima minore',
+        'chord_half_diminished7' => 'Semidiminuito (settima)',
+        'chord_diminished7' => 'Settima diminuita',
+        'chord_major6' => 'Sesta maggiore',
+        'chord_minor6' => 'Sesta minore',
+        'chord_add9' => 'Nona aggiunta (add9)',
+        'root_position' => 'Stato fondamentale',
+        'first_inversion' => 'Primo rivolto',
+        'second_inversion' => 'Secondo rivolto',
+        'third_inversion' => 'Terzo rivolto',
+        'scale_major' => 'Maggiore',
+        'scale_natural_minor' => 'Minore naturale',
+        'scale_harmonic_minor' => 'Minore armonica',
+        'scale_melodic_minor' => 'Minore melodica',
+        'scale_major_pentatonic' => 'Pentatonica maggiore',
+        'scale_minor_pentatonic' => 'Pentatonica minore',
+        'scale_blues' => 'Blues',
+        'scale_dorian' => 'Dorica',
+        'scale_mixolydian' => 'Misolidia',
+        'right_hand' => 'Mano destra',
+        'left_hand' => 'Mano sinistra',
+        'treble' => 'Chiave di violino',
+        'bass' => 'Chiave di basso',
+        'both_clefs' => 'Chiave di violino e di basso',
+        'quarter_notes' => 'Ogni battito',
+        'eighth_notes' => '2 per battito',
+        'triplets' => '3 per battito (terzine)',
+        'sixteenth_notes' => '4 per battito',
     ],
 ];

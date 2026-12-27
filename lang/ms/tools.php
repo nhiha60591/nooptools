@@ -2111,4 +2111,155 @@ return [
             'invested' => 'Jumlah dilaburkan',
         ],
     ],
+
+    'virtual-piano' => [
+        'name' => 'Piano Maya',
+        'title' => 'Piano Maya - Main Piano Dalam Talian dengan Papan Kekunci Anda',
+        'description' => 'Main piano dalam pelayar anda menggunakan tetikus, sentuhan, papan kekunci komputer atau papan kekunci MIDI, dan lihat nama setiap nota dan kord yang anda mainkan.',
+        'faq' => [
+            [
+                'question' => 'Kekunci komputer yang manakah memainkan piano?',
+                'answer' => 'A, S, D, F, G, H, J, K, L dan ; memainkan kekunci putih, manakala W, E, T, Y, U, O dan P memainkan kekunci hitam. Z dan X menggerakkan oktaf ke bawah dan ke atas.',
+            ],
+            [
+                'question' => 'Mengapa sesetengah kord tidak berbunyi daripada papan kekunci komputer saya?',
+                'answer' => 'Kebanyakan papan kekunci komputer tidak dapat melaporkan gabungan tertentu tiga kekunci atau lebih serentak. Sentuhan atau papan kekunci MIDI tidak mempunyai had sedemikian.',
+            ],
+            [
+                'question' => 'Bolehkah saya menyambungkan piano digital sebenar?',
+                'answer' => 'Ya, jika ia mempunyai MIDI USB atau Bluetooth dan pelayar anda menyokong Web MIDI, seperti Chrome, Edge dan Firefox. Butang sambung disembunyikan apabila pelayar tidak menyokongnya.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Papan kekunci piano',
+            'playing' => 'Anda sedang bermain',
+            'octave' => 'Kekunci komputer bermula dari',
+            'octave_down' => 'Turun satu oktaf',
+            'octave_up' => 'Naik satu oktaf',
+            'connect_midi' => 'Sambung papan kekunci MIDI',
+            'midi_connected' => 'Disambungkan: :name',
+            'midi_none' => 'Tiada papan kekunci MIDI ditemui. Palamkan satu dan ia akan tersambung sendiri.',
+            'midi_denied' => 'Pelayar menyekat akses MIDI. Benarkan dalam tetapan laman web dan cuba lagi.',
+        ],
+    ],
+
+    'piano-chord-finder' => [
+        'name' => 'Pencari Kord Piano',
+        'title' => 'Pencari Kord Piano - Kord, Nota & Penyongsangan',
+        'description' => 'Lihat kekunci piano yang membentuk sesuatu kord. Pilih nada akar, jenis kord dan penyongsangan untuk mendapatkan nota, simbol kord dan bunyinya.',
+        'faq' => [
+            [
+                'question' => 'Apakah penyongsangan?',
+                'answer' => 'Kord yang sama dengan nota yang berbeza di bahagian bawah. C major ialah C–E–G dalam kedudukan akar, E–G–C dalam penyongsangan pertama dan G–C–E dalam penyongsangan kedua.',
+            ],
+            [
+                'question' => 'Apakah maksud garis condong dalam C/E?',
+                'answer' => 'Huruf selepas garis condong ialah nota yang paling rendah. C/E ialah kord C major dengan E di bahagian bawah, iaitu penyongsangan pertamanya.',
+            ],
+            [
+                'question' => 'Mengapa kekunci hitam dipanggil D♭ dalam satu kord dan C♯ dalam kord lain?',
+                'answer' => 'Ia kekunci yang sama. Namanya bergantung pada kord, kerana setiap nota kord menggunakan hurufnya sendiri. Pencari ini memilih nama akar yang memerlukan paling sedikit sharp dan flat.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Papan kekunci piano',
+            'inversion_missing' => 'Kord ini tidak mempunyai penyongsangan ke-3 di sini, jadi penyongsangan ke-2 dipaparkan.',
+            'play_chord' => 'Mainkan kord',
+            'play_notes' => 'Satu nota pada satu masa',
+        ],
+    ],
+
+    'piano-scale-finder' => [
+        'name' => 'Pencari Skala Piano',
+        'title' => 'Pencari Skala Piano - Skala, Nota & Jari',
+        'description' => 'Lihat kekunci, nota dan nombor jari bagi skala major, minor, pentatonik, blues dan modal pada piano, dan dengar setiap satunya dimainkan.',
+        'faq' => [
+            [
+                'question' => 'Apakah maksud nombor jari?',
+                'answer' => 'Kedua-dua tangan dikira bermula dari ibu jari: 1 ialah ibu jari, 2 jari telunjuk, 3 jari hantu, 4 jari manis dan 5 jari kelingking.',
+            ],
+            [
+                'question' => 'Adakah ini satu-satunya susunan jari yang betul?',
+                'answer' => 'Tidak. Ini ialah susunan jari yang diajar secara meluas untuk satu oktaf ke atas; mainkan secara terbalik untuk turun. Guru dan buku berbeza pendapat bagi sesetengah skala, dan larian yang lebih panjang menukar jari pada nota teratas.',
+            ],
+            [
+                'question' => 'Apakah perbezaan antara skala minor?',
+                'answer' => 'Minor asli menggunakan nota tanda kunci. Minor harmonik menaikkan nota ke-7. Minor melodik menaikkan nota ke-6 dan ke-7; secara tradisi ia dimainkan begitu ketika naik dan sebagai minor asli ketika turun. Di sini ia dimainkan sama dalam kedua-dua arah.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Papan kekunci piano',
+            'notes' => 'Not',
+            'degrees' => 'Darjah',
+            'finger_numbers' => '1 ialah ibu jari dan 5 ialah jari kelingking.',
+            'no_fingering' => 'Susunan jari dipaparkan untuk skala major, minor asli dan minor harmonik.',
+            'play_scale' => 'Mainkan skala',
+        ],
+    ],
+
+    'piano-note-trainer' => [
+        'name' => 'Latihan Not Piano',
+        'title' => 'Latihan Not Piano - Berlatih Membaca Not Muzik',
+        'description' => 'Belajar membaca not piano. Lihat not pada kunci treble atau bes, tekan kekuncinya dan jejaki ketepatan serta rentetan jawapan betul anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah skor dikira?',
+                'answer' => 'Hanya percubaan pertama anda bagi setiap not dikira. Menggunakan petunjuk dikira sebagai salah, dan melangkau not tidak mengubah skor.',
+            ],
+            [
+                'question' => 'Adakah oktaf penting?',
+                'answer' => 'Ya. Setiap kedudukan pada paksi not ialah satu kekunci yang tepat, jadi huruf yang betul dalam oktaf lain dianggap salah. Setiap C pada papan kekunci diberi label untuk membantu anda mencari arah.',
+            ],
+            [
+                'question' => 'Bolehkah saya menjawab menggunakan piano saya sendiri?',
+                'answer' => 'Boleh, dengan piano digital yang disambungkan melalui MIDI dalam pelayar yang menyokongnya, seperti Chrome, Edge atau Firefox.',
+            ],
+        ],
+        'labels' => [
+            'keyboard' => 'Papan kekunci piano',
+            'staff' => 'Paksi not dengan satu not untuk dibaca',
+            'prompt' => 'Kekunci manakah not ini?',
+            'correct_answer' => 'Betul, ia ialah :note',
+            'wrong_answer' => 'Itu ialah :note. Cuba lagi.',
+            'score' => 'Percubaan pertama',
+            'accuracy' => 'Ketepatan',
+            'streak' => 'Rentetan',
+            'best_streak' => 'Rentetan terbaik',
+            'hint' => 'Tunjukkan kekunci',
+            'skip' => 'Langkau',
+            'reset' => 'Mula semula',
+            'connect_midi' => 'Sambung papan kekunci MIDI',
+            'midi_connected' => 'Disambungkan: :name',
+            'midi_none' => 'Tiada papan kekunci MIDI ditemui. Pasang satu dan ia akan bersambung dengan sendirinya.',
+            'midi_denied' => 'Pelayar menyekat akses MIDI. Benarkannya dalam tetapan tapak dan cuba lagi.',
+        ],
+    ],
+
+    'metronome' => [
+        'name' => 'Metronom',
+        'title' => 'Metronom Dalam Talian - Klik BPM Percuma dengan Tap Tempo',
+        'description' => 'Kekalkan rentak yang stabil dengan metronom dalam talian dari 30 hingga 250 BPM, dengan ketukan pertama beraksen, subbahagian dan tap tempo.',
+        'faq' => [
+            [
+                'question' => 'Apakah maksud BPM?',
+                'answer' => 'Ketukan seminit (beats per minute). Pada 60 BPM terdapat satu ketukan setiap saat, dan pada 120 BPM dua ketukan.',
+            ],
+            [
+                'question' => 'Bagaimanakah cara mengetahui tempo sesebuah lagu?',
+                'answer' => 'Tekan Tap pada setiap ketukan. Selepas beberapa ketikan, metronom memaparkan tempo purata. Tunggu dua saat untuk bermula semula.',
+            ],
+            [
+                'question' => 'Pada tempo berapakah saya patut berlatih?',
+                'answer' => 'Mulakan pada kelajuan yang membolehkan anda bermain tanpa kesilapan, walaupun terasa perlahan. Naikkan sebanyak 2 hingga 5 BPM setelah anda dapat memainkan petikan itu dengan bersih beberapa kali berturut-turut.',
+            ],
+        ],
+        'labels' => [
+            'tempo' => 'Tempo',
+            'slower' => 'Perlahan 1 BPM',
+            'faster' => 'Laju 1 BPM',
+            'start' => 'Mula',
+            'stop' => 'Berhenti',
+            'tap' => 'Ketik tempo',
+        ],
+    ],
 ];
