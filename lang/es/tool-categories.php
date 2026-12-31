@@ -55,4 +55,9 @@ return [
         'name' => 'Herramientas de música',
         'description' => 'Aprende piano: toca en línea, encuentra acordes y escalas, practica la lectura de notas y mantén el compás.',
     ],
+
+    'everyday' => [
+        'name' => 'Calculadoras de uso diario',
+        'description' => 'Calcula porcentajes, descuentos, edades exactas e índice de masa corporal.',
+    ],
 ];

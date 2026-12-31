@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ክሊኮች',
 
+    'aspect' => 'ጥምርታ',
+
+    'crop_x' => 'ግራ (ፒክሰል)',
+
+    'crop_y' => 'ላይ (ፒክሰል)',
+
+    'length' => 'ርዝመት',
+
+    'include_uppercase' => 'ትላልቅ ፊደላት (A–Z)',
+
+    'include_lowercase' => ' small ፊደላት (a–z)',
+
+    'include_numbers' => 'ቁጥሮች (0–9)',
+
+    'include_symbols' => 'ምልክቶች (!@#)',
+
+    'exclude_similar' => 'ተመሳሳይ ገጽታ ያላቸውን አታካትት (l, 1, O, 0)',
+
+    'lorem_unit' => 'አመንጭ',
+
+    'start_with_lorem' => 'በ"Lorem ipsum" ጀምር',
+
+    'html_tags' => 'HTML መለያዎች',
+
+    'original' => 'የመጀመሪያ ጽሑፍ',
+
+    'changed' => 'የተቀየረ ጽሑፍ',
+
+    'ignore_case' => 'የፊደል መጠንን ችላ በል',
+
+    'ignore_whitespace' => 'ክፍት ቦታዎችን ችላ በል',
+
+    'pattern' => 'መደበኛ አገላለጽ',
+
+    'test_text' => 'መሞከሪያ ጽሑፍ',
+
+    'replacement' => 'በዚህ ተካ',
+
+    'flag_g' => 'ሁሉም ተዛማጆች (g)',
+
+    'flag_i' => 'የፊደል መጠንን ችላ በል (i)',
+
+    'flag_m' => 'ብዙ መስመር (m)',
+
+    'flag_s' => 'ነጥብ የመስመር መቁረጫዎችን ይመስላል (s)',
+
+    'flag_u' => 'ዩኒኮድ (u)',
+
+    'units' => 'መለኪያዎች',
+
+    'bmi_standard' => 'ምድቦች',
+
     'choices' => [
         'ai' => 'AI (ፎቶዎች)',
         'solid' => 'አንድ ወጥ ጀርባ (ሎጎዎች)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'በአንድ ምት 2',
         'triplets' => 'በአንድ ምት 3 (ትሪፕሌቶች)',
         'sixteenth_notes' => 'በአንድ ምት 4',
+        'percent_of' => 'የአንድ ቁጥር መቶኛ',
+        'what_percent' => 'አንድ ቁጥር የሌላው ስንት በመቶ እንደሆነ',
+        'percent_change' => 'የመቶኛ ለውጥ',
+        'add_percent' => 'መቶኛ ጨምር',
+        'subtract_percent' => 'መቶኛ ቀንስ (ቅናሽ)',
+        'metric' => 'ሜትሪክ (ሴሜ, ኪግ)',
+        'imperial' => 'ኢምፔሪያል (ጫማ, ፓውንድ)',
+        'who' => 'WHO (ዓለም አቀፍ)',
+        'asia_pacific' => 'እስያ-ፓሲፊክ',
+        'free' => 'ነፃ',
+        'paragraphs' => 'አንቀጾች',
+        'sentences' => 'ዓረፍተ ነገሮች',
+        'words' => 'ቃላት',
     ],
 ];

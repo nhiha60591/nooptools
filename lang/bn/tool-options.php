@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ক্লিক',
 
+    'aspect' => 'অনুপাত',
+
+    'crop_x' => 'বাঁ দিক (px)',
+
+    'crop_y' => 'উপর (px)',
+
+    'length' => 'দৈর্ঘ্য',
+
+    'include_uppercase' => 'বড় হাতের অক্ষর (A–Z)',
+
+    'include_lowercase' => 'ছোট হাতের অক্ষর (a–z)',
+
+    'include_numbers' => 'সংখ্যা (0–9)',
+
+    'include_symbols' => 'চিহ্ন (!@#)',
+
+    'exclude_similar' => 'দেখতে একই রকম বাদ (l, 1, O, 0)',
+
+    'lorem_unit' => 'তৈরি করুন',
+
+    'start_with_lorem' => '"Lorem ipsum" দিয়ে শুরু করুন',
+
+    'html_tags' => 'HTML ট্যাগ',
+
+    'original' => 'মূল টেক্সট',
+
+    'changed' => 'পরিবর্তিত টেক্সট',
+
+    'ignore_case' => 'অক্ষরের বড়/ছোট হাত উপেক্ষা করুন',
+
+    'ignore_whitespace' => 'স্পেস উপেক্ষা করুন',
+
+    'pattern' => 'রেগুলার এক্সপ্রেশন',
+
+    'test_text' => 'পরীক্ষার টেক্সট',
+
+    'replacement' => 'যা দিয়ে বদলাবেন',
+
+    'flag_g' => 'সব মিল (g)',
+
+    'flag_i' => 'অক্ষরের বড়/ছোট হাত উপেক্ষা (i)',
+
+    'flag_m' => 'একাধিক লাইন (m)',
+
+    'flag_s' => 'ডট লাইন ব্রেকের সাথে মেলে (s)',
+
+    'flag_u' => 'ইউনিকোড (u)',
+
+    'units' => 'একক',
+
+    'bmi_standard' => 'ক্যাটাগরি',
+
     'choices' => [
         'ai' => 'AI (ফটো)',
         'solid' => 'একরঙা ব্যাকগ্রাউন্ড (লোগো)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'প্রতি বিটে ২টি',
         'triplets' => 'প্রতি বিটে ৩টি (ট্রিপলেট)',
         'sixteenth_notes' => 'প্রতি বিটে ৪টি',
+        'percent_of' => 'একটি সংখ্যার শতাংশ',
+        'what_percent' => 'একটি সংখ্যা অন্যটির কত শতাংশ',
+        'percent_change' => 'শতাংশ পরিবর্তন',
+        'add_percent' => 'শতাংশ যোগ করুন',
+        'subtract_percent' => 'শতাংশ বাদ দিন (ছাড়)',
+        'metric' => 'মেট্রিক (cm, kg)',
+        'imperial' => 'ইম্পেরিয়াল (ft, lb)',
+        'who' => 'WHO (আন্তর্জাতিক)',
+        'asia_pacific' => 'এশিয়া-প্যাসিফিক',
+        'free' => 'ফ্রি',
+        'paragraphs' => 'অনুচ্ছেদ',
+        'sentences' => 'বাক্য',
+        'words' => 'শব্দ',
     ],
 ];

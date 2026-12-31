@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Subdivisão',
 
+    'aspect' => 'Proporção',
+
+    'crop_x' => 'Esquerda (px)',
+
+    'crop_y' => 'Topo (px)',
+
+    'length' => 'Comprimento',
+
+    'include_uppercase' => 'Maiúsculas (A–Z)',
+
+    'include_lowercase' => 'Minúsculas (a–z)',
+
+    'include_numbers' => 'Números (0–9)',
+
+    'include_symbols' => 'Símbolos (!@#)',
+
+    'exclude_similar' => 'Sem caracteres parecidos (l, 1, O, 0)',
+
+    'lorem_unit' => 'Gerar',
+
+    'start_with_lorem' => 'Começar com "Lorem ipsum"',
+
+    'html_tags' => 'Tags HTML',
+
+    'original' => 'Texto original',
+
+    'changed' => 'Texto alterado',
+
+    'ignore_case' => 'Ignorar maiúsculas e minúsculas',
+
+    'ignore_whitespace' => 'Ignorar espaços',
+
+    'pattern' => 'Expressão regular',
+
+    'test_text' => 'Texto de teste',
+
+    'replacement' => 'Substituir por',
+
+    'flag_g' => 'Todas as correspondências (g)',
+
+    'flag_i' => 'Ignorar maiúsculas e minúsculas (i)',
+
+    'flag_m' => 'Várias linhas (m)',
+
+    'flag_s' => 'O ponto corresponde a quebras de linha (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Unidades',
+
+    'bmi_standard' => 'Categorias',
+
     'choices' => [
         'ai' => 'IA (fotos)',
         'solid' => 'Fundo sólido (logotipos)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 por tempo',
         'triplets' => '3 por tempo (tercinas)',
         'sixteenth_notes' => '4 por tempo',
+        'percent_of' => 'Porcentagem de um número',
+        'what_percent' => 'Quantos por cento um número representa de outro',
+        'percent_change' => 'Variação percentual',
+        'add_percent' => 'Adicionar uma porcentagem',
+        'subtract_percent' => 'Subtrair uma porcentagem (desconto)',
+        'metric' => 'Métrico (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'OMS (internacional)',
+        'asia_pacific' => 'Ásia-Pacífico',
+        'free' => 'Livre',
+        'paragraphs' => 'Parágrafos',
+        'sentences' => 'Frases',
+        'words' => 'Palavras',
     ],
 ];

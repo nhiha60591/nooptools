@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Chertishlar',
 
+    'aspect' => 'Nisbat',
+
+    'crop_x' => 'Chapdan (px)',
+
+    'crop_y' => 'Yuqoridan (px)',
+
+    'length' => 'Uzunlik',
+
+    'include_uppercase' => 'Bosh harflar (A–Z)',
+
+    'include_lowercase' => 'Kichik harflar (a–z)',
+
+    'include_numbers' => 'Raqamlar (0–9)',
+
+    'include_symbols' => 'Belgilar (!@#)',
+
+    'exclude_similar' => 'O‘xshash belgilarsiz (l, 1, O, 0)',
+
+    'lorem_unit' => 'Yaratish',
+
+    'start_with_lorem' => '"Lorem ipsum" bilan boshlash',
+
+    'html_tags' => 'HTML teglar',
+
+    'original' => 'Asl matn',
+
+    'changed' => 'O‘zgartirilgan matn',
+
+    'ignore_case' => 'Harf registrini hisobga olmaslik',
+
+    'ignore_whitespace' => 'Bo‘shliqlarni hisobga olmaslik',
+
+    'pattern' => 'Regulyar ifoda',
+
+    'test_text' => 'Sinov matni',
+
+    'replacement' => 'Almashtirish',
+
+    'flag_g' => 'Barcha moslashuvlar (g)',
+
+    'flag_i' => 'Harf registrini hisobga olmaslik (i)',
+
+    'flag_m' => 'Ko‘p qatorli (m)',
+
+    'flag_s' => 'Nuqta qator uzilishlariga ham mos keladi (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Birliklar',
+
+    'bmi_standard' => 'Toifalar',
+
     'choices' => [
         'ai' => 'Sun’iy intellekt (fotosuratlar)',
         'solid' => 'Bir rangli fon (logotiplar)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'Har urg\'uga 2 ta',
         'triplets' => 'Har urg\'uga 3 ta (triolalar)',
         'sixteenth_notes' => 'Har urg\'uga 4 ta',
+        'percent_of' => 'Sonning foizi',
+        'what_percent' => 'Bir son boshqasining necha foizi ekanligi',
+        'percent_change' => 'Foizli o‘zgarish',
+        'add_percent' => 'Foiz qo‘shish',
+        'subtract_percent' => 'Foizni ayirish (chegirma)',
+        'metric' => 'Metrik (sm, kg)',
+        'imperial' => 'Imperial (fut, funt)',
+        'who' => 'JSST (xalqaro)',
+        'asia_pacific' => 'Osiyo-Tinch okeani',
+        'free' => 'Erkin',
+        'paragraphs' => 'Abzaslar',
+        'sentences' => 'Gaplar',
+        'words' => 'So‘zlar',
     ],
 ];

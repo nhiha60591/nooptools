@@ -55,4 +55,9 @@ return [
         'name' => 'Alat musik',
         'description' => 'Belajar piano: main piano online, cari kunci akor dan tangga nada, latihan membaca not, dan jaga tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Kalkulator sehari-hari',
+        'description' => 'Hitung persentase, diskon, usia tepat, dan indeks massa tubuh (IMT).',
+    ],
 ];

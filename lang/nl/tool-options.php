@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Klikken',
 
+    'aspect' => 'Verhouding',
+
+    'crop_x' => 'Links (px)',
+
+    'crop_y' => 'Boven (px)',
+
+    'length' => 'Lengte',
+
+    'include_uppercase' => 'Hoofdletters (A–Z)',
+
+    'include_lowercase' => 'Kleine letters (a–z)',
+
+    'include_numbers' => 'Cijfers (0–9)',
+
+    'include_symbols' => 'Symbolen (!@#)',
+
+    'exclude_similar' => 'Geen op elkaar lijkende tekens (l, 1, O, 0)',
+
+    'lorem_unit' => 'Genereer',
+
+    'start_with_lorem' => 'Beginnen met "Lorem ipsum"',
+
+    'html_tags' => 'HTML-tags',
+
+    'original' => 'Originele tekst',
+
+    'changed' => 'Gewijzigde tekst',
+
+    'ignore_case' => 'Hoofdletters negeren',
+
+    'ignore_whitespace' => 'Spaties negeren',
+
+    'pattern' => 'Reguliere expressie',
+
+    'test_text' => 'Testtekst',
+
+    'replacement' => 'Vervangen door',
+
+    'flag_g' => 'Alle overeenkomsten (g)',
+
+    'flag_i' => 'Hoofdlettergevoeligheid negeren (i)',
+
+    'flag_m' => 'Meerdere regels (m)',
+
+    'flag_s' => 'Punt komt overeen met regeleinden (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Eenheden',
+
+    'bmi_standard' => 'Categorieën',
+
     'choices' => [
         'ai' => 'AI (foto’s)',
         'solid' => 'Effen achtergrond (logo’s)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 per tel',
         'triplets' => '3 per tel (triolen)',
         'sixteenth_notes' => '4 per tel',
+        'percent_of' => 'Percentage van een getal',
+        'what_percent' => 'Hoeveel procent een getal is van een ander getal',
+        'percent_change' => 'Procentuele verandering',
+        'add_percent' => 'Een percentage optellen',
+        'subtract_percent' => 'Een percentage aftrekken (korting)',
+        'metric' => 'Metrisch (cm, kg)',
+        'imperial' => 'Imperiaal (ft, lb)',
+        'who' => 'WHO (internationaal)',
+        'asia_pacific' => 'Azië-Pacific',
+        'free' => 'Vrij',
+        'paragraphs' => 'Alinea\'s',
+        'sentences' => 'Zinnen',
+        'words' => 'Woorden',
     ],
 ];

@@ -55,4 +55,9 @@ return [
         'name' => 'Hudební nástroje',
         'description' => 'Naučte se hrát na klavír: hrajte online, najděte akordy a stupnice, trénujte čtení not a udržujte tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Každodenní kalkulačky',
+        'description' => 'Spočítejte procenta, slevy, přesný věk a index tělesné hmotnosti (BMI).',
+    ],
 ];

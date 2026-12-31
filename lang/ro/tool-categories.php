@@ -55,4 +55,9 @@ return [
         'name' => 'Instrumente muzicale',
         'description' => 'Învață pianul: cântă online, găsește acorduri și game, exersează citirea notelor și păstrează ritmul.',
     ],
+
+    'everyday' => [
+        'name' => 'Calculatoare de zi cu zi',
+        'description' => 'Calculează procente, reduceri, vârsta exactă și indicele de masă corporală.',
+    ],
 ];

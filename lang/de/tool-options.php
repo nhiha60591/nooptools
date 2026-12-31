@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Klicks',
 
+    'aspect' => 'Seitenverhältnis',
+
+    'crop_x' => 'Links (px)',
+
+    'crop_y' => 'Oben (px)',
+
+    'length' => 'Länge',
+
+    'include_uppercase' => 'Großbuchstaben (A–Z)',
+
+    'include_lowercase' => 'Kleinbuchstaben (a–z)',
+
+    'include_numbers' => 'Zahlen (0–9)',
+
+    'include_symbols' => 'Sonderzeichen (!@#)',
+
+    'exclude_similar' => 'Ähnlich aussehende Zeichen vermeiden (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generieren',
+
+    'start_with_lorem' => 'Mit „Lorem ipsum“ beginnen',
+
+    'html_tags' => 'HTML-Tags',
+
+    'original' => 'Originaltext',
+
+    'changed' => 'Geänderter Text',
+
+    'ignore_case' => 'Groß-/Kleinschreibung ignorieren',
+
+    'ignore_whitespace' => 'Leerzeichen ignorieren',
+
+    'pattern' => 'Regulärer Ausdruck',
+
+    'test_text' => 'Testtext',
+
+    'replacement' => 'Ersetzen durch',
+
+    'flag_g' => 'Alle Treffer (g)',
+
+    'flag_i' => 'Groß-/Kleinschreibung ignorieren (i)',
+
+    'flag_m' => 'Mehrzeilig (m)',
+
+    'flag_s' => 'Punkt trifft auch Zeilenumbrüche (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Einheiten',
+
+    'bmi_standard' => 'Kategorien',
+
     'choices' => [
         'ai' => 'KI (Fotos)',
         'solid' => 'Einfarbiger Hintergrund (Logos)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 pro Schlag',
         'triplets' => '3 pro Schlag (Triolen)',
         'sixteenth_notes' => '4 pro Schlag',
+        'percent_of' => 'Prozentwert einer Zahl',
+        'what_percent' => 'Wie viel Prozent eine Zahl von einer anderen ist',
+        'percent_change' => 'Prozentuale Veränderung',
+        'add_percent' => 'Prozent aufschlagen',
+        'subtract_percent' => 'Prozent abziehen (Rabatt)',
+        'metric' => 'Metrisch (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'WHO (international)',
+        'asia_pacific' => 'Asien-Pazifik',
+        'free' => 'Frei',
+        'paragraphs' => 'Absätze',
+        'sentences' => 'Sätze',
+        'words' => 'Wörter',
     ],
 ];

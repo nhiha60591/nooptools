@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Klepání tempa',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Procentní kalkulačka',
+        'title' => 'Procentní kalkulačka - procento z čísla, zvýšení a sleva',
+        'description' => 'Spočítejte procento z čísla, kolik procent jedno číslo tvoří z druhého, procentuální změnu nebo cenu po slevě či zvýšení.',
+        'faq' => [
+            [
+                'question' => 'Jak spočítám procento z čísla?',
+                'answer' => 'Vynásobte číslo procentem a vydělte 100. 20 % ze 150 je 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Jak spočítám procentuální nárůst?',
+                'answer' => 'Odečtěte staré číslo od nového, vydělte starým číslem a vynásobte 100. Z 80 na 100 je (100 − 80) ÷ 80 × 100 = 25 %.',
+            ],
+            [
+                'question' => 'Proč se po zvýšení o 20 % a následném snížení o 20 % nevrátím na původní hodnotu?',
+                'answer' => 'Každé procento se počítá z jiného čísla. 100 plus 20 % je 120 a 20 % ze 120 je 24, takže skončíte na 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Procento',
+            'number' => 'Číslo',
+            'part' => 'Část',
+            'whole' => 'Celek',
+            'from_value' => 'Původní číslo',
+            'to_value' => 'Nové číslo',
+        ],
+        'labels' => [
+            'result' => 'Výsledek',
+            'remaining' => 'Zbytek',
+            'increase' => 'Zvýšení',
+            'decrease' => 'Snížení',
+            'difference' => 'Rozdíl',
+            'added' => 'Přičteno',
+            'saved' => 'Odečteno',
+            'percent' => 'Procento',
+            'number' => 'Číslo',
+            'part' => 'Část',
+            'whole' => 'Celek',
+            'from_value' => 'Původní číslo',
+            'to_value' => 'Nové číslo',
+            'formula' => 'Vzorec',
+            'whole_required' => 'Celek nesmí být 0',
+            'from_required' => 'Původní číslo nesmí být 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Kalkulačka věku',
+        'title' => 'Kalkulačka věku - přesný věk v letech, měsících a dnech',
+        'description' => 'Zjistěte svůj přesný věk v letech, měsících a dnech podle data narození, včetně celkového počtu prožitých dnů a času do dalších narozenin.',
+        'faq' => [
+            [
+                'question' => 'Jak se věk počítá?',
+                'answer' => 'Nejprve se spočítají celé roky od data narození, poté celé měsíce a nakonec zbývající dny. Zohledňují se přestupné roky i různá délka měsíců.',
+            ],
+            [
+                'question' => 'Mohu zjistit svůj věk k jinému datu?',
+                'answer' => 'Ano. Změňte druhé datum na libovolný den po datu narození, v minulosti i budoucnosti.',
+            ],
+            [
+                'question' => 'Co když jsem se narodil(a) 29. února?',
+                'answer' => 'V letech bez 29. února tato kalkulačka počítá vaše narozeniny 28. února.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Datum narození',
+            'on_date' => 'Věk k tomuto datu',
+        ],
+        'labels' => [
+            'age' => 'Věk',
+            'next_birthday' => 'Čas do příštích narozenin',
+            'born_on' => 'Datum narození',
+            'total_months' => 'Celkem měsíců',
+            'total_weeks' => 'Celkem týdnů',
+            'total_days' => 'Celkem dní',
+            'total_hours' => 'Celkem hodin',
+            'next_age' => 'Věk při příštích narozeninách',
+            'date_required' => 'Zadejte obě data',
+            'birth_after' => 'Datum narození musí být před druhým datem',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Kalkulačka BMI',
+        'title' => 'Kalkulačka BMI - index tělesné hmotnosti v kg nebo lb',
+        'description' => 'Spočítejte si index tělesné hmotnosti (BMI) z výšky a váhy, zjistěte jeho kategorii a zdravé rozmezí váhy pro vaši výšku.',
+        'faq' => [
+            [
+                'question' => 'Jak se BMI počítá?',
+                'answer' => 'BMI je vaše hmotnost v kilogramech vydělená druhou mocninou výšky v metrech. Při 65 kg a 1,70 m je to 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Jaké kategorie mám zvolit?',
+                'answer' => 'Kategorie WHO se používají mezinárodně. V asijsko-pacifických začíná nadváha už na 23 a obezita na 25, protože zdravotní rizika se u mnoha asijských populací objevují při nižším BMI.',
+            ],
+            [
+                'question' => 'Je BMI přesné pro každého?',
+                'answer' => 'Ne. Nerozliší svaly od tuku, a proto může být zavádějící u sportovců a starších lidí. Není určeno pro těhotné a u dětí je třeba používat grafy podle věku a pohlaví. Vaše zdraví správně posoudí lékař.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Výška (cm)',
+            'weight_kg' => 'Hmotnost (kg)',
+            'height_ft' => 'Výška (stopy)',
+            'height_in' => 'Výška (palce)',
+            'weight_lb' => 'Hmotnost (libry)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Zdravé rozmezí váhy',
+            'for_your_height' => 'pro vaši výšku',
+            'underweight' => 'Podváha',
+            'healthy' => 'Zdravá váha',
+            'overweight' => 'Nadváha',
+            'obese' => 'Obezita',
+            'size_required' => 'Zadejte svou výšku a váhu',
+            'height_unlikely' => 'Zkontrolujte výšku. Měla by být mezi 50 a 300 cm',
+            'note' => 'Pouze pro dospělé. BMI je orientační ukazatel, nikoli diagnóza.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Oříznutí obrázků',
+        'title' => 'Oříznutí obrázků online - bezplatný ořez fotek',
+        'description' => 'Oříznete obrázek JPG, PNG nebo WebP tažením rámečku, s pevnými poměry stran jako čtverec, 16:9 a 4:5 nebo přesnou velikostí v pixelech. Funguje ve vašem prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Jak oříznout na přesnou velikost?',
+                'answer' => 'Zadejte šířku a výšku v pixelech a poté přetáhněte rámeček na část, kterou chcete zachovat.',
+            ],
+            [
+                'question' => 'Snižuje oříznutí kvalitu?',
+                'answer' => 'Zachovaná část se nezmenšuje ani nezvětšuje. PNG zůstává bezeztrátové, zatímco JPG nebo WebP se znovu uloží ve vysoké kvalitě.',
+            ],
+            [
+                'question' => 'Nahrává se můj obrázek?',
+                'answer' => 'Ne. Obrázek se ořízne ve vašem prohlížeči a nikdy neopustí vaše zařízení.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Oblast oříznutí: přetáhněte ji nebo ji posouvejte šipkami',
+            'unsupported' => 'Váš prohlížeč tento obrázek nedokáže otevřít. Zkuste soubor PNG, JPG, GIF nebo WebP',
+            'original_size' => 'původně :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generátor hesel',
+        'title' => 'Generátor silných hesel – náhodná a bezpečná',
+        'description' => 'Generujte silná náhodná hesla. Zvolte délku a to, zda použít velká písmena, malá písmena, číslice a symboly. Vytvořeno ve vašem prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Jak dlouhé by heslo mělo být?',
+                'answer' => 'Použijte alespoň 12 znaků a u důležitých účtů 16 nebo více. Větší délka přidá hesle víc síly než další symboly.',
+            ],
+            [
+                'question' => 'Jsou tato hesla bezpečná?',
+                'answer' => 'Ano. Vznikají v kryptografickém generátoru náhodných čísel ve vašem prohlížeči a nikam se neodesílají ani neukládají. Heslo, které použijete, si uložte do správce hesel.',
+            ],
+            [
+                'question' => 'Co jsou podobné znaky?',
+                'answer' => 'Znaky, které se snadno zaměňují: I, l a 1 a také O, o a 0. Vynechejte je, pokud bude někdo heslo číst nebo opisovat ručně.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Zapněte alespoň jeden druh znaků',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generátor Lorem Ipsum',
+        'title' => 'Generátor Lorem Ipsum – zástupný text',
+        'description' => 'Generujte zástupný text lorem ipsum po odstavcích, větách nebo slovech, jako prostý text nebo se značkami HTML odstavců.',
+        'faq' => [
+            [
+                'question' => 'Co je lorem ipsum?',
+                'answer' => 'Pomíchaná latina, kterou se vyplňuje návrh stránky, než je hotový skutečný text. Vychází z díla Cicerona z roku 45 př. n. l.',
+            ],
+            [
+                'question' => 'Proč nepoužít skutečný text?',
+                'answer' => 'Čitelný text přitahuje pozornost svým významem. Zástupný text umožňuje posoudit rozvržení, písma a mezery.',
+            ],
+            [
+                'question' => 'Dostanu ho jako HTML?',
+                'answer' => 'Ano. Zapněte možnost HTML značky a každý odstavec se obalí značkami <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Porovnání textů',
+        'title' => 'Porovnání textů – rozdíly mezi dvěma texty online',
+        'description' => 'Porovnejte dva texty a zjistěte, co bylo přidáno, odebráno nebo změněno, po řádcích i po slovech. Text zůstává ve vašem prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Co znamenají barvy?',
+                'answer' => 'Červené řádky jsou pouze v původním textu a zelené řádky jen v upraveném textu. Slova, která se uvnitř řádku liší, jsou zvýrazněna výrazněji.',
+            ],
+            [
+                'question' => 'Můžu ignorovat mezery nebo velká písmena?',
+                'answer' => 'Ano. Zapněte Ignorovat mezery nebo Ignorovat velikost písmen a řádky, které se liší jen tímto způsobem, se budou považovat za shodné.',
+            ],
+            [
+                'question' => 'Co mi dá tlačítko Kopírovat?',
+                'answer' => 'Unifikovaný diff, tedy formát používaný v Gitu a nástrojích pro záplaty, s − u odebraných řádků a + u přidaných.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Sem vložte první verzi',
+            'placeholder_changed' => 'Sem vložte druhou verzi',
+            'empty' => 'Vložte dvě verze textu a zobrazí se rozdíly.',
+            'identical' => 'Texty jsou stejné',
+            'added' => 'Přidané řádky: :count',
+            'removed' => 'Odebrané řádky: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Tester regulárních výrazů',
+        'title' => 'Tester regulárních výrazů – vyzkoušejte regexy online',
+        'description' => 'Otestujte regulární výraz na svém textu. Uvidíte všechny shody zvýrazněné s jejich pozicí a skupinami a také náhled nahrazení.',
+        'faq' => [
+            [
+                'question' => 'Jakou syntaxi regulárních výrazů nástroj používá?',
+                'answer' => 'JavaScript, tak jak ho spouští váš prohlížeč. Většina vzorů funguje stejně v PHP, Pythonu i Javě, ale některé funkce se liší, například lookbehind a pojmenované skupiny.',
+            ],
+            [
+                'question' => 'Jak použiji skupiny v náhradě?',
+                'answer' => 'Napište $1 pro první skupinu, $2 pro druhou, $<name> pro pojmenovanou skupinu a $& pro celou shodu.',
+            ],
+            [
+                'question' => 'Proč se zobrazí, že vzor trvá příliš dlouho?',
+                'answer' => 'Vnořená opakování, například (a+)+, mohou způsobit, že se engine pokusí vyzkoušet obrovské množství kombinací. Test se po 2 sekundách zastaví, aby se stránka nezasekla.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'např. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Vložte text, který chcete prohledat',
+            'placeholder_replacement' => 'např. $1',
+            'hint_pattern' => 'Bez lomítek okolo. Příznaky nastavte výše.',
+            'hint_replacement' => 'Volitelné. Vyplňte, pokud chcete vidět text po nahrazení.',
+            'empty' => 'Zadejte vzor, aby se zobrazily jeho shody.',
+            'match_count' => 'Shody: :count',
+            'replaced' => 'Po nahrazení',
+            'too_slow' => 'Tento vzor trvá příliš dlouho. Zjednodušte ho, například odstraněním vnořených opakování.',
+        ],
+    ],
 ];

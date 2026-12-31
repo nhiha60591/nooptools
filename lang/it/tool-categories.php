@@ -55,4 +55,9 @@ return [
         'name' => 'Strumenti musicali',
         'description' => 'Impara il pianoforte: suona online, trova accordi e scale, esercitati a leggere le note e tieni il tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Calcolatori di uso quotidiano',
+        'description' => 'Calcola percentuali, sconti, età esatta e indice di massa corporea.',
+    ],
 ];

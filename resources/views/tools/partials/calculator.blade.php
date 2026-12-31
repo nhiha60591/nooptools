@@ -40,6 +40,9 @@
                 <div @if ($condition) x-show="{{ $condition }}" x-cloak @endif>
                     <label for="field-{{ $key }}" class="mb-1.5 block text-sm font-medium text-zinc-700 dark:text-zinc-300">{{ $tool->fieldLabel($key) }}</label>
                     <div class="relative">
+                        @if (($field['type'] ?? 'number') === 'date')
+                            <input id="field-{{ $key }}" type="date" x-model="values.{{ $key }}" min="1000-01-01" max="9999-12-31" class="{{ $controlClasses }} py-2.5 text-lg font-semibold" />
+                        @else
                         <input
                             id="field-{{ $key }}"
                             type="number"
@@ -50,6 +53,7 @@
                             step="{{ $field['step'] ?? 0.01 }}"
                             @class([$controlClasses, 'py-2.5 text-lg font-semibold', 'pe-9' => ($field['unit'] ?? 'money') === 'percent'])
                         />
+                        @endif
                         @if (($field['unit'] ?? 'money') === 'percent')
                             <span class="pointer-events-none absolute end-3 top-1/2 -translate-y-1/2 text-sm font-medium text-zinc-400" aria-hidden="true">%</span>
                         @endif

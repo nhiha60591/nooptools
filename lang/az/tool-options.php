@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Klik sayı',
 
+    'aspect' => 'Nisbət',
+
+    'crop_x' => 'Sol (px)',
+
+    'crop_y' => 'Yuxarı (px)',
+
+    'length' => 'Uzunluq',
+
+    'include_uppercase' => 'Böyük hərflər (A–Z)',
+
+    'include_lowercase' => 'Kiçik hərflər (a–z)',
+
+    'include_numbers' => 'Rəqəmlər (0–9)',
+
+    'include_symbols' => 'Simvollar (!@#)',
+
+    'exclude_similar' => 'Bənzər simvollar olmasın (l, 1, O, 0)',
+
+    'lorem_unit' => 'Yarat',
+
+    'start_with_lorem' => '"Lorem ipsum" ilə başla',
+
+    'html_tags' => 'HTML teqləri',
+
+    'original' => 'Orijinal mətn',
+
+    'changed' => 'Dəyişdirilmiş mətn',
+
+    'ignore_case' => 'Hərf registrini nəzərə alma',
+
+    'ignore_whitespace' => 'Boşluqları nəzərə alma',
+
+    'pattern' => 'Requlyar ifadə',
+
+    'test_text' => 'Test mətni',
+
+    'replacement' => 'Bununla əvəz et',
+
+    'flag_g' => 'Bütün uyğunluqlar (g)',
+
+    'flag_i' => 'Hərf registrini nəzərə alma (i)',
+
+    'flag_m' => 'Çoxsətirli (m)',
+
+    'flag_s' => 'Nöqtə sətir keçidlərinə də uyğun gəlir (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Vahidlər',
+
+    'bmi_standard' => 'Kateqoriyalar',
+
     'choices' => [
         'ai' => 'Süni intellekt (fotolar)',
         'solid' => 'Birrəngli fon (loqolar)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'Vuruşa 2',
         'triplets' => 'Vuruşa 3 (triolalar)',
         'sixteenth_notes' => 'Vuruşa 4',
+        'percent_of' => 'Ədədin faizi',
+        'what_percent' => 'Bir ədədin digərinin neçə faizi olduğu',
+        'percent_change' => 'Faiz dəyişikliyi',
+        'add_percent' => 'Faiz əlavə et',
+        'subtract_percent' => 'Faiz çıx (endirim)',
+        'metric' => 'Metrik (sm, kq)',
+        'imperial' => 'İmperial (ft, lb)',
+        'who' => 'ÜST (beynəlxalq)',
+        'asia_pacific' => 'Asiya-Sakit okean',
+        'free' => 'Sərbəst',
+        'paragraphs' => 'Abzaslar',
+        'sentences' => 'Cümlələr',
+        'words' => 'Sözlər',
     ],
 ];

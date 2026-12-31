@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'کلیک‌ها',
 
+    'aspect' => 'نسبت',
+
+    'crop_x' => 'چپ (px)',
+
+    'crop_y' => 'بالا (px)',
+
+    'length' => 'طول',
+
+    'include_uppercase' => 'حروف بزرگ (A–Z)',
+
+    'include_lowercase' => 'حروف کوچک (a–z)',
+
+    'include_numbers' => 'اعداد (0–9)',
+
+    'include_symbols' => 'نمادها (!@#)',
+
+    'exclude_similar' => 'بدون نویسه‌های مشابه (l, 1, O, 0)',
+
+    'lorem_unit' => 'تولید',
+
+    'start_with_lorem' => 'شروع با «Lorem ipsum»',
+
+    'html_tags' => 'تگ‌های HTML',
+
+    'original' => 'متن اصلی',
+
+    'changed' => 'متن تغییر‌یافته',
+
+    'ignore_case' => 'نادیده گرفتن حروف بزرگ و کوچک',
+
+    'ignore_whitespace' => 'نادیده گرفتن فاصله‌ها',
+
+    'pattern' => 'عبارت باقاعده',
+
+    'test_text' => 'متن آزمایشی',
+
+    'replacement' => 'جایگزینی با',
+
+    'flag_g' => 'همه تطابق‌ها (g)',
+
+    'flag_i' => 'نادیده گرفتن حروف بزرگ و کوچک (i)',
+
+    'flag_m' => 'چندخطی (m)',
+
+    'flag_s' => 'نقطه با شکست خط هم تطابق دارد (s)',
+
+    'flag_u' => 'یونیکد (u)',
+
+    'units' => 'واحدها',
+
+    'bmi_standard' => 'دسته‌بندی‌ها',
+
     'choices' => [
         'ai' => 'هوش مصنوعی (عکس‌ها)',
         'solid' => 'پس‌زمینه تک‌رنگ (لوگوها)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '۲ نت در هر ضرب',
         'triplets' => '۳ نت در هر ضرب (سه‌لا)',
         'sixteenth_notes' => '۴ نت در هر ضرب',
+        'percent_of' => 'درصدی از یک عدد',
+        'what_percent' => 'یک عدد چند درصد عدد دیگر است',
+        'percent_change' => 'درصد تغییر',
+        'add_percent' => 'افزودن درصد',
+        'subtract_percent' => 'کم کردن درصد (تخفیف)',
+        'metric' => 'متریک (cm, kg)',
+        'imperial' => 'امپریال (ft, lb)',
+        'who' => 'WHO (بین‌المللی)',
+        'asia_pacific' => 'آسیا-اقیانوسیه',
+        'free' => 'آزاد',
+        'paragraphs' => 'پاراگراف‌ها',
+        'sentences' => 'جمله‌ها',
+        'words' => 'کلمه‌ها',
     ],
 ];

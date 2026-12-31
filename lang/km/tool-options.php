@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ចំនួនចុច',
 
+    'aspect' => 'សមាមាត្រ',
+
+    'crop_x' => 'ឆ្វេង (px)',
+
+    'crop_y' => 'ខាងលើ (px)',
+
+    'length' => 'ប្រវែង',
+
+    'include_uppercase' => 'អក្សរធំ (A–Z)',
+
+    'include_lowercase' => 'អក្សរតូច (a–z)',
+
+    'include_numbers' => 'លេខ (0–9)',
+
+    'include_symbols' => 'និមិត្តសញ្ញា (!@#)',
+
+    'exclude_similar' => 'គ្មានតួអក្សរស្រដៀងគ្នា (l, 1, O, 0)',
+
+    'lorem_unit' => 'បង្កើត',
+
+    'start_with_lorem' => 'ចាប់ផ្តើមដោយ "Lorem ipsum"',
+
+    'html_tags' => 'ស្លាក HTML',
+
+    'original' => 'អត្ថបទដើម',
+
+    'changed' => 'អត្ថបទដែលបានកែ',
+
+    'ignore_case' => 'មិនគិតអក្សរតូចធំ',
+
+    'ignore_whitespace' => 'មិនគិតចន្លោះ',
+
+    'pattern' => 'កន្សោមធម្មតា (Regular expression)',
+
+    'test_text' => 'អត្ថបទសាកល្បង',
+
+    'replacement' => 'ជំនួសដោយ',
+
+    'flag_g' => 'ការត្រូវគ្នាទាំងអស់ (g)',
+
+    'flag_i' => 'មិនគិតអក្សរតូចធំ (i)',
+
+    'flag_m' => 'ច្រើនជួរ (m)',
+
+    'flag_s' => 'ចំណុចត្រូវនឹងការចុះបន្ទាត់ (s)',
+
+    'flag_u' => 'យូនីកូដ (u)',
+
+    'units' => 'ឯកតា',
+
+    'bmi_standard' => 'ប្រភេទ',
+
     'choices' => [
         'ai' => 'AI (រូបថត)',
         'solid' => 'ផ្ទៃខាងក្រោយពណ៌តែមួយ (ឡូហ្គោ)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '២ ក្នុងមួយចង្វាក់',
         'triplets' => '៣ ក្នុងមួយចង្វាក់ (triplets)',
         'sixteenth_notes' => '៤ ក្នុងមួយចង្វាក់',
+        'percent_of' => 'ភាគរយនៃចំនួនមួយ',
+        'what_percent' => 'ចំនួនមួយជាប៉ុន្មានភាគរយនៃចំនួនមួយទៀត',
+        'percent_change' => 'ការផ្លាស់ប្តូរជាភាគរយ',
+        'add_percent' => 'បូកភាគរយ',
+        'subtract_percent' => 'ដកភាគរយ (បញ្ចុះតម្លៃ)',
+        'metric' => 'ម៉ែត្រ (cm, kg)',
+        'imperial' => 'អ៊ីមពេរៀល (ft, lb)',
+        'who' => 'WHO (អន្តរជាតិ)',
+        'asia_pacific' => 'អាស៊ី-ប៉ាស៊ីហ្វិក',
+        'free' => 'ឥតគិតថ្លៃ',
+        'paragraphs' => 'កថាខណ្ឌ',
+        'sentences' => 'ប្រយោគ',
+        'words' => 'ពាក្យ',
     ],
 ];

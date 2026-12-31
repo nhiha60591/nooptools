@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tẹ láti mọ ìyára orin (Tap tempo)',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Ìdá Ọgọ́rùn-ún',
+        'title' => 'Ẹ̀rọ Ìṣirò Ìdá Ọgọ́rùn-ún - Ìdá Nínú Nọ́mbà, Ìlọsókè àti Ẹ̀dínwó',
+        'description' => 'Ṣírò ìdá ọgọ́rùn-ún nọ́mbà kan, ìdá mélòó ni nọ́mbà kan jẹ́ nínú òmíràn, ìyípadà ìdá ọgọ́rùn-ún, tàbí iye owó lẹ́yìn ẹ̀dínwó tàbí ìlọsókè.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè ṣírò ìdá ọgọ́rùn-ún nọ́mbà kan?',
+                'answer' => 'Sọ nọ́mbà náà di púpọ̀ pẹ̀lú ìdá ọgọ́rùn-ún náà, lẹ́yìn náà pín in sí 100. 20% ti 150 jẹ́ 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè ṣírò ìlọsókè ìdá ọgọ́rùn-ún?',
+                'answer' => 'Yọ nọ́mbà àtijọ́ kúrò nínú tuntun, pín in sí nọ́mbà àtijọ́, lẹ́yìn náà sọ ọ́ di púpọ̀ pẹ̀lú 100. Láti 80 sí 100 jẹ́ (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Kí ló dé tí ìlọsókè 20% tí ìdínkù 20% tẹ̀lé kò fi padà sí ibi tí a ti bẹ̀rẹ̀?',
+                'answer' => 'A gba ìdá ọgọ́rùn-ún kọ̀ọ̀kan láti inú nọ́mbà tó yàtọ̀. 100 pẹ̀lú 20% jẹ́ 120, 20% ti 120 sì jẹ́ 24, nítorí náà o parí sí 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Ìdá ọgọ́rùn-ún',
+            'number' => 'Nọ́mbà',
+            'part' => 'Apá',
+            'whole' => 'Odindi',
+            'from_value' => 'Nọ́mbà àtijọ́',
+            'to_value' => 'Nọ́mbà tuntun',
+        ],
+        'labels' => [
+            'result' => 'Èsì',
+            'remaining' => 'Ìyókù',
+            'increase' => 'Ìlọsókè',
+            'decrease' => 'Ìdínkù',
+            'difference' => 'Ìyàtọ̀',
+            'added' => 'Àfikún',
+            'saved' => 'Èyí tí a yọ kúrò',
+            'percent' => 'Ìdá ọgọ́rùn-ún',
+            'number' => 'Nọ́mbà',
+            'part' => 'Apá',
+            'whole' => 'Odindi',
+            'from_value' => 'Nọ́mbà àtijọ́',
+            'to_value' => 'Nọ́mbà tuntun',
+            'formula' => 'Ìgbékalẹ̀ ìṣirò',
+            'whole_required' => 'Odindi kò lè jẹ́ 0',
+            'from_required' => 'Nọ́mbà àtijọ́ kò lè jẹ́ 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Ọjọ́ Orí',
+        'title' => 'Ẹ̀rọ Ìṣirò Ọjọ́ Orí - Ọjọ́ Orí Gangan ní Ọdún, Oṣù àti Ọjọ́',
+        'description' => 'Mọ ọjọ́ orí rẹ gangan ní ọdún, oṣù àti ọjọ́ láti ọjọ́ ìbí rẹ, pẹ̀lú iye ọjọ́ tí o ti gbé àti àkókò tó kù di ọjọ́ ìbí rẹ tó kàn.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò ọjọ́ orí?',
+                'answer' => 'Ó ń ka àwọn ọdún kíkún láti ọjọ́ ìbí, lẹ́yìn náà àwọn oṣù kíkún, àti àwọn ọjọ́ tó ṣẹ́kù. A ṣe àkíyèsí ọdún lèéápù àti ìyàtọ̀ gígùn àwọn oṣù.',
+            ],
+            [
+                'question' => 'Ṣé mo lè mọ ọjọ́ orí mi ní ọjọ́ mìíràn?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yí ọjọ́ kejì padà sí ọjọ́ èyíkéyìí lẹ́yìn ọjọ́ ìbí, ì báà jẹ́ ní àtijọ́ tàbí ọjọ́ iwájú.',
+            ],
+            [
+                'question' => 'Kí ni tí wọ́n bá bí mi ní 29 February?',
+                'answer' => 'Ní àwọn ọdún tí kò ní 29 February, ẹ̀rọ ìṣirò yìí máa ń ka ọjọ́ ìbí rẹ sí 28 February.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Ọjọ́ ìbí',
+            'on_date' => 'Ọjọ́-orí ní ọjọ́ yìí',
+        ],
+        'labels' => [
+            'age' => 'Ọjọ́-orí',
+            'next_birthday' => 'Àkókò tó kù fún ọjọ́ ìbí tó ń bọ̀',
+            'born_on' => 'Wọ́n bí i ní',
+            'total_months' => 'Àpapọ̀ oṣù',
+            'total_weeks' => 'Àpapọ̀ ọ̀sẹ̀',
+            'total_days' => 'Àpapọ̀ ọjọ́',
+            'total_hours' => 'Àpapọ̀ wákàtí',
+            'next_age' => 'Ọjọ́-orí ní ọjọ́ ìbí tó ń bọ̀',
+            'date_required' => 'Fi ọjọ́ méjèèjì sí i',
+            'birth_after' => 'Ọjọ́ ìbí gbọ́dọ̀ ṣáájú ọjọ́ kejì',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò BMI',
+        'title' => 'Ẹ̀rọ Ìṣirò BMI - Atọ́ka Ìwọ̀n Ara ní kg tàbí lb',
+        'description' => 'Ṣírò atọ́ka ìwọ̀n ara rẹ (BMI) láti gíga àti ìwọ̀n rẹ, wo ẹ̀ka rẹ̀ kí o sì mọ ìwọ̀n ìwúwo tó dára fún gíga rẹ.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò BMI?',
+                'answer' => 'BMI ni ìwọ̀n rẹ ní kìlógíráàmù tí a pín sí ìsọdipúpọ̀ gíga rẹ ní mítà. Ní 65 kg àti 1.70 m, ó jẹ́ 65 ÷ (1.70 × 1.70) = 22.5.',
+            ],
+            [
+                'question' => 'Àwọn ẹ̀ka wo ni kí n yàn?',
+                'answer' => 'Àwọn ẹ̀ka WHO ni a ń lò káàkiri àgbáyé. Ti Asia-Pacific bẹ̀rẹ̀ ìwúwo jù ní 23 àti sísanra jọ̀kọ̀tọ̀ ní 25, nítorí ewu ìlera máa ń hàn ní BMI tó kéré jù láàrin ọ̀pọ̀ ará Asia.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ BMI péye fún gbogbo ènìyàn?',
+                'answer' => 'Rárá. Kò lè ya iṣan sọ́tọ̀ kúrò lára ọ̀rá, nítorí náà ó lè ṣini lọ́nà fún àwọn eléré ìdárayá àti àgbàlagbà. Kò wà fún ìgbà oyún, àwọn ọmọdé sì nílò àwọn àwòrán tó bá ọjọ́-orí àti ìbálòpọ̀ wọn mu. Dókítà lè ṣe àyẹ̀wò ìlera rẹ dáadáa.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Gíga (cm)',
+            'weight_kg' => 'Ìwọ̀n (kg)',
+            'height_ft' => 'Gíga (ẹsẹ̀)',
+            'height_in' => 'Gíga (ínṣì)',
+            'weight_lb' => 'Ìwọ̀n (pọ́ùndù)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Ìwọ̀n ìwúwo tó dára',
+            'for_your_height' => 'fún gíga rẹ',
+            'underweight' => 'Ìwúwo tó kéré jù',
+            'healthy' => 'Ìwúwo tó dára',
+            'overweight' => 'Ìwúwo tó pọ̀ jù',
+            'obese' => 'Sísanra jọ̀kọ̀tọ̀',
+            'size_required' => 'Fi gíga àti ìwọ̀n rẹ sí i',
+            'height_unlikely' => 'Ṣàyẹ̀wò gíga náà. Ó yẹ kí ó wà láàrin 50 àti 300 cm',
+            'note' => 'Fún àgbàlagbà nìkan. BMI jẹ́ ìwọ̀n àyẹ̀wò àkọ́kọ́, kì í ṣe ìwádìí àrùn.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Ẹ̀rọ Gígé Àwòrán',
+        'title' => 'Gé Àwòrán Lórí Ayélujára - Ẹ̀rọ Gígé Fọ́tò Ọ̀fẹ́',
+        'description' => 'Gé àwòrán JPG, PNG tàbí WebP nípa fífa àpótí, pẹ̀lú ìwọ̀n àjọṣepọ̀ tó dúró bíi onígun mẹ́rin dọ́gba, 16:9 àti 4:5 tàbí ìwọ̀n pàtó ní pixel. Ó ń ṣiṣẹ́ nínú aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè gé àwòrán sí ìwọ̀n pàtó?',
+                'answer' => 'Tẹ ìbú àti gígùn ní pikseli, lẹ́yìn náà fa àpótí náà lọ sí apá tí o fẹ́ pa mọ́.',
+            ],
+            [
+                'question' => 'Ṣé gígé àwòrán máa ń dín dídára rẹ̀ kù?',
+                'answer' => 'A kò yí ìwọ̀n apá tí o pa mọ́ padà. PNG máa wà láìfi dídára sílẹ̀, nígbà tí a óò tún fi JPG tàbí WebP pamọ́ ní dídára gíga.',
+            ],
+            [
+                'question' => 'Ṣé a gbé àwòrán mi sórí ayélujára?',
+                'answer' => 'Rárá. A gé àwòrán náà nínú aṣàwákiri rẹ, kò sì kúrò lórí ẹ̀rọ rẹ rárá.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Agbègbè gígé: fà á tàbí lo àwọn kọ́kọ́rọ́ ọfà láti gbé e',
+            'unsupported' => 'Aṣàwákiri rẹ kò lè ṣí àwòrán yìí. Gbìyànjú fáìlì PNG, JPG, GIF tàbí WebP',
+            'original_size' => 'ó jẹ́ :size tẹ́lẹ̀',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Olùpèsè Ọ̀rọ̀ìpamọ́',
+        'title' => 'Olùpèsè Ọ̀rọ̀ìpamọ́ Alágbára - Aláìròtẹ́lẹ̀ àti Ààbò',
+        'description' => 'Pèsè àwọn ọ̀rọ̀ìpamọ́ alágbára aláìròtẹ́lẹ̀. Yan gígùn rẹ̀ àti bóyá kí o lo lẹ́tà ńlá, lẹ́tà kékeré, nọ́ńbà àti àmì. A ṣẹ̀dá rẹ̀ nínú aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni ọ̀rọ̀ìpamọ́ ṣe yẹ kí ó gùn tó?',
+                'answer' => 'Lo ó kéré tán ọ̀nà méjìlá, tàbí mẹ́rìndínlógún ju bẹ́ẹ̀ lọ fún àwọn àkọọ́lẹ̀ pàtàkì. Gígùn tí ó pọ̀ sí i máa ń fi agbára kún un ju àmì púpọ̀ lọ.',
+            ],
+            [
+                'question' => 'Ṣé ààbò ni láti lo àwọn ọ̀rọ̀ìpamọ́ wọ̀nyí?',
+                'answer' => 'Bẹ́ẹ̀ni. Wọ́n wá láti inú olùpèsè aláìròtẹ́lẹ̀ onídìpò aṣàwákiri rẹ, a kì í sì í fi wọ́n ránṣẹ́ tàbí tọ́jú wọn. Fi èyí tí o bá lò pamọ́ sínú olùṣàkóso ọ̀rọ̀ìpamọ́.',
+            ],
+            [
+                'question' => 'Kí ni àwọn àmì tó jọra?',
+                'answer' => 'Àwọn àmì tí ó rọrùn láti dàrú: I, l àti 1, àti O, o àti 0. Fi wọ́n sílẹ̀ tí ẹnìkan bá níláti ka ọ̀rọ̀ìpamọ́ náà tàbí tẹ̀ ẹ́ lọ́wọ́.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Tan ó kéré tán irú àmì kan',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Olùpèsè Lorem Ipsum',
+        'title' => 'Olùpèsè Lorem Ipsum - Ọ̀rọ̀ Ìdúró',
+        'description' => 'Pèsè ọ̀rọ̀ ìdúró lorem ipsum ní ìpín ọ̀rọ̀, gbólóhùn tàbí ọ̀rọ̀ kọ̀ọ̀kan, bí ọ̀rọ̀ lásán tàbí pẹ̀lú àmì ìpín ọ̀rọ̀ HTML.',
+        'faq' => [
+            [
+                'question' => 'Kí ni lorem ipsum?',
+                'answer' => 'Èdè Látìn tí a dàrú tí a fi ń kún àwòrán ìṣètò kí ọ̀rọ̀ gidi tó ṣetán. Ó dá lórí iṣẹ́ kan látọwọ́ Cicero ní ọdún 45 kí a tó bí Kristi.',
+            ],
+            [
+                'question' => 'Kí ló dé tí a kò fi lo ọ̀rọ̀ gidi?',
+                'answer' => 'Ọ̀rọ̀ tí a lè kà máa ń fa àfiyèsí sí ìtumọ̀ rẹ̀. Ọ̀rọ̀ ìdúró jẹ́ kí àwọn ènìyàn ṣe ìdájọ́ ìṣètò, àwọn ìrísí lẹ́tà àti àlàfo.',
+            ],
+            [
+                'question' => 'Ṣé mo lè gbà á gẹ́gẹ́ bí HTML?',
+                'answer' => 'Bẹ́ẹ̀ni. Tan àṣàyàn àmì HTML láti fi àmì <p> yí ìpín ọ̀rọ̀ kọ̀ọ̀kan ká.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Olùyẹ̀wò Ìyàtọ̀ Ọ̀rọ̀',
+        'title' => 'Ìyàtọ̀ Ọ̀rọ̀ - Fi Ọ̀rọ̀ Méjì Wéra Lórí Ayélujára',
+        'description' => 'Fi ọ̀rọ̀ méjì wéra kí o rí ohun tí a fi kún, tí a yọ kúrò tàbí tí a yí padà, ní ìlà-ìlà àti ọ̀rọ̀-ọ̀rọ̀. Ọ̀rọ̀ rẹ máa wà nínú aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Kí ni àwọn àwọ̀ náà túmọ̀ sí?',
+                'answer' => 'Àwọn ìlà pupa wà nínú ọ̀rọ̀ àtilẹ̀wá nìkan, àwọn ìlà aláwọ̀ ewé sì wà nínú ọ̀rọ̀ tí a yí padà nìkan. Àwọn ọ̀rọ̀ tó yàtọ̀ nínú ìlà kan ni a tẹnumọ́ jù.',
+            ],
+            [
+                'question' => 'Ṣé mo lè gbójú fo àlàfo tàbí lẹ́tà ńlá?',
+                'answer' => 'Bẹ́ẹ̀ni. Tan Gbójú fo àlàfo tàbí Gbójú fo ìrísí lẹ́tà, àwọn ìlà tó yàtọ̀ ní ọ̀nà yẹn nìkan ni a óò kà sí kannáà.',
+            ],
+            [
+                'question' => 'Kí ni Daakọ máa fún mi?',
+                'answer' => 'Ìyàtọ̀ onípele kan ṣoṣo, ọ̀nà tí Git àti àwọn irinṣẹ́ àtúnṣe ń lò, pẹ̀lú − fún àwọn ìlà tí a yọ kúrò àti + fún èyí tí a fi kún.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Lẹ̀ àtẹ̀jáde àkọ́kọ́ síbí',
+            'placeholder_changed' => 'Lẹ̀ àtẹ̀jáde kejì síbí',
+            'empty' => 'Lẹ̀ àtẹ̀jáde méjì ti ọ̀rọ̀ kan láti rí àwọn ìyàtọ̀.',
+            'identical' => 'Àwọn ọ̀rọ̀ náà jọra',
+            'added' => 'Àwọn ìlà tí a fi kún: :count',
+            'removed' => 'Àwọn ìlà tí a yọ kúrò: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Olùdánwò Regex',
+        'title' => 'Olùdánwò Regex - Dán Regular Expression Wò Lórí Ayélujára',
+        'description' => 'Dán regular expression wò lórí ọ̀rọ̀ rẹ. Wo gbogbo ibi tí ó bá ṣe déédé pẹ̀lú àmì ìfihàn, ipò rẹ̀ àti àwọn ẹgbẹ́, kí o sì wo àpẹẹrẹ ìrọ́pò.',
+        'faq' => [
+            [
+                'question' => 'Ìlànà regex wo ni ó ń lò?',
+                'answer' => 'JavaScript, bí aṣàwákiri rẹ ṣe ń ṣiṣẹ́ rẹ̀. Ọ̀pọ̀lọpọ̀ àpẹẹrẹ ni ó ń ṣiṣẹ́ bákan náà nínú PHP, Python àti Java, ṣùgbọ́n àwọn ẹ̀yà kan yàtọ̀, bíi lookbehind àti àwọn ẹgbẹ́ onírúkọ.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè lo àwọn ẹgbẹ́ nínú ìrọ́pò?',
+                'answer' => 'Kọ $1 fún ẹgbẹ́ àkọ́kọ́, $2 fún ẹgbẹ́ kejì, $<name> fún ẹgbẹ́ onírúkọ àti $& fún gbogbo ohun tí ó bá ṣe déédé.',
+            ],
+            [
+                'question' => 'Kí ló dé tí ó fi sọ pé àpẹẹrẹ mi gba àkókò jù?',
+                'answer' => 'Àwọn ìtúnṣe tí ó wà nínú ara wọn bíi (a+)+ lè mú kí ẹ́ńjìnì gbìyànjú ọ̀pọ̀ ìpọ̀ pọ̀. Ìdánwò náà dáwọ́ dúró lẹ́yìn ìṣẹ́jú-àáyá 2 kí ojú-ìwé má baà dúró gbọnrangandan.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'àpẹẹrẹ: (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Lẹ ọ̀rọ̀ tí o fẹ́ wá mọ́ ibí',
+            'placeholder_replacement' => 'àpẹẹrẹ: $1',
+            'hint_pattern' => 'Láìsí àmì slash yí i ká. Ṣètò àwọn flag lókè.',
+            'hint_replacement' => 'Àṣàyàn. Kọ ọ́ sí i láti wo ọ̀rọ̀ náà lẹ́yìn ìrọ́pò.',
+            'empty' => 'Tẹ àpẹẹrẹ kan sí i láti wo àwọn ohun tí ó bá a mu.',
+            'match_count' => 'Àwọn tí ó bá a mu: :count',
+            'replaced' => 'Lẹ́yìn ìrọ́pò',
+            'too_slow' => 'Àpẹẹrẹ yìí gba àkókò jù. Ṣe é ní ṣókí, fún àpẹẹrẹ nípa yíyọ àwọn ìtúnṣe tí ó wà nínú ara wọn kúrò.',
+        ],
+    ],
 ];

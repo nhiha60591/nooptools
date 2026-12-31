@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tap tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Calcolatore di percentuali',
+        'title' => 'Calcolatore di percentuali - Percentuale di un numero, aumento e sconto',
+        'description' => 'Calcola la percentuale di un numero, quale percentuale è un numero rispetto a un altro, una variazione percentuale o un prezzo dopo uno sconto o un aumento.',
+        'faq' => [
+            [
+                'question' => 'Come si calcola la percentuale di un numero?',
+                'answer' => 'Moltiplica il numero per la percentuale e dividi per 100. Il 20% di 150 è 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Come si calcola un aumento percentuale?',
+                'answer' => 'Sottrai il vecchio numero dal nuovo, dividi per il vecchio numero e moltiplica per 100. Da 80 a 100 è (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Perché un aumento del 20% seguito da una diminuzione del 20% non riporta al valore di partenza?',
+                'answer' => 'Ogni percentuale viene calcolata su un numero diverso. 100 più il 20% fa 120, e il 20% di 120 è 24, quindi si arriva a 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Percentuale',
+            'number' => 'Numero',
+            'part' => 'Parte',
+            'whole' => 'Totale',
+            'from_value' => 'Numero iniziale',
+            'to_value' => 'Numero finale',
+        ],
+        'labels' => [
+            'result' => 'Risultato',
+            'remaining' => 'Resto',
+            'increase' => 'Aumento',
+            'decrease' => 'Diminuzione',
+            'difference' => 'Differenza',
+            'added' => 'Aggiunto',
+            'saved' => 'Sottratto',
+            'percent' => 'Percentuale',
+            'number' => 'Numero',
+            'part' => 'Parte',
+            'whole' => 'Totale',
+            'from_value' => 'Numero iniziale',
+            'to_value' => 'Numero finale',
+            'formula' => 'Formula',
+            'whole_required' => 'Il totale non può essere 0',
+            'from_required' => 'Il numero iniziale non può essere 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Calcolatore di età',
+        'title' => 'Calcolatore di età - Età esatta in anni, mesi e giorni',
+        'description' => 'Scopri la tua età esatta in anni, mesi e giorni a partire dalla data di nascita, insieme ai giorni totali vissuti e al tempo che manca al prossimo compleanno.',
+        'faq' => [
+            [
+                'question' => 'Come viene calcolata l\'età?',
+                'answer' => 'Il calcolatore conta gli anni interi trascorsi dalla data di nascita, poi i mesi interi e infine i giorni rimanenti. Si tiene conto degli anni bisestili e della diversa durata dei mesi.',
+            ],
+            [
+                'question' => 'Posso calcolare la mia età in un\'altra data?',
+                'answer' => 'Sì. Modifica la seconda data con un qualsiasi giorno successivo alla data di nascita, nel passato o nel futuro.',
+            ],
+            [
+                'question' => 'E se sono nato il 29 febbraio?',
+                'answer' => 'Negli anni senza il 29 febbraio, questo calcolatore considera il tuo compleanno il 28 febbraio.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Data di nascita',
+            'on_date' => 'Età alla data',
+        ],
+        'labels' => [
+            'age' => 'Età',
+            'next_birthday' => 'Tempo al prossimo compleanno',
+            'born_on' => 'Nato il',
+            'total_months' => 'Mesi totali',
+            'total_weeks' => 'Settimane totali',
+            'total_days' => 'Giorni totali',
+            'total_hours' => 'Ore totali',
+            'next_age' => 'Età al prossimo compleanno',
+            'date_required' => 'Inserisci entrambe le date',
+            'birth_after' => 'La data di nascita deve essere precedente all\'altra data',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Calcolatore BMI',
+        'title' => 'Calcolatore BMI - Indice di massa corporea in kg o lb',
+        'description' => 'Calcola il tuo indice di massa corporea (BMI) da altezza e peso, scopri la tua categoria e trova l\'intervallo di peso sano per la tua altezza.',
+        'faq' => [
+            [
+                'question' => 'Come si calcola il BMI?',
+                'answer' => 'Il BMI è il tuo peso in chilogrammi diviso per il quadrato della tua altezza in metri. Con 65 kg e 1,70 m è 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Quali categorie devo scegliere?',
+                'answer' => 'Le categorie dell\'OMS sono usate a livello internazionale. Quelle Asia-Pacifico fissano il sovrappeso a 23 e l\'obesità a 25, perché in molte popolazioni asiatiche i rischi per la salute compaiono con un BMI più basso.',
+            ],
+            [
+                'question' => 'Il BMI è preciso per tutti?',
+                'answer' => 'No. Non distingue la massa muscolare da quella grassa, quindi può essere fuorviante per gli sportivi e per gli anziani. Non è adatto in gravidanza e per i bambini servono curve di crescita in base a età e sesso. Solo un medico può valutare correttamente la tua salute.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Altezza (cm)',
+            'weight_kg' => 'Peso (kg)',
+            'height_ft' => 'Altezza (piedi)',
+            'height_in' => 'Altezza (pollici)',
+            'weight_lb' => 'Peso (libbre)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Intervallo di peso sano',
+            'for_your_height' => 'per la tua altezza',
+            'underweight' => 'Sottopeso',
+            'healthy' => 'Peso nella norma',
+            'overweight' => 'Sovrappeso',
+            'obese' => 'Obesità',
+            'size_required' => 'Inserisci altezza e peso',
+            'height_unlikely' => 'Controlla l\'altezza: deve essere compresa tra 50 e 300 cm',
+            'note' => 'Solo per adulti. Il BMI è un indicatore di screening, non una diagnosi.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Ritaglia immagini',
+        'title' => 'Ritaglia immagini online - Ritaglio foto gratis',
+        'description' => 'Ritaglia un\'immagine JPG, PNG o WebP trascinando un riquadro, con proporzioni fisse come quadrato, 16:9 e 4:5 oppure con una dimensione esatta in pixel. Funziona nel tuo browser.',
+        'faq' => [
+            [
+                'question' => 'Come si ritaglia a una dimensione esatta?',
+                'answer' => 'Inserisci larghezza e altezza in pixel, poi trascina il riquadro sulla parte che vuoi tenere.',
+            ],
+            [
+                'question' => 'Il ritaglio riduce la qualità?',
+                'answer' => 'La parte che mantieni non viene ridimensionata. Un PNG resta senza perdita di qualità, mentre un JPG o un WebP viene salvato di nuovo ad alta qualità.',
+            ],
+            [
+                'question' => 'La mia immagine viene caricata online?',
+                'answer' => 'No. L\'immagine viene ritagliata nel tuo browser e non lascia mai il tuo dispositivo.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Area di ritaglio: trascinala o usa i tasti freccia per spostarla',
+            'unsupported' => 'Il tuo browser non riesce ad aprire questa immagine. Prova con un file PNG, JPG, GIF o WebP',
+            'original_size' => 'era :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generatore di password',
+        'title' => 'Generatore di password sicure - Casuali e protette',
+        'description' => 'Genera password casuali e sicure. Scegli la lunghezza e se usare maiuscole, minuscole, numeri e simboli. Create nel tuo browser.',
+        'faq' => [
+            [
+                'question' => 'Quanto deve essere lunga una password?',
+                'answer' => 'Usa almeno 12 caratteri, e 16 o più per gli account importanti. Una lunghezza maggiore rende la password più robusta di quanto facciano più simboli.',
+            ],
+            [
+                'question' => 'Queste password sono sicure da usare?',
+                'answer' => 'Sì. Vengono create dal generatore casuale crittografico del tuo browser e non vengono mai inviate né salvate. Salva quella che usi in un gestore di password.',
+            ],
+            [
+                'question' => 'Cosa sono i caratteri ambigui?',
+                'answer' => 'Caratteri facili da confondere: I, l e 1, oppure O, o e 0. Escludili se qualcuno deve leggere o digitare la password a mano.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Attiva almeno un tipo di carattere',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generatore di Lorem Ipsum',
+        'title' => 'Generatore di Lorem Ipsum - Testo segnaposto',
+        'description' => 'Genera testo segnaposto lorem ipsum a paragrafi, frasi o parole, come testo semplice o con tag HTML per i paragrafi.',
+        'faq' => [
+            [
+                'question' => 'Che cos\'è il lorem ipsum?',
+                'answer' => 'Un testo in latino rimescolato usato per riempire un layout prima che sia pronto il testo vero. Deriva da un\'opera di Cicerone del 45 a.C.',
+            ],
+            [
+                'question' => 'Perché non usare un testo vero?',
+                'answer' => 'Un testo leggibile attira l\'attenzione sul suo significato. Il testo segnaposto permette di valutare layout, caratteri e spaziatura.',
+            ],
+            [
+                'question' => 'Posso averlo in HTML?',
+                'answer' => 'Sì. Attiva l\'opzione per i tag HTML per racchiudere ogni paragrafo in tag <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Confronto testi',
+        'title' => 'Confronto testi - Differenze tra due testi online',
+        'description' => 'Confronta due testi e scopri cosa è stato aggiunto, rimosso o modificato, riga per riga e parola per parola. Il testo resta nel tuo browser.',
+        'faq' => [
+            [
+                'question' => 'Cosa significano i colori?',
+                'answer' => 'Le righe rosse sono presenti solo nel testo originale e quelle verdi solo nel testo modificato. Le parole diverse all\'interno di una riga sono evidenziate con più intensità.',
+            ],
+            [
+                'question' => 'Posso ignorare spazi o maiuscole?',
+                'answer' => 'Sì. Attiva Ignora spazi o Ignora maiuscole/minuscole, e le righe che differiscono solo in questo modo vengono considerate uguali.',
+            ],
+            [
+                'question' => 'Cosa ottengo con Copia?',
+                'answer' => 'Un unified diff, il formato usato da Git e dagli strumenti di patch, con − per le righe rimosse e + per quelle aggiunte.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Incolla qui la prima versione',
+            'placeholder_changed' => 'Incolla qui la seconda versione',
+            'empty' => 'Incolla due versioni di un testo per vedere le differenze.',
+            'identical' => 'I testi sono uguali',
+            'added' => 'Righe aggiunte: :count',
+            'removed' => 'Righe rimosse: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Tester di regex',
+        'title' => 'Tester di regex - Testa le espressioni regolari online',
+        'description' => 'Testa un\'espressione regolare sul tuo testo. Vedi ogni corrispondenza evidenziata con la sua posizione e i suoi gruppi, e visualizza l\'anteprima di una sostituzione.',
+        'faq' => [
+            [
+                'question' => 'Quale sintassi regex utilizza?',
+                'answer' => 'JavaScript, eseguito dal tuo browser. La maggior parte dei pattern funziona allo stesso modo in PHP, Python e Java, ma alcune funzionalità differiscono, come lookbehind e gruppi con nome.',
+            ],
+            [
+                'question' => 'Come uso i gruppi nella sostituzione?',
+                'answer' => 'Scrivi $1 per il primo gruppo, $2 per il secondo, $<name> per un gruppo con nome e $& per l\'intera corrispondenza.',
+            ],
+            [
+                'question' => 'Perché mi dice che il pattern impiega troppo tempo?',
+                'answer' => 'Le ripetizioni annidate come (a+)+ possono costringere il motore a provare un numero enorme di combinazioni. Il test si interrompe dopo 2 secondi per evitare che la pagina si blocchi.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'es. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Incolla il testo in cui cercare',
+            'placeholder_replacement' => 'es. $1',
+            'hint_pattern' => 'Senza barre intorno. Imposta i flag qui sopra.',
+            'hint_replacement' => 'Facoltativo. Compilalo per vedere il testo dopo la sostituzione.',
+            'empty' => 'Inserisci un pattern per vedere le corrispondenze.',
+            'match_count' => 'Corrispondenze: :count',
+            'replaced' => 'Dopo la sostituzione',
+            'too_slow' => 'Questo pattern impiega troppo tempo. Semplificalo, ad esempio rimuovendo le ripetizioni annidate.',
+        ],
+    ],
 ];

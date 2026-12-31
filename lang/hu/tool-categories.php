@@ -55,4 +55,9 @@ return [
         'name' => 'Zenei eszközök',
         'description' => 'Tanulj meg zongorázni: játssz online, keress akkordokat és skálákat, gyakorold a kottaolvasást, és tartsd a ritmust.',
     ],
+
+    'everyday' => [
+        'name' => 'Mindennapi számológépek',
+        'description' => 'Számolj ki százalékot, kedvezményt, pontos életkort és testtömegindexet.',
+    ],
 ];

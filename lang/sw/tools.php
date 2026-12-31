@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Gusa tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Kikokotoo cha Asilimia',
+        'title' => 'Kikokotoo cha Asilimia - Asilimia ya Nambari, Ongezeko na Punguzo',
+        'description' => 'Pata asilimia ya nambari, nambari moja ni asilimia ngapi ya nyingine, mabadiliko ya asilimia, au bei baada ya punguzo au ongezeko.',
+        'faq' => [
+            [
+                'question' => 'Ninawezaje kukokotoa asilimia ya nambari?',
+                'answer' => 'Zidisha nambari kwa asilimia kisha ugawanye kwa 100. Asilimia 20 ya 150 ni 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Ninawezaje kukokotoa asilimia ya ongezeko?',
+                'answer' => 'Toa nambari ya zamani kutoka kwa mpya, gawanya kwa nambari ya zamani kisha zidisha kwa 100. Kutoka 80 hadi 100 ni (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Kwa nini ongezeko la 20% likifuatiwa na punguzo la 20% halirudi kwenye nambari ya mwanzo?',
+                'answer' => 'Kila asilimia huchukuliwa kutoka nambari tofauti. 100 pamoja na 20% ni 120, na 20% ya 120 ni 24, kwa hiyo unaishia 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Asilimia',
+            'number' => 'Nambari',
+            'part' => 'Sehemu',
+            'whole' => 'Jumla kamili',
+            'from_value' => 'Nambari ya zamani',
+            'to_value' => 'Nambari mpya',
+        ],
+        'labels' => [
+            'result' => 'Matokeo',
+            'remaining' => 'Kinachobaki',
+            'increase' => 'Ongezeko',
+            'decrease' => 'Punguzo',
+            'difference' => 'Tofauti',
+            'added' => 'Kilichoongezwa',
+            'saved' => 'Kilichopunguzwa',
+            'percent' => 'Asilimia',
+            'number' => 'Nambari',
+            'part' => 'Sehemu',
+            'whole' => 'Jumla kamili',
+            'from_value' => 'Nambari ya zamani',
+            'to_value' => 'Nambari mpya',
+            'formula' => 'Fomula',
+            'whole_required' => 'Jumla kamili haiwezi kuwa 0',
+            'from_required' => 'Nambari ya zamani haiwezi kuwa 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Kikokotoo cha Umri',
+        'title' => 'Kikokotoo cha Umri - Umri Kamili kwa Miaka, Miezi na Siku',
+        'description' => 'Pata umri wako kamili kwa miaka, miezi na siku kutoka tarehe yako ya kuzaliwa, pamoja na jumla ya siku ulizoishi na muda uliobaki hadi siku yako ya kuzaliwa ijayo.',
+        'faq' => [
+            [
+                'question' => 'Umri unakokotolewaje?',
+                'answer' => 'Hukokotoa miaka kamili tangu tarehe ya kuzaliwa, kisha miezi kamili, kisha siku zilizosalia. Miaka mirefu na urefu tofauti wa miezi huzingatiwa.',
+            ],
+            [
+                'question' => 'Je, naweza kupata umri wangu katika tarehe nyingine?',
+                'answer' => 'Ndiyo. Badilisha tarehe ya pili iwe siku yoyote baada ya tarehe ya kuzaliwa, iwe ya zamani au ya baadaye.',
+            ],
+            [
+                'question' => 'Vipi kama nilizaliwa tarehe 29 Februari?',
+                'answer' => 'Katika miaka isiyo na tarehe 29 Februari, kikokotoo hiki huhesabu siku yako ya kuzaliwa kuwa tarehe 28 Februari.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Tarehe ya kuzaliwa',
+            'on_date' => 'Umri katika tarehe hii',
+        ],
+        'labels' => [
+            'age' => 'Umri',
+            'next_birthday' => 'Muda hadi siku ya kuzaliwa ijayo',
+            'born_on' => 'Alizaliwa tarehe',
+            'total_months' => 'Jumla ya miezi',
+            'total_weeks' => 'Jumla ya wiki',
+            'total_days' => 'Jumla ya siku',
+            'total_hours' => 'Jumla ya saa',
+            'next_age' => 'Umri siku ya kuzaliwa ijayo',
+            'date_required' => 'Weka tarehe zote mbili',
+            'birth_after' => 'Tarehe ya kuzaliwa lazima iwe kabla ya tarehe nyingine',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Kikokotoo cha BMI',
+        'title' => 'Kikokotoo cha BMI - Kiashiria cha Uzito wa Mwili kwa kg au lb',
+        'description' => 'Kokotoa kiashiria cha uzito wa mwili (BMI) kutoka kwa urefu na uzito, uone kundi lako na upate kiwango cha uzito wenye afya kwa urefu wako.',
+        'faq' => [
+            [
+                'question' => 'BMI hukokotolewaje?',
+                'answer' => 'BMI ni uzito wako kwa kilogramu ukigawanywa kwa mraba wa urefu wako kwa mita. Kwa kilo 65 na mita 1.70 ni 65 ÷ (1.70 × 1.70) = 22.5.',
+            ],
+            [
+                'question' => 'Nichague makundi yapi?',
+                'answer' => 'Makundi ya WHO hutumika kimataifa. Ya Asia-Pasifiki huanza uzito kupita kiasi kuanzia 23 na unene kuanzia 25, kwa sababu hatari za kiafya huonekana katika BMI ya chini zaidi kwa watu wengi wa Asia.',
+            ],
+            [
+                'question' => 'Je, BMI ni sahihi kwa kila mtu?',
+                'answer' => 'Hapana. Haiwezi kutofautisha misuli na mafuta, kwa hivyo inaweza kupotosha kwa wanariadha na wazee. Haikusudiwi kwa ujauzito, na watoto wanahitaji chati kulingana na umri na jinsia yao. Daktari anaweza kutathmini afya yako ipasavyo.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Urefu (cm)',
+            'weight_kg' => 'Uzito (kg)',
+            'height_ft' => 'Urefu (futi)',
+            'height_in' => 'Urefu (inchi)',
+            'weight_lb' => 'Uzito (pauni)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Kiwango cha uzito wenye afya',
+            'for_your_height' => 'kwa urefu wako',
+            'underweight' => 'Uzito pungufu',
+            'healthy' => 'Uzito wenye afya',
+            'overweight' => 'Uzito kupita kiasi',
+            'obese' => 'Unene',
+            'size_required' => 'Weka urefu na uzito wako',
+            'height_unlikely' => 'Kagua urefu. Unapaswa kuwa kati ya cm 50 na 300',
+            'note' => 'Kwa watu wazima pekee. BMI ni kipimo cha awali cha uchunguzi, si utambuzi wa ugonjwa.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Kikata Picha',
+        'title' => 'Kata Picha Mtandaoni - Kikata Picha Bila Malipo',
+        'description' => 'Kata picha ya JPG, PNG au WebP kwa kuburuta kisanduku, kwa uwiano maalum kama mraba, 16:9 na 4:5 au ukubwa kamili kwa pikseli. Hufanya kazi kwenye kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Nitakataje kwa ukubwa kamili?',
+                'answer' => 'Andika upana na urefu kwa pikseli, kisha buruta kisanduku hadi sehemu unayotaka kuiweka.',
+            ],
+            [
+                'question' => 'Je, kukata picha kunapunguza ubora?',
+                'answer' => 'Sehemu unayoiweka haibadilishwi ukubwa. PNG hubaki bila kupoteza ubora, huku JPG au WebP ikihifadhiwa tena kwa ubora wa juu.',
+            ],
+            [
+                'question' => 'Je, picha yangu inapakiwa?',
+                'answer' => 'Hapana. Picha inakatwa kwenye kivinjari chako na haiondoki kwenye kifaa chako.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Eneo la kukata: liburute au tumia vitufe vya mishale kulisogeza',
+            'unsupported' => 'Kivinjari chako hakiwezi kufungua picha hii. Jaribu faili ya PNG, JPG, GIF au WebP',
+            'original_size' => 'ilikuwa :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Kitengeneza Nenosiri',
+        'title' => 'Kitengeneza Nenosiri Imara - Nasibu na Salama',
+        'description' => 'Tengeneza manenosiri imara ya nasibu. Chagua urefu na kama utatumia herufi kubwa, herufi ndogo, nambari na alama. Hutengenezwa kwenye kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Nenosiri liwe na urefu gani?',
+                'answer' => 'Tumia angalau herufi 12, na 16 au zaidi kwa akaunti muhimu. Urefu wa ziada huongeza nguvu kuliko alama za ziada.',
+            ],
+            [
+                'question' => 'Je, manenosiri haya ni salama kutumia?',
+                'answer' => 'Ndiyo. Hutoka kwenye kitengeneza nasibu cha kriptografia cha kivinjari chako na hayatumwi wala kuhifadhiwa. Hifadhi unalotumia kwenye kidhibiti cha manenosiri.',
+            ],
+            [
+                'question' => 'Herufi zinazofanana ni zipi?',
+                'answer' => 'Herufi zinazochanganywa kwa urahisi: I, l na 1, pamoja na O, o na 0. Ziache nje ikiwa mtu atalisoma au kuliandika nenosiri kwa mkono.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Washa angalau aina moja ya herufi',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Kitengeneza Lorem Ipsum',
+        'title' => 'Kitengeneza Lorem Ipsum - Maandishi ya Kujaza Nafasi',
+        'description' => 'Tengeneza maandishi ya kujaza nafasi ya lorem ipsum kwa aya, sentensi au maneno, kama maandishi matupu au pamoja na vitambulisho vya aya vya HTML.',
+        'faq' => [
+            [
+                'question' => 'Lorem ipsum ni nini?',
+                'answer' => 'Kilatini kilichochanganywa kinachotumika kujaza mpangilio kabla maandishi halisi hayajawa tayari. Kinatokana na kazi ya Cicero ya mwaka 45 KK.',
+            ],
+            [
+                'question' => 'Kwa nini tusitumie maandishi halisi?',
+                'answer' => 'Maandishi yanayosomeka huvuta usikivu kwenye maana yake. Maandishi ya kujaza nafasi huwawezesha watu kutathmini mpangilio, fonti na nafasi.',
+            ],
+            [
+                'question' => 'Naweza kuyapata kama HTML?',
+                'answer' => 'Ndiyo. Washa chaguo la vitambulisho vya HTML ili kuweka kila aya ndani ya vitambulisho vya <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Kikagua Tofauti za Maandishi',
+        'title' => 'Tofauti za Maandishi - Linganisha Maandishi Mawili Mtandaoni',
+        'description' => 'Linganisha maandishi mawili na uone yaliyoongezwa, yaliyoondolewa au yaliyobadilishwa, mstari kwa mstari na neno kwa neno. Maandishi yako yanabaki kwenye kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Rangi zina maana gani?',
+                'answer' => 'Mistari myekundu iko kwenye maandishi asili pekee na mistari ya kijani iko kwenye maandishi yaliyobadilishwa pekee. Maneno yanayotofautiana ndani ya mstari yanaangaziwa zaidi.',
+            ],
+            [
+                'question' => 'Naweza kupuuza nafasi au herufi kubwa?',
+                'answer' => 'Ndiyo. Washa Puuza nafasi au Puuza herufi kubwa na ndogo, na mistari inayotofautiana kwa njia hiyo pekee huhesabiwa kuwa sawa.',
+            ],
+            [
+                'question' => 'Nakili inanipa nini?',
+                'answer' => 'Unified diff, muundo unaotumiwa na Git na zana za patch, ikiwa na − kwa mistari iliyoondolewa na + kwa iliyoongezwa.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Bandika toleo la kwanza hapa',
+            'placeholder_changed' => 'Bandika toleo la pili hapa',
+            'empty' => 'Bandika matoleo mawili ya maandishi ili kuona tofauti.',
+            'identical' => 'Maandishi ni sawa',
+            'added' => 'Mistari iliyoongezwa: :count',
+            'removed' => 'Mistari iliyoondolewa: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Kijaribu cha Regex',
+        'title' => 'Kijaribu cha Regex - Jaribu Maonyesho Sanifu (Regular Expressions) Mtandaoni',
+        'description' => 'Jaribu regular expression dhidi ya maandishi yako. Tazama kila kinacholingana kikiwa kimeangaziwa pamoja na nafasi yake na vikundi, na hakiki ubadilishaji.',
+        'faq' => [
+            [
+                'question' => 'Inatumia sintaksia gani ya regex?',
+                'answer' => 'JavaScript, kama inavyoendeshwa na kivinjari chako. Mifumo mingi hufanya kazi vivyo hivyo katika PHP, Python na Java, lakini baadhi ya vipengele hutofautiana, kama vile lookbehind na vikundi vyenye majina.',
+            ],
+            [
+                'question' => 'Ninawezaje kutumia vikundi katika ubadilishaji?',
+                'answer' => 'Andika $1 kwa kikundi cha kwanza, $2 kwa cha pili, $<name> kwa kikundi chenye jina na $& kwa mlingano mzima.',
+            ],
+            [
+                'question' => 'Kwa nini inasema mfumo wangu unachukua muda mrefu sana?',
+                'answer' => 'Marudio yaliyoundwa ndani ya mengine kama (a+)+ yanaweza kufanya injini ijaribu mchanganyiko mwingi mno. Jaribio husimama baada ya sekunde 2 ili ukurasa usigande.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'mfano: (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Bandika maandishi ya kutafuta',
+            'placeholder_replacement' => 'mfano: $1',
+            'hint_pattern' => 'Bila mikwaju pembeni. Weka flags hapo juu.',
+            'hint_replacement' => 'Si lazima. Jaza ili uone maandishi baada ya kubadilisha.',
+            'empty' => 'Weka mfumo ili uone vinavyolingana.',
+            'match_count' => 'Vinavyolingana: :count',
+            'replaced' => 'Baada ya kubadilisha',
+            'too_slow' => 'Mfumo huu unachukua muda mrefu sana. Urahisishe, kwa mfano kwa kuondoa marudio yaliyoundwa ndani ya mengine.',
+        ],
+    ],
 ];

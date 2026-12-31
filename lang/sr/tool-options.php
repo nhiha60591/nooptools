@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Откуцаји',
 
+    'aspect' => 'Однос',
+
+    'crop_x' => 'Лево (px)',
+
+    'crop_y' => 'Горе (px)',
+
+    'length' => 'Дужина',
+
+    'include_uppercase' => 'Велика слова (A–Z)',
+
+    'include_lowercase' => 'Мала слова (a–z)',
+
+    'include_numbers' => 'Бројеви (0–9)',
+
+    'include_symbols' => 'Симболи (!@#)',
+
+    'exclude_similar' => 'Без сличних знакова (l, 1, O, 0)',
+
+    'lorem_unit' => 'Генериши',
+
+    'start_with_lorem' => 'Почни са „Lorem ipsum“',
+
+    'html_tags' => 'HTML тагови',
+
+    'original' => 'Оригинални текст',
+
+    'changed' => 'Измењени текст',
+
+    'ignore_case' => 'Занемари велика и мала слова',
+
+    'ignore_whitespace' => 'Занемари размаке',
+
+    'pattern' => 'Регуларни израз',
+
+    'test_text' => 'Текст за тестирање',
+
+    'replacement' => 'Замени са',
+
+    'flag_g' => 'Сва поклапања (g)',
+
+    'flag_i' => 'Занемари велика и мала слова (i)',
+
+    'flag_m' => 'Више редова (m)',
+
+    'flag_s' => 'Тачка поклапа прекиде реда (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Јединице',
+
+    'bmi_standard' => 'Категорије',
+
     'choices' => [
         'ai' => 'AI (фотографије)',
         'solid' => 'Једнобојна позадина (логотипи)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 по такту',
         'triplets' => '3 по такту (триоле)',
         'sixteenth_notes' => '4 по такту',
+        'percent_of' => 'Проценат од броја',
+        'what_percent' => 'Колико је процената један број од другог',
+        'percent_change' => 'Промена у процентима',
+        'add_percent' => 'Додај проценат',
+        'subtract_percent' => 'Одузми проценат (попуст)',
+        'metric' => 'Метрички (cm, kg)',
+        'imperial' => 'Империјални (ft, lb)',
+        'who' => 'СЗО (међународно)',
+        'asia_pacific' => 'Азија и Пацифик',
+        'free' => 'Слободно',
+        'paragraphs' => 'Пасуси',
+        'sentences' => 'Реченице',
+        'words' => 'Речи',
     ],
 ];

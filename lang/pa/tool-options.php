@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ਕਲਿੱਕ',
 
+    'aspect' => 'ਅਨੁਪਾਤ',
+
+    'crop_x' => 'ਖੱਬੇ (px)',
+
+    'crop_y' => 'ਉੱਪਰ (px)',
+
+    'length' => 'ਲੰਬਾਈ',
+
+    'include_uppercase' => 'ਵੱਡੇ ਅੱਖਰ (A–Z)',
+
+    'include_lowercase' => 'ਛੋਟੇ ਅੱਖਰ (a–z)',
+
+    'include_numbers' => 'ਨੰਬਰ (0–9)',
+
+    'include_symbols' => 'ਚਿੰਨ੍ਹ (!@#)',
+
+    'exclude_similar' => 'ਮਿਲਦੇ-ਜੁਲਦੇ ਅੱਖਰ ਨਹੀਂ (l, 1, O, 0)',
+
+    'lorem_unit' => 'ਬਣਾਓ',
+
+    'start_with_lorem' => '"Lorem ipsum" ਨਾਲ ਸ਼ੁਰੂ ਕਰੋ',
+
+    'html_tags' => 'HTML ਟੈਗ',
+
+    'original' => 'ਅਸਲ ਟੈਕਸਟ',
+
+    'changed' => 'ਬਦਲਿਆ ਹੋਇਆ ਟੈਕਸਟ',
+
+    'ignore_case' => 'ਵੱਡੇ-ਛੋਟੇ ਅੱਖਰਾਂ ਦਾ ਫ਼ਰਕ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰੋ',
+
+    'ignore_whitespace' => 'ਖਾਲੀ ਥਾਵਾਂ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰੋ',
+
+    'pattern' => 'ਰੈਗੂਲਰ ਐਕਸਪ੍ਰੈਸ਼ਨ',
+
+    'test_text' => 'ਟੈਸਟ ਟੈਕਸਟ',
+
+    'replacement' => 'ਇਸ ਨਾਲ ਬਦਲੋ',
+
+    'flag_g' => 'ਸਾਰੇ ਮੇਲ (g)',
+
+    'flag_i' => 'ਵੱਡੇ-ਛੋਟੇ ਅੱਖਰਾਂ ਦਾ ਫ਼ਰਕ ਨਜ਼ਰਅੰਦਾਜ਼ ਕਰੋ (i)',
+
+    'flag_m' => 'ਬਹੁ-ਲਾਈਨ (m)',
+
+    'flag_s' => 'ਡਾਟ ਲਾਈਨ ਬ੍ਰੇਕ ਨਾਲ ਵੀ ਮੇਲ ਖਾਂਦਾ ਹੈ (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'ਇਕਾਈਆਂ',
+
+    'bmi_standard' => 'ਸ਼੍ਰੇਣੀਆਂ',
+
     'choices' => [
         'ai' => 'AI (ਫੋਟੋਆਂ)',
         'solid' => 'ਠੋਸ ਬੈਕਗ੍ਰਾਊਂਡ (ਲੋਗੋ)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'ਪ੍ਰਤੀ ਬੀਟ 2',
         'triplets' => 'ਪ੍ਰਤੀ ਬੀਟ 3 (ਟ੍ਰਿਪਲੈੱਟ)',
         'sixteenth_notes' => 'ਪ੍ਰਤੀ ਬੀਟ 4',
+        'percent_of' => 'ਕਿਸੇ ਸੰਖਿਆ ਦਾ ਪ੍ਰਤੀਸ਼ਤ',
+        'what_percent' => 'ਇੱਕ ਸੰਖਿਆ ਦੂਜੀ ਦਾ ਕਿੰਨੇ ਪ੍ਰਤੀਸ਼ਤ ਹੈ',
+        'percent_change' => 'ਪ੍ਰਤੀਸ਼ਤ ਬਦਲਾਅ',
+        'add_percent' => 'ਪ੍ਰਤੀਸ਼ਤ ਜੋੜੋ',
+        'subtract_percent' => 'ਪ੍ਰਤੀਸ਼ਤ ਘਟਾਓ (ਛੋਟ)',
+        'metric' => 'ਮੈਟ੍ਰਿਕ (cm, kg)',
+        'imperial' => 'ਇੰਪੀਰੀਅਲ (ft, lb)',
+        'who' => 'WHO (ਅੰਤਰਰਾਸ਼ਟਰੀ)',
+        'asia_pacific' => 'ਏਸ਼ੀਆ-ਪ੍ਰਸ਼ਾਂਤ',
+        'free' => 'ਮੁਫ਼ਤ',
+        'paragraphs' => 'ਪੈਰੇ',
+        'sentences' => 'ਵਾਕ',
+        'words' => 'ਸ਼ਬਦ',
     ],
 ];

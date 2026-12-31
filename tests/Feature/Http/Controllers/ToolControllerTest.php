@@ -154,7 +154,7 @@ it('edits an image in the browser and shows the result as an image', function (s
         ->assertSee('accept="image/*"', escape: false)
         ->assertSee('alt="Preview"', escape: false)
         ->assertSee('Runs in your browser. Your data is never sent to our servers.');
-})->with(['image-compressor', 'image-resizer', 'image-converter', 'image-rotator']);
+})->with(['image-compressor', 'image-resizer', 'image-converter', 'image-rotator', 'image-cropper']);
 
 it('shows 2FA codes as cards with a countdown instead of an output text area', function () {
     $this->get('/en/2fa-code-generator')
@@ -248,3 +248,40 @@ it('shows no affiliate links on other tools', function () {
         ->assertDontSee('clickbank', escape: false)
         ->assertDontSee('Affiliate link');
 });
+
+it('shows a date field of a calculator as a date picker, with "today" left for the browser to fill in', function () {
+    $this->get('/en/age-calculator')
+        ->assertOk()
+        ->assertSee('type="date" x-model="values.birth_date"', escape: false)
+        ->assertSee('\u0022on_date\u0022:\u0022today\u0022', escape: false)
+        ->assertDontSee('type="number"', escape: false);
+});
+
+it('shows only the BMI fields of the chosen units', function () {
+    $this->get('/en/bmi-calculator')
+        ->assertOk()
+        ->assertSeeInOrder(['x-show="[&quot;metric&quot;].includes(options.units)"', 'Height (cm)', 'x-show="[&quot;imperial&quot;].includes(options.units)"', 'Height (feet)'], escape: false);
+});
+
+it('shows a crop box over the picked image only on the cropper', function () {
+    $this->get('/en/image-cropper')
+        ->assertOk()
+        ->assertSee('x-data="toolCropper()"', escape: false)
+        ->assertSee('Crop area: drag it or use the arrow keys to move it');
+
+    $this->get('/en/image-resizer')->assertOk()->assertDontSee('toolCropper()', escape: false);
+});
+
+it('takes multiline form input and lets the module draw the result', function (string $slug, array $textareas) {
+    $response = $this->get("/en/{$slug}")
+        ->assertOk()
+        ->assertSee('data-tool-preview', escape: false)
+        ->assertDontSee('id="tool-input"', escape: false);
+
+    foreach ($textareas as $option) {
+        expect($response->getContent())->toMatch('/<textarea\s+id="option-'.$option.'"\s+x-model="options\.'.$option.'"/');
+    }
+})->with([
+    'text diff' => ['text-diff', ['original', 'changed']],
+    'regex tester' => ['regex-tester', ['test_text']],
+]);

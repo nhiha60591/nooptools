@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Àwọn kíìkì',
 
+    'aspect' => 'Ìpíndọ́gba',
+
+    'crop_x' => 'Òsì (px)',
+
+    'crop_y' => 'Òkè (px)',
+
+    'length' => 'Gígùn',
+
+    'include_uppercase' => 'Lẹ́tà ńlá (A–Z)',
+
+    'include_lowercase' => 'Lẹ́tà kékeré (a–z)',
+
+    'include_numbers' => 'Nọ́ńbà (0–9)',
+
+    'include_symbols' => 'Àmì (!@#)',
+
+    'exclude_similar' => 'Láìsí àwọn tó jọra (l, 1, O, 0)',
+
+    'lorem_unit' => 'Ṣẹ̀dá',
+
+    'start_with_lorem' => 'Bẹ̀rẹ̀ pẹ̀lú "Lorem ipsum"',
+
+    'html_tags' => 'Àwọn àmì HTML',
+
+    'original' => 'Ọ̀rọ̀ àtilẹ̀wá',
+
+    'changed' => 'Ọ̀rọ̀ tí a yípadà',
+
+    'ignore_case' => 'Fojú fo ìyàtọ̀ lẹ́tà ńlá àti kékeré',
+
+    'ignore_whitespace' => 'Fojú fo àwọn àlàfo',
+
+    'pattern' => 'Ìgbékalẹ̀ àsìkò (regular expression)',
+
+    'test_text' => 'Ọ̀rọ̀ àyẹ̀wò',
+
+    'replacement' => 'Fi èyí rọ́pò rẹ̀',
+
+    'flag_g' => 'Gbogbo àwọn tó bá mu (g)',
+
+    'flag_i' => 'Fojú fo ìyàtọ̀ lẹ́tà ńlá àti kékeré (i)',
+
+    'flag_m' => 'Onílà-púpọ̀ (m)',
+
+    'flag_s' => 'Ìdúró dúró bá àwọn ìlà tuntun mu (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Àwọn ìwọ̀n',
+
+    'bmi_standard' => 'Àwọn ẹ̀ka',
+
     'choices' => [
         'ai' => 'AI (fọ́tò)',
         'solid' => 'Ẹ̀yìn àwọ̀ kan (àmì-ìdámọ̀)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 fún ìlù kọ̀ọ̀kan',
         'triplets' => '3 fún ìlù kọ̀ọ̀kan (triplets)',
         'sixteenth_notes' => '4 fún ìlù kọ̀ọ̀kan',
+        'percent_of' => 'Ìpín ọgọ́rùn-ún ti nọ́ńbà kan',
+        'what_percent' => 'Ìpín ọgọ́rùn-ún tí nọ́ńbà kan jẹ́ ti òmíràn',
+        'percent_change' => 'Ìyípadà ìpín ọgọ́rùn-ún',
+        'add_percent' => 'Fi ìpín ọgọ́rùn-ún kún',
+        'subtract_percent' => 'Yọ ìpín ọgọ́rùn-ún kúrò (ẹ̀dínwó)',
+        'metric' => 'Metric (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'WHO (àgbáyé)',
+        'asia_pacific' => 'Asia-Pacific',
+        'free' => 'Ọ̀fẹ́',
+        'paragraphs' => 'Àwọn ìpínrọ̀',
+        'sentences' => 'Àwọn gbólóhùn',
+        'words' => 'Àwọn ọ̀rọ̀',
     ],
 ];

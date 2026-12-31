@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Ütemfelismerés koppintással',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Százalékszámító',
+        'title' => 'Százalékszámító - Hány százalék, növekedés és kedvezmény',
+        'description' => 'Számold ki egy szám százalékát, azt, hogy az egyik szám hány százaléka a másiknak, a százalékos változást, vagy egy termék árát kedvezmény vagy áremelés után.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számolom ki egy szám százalékát?',
+                'answer' => 'Szorozd meg a számot a százalékkal, majd osszd el 100-zal. 150 20%-a: 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Hogyan számolom ki a százalékos növekedést?',
+                'answer' => 'Vond ki az új számból a régit, told el a régi számmal, majd szorozd meg 100-zal. 80-ról 100-ra: (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Miért nem érünk vissza a kiindulóponthoz egy 20%-os növekedés és egy 20%-os csökkenés után?',
+                'answer' => 'Minden százalékot más számból veszünk. 100 plusz 20% az 120, ennek 20%-a 24, tehát 96-nál kötsz ki.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Százalék',
+            'number' => 'Szám',
+            'part' => 'Rész',
+            'whole' => 'Egész',
+            'from_value' => 'Régi szám',
+            'to_value' => 'Új szám',
+        ],
+        'labels' => [
+            'result' => 'Eredmény',
+            'remaining' => 'Maradék',
+            'increase' => 'Növekedés',
+            'decrease' => 'Csökkenés',
+            'difference' => 'Különbség',
+            'added' => 'Hozzáadva',
+            'saved' => 'Levonva',
+            'percent' => 'Százalék',
+            'number' => 'Szám',
+            'part' => 'Rész',
+            'whole' => 'Egész',
+            'from_value' => 'Régi szám',
+            'to_value' => 'Új szám',
+            'formula' => 'Képlet',
+            'whole_required' => 'Az egész nem lehet 0',
+            'from_required' => 'A régi szám nem lehet 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Korkalkulátor',
+        'title' => 'Korkalkulátor - Pontos életkor években, hónapokban és napokban',
+        'description' => 'Add meg a születési dátumodat, és megtudhatod a pontos életkorodat években, hónapokban és napokban, az eddig megélt napok számát, valamint a következő születésnapodig hátralévő időt.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számolja ki a program az életkort?',
+                'answer' => 'Először megszámolja a születési dátum óta eltelt teljes éveket, majd a teljes hónapokat, végül a megmaradt napokat. A szökőéveket és a hónapok eltérő hosszát is figyelembe veszi.',
+            ],
+            [
+                'question' => 'Kiszámíthatom az életkoromat egy másik napon is?',
+                'answer' => 'Igen. Állítsd a második dátumot a születési dátum utáni tetszőleges napra, akár a múltban, akár a jövőben.',
+            ],
+            [
+                'question' => 'Mi van, ha február 29-én születtem?',
+                'answer' => 'Azokban az években, amelyekben nincs február 29., a kalkulátor február 28-án számolja a születésnapodat.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Születési dátum',
+            'on_date' => 'Életkor ezen a napon',
+        ],
+        'labels' => [
+            'age' => 'Életkor',
+            'next_birthday' => 'Idő a következő születésnapig',
+            'born_on' => 'Születési idő',
+            'total_months' => 'Összes hónap',
+            'total_weeks' => 'Összes hét',
+            'total_days' => 'Összes nap',
+            'total_hours' => 'Összes óra',
+            'next_age' => 'Életkor a következő születésnapon',
+            'date_required' => 'Adja meg mindkét dátumot',
+            'birth_after' => 'A születési dátumnak a másik dátum előtt kell lennie',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI-kalkulátor',
+        'title' => 'BMI-kalkulátor – testtömegindex kg-ban vagy fontban',
+        'description' => 'Számítsa ki a testtömegindexét (BMI) magasság és testsúly alapján, nézze meg a kategóriáját, és tudja meg, mekkora az egészséges testsúlytartomány az Ön magasságához.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítják ki a BMI-t?',
+                'answer' => 'A BMI a testsúly kilogrammban osztva a testmagasság méterben megadott négyzetével. 65 kg és 1,70 m esetén ez 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Melyik kategóriákat válasszam?',
+                'answer' => 'A WHO kategóriáit nemzetközileg használják. Az ázsiai-csendes-óceáni kategóriákban a túlsúly 23-nál, az elhízás 25-nél kezdődik, mert sok ázsiai népességnél az egészségügyi kockázatok alacsonyabb BMI-nél jelentkeznek.',
+            ],
+            [
+                'question' => 'Mindenkinél pontos a BMI?',
+                'answer' => 'Nem. Nem tesz különbséget az izom és a zsír között, ezért félrevezető lehet sportolóknál és idősebbeknél. Terhesség alatt nem alkalmazható, gyerekeknél pedig az életkoruknak és nemüknek megfelelő táblázatok kellenek. Egészségi állapotát az orvos tudja megfelelően felmérni.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Magasság (cm)',
+            'weight_kg' => 'Testsúly (kg)',
+            'height_ft' => 'Magasság (láb)',
+            'height_in' => 'Magasság (hüvelyk)',
+            'weight_lb' => 'Testsúly (font)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Egészséges testsúlytartomány',
+            'for_your_height' => 'az Ön magasságához',
+            'underweight' => 'Alulsúly',
+            'healthy' => 'Egészséges testsúly',
+            'overweight' => 'Túlsúly',
+            'obese' => 'Elhízás',
+            'size_required' => 'Adja meg a magasságát és a testsúlyát',
+            'height_unlikely' => 'Ellenőrizze a magasságot. 50 és 300 cm között kell lennie',
+            'note' => 'Csak felnőtteknek. A BMI szűrőmutató, nem diagnózis.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Képvágó',
+        'title' => 'Képek online vágása – ingyenes fotóvágó',
+        'description' => 'Vágjon körbe JPG, PNG vagy WebP képet egy keret húzásával, rögzített arányokkal, például négyzet, 16:9 és 4:5, vagy pontos pixelmérettel. A böngészőben fut.',
+        'faq' => [
+            [
+                'question' => 'Hogyan vághatok pontos méretre?',
+                'answer' => 'Add meg a szélességet és a magasságot pixelben, majd húzd a keretet arra a részre, amelyet meg szeretnél tartani.',
+            ],
+            [
+                'question' => 'Rontja a vágás a minőséget?',
+                'answer' => 'A megtartott rész átméretezése nem történik meg. A PNG veszteségmentes marad, a JPG vagy WebP fájlt pedig újra elmentjük magas minőségben.',
+            ],
+            [
+                'question' => 'Feltöltődik a képem?',
+                'answer' => 'Nem. A kép vágása a böngésződben történik, és soha nem hagyja el az eszközödet.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Vágási terület: húzd, vagy a nyílbillentyűkkel mozgasd',
+            'unsupported' => 'A böngésződ nem tudja megnyitni ezt a képet. Próbálj meg egy PNG, JPG, GIF vagy WebP fájlt',
+            'original_size' => 'eredeti: :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Jelszógenerátor',
+        'title' => 'Erős jelszó generátor - véletlenszerű és biztonságos',
+        'description' => 'Hozz létre erős, véletlenszerű jelszavakat. Add meg a hosszt, és válaszd ki, hogy legyen-e benne nagybetű, kisbetű, szám és speciális karakter. A böngésződben készül.',
+        'faq' => [
+            [
+                'question' => 'Milyen hosszú legyen egy jelszó?',
+                'answer' => 'Legalább 12 karaktert használj, fontos fiókokhoz pedig 16-ot vagy hosszabbat. A hosszúság többet ad az erősséghez, mint a több speciális karakter.',
+            ],
+            [
+                'question' => 'Biztonságosak ezek a jelszavak?',
+                'answer' => 'Igen. A böngésződ kriptográfiai véletlenszám-generátorából származnak, és soha nem küldjük el vagy tároljuk őket. A használt jelszót mentsd el egy jelszókezelőbe.',
+            ],
+            [
+                'question' => 'Mik azok a hasonlóan kinéző karakterek?',
+                'answer' => 'Könnyen összetéveszthető karakterek: I, l és 1, valamint O, o és 0. Hagyd ki őket, ha valakinek kézzel kell majd leolvasnia vagy begépelnie a jelszót.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Kapcsolj be legalább egy karaktertípust',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem ipsum generátor',
+        'title' => 'Lorem ipsum generátor - helyettesítő szöveg',
+        'description' => 'Generálj lorem ipsum helyettesítő szöveget bekezdések, mondatok vagy szavak szerint, egyszerű szövegként vagy HTML bekezdéscímkékkel.',
+        'faq' => [
+            [
+                'question' => 'Mi az a lorem ipsum?',
+                'answer' => 'Összekevert latin szöveg, amellyel kitöltik az elrendezést, mielőtt elkészülne a végleges szöveg. Cicero egy i. e. 45-ös művén alapul.',
+            ],
+            [
+                'question' => 'Miért nem használunk valódi szöveget?',
+                'answer' => 'Az olvasható szöveg a jelentésére tereli a figyelmet. A helyettesítő szöveggel az elrendezést, a betűtípusokat és a térközöket lehet megítélni.',
+            ],
+            [
+                'question' => 'Kérhetem HTML-ben?',
+                'answer' => 'Igen. Kapcsold be a HTML-címkék opciót, és minden bekezdést <p> címkék közé teszünk.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Szövegkülönbség-ellenőrző',
+        'title' => 'Szövegösszehasonlítás - két szöveg összehasonlítása online',
+        'description' => 'Hasonlíts össze két szöveget, és nézd meg, mi került bele, mi lett törölve vagy módosítva, soronként és szavanként. A szöveged a böngésződben marad.',
+        'faq' => [
+            [
+                'question' => 'Mit jelentenek a színek?',
+                'answer' => 'A piros sorok csak az eredeti szövegben szerepelnek, a zöld sorok pedig csak a módosított szövegben. A soron belül eltérő szavak erősebben vannak kiemelve.',
+            ],
+            [
+                'question' => 'Figyelmen kívül hagyhatom a szóközöket vagy a nagybetűket?',
+                'answer' => 'Igen. Kapcsold be a Szóközök figyelmen kívül hagyása vagy a Kis- és nagybetűk figyelmen kívül hagyása opciót, és az csak ilyen módon eltérő sorokat azonosnak tekintjük.',
+            ],
+            [
+                'question' => 'Mit kapok a Másolás gombbal?',
+                'answer' => 'Egységes diffet (unified diff), vagyis a Git és a patch eszközök által használt formátumot, ahol a − a törölt, a + pedig a hozzáadott sorokat jelöli.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Illeszd be ide az első verziót',
+            'placeholder_changed' => 'Illeszd be ide a második verziót',
+            'empty' => 'Illessz be egy szöveg két verzióját, hogy lásd a különbségeket.',
+            'identical' => 'A szövegek megegyeznek',
+            'added' => 'Hozzáadott sorok: :count',
+            'removed' => 'Eltávolított sorok: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex-tesztelő',
+        'title' => 'Regex-tesztelő – reguláris kifejezések tesztelése online',
+        'description' => 'Tesztelj egy reguláris kifejezést a szövegeden. Minden találat kiemelve jelenik meg a pozíciójával és a csoportjaival, a cserét pedig előnézetben is megnézheted.',
+        'faq' => [
+            [
+                'question' => 'Milyen regex-szintaxist használ?',
+                'answer' => 'JavaScriptet, úgy, ahogy a böngésződ futtatja. A legtöbb minta ugyanúgy működik PHP-ban, Pythonban és Javában is, de néhány funkció eltér, például a lookbehind és az elnevezett csoportok.',
+            ],
+            [
+                'question' => 'Hogyan használhatok csoportokat a cserénél?',
+                'answer' => 'Írd be: $1 az első csoporthoz, $2 a másodikhoz, $<name> az elnevezett csoporthoz, és $& a teljes találathoz.',
+            ],
+            [
+                'question' => 'Miért írja, hogy a mintám túl sokáig tart?',
+                'answer' => 'Az egymásba ágyazott ismétlések, például (a+)+, miatt a motor rengeteg kombinációt próbálhat végig. A teszt 2 másodperc után leáll, hogy az oldal ne fagyjon le.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'pl. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Illeszd be a átkeresendő szöveget',
+            'placeholder_replacement' => 'pl. $1',
+            'hint_pattern' => 'Perjelek nélkül. A jelölőket (flag) fent állítsd be.',
+            'hint_replacement' => 'Nem kötelező. Töltsd ki, ha látni szeretnéd a szöveget csere után.',
+            'empty' => 'Adj meg egy mintát a találatok megtekintéséhez.',
+            'match_count' => 'Találatok: :count',
+            'replaced' => 'Csere után',
+            'too_slow' => 'Ez a minta túl sokáig tart. Egyszerűsítsd, például távolítsd el az egymásba ágyazott ismétléseket.',
+        ],
+    ],
 ];

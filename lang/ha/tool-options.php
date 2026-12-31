@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Dannawa',
 
+    'aspect' => 'Rabo',
+
+    'crop_x' => 'Hagu (px)',
+
+    'crop_y' => 'Sama (px)',
+
+    'length' => 'Tsawo',
+
+    'include_uppercase' => 'Manyan haruffa (A–Z)',
+
+    'include_lowercase' => 'Kananan haruffa (a–z)',
+
+    'include_numbers' => 'Lambobi (0–9)',
+
+    'include_symbols' => 'Alamu (!@#)',
+
+    'exclude_similar' => 'Babu haruffa masu kama da juna (l, 1, O, 0)',
+
+    'lorem_unit' => 'Samar da',
+
+    'start_with_lorem' => 'Fara da "Lorem ipsum"',
+
+    'html_tags' => 'Tambarin HTML',
+
+    'original' => 'Rubutun asali',
+
+    'changed' => 'Rubutun da aka canza',
+
+    'ignore_case' => 'Yi watsi da girman haruffa',
+
+    'ignore_whitespace' => 'Yi watsi da sarari',
+
+    'pattern' => 'Tsarin neman rubutu (regular expression)',
+
+    'test_text' => 'Rubutun gwaji',
+
+    'replacement' => 'Maye gurbin da',
+
+    'flag_g' => 'Duk abubuwan da suka yi daidai (g)',
+
+    'flag_i' => 'Yi watsi da girman haruffa (i)',
+
+    'flag_m' => 'Layuka da yawa (m)',
+
+    'flag_s' => 'Digo yana yin daidai da karya layi (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Rukunin awo',
+
+    'bmi_standard' => 'Rukuni',
+
     'choices' => [
         'ai' => 'AI (hotuna)',
         'solid' => 'Bango mai launi ɗaya (tambura)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 a kowane bugun kari',
         'triplets' => '3 a kowane bugun kari (triplets)',
         'sixteenth_notes' => '4 a kowane bugun kari',
+        'percent_of' => 'Kaso na lamba',
+        'what_percent' => 'Kaso nawa ne lamba ɗaya na wata',
+        'percent_change' => 'Canjin kaso',
+        'add_percent' => 'Ƙara kaso',
+        'subtract_percent' => 'Cire kaso (rangwame)',
+        'metric' => 'Metric (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'WHO (na duniya)',
+        'asia_pacific' => 'Asiya da Pasifik',
+        'free' => 'Kyauta',
+        'paragraphs' => 'Sakin layi',
+        'sentences' => 'Jimloli',
+        'words' => 'Kalmomi',
     ],
 ];

@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Кликове',
 
+    'aspect' => 'Съотношение',
+
+    'crop_x' => 'Отляво (px)',
+
+    'crop_y' => 'Отгоре (px)',
+
+    'length' => 'Дължина',
+
+    'include_uppercase' => 'Главни букви (A–Z)',
+
+    'include_lowercase' => 'Малки букви (a–z)',
+
+    'include_numbers' => 'Цифри (0–9)',
+
+    'include_symbols' => 'Символи (!@#)',
+
+    'exclude_similar' => 'Без наподобяващи се знаци (l, 1, O, 0)',
+
+    'lorem_unit' => 'Генерирай',
+
+    'start_with_lorem' => 'Започни с „Lorem ipsum“',
+
+    'html_tags' => 'HTML тагове',
+
+    'original' => 'Оригинален текст',
+
+    'changed' => 'Променен текст',
+
+    'ignore_case' => 'Игнорирай регистъра',
+
+    'ignore_whitespace' => 'Игнорирай интервалите',
+
+    'pattern' => 'Регулярен израз',
+
+    'test_text' => 'Текст за тест',
+
+    'replacement' => 'Замени с',
+
+    'flag_g' => 'Всички съвпадения (g)',
+
+    'flag_i' => 'Игнорирай регистъра (i)',
+
+    'flag_m' => 'Няколко реда (m)',
+
+    'flag_s' => 'Точката съвпада с нови редове (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Мерни единици',
+
+    'bmi_standard' => 'Категории',
+
     'choices' => [
         'ai' => 'AI (снимки)',
         'solid' => 'Плътен фон (лога)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 на такт',
         'triplets' => '3 на такт (триоли)',
         'sixteenth_notes' => '4 на такт',
+        'percent_of' => 'Процент от число',
+        'what_percent' => 'Колко процента е едно число от друго',
+        'percent_change' => 'Процентна промяна',
+        'add_percent' => 'Добави процент',
+        'subtract_percent' => 'Извади процент (отстъпка)',
+        'metric' => 'Метрична (cm, kg)',
+        'imperial' => 'Имперска (ft, lb)',
+        'who' => 'СЗО (международна)',
+        'asia_pacific' => 'Азиатско-тихоокеанска',
+        'free' => 'Свободна',
+        'paragraphs' => 'Абзаци',
+        'sentences' => 'Изречения',
+        'words' => 'Думи',
     ],
 ];

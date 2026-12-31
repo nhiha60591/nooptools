@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Podział rytmiczny',
 
+    'aspect' => 'Proporcje',
+
+    'crop_x' => 'Od lewej (px)',
+
+    'crop_y' => 'Od góry (px)',
+
+    'length' => 'Długość',
+
+    'include_uppercase' => 'Wielkie litery (A–Z)',
+
+    'include_lowercase' => 'Małe litery (a–z)',
+
+    'include_numbers' => 'Cyfry (0–9)',
+
+    'include_symbols' => 'Znaki specjalne (!@#)',
+
+    'exclude_similar' => 'Bez podobnych znaków (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generuj',
+
+    'start_with_lorem' => 'Zacznij od „Lorem ipsum”',
+
+    'html_tags' => 'Znaczniki HTML',
+
+    'original' => 'Tekst oryginalny',
+
+    'changed' => 'Tekst zmieniony',
+
+    'ignore_case' => 'Ignoruj wielkość liter',
+
+    'ignore_whitespace' => 'Ignoruj spacje',
+
+    'pattern' => 'Wyrażenie regularne',
+
+    'test_text' => 'Tekst testowy',
+
+    'replacement' => 'Zamień na',
+
+    'flag_g' => 'Wszystkie dopasowania (g)',
+
+    'flag_i' => 'Ignoruj wielkość liter (i)',
+
+    'flag_m' => 'Wiele linii (m)',
+
+    'flag_s' => 'Kropka dopasowuje znaki nowej linii (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Jednostki',
+
+    'bmi_standard' => 'Kategorie',
+
     'choices' => [
         'ai' => 'AI (zdjęcia)',
         'solid' => 'Jednolite tło (logo)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 na miarę',
         'triplets' => '3 na miarę (triole)',
         'sixteenth_notes' => '4 na miarę',
+        'percent_of' => 'Procent z liczby',
+        'what_percent' => 'Jakim procentem jednej liczby jest druga',
+        'percent_change' => 'Zmiana procentowa',
+        'add_percent' => 'Dodaj procent',
+        'subtract_percent' => 'Odejmij procent (rabat)',
+        'metric' => 'Metryczne (cm, kg)',
+        'imperial' => 'Imperialne (ft, lb)',
+        'who' => 'WHO (międzynarodowe)',
+        'asia_pacific' => 'Azja i Pacyfik',
+        'free' => 'Dowolny',
+        'paragraphs' => 'Akapity',
+        'sentences' => 'Zdania',
+        'words' => 'Słowa',
     ],
 ];

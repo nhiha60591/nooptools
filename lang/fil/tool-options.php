@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Mga click',
 
+    'aspect' => 'Ratio',
+
+    'crop_x' => 'Kaliwa (px)',
+
+    'crop_y' => 'Itaas (px)',
+
+    'length' => 'Haba',
+
+    'include_uppercase' => 'Malalaking titik (A–Z)',
+
+    'include_lowercase' => 'Maliliit na titik (a–z)',
+
+    'include_numbers' => 'Mga numero (0–9)',
+
+    'include_symbols' => 'Mga simbolo (!@#)',
+
+    'exclude_similar' => 'Walang magkakamukhang karakter (l, 1, O, 0)',
+
+    'lorem_unit' => 'I-generate',
+
+    'start_with_lorem' => 'Magsimula sa "Lorem ipsum"',
+
+    'html_tags' => 'Mga HTML tag',
+
+    'original' => 'Orihinal na teksto',
+
+    'changed' => 'Binagong teksto',
+
+    'ignore_case' => 'Huwag pansinin ang laki ng titik',
+
+    'ignore_whitespace' => 'Huwag pansinin ang mga espasyo',
+
+    'pattern' => 'Regular expression',
+
+    'test_text' => 'Teksto para sa pagsubok',
+
+    'replacement' => 'Ipalit ang',
+
+    'flag_g' => 'Lahat ng tugma (g)',
+
+    'flag_i' => 'Huwag pansinin ang laki ng titik (i)',
+
+    'flag_m' => 'Multiline (m)',
+
+    'flag_s' => 'Tumutugma ang tuldok sa mga line break (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Mga yunit',
+
+    'bmi_standard' => 'Mga kategorya',
+
     'choices' => [
         'ai' => 'AI (mga litrato)',
         'solid' => 'Solidong background (mga logo)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 kada beat',
         'triplets' => '3 kada beat (triplets)',
         'sixteenth_notes' => '4 kada beat',
+        'percent_of' => 'Porsyento ng isang numero',
+        'what_percent' => 'Ilang porsyento ang isang numero sa isa pa',
+        'percent_change' => 'Pagbabago sa porsyento',
+        'add_percent' => 'Magdagdag ng porsyento',
+        'subtract_percent' => 'Magbawas ng porsyento (diskwento)',
+        'metric' => 'Metric (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'WHO (internasyonal)',
+        'asia_pacific' => 'Asia-Pacific',
+        'free' => 'Malaya',
+        'paragraphs' => 'Mga talata',
+        'sentences' => 'Mga pangungusap',
+        'words' => 'Mga salita',
     ],
 ];

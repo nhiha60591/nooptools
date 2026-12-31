@@ -84,6 +84,19 @@
                             <span class="text-xs text-zinc-400 tabular-nums dark:text-zinc-500" x-text="`${String(options.{{ $key }} ?? '').length}/{{ $option['max_length'] }}`"></span>
                         @endisset
                     </div>
+                    @if ($option['multiline'] ?? false)
+                        <textarea
+                            id="{{ $fieldId }}"
+                            x-model="options.{{ $key }}"
+                            rows="8"
+                            dir="auto"
+                            autocomplete="off"
+                            autocapitalize="off"
+                            spellcheck="false"
+                            @if ($placeholder = $tool->optionPlaceholder($key)) placeholder="{{ $placeholder }}" @endif
+                            class="{{ $controlClasses }} resize-y font-mono text-[13px] leading-6 font-normal"
+                        ></textarea>
+                    @else
                     <input
                         id="{{ $fieldId }}"
                         type="text"
@@ -95,6 +108,7 @@
                         @if ($placeholder = $tool->optionPlaceholder($key)) placeholder="{{ $placeholder }}" @endif
                         class="{{ $controlClasses }}"
                     />
+                    @endif
                 @endif
 
                 @if ($hint)

@@ -187,6 +187,58 @@ return [
 
     'subdivision' => '细分点击',
 
+    'aspect' => '比例',
+
+    'crop_x' => '左边距(px)',
+
+    'crop_y' => '上边距(px)',
+
+    'length' => '长度',
+
+    'include_uppercase' => '大写字母(A–Z)',
+
+    'include_lowercase' => '小写字母(a–z)',
+
+    'include_numbers' => '数字(0–9)',
+
+    'include_symbols' => '符号(!@#)',
+
+    'exclude_similar' => '排除易混淆字符(l、1、O、0)',
+
+    'lorem_unit' => '生成',
+
+    'start_with_lorem' => '以“Lorem ipsum”开头',
+
+    'html_tags' => 'HTML 标签',
+
+    'original' => '原文',
+
+    'changed' => '修改后的文本',
+
+    'ignore_case' => '忽略大小写',
+
+    'ignore_whitespace' => '忽略空格',
+
+    'pattern' => '正则表达式',
+
+    'test_text' => '测试文本',
+
+    'replacement' => '替换为',
+
+    'flag_g' => '全部匹配(g)',
+
+    'flag_i' => '忽略大小写(i)',
+
+    'flag_m' => '多行(m)',
+
+    'flag_s' => '点号匹配换行符(s)',
+
+    'flag_u' => 'Unicode(u)',
+
+    'units' => '单位',
+
+    'bmi_standard' => '分类标准',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '纯色背景（Logo）',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '每拍 2 个音',
         'triplets' => '每拍 3 个音(三连音)',
         'sixteenth_notes' => '每拍 4 个音',
+        'percent_of' => '数字的百分之几',
+        'what_percent' => '一个数是另一个数的百分之几',
+        'percent_change' => '百分比变化',
+        'add_percent' => '增加百分比',
+        'subtract_percent' => '减去百分比(折扣)',
+        'metric' => '公制(cm、kg)',
+        'imperial' => '英制(ft、lb)',
+        'who' => 'WHO(国际标准)',
+        'asia_pacific' => '亚太标准',
+        'free' => '自由',
+        'paragraphs' => '段落',
+        'sentences' => '句子',
+        'words' => '单词',
     ],
 ];

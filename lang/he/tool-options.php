@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'קליקים',
 
+    'aspect' => 'יחס',
+
+    'crop_x' => 'שמאל (px)',
+
+    'crop_y' => 'למעלה (px)',
+
+    'length' => 'אורך',
+
+    'include_uppercase' => 'אותיות גדולות (A–Z)',
+
+    'include_lowercase' => 'אותיות קטנות (a–z)',
+
+    'include_numbers' => 'מספרים (0–9)',
+
+    'include_symbols' => 'סמלים (!@#)',
+
+    'exclude_similar' => 'ללא תווים דומים (l, 1, O, 0)',
+
+    'lorem_unit' => 'יצירה',
+
+    'start_with_lorem' => 'להתחיל ב-"Lorem ipsum"',
+
+    'html_tags' => 'תגי HTML',
+
+    'original' => 'טקסט מקורי',
+
+    'changed' => 'טקסט ששונה',
+
+    'ignore_case' => 'התעלמות מרישיות',
+
+    'ignore_whitespace' => 'התעלמות מרווחים',
+
+    'pattern' => 'ביטוי רגולרי',
+
+    'test_text' => 'טקסט לבדיקה',
+
+    'replacement' => 'החלפה ב-',
+
+    'flag_g' => 'כל ההתאמות (g)',
+
+    'flag_i' => 'התעלמות מרישיות (i)',
+
+    'flag_m' => 'רב-שורתי (m)',
+
+    'flag_s' => 'נקודה תואמת מעברי שורה (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'יחידות',
+
+    'bmi_standard' => 'קטגוריות',
+
     'choices' => [
         'ai' => 'AI (תמונות צילום)',
         'solid' => 'רקע אחיד (לוגואים)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 בפעמה',
         'triplets' => '3 בפעמה (שלישיות)',
         'sixteenth_notes' => '4 בפעמה',
+        'percent_of' => 'אחוז ממספר',
+        'what_percent' => 'כמה אחוזים מספר אחד הוא ממספר אחר',
+        'percent_change' => 'שינוי באחוזים',
+        'add_percent' => 'הוספת אחוז',
+        'subtract_percent' => 'הפחתת אחוז (הנחה)',
+        'metric' => 'מטרי (ס"מ, ק"ג)',
+        'imperial' => 'אימפריאלי (ft, lb)',
+        'who' => 'WHO (בינלאומי)',
+        'asia_pacific' => 'אסיה-פסיפיק',
+        'free' => 'חופשי',
+        'paragraphs' => 'פסקאות',
+        'sentences' => 'משפטים',
+        'words' => 'מילים',
     ],
 ];

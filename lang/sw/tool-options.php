@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Mibofyo',
 
+    'aspect' => 'Uwiano',
+
+    'crop_x' => 'Kushoto (px)',
+
+    'crop_y' => 'Juu (px)',
+
+    'length' => 'Urefu',
+
+    'include_uppercase' => 'Herufi kubwa (A–Z)',
+
+    'include_lowercase' => 'Herufi ndogo (a–z)',
+
+    'include_numbers' => 'Nambari (0–9)',
+
+    'include_symbols' => 'Alama (!@#)',
+
+    'exclude_similar' => 'Bila herufi zinazofanana (l, 1, O, 0)',
+
+    'lorem_unit' => 'Tengeneza',
+
+    'start_with_lorem' => 'Anza na "Lorem ipsum"',
+
+    'html_tags' => 'Lebo za HTML',
+
+    'original' => 'Maandishi asilia',
+
+    'changed' => 'Maandishi yaliyobadilishwa',
+
+    'ignore_case' => 'Puuza herufi kubwa na ndogo',
+
+    'ignore_whitespace' => 'Puuza nafasi',
+
+    'pattern' => 'Usemi wa kawaida (regex)',
+
+    'test_text' => 'Maandishi ya majaribio',
+
+    'replacement' => 'Badilisha na',
+
+    'flag_g' => 'Mechi zote (g)',
+
+    'flag_i' => 'Puuza herufi kubwa na ndogo (i)',
+
+    'flag_m' => 'Mistari mingi (m)',
+
+    'flag_s' => 'Nukta inalingana na mistari mipya (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Vipimo',
+
+    'bmi_standard' => 'Makundi',
+
     'choices' => [
         'ai' => 'AI (picha za kamera)',
         'solid' => 'Mandharinyuma ya rangi moja (nembo)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 kwa kila mpigo',
         'triplets' => '3 kwa kila mpigo (triplets)',
         'sixteenth_notes' => '4 kwa kila mpigo',
+        'percent_of' => 'Asilimia ya nambari',
+        'what_percent' => 'Nambari moja ni asilimia ngapi ya nyingine',
+        'percent_change' => 'Mabadiliko ya asilimia',
+        'add_percent' => 'Ongeza asilimia',
+        'subtract_percent' => 'Punguza asilimia (punguzo)',
+        'metric' => 'Mfumo wa metriki (cm, kg)',
+        'imperial' => 'Mfumo wa imperial (ft, lb)',
+        'who' => 'WHO (kimataifa)',
+        'asia_pacific' => 'Asia-Pasifiki',
+        'free' => 'Huru',
+        'paragraphs' => 'Aya',
+        'sentences' => 'Sentensi',
+        'words' => 'Maneno',
     ],
 ];

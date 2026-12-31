@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'เสียงคลิก',
 
+    'aspect' => 'อัตราส่วน',
+
+    'crop_x' => 'ซ้าย (px)',
+
+    'crop_y' => 'บน (px)',
+
+    'length' => 'ความยาว',
+
+    'include_uppercase' => 'ตัวพิมพ์ใหญ่ (A–Z)',
+
+    'include_lowercase' => 'ตัวพิมพ์เล็ก (a–z)',
+
+    'include_numbers' => 'ตัวเลข (0–9)',
+
+    'include_symbols' => 'สัญลักษณ์ (!@#)',
+
+    'exclude_similar' => 'ไม่ใช้ตัวอักษรที่คล้ายกัน (l, 1, O, 0)',
+
+    'lorem_unit' => 'สร้าง',
+
+    'start_with_lorem' => 'ขึ้นต้นด้วย "Lorem ipsum"',
+
+    'html_tags' => 'แท็ก HTML',
+
+    'original' => 'ข้อความต้นฉบับ',
+
+    'changed' => 'ข้อความที่แก้ไข',
+
+    'ignore_case' => 'ไม่สนใจตัวพิมพ์เล็กใหญ่',
+
+    'ignore_whitespace' => 'ไม่สนใจช่องว่าง',
+
+    'pattern' => 'นิพจน์ทั่วไป (Regular expression)',
+
+    'test_text' => 'ข้อความทดสอบ',
+
+    'replacement' => 'แทนที่ด้วย',
+
+    'flag_g' => 'ทุกรายการที่ตรงกัน (g)',
+
+    'flag_i' => 'ไม่สนใจตัวพิมพ์เล็กใหญ่ (i)',
+
+    'flag_m' => 'หลายบรรทัด (m)',
+
+    'flag_s' => 'จุดตรงกับการขึ้นบรรทัดใหม่ (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'หน่วย',
+
+    'bmi_standard' => 'หมวดหมู่',
+
     'choices' => [
         'ai' => 'AI (รูปถ่าย)',
         'solid' => 'พื้นหลังสีทึบ (โลโก้)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 ตัวต่อจังหวะ',
         'triplets' => '3 ตัวต่อจังหวะ (triplet)',
         'sixteenth_notes' => '4 ตัวต่อจังหวะ',
+        'percent_of' => 'เปอร์เซ็นต์ของตัวเลข',
+        'what_percent' => 'ตัวเลขหนึ่งเป็นกี่เปอร์เซ็นต์ของอีกตัวเลขหนึ่ง',
+        'percent_change' => 'เปอร์เซ็นต์การเปลี่ยนแปลง',
+        'add_percent' => 'บวกเปอร์เซ็นต์',
+        'subtract_percent' => 'ลบเปอร์เซ็นต์ (ส่วนลด)',
+        'metric' => 'เมตริก (cm, kg)',
+        'imperial' => 'อิมพีเรียล (ft, lb)',
+        'who' => 'WHO (สากล)',
+        'asia_pacific' => 'เอเชียแปซิฟิก',
+        'free' => 'อิสระ',
+        'paragraphs' => 'ย่อหน้า',
+        'sentences' => 'ประโยค',
+        'words' => 'คำ',
     ],
 ];

@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Subdivisión',
 
+    'aspect' => 'Proporción',
+
+    'crop_x' => 'Izquierda (px)',
+
+    'crop_y' => 'Superior (px)',
+
+    'length' => 'Longitud',
+
+    'include_uppercase' => 'Mayúsculas (A–Z)',
+
+    'include_lowercase' => 'Minúsculas (a–z)',
+
+    'include_numbers' => 'Números (0–9)',
+
+    'include_symbols' => 'Símbolos (!@#)',
+
+    'exclude_similar' => 'Sin caracteres parecidos (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generar',
+
+    'start_with_lorem' => 'Empezar con "Lorem ipsum"',
+
+    'html_tags' => 'Etiquetas HTML',
+
+    'original' => 'Texto original',
+
+    'changed' => 'Texto modificado',
+
+    'ignore_case' => 'Ignorar mayúsculas y minúsculas',
+
+    'ignore_whitespace' => 'Ignorar espacios',
+
+    'pattern' => 'Expresión regular',
+
+    'test_text' => 'Texto de prueba',
+
+    'replacement' => 'Reemplazar por',
+
+    'flag_g' => 'Todas las coincidencias (g)',
+
+    'flag_i' => 'Ignorar mayúsculas y minúsculas (i)',
+
+    'flag_m' => 'Multilínea (m)',
+
+    'flag_s' => 'El punto coincide con saltos de línea (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Unidades',
+
+    'bmi_standard' => 'Categorías',
+
     'choices' => [
         'ai' => 'IA (fotos)',
         'solid' => 'Fondo sólido (logotipos)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 por tiempo',
         'triplets' => '3 por tiempo (tresillos)',
         'sixteenth_notes' => '4 por tiempo',
+        'percent_of' => 'Porcentaje de un número',
+        'what_percent' => 'Qué porcentaje es un número de otro',
+        'percent_change' => 'Cambio porcentual',
+        'add_percent' => 'Sumar un porcentaje',
+        'subtract_percent' => 'Restar un porcentaje (descuento)',
+        'metric' => 'Métrico (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'OMS (internacional)',
+        'asia_pacific' => 'Asia-Pacífico',
+        'free' => 'Libre',
+        'paragraphs' => 'Párrafos',
+        'sentences' => 'Oraciones',
+        'words' => 'Palabras',
     ],
 ];

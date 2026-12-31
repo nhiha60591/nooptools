@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ક્લિક્સ',
 
+    'aspect' => 'ગુણોત્તર',
+
+    'crop_x' => 'ડાબે (px)',
+
+    'crop_y' => 'ઉપર (px)',
+
+    'length' => 'લંબાઈ',
+
+    'include_uppercase' => 'મોટા અક્ષરો (A–Z)',
+
+    'include_lowercase' => 'નાના અક્ષરો (a–z)',
+
+    'include_numbers' => 'સંખ્યાઓ (0–9)',
+
+    'include_symbols' => 'ચિહ્નો (!@#)',
+
+    'exclude_similar' => 'સરખા દેખાતા અક્ષરો નહીં (l, 1, O, 0)',
+
+    'lorem_unit' => 'બનાવો',
+
+    'start_with_lorem' => '"Lorem ipsum" થી શરૂ કરો',
+
+    'html_tags' => 'HTML ટૅગ',
+
+    'original' => 'મૂળ લખાણ',
+
+    'changed' => 'બદલાયેલું લખાણ',
+
+    'ignore_case' => 'અક્ષરોની કેસ અવગણો',
+
+    'ignore_whitespace' => 'સ્પેસ અવગણો',
+
+    'pattern' => 'રેગ્યુલર એક્સપ્રેશન',
+
+    'test_text' => 'ચકાસણી માટેનું લખાણ',
+
+    'replacement' => 'આનાથી બદલો',
+
+    'flag_g' => 'બધા મેળ (g)',
+
+    'flag_i' => 'કેસ અવગણો (i)',
+
+    'flag_m' => 'બહુ-પંક્તિ (m)',
+
+    'flag_s' => 'ડોટ લાઇન બ્રેક સાથે પણ મેળ ખાય (s)',
+
+    'flag_u' => 'યુનિકોડ (u)',
+
+    'units' => 'એકમો',
+
+    'bmi_standard' => 'શ્રેણીઓ',
+
     'choices' => [
         'ai' => 'AI (ફોટા)',
         'solid' => 'સોલિડ બેકગ્રાઉન્ડ (લોગો)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'બીટ દીઠ 2',
         'triplets' => 'બીટ દીઠ 3 (ટ્રિપલેટ્સ)',
         'sixteenth_notes' => 'બીટ દીઠ 4',
+        'percent_of' => 'સંખ્યાની ટકાવારી',
+        'what_percent' => 'એક સંખ્યા બીજી સંખ્યાના કેટલા ટકા છે',
+        'percent_change' => 'ટકાવારીમાં ફેરફાર',
+        'add_percent' => 'ટકાવારી ઉમેરો',
+        'subtract_percent' => 'ટકાવારી ઘટાડો (ડિસ્કાઉન્ટ)',
+        'metric' => 'મેટ્રિક (સેમી, કિગ્રા)',
+        'imperial' => 'ઇમ્પિરિયલ (ft, lb)',
+        'who' => 'WHO (આંતરરાષ્ટ્રીય)',
+        'asia_pacific' => 'એશિયા-પેસિફિક',
+        'free' => 'મફત',
+        'paragraphs' => 'ફકરા',
+        'sentences' => 'વાક્યો',
+        'words' => 'શબ્દો',
     ],
 ];

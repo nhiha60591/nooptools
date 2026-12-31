@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tap tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Calculateur de pourcentage',
+        'title' => 'Calculateur de pourcentage - Pourcentage d\'un nombre, augmentation et remise',
+        'description' => 'Calculez le pourcentage d\'un nombre, le pourcentage que représente un nombre par rapport à un autre, une variation en pourcentage, ou un prix après une remise ou une augmentation.',
+        'faq' => [
+            [
+                'question' => 'Comment calculer le pourcentage d\'un nombre ?',
+                'answer' => 'Multipliez le nombre par le pourcentage, puis divisez par 100. 20 % de 150, c\'est 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Comment calculer un pourcentage d\'augmentation ?',
+                'answer' => 'Soustrayez l\'ancien nombre du nouveau, divisez par l\'ancien nombre et multipliez par 100. De 80 à 100, on obtient (100 − 80) ÷ 80 × 100 = 25 %.',
+            ],
+            [
+                'question' => 'Pourquoi une augmentation de 20 % suivie d\'une baisse de 20 % ne ramène-t-elle pas au point de départ ?',
+                'answer' => 'Chaque pourcentage est calculé sur un nombre différent. 100 plus 20 % font 120, et 20 % de 120 font 24, donc vous finissez à 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Pourcentage',
+            'number' => 'Nombre',
+            'part' => 'Partie',
+            'whole' => 'Total',
+            'from_value' => 'Ancien nombre',
+            'to_value' => 'Nouveau nombre',
+        ],
+        'labels' => [
+            'result' => 'Résultat',
+            'remaining' => 'Reste',
+            'increase' => 'Augmentation',
+            'decrease' => 'Diminution',
+            'difference' => 'Différence',
+            'added' => 'Ajouté',
+            'saved' => 'Déduit',
+            'percent' => 'Pourcentage',
+            'number' => 'Nombre',
+            'part' => 'Partie',
+            'whole' => 'Total',
+            'from_value' => 'Ancien nombre',
+            'to_value' => 'Nouveau nombre',
+            'formula' => 'Formule',
+            'whole_required' => 'Le total ne peut pas être 0',
+            'from_required' => 'L\'ancien nombre ne peut pas être 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Calculateur d\'âge',
+        'title' => 'Calculateur d\'âge - Âge exact en années, mois et jours',
+        'description' => 'Trouvez votre âge exact en années, mois et jours à partir de votre date de naissance, ainsi que le nombre total de jours vécus et le temps restant avant votre prochain anniversaire.',
+        'faq' => [
+            [
+                'question' => 'Comment l\'âge est-il calculé ?',
+                'answer' => 'Le calcul compte les années complètes depuis la date de naissance, puis les mois complets, puis les jours restants. Les années bissextiles et la durée variable des mois sont pris en compte.',
+            ],
+            [
+                'question' => 'Puis-je connaître mon âge à une autre date ?',
+                'answer' => 'Oui. Modifiez la deuxième date pour choisir n\'importe quel jour postérieur à la date de naissance, dans le passé ou dans le futur.',
+            ],
+            [
+                'question' => 'Et si je suis né(e) le 29 février ?',
+                'answer' => 'Les années sans 29 février, ce calculateur considère que votre anniversaire tombe le 28 février.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Date de naissance',
+            'on_date' => 'Âge à cette date',
+        ],
+        'labels' => [
+            'age' => 'Âge',
+            'next_birthday' => 'Temps avant le prochain anniversaire',
+            'born_on' => 'Né(e) le',
+            'total_months' => 'Total de mois',
+            'total_weeks' => 'Total de semaines',
+            'total_days' => 'Total de jours',
+            'total_hours' => 'Total d\'heures',
+            'next_age' => 'Âge au prochain anniversaire',
+            'date_required' => 'Saisissez les deux dates',
+            'birth_after' => 'La date de naissance doit être antérieure à l\'autre date',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Calculateur d\'IMC',
+        'title' => 'Calculateur d\'IMC - Indice de masse corporelle en kg ou en lb',
+        'description' => 'Calculez votre indice de masse corporelle (IMC) à partir de la taille et du poids, découvrez votre catégorie et la plage de poids santé pour votre taille.',
+        'faq' => [
+            [
+                'question' => 'Comment calcule-t-on l\'IMC ?',
+                'answer' => 'L\'IMC correspond à votre poids en kilogrammes divisé par le carré de votre taille en mètres. Pour 65 kg et 1,70 m, il est de 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Quelles catégories dois-je choisir ?',
+                'answer' => 'Les catégories de l\'OMS sont utilisées à l\'échelle internationale. Celles d\'Asie-Pacifique fixent le surpoids à 23 et l\'obésité à 25, car les risques pour la santé apparaissent à un IMC plus bas dans de nombreuses populations asiatiques.',
+            ],
+            [
+                'question' => 'L\'IMC est-il fiable pour tout le monde ?',
+                'answer' => 'Non. Il ne distingue pas la masse musculaire de la masse grasse, il peut donc être trompeur pour les sportifs et les personnes âgées. Il n\'est pas adapté à la grossesse, et les enfants ont besoin de courbes selon leur âge et leur sexe. Seul un médecin peut évaluer correctement votre santé.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Taille (cm)',
+            'weight_kg' => 'Poids (kg)',
+            'height_ft' => 'Taille (pieds)',
+            'height_in' => 'Taille (pouces)',
+            'weight_lb' => 'Poids (livres)',
+        ],
+        'labels' => [
+            'bmi' => 'IMC',
+            'healthy_weight' => 'Plage de poids santé',
+            'for_your_height' => 'pour votre taille',
+            'underweight' => 'Insuffisance pondérale',
+            'healthy' => 'Poids normal',
+            'overweight' => 'Surpoids',
+            'obese' => 'Obésité',
+            'size_required' => 'Saisissez votre taille et votre poids',
+            'height_unlikely' => 'Vérifiez la taille. Elle doit être comprise entre 50 et 300 cm',
+            'note' => 'Réservé aux adultes. L\'IMC est un indicateur de dépistage, pas un diagnostic.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Outil de recadrage d\'image',
+        'title' => 'Recadrer une image en ligne - Outil de recadrage photo gratuit',
+        'description' => 'Recadrez une image JPG, PNG ou WebP en faisant glisser un cadre, avec des ratios fixes (carré, 16:9, 4:5) ou une taille exacte en pixels. Fonctionne dans votre navigateur.',
+        'faq' => [
+            [
+                'question' => 'Comment recadrer à une taille exacte ?',
+                'answer' => 'Saisissez la largeur et la hauteur en pixels, puis faites glisser le cadre sur la partie que vous souhaitez conserver.',
+            ],
+            [
+                'question' => 'Le recadrage réduit-il la qualité ?',
+                'answer' => 'La partie conservée n\'est pas redimensionnée. Un PNG reste sans perte, tandis qu\'un JPG ou un WebP est réenregistré en haute qualité.',
+            ],
+            [
+                'question' => 'Mon image est-elle envoyée sur un serveur ?',
+                'answer' => 'Non. L\'image est recadrée dans votre navigateur et ne quitte jamais votre appareil.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Zone de recadrage : faites-la glisser ou utilisez les touches fléchées pour la déplacer',
+            'unsupported' => 'Votre navigateur ne peut pas ouvrir cette image. Essayez un fichier PNG, JPG, GIF ou WebP',
+            'original_size' => 'avant : :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Générateur de mot de passe',
+        'title' => 'Générateur de mot de passe fort - Aléatoire et sécurisé',
+        'description' => 'Générez des mots de passe aléatoires et robustes. Choisissez la longueur et l\'utilisation de majuscules, minuscules, chiffres et symboles. Créés dans votre navigateur.',
+        'faq' => [
+            [
+                'question' => 'Quelle doit être la longueur d\'un mot de passe ?',
+                'answer' => 'Utilisez au moins 12 caractères, et 16 ou plus pour les comptes importants. La longueur apporte plus de sécurité que l\'ajout de symboles.',
+            ],
+            [
+                'question' => 'Ces mots de passe sont-ils sûrs ?',
+                'answer' => 'Oui. Ils proviennent du générateur aléatoire cryptographique de votre navigateur et ne sont jamais envoyés ni stockés. Enregistrez celui que vous utilisez dans un gestionnaire de mots de passe.',
+            ],
+            [
+                'question' => 'Que sont les caractères ambigus ?',
+                'answer' => 'Des caractères faciles à confondre : I, l et 1, ainsi que O, o et 0. Excluez-les si le mot de passe doit être lu ou saisi à la main.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Activez au moins un type de caractères',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Générateur de Lorem Ipsum',
+        'title' => 'Générateur de Lorem Ipsum - Faux texte',
+        'description' => 'Générez du faux texte lorem ipsum par paragraphes, phrases ou mots, en texte brut ou avec des balises de paragraphe HTML.',
+        'faq' => [
+            [
+                'question' => 'Qu\'est-ce que le lorem ipsum ?',
+                'answer' => 'Du latin brouillé utilisé pour remplir une maquette avant que le vrai texte ne soit prêt. Il s\'inspire d\'une œuvre de Cicéron datant de 45 av. J.-C.',
+            ],
+            [
+                'question' => 'Pourquoi ne pas utiliser du vrai texte ?',
+                'answer' => 'Un texte lisible attire l\'attention sur son sens. Un faux texte permet de juger la mise en page, les polices et l\'espacement.',
+            ],
+            [
+                'question' => 'Puis-je l\'obtenir en HTML ?',
+                'answer' => 'Oui. Activez l\'option des balises HTML pour entourer chaque paragraphe de balises <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Comparateur de texte',
+        'title' => 'Comparateur de texte - Comparer deux textes en ligne',
+        'description' => 'Comparez deux textes et voyez ce qui a été ajouté, supprimé ou modifié, ligne par ligne et mot par mot. Votre texte reste dans votre navigateur.',
+        'faq' => [
+            [
+                'question' => 'Que signifient les couleurs ?',
+                'answer' => 'Les lignes rouges n\'existent que dans le texte d\'origine et les lignes vertes que dans le texte modifié. Les mots qui diffèrent à l\'intérieur d\'une ligne sont davantage mis en évidence.',
+            ],
+            [
+                'question' => 'Puis-je ignorer les espaces ou les majuscules ?',
+                'answer' => 'Oui. Activez Ignorer les espaces ou Ignorer la casse : les lignes qui ne diffèrent que sur ce point sont considérées comme identiques.',
+            ],
+            [
+                'question' => 'Que me donne le bouton Copier ?',
+                'answer' => 'Un diff unifié, le format utilisé par Git et les outils de patch, avec − pour les lignes supprimées et + pour les lignes ajoutées.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Collez la première version ici',
+            'placeholder_changed' => 'Collez la seconde version ici',
+            'empty' => 'Collez deux versions d\'un texte pour voir les différences.',
+            'identical' => 'Les textes sont identiques',
+            'added' => 'Lignes ajoutées : :count',
+            'removed' => 'Lignes supprimées : :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Testeur de regex',
+        'title' => 'Testeur de regex - Testez vos expressions régulières en ligne',
+        'description' => 'Testez une expression régulière sur votre texte. Visualisez chaque correspondance surlignée avec sa position et ses groupes, et prévisualisez un remplacement.',
+        'faq' => [
+            [
+                'question' => 'Quelle syntaxe de regex est utilisée ?',
+                'answer' => 'JavaScript, tel qu\'exécuté par votre navigateur. La plupart des motifs fonctionnent de la même façon en PHP, Python et Java, mais certaines fonctionnalités diffèrent, comme le lookbehind et les groupes nommés.',
+            ],
+            [
+                'question' => 'Comment utiliser les groupes dans le remplacement ?',
+                'answer' => 'Écrivez $1 pour le premier groupe, $2 pour le deuxième, $<name> pour un groupe nommé et $& pour la correspondance entière.',
+            ],
+            [
+                'question' => 'Pourquoi l\'outil indique-t-il que mon motif est trop long à exécuter ?',
+                'answer' => 'Des répétitions imbriquées comme (a+)+ peuvent obliger le moteur à essayer un nombre énorme de combinaisons. Le test s\'arrête après 2 secondes pour éviter que la page ne se fige.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'ex. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Collez le texte à analyser',
+            'placeholder_replacement' => 'ex. $1',
+            'hint_pattern' => 'Sans barres obliques autour. Définissez les drapeaux ci-dessus.',
+            'hint_replacement' => 'Facultatif. Renseignez-le pour voir le texte après remplacement.',
+            'empty' => 'Saisissez un motif pour voir ses correspondances.',
+            'match_count' => 'Correspondances : :count',
+            'replaced' => 'Après remplacement',
+            'too_slow' => 'Ce motif est trop long à exécuter. Simplifiez-le, par exemple en supprimant les répétitions imbriquées.',
+        ],
+    ],
 ];

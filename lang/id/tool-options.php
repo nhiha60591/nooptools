@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Klik',
 
+    'aspect' => 'Rasio',
+
+    'crop_x' => 'Kiri (px)',
+
+    'crop_y' => 'Atas (px)',
+
+    'length' => 'Panjang',
+
+    'include_uppercase' => 'Huruf besar (A–Z)',
+
+    'include_lowercase' => 'Huruf kecil (a–z)',
+
+    'include_numbers' => 'Angka (0–9)',
+
+    'include_symbols' => 'Simbol (!@#)',
+
+    'exclude_similar' => 'Tanpa karakter mirip (l, 1, O, 0)',
+
+    'lorem_unit' => 'Buat',
+
+    'start_with_lorem' => 'Mulai dengan "Lorem ipsum"',
+
+    'html_tags' => 'Tag HTML',
+
+    'original' => 'Teks asli',
+
+    'changed' => 'Teks yang diubah',
+
+    'ignore_case' => 'Abaikan huruf besar/kecil',
+
+    'ignore_whitespace' => 'Abaikan spasi',
+
+    'pattern' => 'Ekspresi reguler',
+
+    'test_text' => 'Teks uji',
+
+    'replacement' => 'Ganti dengan',
+
+    'flag_g' => 'Semua kecocokan (g)',
+
+    'flag_i' => 'Abaikan huruf besar/kecil (i)',
+
+    'flag_m' => 'Multibaris (m)',
+
+    'flag_s' => 'Titik cocok dengan pemisah baris (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Satuan',
+
+    'bmi_standard' => 'Kategori',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang solid (logo)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 per ketukan',
         'triplets' => '3 per ketukan (triplet)',
         'sixteenth_notes' => '4 per ketukan',
+        'percent_of' => 'Persentase dari suatu angka',
+        'what_percent' => 'Berapa persen suatu angka dari angka lain',
+        'percent_change' => 'Perubahan persentase',
+        'add_percent' => 'Tambah persentase',
+        'subtract_percent' => 'Kurangi persentase (diskon)',
+        'metric' => 'Metrik (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'WHO (internasional)',
+        'asia_pacific' => 'Asia-Pasifik',
+        'free' => 'Bebas',
+        'paragraphs' => 'Paragraf',
+        'sentences' => 'Kalimat',
+        'words' => 'Kata',
     ],
 ];

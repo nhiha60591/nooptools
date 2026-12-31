@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tap-Tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Prozentrechner',
+        'title' => 'Prozentrechner - Prozentwert, Aufschlag & Rabatt',
+        'description' => 'Berechne den Prozentwert einer Zahl, wie viel Prozent eine Zahl von einer anderen ist, eine prozentuale Veränderung oder einen Preis nach Rabatt oder Aufschlag.',
+        'faq' => [
+            [
+                'question' => 'Wie berechne ich den Prozentwert einer Zahl?',
+                'answer' => 'Multipliziere die Zahl mit dem Prozentsatz und teile durch 100. 20 % von 150 sind 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Wie berechne ich eine prozentuale Erhöhung?',
+                'answer' => 'Ziehe die alte Zahl von der neuen ab, teile durch die alte Zahl und multipliziere mit 100. Von 80 auf 100 sind es (100 − 80) ÷ 80 × 100 = 25 %.',
+            ],
+            [
+                'question' => 'Warum führt eine Erhöhung um 20 % gefolgt von einer Senkung um 20 % nicht zum Ausgangswert zurück?',
+                'answer' => 'Jeder Prozentsatz bezieht sich auf eine andere Zahl. 100 plus 20 % sind 120, und 20 % von 120 sind 24, also landest du bei 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Prozentsatz',
+            'number' => 'Zahl',
+            'part' => 'Teil',
+            'whole' => 'Ganzes',
+            'from_value' => 'Alter Wert',
+            'to_value' => 'Neuer Wert',
+        ],
+        'labels' => [
+            'result' => 'Ergebnis',
+            'remaining' => 'Rest',
+            'increase' => 'Erhöhung',
+            'decrease' => 'Verringerung',
+            'difference' => 'Differenz',
+            'added' => 'Hinzugefügt',
+            'saved' => 'Abgezogen',
+            'percent' => 'Prozentsatz',
+            'number' => 'Zahl',
+            'part' => 'Teil',
+            'whole' => 'Ganzes',
+            'from_value' => 'Alter Wert',
+            'to_value' => 'Neuer Wert',
+            'formula' => 'Formel',
+            'whole_required' => 'Das Ganze darf nicht 0 sein',
+            'from_required' => 'Der alte Wert darf nicht 0 sein',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Altersrechner',
+        'title' => 'Altersrechner - Genaues Alter in Jahren, Monaten & Tagen',
+        'description' => 'Ermittle dein genaues Alter in Jahren, Monaten und Tagen anhand deines Geburtsdatums, dazu die insgesamt gelebten Tage und die Zeit bis zum nächsten Geburtstag.',
+        'faq' => [
+            [
+                'question' => 'Wie wird das Alter berechnet?',
+                'answer' => 'Es werden die vollen Jahre seit dem Geburtsdatum gezählt, dann die vollen Monate und schließlich die übrigen Tage. Schaltjahre und die unterschiedlichen Monatslängen werden berücksichtigt.',
+            ],
+            [
+                'question' => 'Kann ich mein Alter an einem anderen Datum berechnen?',
+                'answer' => 'Ja. Ändere das zweite Datum auf einen beliebigen Tag nach dem Geburtsdatum, in der Vergangenheit oder Zukunft.',
+            ],
+            [
+                'question' => 'Was ist, wenn ich am 29. Februar geboren bin?',
+                'answer' => 'In Jahren ohne 29. Februar zählt dieser Rechner deinen Geburtstag am 28. Februar.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Geburtsdatum',
+            'on_date' => 'Alter am folgenden Datum',
+        ],
+        'labels' => [
+            'age' => 'Alter',
+            'next_birthday' => 'Zeit bis zum nächsten Geburtstag',
+            'born_on' => 'Geboren am',
+            'total_months' => 'Monate insgesamt',
+            'total_weeks' => 'Wochen insgesamt',
+            'total_days' => 'Tage insgesamt',
+            'total_hours' => 'Stunden insgesamt',
+            'next_age' => 'Alter am nächsten Geburtstag',
+            'date_required' => 'Gib beide Daten ein',
+            'birth_after' => 'Das Geburtsdatum muss vor dem anderen Datum liegen',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI-Rechner',
+        'title' => 'BMI-Rechner - Body-Mass-Index in kg oder lb',
+        'description' => 'Berechne deinen Body-Mass-Index (BMI) aus Körpergröße und Gewicht, sieh dir die Kategorie an und finde den gesunden Gewichtsbereich für deine Größe.',
+        'faq' => [
+            [
+                'question' => 'Wie wird der BMI berechnet?',
+                'answer' => 'Der BMI ist dein Gewicht in Kilogramm geteilt durch das Quadrat deiner Körpergröße in Metern. Bei 65 kg und 1,70 m ergibt das 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Welche Kategorien sollte ich wählen?',
+                'answer' => 'Die WHO-Kategorien werden international verwendet. Bei den asiatisch-pazifischen beginnt Übergewicht ab 23 und Adipositas ab 25, da gesundheitliche Risiken bei vielen asiatischen Bevölkerungsgruppen schon bei einem niedrigeren BMI auftreten.',
+            ],
+            [
+                'question' => 'Ist der BMI für jeden genau?',
+                'answer' => 'Nein. Er unterscheidet nicht zwischen Muskeln und Fett und kann daher bei Sportlern und älteren Menschen irreführend sein. Für Schwangere ist er nicht gedacht, und bei Kindern braucht man Tabellen für Alter und Geschlecht. Ob du gesund bist, kann eine Ärztin oder ein Arzt richtig beurteilen.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Körpergröße (cm)',
+            'weight_kg' => 'Gewicht (kg)',
+            'height_ft' => 'Körpergröße (Fuß)',
+            'height_in' => 'Körpergröße (Zoll)',
+            'weight_lb' => 'Gewicht (Pfund)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Gesunder Gewichtsbereich',
+            'for_your_height' => 'für deine Körpergröße',
+            'underweight' => 'Untergewicht',
+            'healthy' => 'Normalgewicht',
+            'overweight' => 'Übergewicht',
+            'obese' => 'Adipositas',
+            'size_required' => 'Gib deine Körpergröße und dein Gewicht ein',
+            'height_unlikely' => 'Überprüfe die Körpergröße. Sie sollte zwischen 50 und 300 cm liegen',
+            'note' => 'Nur für Erwachsene. Der BMI ist ein Orientierungswert, keine Diagnose.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Bildzuschnitt',
+        'title' => 'Bilder online zuschneiden - kostenloses Foto-Zuschneidetool',
+        'description' => 'Schneide ein JPG-, PNG- oder WebP-Bild zu, indem du einen Rahmen aufziehst, mit festen Seitenverhältnissen wie Quadrat, 16:9 und 4:5 oder einer exakten Größe in Pixeln. Läuft in deinem Browser.',
+        'faq' => [
+            [
+                'question' => 'Wie schneide ich auf eine exakte Größe zu?',
+                'answer' => 'Gib Breite und Höhe in Pixeln ein und ziehe dann den Rahmen auf den Bereich, den du behalten möchtest.',
+            ],
+            [
+                'question' => 'Verringert das Zuschneiden die Qualität?',
+                'answer' => 'Der Bereich, den du behältst, wird nicht in der Größe verändert. Ein PNG bleibt verlustfrei, ein JPG oder WebP wird erneut in hoher Qualität gespeichert.',
+            ],
+            [
+                'question' => 'Wird mein Bild hochgeladen?',
+                'answer' => 'Nein. Das Bild wird in deinem Browser zugeschnitten und verlässt nie dein Gerät.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Zuschneidebereich: Ziehe ihn oder verschiebe ihn mit den Pfeiltasten',
+            'unsupported' => 'Dein Browser kann dieses Bild nicht öffnen. Versuche es mit einer PNG-, JPG-, GIF- oder WebP-Datei',
+            'original_size' => 'war :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Passwort-Generator',
+        'title' => 'Starker Passwort-Generator – zufällig & sicher',
+        'description' => 'Erzeuge starke zufällige Passwörter. Wähle die Länge und ob Groß- und Kleinbuchstaben, Zahlen und Sonderzeichen verwendet werden sollen. Erstellt in deinem Browser.',
+        'faq' => [
+            [
+                'question' => 'Wie lang sollte ein Passwort sein?',
+                'answer' => 'Verwende mindestens 12 Zeichen, für wichtige Konten besser 16 oder mehr. Mehr Länge bringt mehr Sicherheit als zusätzliche Sonderzeichen.',
+            ],
+            [
+                'question' => 'Sind diese Passwörter sicher?',
+                'answer' => 'Ja. Sie stammen aus dem kryptografischen Zufallsgenerator deines Browsers und werden weder gesendet noch gespeichert. Speichere das Passwort, das du verwendest, in einem Passwortmanager.',
+            ],
+            [
+                'question' => 'Was sind ähnlich aussehende Zeichen?',
+                'answer' => 'Zeichen, die leicht verwechselt werden: I, l und 1 sowie O, o und 0. Lass sie weg, wenn jemand das Passwort von Hand lesen oder eintippen muss.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Aktiviere mindestens eine Zeichenart',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem-Ipsum-Generator',
+        'title' => 'Lorem-Ipsum-Generator – Platzhaltertext',
+        'description' => 'Erzeuge Lorem-ipsum-Platzhaltertext nach Absätzen, Sätzen oder Wörtern, als reinen Text oder mit HTML-Absatz-Tags.',
+        'faq' => [
+            [
+                'question' => 'Was ist Lorem ipsum?',
+                'answer' => 'Durcheinandergewürfeltes Latein, mit dem ein Layout gefüllt wird, bevor der echte Text fertig ist. Es basiert auf einem Werk von Cicero aus dem Jahr 45 v. Chr.',
+            ],
+            [
+                'question' => 'Warum nicht echten Text verwenden?',
+                'answer' => 'Lesbarer Text lenkt die Aufmerksamkeit auf seinen Inhalt. Mit Platzhaltertext lassen sich Layout, Schriftarten und Abstände besser beurteilen.',
+            ],
+            [
+                'question' => 'Kann ich ihn als HTML erhalten?',
+                'answer' => 'Ja. Aktiviere die Option HTML-Tags, um jeden Absatz in <p>-Tags zu setzen.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Text-Diff-Tool',
+        'title' => 'Text-Diff – zwei Texte online vergleichen',
+        'description' => 'Vergleiche zwei Texte und sieh zeilen- und wortweise, was hinzugefügt, entfernt oder geändert wurde. Dein Text bleibt in deinem Browser.',
+        'faq' => [
+            [
+                'question' => 'Was bedeuten die Farben?',
+                'answer' => 'Rote Zeilen stehen nur im Originaltext, grüne Zeilen nur im geänderten Text. Die Wörter, die sich innerhalb einer Zeile unterscheiden, sind stärker hervorgehoben.',
+            ],
+            [
+                'question' => 'Kann ich Leerzeichen oder Groß- und Kleinschreibung ignorieren?',
+                'answer' => 'Ja. Aktiviere Leerzeichen ignorieren oder Groß-/Kleinschreibung ignorieren, dann gelten Zeilen, die sich nur darin unterscheiden, als gleich.',
+            ],
+            [
+                'question' => 'Was kopiere ich mit Kopieren?',
+                'answer' => 'Ein Unified Diff, das von Git und Patch-Tools verwendete Format, mit − für entfernte und + für hinzugefügte Zeilen.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Füge hier die erste Version ein',
+            'placeholder_changed' => 'Füge hier die zweite Version ein',
+            'empty' => 'Füge zwei Versionen eines Textes ein, um die Unterschiede zu sehen.',
+            'identical' => 'Die Texte sind identisch',
+            'added' => 'Hinzugefügte Zeilen: :count',
+            'removed' => 'Entfernte Zeilen: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex-Tester',
+        'title' => 'Regex-Tester – Reguläre Ausdrücke online testen',
+        'description' => 'Teste einen regulären Ausdruck an deinem Text. Sieh alle Treffer farbig markiert mit Position und Gruppen und prüfe eine Ersetzung in der Vorschau.',
+        'faq' => [
+            [
+                'question' => 'Welche Regex-Syntax wird verwendet?',
+                'answer' => 'JavaScript, so wie dein Browser es ausführt. Die meisten Muster funktionieren in PHP, Python und Java genauso, einige Funktionen wie Lookbehind und benannte Gruppen unterscheiden sich jedoch.',
+            ],
+            [
+                'question' => 'Wie verwende ich Gruppen in der Ersetzung?',
+                'answer' => 'Schreibe $1 für die erste Gruppe, $2 für die zweite, $<name> für eine benannte Gruppe und $& für den gesamten Treffer.',
+            ],
+            [
+                'question' => 'Warum erscheint die Meldung, dass mein Muster zu lange dauert?',
+                'answer' => 'Verschachtelte Wiederholungen wie (a+)+ können dazu führen, dass die Engine extrem viele Kombinationen durchprobiert. Der Test wird nach 2 Sekunden abgebrochen, damit die Seite nicht einfriert.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'z. B. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Text zum Durchsuchen einfügen',
+            'placeholder_replacement' => 'z. B. $1',
+            'hint_pattern' => 'Ohne Schrägstriche außen herum. Die Flags stellst du oben ein.',
+            'hint_replacement' => 'Optional. Gib hier etwas ein, um den Text nach dem Ersetzen zu sehen.',
+            'empty' => 'Gib ein Muster ein, um die Treffer zu sehen.',
+            'match_count' => 'Treffer: :count',
+            'replaced' => 'Nach dem Ersetzen',
+            'too_slow' => 'Dieses Muster dauert zu lange. Vereinfache es, zum Beispiel indem du verschachtelte Wiederholungen entfernst.',
+        ],
+    ],
 ];

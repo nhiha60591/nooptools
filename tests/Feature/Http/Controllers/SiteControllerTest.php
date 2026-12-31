@@ -64,7 +64,7 @@ describe('category', function () {
     it('groups the image tools in their own category', function () {
         $this->get('/en/images')
             ->assertOk()
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator', 'image-cropper']);
     });
 
     it('groups the music tools in their own category', function () {
@@ -72,6 +72,13 @@ describe('category', function () {
             ->assertOk()
             ->assertSee('Music tools')
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['virtual-piano', 'piano-chord-finder', 'piano-scale-finder', 'piano-note-trainer', 'metronome']);
+    });
+
+    it('groups the everyday calculators in their own category', function () {
+        $this->get('/en/everyday')
+            ->assertOk()
+            ->assertSee('Everyday calculators')
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['percentage-calculator', 'age-calculator', 'bmi-calculator']);
     });
 
     it('returns 404 for an unknown category', function () {

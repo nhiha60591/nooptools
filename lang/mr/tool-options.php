@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'क्लिक्स',
 
+    'aspect' => 'गुणोत्तर',
+
+    'crop_x' => 'डावीकडून (px)',
+
+    'crop_y' => 'वरून (px)',
+
+    'length' => 'लांबी',
+
+    'include_uppercase' => 'अपरकेस (A–Z)',
+
+    'include_lowercase' => 'लोअरकेस (a–z)',
+
+    'include_numbers' => 'अंक (0–9)',
+
+    'include_symbols' => 'चिन्हे (!@#)',
+
+    'exclude_similar' => 'सारखी दिसणारी अक्षरे नको (l, 1, O, 0)',
+
+    'lorem_unit' => 'तयार करा',
+
+    'start_with_lorem' => '"Lorem ipsum" ने सुरुवात करा',
+
+    'html_tags' => 'HTML टॅग',
+
+    'original' => 'मूळ मजकूर',
+
+    'changed' => 'बदललेला मजकूर',
+
+    'ignore_case' => 'केस दुर्लक्षित करा',
+
+    'ignore_whitespace' => 'स्पेस दुर्लक्षित करा',
+
+    'pattern' => 'रेग्युलर एक्स्प्रेशन',
+
+    'test_text' => 'चाचणी मजकूर',
+
+    'replacement' => 'याने बदला',
+
+    'flag_g' => 'सर्व जुळण्या (g)',
+
+    'flag_i' => 'केस दुर्लक्षित करा (i)',
+
+    'flag_m' => 'बहुओळी (m)',
+
+    'flag_s' => 'डॉट ओळीतील खंड जुळवतो (s)',
+
+    'flag_u' => 'युनिकोड (u)',
+
+    'units' => 'एकके',
+
+    'bmi_standard' => 'श्रेणी',
+
     'choices' => [
         'ai' => 'AI (फोटो)',
         'solid' => 'एकरंगी बॅकग्राउंड (लोगो)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'प्रति बीट २',
         'triplets' => 'प्रति बीट ३ (ट्रिपलेट्स)',
         'sixteenth_notes' => 'प्रति बीट ४',
+        'percent_of' => 'एखाद्या संख्येची टक्केवारी',
+        'what_percent' => 'एक संख्या दुसरीच्या किती टक्के आहे',
+        'percent_change' => 'टक्केवारीतील बदल',
+        'add_percent' => 'टक्केवारी जोडा',
+        'subtract_percent' => 'टक्केवारी वजा करा (सवलत)',
+        'metric' => 'मेट्रिक (cm, kg)',
+        'imperial' => 'इम्पीरियल (ft, lb)',
+        'who' => 'WHO (आंतरराष्ट्रीय)',
+        'asia_pacific' => 'आशिया-पॅसिफिक',
+        'free' => 'मोफत',
+        'paragraphs' => 'परिच्छेद',
+        'sentences' => 'वाक्ये',
+        'words' => 'शब्द',
     ],
 ];

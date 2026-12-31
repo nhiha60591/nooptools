@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Pulsații',
 
+    'aspect' => 'Raport',
+
+    'crop_x' => 'Stânga (px)',
+
+    'crop_y' => 'Sus (px)',
+
+    'length' => 'Lungime',
+
+    'include_uppercase' => 'Majuscule (A–Z)',
+
+    'include_lowercase' => 'Minuscule (a–z)',
+
+    'include_numbers' => 'Cifre (0–9)',
+
+    'include_symbols' => 'Simboluri (!@#)',
+
+    'exclude_similar' => 'Fără caractere asemănătoare (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generează',
+
+    'start_with_lorem' => 'Începe cu „Lorem ipsum”',
+
+    'html_tags' => 'Etichete HTML',
+
+    'original' => 'Text original',
+
+    'changed' => 'Text modificat',
+
+    'ignore_case' => 'Ignoră majusculele',
+
+    'ignore_whitespace' => 'Ignoră spațiile',
+
+    'pattern' => 'Expresie regulată',
+
+    'test_text' => 'Text de test',
+
+    'replacement' => 'Înlocuiește cu',
+
+    'flag_g' => 'Toate potrivirile (g)',
+
+    'flag_i' => 'Ignoră majusculele (i)',
+
+    'flag_m' => 'Multilinie (m)',
+
+    'flag_s' => 'Punctul include și sfârșiturile de rând (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Unități',
+
+    'bmi_standard' => 'Categorii',
+
     'choices' => [
         'ai' => 'AI (fotografii)',
         'solid' => 'Fundal uniform (logo-uri)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 pe timp',
         'triplets' => '3 pe timp (triolete)',
         'sixteenth_notes' => '4 pe timp',
+        'percent_of' => 'Procent dintr-un număr',
+        'what_percent' => 'Ce procent reprezintă un număr din altul',
+        'percent_change' => 'Variație procentuală',
+        'add_percent' => 'Adaugă un procent',
+        'subtract_percent' => 'Scade un procent (reducere)',
+        'metric' => 'Metric (cm, kg)',
+        'imperial' => 'Imperial (ft, lb)',
+        'who' => 'OMS (internațional)',
+        'asia_pacific' => 'Asia-Pacific',
+        'free' => 'Liber',
+        'paragraphs' => 'Paragrafe',
+        'sentences' => 'Propoziții',
+        'words' => 'Cuvinte',
     ],
 ];

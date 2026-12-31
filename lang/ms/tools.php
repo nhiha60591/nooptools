@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Ketik tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Kalkulator Peratusan',
+        'title' => 'Kalkulator Peratusan - Peratus Daripada, Kenaikan & Diskaun',
+        'description' => 'Kira peratusan sesuatu nombor, berapa peratus satu nombor daripada nombor lain, perubahan peratusan, atau harga selepas diskaun atau kenaikan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara mengira peratusan sesuatu nombor?',
+                'answer' => 'Darabkan nombor itu dengan peratusan, kemudian bahagikan dengan 100. 20% daripada 150 ialah 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Bagaimana cara mengira peratus kenaikan?',
+                'answer' => 'Tolak nombor lama daripada nombor baharu, bahagikan dengan nombor lama, kemudian darabkan dengan 100. Daripada 80 kepada 100 ialah (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Mengapakah kenaikan 20% diikuti penurunan 20% tidak kembali kepada nilai asal?',
+                'answer' => 'Setiap peratusan diambil daripada nombor yang berbeza. 100 campur 20% ialah 120, dan 20% daripada 120 ialah 24, jadi anda berakhir pada 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Peratusan',
+            'number' => 'Nombor',
+            'part' => 'Bahagian',
+            'whole' => 'Keseluruhan',
+            'from_value' => 'Nombor lama',
+            'to_value' => 'Nombor baharu',
+        ],
+        'labels' => [
+            'result' => 'Hasil',
+            'remaining' => 'Baki',
+            'increase' => 'Kenaikan',
+            'decrease' => 'Penurunan',
+            'difference' => 'Perbezaan',
+            'added' => 'Ditambah',
+            'saved' => 'Ditolak',
+            'percent' => 'Peratusan',
+            'number' => 'Nombor',
+            'part' => 'Bahagian',
+            'whole' => 'Keseluruhan',
+            'from_value' => 'Nombor lama',
+            'to_value' => 'Nombor baharu',
+            'formula' => 'Formula',
+            'whole_required' => 'Keseluruhan tidak boleh 0',
+            'from_required' => 'Nombor lama tidak boleh 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Kalkulator Umur',
+        'title' => 'Kalkulator Umur - Umur Tepat dalam Tahun, Bulan & Hari',
+        'description' => 'Ketahui umur tepat anda dalam tahun, bulan dan hari berdasarkan tarikh lahir, serta jumlah hari anda telah hidup dan masa sehingga hari lahir seterusnya.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah umur dikira?',
+                'answer' => 'Ia mengira tahun penuh sejak tarikh lahir, kemudian bulan penuh, kemudian baki hari. Tahun lompat dan panjang bulan yang berbeza diambil kira.',
+            ],
+            [
+                'question' => 'Bolehkah saya mengetahui umur saya pada tarikh lain?',
+                'answer' => 'Boleh. Tukar tarikh kedua kepada mana-mana hari selepas tarikh lahir, sama ada pada masa lalu atau akan datang.',
+            ],
+            [
+                'question' => 'Bagaimana jika saya dilahirkan pada 29 Februari?',
+                'answer' => 'Pada tahun yang tiada 29 Februari, kalkulator ini mengira hari lahir anda pada 28 Februari.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Tarikh lahir',
+            'on_date' => 'Umur pada tarikh ini',
+        ],
+        'labels' => [
+            'age' => 'Umur',
+            'next_birthday' => 'Masa ke hari lahir seterusnya',
+            'born_on' => 'Dilahirkan pada',
+            'total_months' => 'Jumlah bulan',
+            'total_weeks' => 'Jumlah minggu',
+            'total_days' => 'Jumlah hari',
+            'total_hours' => 'Jumlah jam',
+            'next_age' => 'Umur pada hari lahir seterusnya',
+            'date_required' => 'Masukkan kedua-dua tarikh',
+            'birth_after' => 'Tarikh lahir mestilah sebelum tarikh yang satu lagi',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Kalkulator BMI',
+        'title' => 'Kalkulator BMI - Indeks Jisim Badan dalam kg atau lb',
+        'description' => 'Kira indeks jisim badan (BMI) anda berdasarkan ketinggian dan berat, lihat kategorinya dan ketahui julat berat badan sihat untuk ketinggian anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah BMI dikira?',
+                'answer' => 'BMI ialah berat badan anda dalam kilogram dibahagikan dengan kuasa dua ketinggian anda dalam meter. Pada 65 kg dan 1.70 m, BMI ialah 65 ÷ (1.70 × 1.70) = 22.5.',
+            ],
+            [
+                'question' => 'Kategori manakah yang patut saya pilih?',
+                'answer' => 'Kategori WHO digunakan di peringkat antarabangsa. Kategori Asia-Pasifik meletakkan berat berlebihan bermula pada 23 dan obesiti pada 25, kerana risiko kesihatan muncul pada BMI yang lebih rendah dalam kalangan banyak populasi Asia.',
+            ],
+            [
+                'question' => 'Adakah BMI tepat untuk semua orang?',
+                'answer' => 'Tidak. BMI tidak dapat membezakan otot daripada lemak, jadi ia boleh mengelirukan bagi atlet dan warga emas. Ia tidak sesuai untuk wanita mengandung, dan kanak-kanak memerlukan carta mengikut umur dan jantina mereka. Doktor boleh menilai kesihatan anda dengan betul.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Ketinggian (cm)',
+            'weight_kg' => 'Berat (kg)',
+            'height_ft' => 'Ketinggian (kaki)',
+            'height_in' => 'Ketinggian (inci)',
+            'weight_lb' => 'Berat (paun)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Julat berat badan sihat',
+            'for_your_height' => 'untuk ketinggian anda',
+            'underweight' => 'Berat kurang',
+            'healthy' => 'Berat sihat',
+            'overweight' => 'Berat berlebihan',
+            'obese' => 'Obesiti',
+            'size_required' => 'Masukkan ketinggian dan berat anda',
+            'height_unlikely' => 'Semak ketinggian. Ia mestilah antara 50 dan 300 cm',
+            'note' => 'Untuk orang dewasa sahaja. BMI ialah ukuran saringan, bukan diagnosis.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Pemotong Imej',
+        'title' => 'Potong Imej Dalam Talian - Pemotong Foto Percuma',
+        'description' => 'Potong imej JPG, PNG atau WebP dengan menyeret kotak, dengan nisbah tetap seperti segi empat sama, 16:9 dan 4:5 atau saiz tepat dalam piksel. Berjalan dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah cara memotong mengikut saiz tepat?',
+                'answer' => 'Taip lebar dan tinggi dalam piksel, kemudian seret kotak ke bahagian yang anda mahu kekalkan.',
+            ],
+            [
+                'question' => 'Adakah pemangkasan mengurangkan kualiti?',
+                'answer' => 'Bahagian yang anda kekalkan tidak diubah saiznya. PNG kekal tanpa kehilangan kualiti (lossless), manakala JPG atau WebP disimpan semula pada kualiti tinggi.',
+            ],
+            [
+                'question' => 'Adakah imej saya dimuat naik?',
+                'answer' => 'Tidak. Imej dipangkas dalam pelayar anda dan tidak pernah meninggalkan peranti anda.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Kawasan pangkas: seret atau gunakan kekunci anak panah untuk menggerakkannya',
+            'unsupported' => 'Pelayar anda tidak dapat membuka imej ini. Cuba fail PNG, JPG, GIF atau WebP',
+            'original_size' => 'asalnya :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Penjana Kata Laluan',
+        'title' => 'Penjana Kata Laluan Kukuh - Rawak & Selamat',
+        'description' => 'Jana kata laluan rawak yang kukuh. Pilih panjang dan sama ada mahu menggunakan huruf besar, huruf kecil, nombor dan simbol. Dicipta dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Berapa panjang kata laluan yang sepatutnya?',
+                'answer' => 'Gunakan sekurang-kurangnya 12 aksara, dan 16 atau lebih untuk akaun penting. Panjang tambahan memberi lebih kekuatan berbanding simbol tambahan.',
+            ],
+            [
+                'question' => 'Adakah kata laluan ini selamat digunakan?',
+                'answer' => 'Ya. Kata laluan ini datang daripada penjana rawak kriptografi pelayar anda dan tidak pernah dihantar atau disimpan. Simpan yang anda gunakan dalam pengurus kata laluan.',
+            ],
+            [
+                'question' => 'Apakah aksara yang kelihatan serupa?',
+                'answer' => 'Aksara yang mudah dikelirukan: I, l dan 1, serta O, o dan 0. Tinggalkan aksara ini jika seseorang perlu membaca atau menaip kata laluan secara manual.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Hidupkan sekurang-kurangnya satu jenis aksara',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Penjana Lorem Ipsum',
+        'title' => 'Penjana Lorem Ipsum - Teks Pengganti',
+        'description' => 'Jana teks pengganti lorem ipsum mengikut perenggan, ayat atau perkataan, sebagai teks biasa atau dengan teg perenggan HTML.',
+        'faq' => [
+            [
+                'question' => 'Apakah itu lorem ipsum?',
+                'answer' => 'Teks Latin yang diacak untuk mengisi susun atur sebelum teks sebenar siap. Ia berdasarkan karya Cicero pada 45 SM.',
+            ],
+            [
+                'question' => 'Mengapa tidak guna teks sebenar?',
+                'answer' => 'Teks yang boleh dibaca menarik perhatian kepada maksudnya. Teks pengganti membolehkan orang menilai susun atur, fon dan jarak.',
+            ],
+            [
+                'question' => 'Boleh saya dapatkannya dalam HTML?',
+                'answer' => 'Ya. Hidupkan pilihan teg HTML untuk membungkus setiap perenggan dalam teg <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Penyemak Perbezaan Teks',
+        'title' => 'Perbezaan Teks - Bandingkan Dua Teks Dalam Talian',
+        'description' => 'Bandingkan dua teks dan lihat apa yang ditambah, dibuang atau diubah, baris demi baris dan perkataan demi perkataan. Teks anda kekal dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Apakah maksud warna-warna itu?',
+                'answer' => 'Baris merah hanya ada dalam teks asal dan baris hijau hanya ada dalam teks yang diubah. Perkataan yang berbeza dalam sesuatu baris diserlahkan dengan lebih jelas.',
+            ],
+            [
+                'question' => 'Bolehkah saya mengabaikan ruang atau huruf besar?',
+                'answer' => 'Ya. Hidupkan Abaikan ruang atau Abaikan huruf besar/kecil, dan baris yang berbeza dari segi itu sahaja dianggap sama.',
+            ],
+            [
+                'question' => 'Apakah yang diberikan oleh Salin?',
+                'answer' => 'Diff bersepadu (unified diff), format yang digunakan oleh Git dan alat tampung, dengan − untuk baris yang dibuang dan + untuk baris yang ditambah.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Tampal versi pertama di sini',
+            'placeholder_changed' => 'Tampal versi kedua di sini',
+            'empty' => 'Tampal dua versi teks untuk melihat perbezaannya.',
+            'identical' => 'Kedua-dua teks adalah sama',
+            'added' => 'Baris ditambah: :count',
+            'removed' => 'Baris dibuang: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Penguji Regex',
+        'title' => 'Penguji Regex - Uji Ungkapan Nalar Dalam Talian',
+        'description' => 'Uji ungkapan nalar (regex) pada teks anda. Lihat setiap padanan yang diserlahkan beserta kedudukan dan kumpulannya, serta pratonton gantian.',
+        'faq' => [
+            [
+                'question' => 'Sintaks regex yang manakah digunakan?',
+                'answer' => 'JavaScript, seperti yang dijalankan oleh pelayar anda. Kebanyakan corak berfungsi sama dalam PHP, Python dan Java, tetapi sesetengah ciri berbeza, seperti lookbehind dan kumpulan bernama.',
+            ],
+            [
+                'question' => 'Bagaimanakah cara menggunakan kumpulan dalam gantian?',
+                'answer' => 'Tulis $1 untuk kumpulan pertama, $2 untuk kumpulan kedua, $<name> untuk kumpulan bernama dan $& untuk keseluruhan padanan.',
+            ],
+            [
+                'question' => 'Mengapakah ia menyatakan corak saya mengambil masa terlalu lama?',
+                'answer' => 'Ulangan bersarang seperti (a+)+ boleh menyebabkan enjin mencuba sejumlah besar kombinasi. Ujian dihentikan selepas 2 saat supaya halaman tidak membeku.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'cth. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Tampal teks untuk dicari',
+            'placeholder_replacement' => 'cth. $1',
+            'hint_pattern' => 'Tanpa garis condong di sekelilingnya. Tetapkan bendera di atas.',
+            'hint_replacement' => 'Pilihan. Isikan untuk melihat teks selepas digantikan.',
+            'empty' => 'Masukkan corak untuk melihat padanannya.',
+            'match_count' => 'Padanan: :count',
+            'replaced' => 'Selepas digantikan',
+            'too_slow' => 'Corak ini mengambil masa terlalu lama. Ringkaskannya, contohnya dengan membuang ulangan bersarang.',
+        ],
+    ],
 ];

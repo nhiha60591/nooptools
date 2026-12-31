@@ -45,4 +45,8 @@ return [
         'name' => 'Music tools',
         'description' => 'Learn the piano: play online, find chords and scales, practice reading notes and keep time.',
     ],
+    'everyday' => [
+        'name' => 'Everyday calculators',
+        'description' => 'Work out percentages, discounts, exact ages and body mass index.',
+    ],
 ];

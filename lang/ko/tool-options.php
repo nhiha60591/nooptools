@@ -187,6 +187,58 @@ return [
 
     'subdivision' => '클릭 수',
 
+    'aspect' => '비율',
+
+    'crop_x' => '왼쪽 (px)',
+
+    'crop_y' => '위쪽 (px)',
+
+    'length' => '길이',
+
+    'include_uppercase' => '대문자 (A–Z)',
+
+    'include_lowercase' => '소문자 (a–z)',
+
+    'include_numbers' => '숫자 (0–9)',
+
+    'include_symbols' => '특수문자 (!@#)',
+
+    'exclude_similar' => '헷갈리는 문자 제외 (l, 1, O, 0)',
+
+    'lorem_unit' => '생성 단위',
+
+    'start_with_lorem' => '"Lorem ipsum"으로 시작',
+
+    'html_tags' => 'HTML 태그',
+
+    'original' => '원본 텍스트',
+
+    'changed' => '변경된 텍스트',
+
+    'ignore_case' => '대소문자 무시',
+
+    'ignore_whitespace' => '공백 무시',
+
+    'pattern' => '정규식',
+
+    'test_text' => '테스트 텍스트',
+
+    'replacement' => '바꿀 내용',
+
+    'flag_g' => '모든 일치 항목 (g)',
+
+    'flag_i' => '대소문자 무시 (i)',
+
+    'flag_m' => '여러 줄 (m)',
+
+    'flag_s' => '점이 줄바꿈과 일치 (s)',
+
+    'flag_u' => '유니코드 (u)',
+
+    'units' => '단위',
+
+    'bmi_standard' => '분류 기준',
+
     'choices' => [
         'ai' => 'AI (사진)',
         'solid' => '단색 배경 (로고)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '박당 2개',
         'triplets' => '박당 3개(셋잇단음표)',
         'sixteenth_notes' => '박당 4개',
+        'percent_of' => '숫자의 백분율',
+        'what_percent' => '한 숫자가 다른 숫자의 몇 퍼센트인지',
+        'percent_change' => '증감률',
+        'add_percent' => '퍼센트 더하기',
+        'subtract_percent' => '퍼센트 빼기 (할인)',
+        'metric' => '미터법 (cm, kg)',
+        'imperial' => '야드파운드법 (ft, lb)',
+        'who' => 'WHO (국제 기준)',
+        'asia_pacific' => '아시아·태평양',
+        'free' => '자유 입력',
+        'paragraphs' => '문단',
+        'sentences' => '문장',
+        'words' => '단어',
     ],
 ];

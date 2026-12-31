@@ -55,4 +55,9 @@ return [
         'name' => 'Musiqi alətləri',
         'description' => 'Pianino öyrənin: onlayn çalın, akkordları və qammaları tapın, not oxumağı məşq edin və tempi qoruyun.',
     ],
+
+    'everyday' => [
+        'name' => 'Gündəlik kalkulyatorlar',
+        'description' => 'Faizləri, endirimləri, dəqiq yaşı və bədən kütlə indeksini hesablayın.',
+    ],
 ];

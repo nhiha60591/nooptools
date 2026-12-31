@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tap tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Calculator de procente',
+        'title' => 'Calculator de procente - Procent dintr-un număr, creștere și reducere',
+        'description' => 'Calculează un procent dintr-un număr, ce procent reprezintă un număr din altul, variația procentuală sau prețul după o reducere ori o majorare.',
+        'faq' => [
+            [
+                'question' => 'Cum calculez un procent dintr-un număr?',
+                'answer' => 'Înmulțește numărul cu procentul și împarte la 100. 20% din 150 este 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Cum calculez o creștere procentuală?',
+                'answer' => 'Scade numărul vechi din cel nou, împarte la numărul vechi și înmulțește cu 100. De la 80 la 100 este (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'De ce o creștere de 20% urmată de o scădere de 20% nu readuce valoarea la cea inițială?',
+                'answer' => 'Fiecare procent se calculează din alt număr. 100 plus 20% înseamnă 120, iar 20% din 120 este 24, deci ajungi la 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Procent',
+            'number' => 'Număr',
+            'part' => 'Parte',
+            'whole' => 'Întreg',
+            'from_value' => 'Număr vechi',
+            'to_value' => 'Număr nou',
+        ],
+        'labels' => [
+            'result' => 'Rezultat',
+            'remaining' => 'Rest',
+            'increase' => 'Creștere',
+            'decrease' => 'Scădere',
+            'difference' => 'Diferență',
+            'added' => 'Adăugat',
+            'saved' => 'Scăzut',
+            'percent' => 'Procent',
+            'number' => 'Număr',
+            'part' => 'Parte',
+            'whole' => 'Întreg',
+            'from_value' => 'Număr vechi',
+            'to_value' => 'Număr nou',
+            'formula' => 'Formulă',
+            'whole_required' => 'Întregul nu poate fi 0',
+            'from_required' => 'Numărul vechi nu poate fi 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Calculator de vârstă',
+        'title' => 'Calculator de vârstă - Vârsta exactă în ani, luni și zile',
+        'description' => 'Află vârsta exactă în ani, luni și zile pornind de la data nașterii, plus numărul total de zile trăite și timpul rămas până la următoarea aniversare.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează vârsta?',
+                'answer' => 'Se numără anii împliniți de la data nașterii, apoi lunile întregi, apoi zilele rămase. Se ține cont de anii bisecți și de lungimea diferită a lunilor.',
+            ],
+            [
+                'question' => 'Pot afla vârsta la o altă dată?',
+                'answer' => 'Da. Schimbă a doua dată cu orice zi de după data nașterii, din trecut sau din viitor.',
+            ],
+            [
+                'question' => 'Ce se întâmplă dacă m-am născut pe 29 februarie?',
+                'answer' => 'În anii fără 29 februarie, acest calculator consideră că aniversarea ta este pe 28 februarie.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Data nașterii',
+            'on_date' => 'Vârsta la această dată',
+        ],
+        'labels' => [
+            'age' => 'Vârsta',
+            'next_birthday' => 'Timp până la următoarea zi de naștere',
+            'born_on' => 'Născut la',
+            'total_months' => 'Total luni',
+            'total_weeks' => 'Total săptămâni',
+            'total_days' => 'Total zile',
+            'total_hours' => 'Total ore',
+            'next_age' => 'Vârsta la următoarea zi de naștere',
+            'date_required' => 'Introdu ambele date',
+            'birth_after' => 'Data nașterii trebuie să fie înainte de cealaltă dată',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Calculator IMC',
+        'title' => 'Calculator IMC - Indicele de masă corporală în kg sau lb',
+        'description' => 'Calculează indicele de masă corporală (IMC) pe baza înălțimii și a greutății, vezi categoria în care te încadrezi și află intervalul de greutate sănătoasă pentru înălțimea ta.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează IMC?',
+                'answer' => 'IMC este greutatea ta în kilograme împărțită la pătratul înălțimii în metri. La 65 kg și 1,70 m este 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Ce categorii să aleg?',
+                'answer' => 'Categoriile OMS sunt folosite la nivel internațional. Cele pentru Asia-Pacific încep supraponderalitatea de la 23 și obezitatea de la 25, deoarece riscurile pentru sănătate apar la un IMC mai mic în multe populații asiatice.',
+            ],
+            [
+                'question' => 'Este IMC precis pentru toată lumea?',
+                'answer' => 'Nu. Nu face diferența între mușchi și grăsime, deci poate induce în eroare în cazul sportivilor și al persoanelor în vârstă. Nu este destinat sarcinii, iar copiii au nevoie de grafice în funcție de vârstă și sex. Un medic îți poate evalua corect starea de sănătate.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Înălțime (cm)',
+            'weight_kg' => 'Greutate (kg)',
+            'height_ft' => 'Înălțime (picioare)',
+            'height_in' => 'Înălțime (inci)',
+            'weight_lb' => 'Greutate (livre)',
+        ],
+        'labels' => [
+            'bmi' => 'IMC',
+            'healthy_weight' => 'Interval de greutate sănătoasă',
+            'for_your_height' => 'pentru înălțimea ta',
+            'underweight' => 'Subponderal',
+            'healthy' => 'Greutate normală',
+            'overweight' => 'Supraponderal',
+            'obese' => 'Obezitate',
+            'size_required' => 'Introdu înălțimea și greutatea',
+            'height_unlikely' => 'Verifică înălțimea. Trebuie să fie între 50 și 300 cm',
+            'note' => 'Doar pentru adulți. IMC este o măsură de screening, nu un diagnostic.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Decupare imagini',
+        'title' => 'Decupează imagini online - Instrument gratuit de decupare foto',
+        'description' => 'Decupează o imagine JPG, PNG sau WebP trăgând un cadru, cu rapoarte fixe precum pătrat, 16:9 și 4:5 sau cu o dimensiune exactă în pixeli. Funcționează în browser.',
+        'faq' => [
+            [
+                'question' => 'Cum decupez la o dimensiune exactă?',
+                'answer' => 'Introdu lățimea și înălțimea în pixeli, apoi trage caseta peste partea pe care vrei să o păstrezi.',
+            ],
+            [
+                'question' => 'Scade calitatea la decupare?',
+                'answer' => 'Partea păstrată nu este redimensionată. Un PNG rămâne fără pierderi, iar un JPG sau WebP este salvat din nou la calitate ridicată.',
+            ],
+            [
+                'question' => 'Imaginea mea este încărcată pe un server?',
+                'answer' => 'Nu. Imaginea este decupată în browser și nu îți părăsește niciodată dispozitivul.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Zona de decupare: trage-o sau folosește tastele săgeți pentru a o muta',
+            'unsupported' => 'Browserul tău nu poate deschide această imagine. Încearcă un fișier PNG, JPG, GIF sau WebP',
+            'original_size' => 'era :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generator de parole',
+        'title' => 'Generator de parole puternice - aleatorii și sigure',
+        'description' => 'Generează parole aleatorii puternice. Alege lungimea și dacă vrei litere mari, litere mici, cifre și simboluri. Create în browserul tău.',
+        'faq' => [
+            [
+                'question' => 'Cât de lungă ar trebui să fie o parolă?',
+                'answer' => 'Folosește cel puțin 12 caractere, iar pentru conturile importante 16 sau mai multe. Lungimea adaugă mai multă siguranță decât simbolurile în plus.',
+            ],
+            [
+                'question' => 'Sunt sigure aceste parole?',
+                'answer' => 'Da. Provin din generatorul aleatoriu criptografic al browserului tău și nu sunt trimise sau stocate nicăieri. Salvează parola pe care o folosești într-un manager de parole.',
+            ],
+            [
+                'question' => 'Ce sunt caracterele asemănătoare?',
+                'answer' => 'Caractere ușor de confundat: I, l și 1, respectiv O, o și 0. Exclude-le dacă cineva trebuie să citească sau să scrie parola de mână.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Activează cel puțin un tip de caractere',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generator Lorem Ipsum',
+        'title' => 'Generator Lorem Ipsum - text de umplutură',
+        'description' => 'Generează text de umplutură lorem ipsum pe paragrafe, propoziții sau cuvinte, ca text simplu sau cu etichete HTML de paragraf.',
+        'faq' => [
+            [
+                'question' => 'Ce este lorem ipsum?',
+                'answer' => 'Un text latin amestecat, folosit pentru a umple o pagină până când este gata textul real. Se bazează pe o lucrare a lui Cicero din anul 45 î.Hr.',
+            ],
+            [
+                'question' => 'De ce să nu folosesc text real?',
+                'answer' => 'Un text lizibil atrage atenția asupra sensului său. Textul de umplutură îi lasă pe oameni să judece aspectul, fonturile și spațierea.',
+            ],
+            [
+                'question' => 'Îl pot obține ca HTML?',
+                'answer' => 'Da. Activează opțiunea pentru etichete HTML ca să încadrezi fiecare paragraf în etichete <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Verificator de diferențe între texte',
+        'title' => 'Diferențe între texte - compară două texte online',
+        'description' => 'Compară două texte și vezi ce a fost adăugat, eliminat sau modificat, rând cu rând și cuvânt cu cuvânt. Textul tău rămâne în browser.',
+        'faq' => [
+            [
+                'question' => 'Ce înseamnă culorile?',
+                'answer' => 'Rândurile roșii apar doar în textul original, iar cele verzi doar în textul modificat. Cuvintele care diferă în interiorul unui rând sunt evidențiate mai puternic.',
+            ],
+            [
+                'question' => 'Pot ignora spațiile sau literele mari?',
+                'answer' => 'Da. Activează Ignoră spațiile sau Ignoră majusculele, iar rândurile care diferă doar astfel sunt considerate identice.',
+            ],
+            [
+                'question' => 'Ce obțin cu Copiază?',
+                'answer' => 'Un diff unificat, formatul folosit de Git și de instrumentele de patch, cu − pentru rândurile eliminate și + pentru cele adăugate.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Lipește aici prima versiune',
+            'placeholder_changed' => 'Lipește aici a doua versiune',
+            'empty' => 'Lipește două versiuni ale unui text pentru a vedea diferențele.',
+            'identical' => 'Textele sunt identice',
+            'added' => 'Linii adăugate: :count',
+            'removed' => 'Linii eliminate: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Tester regex',
+        'title' => 'Tester regex - Testează expresii regulate online',
+        'description' => 'Testează o expresie regulată pe textul tău. Vezi fiecare potrivire evidențiată, cu poziția și grupurile ei, și previzualizează o înlocuire.',
+        'faq' => [
+            [
+                'question' => 'Ce sintaxă regex folosește?',
+                'answer' => 'JavaScript, așa cum rulează în browserul tău. Majoritatea tiparelor funcționează la fel în PHP, Python și Java, dar unele funcții diferă, cum ar fi lookbehind și grupurile denumite.',
+            ],
+            [
+                'question' => 'Cum folosesc grupurile în înlocuire?',
+                'answer' => 'Scrie $1 pentru primul grup, $2 pentru al doilea, $<name> pentru un grup denumit și $& pentru întreaga potrivire.',
+            ],
+            [
+                'question' => 'De ce spune că tiparul meu durează prea mult?',
+                'answer' => 'Repetițiile imbricate, precum (a+)+, pot face motorul să încerce un număr uriaș de combinații. Testul se oprește după 2 secunde, ca pagina să nu se blocheze.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'ex. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Lipește textul în care vrei să cauți',
+            'placeholder_replacement' => 'ex. $1',
+            'hint_pattern' => 'Fără bare oblice în jur. Setează flagurile de mai sus.',
+            'hint_replacement' => 'Opțional. Completează-l pentru a vedea textul după înlocuire.',
+            'empty' => 'Introdu un tipar pentru a vedea potrivirile.',
+            'match_count' => 'Potriviri: :count',
+            'replaced' => 'După înlocuire',
+            'too_slow' => 'Acest tipar durează prea mult. Simplifică-l, de exemplu eliminând repetițiile imbricate.',
+        ],
+    ],
 ];

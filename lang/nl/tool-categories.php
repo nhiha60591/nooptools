@@ -55,4 +55,9 @@ return [
         'name' => 'Muziektools',
         'description' => 'Leer piano spelen: speel online, zoek akkoorden en toonladders, oefen met noten lezen en houd de maat.',
     ],
+
+    'everyday' => [
+        'name' => 'Dagelijkse rekenhulpen',
+        'description' => 'Bereken percentages, kortingen, exacte leeftijden en de body mass index (BMI).',
+    ],
 ];

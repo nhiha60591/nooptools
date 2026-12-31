@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'क्लिक',
 
+    'aspect' => 'अनुपात',
+
+    'crop_x' => 'बायां (px)',
+
+    'crop_y' => 'ऊपर (px)',
+
+    'length' => 'लंबाई',
+
+    'include_uppercase' => 'अपरकेस (A–Z)',
+
+    'include_lowercase' => 'लोअरकेस (a–z)',
+
+    'include_numbers' => 'संख्याएं (0–9)',
+
+    'include_symbols' => 'चिह्न (!@#)',
+
+    'exclude_similar' => 'मिलते-जुलते अक्षर नहीं (l, 1, O, 0)',
+
+    'lorem_unit' => 'बनाएं',
+
+    'start_with_lorem' => '"Lorem ipsum" से शुरू करें',
+
+    'html_tags' => 'HTML टैग',
+
+    'original' => 'मूल टेक्स्ट',
+
+    'changed' => 'बदला हुआ टेक्स्ट',
+
+    'ignore_case' => 'अक्षर केस अनदेखा करें',
+
+    'ignore_whitespace' => 'स्पेस अनदेखा करें',
+
+    'pattern' => 'रेगुलर एक्सप्रेशन',
+
+    'test_text' => 'टेस्ट टेक्स्ट',
+
+    'replacement' => 'इससे बदलें',
+
+    'flag_g' => 'सभी मैच (g)',
+
+    'flag_i' => 'केस अनदेखा करें (i)',
+
+    'flag_m' => 'मल्टीलाइन (m)',
+
+    'flag_s' => 'डॉट लाइन ब्रेक से भी मैच करे (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'इकाइयां',
+
+    'bmi_standard' => 'श्रेणियां',
+
     'choices' => [
         'ai' => 'AI (फ़ोटो)',
         'solid' => 'सॉलिड बैकग्राउंड (लोगो)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'प्रति बीट 2',
         'triplets' => 'प्रति बीट 3 (ट्रिपलेट)',
         'sixteenth_notes' => 'प्रति बीट 4',
+        'percent_of' => 'किसी संख्या का प्रतिशत',
+        'what_percent' => 'एक संख्या दूसरी का कितने प्रतिशत है',
+        'percent_change' => 'प्रतिशत परिवर्तन',
+        'add_percent' => 'प्रतिशत जोड़ें',
+        'subtract_percent' => 'प्रतिशत घटाएं (छूट)',
+        'metric' => 'मीट्रिक (cm, kg)',
+        'imperial' => 'इम्पीरियल (ft, lb)',
+        'who' => 'WHO (अंतरराष्ट्रीय)',
+        'asia_pacific' => 'एशिया-प्रशांत',
+        'free' => 'मुफ़्त',
+        'paragraphs' => 'अनुच्छेद',
+        'sentences' => 'वाक्य',
+        'words' => 'शब्द',
     ],
 ];

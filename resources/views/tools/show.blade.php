@@ -137,11 +137,15 @@
                                 <flux:button size="xs" variant="ghost" icon="x-mark" x-on:click="clear()">{{ __('Clear') }}</flux:button>
                             </div>
                         </div>
+                        @if ($tool->isCroppable)
+                            @include('tools.partials.crop-stage')
+                        @endif
                         @if ($tool->inputType === 'image')
                             {{-- Image tools: drop or pick a file; it is read in the browser as a data URL. --}}
                             <button
                                 type="button"
                                 id="tool-input"
+                                @if ($tool->isCroppable) x-show="! input" @endif
                                 class="group m-4 flex min-h-72 flex-1 flex-col items-center justify-center gap-3 rounded-xl border-2 border-dashed border-zinc-300 p-6 text-center transition hover:border-indigo-400 hover:bg-indigo-50/40 focus-visible:outline-2 focus-visible:outline-accent lg:min-h-[26rem] dark:border-zinc-700 dark:hover:border-indigo-500/60 dark:hover:bg-indigo-500/5"
                                 x-data="{ dragging: false }"
                                 x-bind:class="dragging && 'border-indigo-500 bg-indigo-50/60 dark:bg-indigo-500/10'"
@@ -270,6 +274,9 @@
                                 </flux:button>
                             </div>
                         </div>
+                    @elseif ($tool->preview === 'rendered')
+                        {{-- Drawn by the tool module's renderPreview(); the plain text stays in "output" for Copy and Download. --}}
+                        <div id="tool-output" data-tool-preview class="max-h-[44rem] min-h-80 flex-1 overflow-auto p-4 lg:min-h-[28rem]" aria-describedby="tool-status"></div>
                     @elseif ($tool->preview === 'totp')
                         {{-- Time-based codes: one card per secret with the code, a countdown ring and the next code; "output" holds the plain codes for Copy and Download. --}}
                         <div id="tool-output" class="flex min-h-80 flex-1 flex-col gap-3 overflow-auto p-4 lg:min-h-[28rem]" aria-describedby="tool-status">

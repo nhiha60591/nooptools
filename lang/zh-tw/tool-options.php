@@ -187,6 +187,58 @@ return [
 
     'subdivision' => '拍點',
 
+    'aspect' => '比例',
+
+    'crop_x' => '左側 (px)',
+
+    'crop_y' => '頂端 (px)',
+
+    'length' => '長度',
+
+    'include_uppercase' => '大寫 (A–Z)',
+
+    'include_lowercase' => '小寫 (a–z)',
+
+    'include_numbers' => '數字 (0–9)',
+
+    'include_symbols' => '符號 (!@#)',
+
+    'exclude_similar' => '排除易混淆字元 (l, 1, O, 0)',
+
+    'lorem_unit' => '產生',
+
+    'start_with_lorem' => '以「Lorem ipsum」開頭',
+
+    'html_tags' => 'HTML 標籤',
+
+    'original' => '原始文字',
+
+    'changed' => '修改後文字',
+
+    'ignore_case' => '忽略大小寫',
+
+    'ignore_whitespace' => '忽略空白',
+
+    'pattern' => '正規表示式',
+
+    'test_text' => '測試文字',
+
+    'replacement' => '取代為',
+
+    'flag_g' => '所有符合項目 (g)',
+
+    'flag_i' => '忽略大小寫 (i)',
+
+    'flag_m' => '多行 (m)',
+
+    'flag_s' => '點號符合換行 (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => '單位',
+
+    'bmi_standard' => '分類',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '純色背景（Logo）',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '每拍 2 個音',
         'triplets' => '每拍 3 個音(三連音)',
         'sixteenth_notes' => '每拍 4 個音',
+        'percent_of' => '數字的百分比',
+        'what_percent' => '一個數字是另一個數字的百分之幾',
+        'percent_change' => '百分比變化',
+        'add_percent' => '加上百分比',
+        'subtract_percent' => '減去百分比（折扣）',
+        'metric' => '公制 (cm, kg)',
+        'imperial' => '英制 (ft, lb)',
+        'who' => 'WHO（國際標準）',
+        'asia_pacific' => '亞太地區',
+        'free' => '自由',
+        'paragraphs' => '段落',
+        'sentences' => '句子',
+        'words' => '字詞',
     ],
 ];

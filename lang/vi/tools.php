@@ -2111,14 +2111,24 @@ return [
             'invested' => 'Số tiền đầu tư',
         ],
     ],
+
     'virtual-piano' => [
         'name' => 'Đàn piano ảo',
         'title' => 'Đàn piano ảo - Chơi piano trực tuyến bằng bàn phím',
         'description' => 'Chơi piano ngay trong trình duyệt bằng chuột, cảm ứng, bàn phím máy tính hoặc đàn MIDI, và xem tên từng nốt, từng hợp âm bạn chơi.',
         'faq' => [
-            ['question' => 'Phím máy tính nào dùng để chơi đàn?', 'answer' => 'A, S, D, F, G, H, J, K, L và ; là phím trắng; W, E, T, Y, U, O và P là phím đen. Z và X để xuống hoặc lên một quãng tám.'],
-            ['question' => 'Vì sao một số hợp âm không kêu khi dùng bàn phím máy tính?', 'answer' => 'Nhiều bàn phím máy tính không nhận được một số tổ hợp từ ba phím trở lên cùng lúc. Màn hình cảm ứng hoặc đàn MIDI không bị giới hạn này.'],
-            ['question' => 'Tôi có thể kết nối đàn piano điện thật không?', 'answer' => 'Có, nếu đàn có MIDI qua USB hoặc Bluetooth và trình duyệt hỗ trợ Web MIDI, như Chrome, Edge và Firefox. Nút kết nối sẽ ẩn nếu trình duyệt không hỗ trợ.'],
+            [
+                'question' => 'Phím máy tính nào dùng để chơi đàn?',
+                'answer' => 'A, S, D, F, G, H, J, K, L và ; là phím trắng; W, E, T, Y, U, O và P là phím đen. Z và X để xuống hoặc lên một quãng tám.',
+            ],
+            [
+                'question' => 'Vì sao một số hợp âm không kêu khi dùng bàn phím máy tính?',
+                'answer' => 'Nhiều bàn phím máy tính không nhận được một số tổ hợp từ ba phím trở lên cùng lúc. Màn hình cảm ứng hoặc đàn MIDI không bị giới hạn này.',
+            ],
+            [
+                'question' => 'Tôi có thể kết nối đàn piano điện thật không?',
+                'answer' => 'Có, nếu đàn có MIDI qua USB hoặc Bluetooth và trình duyệt hỗ trợ Web MIDI, như Chrome, Edge và Firefox. Nút kết nối sẽ ẩn nếu trình duyệt không hỗ trợ.',
+            ],
         ],
         'labels' => [
             'keyboard' => 'Bàn phím piano',
@@ -2132,14 +2142,24 @@ return [
             'midi_denied' => 'Trình duyệt đã chặn quyền truy cập MIDI. Hãy cho phép trong cài đặt trang web rồi thử lại.',
         ],
     ],
+
     'piano-chord-finder' => [
         'name' => 'Tra hợp âm piano',
         'title' => 'Tra hợp âm piano - Nốt, thế bấm và thể đảo',
         'description' => 'Xem những phím piano tạo nên mọi hợp âm. Chọn nốt gốc, loại hợp âm và thể đảo để biết các nốt, ký hiệu và nghe thử.',
         'faq' => [
-            ['question' => 'Thể đảo là gì?', 'answer' => 'Là cùng một hợp âm nhưng nốt thấp nhất khác đi. Đô trưởng là C–E–G ở thể gốc, E–G–C ở đảo 1 và G–C–E ở đảo 2.'],
-            ['question' => 'Dấu gạch chéo trong C/E nghĩa là gì?', 'answer' => 'Chữ sau dấu gạch chéo là nốt thấp nhất. C/E là hợp âm Đô trưởng với nốt E ở dưới cùng, tức là đảo 1.'],
-            ['question' => 'Vì sao một phím đen lúc gọi là D♭, lúc gọi là C♯?', 'answer' => 'Đó là cùng một phím. Tên gọi phụ thuộc vào hợp âm, vì mỗi nốt trong hợp âm dùng một chữ cái riêng. Công cụ chọn tên nốt gốc cần ít dấu thăng và giáng nhất.'],
+            [
+                'question' => 'Thể đảo là gì?',
+                'answer' => 'Là cùng một hợp âm nhưng nốt thấp nhất khác đi. Đô trưởng là C–E–G ở thể gốc, E–G–C ở đảo 1 và G–C–E ở đảo 2.',
+            ],
+            [
+                'question' => 'Dấu gạch chéo trong C/E nghĩa là gì?',
+                'answer' => 'Chữ sau dấu gạch chéo là nốt thấp nhất. C/E là hợp âm Đô trưởng với nốt E ở dưới cùng, tức là đảo 1.',
+            ],
+            [
+                'question' => 'Vì sao một phím đen lúc gọi là D♭, lúc gọi là C♯?',
+                'answer' => 'Đó là cùng một phím. Tên gọi phụ thuộc vào hợp âm, vì mỗi nốt trong hợp âm dùng một chữ cái riêng. Công cụ chọn tên nốt gốc cần ít dấu thăng và giáng nhất.',
+            ],
         ],
         'labels' => [
             'keyboard' => 'Bàn phím piano',
@@ -2148,14 +2168,24 @@ return [
             'play_notes' => 'Nghe từng nốt',
         ],
     ],
+
     'piano-scale-finder' => [
         'name' => 'Tra âm giai piano',
         'title' => 'Tra âm giai piano - Nốt nhạc và số ngón tay',
         'description' => 'Xem phím, nốt và số ngón tay của các âm giai trưởng, thứ, ngũ cung, blues và điệu thức trên piano, đồng thời nghe thử từng âm giai.',
         'faq' => [
-            ['question' => 'Số ngón tay nghĩa là gì?', 'answer' => 'Cả hai tay đều đếm từ ngón cái: 1 là ngón cái, 2 là ngón trỏ, 3 là ngón giữa, 4 là ngón áp út và 5 là ngón út.'],
-            ['question' => 'Đây có phải cách xếp ngón duy nhất đúng không?', 'answer' => 'Không. Đây là cách xếp ngón được dạy phổ biến cho một quãng tám đi lên; khi đi xuống hãy chơi ngược lại. Giáo viên và sách có thể khác nhau ở một số âm giai, và khi chơi nhiều quãng tám thì ngón ở nốt trên cùng sẽ thay đổi.'],
-            ['question' => 'Các âm giai thứ khác nhau thế nào?', 'answer' => 'Thứ tự nhiên dùng đúng các nốt của hóa biểu. Thứ hòa âm nâng bậc 7. Thứ giai điệu nâng bậc 6 và 7; theo truyền thống chỉ nâng khi đi lên, còn đi xuống chơi như thứ tự nhiên. Ở đây cả hai chiều được chơi giống nhau.'],
+            [
+                'question' => 'Số ngón tay nghĩa là gì?',
+                'answer' => 'Cả hai tay đều đếm từ ngón cái: 1 là ngón cái, 2 là ngón trỏ, 3 là ngón giữa, 4 là ngón áp út và 5 là ngón út.',
+            ],
+            [
+                'question' => 'Đây có phải cách xếp ngón duy nhất đúng không?',
+                'answer' => 'Không. Đây là cách xếp ngón được dạy phổ biến cho một quãng tám đi lên; khi đi xuống hãy chơi ngược lại. Giáo viên và sách có thể khác nhau ở một số âm giai, và khi chơi nhiều quãng tám thì ngón ở nốt trên cùng sẽ thay đổi.',
+            ],
+            [
+                'question' => 'Các âm giai thứ khác nhau thế nào?',
+                'answer' => 'Thứ tự nhiên dùng đúng các nốt của hóa biểu. Thứ hòa âm nâng bậc 7. Thứ giai điệu nâng bậc 6 và 7; theo truyền thống chỉ nâng khi đi lên, còn đi xuống chơi như thứ tự nhiên. Ở đây cả hai chiều được chơi giống nhau.',
+            ],
         ],
         'labels' => [
             'keyboard' => 'Bàn phím piano',
@@ -2166,14 +2196,24 @@ return [
             'play_scale' => 'Nghe âm giai',
         ],
     ],
+
     'piano-note-trainer' => [
         'name' => 'Luyện đọc nốt piano',
         'title' => 'Luyện đọc nốt nhạc piano trên khuông nhạc',
         'description' => 'Học đọc nốt nhạc piano. Nhìn nốt trên khóa Sol hoặc khóa Fa, bấm đúng phím và theo dõi độ chính xác cùng chuỗi trả lời đúng.',
         'faq' => [
-            ['question' => 'Điểm được tính như thế nào?', 'answer' => 'Chỉ lần thử đầu tiên với mỗi nốt được tính. Dùng gợi ý được tính là sai, còn bỏ qua nốt thì điểm không đổi.'],
-            ['question' => 'Có cần đúng quãng tám không?', 'answer' => 'Có. Mỗi vị trí trên khuông nhạc là một phím chính xác, nên đúng tên nốt nhưng khác quãng tám vẫn bị tính là sai. Mọi phím C đều được ghi tên để bạn dễ định hướng.'],
-            ['question' => 'Tôi có thể trả lời bằng đàn của mình không?', 'answer' => 'Có, với đàn piano điện kết nối MIDI trên trình duyệt có hỗ trợ, như Chrome, Edge hoặc Firefox.'],
+            [
+                'question' => 'Điểm được tính như thế nào?',
+                'answer' => 'Chỉ lần thử đầu tiên với mỗi nốt được tính. Dùng gợi ý được tính là sai, còn bỏ qua nốt thì điểm không đổi.',
+            ],
+            [
+                'question' => 'Có cần đúng quãng tám không?',
+                'answer' => 'Có. Mỗi vị trí trên khuông nhạc là một phím chính xác, nên đúng tên nốt nhưng khác quãng tám vẫn bị tính là sai. Mọi phím C đều được ghi tên để bạn dễ định hướng.',
+            ],
+            [
+                'question' => 'Tôi có thể trả lời bằng đàn của mình không?',
+                'answer' => 'Có, với đàn piano điện kết nối MIDI trên trình duyệt có hỗ trợ, như Chrome, Edge hoặc Firefox.',
+            ],
         ],
         'labels' => [
             'keyboard' => 'Bàn phím piano',
@@ -2194,14 +2234,24 @@ return [
             'midi_denied' => 'Trình duyệt đã chặn quyền truy cập MIDI. Hãy cho phép trong cài đặt trang web rồi thử lại.',
         ],
     ],
+
     'metronome' => [
         'name' => 'Máy đếm nhịp',
         'title' => 'Máy đếm nhịp trực tuyến - Metronome BPM miễn phí',
         'description' => 'Giữ nhịp đều với máy đếm nhịp trực tuyến từ 30 đến 250 BPM, có nhấn phách đầu, chia nhỏ phách và gõ để tìm tốc độ.',
         'faq' => [
-            ['question' => 'BPM là gì?', 'answer' => 'Là số phách mỗi phút. Ở 60 BPM, mỗi giây có một phách; ở 120 BPM, mỗi giây có hai phách.'],
-            ['question' => 'Làm sao tìm tốc độ của một bài hát?', 'answer' => 'Bấm nút gõ nhịp theo từng phách. Sau vài lần gõ, máy hiển thị tốc độ trung bình. Chờ hai giây để bắt đầu lại.'],
-            ['question' => 'Nên tập ở tốc độ nào?', 'answer' => 'Bắt đầu ở tốc độ mà bạn không mắc lỗi, dù có vẻ chậm. Khi chơi sạch đoạn nhạc vài lần liên tiếp, hãy tăng thêm 2 đến 5 BPM.'],
+            [
+                'question' => 'BPM là gì?',
+                'answer' => 'Là số phách mỗi phút. Ở 60 BPM, mỗi giây có một phách; ở 120 BPM, mỗi giây có hai phách.',
+            ],
+            [
+                'question' => 'Làm sao tìm tốc độ của một bài hát?',
+                'answer' => 'Bấm nút gõ nhịp theo từng phách. Sau vài lần gõ, máy hiển thị tốc độ trung bình. Chờ hai giây để bắt đầu lại.',
+            ],
+            [
+                'question' => 'Nên tập ở tốc độ nào?',
+                'answer' => 'Bắt đầu ở tốc độ mà bạn không mắc lỗi, dù có vẻ chậm. Khi chơi sạch đoạn nhạc vài lần liên tiếp, hãy tăng thêm 2 đến 5 BPM.',
+            ],
         ],
         'labels' => [
             'tempo' => 'Tốc độ',
@@ -2210,6 +2260,254 @@ return [
             'start' => 'Bắt đầu',
             'stop' => 'Dừng',
             'tap' => 'Gõ nhịp',
+        ],
+    ],
+
+    'percentage-calculator' => [
+        'name' => 'Máy tính phần trăm',
+        'title' => 'Máy tính phần trăm - Tính % của một số, tăng giảm và chiết khấu',
+        'description' => 'Tính phần trăm của một số, một số chiếm bao nhiêu phần trăm của số khác, phần trăm thay đổi, hoặc giá sau khi giảm giá hoặc tăng giá.',
+        'faq' => [
+            [
+                'question' => 'Làm thế nào để tính phần trăm của một số?',
+                'answer' => 'Nhân số đó với tỷ lệ phần trăm rồi chia cho 100. 20% của 150 là 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Làm thế nào để tính phần trăm tăng?',
+                'answer' => 'Lấy số mới trừ số cũ, chia cho số cũ rồi nhân với 100. Từ 80 lên 100 là (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Tại sao tăng 20% rồi giảm 20% lại không về giá trị ban đầu?',
+                'answer' => 'Mỗi tỷ lệ phần trăm được tính trên một số khác nhau. 100 cộng 20% là 120, và 20% của 120 là 24, nên kết quả cuối cùng là 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Phần trăm',
+            'number' => 'Số',
+            'part' => 'Phần',
+            'whole' => 'Tổng thể',
+            'from_value' => 'Số cũ',
+            'to_value' => 'Số mới',
+        ],
+        'labels' => [
+            'result' => 'Kết quả',
+            'remaining' => 'Phần còn lại',
+            'increase' => 'Tăng',
+            'decrease' => 'Giảm',
+            'difference' => 'Chênh lệch',
+            'added' => 'Phần cộng thêm',
+            'saved' => 'Phần trừ đi',
+            'percent' => 'Phần trăm',
+            'number' => 'Số',
+            'part' => 'Phần',
+            'whole' => 'Tổng thể',
+            'from_value' => 'Số cũ',
+            'to_value' => 'Số mới',
+            'formula' => 'Công thức',
+            'whole_required' => 'Tổng thể không được bằng 0',
+            'from_required' => 'Số cũ không được bằng 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Máy tính tuổi',
+        'title' => 'Máy tính tuổi - Tuổi chính xác theo năm, tháng và ngày',
+        'description' => 'Tìm tuổi chính xác của bạn theo năm, tháng và ngày từ ngày sinh, kèm tổng số ngày bạn đã sống và thời gian còn lại đến sinh nhật tiếp theo.',
+        'faq' => [
+            [
+                'question' => 'Tuổi được tính như thế nào?',
+                'answer' => 'Công cụ đếm số năm tròn kể từ ngày sinh, sau đó là số tháng tròn, rồi đến số ngày còn dư. Năm nhuận và độ dài khác nhau của các tháng đều được tính đến.',
+            ],
+            [
+                'question' => 'Tôi có thể tính tuổi vào một ngày khác không?',
+                'answer' => 'Có. Hãy đổi ngày thứ hai thành bất kỳ ngày nào sau ngày sinh, trong quá khứ hoặc tương lai.',
+            ],
+            [
+                'question' => 'Nếu tôi sinh ngày 29 tháng 2 thì sao?',
+                'answer' => 'Ở những năm không có ngày 29 tháng 2, máy tính này tính sinh nhật của bạn vào ngày 28 tháng 2.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Ngày sinh',
+            'on_date' => 'Tuổi vào ngày này',
+        ],
+        'labels' => [
+            'age' => 'Tuổi',
+            'next_birthday' => 'Thời gian đến sinh nhật tiếp theo',
+            'born_on' => 'Sinh ngày',
+            'total_months' => 'Tổng số tháng',
+            'total_weeks' => 'Tổng số tuần',
+            'total_days' => 'Tổng số ngày',
+            'total_hours' => 'Tổng số giờ',
+            'next_age' => 'Tuổi vào sinh nhật tiếp theo',
+            'date_required' => 'Hãy nhập cả hai ngày',
+            'birth_after' => 'Ngày sinh phải trước ngày còn lại',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Tính chỉ số BMI',
+        'title' => 'Tính chỉ số BMI - Chỉ số khối cơ thể theo kg hoặc lb',
+        'description' => 'Tính chỉ số khối cơ thể (BMI) từ chiều cao và cân nặng, xem phân loại và tìm khoảng cân nặng hợp lý theo chiều cao của bạn.',
+        'faq' => [
+            [
+                'question' => 'BMI được tính như thế nào?',
+                'answer' => 'BMI là cân nặng tính bằng kilôgam chia cho bình phương chiều cao tính bằng mét. Với 65 kg và 1,70 m, BMI là 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Tôi nên chọn phân loại nào?',
+                'answer' => 'Phân loại của WHO được dùng trên toàn thế giới. Phân loại châu Á - Thái Bình Dương tính thừa cân từ 23 và béo phì từ 25, vì ở nhiều nhóm dân cư châu Á, nguy cơ sức khỏe xuất hiện ở mức BMI thấp hơn.',
+            ],
+            [
+                'question' => 'BMI có chính xác với mọi người không?',
+                'answer' => 'Không. BMI không phân biệt được cơ và mỡ nên có thể gây hiểu lầm với vận động viên và người lớn tuổi. Chỉ số này không dành cho phụ nữ mang thai, còn trẻ em cần dùng biểu đồ theo tuổi và giới tính. Bác sĩ sẽ đánh giá sức khỏe của bạn một cách chính xác.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Chiều cao (cm)',
+            'weight_kg' => 'Cân nặng (kg)',
+            'height_ft' => 'Chiều cao (feet)',
+            'height_in' => 'Chiều cao (inch)',
+            'weight_lb' => 'Cân nặng (pound)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Khoảng cân nặng hợp lý',
+            'for_your_height' => 'theo chiều cao của bạn',
+            'underweight' => 'Thiếu cân',
+            'healthy' => 'Cân nặng hợp lý',
+            'overweight' => 'Thừa cân',
+            'obese' => 'Béo phì',
+            'size_required' => 'Hãy nhập chiều cao và cân nặng',
+            'height_unlikely' => 'Hãy kiểm tra lại chiều cao. Giá trị phải nằm trong khoảng 50 đến 300 cm',
+            'note' => 'Chỉ dành cho người trưởng thành. BMI là chỉ số sàng lọc, không phải chẩn đoán.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Cắt ảnh',
+        'title' => 'Cắt ảnh online - Công cụ cắt ảnh miễn phí',
+        'description' => 'Cắt ảnh JPG, PNG hoặc WebP bằng cách kéo khung chọn, với tỷ lệ cố định như vuông, 16:9 và 4:5 hoặc kích thước chính xác theo pixel. Chạy ngay trong trình duyệt của bạn.',
+        'faq' => [
+            [
+                'question' => 'Làm thế nào để cắt ảnh theo kích thước chính xác?',
+                'answer' => 'Nhập chiều rộng và chiều cao theo pixel, sau đó kéo khung đến phần bạn muốn giữ lại.',
+            ],
+            [
+                'question' => 'Cắt ảnh có làm giảm chất lượng không?',
+                'answer' => 'Phần bạn giữ lại không bị đổi kích thước. Ảnh PNG vẫn không bị mất dữ liệu, còn ảnh JPG hoặc WebP được lưu lại với chất lượng cao.',
+            ],
+            [
+                'question' => 'Ảnh của tôi có bị tải lên không?',
+                'answer' => 'Không. Ảnh được cắt ngay trong trình duyệt và không bao giờ rời khỏi thiết bị của bạn.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Vùng cắt: kéo hoặc dùng phím mũi tên để di chuyển',
+            'unsupported' => 'Trình duyệt của bạn không thể mở ảnh này. Hãy thử tệp PNG, JPG, GIF hoặc WebP',
+            'original_size' => 'trước đó là :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Tạo mật khẩu',
+        'title' => 'Tạo mật khẩu mạnh - Ngẫu nhiên & an toàn',
+        'description' => 'Tạo mật khẩu ngẫu nhiên mạnh. Chọn độ dài và có dùng chữ hoa, chữ thường, số và ký hiệu hay không. Được tạo ngay trong trình duyệt của bạn.',
+        'faq' => [
+            [
+                'question' => 'Mật khẩu nên dài bao nhiêu?',
+                'answer' => 'Hãy dùng ít nhất 12 ký tự, và từ 16 ký tự trở lên cho các tài khoản quan trọng. Tăng độ dài giúp mật khẩu mạnh hơn so với việc thêm ký hiệu.',
+            ],
+            [
+                'question' => 'Những mật khẩu này có an toàn để dùng không?',
+                'answer' => 'Có. Chúng được tạo từ bộ sinh số ngẫu nhiên mật mã của trình duyệt và không bao giờ bị gửi đi hay lưu lại. Hãy lưu mật khẩu bạn dùng vào trình quản lý mật khẩu.',
+            ],
+            [
+                'question' => 'Ký tự dễ nhầm lẫn là gì?',
+                'answer' => 'Là những ký tự dễ bị nhầm: I, l và 1, cũng như O, o và 0. Hãy loại chúng ra nếu có người phải đọc hoặc gõ mật khẩu bằng tay.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Hãy bật ít nhất một loại ký tự',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Tạo Lorem Ipsum',
+        'title' => 'Tạo Lorem Ipsum - Văn bản giữ chỗ',
+        'description' => 'Tạo văn bản giữ chỗ lorem ipsum theo đoạn, câu hoặc từ, dưới dạng văn bản thuần hoặc kèm thẻ đoạn HTML.',
+        'faq' => [
+            [
+                'question' => 'Lorem ipsum là gì?',
+                'answer' => 'Là đoạn tiếng Latin bị xáo trộn dùng để lấp đầy bố cục khi chưa có nội dung thật. Nó dựa trên một tác phẩm của Cicero từ năm 45 TCN.',
+            ],
+            [
+                'question' => 'Tại sao không dùng văn bản thật?',
+                'answer' => 'Văn bản dễ đọc khiến người xem chú ý đến nội dung. Văn bản giữ chỗ giúp mọi người tập trung đánh giá bố cục, phông chữ và khoảng cách.',
+            ],
+            [
+                'question' => 'Tôi có thể lấy kết quả dạng HTML không?',
+                'answer' => 'Có. Hãy bật tùy chọn thẻ HTML để bao mỗi đoạn trong thẻ <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'So sánh văn bản',
+        'title' => 'So sánh văn bản - Đối chiếu hai văn bản online',
+        'description' => 'So sánh hai văn bản và xem phần nào được thêm, xóa hoặc thay đổi, theo từng dòng và từng từ. Văn bản của bạn luôn nằm trong trình duyệt.',
+        'faq' => [
+            [
+                'question' => 'Các màu có ý nghĩa gì?',
+                'answer' => 'Dòng màu đỏ chỉ có trong văn bản gốc và dòng màu xanh lá chỉ có trong văn bản đã thay đổi. Các từ khác nhau trong cùng một dòng được tô sáng đậm hơn.',
+            ],
+            [
+                'question' => 'Tôi có thể bỏ qua khoảng trắng hoặc chữ hoa không?',
+                'answer' => 'Có. Hãy bật Bỏ qua khoảng trắng hoặc Bỏ qua chữ hoa/thường, và những dòng chỉ khác nhau ở điểm đó sẽ được coi là giống nhau.',
+            ],
+            [
+                'question' => 'Nút Sao chép cho tôi kết quả gì?',
+                'answer' => 'Một bản diff thống nhất (unified diff), định dạng được Git và các công cụ patch sử dụng, với − cho dòng bị xóa và + cho dòng được thêm.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Dán phiên bản thứ nhất vào đây',
+            'placeholder_changed' => 'Dán phiên bản thứ hai vào đây',
+            'empty' => 'Dán hai phiên bản của một văn bản để xem điểm khác biệt.',
+            'identical' => 'Hai văn bản giống nhau',
+            'added' => 'Số dòng được thêm: :count',
+            'removed' => 'Số dòng bị xóa: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Trình kiểm tra Regex',
+        'title' => 'Trình kiểm tra Regex - Kiểm tra biểu thức chính quy trực tuyến',
+        'description' => 'Kiểm tra biểu thức chính quy trên văn bản của bạn. Xem mọi kết quả khớp được tô sáng cùng vị trí và nhóm, đồng thời xem trước kết quả thay thế.',
+        'faq' => [
+            [
+                'question' => 'Công cụ dùng cú pháp regex nào?',
+                'answer' => 'JavaScript, do trình duyệt của bạn thực thi. Hầu hết các mẫu hoạt động giống nhau trong PHP, Python và Java, nhưng một số tính năng có thể khác, chẳng hạn như lookbehind và nhóm có tên.',
+            ],
+            [
+                'question' => 'Làm sao để dùng nhóm trong phần thay thế?',
+                'answer' => 'Viết $1 cho nhóm thứ nhất, $2 cho nhóm thứ hai, $<name> cho nhóm có tên và $& cho toàn bộ chuỗi khớp.',
+            ],
+            [
+                'question' => 'Tại sao có thông báo mẫu của tôi mất quá nhiều thời gian?',
+                'answer' => 'Các vòng lặp lồng nhau như (a+)+ có thể khiến bộ xử lý phải thử một lượng tổ hợp khổng lồ. Quá trình kiểm tra sẽ dừng sau 2 giây để trang không bị treo.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'ví dụ: (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Dán văn bản cần tìm kiếm',
+            'placeholder_replacement' => 'ví dụ: $1',
+            'hint_pattern' => 'Không cần dấu gạch chéo bao quanh. Hãy đặt cờ ở phía trên.',
+            'hint_replacement' => 'Không bắt buộc. Nhập vào để xem văn bản sau khi thay thế.',
+            'empty' => 'Nhập một mẫu để xem các kết quả khớp.',
+            'match_count' => 'Số kết quả khớp: :count',
+            'replaced' => 'Sau khi thay thế',
+            'too_slow' => 'Mẫu này mất quá nhiều thời gian. Hãy đơn giản hóa nó, ví dụ bằng cách loại bỏ các vòng lặp lồng nhau.',
         ],
     ],
 ];

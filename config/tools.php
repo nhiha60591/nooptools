@@ -24,7 +24,8 @@
 | panel; its module exports calculate(values, options, context) instead.
 | A field with "when" only shows while those options have those values.
 | A field's "unit" is "money" (the default), "percent" or "count" (a plain
-| number such as a term in years).
+| number such as a term in years). A field of type "date" is a date picker
+| whose default is "YYYY-MM-DD" or "today".
 |
 | "example" is an optional worked example (input and expected output) that
 | those views place with <x-tool-example :tool="$tool" />.
@@ -38,6 +39,12 @@
 | "layout" => "music" shows the tool's own view, tools/partials/music/{slug}
 | (e.g. a piano keyboard), under its options; its module exports
 | createTool({ options, t }) with the state and actions of that view.
+|
+| "preview" => "rendered" is an output pane the module draws itself with
+| renderPreview(); the plain-text output is still used by Copy and Download.
+|
+| "crop" => true shows a crop box over the picked image
+| (tools/partials/crop-stage).
 |
 | "affiliate" shows a recommended product from config/affiliates.php as a
 | banner under the tool and a text link after its FAQ.
@@ -60,6 +67,7 @@ return [
         'fun' => ['icon' => 'face-smile', 'color' => 'pink'],
         'sellers' => ['icon' => 'shopping-bag', 'color' => 'orange'],
         'images' => ['icon' => 'photo', 'color' => 'indigo'],
+        'everyday' => ['icon' => 'calculator', 'color' => 'zinc'],
         'finance' => ['icon' => 'banknotes', 'color' => 'cyan'],
         'music' => ['icon' => 'musical-note', 'color' => 'fuchsia'],
     ],
@@ -367,6 +375,21 @@ return [
                 'rotate' => ['type' => 'select', 'choices' => ['rotate_0', 'rotate_90', 'rotate_180', 'rotate_270'], 'default' => 'rotate_90'],
                 'flip_horizontal' => ['type' => 'toggle', 'default' => false],
                 'flip_vertical' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'image-cropper' => [
+            'category' => 'images',
+            'input' => 'image',
+            'crop' => true,
+            'preview' => 'image-output',
+            'options' => [
+                'aspect' => ['type' => 'select', 'choices' => ['free', 'square', '4:3', '3:2', '16:9', '4:5', '9:16'], 'default' => 'free'],
+                'crop_x' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 0],
+                'crop_y' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 0],
+                'width' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 0],
+                'height' => ['type' => 'number', 'min' => 0, 'max' => 10000, 'default' => 0],
             ],
             'sample' => null,
         ],
@@ -757,6 +780,63 @@ return [
                 'separator' => ['type' => 'select', 'choices' => ['hyphen', 'space', 'dot', 'underscore', 'none'], 'default' => 'hyphen'],
                 'capitalize' => ['type' => 'toggle', 'default' => true],
                 'add_number' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => null,
+        ],
+
+        'password-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'length' => ['type' => 'number', 'min' => 4, 'max' => 128, 'default' => 16],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 100, 'default' => 5],
+                'include_uppercase' => ['type' => 'toggle', 'default' => true],
+                'include_lowercase' => ['type' => 'toggle', 'default' => true],
+                'include_numbers' => ['type' => 'toggle', 'default' => true],
+                'include_symbols' => ['type' => 'toggle', 'default' => true],
+                'exclude_similar' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'lorem-ipsum-generator' => [
+            'category' => 'generators',
+            'input' => false,
+            'options' => [
+                'lorem_unit' => ['type' => 'select', 'choices' => ['paragraphs', 'sentences', 'words'], 'default' => 'paragraphs'],
+                'count' => ['type' => 'number', 'min' => 1, 'max' => 1000, 'default' => 3],
+                'start_with_lorem' => ['type' => 'toggle', 'default' => true],
+                'html_tags' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'text-diff' => [
+            'category' => 'text',
+            'input' => 'form',
+            'preview' => 'rendered',
+            'options' => [
+                'original' => ['type' => 'text', 'form' => true, 'multiline' => true, 'default' => ''],
+                'changed' => ['type' => 'text', 'form' => true, 'multiline' => true, 'default' => ''],
+                'ignore_case' => ['type' => 'toggle', 'default' => false],
+                'ignore_whitespace' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => null,
+        ],
+
+        'regex-tester' => [
+            'category' => 'text',
+            'input' => 'form',
+            'preview' => 'rendered',
+            'options' => [
+                'pattern' => ['type' => 'text', 'form' => true, 'default' => ''],
+                'test_text' => ['type' => 'text', 'form' => true, 'multiline' => true, 'default' => ''],
+                'replacement' => ['type' => 'text', 'form' => true, 'default' => ''],
+                'flag_g' => ['type' => 'toggle', 'default' => true],
+                'flag_i' => ['type' => 'toggle', 'default' => false],
+                'flag_m' => ['type' => 'toggle', 'default' => false],
+                'flag_s' => ['type' => 'toggle', 'default' => false],
+                'flag_u' => ['type' => 'toggle', 'default' => false],
             ],
             'sample' => null,
         ],
@@ -1291,6 +1371,48 @@ return [
                     ['label' => 'invested', 'value' => -10000, 'unit' => 'money', 'kind' => 'cost'],
                     ['label' => 'gain', 'value' => 5000, 'unit' => 'money', 'kind' => 'result'],
                 ],
+            ],
+        ],
+
+        'percentage-calculator' => [
+            'category' => 'everyday',
+            'layout' => 'calculator',
+            'fields' => [
+                'percent' => ['default' => 20, 'min' => -1000000000000, 'unit' => 'percent', 'when' => ['mode' => ['percent_of', 'add_percent', 'subtract_percent']]],
+                'number' => ['default' => 150, 'min' => -1000000000000, 'unit' => 'count', 'when' => ['mode' => ['percent_of', 'add_percent', 'subtract_percent']]],
+                'part' => ['default' => 30, 'min' => -1000000000000, 'unit' => 'count', 'when' => ['mode' => ['what_percent']]],
+                'whole' => ['default' => 120, 'min' => -1000000000000, 'unit' => 'count', 'when' => ['mode' => ['what_percent']]],
+                'from_value' => ['default' => 80, 'min' => -1000000000000, 'unit' => 'count', 'when' => ['mode' => ['percent_change']]],
+                'to_value' => ['default' => 100, 'min' => -1000000000000, 'unit' => 'count', 'when' => ['mode' => ['percent_change']]],
+            ],
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['percent_of', 'what_percent', 'percent_change', 'add_percent', 'subtract_percent'], 'default' => 'percent_of'],
+            ],
+        ],
+
+        'age-calculator' => [
+            'category' => 'everyday',
+            'layout' => 'calculator',
+            'fields' => [
+                'birth_date' => ['type' => 'date', 'default' => '2000-01-01'],
+                'on_date' => ['type' => 'date', 'default' => 'today'],
+            ],
+            'options' => [],
+        ],
+
+        'bmi-calculator' => [
+            'category' => 'everyday',
+            'layout' => 'calculator',
+            'fields' => [
+                'height_cm' => ['default' => 170, 'max' => 300, 'step' => 0.1, 'unit' => 'count', 'when' => ['units' => ['metric']]],
+                'weight_kg' => ['default' => 65, 'max' => 700, 'step' => 0.1, 'unit' => 'count', 'when' => ['units' => ['metric']]],
+                'height_ft' => ['default' => 5, 'max' => 9, 'step' => 1, 'unit' => 'count', 'when' => ['units' => ['imperial']]],
+                'height_in' => ['default' => 7, 'max' => 12, 'step' => 0.1, 'unit' => 'count', 'when' => ['units' => ['imperial']]],
+                'weight_lb' => ['default' => 143, 'max' => 1500, 'step' => 0.1, 'unit' => 'count', 'when' => ['units' => ['imperial']]],
+            ],
+            'options' => [
+                'units' => ['type' => 'select', 'choices' => ['metric', 'imperial'], 'default' => 'metric'],
+                'bmi_standard' => ['type' => 'select', 'choices' => ['who', 'asia_pacific'], 'default' => 'who'],
             ],
         ],
 

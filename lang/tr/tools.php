@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tempoyu vurarak belirle',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Yüzde Hesaplama',
+        'title' => 'Yüzde Hesaplama - Yüzdesini Bulma, Artış ve İndirim',
+        'description' => 'Bir sayının yüzdesini, bir sayının diğerinin yüzde kaçı olduğunu, yüzde değişimi veya indirim ya da zam sonrası fiyatı hesaplayın.',
+        'faq' => [
+            [
+                'question' => 'Bir sayının yüzdesi nasıl hesaplanır?',
+                'answer' => 'Sayıyı yüzdeyle çarpıp 100\'e bölün. 150\'nin %20\'si: 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Yüzde artış nasıl hesaplanır?',
+                'answer' => 'Eski sayıyı yeni sayıdan çıkarın, eski sayıya bölün ve 100 ile çarpın. 80\'den 100\'e artış (100 − 80) ÷ 80 × 100 = %25\'tir.',
+            ],
+            [
+                'question' => '%20 artıştan sonra %20 azalış neden başlangıç değerine döndürmez?',
+                'answer' => 'Her yüzde farklı bir sayı üzerinden hesaplanır. 100\'e %20 eklenince 120 olur, 120\'nin %20\'si 24\'tür; sonuç 96 olur.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Yüzde',
+            'number' => 'Sayı',
+            'part' => 'Parça',
+            'whole' => 'Bütün',
+            'from_value' => 'Eski sayı',
+            'to_value' => 'Yeni sayı',
+        ],
+        'labels' => [
+            'result' => 'Sonuç',
+            'remaining' => 'Kalan',
+            'increase' => 'Artış',
+            'decrease' => 'Azalış',
+            'difference' => 'Fark',
+            'added' => 'Eklenen',
+            'saved' => 'Düşülen',
+            'percent' => 'Yüzde',
+            'number' => 'Sayı',
+            'part' => 'Parça',
+            'whole' => 'Bütün',
+            'from_value' => 'Eski sayı',
+            'to_value' => 'Yeni sayı',
+            'formula' => 'Formül',
+            'whole_required' => 'Bütün 0 olamaz',
+            'from_required' => 'Eski sayı 0 olamaz',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Yaş Hesaplama',
+        'title' => 'Yaş Hesaplama - Yıl, Ay ve Gün Olarak Tam Yaş',
+        'description' => 'Doğum tarihinizden yıl, ay ve gün olarak tam yaşınızı, yaşadığınız toplam gün sayısını ve bir sonraki doğum gününüze kalan süreyi öğrenin.',
+        'faq' => [
+            [
+                'question' => 'Yaş nasıl hesaplanır?',
+                'answer' => 'Doğum tarihinden itibaren önce tam yıllar, sonra tam aylar, ardından kalan günler sayılır. Artık yıllar ve ayların farklı uzunlukları dikkate alınır.',
+            ],
+            [
+                'question' => 'Başka bir tarihteki yaşımı bulabilir miyim?',
+                'answer' => 'Evet. İkinci tarihi, doğum tarihinden sonraki geçmiş ya da gelecek herhangi bir gün olarak değiştirin.',
+            ],
+            [
+                'question' => '29 Şubat\'ta doğduysam ne olur?',
+                'answer' => '29 Şubat olmayan yıllarda bu hesaplama aracı doğum gününüzü 28 Şubat olarak sayar.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Doğum tarihi',
+            'on_date' => 'Bu tarihteki yaş',
+        ],
+        'labels' => [
+            'age' => 'Yaş',
+            'next_birthday' => 'Sonraki doğum gününe kalan süre',
+            'born_on' => 'Doğum tarihi',
+            'total_months' => 'Toplam ay',
+            'total_weeks' => 'Toplam hafta',
+            'total_days' => 'Toplam gün',
+            'total_hours' => 'Toplam saat',
+            'next_age' => 'Sonraki doğum gününde yaş',
+            'date_required' => 'İki tarihi de girin',
+            'birth_after' => 'Doğum tarihi diğer tarihten önce olmalıdır',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'VKİ Hesaplama',
+        'title' => 'VKİ Hesaplama - kg veya lb ile Vücut Kitle İndeksi',
+        'description' => 'Boy ve kilonuzdan vücut kitle indeksinizi (VKİ) hesaplayın, kategorisini görün ve boyunuza uygun sağlıklı kilo aralığını öğrenin.',
+        'faq' => [
+            [
+                'question' => 'VKİ nasıl hesaplanır?',
+                'answer' => 'VKİ, kilogram cinsinden kilonuzun metre cinsinden boyunuzun karesine bölünmesiyle bulunur. 65 kg ve 1,70 m için sonuç 65 ÷ (1,70 × 1,70) = 22,5 olur.',
+            ],
+            [
+                'question' => 'Hangi kategorileri seçmeliyim?',
+                'answer' => 'DSÖ kategorileri uluslararası düzeyde kullanılır. Asya-Pasifik kategorilerinde fazla kilo 23\'ten, obezite 25\'ten başlar; çünkü birçok Asya toplumunda sağlık riskleri daha düşük VKİ değerlerinde ortaya çıkar.',
+            ],
+            [
+                'question' => 'VKİ herkes için doğru mudur?',
+                'answer' => 'Hayır. Kası yağdan ayırt edemez, bu yüzden sporcular ve yaşlılar için yanıltıcı olabilir. Hamilelik için uygun değildir, çocuklar için ise yaşa ve cinsiyete göre eğri tabloları gerekir. Sağlığınızı doğru değerlendirebilecek kişi bir hekimdir.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Boy (cm)',
+            'weight_kg' => 'Kilo (kg)',
+            'height_ft' => 'Boy (fit)',
+            'height_in' => 'Boy (inç)',
+            'weight_lb' => 'Kilo (pound)',
+        ],
+        'labels' => [
+            'bmi' => 'VKİ',
+            'healthy_weight' => 'Sağlıklı kilo aralığı',
+            'for_your_height' => 'boyunuz için',
+            'underweight' => 'Zayıf',
+            'healthy' => 'Sağlıklı kilo',
+            'overweight' => 'Fazla kilolu',
+            'obese' => 'Obezite',
+            'size_required' => 'Boyunuzu ve kilonuzu girin',
+            'height_unlikely' => 'Boyu kontrol edin. 50 ile 300 cm arasında olmalıdır',
+            'note' => 'Yalnızca yetişkinler içindir. VKİ bir tarama ölçütüdür, tanı değildir.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Resim Kırpma',
+        'title' => 'Online Resim Kırpma - Ücretsiz Fotoğraf Kırpıcı',
+        'description' => 'Bir kutuyu sürükleyerek JPG, PNG veya WebP resmini kırpın; kare, 16:9 ve 4:5 gibi sabit oranları ya da piksel cinsinden tam bir boyutu kullanın. Tarayıcınızda çalışır.',
+        'faq' => [
+            [
+                'question' => 'Tam bir boyuta nasıl kırparım?',
+                'answer' => 'Genişliği ve yüksekliği piksel olarak yazın, ardından kutuyu saklamak istediğiniz bölüme sürükleyin.',
+            ],
+            [
+                'question' => 'Kırpmak kaliteyi düşürür mü?',
+                'answer' => 'Sakladığınız bölümün boyutu değiştirilmez. PNG kayıpsız kalır, JPG veya WebP ise yüksek kalitede yeniden kaydedilir.',
+            ],
+            [
+                'question' => 'Görselim yükleniyor mu?',
+                'answer' => 'Hayır. Görsel tarayıcınızda kırpılır ve cihazınızdan asla çıkmaz.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Kırpma alanı: taşımak için sürükleyin veya ok tuşlarını kullanın',
+            'unsupported' => 'Tarayıcınız bu görseli açamıyor. PNG, JPG, GIF veya WebP dosyası deneyin',
+            'original_size' => 'önceki boyut: :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Parola Oluşturucu',
+        'title' => 'Güçlü Parola Oluşturucu - Rastgele ve Güvenli',
+        'description' => 'Güçlü rastgele parolalar oluşturun. Uzunluğu ve büyük harf, küçük harf, rakam ve sembol kullanılıp kullanılmayacağını seçin. Tarayıcınızda oluşturulur.',
+        'faq' => [
+            [
+                'question' => 'Parola ne kadar uzun olmalı?',
+                'answer' => 'En az 12 karakter kullanın, önemli hesaplar için 16 veya daha fazla olsun. Fazladan uzunluk, fazladan sembolden daha çok güç katar.',
+            ],
+            [
+                'question' => 'Bu parolaları kullanmak güvenli mi?',
+                'answer' => 'Evet. Tarayıcınızın kriptografik rastgele sayı üretecinden gelirler, asla gönderilmez veya saklanmaz. Kullandığınız parolayı bir parola yöneticisine kaydedin.',
+            ],
+            [
+                'question' => 'Birbirine benzeyen karakterler nedir?',
+                'answer' => 'Kolay karıştırılan karakterlerdir: I, l ve 1 ile O, o ve 0. Parolayı biri elle okuyacaksa veya yazacaksa bunları hariç tutun.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'En az bir karakter türünü açın',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem Ipsum Oluşturucu',
+        'title' => 'Lorem Ipsum Oluşturucu - Yer Tutucu Metin',
+        'description' => 'Paragraf, cümle veya kelime sayısına göre düz metin ya da HTML paragraf etiketleriyle lorem ipsum yer tutucu metni oluşturun.',
+        'faq' => [
+            [
+                'question' => 'Lorem ipsum nedir?',
+                'answer' => 'Gerçek metin hazır olmadan önce bir sayfa düzenini doldurmak için kullanılan karıştırılmış Latince metindir. MÖ 45\'te Cicero\'nun yazdığı bir esere dayanır.',
+            ],
+            [
+                'question' => 'Neden gerçek metin kullanmayayım?',
+                'answer' => 'Okunabilir metin dikkati anlamına çeker. Yer tutucu metin ise insanların düzeni, yazı tiplerini ve boşlukları değerlendirmesini sağlar.',
+            ],
+            [
+                'question' => 'HTML olarak alabilir miyim?',
+                'answer' => 'Evet. Her paragrafı <p> etiketleriyle sarmak için HTML etiketleri seçeneğini açın.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Metin Karşılaştırma Aracı',
+        'title' => 'Metin Farkı - İki Metni Online Karşılaştırın',
+        'description' => 'İki metni karşılaştırın, nelerin eklendiğini, silindiğini veya değiştiğini satır satır ve kelime kelime görün. Metniniz tarayıcınızda kalır.',
+        'faq' => [
+            [
+                'question' => 'Renkler ne anlama geliyor?',
+                'answer' => 'Kırmızı satırlar yalnızca özgün metinde, yeşil satırlar yalnızca değiştirilmiş metinde bulunur. Bir satırın içinde farklı olan kelimeler daha belirgin vurgulanır.',
+            ],
+            [
+                'question' => 'Boşlukları veya büyük harfleri yok sayabilir miyim?',
+                'answer' => 'Evet. Boşlukları yoksay veya Büyük/küçük harfi yoksay seçeneğini açın; yalnızca bu yönden farklı olan satırlar aynı sayılır.',
+            ],
+            [
+                'question' => 'Kopyala bana ne verir?',
+                'answer' => 'Git ve yama araçlarının kullandığı biçim olan birleşik diff verir; silinen satırlar − ile, eklenen satırlar + ile gösterilir.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'İlk sürümü buraya yapıştırın',
+            'placeholder_changed' => 'İkinci sürümü buraya yapıştırın',
+            'empty' => 'Farkları görmek için bir metnin iki sürümünü yapıştırın.',
+            'identical' => 'Metinler aynı',
+            'added' => 'Eklenen satırlar: :count',
+            'removed' => 'Silinen satırlar: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex Test Aracı',
+        'title' => 'Regex Test Aracı - Düzenli İfadeleri Online Test Edin',
+        'description' => 'Düzenli ifadeyi metninizde test edin. Her eşleşmeyi konumu ve gruplarıyla birlikte vurgulanmış görün, değiştirme sonucunu önizleyin.',
+        'faq' => [
+            [
+                'question' => 'Hangi regex sözdizimini kullanıyor?',
+                'answer' => 'Tarayıcınızın çalıştırdığı JavaScript sözdizimini. Çoğu desen PHP, Python ve Java\'da da aynı çalışır, ancak lookbehind ve adlandırılmış gruplar gibi bazı özellikler farklıdır.',
+            ],
+            [
+                'question' => 'Değiştirmede grupları nasıl kullanırım?',
+                'answer' => 'İlk grup için $1, ikinci grup için $2, adlandırılmış grup için $<name> ve eşleşmenin tamamı için $& yazın.',
+            ],
+            [
+                'question' => 'Neden deseninin çok uzun sürdüğünü söylüyor?',
+                'answer' => '(a+)+ gibi iç içe tekrarlar, motorun çok büyük sayıda kombinasyonu denemesine neden olabilir. Sayfa donmasın diye test 2 saniye sonra durdurulur.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'örn. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Aranacak metni yapıştırın',
+            'placeholder_replacement' => 'örn. $1',
+            'hint_pattern' => 'Çevresinde eğik çizgi olmadan yazın. Bayrakları yukarıdan seçin.',
+            'hint_replacement' => 'İsteğe bağlı. Değiştirme sonrasındaki metni görmek için doldurun.',
+            'empty' => 'Eşleşmeleri görmek için bir desen girin.',
+            'match_count' => 'Eşleşme sayısı: :count',
+            'replaced' => 'Değiştirdikten sonra',
+            'too_slow' => 'Bu desen çok uzun sürüyor. Örneğin iç içe tekrarları kaldırarak basitleştirin.',
+        ],
+    ],
 ];

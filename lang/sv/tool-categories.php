@@ -55,4 +55,9 @@ return [
         'name' => 'Musikverktyg',
         'description' => 'Lär dig spela piano: spela online, hitta ackord och skalor, öva på att läsa noter och hålla takten.',
     ],
+
+    'everyday' => [
+        'name' => 'Vardagsräknare',
+        'description' => 'Räkna ut procent, rabatter, exakt ålder och BMI (body mass index).',
+    ],
 ];

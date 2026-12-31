@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Tıklamalar',
 
+    'aspect' => 'Oran',
+
+    'crop_x' => 'Sol (px)',
+
+    'crop_y' => 'Üst (px)',
+
+    'length' => 'Uzunluk',
+
+    'include_uppercase' => 'Büyük harf (A–Z)',
+
+    'include_lowercase' => 'Küçük harf (a–z)',
+
+    'include_numbers' => 'Rakamlar (0–9)',
+
+    'include_symbols' => 'Semboller (!@#)',
+
+    'exclude_similar' => 'Benzer karakterler olmasın (l, 1, O, 0)',
+
+    'lorem_unit' => 'Oluştur',
+
+    'start_with_lorem' => '"Lorem ipsum" ile başla',
+
+    'html_tags' => 'HTML etiketleri',
+
+    'original' => 'Orijinal metin',
+
+    'changed' => 'Değiştirilmiş metin',
+
+    'ignore_case' => 'Büyük/küçük harf farkını yoksay',
+
+    'ignore_whitespace' => 'Boşlukları yoksay',
+
+    'pattern' => 'Düzenli ifade',
+
+    'test_text' => 'Test metni',
+
+    'replacement' => 'Şununla değiştir',
+
+    'flag_g' => 'Tüm eşleşmeler (g)',
+
+    'flag_i' => 'Büyük/küçük harf farkını yoksay (i)',
+
+    'flag_m' => 'Çok satırlı (m)',
+
+    'flag_s' => 'Nokta satır sonlarını da eşleştirir (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Birimler',
+
+    'bmi_standard' => 'Kategoriler',
+
     'choices' => [
         'ai' => 'Yapay zekâ (fotoğraflar)',
         'solid' => 'Düz arka plan (logolar)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'Vuruş başına 2',
         'triplets' => 'Vuruş başına 3 (üçleme)',
         'sixteenth_notes' => 'Vuruş başına 4',
+        'percent_of' => 'Bir sayının yüzdesi',
+        'what_percent' => 'Bir sayının diğerinin yüzde kaçı olduğu',
+        'percent_change' => 'Yüzde değişim',
+        'add_percent' => 'Yüzde ekle',
+        'subtract_percent' => 'Yüzde düş (indirim)',
+        'metric' => 'Metrik (cm, kg)',
+        'imperial' => 'İmparatorluk birimleri (ft, lb)',
+        'who' => 'DSÖ (uluslararası)',
+        'asia_pacific' => 'Asya-Pasifik',
+        'free' => 'Serbest',
+        'paragraphs' => 'Paragraf',
+        'sentences' => 'Cümle',
+        'words' => 'Kelime',
     ],
 ];

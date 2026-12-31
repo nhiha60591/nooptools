@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Kattintások',
 
+    'aspect' => 'Képarány',
+
+    'crop_x' => 'Balról (px)',
+
+    'crop_y' => 'Felülről (px)',
+
+    'length' => 'Hossz',
+
+    'include_uppercase' => 'Nagybetűk (A–Z)',
+
+    'include_lowercase' => 'Kisbetűk (a–z)',
+
+    'include_numbers' => 'Számok (0–9)',
+
+    'include_symbols' => 'Szimbólumok (!@#)',
+
+    'exclude_similar' => 'Hasonlónak tűnő karakterek nélkül (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generálás',
+
+    'start_with_lorem' => 'Kezdődjön így: "Lorem ipsum"',
+
+    'html_tags' => 'HTML-címkék',
+
+    'original' => 'Eredeti szöveg',
+
+    'changed' => 'Módosított szöveg',
+
+    'ignore_case' => 'Kis- és nagybetűk figyelmen kívül hagyása',
+
+    'ignore_whitespace' => 'Szóközök figyelmen kívül hagyása',
+
+    'pattern' => 'Reguláris kifejezés',
+
+    'test_text' => 'Tesztszöveg',
+
+    'replacement' => 'Csere erre',
+
+    'flag_g' => 'Minden találat (g)',
+
+    'flag_i' => 'Kis- és nagybetű figyelmen kívül hagyása (i)',
+
+    'flag_m' => 'Többsoros (m)',
+
+    'flag_s' => 'A pont a sortörést is jelenti (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Mértékegységek',
+
+    'bmi_standard' => 'Kategóriák',
+
     'choices' => [
         'ai' => 'AI (fotók)',
         'solid' => 'Egyszínű háttér (logók)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'Ütemrészenként 2',
         'triplets' => 'Ütemrészenként 3 (triola)',
         'sixteenth_notes' => 'Ütemrészenként 4',
+        'percent_of' => 'Egy szám százaléka',
+        'what_percent' => 'Hány százaléka egy szám a másiknak',
+        'percent_change' => 'Százalékos változás',
+        'add_percent' => 'Százalék hozzáadása',
+        'subtract_percent' => 'Százalék levonása (kedvezmény)',
+        'metric' => 'Metrikus (cm, kg)',
+        'imperial' => 'Angolszász (ft, lb)',
+        'who' => 'WHO (nemzetközi)',
+        'asia_pacific' => 'Ázsia–Csendes-óceáni térség',
+        'free' => 'Szabad',
+        'paragraphs' => 'Bekezdések',
+        'sentences' => 'Mondatok',
+        'words' => 'Szavak',
     ],
 ];

@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Suddivisione',
 
+    'aspect' => 'Proporzioni',
+
+    'crop_x' => 'Sinistra (px)',
+
+    'crop_y' => 'Alto (px)',
+
+    'length' => 'Lunghezza',
+
+    'include_uppercase' => 'Maiuscole (A–Z)',
+
+    'include_lowercase' => 'Minuscole (a–z)',
+
+    'include_numbers' => 'Numeri (0–9)',
+
+    'include_symbols' => 'Simboli (!@#)',
+
+    'exclude_similar' => 'Escludi caratteri simili (l, 1, O, 0)',
+
+    'lorem_unit' => 'Genera',
+
+    'start_with_lorem' => 'Inizia con "Lorem ipsum"',
+
+    'html_tags' => 'Tag HTML',
+
+    'original' => 'Testo originale',
+
+    'changed' => 'Testo modificato',
+
+    'ignore_case' => 'Ignora maiuscole/minuscole',
+
+    'ignore_whitespace' => 'Ignora gli spazi',
+
+    'pattern' => 'Espressione regolare',
+
+    'test_text' => 'Testo di prova',
+
+    'replacement' => 'Sostituisci con',
+
+    'flag_g' => 'Tutte le corrispondenze (g)',
+
+    'flag_i' => 'Ignora maiuscole/minuscole (i)',
+
+    'flag_m' => 'Multilinea (m)',
+
+    'flag_s' => 'Il punto corrisponde agli a capo (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Unità',
+
+    'bmi_standard' => 'Categorie',
+
     'choices' => [
         'ai' => 'IA (foto)',
         'solid' => 'Sfondo pieno (loghi)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 per battito',
         'triplets' => '3 per battito (terzine)',
         'sixteenth_notes' => '4 per battito',
+        'percent_of' => 'Percentuale di un numero',
+        'what_percent' => 'Che percentuale è un numero rispetto a un altro',
+        'percent_change' => 'Variazione percentuale',
+        'add_percent' => 'Aggiungi una percentuale',
+        'subtract_percent' => 'Sottrai una percentuale (sconto)',
+        'metric' => 'Metrico (cm, kg)',
+        'imperial' => 'Imperiale (ft, lb)',
+        'who' => 'OMS (internazionale)',
+        'asia_pacific' => 'Asia-Pacifico',
+        'free' => 'Libero',
+        'paragraphs' => 'Paragrafi',
+        'sentences' => 'Frasi',
+        'words' => 'Parole',
     ],
 ];

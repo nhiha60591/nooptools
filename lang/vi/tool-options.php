@@ -164,17 +164,80 @@ return [
     'tolerance' => 'Độ lệch màu',
 
     'show_names' => 'Tên nốt',
+
     'show_keys' => 'Phím máy tính',
+
     'sustain' => 'Ngân tiếng',
+
     'root' => 'Nốt gốc',
+
     'chord' => 'Hợp âm',
+
     'inversion' => 'Thể đảo',
+
     'scale' => 'Âm giai',
+
     'hand' => 'Tay',
+
     'clef' => 'Khóa nhạc',
+
     'accidentals' => 'Dấu thăng và giáng',
+
     'beats' => 'Số phách mỗi ô nhịp',
+
     'subdivision' => 'Tiếng gõ',
+
+    'aspect' => 'Tỷ lệ',
+
+    'crop_x' => 'Trái (px)',
+
+    'crop_y' => 'Trên (px)',
+
+    'length' => 'Độ dài',
+
+    'include_uppercase' => 'Chữ hoa (A–Z)',
+
+    'include_lowercase' => 'Chữ thường (a–z)',
+
+    'include_numbers' => 'Chữ số (0–9)',
+
+    'include_symbols' => 'Ký hiệu (!@#)',
+
+    'exclude_similar' => 'Loại bỏ ký tự dễ nhầm (l, 1, O, 0)',
+
+    'lorem_unit' => 'Tạo',
+
+    'start_with_lorem' => 'Bắt đầu bằng "Lorem ipsum"',
+
+    'html_tags' => 'Thẻ HTML',
+
+    'original' => 'Văn bản gốc',
+
+    'changed' => 'Văn bản đã thay đổi',
+
+    'ignore_case' => 'Bỏ qua chữ hoa/thường',
+
+    'ignore_whitespace' => 'Bỏ qua khoảng trắng',
+
+    'pattern' => 'Biểu thức chính quy',
+
+    'test_text' => 'Văn bản thử nghiệm',
+
+    'replacement' => 'Thay thế bằng',
+
+    'flag_g' => 'Tất cả kết quả khớp (g)',
+
+    'flag_i' => 'Bỏ qua chữ hoa/thường (i)',
+
+    'flag_m' => 'Nhiều dòng (m)',
+
+    'flag_s' => 'Dấu chấm khớp cả ký tự xuống dòng (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Đơn vị',
+
+    'bmi_standard' => 'Phân loại',
 
     'choices' => [
         'ai' => 'AI (ảnh chụp)',
@@ -472,5 +535,18 @@ return [
         'eighth_notes' => '2 tiếng mỗi phách',
         'triplets' => '3 tiếng mỗi phách (chùm ba)',
         'sixteenth_notes' => '4 tiếng mỗi phách',
+        'percent_of' => 'Phần trăm của một số',
+        'what_percent' => 'Một số chiếm bao nhiêu phần trăm của số khác',
+        'percent_change' => 'Phần trăm thay đổi',
+        'add_percent' => 'Cộng thêm phần trăm',
+        'subtract_percent' => 'Trừ đi phần trăm (giảm giá)',
+        'metric' => 'Hệ mét (cm, kg)',
+        'imperial' => 'Hệ Anh-Mỹ (ft, lb)',
+        'who' => 'WHO (quốc tế)',
+        'asia_pacific' => 'Châu Á - Thái Bình Dương',
+        'free' => 'Tự do',
+        'paragraphs' => 'Đoạn văn',
+        'sentences' => 'Câu',
+        'words' => 'Từ',
     ],
 ];

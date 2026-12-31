@@ -55,4 +55,9 @@ return [
         'name' => 'Zana za muziki',
         'description' => 'Jifunze piano: cheza mtandaoni, tafuta kodi na skeli za muziki, fanya mazoezi ya kusoma noti na kushika mwendo wa muziki.',
     ],
+
+    'everyday' => [
+        'name' => 'Vikokotoo vya kila siku',
+        'description' => 'Kokotoa asilimia, punguzo, umri kamili na kiwango cha uzito wa mwili (BMI).',
+    ],
 ];

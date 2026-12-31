@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'クリック',
 
+    'aspect' => '比率',
+
+    'crop_x' => '左 (px)',
+
+    'crop_y' => '上 (px)',
+
+    'length' => '長さ',
+
+    'include_uppercase' => '大文字 (A–Z)',
+
+    'include_lowercase' => '小文字 (a–z)',
+
+    'include_numbers' => '数字 (0–9)',
+
+    'include_symbols' => '記号 (!@#)',
+
+    'exclude_similar' => '紛らわしい文字を除外 (l, 1, O, 0)',
+
+    'lorem_unit' => '生成する単位',
+
+    'start_with_lorem' => '「Lorem ipsum」で始める',
+
+    'html_tags' => 'HTMLタグ',
+
+    'original' => '元のテキスト',
+
+    'changed' => '変更後のテキスト',
+
+    'ignore_case' => '大文字と小文字を区別しない',
+
+    'ignore_whitespace' => '空白を無視',
+
+    'pattern' => '正規表現',
+
+    'test_text' => 'テスト用テキスト',
+
+    'replacement' => '置換後の文字列',
+
+    'flag_g' => 'すべて一致 (g)',
+
+    'flag_i' => '大文字小文字を区別しない (i)',
+
+    'flag_m' => '複数行 (m)',
+
+    'flag_s' => 'ドットで改行にも一致 (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => '単位',
+
+    'bmi_standard' => '判定区分',
+
     'choices' => [
         'ai' => 'AI(写真)',
         'solid' => '単色背景(ロゴ)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '1拍に2つ',
         'triplets' => '1拍に3つ(3連符)',
         'sixteenth_notes' => '1拍に4つ',
+        'percent_of' => '数値の割合(○のx%)',
+        'what_percent' => 'ある数値が別の数値の何%か',
+        'percent_change' => '増減率',
+        'add_percent' => 'パーセントを加算',
+        'subtract_percent' => 'パーセントを引く(割引)',
+        'metric' => 'メートル法 (cm, kg)',
+        'imperial' => 'ヤード・ポンド法 (ft, lb)',
+        'who' => 'WHO(国際基準)',
+        'asia_pacific' => 'アジア太平洋基準',
+        'free' => '自由入力',
+        'paragraphs' => '段落',
+        'sentences' => '文',
+        'words' => '単語',
     ],
 ];

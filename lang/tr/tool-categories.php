@@ -55,4 +55,9 @@ return [
         'name' => 'Müzik araçları',
         'description' => 'Piyano öğrenin: çevrimiçi çalın, akor ve gam bulun, nota okuma pratiği yapın ve tempo tutun.',
     ],
+
+    'everyday' => [
+        'name' => 'Günlük hesaplayıcılar',
+        'description' => 'Yüzdeleri, indirimleri, tam yaşı ve vücut kitle indeksini hesaplayın.',
+    ],
 ];

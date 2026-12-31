@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'क्लिक',
 
+    'aspect' => 'अनुपात',
+
+    'crop_x' => 'बायाँबाट (px)',
+
+    'crop_y' => 'माथिबाट (px)',
+
+    'length' => 'लम्बाइ',
+
+    'include_uppercase' => 'ठूलो अक्षर (A–Z)',
+
+    'include_lowercase' => 'सानो अक्षर (a–z)',
+
+    'include_numbers' => 'अंक (0–9)',
+
+    'include_symbols' => 'चिन्हहरू (!@#)',
+
+    'exclude_similar' => 'मिल्दाजुल्दा अक्षर नराख्नुहोस् (l, 1, O, 0)',
+
+    'lorem_unit' => 'उत्पन्न गर्नुहोस्',
+
+    'start_with_lorem' => '"Lorem ipsum" बाट सुरु गर्नुहोस्',
+
+    'html_tags' => 'HTML ट्यागहरू',
+
+    'original' => 'मूल पाठ',
+
+    'changed' => 'परिवर्तित पाठ',
+
+    'ignore_case' => 'अक्षरको ठूलो-सानो नमान्नुहोस्',
+
+    'ignore_whitespace' => 'खाली ठाउँ नमान्नुहोस्',
+
+    'pattern' => 'रेगुलर एक्सप्रेसन',
+
+    'test_text' => 'परीक्षण पाठ',
+
+    'replacement' => 'यसले बदल्नुहोस्',
+
+    'flag_g' => 'सबै मिलान (g)',
+
+    'flag_i' => 'अक्षरको ठूलो-सानो नमान्नुहोस् (i)',
+
+    'flag_m' => 'बहुपङ्क्ति (m)',
+
+    'flag_s' => 'डटले लाइन ब्रेकसँग मिल्छ (s)',
+
+    'flag_u' => 'युनिकोड (u)',
+
+    'units' => 'एकाइहरू',
+
+    'bmi_standard' => 'वर्गहरू',
+
     'choices' => [
         'ai' => 'AI (फोटोहरू)',
         'solid' => 'एकरङ्गी ब्याकग्राउन्ड (लोगो)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'प्रति बीट २',
         'triplets' => 'प्रति बीट ३ (ट्रिपलेट)',
         'sixteenth_notes' => 'प्रति बीट ४',
+        'percent_of' => 'कुनै संख्याको प्रतिशत',
+        'what_percent' => 'एउटा संख्या अर्काको कति प्रतिशत हो',
+        'percent_change' => 'प्रतिशत परिवर्तन',
+        'add_percent' => 'प्रतिशत जोड्नुहोस्',
+        'subtract_percent' => 'प्रतिशत घटाउनुहोस् (छुट)',
+        'metric' => 'मेट्रिक (cm, kg)',
+        'imperial' => 'इम्पेरियल (ft, lb)',
+        'who' => 'WHO (अन्तर्राष्ट्रिय)',
+        'asia_pacific' => 'एसिया-प्रशान्त',
+        'free' => 'स्वतन्त्र',
+        'paragraphs' => 'अनुच्छेदहरू',
+        'sentences' => 'वाक्यहरू',
+        'words' => 'शब्दहरू',
     ],
 ];

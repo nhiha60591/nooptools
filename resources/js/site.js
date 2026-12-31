@@ -234,12 +234,115 @@ function toolWorkspace(config) {
 }
 
 /**
+ * Crop stage of an image tool, inside its workspace: drags and resizes the crop
+ * box kept in the workspace's options. The geometry is in the tool's module.
+ */
+function toolCropper() {
+    return {
+        /** Natural size of the picked image. */
+        image: { width: 0, height: 0 },
+        held: null,
+
+        init() {
+            this.$watch('options.aspect', () => this.center());
+        },
+
+        get ratio() {
+            return this.module?.RATIOS[this.options.aspect];
+        },
+
+        get box() {
+            return this.module.cropBox(this.options, this.image);
+        },
+
+        set box({ x, y, width, height }) {
+            this.options.crop_x = Math.round(x);
+            this.options.crop_y = Math.round(y);
+            this.options.width = Math.max(1, Math.round(width));
+            this.options.height = Math.max(1, Math.round(height));
+        },
+
+        imageLoaded() {
+            this.image = { width: this.$refs.picture.naturalWidth, height: this.$refs.picture.naturalHeight };
+            this.center();
+        },
+
+        center() {
+            if (this.image.width > 0) {
+                this.box = this.module.centeredBox(this.image, this.ratio);
+            }
+        },
+
+        boxStyle() {
+            if (!this.image.width) {
+                return {};
+            }
+
+            const { x, y, width, height } = this.box;
+            const percent = (value, total) => `${(value / total) * 100}%`;
+
+            return {
+                left: percent(x, this.image.width),
+                top: percent(y, this.image.height),
+                width: percent(width, this.image.width),
+                height: percent(height, this.image.height),
+            };
+        },
+
+        /** @param {string} part  "move" or a corner. */
+        grab(event, part) {
+            event.target.setPointerCapture(event.pointerId);
+            this.held = { part, x: event.clientX, y: event.clientY, box: this.box, scale: this.image.width / this.$refs.picture.clientWidth };
+        },
+
+        drag(event) {
+            if (!this.held) {
+                return;
+            }
+
+            const { part, x, y, box, scale } = this.held;
+            const dx = (event.clientX - x) * scale;
+            const dy = (event.clientY - y) * scale;
+
+            this.box = part === 'move' ? this.module.moveBox(box, dx, dy, this.image) : this.module.resizeBox(box, part, dx, dy, this.image, this.ratio);
+        },
+
+        drop() {
+            this.held = null;
+        },
+
+        /** Arrow keys move the box by 1 pixel, or 10 with Shift. */
+        nudge(event) {
+            const [dx, dy] = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] }[event.key] ?? [0, 0];
+
+            if (dx === 0 && dy === 0) {
+                return;
+            }
+
+            event.preventDefault();
+
+            const step = event.shiftKey ? 10 : 1;
+
+            this.box = this.module.moveBox(this.box, dx * step, dy * step, this.image);
+        },
+    };
+}
+
+/** Field defaults with "today" replaced by the visitor's local date. */
+function resolveDefaults(fields) {
+    const now = new Date();
+    const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+
+    return Object.fromEntries(Object.entries(fields).map(([key, value]) => [key, value === 'today' ? today : value]));
+}
+
+/**
  * Calculator layout: number fields and settings in, a structured result out.
  * The module exports calculate(values, options, context) -> { summary, split?, rows, note? }.
  */
 function toolCalculator(config) {
     return {
-        values: { ...config.fields },
+        values: resolveDefaults(config.fields),
         options: { ...config.options },
         result: null,
         error: '',
@@ -278,7 +381,7 @@ function toolCalculator(config) {
         },
 
         reset() {
-            this.values = { ...config.fields };
+            this.values = resolveDefaults(config.fields);
             this.options = { ...config.options };
         },
 
@@ -633,6 +736,7 @@ function cookieConsent() {
 
 document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolWorkspace', toolWorkspace);
+    window.Alpine.data('toolCropper', toolCropper);
     window.Alpine.data('toolCalculator', toolCalculator);
     window.Alpine.data('toolCurrency', toolCurrency);
     window.Alpine.data('toolMusic', toolMusic);

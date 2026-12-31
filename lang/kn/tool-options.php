@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ಕ್ಲಿಕ್‌ಗಳು',
 
+    'aspect' => 'ಅನುಪಾತ',
+
+    'crop_x' => 'ಎಡ (px)',
+
+    'crop_y' => 'ಮೇಲೆ (px)',
+
+    'length' => 'ಉದ್ದ',
+
+    'include_uppercase' => 'ದೊಡ್ಡಕ್ಷರ (A–Z)',
+
+    'include_lowercase' => 'ಸಣ್ಣಕ್ಷರ (a–z)',
+
+    'include_numbers' => 'ಸಂಖ್ಯೆಗಳು (0–9)',
+
+    'include_symbols' => 'ಚಿಹ್ನೆಗಳು (!@#)',
+
+    'exclude_similar' => 'ಒಂದೇ ರೀತಿ ಕಾಣುವ ಅಕ್ಷರಗಳಿಲ್ಲ (l, 1, O, 0)',
+
+    'lorem_unit' => 'ರಚಿಸಿ',
+
+    'start_with_lorem' => '"Lorem ipsum" ನಿಂದ ಪ್ರಾರಂಭಿಸಿ',
+
+    'html_tags' => 'HTML ಟ್ಯಾಗ್‌ಗಳು',
+
+    'original' => 'ಮೂಲ ಪಠ್ಯ',
+
+    'changed' => 'ಬದಲಾದ ಪಠ್ಯ',
+
+    'ignore_case' => 'ಅಕ್ಷರ ಪ್ರಕಾರವನ್ನು ಗಮನಿಸಬೇಡಿ',
+
+    'ignore_whitespace' => 'ಖಾಲಿ ಜಾಗಗಳನ್ನು ಗಮನಿಸಬೇಡಿ',
+
+    'pattern' => 'ರೆಗ್ಯುಲರ್ ಎಕ್ಸ್‌ಪ್ರೆಶನ್',
+
+    'test_text' => 'ಪರೀಕ್ಷಾ ಪಠ್ಯ',
+
+    'replacement' => 'ಇದರಿಂದ ಬದಲಾಯಿಸಿ',
+
+    'flag_g' => 'ಎಲ್ಲಾ ಹೊಂದಾಣಿಕೆಗಳು (g)',
+
+    'flag_i' => 'ಅಕ್ಷರ ಪ್ರಕಾರವನ್ನು ಗಮನಿಸಬೇಡಿ (i)',
+
+    'flag_m' => 'ಬಹುಸಾಲು (m)',
+
+    'flag_s' => 'ಡಾಟ್ ಸಾಲು ವಿರಾಮಗಳಿಗೆ ಹೊಂದುತ್ತದೆ (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'ಘಟಕಗಳು',
+
+    'bmi_standard' => 'ವರ್ಗಗಳು',
+
     'choices' => [
         'ai' => 'AI (ಫೋಟೋಗಳು)',
         'solid' => 'ಘನ ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್ (ಲೋಗೋಗಳು)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 2',
         'triplets' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 3 (ಟ್ರಿಪ್ಲೆಟ್‌ಗಳು)',
         'sixteenth_notes' => 'ಪ್ರತಿ ಬೀಟ್‌ಗೆ 4',
+        'percent_of' => 'ಒಂದು ಸಂಖ್ಯೆಯ ಶೇಕಡಾವಾರು',
+        'what_percent' => 'ಒಂದು ಸಂಖ್ಯೆ ಇನ್ನೊಂದರ ಎಷ್ಟು ಶೇಕಡಾ',
+        'percent_change' => 'ಶೇಕಡಾವಾರು ಬದಲಾವಣೆ',
+        'add_percent' => 'ಶೇಕಡಾವಾರು ಸೇರಿಸಿ',
+        'subtract_percent' => 'ಶೇಕಡಾವಾರು ಕಡಿತಗೊಳಿಸಿ (ರಿಯಾಯಿತಿ)',
+        'metric' => 'ಮೆಟ್ರಿಕ್ (cm, kg)',
+        'imperial' => 'ಇಂಪೀರಿಯಲ್ (ft, lb)',
+        'who' => 'WHO (ಅಂತರರಾಷ್ಟ್ರೀಯ)',
+        'asia_pacific' => 'ಏಷ್ಯಾ-ಪೆಸಿಫಿಕ್',
+        'free' => 'ಮುಕ್ತ',
+        'paragraphs' => 'ಪ್ಯಾರಾಗ್ರಾಫ್‌ಗಳು',
+        'sentences' => 'ವಾಕ್ಯಗಳು',
+        'words' => 'ಪದಗಳು',
     ],
 ];

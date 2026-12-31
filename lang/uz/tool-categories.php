@@ -55,4 +55,9 @@ return [
         'name' => 'Musiqa vositalari',
         'description' => 'Pianino chalishni o\'rganing: onlayn chaling, akkord va gammalarni toping, notalarni o\'qishni mashq qiling va sur\'atni saqlang.',
     ],
+
+    'everyday' => [
+        'name' => 'Kundalik kalkulyatorlar',
+        'description' => 'Foizlar, chegirmalar, aniq yosh va tana vazni indeksini hisoblang.',
+    ],
 ];

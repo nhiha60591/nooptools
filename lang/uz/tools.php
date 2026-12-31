@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Temp bo‘yicha bosish',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Foiz kalkulyatori',
+        'title' => 'Foiz kalkulyatori - Sondan foiz, oshish va chegirma',
+        'description' => 'Sonning foizini, bir son ikkinchisining necha foizi ekanini, foizdagi o‘zgarishni yoki chegirma yoki ustama qo‘llangandan keyingi narxni hisoblang.',
+        'faq' => [
+            [
+                'question' => 'Sonning foizini qanday hisoblayman?',
+                'answer' => 'Sonni foizga ko‘paytiring va 100 ga bo‘ling. 150 ning 20% i: 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Foizga oshishni qanday hisoblayman?',
+                'answer' => 'Yangi sondan eski sonni ayiring, eski songa bo‘ling va 100 ga ko‘paytiring. 80 dan 100 gacha: (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Nega 20% ga oshgandan keyin 20% ga kamaysa, boshlang‘ich songa qaytilmaydi?',
+                'answer' => 'Har bir foiz turli sondan olinadi. 100 ga 20% qo‘shsak 120 bo‘ladi, 120 ning 20% i esa 24, shuning uchun natija 96 bo‘ladi.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Foiz',
+            'number' => 'Son',
+            'part' => 'Qism',
+            'whole' => 'Butun',
+            'from_value' => 'Eski son',
+            'to_value' => 'Yangi son',
+        ],
+        'labels' => [
+            'result' => 'Natija',
+            'remaining' => 'Qoldiq',
+            'increase' => 'Oshish',
+            'decrease' => 'Kamayish',
+            'difference' => 'Farq',
+            'added' => 'Qo‘shilgan',
+            'saved' => 'Ayirilgan',
+            'percent' => 'Foiz',
+            'number' => 'Son',
+            'part' => 'Qism',
+            'whole' => 'Butun',
+            'from_value' => 'Eski son',
+            'to_value' => 'Yangi son',
+            'formula' => 'Formula',
+            'whole_required' => 'Butun 0 bo‘lishi mumkin emas',
+            'from_required' => 'Eski son 0 bo‘lishi mumkin emas',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Yosh kalkulyatori',
+        'title' => 'Yosh kalkulyatori - Aniq yosh yil, oy va kunlarda',
+        'description' => 'Tug‘ilgan sanangizdan aniq yoshingizni yil, oy va kunlarda toping, shuningdek yashagan jami kunlaringiz va keyingi tug‘ilgan kuningizgacha qolgan vaqtni bilib oling.',
+        'faq' => [
+            [
+                'question' => 'Yosh qanday hisoblanadi?',
+                'answer' => 'U tug‘ilgan sanadan beri to‘liq yillarni, so‘ng to‘liq oylarni, keyin esa qolgan kunlarni sanaydi. Kabisa yillar va oylarning turli uzunligi hisobga olinadi.',
+            ],
+            [
+                'question' => 'Boshqa sanadagi yoshimni bilsam bo‘ladimi?',
+                'answer' => 'Ha. Ikkinchi sanani tug‘ilgan sanadan keyingi istalgan kunga o‘zgartiring, u o‘tmishda ham, kelajakda ham bo‘lishi mumkin.',
+            ],
+            [
+                'question' => '29-fevralda tug‘ilgan bo‘lsam-chi?',
+                'answer' => '29-fevral bo‘lmagan yillarda bu kalkulyator tug‘ilgan kuningizni 28-fevralda hisoblaydi.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Tug\'ilgan sana',
+            'on_date' => 'Yoshni hisoblash sanasi',
+        ],
+        'labels' => [
+            'age' => 'Yosh',
+            'next_birthday' => 'Keyingi tug\'ilgan kungacha qolgan vaqt',
+            'born_on' => 'Tug\'ilgan sana:',
+            'total_months' => 'Jami oylar',
+            'total_weeks' => 'Jami haftalar',
+            'total_days' => 'Jami kunlar',
+            'total_hours' => 'Jami soatlar',
+            'next_age' => 'Keyingi tug\'ilgan kundagi yosh',
+            'date_required' => 'Ikkala sanani ham kiriting',
+            'birth_after' => 'Tug\'ilgan sana ikkinchi sanadan oldin bo\'lishi kerak',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI kalkulyatori',
+        'title' => 'BMI kalkulyatori - tana vazn indeksi (kg yoki lb)',
+        'description' => 'Bo\'y va vazningiz asosida tana vazn indeksini (BMI) hisoblang, uning toifasini ko\'ring va bo\'yingizga mos sog\'lom vazn oralig\'ini bilib oling.',
+        'faq' => [
+            [
+                'question' => 'BMI qanday hisoblanadi?',
+                'answer' => 'BMI - bu kilogrammdagi vazningizni metrdagi bo\'yingizning kvadratiga bo\'lishdan chiqadigan son. 65 kg va 1,70 m bo\'lganda u 65 ÷ (1,70 × 1,70) = 22,5 ga teng.',
+            ],
+            [
+                'question' => 'Qaysi toifalarni tanlashim kerak?',
+                'answer' => 'JSST toifalari xalqaro miqyosda qo\'llaniladi. Osiyo-Tinch okeani toifalarida ortiqcha vazn 23 dan, semizlik 25 dan boshlanadi, chunki ko\'plab Osiyo aholisida sog\'liq xavfi pastroq BMI da paydo bo\'ladi.',
+            ],
+            [
+                'question' => 'BMI hamma uchun aniqmi?',
+                'answer' => 'Yo\'q. U mushak va yog\'ni ajratolmaydi, shuning uchun sportchilar va keksalar uchun chalg\'itishi mumkin. U homiladorlik uchun mo\'ljallanmagan, bolalar uchun esa yoshi va jinsiga mos jadvallar kerak. Sog\'lig\'ingizni shifokor to\'g\'ri baholay oladi.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Bo\'y (sm)',
+            'weight_kg' => 'Vazn (kg)',
+            'height_ft' => 'Bo\'y (fut)',
+            'height_in' => 'Bo\'y (dyuym)',
+            'weight_lb' => 'Vazn (funt)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Sog\'lom vazn oralig\'i',
+            'for_your_height' => 'bo\'yingiz uchun',
+            'underweight' => 'Vazn yetishmasligi',
+            'healthy' => 'Sog\'lom vazn',
+            'overweight' => 'Ortiqcha vazn',
+            'obese' => 'Semizlik',
+            'size_required' => 'Bo\'yingiz va vazningizni kiriting',
+            'height_unlikely' => 'Bo\'yni tekshiring. U 50 dan 300 sm gacha bo\'lishi kerak',
+            'note' => 'Faqat kattalar uchun. BMI skrining ko\'rsatkichi, tashxis emas.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Rasmni qirqish',
+        'title' => 'Rasmlarni onlayn qirqish - bepul foto qirqish vositasi',
+        'description' => 'JPG, PNG yoki WebP rasmni ramka sudrab qirqing: kvadrat, 16:9 va 4:5 kabi qat\'iy nisbatlar yoki piksellarda aniq o\'lcham bilan. Brauzeringizda ishlaydi.',
+        'faq' => [
+            [
+                'question' => 'Aniq o\'lchamda qanday qirqaman?',
+                'answer' => 'Kenglik va balandlikni piksellarda kiriting, so\'ng ramkani saqlamoqchi bo\'lgan qismingizga torting.',
+            ],
+            [
+                'question' => 'Kesish sifatni pasaytiradimi?',
+                'answer' => 'Saqlab qolgan qismingiz o\'lchami o\'zgartirilmaydi. PNG sifatini yo\'qotmaydi, JPG yoki WebP esa yuqori sifatda qayta saqlanadi.',
+            ],
+            [
+                'question' => 'Rasmim yuklanadimi?',
+                'answer' => 'Yo\'q. Rasm brauzeringizda kesiladi va qurilmangizdan tashqariga chiqmaydi.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Kesish hududi: uni torting yoki siljitish uchun strelka tugmalaridan foydalaning',
+            'unsupported' => 'Brauzeringiz bu rasmni ocha olmaydi. PNG, JPG, GIF yoki WebP faylini sinab ko\'ring',
+            'original_size' => 'avval :size edi',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Parol generatori',
+        'title' => 'Kuchli parol generatori - tasodifiy va xavfsiz',
+        'description' => 'Kuchli tasodifiy parollar yarating. Uzunlikni va katta harflar, kichik harflar, raqamlar hamda belgilardan foydalanishni tanlang. Brauzeringizda yaratiladi.',
+        'faq' => [
+            [
+                'question' => 'Parol qancha uzun bo\'lishi kerak?',
+                'answer' => 'Kamida 12 ta belgidan foydalaning, muhim hisoblar uchun 16 ta yoki undan ko\'p. Uzunlik belgilarning ko\'pligidan ko\'ra ko\'proq mustahkamlik beradi.',
+            ],
+            [
+                'question' => 'Bu parollardan foydalanish xavfsizmi?',
+                'answer' => 'Ha. Ular brauzeringizning kriptografik tasodifiy generatoridan olinadi va hech qachon yuborilmaydi yoki saqlanmaydi. Ishlatadigan parolingizni parol menejerida saqlang.',
+            ],
+            [
+                'question' => 'O\'xshash belgilar nima?',
+                'answer' => 'Osongina adashtiriladigan belgilar: I, l va 1, hamda O, o va 0. Parolni kimdir qo\'lda o\'qishi yoki yozishi kerak bo\'lsa, ularni chiqarib tashlang.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Kamida bitta belgi turini yoqing',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem Ipsum generatori',
+        'title' => 'Lorem Ipsum generatori - namunaviy matn',
+        'description' => 'Lorem ipsum namunaviy matnini abzaslar, gaplar yoki so\'zlar bo\'yicha oddiy matn yoki HTML abzas teglari bilan yarating.',
+        'faq' => [
+            [
+                'question' => 'Lorem ipsum nima?',
+                'answer' => 'Haqiqiy matn tayyor bo\'lguncha maketni to\'ldirish uchun ishlatiladigan aralashtirilgan lotin matni. U Siseronning miloddan avvalgi 45-yildagi asariga asoslangan.',
+            ],
+            [
+                'question' => 'Nega haqiqiy matndan foydalanmaslik kerak?',
+                'answer' => 'O\'qiladigan matn e\'tiborni o\'z ma\'nosiga tortadi. Namunaviy matn esa maket, shriftlar va oraliqlarni baholashga imkon beradi.',
+            ],
+            [
+                'question' => 'Uni HTML sifatida olsam bo\'ladimi?',
+                'answer' => 'Ha. Har bir abzasni <p> teglariga o\'rash uchun HTML teglari opsiyasini yoqing.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Matn farqlarini tekshirgich',
+        'title' => 'Matn farqi - ikki matnni onlayn solishtirish',
+        'description' => 'Ikki matnni solishtiring va nima qo\'shilgani, o\'chirilgani yoki o\'zgargani satrma-satr va so\'zma-so\'z ko\'ring. Matningiz brauzeringizda qoladi.',
+        'faq' => [
+            [
+                'question' => 'Ranglar nimani anglatadi?',
+                'answer' => 'Qizil satrlar faqat asl matnda, yashil satrlar esa faqat o\'zgargan matnda bor. Satr ichidagi farq qiladigan so\'zlar kuchliroq ajratib ko\'rsatiladi.',
+            ],
+            [
+                'question' => 'Bo\'shliqlar yoki bosh harflarni e\'tiborsiz qoldirsam bo\'ladimi?',
+                'answer' => 'Ha. Bo\'shliqlarni e\'tiborsiz qoldirish yoki registrni e\'tiborsiz qoldirishni yoqing, faqat shu jihatdan farq qiladigan satrlar bir xil hisoblanadi.',
+            ],
+            [
+                'question' => 'Nusxa olish menga nimani beradi?',
+                'answer' => 'Unified diff - Git va patch vositalari ishlatadigan format; o\'chirilgan satrlar − bilan, qo\'shilganlari + bilan belgilanadi.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Birinchi versiyani shu yerga joylashtiring',
+            'placeholder_changed' => 'Ikkinchi versiyani shu yerga joylashtiring',
+            'empty' => 'Farqlarni ko\'rish uchun matnning ikki versiyasini joylashtiring.',
+            'identical' => 'Matnlar bir xil',
+            'added' => 'Qo‘shilgan qatorlar: :count',
+            'removed' => 'O‘chirilgan qatorlar: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex tester',
+        'title' => 'Regex tester - muntazam ifodalarni onlayn sinab ko‘ring',
+        'description' => 'Muntazam ifodani matningizda sinab ko‘ring. Har bir moslik o‘rni va guruhlari bilan ajratib ko‘rsatiladi, almashtirish natijasini ham oldindan ko‘rishingiz mumkin.',
+        'faq' => [
+            [
+                'question' => 'U qaysi regex sintaksisidan foydalanadi?',
+                'answer' => 'JavaScript, brauzeringiz ishga tushirganidek. Ko‘pchilik andozalar PHP, Python va Java\'da ham xuddi shunday ishlaydi, lekin ba\'zi imkoniyatlar, masalan, lookbehind va nomli guruhlar farq qiladi.',
+            ],
+            [
+                'question' => 'Almashtirishda guruhlardan qanday foydalanaman?',
+                'answer' => 'Birinchi guruh uchun $1, ikkinchisi uchun $2, nomli guruh uchun $<name>, butun moslik uchun $& deb yozing.',
+            ],
+            [
+                'question' => 'Nega andozam juda uzoq ishlayapti, deb chiqyapti?',
+                'answer' => '(a+)+ kabi ichma-ich takrorlashlar dvigatelni juda ko‘p kombinatsiyalarni sinab ko‘rishga majburlashi mumkin. Sahifa qotib qolmasligi uchun sinov 2 soniyadan keyin to‘xtatiladi.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'masalan, (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Qidiriladigan matnni joylashtiring',
+            'placeholder_replacement' => 'masalan, $1',
+            'hint_pattern' => 'Atrofida qiyshiq chiziqlarsiz yozing. Flaglarni yuqorida tanlang.',
+            'hint_replacement' => 'Ixtiyoriy. Almashtirilgandan keyingi matnni ko‘rish uchun to‘ldiring.',
+            'empty' => 'Moslikni ko‘rish uchun andoza kiriting.',
+            'match_count' => 'Moslik: :count',
+            'replaced' => 'Almashtirilgandan keyin',
+            'too_slow' => 'Bu andoza juda uzoq ishlayapti. Uni soddalashtiring, masalan, ichma-ich takrorlashlarni olib tashlang.',
+        ],
+    ],
 ];

@@ -50,8 +50,14 @@ return [
         'name' => 'Công cụ tính toán tài chính',
         'description' => 'Tính khoản thanh toán khoản vay và thế chấp, lãi kép, mục tiêu tiết kiệm và lợi tức đầu tư.',
     ],
+
     'music' => [
         'name' => 'Công cụ âm nhạc',
         'description' => 'Học piano: chơi đàn trực tuyến, tra hợp âm và âm giai, luyện đọc nốt nhạc và giữ nhịp.',
+    ],
+
+    'everyday' => [
+        'name' => 'Máy tính tiện ích hằng ngày',
+        'description' => 'Tính phần trăm, giảm giá, tuổi chính xác và chỉ số khối cơ thể (BMI).',
     ],
 ];

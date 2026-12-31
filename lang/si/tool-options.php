@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'ක්ලික්',
 
+    'aspect' => 'අනුපාතය',
+
+    'crop_x' => 'වම (px)',
+
+    'crop_y' => 'ඉහළ (px)',
+
+    'length' => 'දිග',
+
+    'include_uppercase' => 'ඉංග්‍රීසි ලොකු අකුරු (A–Z)',
+
+    'include_lowercase' => 'ඉංග්‍රීසි පොඩි අකුරු (a–z)',
+
+    'include_numbers' => 'ඉලක්කම් (0–9)',
+
+    'include_symbols' => 'සංකේත (!@#)',
+
+    'exclude_similar' => 'සමාන පෙනුමැති අක්ෂර නැත (l, 1, O, 0)',
+
+    'lorem_unit' => 'ජනනය කරන්න',
+
+    'start_with_lorem' => '"Lorem ipsum" වලින් ආරම්භ කරන්න',
+
+    'html_tags' => 'HTML ටැග්',
+
+    'original' => 'මුල් පාඨය',
+
+    'changed' => 'වෙනස් කළ පාඨය',
+
+    'ignore_case' => 'අකුරු විශාලත්වය නොසලකන්න',
+
+    'ignore_whitespace' => 'හිස්තැන් නොසලකන්න',
+
+    'pattern' => 'රෙගුලර් එක්ස්ප්‍රෙෂන්',
+
+    'test_text' => 'පරීක්ෂණ පාඨය',
+
+    'replacement' => 'මෙයින් ප්‍රතිස්ථාපනය කරන්න',
+
+    'flag_g' => 'සියලු ගැළපීම් (g)',
+
+    'flag_i' => 'අකුරු විශාලත්වය නොසලකන්න (i)',
+
+    'flag_m' => 'බහු පේළි (m)',
+
+    'flag_s' => 'තිත පේළි බිඳුම් ද ගැළපේ (s)',
+
+    'flag_u' => 'යුනිකෝඩ් (u)',
+
+    'units' => 'ඒකක',
+
+    'bmi_standard' => 'කාණ්ඩ',
+
     'choices' => [
         'ai' => 'AI (ඡායාරූප)',
         'solid' => 'ඒකවර්ණ පසුබිම (ලාංඡන)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'බීට් එකකට 2',
         'triplets' => 'බීට් එකකට 3 (ට්‍රිපලට්)',
         'sixteenth_notes' => 'බීට් එකකට 4',
+        'percent_of' => 'සංඛ්‍යාවක ප්‍රතිශතය',
+        'what_percent' => 'එක් සංඛ්‍යාවක් තවත් සංඛ්‍යාවක ප්‍රතිශතයක් ලෙස',
+        'percent_change' => 'ප්‍රතිශත වෙනස',
+        'add_percent' => 'ප්‍රතිශතයක් එකතු කරන්න',
+        'subtract_percent' => 'ප්‍රතිශතයක් අඩු කරන්න (වට්ටම)',
+        'metric' => 'මෙට්‍රික් (cm, kg)',
+        'imperial' => 'ඉම්පීරියල් (ft, lb)',
+        'who' => 'WHO (ජාත්‍යන්තර)',
+        'asia_pacific' => 'ආසියා-පැසිෆික්',
+        'free' => 'නිදහස්',
+        'paragraphs' => 'ඡේද',
+        'sentences' => 'වාක්‍ය',
+        'words' => 'වචන',
     ],
 ];

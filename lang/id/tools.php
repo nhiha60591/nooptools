@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tap tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Kalkulator Persentase',
+        'title' => 'Kalkulator Persentase - Persen dari, Kenaikan & Diskon',
+        'description' => 'Hitung persentase dari suatu angka, berapa persen suatu angka terhadap angka lain, perubahan persentase, atau harga setelah diskon atau kenaikan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menghitung persentase dari suatu angka?',
+                'answer' => 'Kalikan angka tersebut dengan persentasenya lalu bagi 100. 20% dari 150 adalah 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Bagaimana cara menghitung persentase kenaikan?',
+                'answer' => 'Kurangi angka baru dengan angka lama, bagi dengan angka lama, lalu kalikan 100. Dari 80 ke 100 adalah (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Mengapa kenaikan 20% diikuti penurunan 20% tidak kembali ke angka awal?',
+                'answer' => 'Setiap persentase dihitung dari angka yang berbeda. 100 ditambah 20% menjadi 120, dan 20% dari 120 adalah 24, sehingga hasil akhirnya 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Persentase',
+            'number' => 'Angka',
+            'part' => 'Bagian',
+            'whole' => 'Keseluruhan',
+            'from_value' => 'Angka lama',
+            'to_value' => 'Angka baru',
+        ],
+        'labels' => [
+            'result' => 'Hasil',
+            'remaining' => 'Sisa',
+            'increase' => 'Kenaikan',
+            'decrease' => 'Penurunan',
+            'difference' => 'Selisih',
+            'added' => 'Tambahan',
+            'saved' => 'Potongan',
+            'percent' => 'Persentase',
+            'number' => 'Angka',
+            'part' => 'Bagian',
+            'whole' => 'Keseluruhan',
+            'from_value' => 'Angka lama',
+            'to_value' => 'Angka baru',
+            'formula' => 'Rumus',
+            'whole_required' => 'Keseluruhan tidak boleh 0',
+            'from_required' => 'Angka lama tidak boleh 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Kalkulator Usia',
+        'title' => 'Kalkulator Usia - Usia Tepat dalam Tahun, Bulan & Hari',
+        'description' => 'Cari usia Anda secara tepat dalam tahun, bulan, dan hari dari tanggal lahir, plus total hari yang telah dijalani dan waktu menuju ulang tahun berikutnya.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana usia dihitung?',
+                'answer' => 'Kalkulator menghitung tahun penuh sejak tanggal lahir, lalu bulan penuh, kemudian sisa harinya. Tahun kabisat dan perbedaan panjang bulan sudah diperhitungkan.',
+            ],
+            [
+                'question' => 'Bisakah saya mengetahui usia saya pada tanggal lain?',
+                'answer' => 'Bisa. Ubah tanggal kedua ke hari mana pun setelah tanggal lahir, baik di masa lalu maupun masa depan.',
+            ],
+            [
+                'question' => 'Bagaimana jika saya lahir pada 29 Februari?',
+                'answer' => 'Pada tahun tanpa 29 Februari, kalkulator ini menghitung ulang tahun Anda pada 28 Februari.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Tanggal lahir',
+            'on_date' => 'Usia pada tanggal ini',
+        ],
+        'labels' => [
+            'age' => 'Usia',
+            'next_birthday' => 'Waktu menuju ulang tahun berikutnya',
+            'born_on' => 'Lahir pada',
+            'total_months' => 'Total bulan',
+            'total_weeks' => 'Total minggu',
+            'total_days' => 'Total hari',
+            'total_hours' => 'Total jam',
+            'next_age' => 'Usia pada ulang tahun berikutnya',
+            'date_required' => 'Masukkan kedua tanggal',
+            'birth_after' => 'Tanggal lahir harus sebelum tanggal yang lain',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Kalkulator BMI',
+        'title' => 'Kalkulator BMI - Indeks Massa Tubuh dalam kg atau lb',
+        'description' => 'Hitung indeks massa tubuh (BMI) Anda dari tinggi dan berat badan, lihat kategorinya, dan temukan rentang berat badan sehat untuk tinggi Anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana BMI dihitung?',
+                'answer' => 'BMI adalah berat badan Anda dalam kilogram dibagi kuadrat tinggi badan Anda dalam meter. Pada 65 kg dan 1,70 m hasilnya 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Kategori mana yang harus saya pilih?',
+                'answer' => 'Kategori WHO digunakan secara internasional. Kategori Asia-Pasifik menetapkan berat badan berlebih mulai 23 dan obesitas mulai 25, karena risiko kesehatan muncul pada BMI yang lebih rendah di banyak populasi Asia.',
+            ],
+            [
+                'question' => 'Apakah BMI akurat untuk semua orang?',
+                'answer' => 'Tidak. BMI tidak dapat membedakan otot dari lemak, sehingga bisa menyesatkan bagi atlet dan lansia. BMI tidak dimaksudkan untuk ibu hamil, dan anak-anak memerlukan grafik sesuai usia dan jenis kelamin. Dokter dapat menilai kesehatan Anda dengan tepat.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Tinggi badan (cm)',
+            'weight_kg' => 'Berat badan (kg)',
+            'height_ft' => 'Tinggi badan (kaki)',
+            'height_in' => 'Tinggi badan (inci)',
+            'weight_lb' => 'Berat badan (pon)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Rentang berat badan sehat',
+            'for_your_height' => 'untuk tinggi badan Anda',
+            'underweight' => 'Berat badan kurang',
+            'healthy' => 'Berat badan sehat',
+            'overweight' => 'Berat badan berlebih',
+            'obese' => 'Obesitas',
+            'size_required' => 'Masukkan tinggi dan berat badan Anda',
+            'height_unlikely' => 'Periksa tinggi badan. Nilainya harus antara 50 dan 300 cm',
+            'note' => 'Hanya untuk orang dewasa. BMI adalah ukuran skrining, bukan diagnosis.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Pemotong Gambar',
+        'title' => 'Potong Gambar Online - Pemotong Foto Gratis',
+        'description' => 'Potong gambar JPG, PNG, atau WebP dengan menyeret kotak, dengan rasio tetap seperti persegi, 16:9, dan 4:5 atau ukuran piksel yang tepat. Berjalan di browser Anda.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara memotong dengan ukuran yang tepat?',
+                'answer' => 'Ketik lebar dan tinggi dalam piksel, lalu seret kotak ke bagian yang ingin Anda pertahankan.',
+            ],
+            [
+                'question' => 'Apakah memotong gambar menurunkan kualitas?',
+                'answer' => 'Bagian yang Anda pertahankan tidak diubah ukurannya. PNG tetap lossless, sedangkan JPG atau WebP disimpan ulang dengan kualitas tinggi.',
+            ],
+            [
+                'question' => 'Apakah gambar saya diunggah?',
+                'answer' => 'Tidak. Gambar dipotong di browser Anda dan tidak pernah keluar dari perangkat Anda.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Area pemotongan: seret atau gunakan tombol panah untuk memindahkannya',
+            'unsupported' => 'Browser Anda tidak dapat membuka gambar ini. Coba file PNG, JPG, GIF, atau WebP',
+            'original_size' => 'sebelumnya :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generator Kata Sandi',
+        'title' => 'Generator Kata Sandi Kuat - Acak & Aman',
+        'description' => 'Buat kata sandi acak yang kuat. Pilih panjangnya dan tentukan apakah memakai huruf besar, huruf kecil, angka, dan simbol. Dibuat di browser Anda.',
+        'faq' => [
+            [
+                'question' => 'Berapa panjang kata sandi yang ideal?',
+                'answer' => 'Gunakan minimal 12 karakter, dan 16 karakter atau lebih untuk akun penting. Menambah panjang lebih meningkatkan kekuatan daripada menambah simbol.',
+            ],
+            [
+                'question' => 'Apakah kata sandi ini aman digunakan?',
+                'answer' => 'Ya. Kata sandi dibuat dari generator acak kriptografi di browser Anda dan tidak pernah dikirim atau disimpan. Simpan yang Anda pakai di pengelola kata sandi.',
+            ],
+            [
+                'question' => 'Apa yang dimaksud karakter yang mirip?',
+                'answer' => 'Karakter yang mudah tertukar: I, l, dan 1, serta O, o, dan 0. Hilangkan karakter ini jika kata sandi harus dibaca atau diketik manual.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Aktifkan setidaknya satu jenis karakter',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generator Lorem Ipsum',
+        'title' => 'Generator Lorem Ipsum - Teks Placeholder',
+        'description' => 'Buat teks placeholder lorem ipsum per paragraf, kalimat, atau kata, sebagai teks biasa atau dengan tag paragraf HTML.',
+        'faq' => [
+            [
+                'question' => 'Apa itu lorem ipsum?',
+                'answer' => 'Teks Latin acak yang dipakai untuk mengisi tata letak sebelum teks asli siap. Teks ini berasal dari karya Cicero tahun 45 SM.',
+            ],
+            [
+                'question' => 'Mengapa tidak memakai teks asli?',
+                'answer' => 'Teks yang bisa dibaca mengalihkan perhatian ke maknanya. Teks placeholder membuat orang fokus menilai tata letak, font, dan spasi.',
+            ],
+            [
+                'question' => 'Bisakah hasilnya berupa HTML?',
+                'answer' => 'Ya. Aktifkan opsi tag HTML untuk membungkus setiap paragraf dengan tag <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Pemeriksa Perbedaan Teks',
+        'title' => 'Text Diff - Bandingkan Dua Teks Online',
+        'description' => 'Bandingkan dua teks dan lihat apa yang ditambahkan, dihapus, atau diubah, baris demi baris dan kata demi kata. Teks Anda tetap berada di browser.',
+        'faq' => [
+            [
+                'question' => 'Apa arti warna-warnanya?',
+                'answer' => 'Baris merah hanya ada di teks asli dan baris hijau hanya ada di teks yang diubah. Kata yang berbeda dalam satu baris disorot lebih tebal.',
+            ],
+            [
+                'question' => 'Bisakah spasi atau huruf kapital diabaikan?',
+                'answer' => 'Bisa. Aktifkan Abaikan spasi atau Abaikan huruf besar/kecil, dan baris yang hanya berbeda dalam hal itu dianggap sama.',
+            ],
+            [
+                'question' => 'Apa yang dihasilkan tombol Salin?',
+                'answer' => 'Unified diff, format yang dipakai Git dan alat patch, dengan − untuk baris yang dihapus dan + untuk baris yang ditambahkan.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Tempel versi pertama di sini',
+            'placeholder_changed' => 'Tempel versi kedua di sini',
+            'empty' => 'Tempel dua versi teks untuk melihat perbedaannya.',
+            'identical' => 'Kedua teks sama',
+            'added' => 'Baris ditambahkan: :count',
+            'removed' => 'Baris dihapus: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Penguji Regex',
+        'title' => 'Penguji Regex - Uji Regular Expression Online',
+        'description' => 'Uji regular expression pada teks Anda. Lihat setiap kecocokan yang disorot beserta posisi dan grupnya, lalu pratinjau penggantiannya.',
+        'faq' => [
+            [
+                'question' => 'Sintaks regex apa yang digunakan?',
+                'answer' => 'JavaScript, sesuai yang dijalankan oleh browser Anda. Sebagian besar pola bekerja sama di PHP, Python, dan Java, tetapi ada beberapa fitur yang berbeda, seperti lookbehind dan grup bernama.',
+            ],
+            [
+                'question' => 'Bagaimana cara menggunakan grup pada penggantian?',
+                'answer' => 'Tulis $1 untuk grup pertama, $2 untuk grup kedua, $<name> untuk grup bernama, dan $& untuk seluruh kecocokan.',
+            ],
+            [
+                'question' => 'Mengapa muncul pesan bahwa pola saya memakan waktu terlalu lama?',
+                'answer' => 'Pengulangan bersarang seperti (a+)+ dapat membuat mesin mencoba kombinasi dalam jumlah sangat besar. Pengujian dihentikan setelah 2 detik agar halaman tidak macet.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'mis. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Tempel teks yang ingin dicari',
+            'placeholder_replacement' => 'mis. $1',
+            'hint_pattern' => 'Tanpa garis miring di sekelilingnya. Atur flag di atas.',
+            'hint_replacement' => 'Opsional. Isi untuk melihat teks setelah diganti.',
+            'empty' => 'Masukkan pola untuk melihat kecocokannya.',
+            'match_count' => 'Kecocokan: :count',
+            'replaced' => 'Setelah diganti',
+            'too_slow' => 'Pola ini memakan waktu terlalu lama. Sederhanakan, misalnya dengan menghapus pengulangan bersarang.',
+        ],
+    ],
 ];

@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tempoya toxun',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Faiz kalkulyatoru',
+        'title' => 'Faiz kalkulyatoru - Ədədin faizi, artım və endirim',
+        'description' => 'Ədədin faizini, bir ədədin digərinin neçə faizi olduğunu, faiz dəyişikliyini və ya endirim və ya artımdan sonrakı qiyməti hesablayın.',
+        'faq' => [
+            [
+                'question' => 'Ədədin faizini necə hesablamaq olar?',
+                'answer' => 'Ədədi faizə vurub 100-ə bölün. 150-nin 20%-i 150 × 20 ÷ 100 = 30-dur.',
+            ],
+            [
+                'question' => 'Faiz artımını necə hesablamaq olar?',
+                'answer' => 'Yeni ədəddən köhnə ədədi çıxın, köhnə ədədə bölün və 100-ə vurun. 80-dən 100-ə artım (100 − 80) ÷ 80 × 100 = 25%-dir.',
+            ],
+            [
+                'question' => 'Niyə 20% artımdan sonra 20% azalma əvvəlki ədədə qaytarmır?',
+                'answer' => 'Hər faiz fərqli ədəddən götürülür. 100 üstəgəl 20% 120 edir, 120-nin 20%-i isə 24-dür, nəticədə 96 alınır.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Faiz',
+            'number' => 'Ədəd',
+            'part' => 'Hissə',
+            'whole' => 'Bütöv',
+            'from_value' => 'Köhnə ədəd',
+            'to_value' => 'Yeni ədəd',
+        ],
+        'labels' => [
+            'result' => 'Nəticə',
+            'remaining' => 'Qalıq',
+            'increase' => 'Artım',
+            'decrease' => 'Azalma',
+            'difference' => 'Fərq',
+            'added' => 'Əlavə olunan',
+            'saved' => 'Çıxılan',
+            'percent' => 'Faiz',
+            'number' => 'Ədəd',
+            'part' => 'Hissə',
+            'whole' => 'Bütöv',
+            'from_value' => 'Köhnə ədəd',
+            'to_value' => 'Yeni ədəd',
+            'formula' => 'Düstur',
+            'whole_required' => 'Bütöv 0 ola bilməz',
+            'from_required' => 'Köhnə ədəd 0 ola bilməz',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Yaş kalkulyatoru',
+        'title' => 'Yaş kalkulyatoru - İl, ay və gün üzrə dəqiq yaş',
+        'description' => 'Doğum tarixinizə görə dəqiq yaşınızı il, ay və gün ilə, həmçinin yaşadığınız ümumi gün sayını və növbəti ad gününə qalan vaxtı öyrənin.',
+        'faq' => [
+            [
+                'question' => 'Yaş necə hesablanır?',
+                'answer' => 'Doğum tarixindən bəri tam illər, sonra tam aylar, sonra isə qalan günlər sayılır. Uzun illər və ayların müxtəlif uzunluğu nəzərə alınır.',
+            ],
+            [
+                'question' => 'Başqa bir tarixə görə yaşımı öyrənə bilərəmmi?',
+                'answer' => 'Bəli. İkinci tarixi doğum tarixindən sonrakı istənilən günə, keçmişə və ya gələcəyə dəyişin.',
+            ],
+            [
+                'question' => 'Əgər 29 fevralda doğulmuşamsa?',
+                'answer' => '29 fevralı olmayan illərdə bu kalkulyator ad gününüzü 28 fevral hesab edir.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Doğum tarixi',
+            'on_date' => 'Bu tarixə olan yaş',
+        ],
+        'labels' => [
+            'age' => 'Yaş',
+            'next_birthday' => 'Növbəti ad gününə qalan vaxt',
+            'born_on' => 'Doğum tarixi',
+            'total_months' => 'Cəmi ay',
+            'total_weeks' => 'Cəmi həftə',
+            'total_days' => 'Cəmi gün',
+            'total_hours' => 'Cəmi saat',
+            'next_age' => 'Növbəti ad günündəki yaş',
+            'date_required' => 'Hər iki tarixi daxil edin',
+            'birth_after' => 'Doğum tarixi digər tarixdən əvvəl olmalıdır',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI kalkulyatoru',
+        'title' => 'BMI kalkulyatoru - Bədən kütlə indeksi kq və ya funtla',
+        'description' => 'Boy və çəkinizə görə bədən kütlə indeksinizi (BMI) hesablayın, kateqoriyasını görün və boyunuza uyğun sağlam çəki aralığını tapın.',
+        'faq' => [
+            [
+                'question' => 'BMI necə hesablanır?',
+                'answer' => 'BMI kiloqramla çəkinizin metrlə boyunuzun kvadratına bölünməsidir. 65 kq və 1,70 m üçün nəticə 65 ÷ (1,70 × 1,70) = 22,5 olur.',
+            ],
+            [
+                'question' => 'Hansı kateqoriyaları seçməliyəm?',
+                'answer' => 'ÜST kateqoriyaları beynəlxalq səviyyədə istifadə olunur. Asiya-Sakit okean kateqoriyalarında artıq çəki 23-dən, piylənmə isə 25-dən başlayır, çünki bir çox Asiya əhalisində sağlamlıq riskləri daha aşağı BMI-də yaranır.',
+            ],
+            [
+                'question' => 'BMI hamı üçün dəqiqdir?',
+                'answer' => 'Xeyr. O, əzələni yağdan ayırd edə bilmir, buna görə idmançılar və yaşlı insanlar üçün yanıldıcı ola bilər. Hamiləlik üçün nəzərdə tutulmayıb, uşaqlar üçün isə yaşa və cinsə uyğun cədvəllər lazımdır. Sağlamlığınızı düzgün qiymətləndirməyi həkim bacarır.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Boy (sm)',
+            'weight_kg' => 'Çəki (kq)',
+            'height_ft' => 'Boy (fut)',
+            'height_in' => 'Boy (düym)',
+            'weight_lb' => 'Çəki (funt)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Sağlam çəki aralığı',
+            'for_your_height' => 'boyunuza görə',
+            'underweight' => 'Çəki çatışmazlığı',
+            'healthy' => 'Sağlam çəki',
+            'overweight' => 'Artıq çəki',
+            'obese' => 'Piylənmə',
+            'size_required' => 'Boyunuzu və çəkinizi daxil edin',
+            'height_unlikely' => 'Boyu yoxlayın. O, 50 ilə 300 sm arasında olmalıdır',
+            'note' => 'Yalnız yetkinlər üçündür. BMI skrininq göstəricisidir, diaqnoz deyil.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Şəkil kəsici',
+        'title' => 'Şəkilləri onlayn kəsin - Pulsuz foto kəsici',
+        'description' => 'JPG, PNG və ya WebP şəklini çərçivəni sürükləməklə kəsin: kvadrat, 16:9 və 4:5 kimi sabit nisbətlər və ya piksellə dəqiq ölçü seçə bilərsiniz. Brauzerinizdə işləyir.',
+        'faq' => [
+            [
+                'question' => 'Dəqiq ölçüyə necə kəsə bilərəm?',
+                'answer' => 'Eni və hündürlüyü piksellə daxil edin, sonra qutunu saxlamaq istədiyiniz hissənin üzərinə sürüşdürün.',
+            ],
+            [
+                'question' => 'Kəsmək keyfiyyəti azaldırmı?',
+                'answer' => 'Saxladığınız hissənin ölçüsü dəyişdirilmir. PNG itkisiz qalır, JPG və ya WebP isə yüksək keyfiyyətlə yenidən saxlanılır.',
+            ],
+            [
+                'question' => 'Şəklim yüklənir?',
+                'answer' => 'Xeyr. Şəkil brauzerinizdə kəsilir və heç vaxt cihazınızı tərk etmir.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Kəsmə sahəsi: sürüşdürün və ya hərəkət etdirmək üçün ox düymələrindən istifadə edin',
+            'unsupported' => 'Brauzeriniz bu şəkli aça bilmir. PNG, JPG, GIF və ya WebP faylı sınayın',
+            'original_size' => 'əvvəl :size idi',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Parol generatoru',
+        'title' => 'Güclü parol generatoru - təsadüfi və təhlükəsiz',
+        'description' => 'Güclü təsadüfi parollar yaradın. Uzunluğu və böyük hərflərin, kiçik hərflərin, rəqəmlərin və simvolların istifadə olunub-olunmayacağını seçin. Brauzerinizdə yaradılır.',
+        'faq' => [
+            [
+                'question' => 'Parol nə qədər uzun olmalıdır?',
+                'answer' => 'Ən azı 12 simvol, vacib hesablar üçün isə 16 və daha çox istifadə edin. Əlavə uzunluq əlavə simvollardan daha çox möhkəmlik verir.',
+            ],
+            [
+                'question' => 'Bu parolları istifadə etmək təhlükəsizdirmi?',
+                'answer' => 'Bəli. Onlar brauzerinizin kriptoqrafik təsadüfi generatorundan gəlir, heç vaxt göndərilmir və saxlanılmır. İstifadə etdiyiniz parolu parol menecerində saxlayın.',
+            ],
+            [
+                'question' => 'Bənzər simvollar nədir?',
+                'answer' => 'Asanlıqla qarışdırıla bilən simvollar: I, l və 1, həmçinin O, o və 0. Parolu kimsə əllə oxumalı və ya yazmalıdırsa, onları çıxarın.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Ən azı bir simvol növünü aktiv edin',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem Ipsum generatoru',
+        'title' => 'Lorem Ipsum generatoru - yer tutucu mətn',
+        'description' => 'Lorem ipsum yer tutucu mətnini abzas, cümlə və ya söz üzrə düz mətn kimi və ya HTML abzas teqləri ilə yaradın.',
+        'faq' => [
+            [
+                'question' => 'Lorem ipsum nədir?',
+                'answer' => 'Real mətn hazır olana qədər dizaynı doldurmaq üçün istifadə olunan qarışdırılmış latın mətni. O, Siseronun eramızdan əvvəl 45-ci ilə aid əsərinə əsaslanır.',
+            ],
+            [
+                'question' => 'Niyə real mətndən istifadə etməyək?',
+                'answer' => 'Oxunaqlı mətn diqqəti öz mənasına çəkir. Yer tutucu mətn isə insanlara dizaynı, şriftləri və boşluqları qiymətləndirməyə imkan verir.',
+            ],
+            [
+                'question' => 'HTML kimi ala bilərəmmi?',
+                'answer' => 'Bəli. Hər abzası <p> teqlərinə almaq üçün HTML teqləri seçimini aktiv edin.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Mətn fərqi yoxlayıcısı',
+        'title' => 'Mətn fərqi - iki mətni onlayn müqayisə edin',
+        'description' => 'İki mətni müqayisə edin və nəyin əlavə edildiyini, silindiyini və ya dəyişdiyini sətir-sətir və söz-söz görün. Mətniniz brauzerinizdə qalır.',
+        'faq' => [
+            [
+                'question' => 'Rənglər nə deməkdir?',
+                'answer' => 'Qırmızı sətirlər yalnız orijinal mətndə, yaşıl sətirlər isə yalnız dəyişdirilmiş mətndədir. Sətir daxilində fərqli olan sözlər daha qqabarıq vurğulanır.',
+            ],
+            [
+                'question' => 'Boşluqlara və ya böyük hərflərə fikir verməyə bilərəmmi?',
+                'answer' => 'Bəli. Boşluqları yox say və ya Böyük-kiçik hərfi yox say seçimini aktiv edin, yalnız bu cür fərqlənən sətirlər eyni sayılacaq.',
+            ],
+            [
+                'question' => 'Kopyala mənə nə verir?',
+                'answer' => 'Git və patch alətlərinin istifadə etdiyi birləşdirilmiş diff formatı: silinmiş sətirlər üçün −, əlavə edilmiş sətirlər üçün +.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Birinci versiyanı bura yapışdırın',
+            'placeholder_changed' => 'İkinci versiyanı bura yapışdırın',
+            'empty' => 'Fərqləri görmək üçün mətnin iki versiyasını yapışdırın.',
+            'identical' => 'Mətnlər eynidir',
+            'added' => 'Əlavə edilmiş sətirlər: :count',
+            'removed' => 'Silinmiş sətirlər: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex Testeri',
+        'title' => 'Regex Testeri - Requlyar ifadələri onlayn test edin',
+        'description' => 'Requlyar ifadəni mətninizdə yoxlayın. Hər uyğunluğu mövqeyi və qrupları ilə vurğulanmış şəkildə görün və əvəzləməyə əvvəlcədən baxın.',
+        'faq' => [
+            [
+                'question' => 'Hansı regex sintaksisindən istifadə edir?',
+                'answer' => 'Brauzeriniz tərəfindən icra olunan JavaScript sintaksisindən. Əksər nümunələr PHP, Python və Java-da eyni işləyir, lakin lookbehind və adlandırılmış qruplar kimi bəzi xüsusiyyətlər fərqlənir.',
+            ],
+            [
+                'question' => 'Əvəzləmədə qruplardan necə istifadə edim?',
+                'answer' => 'Birinci qrup üçün $1, ikinci qrup üçün $2, adlandırılmış qrup üçün $<name>, bütün uyğunluq üçün isə $& yazın.',
+            ],
+            [
+                'question' => 'Niyə nümunəmin çox uzun çəkdiyi deyilir?',
+                'answer' => '(a+)+ kimi iç-içə təkrarlar mühərrikin çox sayda kombinasiyanı yoxlamasına səbəb ola bilər. Səhifə donmasın deyə test 2 saniyədən sonra dayandırılır.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'məs. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Axtarılacaq mətni yapışdırın',
+            'placeholder_replacement' => 'məs. $1',
+            'hint_pattern' => 'Ətrafında kəsr xətti olmadan yazın. Bayraqları yuxarıda seçin.',
+            'hint_replacement' => 'İstəyə bağlıdır. Əvəzləmədən sonrakı mətni görmək üçün doldurun.',
+            'empty' => 'Uyğunluqları görmək üçün nümunə daxil edin.',
+            'match_count' => 'Uyğunluqlar: :count',
+            'replaced' => 'Əvəzləmədən sonra',
+            'too_slow' => 'Bu nümunə çox uzun çəkir. Onu sadələşdirin, məsələn, iç-içə təkrarları silin.',
+        ],
+    ],
 ];

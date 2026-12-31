@@ -55,4 +55,9 @@ return [
         'name' => 'Kayan aikin kiɗa',
         'description' => 'Koyi piano: yi wasa a kan layi, nemi chords da scales, yi atisayen karanta nota kuma ka riƙe daidaitaccen lokaci.',
     ],
+
+    'everyday' => [
+        'name' => 'Na\'urorin lissafi na yau da kullum',
+        'description' => 'Lissafa kashi cikin ɗari, rangwame, ainihin shekaru da ma\'aunin nauyin jiki (BMI).',
+    ],
 ];

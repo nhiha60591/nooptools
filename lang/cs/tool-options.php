@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Doby v dělení',
 
+    'aspect' => 'Poměr',
+
+    'crop_x' => 'Zleva (px)',
+
+    'crop_y' => 'Shora (px)',
+
+    'length' => 'Délka',
+
+    'include_uppercase' => 'Velká písmena (A–Z)',
+
+    'include_lowercase' => 'Malá písmena (a–z)',
+
+    'include_numbers' => 'Číslice (0–9)',
+
+    'include_symbols' => 'Symboly (!@#)',
+
+    'exclude_similar' => 'Bez podobných znaků (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generovat',
+
+    'start_with_lorem' => 'Začít textem „Lorem ipsum“',
+
+    'html_tags' => 'HTML značky',
+
+    'original' => 'Původní text',
+
+    'changed' => 'Změněný text',
+
+    'ignore_case' => 'Ignorovat velikost písmen',
+
+    'ignore_whitespace' => 'Ignorovat mezery',
+
+    'pattern' => 'Regulární výraz',
+
+    'test_text' => 'Testovací text',
+
+    'replacement' => 'Nahradit za',
+
+    'flag_g' => 'Všechny shody (g)',
+
+    'flag_i' => 'Ignorovat velikost písmen (i)',
+
+    'flag_m' => 'Víceřádkový režim (m)',
+
+    'flag_s' => 'Tečka odpovídá i zalomení řádku (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Jednotky',
+
+    'bmi_standard' => 'Kategorie',
+
     'choices' => [
         'ai' => 'AI (fotografie)',
         'solid' => 'Jednobarevné pozadí (loga)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 na dobu',
         'triplets' => '3 na dobu (triioly)',
         'sixteenth_notes' => '4 na dobu',
+        'percent_of' => 'Procento z čísla',
+        'what_percent' => 'Kolik procent je jedno číslo z druhého',
+        'percent_change' => 'Procentuální změna',
+        'add_percent' => 'Přičíst procento',
+        'subtract_percent' => 'Odečíst procento (sleva)',
+        'metric' => 'Metrické (cm, kg)',
+        'imperial' => 'Imperiální (ft, lb)',
+        'who' => 'WHO (mezinárodní)',
+        'asia_pacific' => 'Asie a Tichomoří',
+        'free' => 'Volné',
+        'paragraphs' => 'Odstavce',
+        'sentences' => 'Věty',
+        'words' => 'Slova',
     ],
 ];

@@ -55,4 +55,9 @@ return [
         'name' => 'Musik-Tools',
         'description' => 'Klavier lernen: online spielen, Akkorde und Tonleitern finden, Notenlesen üben und den Takt halten.',
     ],
+
+    'everyday' => [
+        'name' => 'Alltagsrechner',
+        'description' => 'Berechne Prozente, Rabatte, das genaue Alter und den Body-Mass-Index.',
+    ],
 ];

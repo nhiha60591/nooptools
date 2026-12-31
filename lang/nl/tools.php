@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tempo tikken',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Procentenrekenmachine',
+        'title' => 'Procentenrekenmachine - Percentage van, verhoging en korting',
+        'description' => 'Bereken een percentage van een getal, hoeveel procent het ene getal van het andere is, een procentuele verandering of een prijs na korting of verhoging.',
+        'faq' => [
+            [
+                'question' => 'Hoe bereken ik een percentage van een getal?',
+                'answer' => 'Vermenigvuldig het getal met het percentage en deel door 100. 20% van 150 is 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Hoe bereken ik een procentuele stijging?',
+                'answer' => 'Trek het oude getal af van het nieuwe, deel door het oude getal en vermenigvuldig met 100. Van 80 naar 100 is (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Waarom kom ik na een stijging van 20% gevolgd door een daling van 20% niet weer op het begin uit?',
+                'answer' => 'Elk percentage wordt van een ander getal genomen. 100 plus 20% is 120, en 20% van 120 is 24, dus je eindigt op 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Percentage',
+            'number' => 'Getal',
+            'part' => 'Deel',
+            'whole' => 'Geheel',
+            'from_value' => 'Oud getal',
+            'to_value' => 'Nieuw getal',
+        ],
+        'labels' => [
+            'result' => 'Resultaat',
+            'remaining' => 'Restant',
+            'increase' => 'Stijging',
+            'decrease' => 'Daling',
+            'difference' => 'Verschil',
+            'added' => 'Toegevoegd',
+            'saved' => 'Afgehaald',
+            'percent' => 'Percentage',
+            'number' => 'Getal',
+            'part' => 'Deel',
+            'whole' => 'Geheel',
+            'from_value' => 'Oud getal',
+            'to_value' => 'Nieuw getal',
+            'formula' => 'Formule',
+            'whole_required' => 'Het geheel mag niet 0 zijn',
+            'from_required' => 'Het oude getal mag niet 0 zijn',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Leeftijdsberekening',
+        'title' => 'Leeftijdsberekening - Exacte leeftijd in jaren, maanden en dagen',
+        'description' => 'Bereken je exacte leeftijd in jaren, maanden en dagen op basis van je geboortedatum, plus het totale aantal dagen dat je geleefd hebt en de tijd tot je volgende verjaardag.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt de leeftijd berekend?',
+                'answer' => 'Er wordt eerst geteld hoeveel volledige jaren er sinds de geboortedatum zijn verstreken, daarna de volledige maanden en tot slot de overgebleven dagen. Er wordt rekening gehouden met schrikkeljaren en de verschillende lengtes van maanden.',
+            ],
+            [
+                'question' => 'Kan ik mijn leeftijd op een andere datum berekenen?',
+                'answer' => 'Ja. Wijzig de tweede datum in een willekeurige dag na de geboortedatum, in het verleden of de toekomst.',
+            ],
+            [
+                'question' => 'Wat als ik op 29 februari geboren ben?',
+                'answer' => 'In jaren zonder 29 februari rekent deze tool 28 februari als je verjaardag.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Geboortedatum',
+            'on_date' => 'Leeftijd op deze datum',
+        ],
+        'labels' => [
+            'age' => 'Leeftijd',
+            'next_birthday' => 'Tijd tot volgende verjaardag',
+            'born_on' => 'Geboren op',
+            'total_months' => 'Totaal aantal maanden',
+            'total_weeks' => 'Totaal aantal weken',
+            'total_days' => 'Totaal aantal dagen',
+            'total_hours' => 'Totaal aantal uren',
+            'next_age' => 'Leeftijd op volgende verjaardag',
+            'date_required' => 'Vul beide datums in',
+            'birth_after' => 'De geboortedatum moet vóór de andere datum liggen',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI-calculator',
+        'title' => 'BMI-calculator - Body Mass Index in kg of lb',
+        'description' => 'Bereken je body mass index (BMI) op basis van lengte en gewicht, bekijk de categorie en vind het gezonde gewichtsbereik voor jouw lengte.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt BMI berekend?',
+                'answer' => 'BMI is je gewicht in kilogram gedeeld door het kwadraat van je lengte in meters. Bij 65 kg en 1,70 m is dat 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Welke categorieën moet ik kiezen?',
+                'answer' => 'De WHO-categorieën worden internationaal gebruikt. Bij de Aziatisch-Pacifische categorieën begint overgewicht bij 23 en obesitas bij 25, omdat gezondheidsrisico\'s bij veel Aziatische bevolkingsgroepen al bij een lagere BMI optreden.',
+            ],
+            [
+                'question' => 'Is BMI voor iedereen nauwkeurig?',
+                'answer' => 'Nee. BMI maakt geen onderscheid tussen spier en vet, en kan daardoor misleidend zijn voor sporters en ouderen. Het is niet bedoeld voor zwangerschap, en voor kinderen heb je groeigrafieken nodig op basis van leeftijd en geslacht. Een arts kan je gezondheid goed beoordelen.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Lengte (cm)',
+            'weight_kg' => 'Gewicht (kg)',
+            'height_ft' => 'Lengte (voet)',
+            'height_in' => 'Lengte (inch)',
+            'weight_lb' => 'Gewicht (pond)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Gezond gewichtsbereik',
+            'for_your_height' => 'voor jouw lengte',
+            'underweight' => 'Ondergewicht',
+            'healthy' => 'Gezond gewicht',
+            'overweight' => 'Overgewicht',
+            'obese' => 'Obesitas',
+            'size_required' => 'Vul je lengte en gewicht in',
+            'height_unlikely' => 'Controleer de lengte. Die moet tussen 50 en 300 cm liggen',
+            'note' => 'Alleen voor volwassenen. BMI is een screeningsmaat, geen diagnose.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Afbeelding bijsnijden',
+        'title' => 'Afbeeldingen online bijsnijden - gratis foto bijsnijden',
+        'description' => 'Snijd een JPG-, PNG- of WebP-afbeelding bij door een kader te slepen, met vaste verhoudingen zoals vierkant, 16:9 en 4:5 of een exact formaat in pixels. Werkt in je browser.',
+        'faq' => [
+            [
+                'question' => 'Hoe snijd ik bij op een exact formaat?',
+                'answer' => 'Typ de breedte en hoogte in pixels en sleep het vak vervolgens naar het deel dat je wilt behouden.',
+            ],
+            [
+                'question' => 'Vermindert bijsnijden de kwaliteit?',
+                'answer' => 'Het deel dat je behoudt, wordt niet verkleind of vergroot. Een PNG blijft verliesvrij, terwijl een JPG of WebP opnieuw wordt opgeslagen in hoge kwaliteit.',
+            ],
+            [
+                'question' => 'Wordt mijn afbeelding geüpload?',
+                'answer' => 'Nee. De afbeelding wordt in je browser bijgesneden en verlaat je apparaat nooit.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Bijsnijdgebied: sleep het of gebruik de pijltoetsen om het te verplaatsen',
+            'unsupported' => 'Je browser kan deze afbeelding niet openen. Probeer een PNG-, JPG-, GIF- of WebP-bestand',
+            'original_size' => 'was :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Wachtwoordgenerator',
+        'title' => 'Sterke wachtwoordgenerator - willekeurig en veilig',
+        'description' => 'Genereer sterke willekeurige wachtwoorden. Kies de lengte en of je hoofdletters, kleine letters, cijfers en symbolen wilt gebruiken. Gemaakt in je browser.',
+        'faq' => [
+            [
+                'question' => 'Hoe lang moet een wachtwoord zijn?',
+                'answer' => 'Gebruik minimaal 12 tekens, en 16 of meer voor belangrijke accounts. Extra lengte maakt een wachtwoord sterker dan extra symbolen.',
+            ],
+            [
+                'question' => 'Zijn deze wachtwoorden veilig te gebruiken?',
+                'answer' => 'Ja. Ze komen uit de cryptografische willekeurige generator van je browser en worden nooit verzonden of opgeslagen. Bewaar het wachtwoord dat je gebruikt in een wachtwoordmanager.',
+            ],
+            [
+                'question' => 'Wat zijn tekens die op elkaar lijken?',
+                'answer' => 'Tekens die makkelijk te verwarren zijn: I, l en 1, en O, o en 0. Laat ze weg als iemand het wachtwoord met de hand moet overnemen of intypen.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Schakel minstens één soort teken in',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem ipsum-generator',
+        'title' => 'Lorem ipsum-generator - plaatshoudertekst',
+        'description' => 'Genereer lorem ipsum-plaatshoudertekst per alinea, zin of woord, als platte tekst of met HTML-alineatags.',
+        'faq' => [
+            [
+                'question' => 'Wat is lorem ipsum?',
+                'answer' => 'Door elkaar gehaald Latijn dat wordt gebruikt om een opmaak te vullen voordat de echte tekst klaar is. Het is gebaseerd op een werk van Cicero uit 45 v.Chr.',
+            ],
+            [
+                'question' => 'Waarom geen echte tekst gebruiken?',
+                'answer' => 'Leesbare tekst trekt de aandacht naar de inhoud. Met plaatshoudertekst kunnen mensen de opmaak, lettertypen en witruimte beoordelen.',
+            ],
+            [
+                'question' => 'Kan ik het als HTML krijgen?',
+                'answer' => 'Ja. Schakel de optie HTML-tags in om elke alinea in <p>-tags te plaatsen.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Tekstvergelijker',
+        'title' => 'Tekstvergelijker - vergelijk twee teksten online',
+        'description' => 'Vergelijk twee teksten en zie wat is toegevoegd, verwijderd of gewijzigd, regel voor regel en woord voor woord. Je tekst blijft in je browser.',
+        'faq' => [
+            [
+                'question' => 'Wat betekenen de kleuren?',
+                'answer' => 'Rode regels staan alleen in de originele tekst en groene regels alleen in de gewijzigde tekst. De woorden die binnen een regel verschillen, worden sterker gemarkeerd.',
+            ],
+            [
+                'question' => 'Kan ik spaties of hoofdletters negeren?',
+                'answer' => 'Ja. Schakel Spaties negeren of Hoofdletters negeren in, en regels die alleen daarin verschillen, tellen als gelijk.',
+            ],
+            [
+                'question' => 'Wat krijg ik als ik op Kopiëren klik?',
+                'answer' => 'Een unified diff, het formaat dat Git en patchtools gebruiken, met − voor verwijderde regels en + voor toegevoegde regels.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Plak hier de eerste versie',
+            'placeholder_changed' => 'Plak hier de tweede versie',
+            'empty' => 'Plak twee versies van een tekst om de verschillen te zien.',
+            'identical' => 'De teksten zijn gelijk',
+            'added' => 'Regels toegevoegd: :count',
+            'removed' => 'Regels verwijderd: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex-tester',
+        'title' => 'Regex-tester - Test reguliere expressies online',
+        'description' => 'Test een reguliere expressie op je tekst. Zie elke overeenkomst gemarkeerd met positie en groepen, en bekijk een voorbeeld van een vervanging.',
+        'faq' => [
+            [
+                'question' => 'Welke regex-syntaxis wordt gebruikt?',
+                'answer' => 'JavaScript, zoals uitgevoerd door je browser. De meeste patronen werken hetzelfde in PHP, Python en Java, maar sommige functies verschillen, zoals lookbehind en benoemde groepen.',
+            ],
+            [
+                'question' => 'Hoe gebruik ik groepen in de vervanging?',
+                'answer' => 'Schrijf $1 voor de eerste groep, $2 voor de tweede, $<name> voor een benoemde groep en $& voor de hele overeenkomst.',
+            ],
+            [
+                'question' => 'Waarom staat er dat mijn patroon te lang duurt?',
+                'answer' => 'Geneste herhalingen zoals (a+)+ kunnen ervoor zorgen dat de engine enorm veel combinaties probeert. De test stopt na 2 seconden, zodat de pagina niet vastloopt.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'bijv. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Plak de tekst waarin je wilt zoeken',
+            'placeholder_replacement' => 'bijv. $1',
+            'hint_pattern' => 'Zonder slashes eromheen. Stel hierboven de vlaggen in.',
+            'hint_replacement' => 'Optioneel. Vul dit in om de tekst na het vervangen te zien.',
+            'empty' => 'Voer een patroon in om de overeenkomsten te zien.',
+            'match_count' => 'Overeenkomsten: :count',
+            'replaced' => 'Na het vervangen',
+            'too_slow' => 'Dit patroon duurt te lang. Vereenvoudig het, bijvoorbeeld door geneste herhalingen te verwijderen.',
+        ],
+    ],
 ];

@@ -2262,4 +2262,252 @@ return [
             'tap' => 'I-tap ang tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Calculator ng Porsyento',
+        'title' => 'Calculator ng Porsyento - Porsyento ng Numero, Pagtaas at Diskwento',
+        'description' => 'Alamin ang porsyento ng isang numero, kung ilang porsyento ang isang numero ng isa pa, ang pagbabago sa porsyento, o ang presyo pagkatapos ng diskwento o pagtaas.',
+        'faq' => [
+            [
+                'question' => 'Paano kalkulahin ang porsyento ng isang numero?',
+                'answer' => 'I-multiply ang numero sa porsyento at hatiin sa 100. Ang 20% ng 150 ay 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Paano kalkulahin ang pagtaas sa porsyento?',
+                'answer' => 'Ibawas ang luma sa bagong numero, hatiin sa luma, at i-multiply sa 100. Mula 80 hanggang 100 ay (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Bakit hindi bumabalik sa simula ang 20% na pagtaas na sinundan ng 20% na pagbaba?',
+                'answer' => 'Magkaibang numero ang pinagkukunan ng bawat porsyento. Ang 100 dagdag 20% ay 120, at ang 20% ng 120 ay 24, kaya 96 ang kakahantungan mo.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Porsyento',
+            'number' => 'Numero',
+            'part' => 'Bahagi',
+            'whole' => 'Kabuuan',
+            'from_value' => 'Lumang numero',
+            'to_value' => 'Bagong numero',
+        ],
+        'labels' => [
+            'result' => 'Resulta',
+            'remaining' => 'Natira',
+            'increase' => 'Pagtaas',
+            'decrease' => 'Pagbaba',
+            'difference' => 'Pagkakaiba',
+            'added' => 'Idinagdag',
+            'saved' => 'Ibinawas',
+            'percent' => 'Porsyento',
+            'number' => 'Numero',
+            'part' => 'Bahagi',
+            'whole' => 'Kabuuan',
+            'from_value' => 'Lumang numero',
+            'to_value' => 'Bagong numero',
+            'formula' => 'Pormula',
+            'whole_required' => 'Hindi maaaring 0 ang kabuuan',
+            'from_required' => 'Hindi maaaring 0 ang lumang numero',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Calculator ng Edad',
+        'title' => 'Calculator ng Edad - Eksaktong Edad sa Taon, Buwan at Araw',
+        'description' => 'Alamin ang eksaktong edad mo sa taon, buwan at araw mula sa petsa ng kapanganakan mo, kasama ang kabuuang araw na nabuhay ka at ang oras bago ang susunod mong kaarawan.',
+        'faq' => [
+            [
+                'question' => 'Paano kinakalkula ang edad?',
+                'answer' => 'Binibilang nito ang buong taon mula sa petsa ng kapanganakan, pagkatapos ang buong buwan, at ang natirang araw. Isinasaalang-alang ang mga leap year at ang magkakaibang haba ng mga buwan.',
+            ],
+            [
+                'question' => 'Maaari ko bang malaman ang edad ko sa ibang petsa?',
+                'answer' => 'Oo. Palitan ang pangalawang petsa ng anumang araw pagkatapos ng petsa ng kapanganakan, sa nakaraan man o sa hinaharap.',
+            ],
+            [
+                'question' => 'Paano kung ipinanganak ako noong 29 Pebrero?',
+                'answer' => 'Sa mga taong walang 29 Pebrero, ibinibilang ng calculator na ito ang kaarawan mo sa 28 Pebrero.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Petsa ng kapanganakan',
+            'on_date' => 'Edad sa petsang ito',
+        ],
+        'labels' => [
+            'age' => 'Edad',
+            'next_birthday' => 'Oras bago ang susunod na kaarawan',
+            'born_on' => 'Ipinanganak noong',
+            'total_months' => 'Kabuuang buwan',
+            'total_weeks' => 'Kabuuang linggo',
+            'total_days' => 'Kabuuang araw',
+            'total_hours' => 'Kabuuang oras',
+            'next_age' => 'Edad sa susunod na kaarawan',
+            'date_required' => 'Ilagay ang parehong petsa',
+            'birth_after' => 'Dapat mas maaga ang petsa ng kapanganakan kaysa sa kabilang petsa',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI Calculator',
+        'title' => 'BMI Calculator - Body Mass Index sa kg o lb',
+        'description' => 'Kalkulahin ang iyong body mass index (BMI) mula sa taas at timbang, tingnan ang kategorya nito at alamin ang malusog na saklaw ng timbang para sa iyong taas.',
+        'faq' => [
+            [
+                'question' => 'Paano kinakalkula ang BMI?',
+                'answer' => 'Ang BMI ay ang timbang mo sa kilo na hinati sa parisukat ng taas mo sa metro. Sa 65 kg at 1.70 m, ito ay 65 ÷ (1.70 × 1.70) = 22.5.',
+            ],
+            [
+                'question' => 'Aling mga kategorya ang dapat kong piliin?',
+                'answer' => 'Ang mga kategorya ng WHO ang ginagamit sa buong mundo. Sa Asia-Pacific, nagsisimula ang overweight sa 23 at ang obesity sa 25, dahil lumilitaw ang mga panganib sa kalusugan sa mas mababang BMI sa maraming populasyon sa Asya.',
+            ],
+            [
+                'question' => 'Tumpak ba ang BMI para sa lahat?',
+                'answer' => 'Hindi. Hindi nito nakikilala ang kalamnan sa taba, kaya maaari itong maging nakaliligaw para sa mga atleta at matatanda. Hindi ito para sa pagbubuntis, at ang mga bata ay nangangailangan ng chart ayon sa edad at kasarian. Mas masusuri ng doktor ang iyong kalusugan.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Taas (cm)',
+            'weight_kg' => 'Timbang (kg)',
+            'height_ft' => 'Taas (talampakan)',
+            'height_in' => 'Taas (pulgada)',
+            'weight_lb' => 'Timbang (libra)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Malusog na saklaw ng timbang',
+            'for_your_height' => 'para sa iyong taas',
+            'underweight' => 'Kulang sa timbang',
+            'healthy' => 'Malusog na timbang',
+            'overweight' => 'Sobra sa timbang',
+            'obese' => 'Obesity',
+            'size_required' => 'Ilagay ang iyong taas at timbang',
+            'height_unlikely' => 'Suriin ang taas. Dapat ito ay nasa pagitan ng 50 at 300 cm',
+            'note' => 'Para sa mga nasa hustong gulang lamang. Ang BMI ay panukat sa screening, hindi diagnosis.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Image Cropper',
+        'title' => 'I-crop ang Larawan Online - Libreng Photo Cropper',
+        'description' => 'Mag-crop ng JPG, PNG o WebP na larawan sa pamamagitan ng pag-drag ng kahon, na may mga nakatakdang ratio tulad ng square, 16:9 at 4:5 o eksaktong sukat sa pixel. Tumatakbo sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Paano mag-crop sa eksaktong sukat?',
+                'answer' => 'I-type ang lapad at taas sa pixel, pagkatapos ay i-drag ang kahon sa bahaging gusto mong panatilihin.',
+            ],
+            [
+                'question' => 'Nababawasan ba ang kalidad kapag nag-crop?',
+                'answer' => 'Hindi nire-resize ang bahaging pinapanatili mo. Nananatiling lossless ang PNG, habang ang JPG o WebP ay sine-save muli nang may mataas na kalidad.',
+            ],
+            [
+                'question' => 'Ina-upload ba ang aking larawan?',
+                'answer' => 'Hindi. Kino-crop ang larawan sa iyong browser at hindi ito umaalis sa iyong device.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Crop area: i-drag ito o gamitin ang mga arrow key para ilipat',
+            'unsupported' => 'Hindi mabuksan ng iyong browser ang larawang ito. Subukan ang PNG, JPG, GIF o WebP na file',
+            'original_size' => 'dati: :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Password Generator',
+        'title' => 'Strong Password Generator - Random at Ligtas',
+        'description' => 'Gumawa ng malalakas na random na password. Piliin ang haba at kung gagamit ng uppercase, lowercase, numero at simbolo. Ginagawa sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Gaano dapat kahaba ang password?',
+                'answer' => 'Gumamit ng hindi bababa sa 12 character, at 16 o higit pa para sa mahahalagang account. Mas nakadaragdag ng lakas ang haba kaysa sa dagdag na simbolo.',
+            ],
+            [
+                'question' => 'Ligtas bang gamitin ang mga password na ito?',
+                'answer' => 'Oo. Galing ang mga ito sa cryptographic random generator ng iyong browser at hindi ipinapadala o sine-save. I-save ang gagamitin mo sa isang password manager.',
+            ],
+            [
+                'question' => 'Ano ang mga look-alike na character?',
+                'answer' => 'Mga character na madaling pagkamalian: I, l at 1, at O, o at 0. Huwag silang isama kung kailangang basahin o i-type ng tao ang password nang mano-mano.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Mag-on ng kahit isang uri ng character',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem Ipsum Generator',
+        'title' => 'Lorem Ipsum Generator - Placeholder na Teksto',
+        'description' => 'Gumawa ng lorem ipsum na placeholder text ayon sa talata, pangungusap o salita, bilang plain text o may HTML paragraph tag.',
+        'faq' => [
+            [
+                'question' => 'Ano ang lorem ipsum?',
+                'answer' => 'Pinagulong na Latin na ginagamit para punan ang layout bago pa handa ang totoong teksto. Hango ito sa isang akda ni Cicero noong 45 BC.',
+            ],
+            [
+                'question' => 'Bakit hindi gumamit ng totoong teksto?',
+                'answer' => 'Napupunta ang atensyon sa kahulugan kapag nababasa ang teksto. Sa placeholder text, nahuhusgahan ng mga tao ang layout, font at espasyo.',
+            ],
+            [
+                'question' => 'Makukuha ko ba ito bilang HTML?',
+                'answer' => 'Oo. I-on ang opsyong HTML tags para balutin ang bawat talata ng mga <p> tag.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Text Diff Checker',
+        'title' => 'Text Diff - Paghambingin ang Dalawang Teksto Online',
+        'description' => 'Paghambingin ang dalawang teksto at tingnan ang mga idinagdag, inalis o binago, linya por linya at salita por salita. Nananatili ang iyong teksto sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Ano ang ibig sabihin ng mga kulay?',
+                'answer' => 'Ang mga pulang linya ay nasa orihinal na teksto lang at ang mga berdeng linya ay nasa binagong teksto lang. Mas matingkad ang highlight ng mga salitang magkaiba sa loob ng linya.',
+            ],
+            [
+                'question' => 'Maaari bang balewalain ang mga espasyo o malalaking titik?',
+                'answer' => 'Oo. I-on ang Ignore spaces o Ignore case, at ituturing na pareho ang mga linyang sa ganoong paraan lang nagkakaiba.',
+            ],
+            [
+                'question' => 'Ano ang makukuha ko sa Copy?',
+                'answer' => 'Isang unified diff, ang format na ginagamit ng Git at mga patch tool, na may − para sa mga inalis na linya at + para sa mga idinagdag.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'I-paste dito ang unang bersyon',
+            'placeholder_changed' => 'I-paste dito ang pangalawang bersyon',
+            'empty' => 'Mag-paste ng dalawang bersyon ng teksto para makita ang mga pagkakaiba.',
+            'identical' => 'Pareho ang mga teksto',
+            'added' => 'Mga linyang idinagdag: :count',
+            'removed' => 'Mga linyang inalis: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex Tester',
+        'title' => 'Regex Tester - Subukan ang mga Regular Expression Online',
+        'description' => 'Subukan ang isang regular expression sa iyong teksto. Makita ang bawat tugmang naka-highlight kasama ang posisyon at mga group nito, at i-preview ang kapalit.',
+        'faq' => [
+            [
+                'question' => 'Anong regex syntax ang ginagamit nito?',
+                'answer' => 'JavaScript, na pinapatakbo ng iyong browser. Karamihan sa mga pattern ay pareho ang gumagana sa PHP, Python at Java, pero may mga feature na magkakaiba, tulad ng lookbehind at named group.',
+            ],
+            [
+                'question' => 'Paano gumamit ng mga group sa kapalit?',
+                'answer' => 'Isulat ang $1 para sa unang group, $2 para sa pangalawa, $<name> para sa named group at $& para sa buong tugma.',
+            ],
+            [
+                'question' => 'Bakit sinasabing masyadong matagal ang pattern ko?',
+                'answer' => 'Ang mga nested repeat tulad ng (a+)+ ay maaaring magpasubok sa engine ng napakaraming kombinasyon. Humihinto ang test pagkalipas ng 2 segundo para hindi mag-freeze ang pahina.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'hal. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'I-paste ang tekstong hahanapan',
+            'placeholder_replacement' => 'hal. $1',
+            'hint_pattern' => 'Walang slash sa paligid nito. Itakda ang mga flag sa itaas.',
+            'hint_replacement' => 'Opsyonal. Punan ito para makita ang teksto pagkatapos palitan.',
+            'empty' => 'Maglagay ng pattern para makita ang mga tugma nito.',
+            'match_count' => 'Mga tugma: :count',
+            'replaced' => 'Pagkatapos palitan',
+            'too_slow' => 'Masyadong matagal ang pattern na ito. Pasimplehin ito, halimbawa sa pag-alis ng mga nested repeat.',
+        ],
+    ],
 ];

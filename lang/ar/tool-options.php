@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'النقرات',
 
+    'aspect' => 'النسبة',
+
+    'crop_x' => 'اليسار (بكسل)',
+
+    'crop_y' => 'الأعلى (بكسل)',
+
+    'length' => 'الطول',
+
+    'include_uppercase' => 'أحرف كبيرة (A–Z)',
+
+    'include_lowercase' => 'أحرف صغيرة (a–z)',
+
+    'include_numbers' => 'أرقام (0–9)',
+
+    'include_symbols' => 'رموز (!@#)',
+
+    'exclude_similar' => 'بدون أحرف متشابهة (l, 1, O, 0)',
+
+    'lorem_unit' => 'إنشاء',
+
+    'start_with_lorem' => 'ابدأ بعبارة "Lorem ipsum"',
+
+    'html_tags' => 'وسوم HTML',
+
+    'original' => 'النص الأصلي',
+
+    'changed' => 'النص المعدّل',
+
+    'ignore_case' => 'تجاهل حالة الأحرف',
+
+    'ignore_whitespace' => 'تجاهل المسافات',
+
+    'pattern' => 'التعبير النمطي',
+
+    'test_text' => 'نص الاختبار',
+
+    'replacement' => 'استبدال بـ',
+
+    'flag_g' => 'كل التطابقات (g)',
+
+    'flag_i' => 'تجاهل حالة الأحرف (i)',
+
+    'flag_m' => 'متعدد الأسطر (m)',
+
+    'flag_s' => 'النقطة تطابق فواصل الأسطر (s)',
+
+    'flag_u' => 'يونيكود (u)',
+
+    'units' => 'الوحدات',
+
+    'bmi_standard' => 'الفئات',
+
     'choices' => [
         'ai' => 'ذكاء اصطناعي (صور فوتوغرافية)',
         'solid' => 'خلفية موحدة (شعارات)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 لكل نبضة',
         'triplets' => '3 لكل نبضة (ثلاثيات)',
         'sixteenth_notes' => '4 لكل نبضة',
+        'percent_of' => 'نسبة مئوية من رقم',
+        'what_percent' => 'كم تمثل النسبة المئوية لرقم من رقم آخر',
+        'percent_change' => 'نسبة التغيّر',
+        'add_percent' => 'إضافة نسبة مئوية',
+        'subtract_percent' => 'طرح نسبة مئوية (خصم)',
+        'metric' => 'متري (سم، كغ)',
+        'imperial' => 'إمبراطوري (قدم، رطل)',
+        'who' => 'منظمة الصحة العالمية (دولي)',
+        'asia_pacific' => 'آسيا والمحيط الهادئ',
+        'free' => 'حر',
+        'paragraphs' => 'الفقرات',
+        'sentences' => 'الجمل',
+        'words' => 'الكلمات',
     ],
 ];

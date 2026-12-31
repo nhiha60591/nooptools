@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Tappa tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Procenträknare',
+        'title' => 'Procenträknare - Procent av, ökning och rabatt',
+        'description' => 'Räkna ut hur många procent ett tal är av ett annat, procentuell förändring eller ett pris efter rabatt eller påslag.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknar jag procent av ett tal?',
+                'answer' => 'Multiplicera talet med procentsatsen och dividera med 100. 20 % av 150 är 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Hur beräknar jag en procentuell ökning?',
+                'answer' => 'Subtrahera det gamla talet från det nya, dividera med det gamla talet och multiplicera med 100. Från 80 till 100 är (100 − 80) ÷ 80 × 100 = 25 %.',
+            ],
+            [
+                'question' => 'Varför hamnar man inte på ursprungsvärdet efter en ökning på 20 % följt av en minskning på 20 %?',
+                'answer' => 'Varje procentsats räknas från ett olika tal. 100 plus 20 % är 120, och 20 % av 120 är 24, så du hamnar på 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Procent',
+            'number' => 'Tal',
+            'part' => 'Del',
+            'whole' => 'Helhet',
+            'from_value' => 'Gammalt tal',
+            'to_value' => 'Nytt tal',
+        ],
+        'labels' => [
+            'result' => 'Resultat',
+            'remaining' => 'Återstår',
+            'increase' => 'Ökning',
+            'decrease' => 'Minskning',
+            'difference' => 'Skillnad',
+            'added' => 'Tillagt',
+            'saved' => 'Avdraget',
+            'percent' => 'Procent',
+            'number' => 'Tal',
+            'part' => 'Del',
+            'whole' => 'Helhet',
+            'from_value' => 'Gammalt tal',
+            'to_value' => 'Nytt tal',
+            'formula' => 'Formel',
+            'whole_required' => 'Helheten kan inte vara 0',
+            'from_required' => 'Det gamla talet kan inte vara 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Åldersräknare',
+        'title' => 'Åldersräknare - Exakt ålder i år, månader och dagar',
+        'description' => 'Ta reda på din exakta ålder i år, månader och dagar utifrån ditt födelsedatum, plus hur många dagar du har levt och hur lång tid det är till nästa födelsedag.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas åldern?',
+                'answer' => 'Den räknar först hela år sedan födelsedatumet, sedan hela månader och sedan de dagar som blir över. Hänsyn tas till skottår och månadernas olika längd.',
+            ],
+            [
+                'question' => 'Kan jag se min ålder ett annat datum?',
+                'answer' => 'Ja. Ändra det andra datumet till valfri dag efter födelsedatumet, i det förflutna eller i framtiden.',
+            ],
+            [
+                'question' => 'Vad gäller om jag är född den 29 februari?',
+                'answer' => 'Under år utan 29 februari räknar den här räknaren din födelsedag som den 28 februari.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Födelsedatum',
+            'on_date' => 'Ålder vid detta datum',
+        ],
+        'labels' => [
+            'age' => 'Ålder',
+            'next_birthday' => 'Tid till nästa födelsedag',
+            'born_on' => 'Född den',
+            'total_months' => 'Totalt antal månader',
+            'total_weeks' => 'Totalt antal veckor',
+            'total_days' => 'Totalt antal dagar',
+            'total_hours' => 'Totalt antal timmar',
+            'next_age' => 'Ålder på nästa födelsedag',
+            'date_required' => 'Ange båda datumen',
+            'birth_after' => 'Födelsedatumet måste ligga före det andra datumet',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'BMI-kalkylator',
+        'title' => 'BMI-kalkylator - Body Mass Index i kg eller lb',
+        'description' => 'Beräkna ditt BMI (body mass index) utifrån längd och vikt, se vilken kategori du hamnar i och hitta normalviktsintervallet för din längd.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas BMI?',
+                'answer' => 'BMI är din vikt i kilogram delad med din längd i meter i kvadrat. Vid 65 kg och 1,70 m blir det 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Vilka kategorier ska jag välja?',
+                'answer' => 'WHO:s kategorier används internationellt. I kategorierna för Asien och Stillahavsregionen börjar övervikt vid 23 och fetma vid 25, eftersom hälsorisker uppstår vid lägre BMI hos många asiatiska befolkningsgrupper.',
+            ],
+            [
+                'question' => 'Är BMI exakt för alla?',
+                'answer' => 'Nej. BMI kan inte skilja muskler från fett, så det kan ge en missvisande bild för idrottare och äldre. Det är inte avsett för graviditet, och barn behöver tillväxtkurvor för sin ålder och sitt kön. En läkare kan bedöma din hälsa på ett korrekt sätt.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Längd (cm)',
+            'weight_kg' => 'Vikt (kg)',
+            'height_ft' => 'Längd (fot)',
+            'height_in' => 'Längd (tum)',
+            'weight_lb' => 'Vikt (pund)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Normalviktsintervall',
+            'for_your_height' => 'för din längd',
+            'underweight' => 'Undervikt',
+            'healthy' => 'Normalvikt',
+            'overweight' => 'Övervikt',
+            'obese' => 'Fetma',
+            'size_required' => 'Ange din längd och vikt',
+            'height_unlikely' => 'Kontrollera längden. Den ska vara mellan 50 och 300 cm',
+            'note' => 'Endast för vuxna. BMI är ett screeningmått, inte en diagnos.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Bildbeskärare',
+        'title' => 'Beskär bilder online - gratis bildbeskärning',
+        'description' => 'Beskär en JPG-, PNG- eller WebP-bild genom att dra en ruta, med fasta proportioner som kvadrat, 16:9 och 4:5 eller en exakt storlek i pixlar. Körs i webbläsaren.',
+        'faq' => [
+            [
+                'question' => 'Hur beskär jag till en exakt storlek?',
+                'answer' => 'Ange bredd och höjd i pixlar och dra sedan rutan till den del du vill behålla.',
+            ],
+            [
+                'question' => 'Försämras kvaliteten när jag beskär?',
+                'answer' => 'Den del du behåller ändras inte i storlek. En PNG förblir förlustfri, medan en JPG eller WebP sparas om med hög kvalitet.',
+            ],
+            [
+                'question' => 'Laddas min bild upp?',
+                'answer' => 'Nej. Bilden beskärs i din webbläsare och lämnar aldrig din enhet.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Beskärningsområde: dra det eller flytta det med piltangenterna',
+            'unsupported' => 'Webbläsaren kan inte öppna den här bilden. Prova en PNG-, JPG-, GIF- eller WebP-fil',
+            'original_size' => 'var :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Lösenordsgenerator',
+        'title' => 'Starka lösenord - slumpmässig och säker lösenordsgenerator',
+        'description' => 'Skapa starka slumpmässiga lösenord. Välj längd och om du vill använda versaler, gemener, siffror och symboler. Skapas i din webbläsare.',
+        'faq' => [
+            [
+                'question' => 'Hur långt bör ett lösenord vara?',
+                'answer' => 'Använd minst 12 tecken, och 16 eller fler för viktiga konton. Extra längd ger mer styrka än extra symboler.',
+            ],
+            [
+                'question' => 'Är de här lösenorden säkra att använda?',
+                'answer' => 'Ja. De skapas av webbläsarens kryptografiska slumptalsgenerator och skickas eller sparas aldrig. Spara det du använder i en lösenordshanterare.',
+            ],
+            [
+                'question' => 'Vad är tecken som liknar varandra?',
+                'answer' => 'Tecken som lätt förväxlas: I, l och 1, samt O, o och 0. Utelämna dem om någon ska läsa eller skriva in lösenordet för hand.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Aktivera minst en sorts tecken',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Lorem ipsum-generator',
+        'title' => 'Lorem ipsum-generator - platshållartext',
+        'description' => 'Skapa platshållartext med lorem ipsum i stycken, meningar eller ord, som ren text eller med HTML-styckestaggar.',
+        'faq' => [
+            [
+                'question' => 'Vad är lorem ipsum?',
+                'answer' => 'Blandad latin som används för att fylla en layout innan den riktiga texten är klar. Den bygger på ett verk av Cicero från 45 f.Kr.',
+            ],
+            [
+                'question' => 'Varför inte använda riktig text?',
+                'answer' => 'Läsbar text drar uppmärksamheten till sitt innehåll. Med platshållartext kan man istället bedöma layout, typsnitt och avstånd.',
+            ],
+            [
+                'question' => 'Kan jag få det som HTML?',
+                'answer' => 'Ja. Aktivera alternativet för HTML-taggar så omges varje stycke av <p>-taggar.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Textjämförelse',
+        'title' => 'Textjämförelse - jämför två texter online',
+        'description' => 'Jämför två texter och se vad som har lagts till, tagits bort eller ändrats, rad för rad och ord för ord. Din text stannar i webbläsaren.',
+        'faq' => [
+            [
+                'question' => 'Vad betyder färgerna?',
+                'answer' => 'Röda rader finns bara i originaltexten och gröna rader finns bara i den ändrade texten. Orden som skiljer sig inom en rad markeras tydligare.',
+            ],
+            [
+                'question' => 'Kan jag ignorera mellanslag eller versaler?',
+                'answer' => 'Ja. Aktivera Ignorera mellanslag eller Ignorera versaler, så räknas rader som bara skiljer sig på det sättet som lika.',
+            ],
+            [
+                'question' => 'Vad får jag när jag kopierar?',
+                'answer' => 'En unified diff, formatet som används av Git och patchverktyg, med − för borttagna rader och + för tillagda.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Klistra in den första versionen här',
+            'placeholder_changed' => 'Klistra in den andra versionen här',
+            'empty' => 'Klistra in två versioner av en text för att se skillnaderna.',
+            'identical' => 'Texterna är identiska',
+            'added' => 'Rader som lagts till: :count',
+            'removed' => 'Rader som tagits bort: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Regex-testare',
+        'title' => 'Regex-testare – testa reguljära uttryck online',
+        'description' => 'Testa ett reguljärt uttryck mot din text. Se varje träff markerad med position och grupper, och förhandsgranska en ersättning.',
+        'faq' => [
+            [
+                'question' => 'Vilken regex-syntax används?',
+                'answer' => 'JavaScript, som körs i din webbläsare. De flesta mönster fungerar likadant i PHP, Python och Java, men vissa funktioner skiljer sig, till exempel lookbehind och namngivna grupper.',
+            ],
+            [
+                'question' => 'Hur använder jag grupper i ersättningen?',
+                'answer' => 'Skriv $1 för den första gruppen, $2 för den andra, $<name> för en namngiven grupp och $& för hela träffen.',
+            ],
+            [
+                'question' => 'Varför står det att mitt mönster tar för lång tid?',
+                'answer' => 'Nästlade upprepningar som (a+)+ kan få motorn att prova ett enormt antal kombinationer. Testet avbryts efter 2 sekunder så att sidan inte hänger sig.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 't.ex. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Klistra in texten som ska sökas igenom',
+            'placeholder_replacement' => 't.ex. $1',
+            'hint_pattern' => 'Utan snedstreck runt omkring. Ange flaggorna ovan.',
+            'hint_replacement' => 'Valfritt. Fyll i för att se texten efter ersättning.',
+            'empty' => 'Ange ett mönster för att se dess träffar.',
+            'match_count' => 'Träffar: :count',
+            'replaced' => 'Efter ersättning',
+            'too_slow' => 'Det här mönstret tar för lång tid. Förenkla det, till exempel genom att ta bort nästlade upprepningar.',
+        ],
+    ],
 ];

@@ -55,4 +55,9 @@ return [
         'name' => 'Àwọn irinṣẹ́ orin',
         'description' => 'Kọ́ piano: tẹ piano lórí ayélujára, wá àwọn kọ́ọ̀dù àti skéèlì, ṣe àdánwò kíka àwọn nóòtì orin, kí o sì tọ́jú ìró àkókò orin.',
     ],
+
+    'everyday' => [
+        'name' => 'Àwọn ẹ̀rọ ìṣírò ojoojúmọ́',
+        'description' => 'Ṣírò ìdá ọgọ́rùn-ún, ẹ̀dínwó owó, ọjọ́-orí gangan àti ìwọ̀n ìsanra ara (BMI).',
+    ],
 ];

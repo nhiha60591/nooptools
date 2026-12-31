@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Taɓa don saurin kaɗa',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Na\'urar Lissafin Kashi-kashi',
+        'title' => 'Na\'urar Lissafin Kashi-kashi - Kaso Daga Lamba, Ƙari da Rangwame',
+        'description' => 'Lissafa kaso na wata lamba, kaso nawa lamba ɗaya take na wata, canjin kaso, ko farashi bayan rangwame ko ƙari.',
+        'faq' => [
+            [
+                'question' => 'Yaya zan lissafa kaso na wata lamba?',
+                'answer' => 'Ka ninka lambar da kason, sannan ka raba da 100. 20% na 150 shi ne 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Yaya zan lissafa ƙarin kaso?',
+                'answer' => 'Ka cire tsohuwar lambar daga sabuwar, ka raba da tsohuwar lambar, sannan ka ninka da 100. Daga 80 zuwa 100 shi ne (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Me ya sa ƙari na 20% sannan ragi na 20% ba sa komawa farkon lamba?',
+                'answer' => 'Ana ɗaukar kowane kaso daga lamba daban. 100 da ƙarin 20% ya zama 120, kuma 20% na 120 shi ne 24, don haka za ka ƙare a 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Kaso',
+            'number' => 'Lamba',
+            'part' => 'Ɓangare',
+            'whole' => 'Cikakke',
+            'from_value' => 'Tsohuwar lamba',
+            'to_value' => 'Sabuwar lamba',
+        ],
+        'labels' => [
+            'result' => 'Sakamako',
+            'remaining' => 'Saura',
+            'increase' => 'Ƙari',
+            'decrease' => 'Ragi',
+            'difference' => 'Bambanci',
+            'added' => 'An ƙara',
+            'saved' => 'An cire',
+            'percent' => 'Kaso',
+            'number' => 'Lamba',
+            'part' => 'Ɓangare',
+            'whole' => 'Cikakke',
+            'from_value' => 'Tsohuwar lamba',
+            'to_value' => 'Sabuwar lamba',
+            'formula' => 'Ƙa\'ida',
+            'whole_required' => 'Cikakken bai kamata ya zama 0 ba',
+            'from_required' => 'Tsohuwar lamba ba za ta iya zama 0 ba',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Na\'urar Lissafin Shekaru',
+        'title' => 'Na\'urar Lissafin Shekaru - Ainihin Shekaru, Watanni da Kwanaki',
+        'description' => 'Gano ainihin shekarunka a shekaru, watanni da kwanaki daga ranar haihuwarka, tare da jimillar kwanakin da ka rayu da lokacin da ya rage zuwa ranar haihuwarka ta gaba.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin shekaru?',
+                'answer' => 'Yana ƙirga cikakkun shekaru tun ranar haihuwa, sannan cikakkun watanni, sannan kwanakin da suka rage. Ana la\'akari da shekarar tsallake da bambancin tsawon watanni.',
+            ],
+            [
+                'question' => 'Zan iya gano shekaruna a wata rana dabam?',
+                'answer' => 'Eh. Canja rana ta biyu zuwa kowace rana bayan ranar haihuwa, ta baya ko ta gaba.',
+            ],
+            [
+                'question' => 'Idan an haife ni ranar 29 ga Fabrairu fa?',
+                'answer' => 'A shekarun da ba su da 29 ga Fabrairu, wannan na\'urar tana ƙirga ranar haihuwarka a 28 ga Fabrairu.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Ranar haihuwa',
+            'on_date' => 'Shekaru a wannan rana',
+        ],
+        'labels' => [
+            'age' => 'Shekaru',
+            'next_birthday' => 'Lokaci zuwa ranar haihuwa ta gaba',
+            'born_on' => 'An haife shi/ta a ranar',
+            'total_months' => 'Jimillar watanni',
+            'total_weeks' => 'Jimillar makonni',
+            'total_days' => 'Jimillar kwanaki',
+            'total_hours' => 'Jimillar awanni',
+            'next_age' => 'Shekaru a ranar haihuwa ta gaba',
+            'date_required' => 'Shigar da ranakun biyu',
+            'birth_after' => 'Dole ranar haihuwa ta kasance kafin ɗayan ranar',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Na\'urar Lissafin BMI',
+        'title' => 'Na\'urar Lissafin BMI - Ma\'aunin Nauyin Jiki a kg ko lb',
+        'description' => 'Lissafa ma\'aunin nauyin jikinka (BMI) daga tsayi da nauyi, ka ga rukuninsa, ka kuma gano matsakaicin nauyi mai kyau ga tsayinka.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin BMI?',
+                'answer' => 'BMI shi ne nauyinka a kilogram da aka raba da murabba\'in tsayinka a mita. Idan kana da 65 kg da 1.70 m, sakamakon shi ne 65 ÷ (1.70 × 1.70) = 22.5.',
+            ],
+            [
+                'question' => 'Wane rukuni zan zaɓa?',
+                'answer' => 'Ana amfani da rukunan WHO a duniya. Na Asia-Pacific suna fara kiba fiye da kima daga 23 da kuma kiba mai tsanani daga 25, saboda haɗarin lafiya yana bayyana a ƙaramin BMI a cikin al\'ummomin Asiya da yawa.',
+            ],
+            [
+                'question' => 'Shin BMI daidai ne ga kowa?',
+                'answer' => 'A\'a. Ba ya bambance tsoka da kitse, don haka yana iya ruda \'yan wasa da tsofaffi. Ba na mata masu juna biyu ba ne, kuma yara suna buƙatar jadawali bisa shekarunsu da jinsinsu. Likita zai iya tantance lafiyarka yadda ya kamata.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Tsayi (cm)',
+            'weight_kg' => 'Nauyi (kg)',
+            'height_ft' => 'Tsayi (ƙafa)',
+            'height_in' => 'Tsayi (inci)',
+            'weight_lb' => 'Nauyi (fam)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Matsakaicin nauyi mai kyau',
+            'for_your_height' => 'ga tsayinka',
+            'underweight' => 'Rashin nauyi',
+            'healthy' => 'Nauyi mai kyau',
+            'overweight' => 'Kiba fiye da kima',
+            'obese' => 'Kiba mai tsanani',
+            'size_required' => 'Shigar da tsayinka da nauyinka',
+            'height_unlikely' => 'Duba tsayin. Ya kamata ya kasance tsakanin 50 da 300 cm',
+            'note' => 'Na manya kawai. BMI hanyar tantancewa ce kawai, ba ganewar cuta ba.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Na\'urar Yanke Hoto',
+        'title' => 'Yanke Hotuna a Intanet - Na\'urar Yanke Hoto Kyauta',
+        'description' => 'Yanke hoton JPG, PNG ko WebP ta hanyar jan akwati, da ma\'auni tsayayyu kamar murabba\'i, 16:9 da 4:5 ko ainihin girma a pixels. Yana aiki a cikin browser ɗinka.',
+        'faq' => [
+            [
+                'question' => 'Yaya zan yanke zuwa ainihin girma?',
+                'answer' => 'Rubuta faɗi da tsayi a pixels, sannan ja akwatin zuwa ɓangaren da kake son ajiyewa.',
+            ],
+            [
+                'question' => 'Shin yanke hoto yana rage inganci?',
+                'answer' => 'Ɓangaren da ka ajiye ba a canza masa girma. PNG yana kasancewa ba tare da asarar inganci ba, yayin da ake sake adana JPG ko WebP da inganci mai girma.',
+            ],
+            [
+                'question' => 'Ana ɗora hotona zuwa intanet?',
+                'answer' => 'A\'a. Ana yanke hoton a cikin browser ɗinka kuma bai taɓa barin na\'urarka ba.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Wurin yankewa: ja shi ko yi amfani da maɓallan kibiya don motsa shi',
+            'unsupported' => 'Browser ɗinka ba zai iya buɗe wannan hoton ba. Gwada fayil na PNG, JPG, GIF ko WebP',
+            'original_size' => 'ya kasance :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Mai Samar da Kalmar Sirri',
+        'title' => 'Mai Samar da Kalmar Sirri Mai Ƙarfi - Bazuwar kuma Amintacce',
+        'description' => 'Samar da kalmomin sirri masu ƙarfi na bazuwar. Zaɓi tsayi da ko za a yi amfani da manyan haruffa, ƙananan haruffa, lambobi da alamomi. Ana ƙirƙira su a cikin browser ɗinka.',
+        'faq' => [
+            [
+                'question' => 'Tsawon kalmar sirri nawa ya kamata ya kai?',
+                'answer' => 'Yi amfani da haruffa 12 aƙalla, kuma 16 ko fiye don asusu masu muhimmanci. Ƙarin tsayi yana ƙara ƙarfi fiye da ƙarin alamomi.',
+            ],
+            [
+                'question' => 'Shin waɗannan kalmomin sirri suna da aminci?',
+                'answer' => 'Eh. Suna fitowa daga mai samar da bazuwar na cryptographic na browser ɗinka kuma ba a taɓa aika su ko adana su ba. Ajiye wadda kake amfani da ita a cikin manajan kalmomin sirri.',
+            ],
+            [
+                'question' => 'Menene haruffa masu kama da juna?',
+                'answer' => 'Haruffa da ake iya ruɗawa: I, l da 1, da kuma O, o da 0. Cire su idan wani zai karanta ko ya rubuta kalmar sirri da hannu.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Kunna aƙalla nau\'in haruffa ɗaya',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Mai Samar da Lorem Ipsum',
+        'title' => 'Mai Samar da Lorem Ipsum - Rubutun Wucin Gadi',
+        'description' => 'Samar da rubutun wucin gadi na lorem ipsum ta sakin layi, jimloli ko kalmomi, a matsayin rubutu na kai-tsaye ko tare da alamomin sakin layi na HTML.',
+        'faq' => [
+            [
+                'question' => 'Menene lorem ipsum?',
+                'answer' => 'Latin ne da aka cakuɗa ana amfani da shi wajen cike tsari kafin ainihin rubutu ya shirya. An ɗauko shi daga wani aikin Cicero na shekara ta 45 kafin haihuwar Annabi Isa.',
+            ],
+            [
+                'question' => 'Me yasa ba za a yi amfani da ainihin rubutu ba?',
+                'answer' => 'Rubutu mai iya karantuwa yana jawo hankali ga ma\'anarsa. Rubutun wucin gadi yana bai wa mutane damar tantance tsari, nau\'in rubutu da tazara.',
+            ],
+            [
+                'question' => 'Zan iya samunsa a matsayin HTML?',
+                'answer' => 'Eh. Kunna zaɓin alamomin HTML don naɗe kowane sakin layi da alamomin <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Mai Duba Bambancin Rubutu',
+        'title' => 'Bambancin Rubutu - Kwatanta Rubutu Biyu a Intanet',
+        'description' => 'Kwatanta rubutu biyu ka ga abin da aka ƙara, aka cire ko aka canza, layi-layi da kalma-kalma. Rubutunka yana nan a cikin browser ɗinka.',
+        'faq' => [
+            [
+                'question' => 'Menene ma\'anar launukan?',
+                'answer' => 'Layuka ja suna cikin ainihin rubutu kaɗai, layuka kore kuma suna cikin rubutun da aka canza kaɗai. Kalmomin da suka bambanta a cikin layi ana haskaka su sosai.',
+            ],
+            [
+                'question' => 'Zan iya share sarari ko manyan haruffa daga lissafi?',
+                'answer' => 'Eh. Kunna Yi watsi da sarari ko Yi watsi da girman harafi, layukan da suka bambanta ta wannan hanyar kaɗai za a ɗauke su iri ɗaya.',
+            ],
+            [
+                'question' => 'Me Kwafi yake ba ni?',
+                'answer' => 'Unified diff, tsarin da Git da kayan aikin patch ke amfani da shi, tare da − don layukan da aka cire da + don waɗanda aka ƙara.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Liƙa sigar farko a nan',
+            'placeholder_changed' => 'Liƙa sigar ta biyu a nan',
+            'empty' => 'Liƙa nau\'o\'i biyu na rubutu don ganin bambance-bambancen.',
+            'identical' => 'Rubutun iri ɗaya ne',
+            'added' => 'Layukan da aka ƙara: :count',
+            'removed' => 'Layukan da aka cire: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Na\'urar Gwajin Regex',
+        'title' => 'Na\'urar Gwajin Regex - Gwada Regular Expressions a Intanet',
+        'description' => 'Gwada regular expression a kan rubutunka. Duba kowane daidaito (match) da aka haskaka tare da matsayinsa da groups ɗinsa, sannan ka duba samfurin maye gurbi.',
+        'faq' => [
+            [
+                'question' => 'Wane salon regex yake amfani da shi?',
+                'answer' => 'JavaScript, kamar yadda browser ɗinka yake gudanar da shi. Mafi yawan patterns suna aiki iri ɗaya a PHP, Python da Java, amma wasu siffofi sun bambanta, kamar lookbehind da named groups.',
+            ],
+            [
+                'question' => 'Yaya zan yi amfani da groups a cikin maye gurbi?',
+                'answer' => 'Rubuta $1 don group na farko, $2 don na biyu, $<name> don named group, da $& don daidaiton gaba ɗaya.',
+            ],
+            [
+                'question' => 'Me ya sa yake cewa pattern ɗina yana ɗaukar lokaci mai tsawo?',
+                'answer' => 'Maimaitawa a cikin juna kamar (a+)+ na iya sa injin ya gwada haɗuwa masu yawa ƙwarai. Gwajin yana tsayawa bayan daƙiƙa 2 don kada shafin ya daskare.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'misali (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Manna rubutun da za a bincika',
+            'placeholder_replacement' => 'misali $1',
+            'hint_pattern' => 'Ba tare da slashes a kewaye da shi ba. Saita flags ɗin a sama.',
+            'hint_replacement' => 'Na zaɓi. Cika shi don ganin rubutun bayan maye gurbi.',
+            'empty' => 'Shigar da pattern don ganin daidaitattun sakamakonsa.',
+            'match_count' => 'Daidaito: :count',
+            'replaced' => 'Bayan maye gurbi',
+            'too_slow' => 'Wannan pattern yana ɗaukar lokaci mai tsawo. Sauƙaƙa shi, misali ta cire maimaitawa a cikin juna.',
+        ],
+    ],
 ];

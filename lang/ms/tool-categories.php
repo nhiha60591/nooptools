@@ -55,4 +55,9 @@ return [
         'name' => 'Alat muzik',
         'description' => 'Belajar piano: main dalam talian, cari kord dan skala, latih membaca not dan jaga tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Kalkulator harian',
+        'description' => 'Kira peratusan, diskaun, umur tepat dan indeks jisim badan (BMI).',
+    ],
 ];

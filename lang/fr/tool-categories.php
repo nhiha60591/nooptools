@@ -55,4 +55,9 @@ return [
         'name' => 'Outils de musique',
         'description' => 'Apprenez le piano : jouez en ligne, trouvez des accords et des gammes, entraînez-vous à lire les notes et gardez le tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Calculatrices du quotidien',
+        'description' => 'Calculez des pourcentages, des remises, des âges exacts et l\'indice de masse corporelle (IMC).',
+    ],
 ];

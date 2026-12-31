@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Klick',
 
+    'aspect' => 'Förhållande',
+
+    'crop_x' => 'Vänster (px)',
+
+    'crop_y' => 'Överkant (px)',
+
+    'length' => 'Längd',
+
+    'include_uppercase' => 'Versaler (A–Z)',
+
+    'include_lowercase' => 'Gemener (a–z)',
+
+    'include_numbers' => 'Siffror (0–9)',
+
+    'include_symbols' => 'Symboler (!@#)',
+
+    'exclude_similar' => 'Inga förväxlingsbara tecken (l, 1, O, 0)',
+
+    'lorem_unit' => 'Generera',
+
+    'start_with_lorem' => 'Börja med "Lorem ipsum"',
+
+    'html_tags' => 'HTML-taggar',
+
+    'original' => 'Originaltext',
+
+    'changed' => 'Ändrad text',
+
+    'ignore_case' => 'Ignorera skiftläge',
+
+    'ignore_whitespace' => 'Ignorera blanksteg',
+
+    'pattern' => 'Reguljärt uttryck',
+
+    'test_text' => 'Testtext',
+
+    'replacement' => 'Ersätt med',
+
+    'flag_g' => 'Alla träffar (g)',
+
+    'flag_i' => 'Ignorera skiftläge (i)',
+
+    'flag_m' => 'Flera rader (m)',
+
+    'flag_s' => 'Punkt matchar radbrytningar (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Enheter',
+
+    'bmi_standard' => 'Kategorier',
+
     'choices' => [
         'ai' => 'AI (foton)',
         'solid' => 'Enfärgad bakgrund (logotyper)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 per slag',
         'triplets' => '3 per slag (triol)',
         'sixteenth_notes' => '4 per slag',
+        'percent_of' => 'Procent av ett tal',
+        'what_percent' => 'Hur många procent ett tal är av ett annat',
+        'percent_change' => 'Procentuell förändring',
+        'add_percent' => 'Lägg till en procentsats',
+        'subtract_percent' => 'Dra av en procentsats (rabatt)',
+        'metric' => 'Metriskt (cm, kg)',
+        'imperial' => 'Brittiskt/amerikanskt (ft, lb)',
+        'who' => 'WHO (internationell)',
+        'asia_pacific' => 'Asien och Stillahavsregionen',
+        'free' => 'Fri',
+        'paragraphs' => 'Stycken',
+        'sentences' => 'Meningar',
+        'words' => 'Ord',
     ],
 ];

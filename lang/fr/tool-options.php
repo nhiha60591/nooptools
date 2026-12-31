@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Clics',
 
+    'aspect' => 'Ratio',
+
+    'crop_x' => 'Gauche (px)',
+
+    'crop_y' => 'Haut (px)',
+
+    'length' => 'Longueur',
+
+    'include_uppercase' => 'Majuscules (A–Z)',
+
+    'include_lowercase' => 'Minuscules (a–z)',
+
+    'include_numbers' => 'Chiffres (0–9)',
+
+    'include_symbols' => 'Symboles (!@#)',
+
+    'exclude_similar' => 'Sans caractères ambigus (l, 1, O, 0)',
+
+    'lorem_unit' => 'Générer',
+
+    'start_with_lorem' => 'Commencer par « Lorem ipsum »',
+
+    'html_tags' => 'Balises HTML',
+
+    'original' => 'Texte original',
+
+    'changed' => 'Texte modifié',
+
+    'ignore_case' => 'Ignorer la casse',
+
+    'ignore_whitespace' => 'Ignorer les espaces',
+
+    'pattern' => 'Expression régulière',
+
+    'test_text' => 'Texte de test',
+
+    'replacement' => 'Remplacer par',
+
+    'flag_g' => 'Toutes les correspondances (g)',
+
+    'flag_i' => 'Ignorer la casse (i)',
+
+    'flag_m' => 'Multiligne (m)',
+
+    'flag_s' => 'Le point correspond aux sauts de ligne (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Unités',
+
+    'bmi_standard' => 'Catégories',
+
     'choices' => [
         'ai' => 'IA (photos)',
         'solid' => 'Fond uni (logos)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 par temps',
         'triplets' => '3 par temps (triolets)',
         'sixteenth_notes' => '4 par temps',
+        'percent_of' => 'Pourcentage d\'un nombre',
+        'what_percent' => 'Quel pourcentage un nombre représente par rapport à un autre',
+        'percent_change' => 'Variation en pourcentage',
+        'add_percent' => 'Ajouter un pourcentage',
+        'subtract_percent' => 'Retirer un pourcentage (remise)',
+        'metric' => 'Métrique (cm, kg)',
+        'imperial' => 'Impérial (ft, lb)',
+        'who' => 'OMS (international)',
+        'asia_pacific' => 'Asie-Pacifique',
+        'free' => 'Libre',
+        'paragraphs' => 'Paragraphes',
+        'sentences' => 'Phrases',
+        'words' => 'Mots',
     ],
 ];

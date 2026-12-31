@@ -55,4 +55,9 @@ return [
         'name' => 'Mga tool sa musika',
         'description' => 'Matutong tumugtog ng piano: tumugtog online, maghanap ng mga chord at scale, magsanay magbasa ng nota, at panatilihin ang tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Mga pang-araw-araw na calculator',
+        'description' => 'Kalkulahin ang porsyento, diskwento, eksaktong edad, at body mass index.',
+    ],
 ];

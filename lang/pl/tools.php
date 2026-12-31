@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Wystukaj tempo',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Kalkulator procentów',
+        'title' => 'Kalkulator procentów - procent z liczby, podwyżka i rabat',
+        'description' => 'Oblicz procent z liczby, jakim procentem jednej liczby jest druga, zmianę procentową albo cenę po rabacie lub podwyżce.',
+        'faq' => [
+            [
+                'question' => 'Jak obliczyć procent z liczby?',
+                'answer' => 'Pomnóż liczbę przez procent i podziel przez 100. 20% ze 150 to 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => 'Jak obliczyć procentowy wzrost?',
+                'answer' => 'Odejmij starą liczbę od nowej, podziel przez starą liczbę i pomnóż przez 100. Od 80 do 100 to (100 − 80) ÷ 80 × 100 = 25%.',
+            ],
+            [
+                'question' => 'Dlaczego po podwyżce o 20% i obniżce o 20% nie wracam do punktu wyjścia?',
+                'answer' => 'Każdy procent liczy się od innej liczby. 100 plus 20% to 120, a 20% ze 120 to 24, więc kończysz na 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Procent',
+            'number' => 'Liczba',
+            'part' => 'Część',
+            'whole' => 'Całość',
+            'from_value' => 'Stara liczba',
+            'to_value' => 'Nowa liczba',
+        ],
+        'labels' => [
+            'result' => 'Wynik',
+            'remaining' => 'Reszta',
+            'increase' => 'Wzrost',
+            'decrease' => 'Spadek',
+            'difference' => 'Różnica',
+            'added' => 'Dodano',
+            'saved' => 'Odjęto',
+            'percent' => 'Procent',
+            'number' => 'Liczba',
+            'part' => 'Część',
+            'whole' => 'Całość',
+            'from_value' => 'Stara liczba',
+            'to_value' => 'Nowa liczba',
+            'formula' => 'Wzór',
+            'whole_required' => 'Całość nie może być równa 0',
+            'from_required' => 'Stara liczba nie może być równa 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Kalkulator wieku',
+        'title' => 'Kalkulator wieku - dokładny wiek w latach, miesiącach i dniach',
+        'description' => 'Sprawdź swój dokładny wiek w latach, miesiącach i dniach na podstawie daty urodzenia, a także łączną liczbę przeżytych dni i czas do najbliższych urodzin.',
+        'faq' => [
+            [
+                'question' => 'Jak jest obliczany wiek?',
+                'answer' => 'Kalkulator liczy pełne lata od daty urodzenia, potem pełne miesiące, a na końcu pozostałe dni. Uwzględnia lata przestępne i różną długość miesięcy.',
+            ],
+            [
+                'question' => 'Czy mogę sprawdzić swój wiek w innym dniu?',
+                'answer' => 'Tak. Zmień drugą datę na dowolny dzień po dacie urodzenia, w przeszłości lub w przyszłości.',
+            ],
+            [
+                'question' => 'Co jeśli urodziłem się 29 lutego?',
+                'answer' => 'W latach bez 29 lutego kalkulator uznaje za dzień urodzin 28 lutego.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Data urodzenia',
+            'on_date' => 'Wiek w dniu',
+        ],
+        'labels' => [
+            'age' => 'Wiek',
+            'next_birthday' => 'Czas do następnych urodzin',
+            'born_on' => 'Data urodzenia',
+            'total_months' => 'Łącznie miesięcy',
+            'total_weeks' => 'Łącznie tygodni',
+            'total_days' => 'Łącznie dni',
+            'total_hours' => 'Łącznie godzin',
+            'next_age' => 'Wiek w dniu następnych urodzin',
+            'date_required' => 'Wpisz obie daty',
+            'birth_after' => 'Data urodzenia musi być wcześniejsza niż druga data',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Kalkulator BMI',
+        'title' => 'Kalkulator BMI - wskaźnik masy ciała w kg lub funtach',
+        'description' => 'Oblicz swój wskaźnik masy ciała (BMI) na podstawie wzrostu i wagi, sprawdź jego kategorię i zobacz zakres prawidłowej masy ciała dla swojego wzrostu.',
+        'faq' => [
+            [
+                'question' => 'Jak oblicza się BMI?',
+                'answer' => 'BMI to Twoja waga w kilogramach podzielona przez kwadrat wzrostu w metrach. Przy wadze 65 kg i wzroście 1,70 m wynosi ono 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => 'Którą klasyfikację wybrać?',
+                'answer' => 'Klasyfikacja WHO jest stosowana na całym świecie. W klasyfikacji azjatycko-pacyficznej nadwaga zaczyna się od 23, a otyłość od 25, ponieważ w wielu populacjach azjatyckich zagrożenia dla zdrowia pojawiają się przy niższym BMI.',
+            ],
+            [
+                'question' => 'Czy BMI jest dokładne dla każdego?',
+                'answer' => 'Nie. BMI nie odróżnia mięśni od tkanki tłuszczowej, więc może wprowadzać w błąd w przypadku sportowców i osób starszych. Nie jest przeznaczone dla kobiet w ciąży, a dzieci wymagają siatek centylowych dla wieku i płci. Stan zdrowia najlepiej oceni lekarz.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Wzrost (cm)',
+            'weight_kg' => 'Waga (kg)',
+            'height_ft' => 'Wzrost (stopy)',
+            'height_in' => 'Wzrost (cale)',
+            'weight_lb' => 'Waga (funty)',
+        ],
+        'labels' => [
+            'bmi' => 'BMI',
+            'healthy_weight' => 'Zakres prawidłowej masy ciała',
+            'for_your_height' => 'dla Twojego wzrostu',
+            'underweight' => 'Niedowaga',
+            'healthy' => 'Prawidłowa masa ciała',
+            'overweight' => 'Nadwaga',
+            'obese' => 'Otyłość',
+            'size_required' => 'Wpisz swój wzrost i wagę',
+            'height_unlikely' => 'Sprawdź wzrost. Powinien mieścić się między 50 a 300 cm',
+            'note' => 'Tylko dla dorosłych. BMI to miara przesiewowa, a nie diagnoza.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Przycinanie obrazów',
+        'title' => 'Przycinanie zdjęć online - darmowe narzędzie do kadrowania',
+        'description' => 'Przytnij obraz JPG, PNG lub WebP, przeciągając ramkę, ze stałymi proporcjami, takimi jak kwadrat, 16:9 i 4:5, lub z dokładnym rozmiarem w pikselach. Działa w przeglądarce.',
+        'faq' => [
+            [
+                'question' => 'Jak przyciąć obraz do dokładnego rozmiaru?',
+                'answer' => 'Wpisz szerokość i wysokość w pikselach, a następnie przeciągnij ramkę na część, którą chcesz zachować.',
+            ],
+            [
+                'question' => 'Czy przycinanie obniża jakość?',
+                'answer' => 'Zachowana część nie jest skalowana. Plik PNG pozostaje bezstratny, a JPG lub WebP jest zapisywany ponownie w wysokiej jakości.',
+            ],
+            [
+                'question' => 'Czy mój obraz jest przesyłany?',
+                'answer' => 'Nie. Obraz jest przycinany w Twojej przeglądarce i nigdy nie opuszcza Twojego urządzenia.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Obszar kadrowania: przeciągnij go lub przesuń strzałkami',
+            'unsupported' => 'Twoja przeglądarka nie może otworzyć tego obrazu. Spróbuj użyć pliku PNG, JPG, GIF lub WebP',
+            'original_size' => 'było :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generator haseł',
+        'title' => 'Generator silnych haseł - losowe i bezpieczne',
+        'description' => 'Generuj silne, losowe hasła. Wybierz długość oraz to, czy użyć wielkich i małych liter, cyfr i symboli. Tworzone w Twojej przeglądarce.',
+        'faq' => [
+            [
+                'question' => 'Jak długie powinno być hasło?',
+                'answer' => 'Użyj co najmniej 12 znaków, a do ważnych kont 16 lub więcej. Większa długość zwiększa siłę hasła bardziej niż dodatkowe symbole.',
+            ],
+            [
+                'question' => 'Czy te hasła są bezpieczne?',
+                'answer' => 'Tak. Pochodzą z kryptograficznego generatora liczb losowych w Twojej przeglądarce i nigdy nie są wysyłane ani zapisywane. Zapisz używane hasło w menedżerze haseł.',
+            ],
+            [
+                'question' => 'Czym są podobne znaki?',
+                'answer' => 'Znaki, które łatwo pomylić: I, l i 1 oraz O, o i 0. Pomiń je, jeśli ktoś będzie musiał odczytać lub wpisać hasło ręcznie.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Włącz co najmniej jeden rodzaj znaków',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generator Lorem Ipsum',
+        'title' => 'Generator Lorem Ipsum - tekst zastępczy',
+        'description' => 'Generuj tekst zastępczy lorem ipsum w akapitach, zdaniach lub słowach, jako zwykły tekst lub ze znacznikami akapitu HTML.',
+        'faq' => [
+            [
+                'question' => 'Czym jest lorem ipsum?',
+                'answer' => 'Pomieszana łacina używana do wypełnienia układu strony, zanim będzie gotowy właściwy tekst. Opiera się na dziele Cycerona z 45 r. p.n.e.',
+            ],
+            [
+                'question' => 'Dlaczego nie użyć prawdziwego tekstu?',
+                'answer' => 'Czytelny tekst przyciąga uwagę swoją treścią. Tekst zastępczy pozwala ocenić układ, czcionki i odstępy.',
+            ],
+            [
+                'question' => 'Czy mogę dostać go w HTML?',
+                'answer' => 'Tak. Włącz opcję znaczników HTML, aby otoczyć każdy akapit znacznikami <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Porównywarka tekstów',
+        'title' => 'Porównywanie tekstów - porównaj dwa teksty online',
+        'description' => 'Porównaj dwa teksty i zobacz, co zostało dodane, usunięte lub zmienione, linia po linii i słowo po słowie. Twój tekst pozostaje w Twojej przeglądarce.',
+        'faq' => [
+            [
+                'question' => 'Co oznaczają kolory?',
+                'answer' => 'Czerwone linie występują tylko w tekście oryginalnym, a zielone tylko w tekście zmienionym. Słowa różniące się wewnątrz linii są podświetlone mocniej.',
+            ],
+            [
+                'question' => 'Czy mogę zignorować spacje lub wielkie litery?',
+                'answer' => 'Tak. Włącz opcję Ignoruj spacje lub Ignoruj wielkość liter, a linie różniące się tylko w ten sposób będą traktowane jako takie same.',
+            ],
+            [
+                'question' => 'Co daje przycisk Kopiuj?',
+                'answer' => 'Diff w formacie unified, używany przez Git i narzędzia do łatek, z − dla usuniętych linii i + dla dodanych.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Wklej tutaj pierwszą wersję',
+            'placeholder_changed' => 'Wklej tutaj drugą wersję',
+            'empty' => 'Wklej dwie wersje tekstu, aby zobaczyć różnice.',
+            'identical' => 'Teksty są takie same',
+            'added' => 'Dodane wiersze: :count',
+            'removed' => 'Usunięte wiersze: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Tester regex',
+        'title' => 'Tester regex - testuj wyrażenia regularne online',
+        'description' => 'Przetestuj wyrażenie regularne na swoim tekście. Zobacz wszystkie dopasowania podświetlone wraz z pozycją i grupami oraz podgląd zamiany.',
+        'faq' => [
+            [
+                'question' => 'Jakiej składni regex używa to narzędzie?',
+                'answer' => 'Składni JavaScript, uruchamianej przez Twoją przeglądarkę. Większość wzorców działa tak samo w PHP, Pythonie i Javie, ale niektóre funkcje się różnią, na przykład lookbehind i grupy nazwane.',
+            ],
+            [
+                'question' => 'Jak użyć grup w zamianie?',
+                'answer' => 'Wpisz $1 dla pierwszej grupy, $2 dla drugiej, $<name> dla grupy nazwanej i $& dla całego dopasowania.',
+            ],
+            [
+                'question' => 'Dlaczego pojawia się informacja, że wzorzec trwa zbyt długo?',
+                'answer' => 'Zagnieżdżone powtórzenia, takie jak (a+)+, mogą sprawić, że silnik będzie sprawdzał ogromną liczbę kombinacji. Test zatrzymuje się po 2 sekundach, aby strona się nie zawiesiła.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'np. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Wklej tekst do przeszukania',
+            'placeholder_replacement' => 'np. $1',
+            'hint_pattern' => 'Bez ukośników wokół wzorca. Flagi ustaw powyżej.',
+            'hint_replacement' => 'Opcjonalnie. Wypełnij, aby zobaczyć tekst po zamianie.',
+            'empty' => 'Wpisz wzorzec, aby zobaczyć jego dopasowania.',
+            'match_count' => 'Dopasowania: :count',
+            'replaced' => 'Po zamianie',
+            'too_slow' => 'Ten wzorzec trwa zbyt długo. Uprość go, na przykład usuwając zagnieżdżone powtórzenia.',
+        ],
+    ],
 ];

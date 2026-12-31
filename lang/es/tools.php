@@ -2262,4 +2262,252 @@ return [
             'tap' => 'Marcar tempo con toques',
         ],
     ],
+
+    'percentage-calculator' => [
+        'name' => 'Calculadora de porcentajes',
+        'title' => 'Calculadora de porcentajes - Porcentaje de un número, aumento y descuento',
+        'description' => 'Calcula el porcentaje de un número, qué porcentaje es un número de otro, una variación porcentual o el precio tras un descuento o un aumento.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula el porcentaje de un número?',
+                'answer' => 'Multiplica el número por el porcentaje y divide entre 100. El 20 % de 150 es 150 × 20 ÷ 100 = 30.',
+            ],
+            [
+                'question' => '¿Cómo se calcula un aumento porcentual?',
+                'answer' => 'Resta el número antiguo al nuevo, divide entre el número antiguo y multiplica por 100. De 80 a 100 es (100 − 80) ÷ 80 × 100 = 25 %.',
+            ],
+            [
+                'question' => '¿Por qué un aumento del 20 % seguido de una disminución del 20 % no vuelve al valor inicial?',
+                'answer' => 'Cada porcentaje se calcula sobre un número distinto. 100 más el 20 % es 120, y el 20 % de 120 es 24, así que terminas en 96.',
+            ],
+        ],
+        'fields' => [
+            'percent' => 'Porcentaje',
+            'number' => 'Número',
+            'part' => 'Parte',
+            'whole' => 'Total',
+            'from_value' => 'Número anterior',
+            'to_value' => 'Número nuevo',
+        ],
+        'labels' => [
+            'result' => 'Resultado',
+            'remaining' => 'Resto',
+            'increase' => 'Aumento',
+            'decrease' => 'Disminución',
+            'difference' => 'Diferencia',
+            'added' => 'Añadido',
+            'saved' => 'Descontado',
+            'percent' => 'Porcentaje',
+            'number' => 'Número',
+            'part' => 'Parte',
+            'whole' => 'Total',
+            'from_value' => 'Número anterior',
+            'to_value' => 'Número nuevo',
+            'formula' => 'Fórmula',
+            'whole_required' => 'El total no puede ser 0',
+            'from_required' => 'El número anterior no puede ser 0',
+        ],
+    ],
+
+    'age-calculator' => [
+        'name' => 'Calculadora de edad',
+        'title' => 'Calculadora de edad - Edad exacta en años, meses y días',
+        'description' => 'Calcula tu edad exacta en años, meses y días a partir de tu fecha de nacimiento, además del total de días vividos y el tiempo que falta para tu próximo cumpleaños.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula la edad?',
+                'answer' => 'Cuenta los años completos desde la fecha de nacimiento, después los meses completos y por último los días sobrantes. Se tienen en cuenta los años bisiestos y la distinta duración de los meses.',
+            ],
+            [
+                'question' => '¿Puedo calcular mi edad en otra fecha?',
+                'answer' => 'Sí. Cambia la segunda fecha por cualquier día posterior a la fecha de nacimiento, ya sea pasado o futuro.',
+            ],
+            [
+                'question' => '¿Y si nací el 29 de febrero?',
+                'answer' => 'En los años sin 29 de febrero, esta calculadora cuenta tu cumpleaños el 28 de febrero.',
+            ],
+        ],
+        'fields' => [
+            'birth_date' => 'Fecha de nacimiento',
+            'on_date' => 'Edad en esta fecha',
+        ],
+        'labels' => [
+            'age' => 'Edad',
+            'next_birthday' => 'Tiempo hasta el próximo cumpleaños',
+            'born_on' => 'Nacido el',
+            'total_months' => 'Total de meses',
+            'total_weeks' => 'Total de semanas',
+            'total_days' => 'Total de días',
+            'total_hours' => 'Total de horas',
+            'next_age' => 'Edad en el próximo cumpleaños',
+            'date_required' => 'Introduce ambas fechas',
+            'birth_after' => 'La fecha de nacimiento debe ser anterior a la otra fecha',
+        ],
+    ],
+
+    'bmi-calculator' => [
+        'name' => 'Calculadora de IMC',
+        'title' => 'Calculadora de IMC - Índice de masa corporal en kg o lb',
+        'description' => 'Calcula tu índice de masa corporal (IMC) a partir de la altura y el peso, consulta su categoría y descubre el rango de peso saludable para tu altura.',
+        'faq' => [
+            [
+                'question' => '¿Cómo se calcula el IMC?',
+                'answer' => 'El IMC es tu peso en kilogramos dividido entre el cuadrado de tu altura en metros. Con 65 kg y 1,70 m es 65 ÷ (1,70 × 1,70) = 22,5.',
+            ],
+            [
+                'question' => '¿Qué categorías debo elegir?',
+                'answer' => 'Las categorías de la OMS se usan a nivel internacional. Las de Asia-Pacífico fijan el sobrepeso desde 23 y la obesidad desde 25, porque en muchas poblaciones asiáticas los riesgos para la salud aparecen con un IMC más bajo.',
+            ],
+            [
+                'question' => '¿Es el IMC preciso para todo el mundo?',
+                'answer' => 'No. No distingue el músculo de la grasa, por lo que puede inducir a error en deportistas y personas mayores. No está pensado para el embarazo, y los niños necesitan tablas según su edad y sexo. Un médico puede evaluar tu salud correctamente.',
+            ],
+        ],
+        'fields' => [
+            'height_cm' => 'Altura (cm)',
+            'weight_kg' => 'Peso (kg)',
+            'height_ft' => 'Altura (pies)',
+            'height_in' => 'Altura (pulgadas)',
+            'weight_lb' => 'Peso (libras)',
+        ],
+        'labels' => [
+            'bmi' => 'IMC',
+            'healthy_weight' => 'Rango de peso saludable',
+            'for_your_height' => 'para tu altura',
+            'underweight' => 'Bajo peso',
+            'healthy' => 'Peso saludable',
+            'overweight' => 'Sobrepeso',
+            'obese' => 'Obesidad',
+            'size_required' => 'Introduce tu altura y tu peso',
+            'height_unlikely' => 'Revisa la altura. Debe estar entre 50 y 300 cm',
+            'note' => 'Solo para adultos. El IMC es una medida de cribado, no un diagnóstico.',
+        ],
+    ],
+
+    'image-cropper' => [
+        'name' => 'Recortador de imágenes',
+        'title' => 'Recortar imágenes online - Recortador de fotos gratis',
+        'description' => 'Recorta una imagen JPG, PNG o WebP arrastrando un cuadro, con proporciones fijas como cuadrado, 16:9 y 4:5 o un tamaño exacto en píxeles. Funciona en tu navegador.',
+        'faq' => [
+            [
+                'question' => '¿Cómo recorto a un tamaño exacto?',
+                'answer' => 'Escribe el ancho y el alto en píxeles y arrastra el recuadro hasta la parte que quieras conservar.',
+            ],
+            [
+                'question' => '¿Recortar reduce la calidad?',
+                'answer' => 'La parte que conservas no se redimensiona. Un PNG se mantiene sin pérdida, mientras que un JPG o WebP se vuelve a guardar con alta calidad.',
+            ],
+            [
+                'question' => '¿Se sube mi imagen?',
+                'answer' => 'No. La imagen se recorta en tu navegador y nunca sale de tu dispositivo.',
+            ],
+        ],
+        'labels' => [
+            'crop_area' => 'Área de recorte: arrástrala o usa las teclas de flecha para moverla',
+            'unsupported' => 'Tu navegador no puede abrir esta imagen. Prueba con un archivo PNG, JPG, GIF o WebP',
+            'original_size' => 'era :size',
+        ],
+    ],
+
+    'password-generator' => [
+        'name' => 'Generador de contraseñas',
+        'title' => 'Generador de contraseñas seguras - Aleatorias y seguras',
+        'description' => 'Genera contraseñas aleatorias seguras. Elige la longitud y si quieres usar mayúsculas, minúsculas, números y símbolos. Se crean en tu navegador.',
+        'faq' => [
+            [
+                'question' => '¿Qué longitud debe tener una contraseña?',
+                'answer' => 'Usa al menos 12 caracteres, y 16 o más para cuentas importantes. Una mayor longitud aporta más seguridad que más símbolos.',
+            ],
+            [
+                'question' => '¿Son seguras estas contraseñas?',
+                'answer' => 'Sí. Proceden del generador aleatorio criptográfico de tu navegador y nunca se envían ni se almacenan. Guarda la que uses en un gestor de contraseñas.',
+            ],
+            [
+                'question' => '¿Qué son los caracteres parecidos?',
+                'answer' => 'Caracteres que se confunden fácilmente: I, l y 1, y O, o y 0. Exclúyelos si alguien tiene que leer o escribir la contraseña a mano.',
+            ],
+        ],
+        'labels' => [
+            'choose_characters' => 'Activa al menos un tipo de carácter',
+        ],
+    ],
+
+    'lorem-ipsum-generator' => [
+        'name' => 'Generador de Lorem Ipsum',
+        'title' => 'Generador de Lorem Ipsum - Texto de relleno',
+        'description' => 'Genera texto de relleno lorem ipsum por párrafos, frases o palabras, como texto sin formato o con etiquetas HTML de párrafo.',
+        'faq' => [
+            [
+                'question' => '¿Qué es lorem ipsum?',
+                'answer' => 'Latín desordenado que se usa para rellenar un diseño antes de tener el texto real. Se basa en una obra de Cicerón del año 45 a. C.',
+            ],
+            [
+                'question' => '¿Por qué no usar texto real?',
+                'answer' => 'Un texto legible atrae la atención hacia su significado. El texto de relleno permite valorar el diseño, las fuentes y los espacios.',
+            ],
+            [
+                'question' => '¿Puedo obtenerlo en HTML?',
+                'answer' => 'Sí. Activa la opción de etiquetas HTML para envolver cada párrafo en etiquetas <p>.',
+            ],
+        ],
+    ],
+
+    'text-diff' => [
+        'name' => 'Comparador de textos',
+        'title' => 'Comparar textos - Diferencias entre dos textos en línea',
+        'description' => 'Compara dos textos y ve qué se ha añadido, eliminado o cambiado, línea por línea y palabra por palabra. Tu texto se queda en tu navegador.',
+        'faq' => [
+            [
+                'question' => '¿Qué significan los colores?',
+                'answer' => 'Las líneas rojas solo están en el texto original y las verdes solo en el texto modificado. Las palabras que difieren dentro de una línea se resaltan con más intensidad.',
+            ],
+            [
+                'question' => '¿Puedo ignorar los espacios o las mayúsculas?',
+                'answer' => 'Sí. Activa Ignorar espacios o Ignorar mayúsculas, y las líneas que solo difieran en eso se considerarán iguales.',
+            ],
+            [
+                'question' => '¿Qué obtengo al copiar?',
+                'answer' => 'Un diff unificado, el formato que usan Git y las herramientas de parches, con − para las líneas eliminadas y + para las añadidas.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_original' => 'Pega aquí la primera versión',
+            'placeholder_changed' => 'Pega aquí la segunda versión',
+            'empty' => 'Pega dos versiones de un texto para ver las diferencias.',
+            'identical' => 'Los textos son iguales',
+            'added' => 'Líneas añadidas: :count',
+            'removed' => 'Líneas eliminadas: :count',
+        ],
+    ],
+
+    'regex-tester' => [
+        'name' => 'Probador de regex',
+        'title' => 'Probador de regex - Prueba expresiones regulares en línea',
+        'description' => 'Prueba una expresión regular con tu texto. Consulta cada coincidencia resaltada con su posición y sus grupos, y previsualiza un reemplazo.',
+        'faq' => [
+            [
+                'question' => '¿Qué sintaxis de regex utiliza?',
+                'answer' => 'JavaScript, tal como la ejecuta tu navegador. La mayoría de los patrones funcionan igual en PHP, Python y Java, pero algunas características difieren, como el lookbehind y los grupos con nombre.',
+            ],
+            [
+                'question' => '¿Cómo uso los grupos en el reemplazo?',
+                'answer' => 'Escribe $1 para el primer grupo, $2 para el segundo, $<name> para un grupo con nombre y $& para toda la coincidencia.',
+            ],
+            [
+                'question' => '¿Por qué dice que mi patrón tarda demasiado?',
+                'answer' => 'Las repeticiones anidadas, como (a+)+, pueden obligar al motor a probar un número enorme de combinaciones. La prueba se detiene a los 2 segundos para que la página no se bloquee.',
+            ],
+        ],
+        'labels' => [
+            'placeholder_pattern' => 'p. ej. (\\w+)@(\\w+)\\.com',
+            'placeholder_test_text' => 'Pega el texto en el que buscar',
+            'placeholder_replacement' => 'p. ej. $1',
+            'hint_pattern' => 'Sin barras alrededor. Define los indicadores (flags) arriba.',
+            'hint_replacement' => 'Opcional. Rellénalo para ver el texto después de reemplazar.',
+            'empty' => 'Introduce un patrón para ver sus coincidencias.',
+            'match_count' => 'Coincidencias: :count',
+            'replaced' => 'Después de reemplazar',
+            'too_slow' => 'Este patrón tarda demasiado. Simplifícalo, por ejemplo eliminando las repeticiones anidadas.',
+        ],
+    ],
 ];

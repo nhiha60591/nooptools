@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'Κλικ',
 
+    'aspect' => 'Αναλογία',
+
+    'crop_x' => 'Αριστερά (px)',
+
+    'crop_y' => 'Πάνω (px)',
+
+    'length' => 'Μήκος',
+
+    'include_uppercase' => 'Κεφαλαία (A–Z)',
+
+    'include_lowercase' => 'Πεζά (a–z)',
+
+    'include_numbers' => 'Αριθμοί (0–9)',
+
+    'include_symbols' => 'Σύμβολα (!@#)',
+
+    'exclude_similar' => 'Χωρίς χαρακτήρες που μοιάζουν (l, 1, O, 0)',
+
+    'lorem_unit' => 'Δημιουργία',
+
+    'start_with_lorem' => 'Έναρξη με "Lorem ipsum"',
+
+    'html_tags' => 'Ετικέτες HTML',
+
+    'original' => 'Αρχικό κείμενο',
+
+    'changed' => 'Τροποποιημένο κείμενο',
+
+    'ignore_case' => 'Αγνόηση πεζών-κεφαλαίων',
+
+    'ignore_whitespace' => 'Αγνόηση κενών',
+
+    'pattern' => 'Κανονική έκφραση',
+
+    'test_text' => 'Κείμενο δοκιμής',
+
+    'replacement' => 'Αντικατάσταση με',
+
+    'flag_g' => 'Όλες οι αντιστοιχίες (g)',
+
+    'flag_i' => 'Αγνόηση πεζών-κεφαλαίων (i)',
+
+    'flag_m' => 'Πολλές γραμμές (m)',
+
+    'flag_s' => 'Η τελεία ταιριάζει με αλλαγές γραμμής (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'Μονάδες',
+
+    'bmi_standard' => 'Κατηγορίες',
+
     'choices' => [
         'ai' => 'AI (φωτογραφίες)',
         'solid' => 'Μονόχρωμο φόντο (λογότυπα)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => '2 ανά παλμό',
         'triplets' => '3 ανά παλμό (τρίπλες)',
         'sixteenth_notes' => '4 ανά παλμό',
+        'percent_of' => 'Ποσοστό ενός αριθμού',
+        'what_percent' => 'Τι ποσοστό είναι ένας αριθμός του άλλου',
+        'percent_change' => 'Ποσοστιαία μεταβολή',
+        'add_percent' => 'Προσθήκη ποσοστού',
+        'subtract_percent' => 'Αφαίρεση ποσοστού (έκπτωση)',
+        'metric' => 'Μετρικό (cm, kg)',
+        'imperial' => 'Αγγλοσαξονικό (ft, lb)',
+        'who' => 'ΠΟΥ (διεθνές)',
+        'asia_pacific' => 'Ασία-Ειρηνικός',
+        'free' => 'Ελεύθερο',
+        'paragraphs' => 'Παράγραφοι',
+        'sentences' => 'Προτάσεις',
+        'words' => 'Λέξεις',
     ],
 ];

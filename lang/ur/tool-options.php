@@ -187,6 +187,58 @@ return [
 
     'subdivision' => 'کلکس',
 
+    'aspect' => 'تناسب',
+
+    'crop_x' => 'بائیں (px)',
+
+    'crop_y' => 'اوپر (px)',
+
+    'length' => 'لمبائی',
+
+    'include_uppercase' => 'بڑے حروف (A–Z)',
+
+    'include_lowercase' => 'چھوٹے حروف (a–z)',
+
+    'include_numbers' => 'ہندسے (0–9)',
+
+    'include_symbols' => 'علامات (!@#)',
+
+    'exclude_similar' => 'ملتے جلتے حروف کے بغیر (l, 1, O, 0)',
+
+    'lorem_unit' => 'تیار کریں',
+
+    'start_with_lorem' => '"Lorem ipsum" سے شروع کریں',
+
+    'html_tags' => 'HTML ٹیگز',
+
+    'original' => 'اصل متن',
+
+    'changed' => 'تبدیل شدہ متن',
+
+    'ignore_case' => 'حروف کی بڑائی چھوٹائی نظر انداز کریں',
+
+    'ignore_whitespace' => 'خالی جگہیں نظر انداز کریں',
+
+    'pattern' => 'ریگولر ایکسپریشن',
+
+    'test_text' => 'ٹیسٹ متن',
+
+    'replacement' => 'اس سے بدلیں',
+
+    'flag_g' => 'تمام مماثلتیں (g)',
+
+    'flag_i' => 'حروف کی بڑائی چھوٹائی نظر انداز کریں (i)',
+
+    'flag_m' => 'کثیر سطری (m)',
+
+    'flag_s' => 'ڈاٹ لائن بریک سے بھی مماثل ہو (s)',
+
+    'flag_u' => 'Unicode (u)',
+
+    'units' => 'اکائیاں',
+
+    'bmi_standard' => 'زمرے',
+
     'choices' => [
         'ai' => 'AI (فوٹوز)',
         'solid' => 'ٹھوس بیک گراؤنڈ (لوگو)',
@@ -483,5 +535,18 @@ return [
         'eighth_notes' => 'فی بیٹ 2',
         'triplets' => 'فی بیٹ 3 (ٹرپلٹس)',
         'sixteenth_notes' => 'فی بیٹ 4',
+        'percent_of' => 'کسی عدد کا فیصد',
+        'what_percent' => 'ایک عدد دوسرے کا کتنے فیصد ہے',
+        'percent_change' => 'فیصد تبدیلی',
+        'add_percent' => 'فیصد جمع کریں',
+        'subtract_percent' => 'فیصد منہا کریں (رعایت)',
+        'metric' => 'میٹرک (cm, kg)',
+        'imperial' => 'امپیریل (ft, lb)',
+        'who' => 'WHO (عالمی)',
+        'asia_pacific' => 'ایشیا پیسیفک',
+        'free' => 'آزاد',
+        'paragraphs' => 'پیراگراف',
+        'sentences' => 'جملے',
+        'words' => 'الفاظ',
     ],
 ];

@@ -8,11 +8,11 @@ use Illuminate\Support\Facades\View;
 /**
  * A single public tool, defined in config/tools.php.
  *
- * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool, form?: bool, when?: array<string, list<string>>, max_length?: int, currency?: string, inputmode?: string}
+ * @phpstan-type ToolOption array{type: 'select'|'toggle'|'number'|'text'|'color'|'image', default: string|int|float|bool, choices?: list<string>, min?: int|float, max?: int|float, step?: int|float, secret?: bool, form?: bool, when?: array<string, list<string>>, max_length?: int, multiline?: bool, currency?: string, inputmode?: string}
  * @phpstan-type ToolExample array{input: string, output: string}
  * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent'|'count', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
  * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}
- * @phpstan-type ToolField array{default: int|float, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent'|'count', when?: array<string, list<string>>}
+ * @phpstan-type ToolField array{type?: 'number'|'date', default: int|float|string, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent'|'count', when?: array<string, list<string>>}
  */
 final readonly class Tool
 {
@@ -35,6 +35,7 @@ final readonly class Tool
         public array $fields = [],
         public bool $runsOnServer = false,
         public ?string $affiliate = null,
+        public bool $isCroppable = false,
     ) {}
 
     /**
@@ -46,9 +47,10 @@ final readonly class Tool
      * "currency" (the currency converter's amount, currency pickers and result) or "music" (the tool's own
      * view in tools/partials/music, e.g. a piano keyboard).
      * "processing" is "browser" (the default) or "server" when the input is uploaded for processing.
+     * "crop" shows a crop box over the picked image, kept in the crop_x, crop_y, width and height options.
      * "affiliate" is the key in config/affiliates.php of a product recommended on the tool's page.
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency'|'music', fields?: array<string, ToolField>, processing?: 'browser'|'server', affiliate?: string}  $definition
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency'|'music', fields?: array<string, ToolField>, processing?: 'browser'|'server', affiliate?: string, crop?: bool}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -70,6 +72,7 @@ final readonly class Tool
             fields: $definition['fields'] ?? [],
             runsOnServer: ($definition['processing'] ?? 'browser') === 'server',
             affiliate: $definition['affiliate'] ?? null,
+            isCroppable: $definition['crop'] ?? false,
         );
     }
 
@@ -159,12 +162,13 @@ final readonly class Tool
 
     /**
      * Default value of every calculator field, keyed by field name.
+     * A date field may default to "today", which the browser fills in.
      *
-     * @return array<string, int|float>
+     * @return array<string, int|float|string>
      */
     public function defaultFields(): array
     {
-        return array_map(fn (array $field): int|float => $field['default'], $this->fields);
+        return array_map(fn (array $field): int|float|string => $field['default'], $this->fields);
     }
 
     /**

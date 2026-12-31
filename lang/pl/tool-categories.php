@@ -55,4 +55,9 @@ return [
         'name' => 'Narzędzia muzyczne',
         'description' => 'Ucz się gry na pianinie: graj online, szukaj akordów i skal, ćwicz czytanie nut i utrzymuj tempo.',
     ],
+
+    'everyday' => [
+        'name' => 'Kalkulatory na co dzień',
+        'description' => 'Oblicz procenty, rabaty, dokładny wiek i wskaźnik BMI.',
+    ],
 ];
