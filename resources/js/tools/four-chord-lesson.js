@@ -24,9 +24,15 @@ const RHYTHMS = {
 };
 
 const NEXT_CHORD_DELAY = 700;
+const PREVIEW_SECONDS = 0.9;
+
+/** Most rising notes kept at once, in case the browser pauses their animations. */
+const MAX_TRAILS = 40;
 
 export function createTool({ options, t }) {
     let nextChord = null;
+    let previewTimers = [];
+    let trailId = 0;
 
     return {
         ...keyboardState(t),
@@ -38,6 +44,8 @@ export function createTool({ options, t }) {
         /** Indexes of the chords the visitor has completed. */
         done: [],
         playing: false,
+        /** Notes rising from the keys; the view removes each one when its animation ends. */
+        trails: [],
 
         get chord() {
             return this.chords[this.index];
@@ -59,6 +67,42 @@ export function createTool({ options, t }) {
             const names = this.chord.notes.map((note) => note.name).join(', ');
 
             return t(this.found.length === this.chord.notes.length ? 'chord_done' : 'find_keys', { chord: this.chord.symbol, notes: names });
+        },
+
+        /** Shows the four chords once, without sound, until the visitor starts playing. */
+        preview() {
+            previewTimers = this.chords.map((chord, index) =>
+                setTimeout(() => this.trail(chord.notes.map((note) => note.midi), chord), (index + 0.5) * PREVIEW_SECONDS * 1000),
+            );
+        },
+
+        stopPreview() {
+            previewTimers.forEach(clearTimeout);
+            previewTimers = [];
+        },
+
+        trail(midis, chord = this.chord) {
+            if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                return;
+            }
+
+            const added = midis.map((midi) => {
+                const { left, width } = this.keys.find((key) => key.midi === midi);
+                const note = chord?.notes.find((candidate) => candidate.midi === midi);
+
+                return { id: trailId++, left, width, kind: note ? (note.degree === '1' ? 'root' : 'member') : 'other' };
+            });
+
+            this.trails = [...this.trails, ...added].slice(-MAX_TRAILS);
+        },
+
+        removeTrail(id) {
+            this.trails = this.trails.filter((trail) => trail.id !== id);
+        },
+
+        /** A run of light across the whole keyboard once all four chords are found. */
+        celebrate() {
+            this.keys.forEach((key, index) => setTimeout(() => this.trail([key.midi], null), index * 60));
         },
 
         choose(index) {
@@ -97,12 +141,14 @@ export function createTool({ options, t }) {
                     this.playing = false;
                 } else {
                     onStep(step++);
+                    this.trail(notes);
                 }
             });
         },
 
         stop() {
             clearTimeout(nextChord);
+            this.stopPreview();
             playSequence([], 0, () => {
                 this.sounding = [];
                 this.playing = false;
@@ -118,6 +164,9 @@ export function createTool({ options, t }) {
         },
 
         pressed(midi) {
+            this.stopPreview();
+            this.trail([midi]);
+
             if (this.playing || this.found.includes(midi) || !this.noteOf({ midi })) {
                 return;
             }
@@ -127,6 +176,10 @@ export function createTool({ options, t }) {
             if (this.found.length === this.chord.notes.length) {
                 if (!this.done.includes(this.index)) {
                     this.done.push(this.index);
+
+                    if (this.isFinished) {
+                        this.celebrate();
+                    }
                 }
 
                 if (!this.isFinished) {

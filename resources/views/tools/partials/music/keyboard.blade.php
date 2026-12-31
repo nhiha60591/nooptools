@@ -1,8 +1,25 @@
 {{--
     Piano keyboard drawn from tool.keys (resources/js/lib/piano.js keyboardState).
     Always left to right, like a real piano, and scrolls sideways on small screens.
+    Pass 'trails' => true to show tool.trails, notes that rise from the keys.
 --}}
 <div class="overflow-x-auto border-t border-zinc-200/80 bg-zinc-100/70 p-3 sm:p-4 dark:border-zinc-800 dark:bg-zinc-950/50" dir="ltr">
+    @if ($trails ?? false)
+        <div
+            class="note-trails relative mx-auto h-28 max-w-5xl overflow-hidden"
+            aria-hidden="true"
+            x-bind:style="{ minWidth: `${tool.keys.filter((key) => ! key.black).length * 2.25}rem` }"
+        >
+            <template x-for="trail in tool.trails" x-bind:key="trail.id">
+                <span
+                    class="note-trail"
+                    x-bind:class="`is-${trail.kind}`"
+                    x-bind:style="{ left: `${trail.left + trail.width * 0.2}%`, width: `${trail.width * 0.6}%` }"
+                    x-on:animationend="tool.removeTrail(trail.id)"
+                ></span>
+            </template>
+        </div>
+    @endif
     <div
         class="relative mx-auto h-48 max-w-5xl touch-pan-x select-none sm:h-56"
         role="group"
