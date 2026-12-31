@@ -15,8 +15,9 @@ class PageController extends Controller
     /** @var list<string> Route names of the pages, in footer order. */
     public const PAGES = ['site.about', 'site.contact', 'site.privacy', 'site.terms'];
 
-    /** Date the privacy policy and terms last changed. */
-    private const LEGAL_UPDATED_AT = '2026-12-17';
+    private const PRIVACY_UPDATED_AT = '2026-12-31';
+
+    private const TERMS_UPDATED_AT = '2026-12-17';
 
     public function about(): View
     {
@@ -30,12 +31,12 @@ class PageController extends Controller
 
     public function privacy(): View
     {
-        return $this->page('privacy', __('Privacy Policy'), __('How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.', ['app' => config('app.name')]), self::LEGAL_UPDATED_AT);
+        return $this->page('privacy', __('Privacy Policy'), __('How :app handles your data: tools run in your browser, and we collect only what is needed to run and improve the site.', ['app' => config('app.name')]), self::PRIVACY_UPDATED_AT);
     }
 
     public function terms(): View
     {
-        return $this->page('terms', __('Terms of Use'), __('The terms for using :app and its free online tools.', ['app' => config('app.name')]), self::LEGAL_UPDATED_AT);
+        return $this->page('terms', __('Terms of Use'), __('The terms for using :app and its free online tools.', ['app' => config('app.name')]), self::TERMS_UPDATED_AT);
     }
 
     private function page(string $page, string $title, string $description, ?string $updatedAt = null): View

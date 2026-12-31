@@ -1,4 +1,4 @@
-{{-- Cookie banner: shown until the visitor accepts or declines analytics; reopened from the footer's "Cookie settings". --}}
+{{-- Cookie banner: shown until the visitor accepts or declines analytics and ad measurement; reopened from the footer's "Cookie settings". --}}
 <div
     x-data="cookieConsent"
     x-show="open"
@@ -13,7 +13,7 @@
 >
     <div class="flex flex-col gap-4 sm:flex-row sm:items-center">
         <p class="flex-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-300">
-            {{ __('We use cookies for analytics to see which tools are useful. What you enter into tools never leaves your browser.') }}
+            {{ __('We use cookies for analytics and to measure our ads. What you enter into tools never leaves your browser.') }}
             <a href="{{ route('site.privacy') }}" class="font-medium text-indigo-600 underline decoration-indigo-300 underline-offset-2 hover:decoration-indigo-600 dark:text-indigo-400 dark:decoration-indigo-500/40">{{ __('Privacy Policy') }}</a>
         </p>
 

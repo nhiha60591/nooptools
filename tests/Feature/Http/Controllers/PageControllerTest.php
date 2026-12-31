@@ -15,7 +15,7 @@ it('serves each page in the visitor locale with alternates for every other local
 })->with('company pages');
 
 it('shows the legal update date in the visitor locale', function () {
-    $this->get('/vi/privacy')->assertSee('Cập nhật lần cuối: 17 tháng 12 năm 2026');
+    $this->get('/vi/privacy')->assertSee('Cập nhật lần cuối: 31 tháng 12 năm 2026');
 });
 
 it('shows the configured contact email', function () {
@@ -49,8 +49,18 @@ it('sets Consent Mode defaults before loading Google Tag Manager in production',
         ->and(strpos($html, "gtag('consent', 'default'"))->toBeLessThan(strpos($html, 'googletagmanager.com/gtm.js'));
 });
 
-it('does not load Google Tag Manager outside production', function () {
+it('sets the ad consent default before loading the Microsoft Ads tag in production', function () {
+    app()->detectEnvironment(fn (): string => 'production');
+
+    $html = $this->get('/en')->getContent();
+
+    expect($html)->toContain('bat.bing.net/bat.js')
+        ->and(strpos($html, "uetq.push('consent', 'default'"))->toBeInt()->toBeLessThan(strpos($html, 'bat.bing.net/bat.js'));
+});
+
+it('does not load tracking tags outside production', function () {
     $this->get('/en')
         ->assertOk()
-        ->assertDontSee('googletagmanager.com/gtm.js', escape: false);
+        ->assertDontSee('googletagmanager.com/gtm.js', escape: false)
+        ->assertDontSee('bat.bing.net/bat.js', escape: false);
 });

@@ -704,9 +704,30 @@ function formatBytes(bytes) {
 /** localStorage key holding the visitor's analytics choice; read before Tag Manager loads in partials/consent-defaults. */
 const CONSENT_STORAGE_KEY = 'cookie-consent';
 
+/** The same for ad measurement, which the banner did not cover at first. */
+const AD_CONSENT_STORAGE_KEY = 'cookie-consent-ads';
+
+/** Deletes what the Microsoft Ads tag saved on this site; it only stops using it by itself. */
+function removeAdCookies() {
+    const names = ['_uetsid', '_uetvid', '_uetmsclkid'];
+
+    for (const name of names) {
+        for (const domain of ['', `; domain=${location.hostname}`, `; domain=${location.hostname.split('.').slice(-2).join('.')}`]) {
+            document.cookie = `${name}=; max-age=0; path=/${domain}`;
+        }
+    }
+
+    try {
+        names.forEach((name) => [name, `${name}_exp`].forEach((key) => localStorage.removeItem(key)));
+    } catch {
+        /* Nothing was saved if storage is blocked. */
+    }
+}
+
 /**
- * Cookie banner: open until the visitor accepts or declines analytics cookies,
- * then passes the choice to Google Consent Mode and remembers it.
+ * Cookie banner: open until the visitor accepts or declines analytics and ad
+ * cookies, then passes the choice to Google and Microsoft and remembers it.
+ * Visitors who accepted when it covered analytics only are asked again.
  */
 function cookieConsent() {
     return {
@@ -714,7 +735,9 @@ function cookieConsent() {
 
         init() {
             try {
-                this.open = localStorage.getItem(CONSENT_STORAGE_KEY) === null;
+                const analytics = localStorage.getItem(CONSENT_STORAGE_KEY);
+
+                this.open = analytics === null || (analytics === 'granted' && localStorage.getItem(AD_CONSENT_STORAGE_KEY) === null);
             } catch {
                 this.open = true;
             }
@@ -726,11 +749,18 @@ function cookieConsent() {
 
             try {
                 localStorage.setItem(CONSENT_STORAGE_KEY, consent);
+                localStorage.setItem(AD_CONSENT_STORAGE_KEY, consent);
             } catch {
                 /* Storage can be blocked; the choice still applies to this page view. */
             }
 
             window.gtag?.('consent', 'update', { analytics_storage: consent });
+            window.uetq?.push('consent', 'update', { ad_storage: consent });
+
+            if (!granted) {
+                removeAdCookies();
+            }
+
             this.open = false;
         },
     };
