@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kategoriler',
 
+    'encode_all' => 'Aksanlı harfleri ve sembolleri de kodla',
+
+    'remove_empty' => 'Boş satırları kaldır',
+
+    'sort_order' => 'Sıralama',
+
+    'number_sort' => 'Sayıları değerine göre sırala',
+
+    'site_name' => 'Site adı',
+
+    'remove_winner' => 'Her çevirmeden sonra kazananı çıkar',
+
+    'from_zone' => 'Kaynak saat dilimi',
+
+    'to_zone' => 'Hedef saat dilimi',
+
+    'wage_region' => 'Asgari ücret bölgesi',
+
+    'round_up' => 'Her payı yukarı yuvarla',
+
+    'grade_type' => 'Notlar',
+
+    'sound' => 'Ses',
+
     'choices' => [
         'ai' => 'Yapay zekâ (fotoğraflar)',
         'solid' => 'Düz arka plan (logolar)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Paragraf',
         'sentences' => 'Cümle',
         'words' => 'Kelime',
+        'a_to_z' => 'A\'dan Z\'ye',
+        'z_to_a' => 'Z\'den A\'ya',
+        'shortest' => 'Önce en kısa',
+        'longest' => 'Önce en uzun',
+        'shuffle' => 'Karıştır',
+        'my_time_zone' => 'Saat dilimim',
+        'add_vat' => 'Fiyata KDV ekle',
+        'remove_vat' => 'Fiyattan KDV\'yi çıkar',
+        'gross_to_net' => 'Brüt → Net',
+        'net_to_gross' => 'Net → Brüt',
+        'region_1' => '1. Bölge (ör. Hanoi merkez, Ho Chi Minh Şehri)',
+        'region_2' => '2. Bölge',
+        'region_3' => '3. Bölge',
+        'region_4' => '4. Bölge',
+        'letter_grades' => 'Harf notları (4,0 ölçeği)',
+        'number_grades' => 'Sayısal notlar (herhangi bir ölçek)',
+        'countdown' => 'Geri sayım',
+        'stopwatch' => 'Kronometre',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

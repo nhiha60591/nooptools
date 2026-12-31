@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Este padrão demora demais. Simplifique-o, por exemplo, removendo repetições aninhadas.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Minificador de HTML, CSS e JavaScript',
+        'title' => 'Minificador de HTML, CSS e JS - Reduza o código online',
+        'description' => 'Remova comentários e espaços extras de HTML, CSS ou JavaScript para as páginas carregarem mais rápido. O código é processado no seu navegador.',
+        'faq' => [
+            [
+                'question' => 'Minificar altera o funcionamento do meu código?',
+                'answer' => 'Não. Esta ferramenta apenas remove comentários e espaços em branco que os navegadores ignoram. Ela não renomeia variáveis nem reescreve seu código.',
+            ],
+            [
+                'question' => 'Posso transformar o código minificado de volta em código legível?',
+                'answer' => 'Sim, use o Embelezador de código para adicionar quebras de linha e indentação novamente. Os comentários são perdidos definitivamente, então guarde o arquivo original.',
+            ],
+            [
+                'question' => 'Por que o resultado em JavaScript fica maior do que em outros minificadores?',
+                'answer' => 'Ferramentas de build como o Terser também encurtam nomes de variáveis e reescrevem expressões. Isso economiza mais, mas pode quebrar códigos que dependem de nomes.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Este JavaScript tem um erro de sintaxe',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Formatador de YAML',
+        'title' => 'Formatador e validador de YAML - Corrija a indentação online',
+        'description' => 'Formate YAML com indentação consistente, verifique erros e ordene as chaves. Comentários, aspas e números permanecem como você escreveu.',
+        'faq' => [
+            [
+                'question' => 'Meus comentários são mantidos?',
+                'answer' => 'Sim. Os comentários ficam ao lado da chave ou do valor a que pertencem. As linhas em branco são removidas.',
+            ],
+            [
+                'question' => 'A formatação altera meus valores?',
+                'answer' => 'Não. Valores como 1.10, yes e 0o14 são escritos exatamente como foram digitados, e textos entre aspas continuam entre aspas.',
+            ],
+            [
+                'question' => 'Por que o YAML não aceita tabulações?',
+                'answer' => 'O padrão YAML só permite espaços na indentação. Substitua cada tabulação por espaços e formate novamente.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML inválido',
+            'comments_removed' => 'Não foi possível manter os comentários neste arquivo',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Explicador de expressões Cron',
+        'title' => 'Explicador de expressões Cron - Significado e próximas execuções',
+        'description' => 'Cole um agendamento cron para ver o significado de cada campo e os próximos horários de execução no seu fuso horário.',
+        'faq' => [
+            [
+                'question' => 'O que significam os cinco campos?',
+                'answer' => 'Da esquerda para a direita: minuto, hora, dia do mês, mês e dia da semana. Um asterisco significa todos os valores.',
+            ],
+            [
+                'question' => 'O que significa */15?',
+                'answer' => 'A cada 15 unidades, começando pelo menor valor. No campo de minutos, significa aos 0, 15, 30 e 45 minutos de cada hora.',
+            ],
+            [
+                'question' => 'Por que minha tarefa roda em dias que eu não esperava?',
+                'answer' => 'Se você definir o dia do mês e o dia da semana, o cron executa quando qualquer um deles coincidir, não apenas quando ambos coincidirem.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minuto',
+            'hour' => 'Hora',
+            'day' => 'Dia do mês',
+            'month' => 'Mês',
+            'weekday' => 'Dia da semana',
+            'every_minute' => 'todo minuto',
+            'every_hour' => 'toda hora',
+            'every_day' => 'todo dia',
+            'every_month' => 'todo mês',
+            'every_weekday' => 'todo dia da semana',
+            'either_day' => 'Executa quando o dia do mês ou o dia da semana corresponder.',
+            'next_runs' => 'Próximas execuções',
+            'never' => 'Este agendamento nunca é executado, porque a data não existe.',
+            'five_fields' => 'Um agendamento cron precisa de 5 campos: ":line"',
+            'seconds_field' => 'Parece um agendamento com campo de segundos. Remova o primeiro campo e use 5 campos: ":line"',
+            'invalid_field' => ':field: ":value" não é válido',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Codificador e decodificador de entidades HTML',
+        'title' => 'Codificador e decodificador de entidades HTML - Escape de HTML online',
+        'description' => 'Transforme caracteres como <, > e & em entidades HTML para que apareçam como texto, ou converta entidades de volta em caracteres normais.',
+        'faq' => [
+            [
+                'question' => 'Quando preciso codificar HTML?',
+                'answer' => 'Quando você quer que uma página mostre código ou caracteres especiais como texto. Sem a codificação, o navegador interpreta <b> como uma tag em vez de exibi-la.',
+            ],
+            [
+                'question' => 'Quais caracteres são sempre codificados?',
+                'answer' => 'Os cinco que têm significado no HTML: &, <, >, " e \'. Ative a opção para codificar também acentos, símbolos e emojis.',
+            ],
+            [
+                'question' => 'Codificar torna seguro o que o usuário digita?',
+                'answer' => 'É seguro para texto entre tags e em atributos entre aspas. Não é suficiente dentro de scripts, estilos ou links; nesses casos, use o escape do seu próprio framework.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Remover linhas duplicadas',
+        'title' => 'Remover linhas duplicadas online - Limpe uma lista',
+        'description' => 'Exclua linhas repetidas de uma lista e mantenha a primeira de cada, na ordem original. Útil para e-mails, palavras-chave e logs.',
+        'faq' => [
+            [
+                'question' => 'Qual cópia de uma linha é mantida?',
+                'answer' => 'A primeira. As demais linhas continuam na mesma ordem.',
+            ],
+            [
+                'question' => 'Por que duas linhas que parecem iguais são mantidas?',
+                'answer' => 'Elas podem ter diferenças de maiúsculas e minúsculas ou de espaços. Ative Ignorar maiúsculas/minúsculas e Remover espaços das linhas para tratá-las como iguais.',
+            ],
+            [
+                'question' => 'Existe um limite de tamanho?',
+                'answer' => 'Não há um limite fixo. Listas com centenas de milhares de linhas funcionam na maioria dos computadores, porque tudo roda no seu navegador.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Ordenar linhas',
+        'title' => 'Ordenar linhas em ordem alfabética online - A a Z, tamanho, aleatório',
+        'description' => 'Coloque uma lista em ordem alfabética, inverta, ordene pelo tamanho da linha ou embaralhe aleatoriamente.',
+        'faq' => [
+            [
+                'question' => 'Como os números são ordenados?',
+                'answer' => 'Com Ordenar números por valor ativado, "item 2" vem antes de "item 10". Desative para comparar dígito por dígito.',
+            ],
+            [
+                'question' => 'Como as letras com acento são ordenadas?',
+                'answer' => 'Pelo alfabeto do idioma em que você está vendo este site, então letras como é ou ñ ficam onde um leitor nativo espera.',
+            ],
+            [
+                'question' => 'Posso embaralhar uma lista mais de uma vez?',
+                'answer' => 'Sim. Escolha outra ordem e depois Embaralhe novamente, ou edite o texto, para obter uma nova ordem aleatória.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Gerador de texto estilizado',
+        'title' => 'Gerador de texto estilizado - Fontes para copiar e colar',
+        'description' => 'Transforme texto simples em negrito, itálico, cursivo, gótico e outros estilos para copiar em bios de redes sociais, posts e chats.',
+        'faq' => [
+            [
+                'question' => 'Essas fontes são de verdade?',
+                'answer' => 'Não. São caracteres Unicode especiais que parecem letras estilizadas, por isso mantêm a aparência onde quer que você cole.',
+            ],
+            [
+                'question' => 'Por que vejo quadrados vazios?',
+                'answer' => 'O dispositivo ou o app não tem uma fonte com esses caracteres. Tente outro estilo, pois negrito e itálico funcionam na maioria dos lugares.',
+            ],
+            [
+                'question' => 'Existem desvantagens?',
+                'answer' => 'Leitores de tela podem ignorar essas letras ou lê-las uma a uma, e a busca nem sempre as encontra. Use-as para decoração, não para informações importantes.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Negrito',
+            'italic' => 'Itálico',
+            'bold_italic' => 'Negrito itálico',
+            'sans_bold' => 'Negrito moderno',
+            'sans_italic' => 'Itálico moderno',
+            'script' => 'Cursiva',
+            'bold_script' => 'Cursiva em negrito',
+            'gothic' => 'Gótico',
+            'double_struck' => 'Traço duplo',
+            'monospace' => 'Máquina de escrever',
+            'circled' => 'Círculos',
+            'squared' => 'Quadrados',
+            'wide' => 'Largo',
+            'strikethrough' => 'Tachado',
+            'underline' => 'Sublinhado',
+            'upside_down' => 'De cabeça para baixo',
+            'copy' => 'Copiar',
+            'copied' => 'Copiado!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Gerador de Favicon',
+        'title' => 'Gerador de Favicon - Crie favicon.ico e ícones de app a partir de uma imagem',
+        'description' => 'Transforme um logotipo ou uma foto em um favicon.ico e em todos os tamanhos de ícone que um site precisa, com o HTML para adicioná-los.',
+        'faq' => [
+            [
+                'question' => 'O que vem no download?',
+                'answer' => 'Um ZIP com favicon.ico (16, 32 e 48 pixels), ícones PNG de 16 a 512 pixels, um Apple touch icon, um web manifest e o código HTML.',
+            ],
+            [
+                'question' => 'Com que imagem devo começar?',
+                'answer' => 'Uma imagem quadrada de pelo menos 512 × 512 pixels, com uma forma simples. Pequenos detalhes e textos longos desaparecem em 16 pixels.',
+            ],
+            [
+                'question' => 'Por que meu favicon antigo ainda aparece?',
+                'answer' => 'Os navegadores guardam favicons por muito tempo. Abra a página em uma janela privada ou limpe o cache para ver o novo.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Não foi possível ler este arquivo como imagem',
+            'small_image' => 'Esta imagem tem apenas :size pixels. Os ícones maiores podem ficar borrados, então use pelo menos 512 × 512, se possível.',
+            'html_heading' => 'Adicione isto dentro de <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Roda da Sorte',
+        'title' => 'Roda da Sorte - Gire a roda e sorteie um nome aleatório',
+        'description' => 'Adicione nomes ou opções, gire a roda e deixe que ela escolha um ao acaso. Para sorteios, salas de aula, jogos e decisões.',
+        'faq' => [
+            [
+                'question' => 'A roda é justa?',
+                'answer' => 'Sim. Cada item tem a mesma chance em cada giro. O vencedor é escolhido pelo gerador aleatório seguro do seu navegador antes de a roda começar a girar.',
+            ],
+            [
+                'question' => 'Posso dar a um item mais chance?',
+                'answer' => 'Sim. Adicione-o em mais de uma linha, e cada linha ganha a sua própria fatia.',
+            ],
+            [
+                'question' => 'Como sorteio vários vencedores diferentes?',
+                'answer' => 'Ative a opção Remover o vencedor após cada giro, para que ninguém ganhe duas vezes.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opção :number',
+            'entries' => 'Participantes (um por linha)',
+            'spin' => 'Girar',
+            'winner' => 'O vencedor é',
+            'history' => 'Resultados anteriores',
+            'need_two' => 'Adicione pelo menos duas entradas para girar.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Conversor de Fuso Horário',
+        'title' => 'Conversor de Fuso Horário - Compare Horários ao Redor do Mundo',
+        'description' => 'Converta uma data e hora para outro fuso horário e veja que horas são nas principais cidades. O horário de verão está incluído.',
+        'faq' => [
+            [
+                'question' => 'O horário de verão é levado em conta?',
+                'answer' => 'Sim. O conversor usa as regras que valem em cada cidade na data escolhida, não as de hoje.',
+            ],
+            [
+                'question' => 'O que é UTC?',
+                'answer' => 'Tempo Universal Coordenado, o padrão a partir do qual todos os fusos horários são medidos. UTC+7 está 7 horas à frente dele.',
+            ],
+            [
+                'question' => 'Minha cidade não está na lista. O que devo escolher?',
+                'answer' => 'Escolha uma cidade no mesmo fuso horário. Para a maioria dos países, a capital ou a maior cidade é uma boa opção.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Data',
+            'time' => 'Hora',
+        ],
+        'labels' => [
+            'difference' => 'Diferença de horário',
+            'ahead' => ':city está :hours à frente',
+            'behind' => ':city está :hours atrás',
+            'same_time' => 'Mesmo horário',
+            'skipped' => 'Os relógios são adiantados neste momento, então este horário não existe no primeiro fuso horário. Foi usado o próximo horário válido.',
+            'date_required' => 'Informe uma data e uma hora',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Calculadora de IVA',
+        'title' => 'Calculadora de IVA - Adicione ou Remova IVA e GST',
+        'description' => 'Adicione IVA a um preço ou descubra o preço líquido e o imposto em um preço que já o inclui. Funciona com qualquer alíquota, inclusive GST e imposto sobre vendas.',
+        'faq' => [
+            [
+                'question' => 'Como remover o IVA de um preço?',
+                'answer' => 'Divida o preço por 1 mais a alíquota. Com 20% de IVA, 120 ÷ 1,20 = 100, então o IVA é 20.',
+            ],
+            [
+                'question' => 'Por que não posso simplesmente subtrair 20% do total?',
+                'answer' => 'Porque o IVA é 20% do preço líquido, não do total. 20% de 120 é 24, mas o IVA incluído é de apenas 20.',
+            ],
+            [
+                'question' => 'Qual alíquota devo usar?',
+                'answer' => 'As alíquotas dependem do país e do produto. Consulte a alíquota atual na sua autoridade fiscal.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preço',
+            'vat_rate' => 'Alíquota de IVA',
+        ],
+        'labels' => [
+            'net' => 'Preço sem IVA',
+            'vat' => 'IVA',
+            'gross' => 'Preço com IVA',
+            'price_required' => 'Informe um preço',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Calculadora de Salário do Vietnã',
+        'title' => 'Calculadora de Salário Bruto para Líquido no Vietnã 2027',
+        'description' => 'Converta um salário vietnamita de bruto para líquido ou de líquido para bruto, com as alíquotas de seguro de 2027, deduções familiares e imposto de renda pessoa física.',
+        'faq' => [
+            [
+                'question' => 'Como é calculado o salário líquido no Vietnã?',
+                'answer' => 'O salário líquido é o salário bruto menos o seguro obrigatório (10,5%) e o imposto de renda pessoa física. O imposto incide sobre o que sobra após o seguro e as deduções familiares.',
+            ],
+            [
+                'question' => 'Quais são as deduções familiares?',
+                'answer' => '15,5 milhões de VND por mês para você e 6,2 milhões de VND para cada dependente registrado.',
+            ],
+            [
+                'question' => 'O que é o salário de contribuição do seguro?',
+                'answer' => 'O salário que sua empresa declara para o seguro social. Se for menor que o seu salário bruto, informe-o. Deixe 0 para usar o salário integral.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Salário mensal (VND)',
+            'dependents' => 'Número de dependentes',
+            'insurance_salary' => 'Salário de contribuição do seguro (VND, 0 = salário integral)',
+        ],
+        'labels' => [
+            'gross' => 'Salário bruto',
+            'net' => 'Salário líquido',
+            'insurance' => 'Seguro',
+            'social' => 'Seguro social',
+            'health' => 'Seguro de saúde',
+            'unemployment' => 'Seguro-desemprego',
+            'income' => 'Renda antes do imposto',
+            'personal_deduction' => 'Dedução pessoal',
+            'dependents_deduction' => 'Dedução por dependentes',
+            'taxable' => 'Renda tributável',
+            'tax' => 'Imposto de renda pessoa física',
+            'note' => 'Estimativa para residentes fiscais com contrato de trabalho de 3 meses ou mais, usando as regras em vigor a partir de 1º de janeiro de 2027. Auxílios isentos de imposto não estão incluídos.',
+            'salary_required' => 'Informe um salário',
+            'salary_too_high' => 'Este salário é alto demais para calcular',
+            'insurance_too_high' => 'O salário de contribuição do seguro é alto demais para este salário',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Calculadora de Gorjeta',
+        'title' => 'Calculadora de Gorjeta - Divida a Conta com a Gorjeta',
+        'description' => 'Calcule a gorjeta de uma conta e quanto cada pessoa paga ao dividi-la.',
+        'faq' => [
+            [
+                'question' => 'Quanto devo dar de gorjeta?',
+                'answer' => 'Depende do país. Nos Estados Unidos, de 15% a 20% é comum em restaurantes, enquanto em muitos outros países o serviço já está incluído ou um valor pequeno basta.',
+            ],
+            [
+                'question' => 'Devo calcular a gorjeta sobre o valor antes ou depois dos impostos?',
+                'answer' => 'Qualquer um serve. O valor antes dos impostos é a opção tradicional e resulta em uma gorjeta um pouco menor.',
+            ],
+            [
+                'question' => 'O que faz o arredondamento para cima?',
+                'answer' => 'Cada parte sobe para o próximo valor inteiro, e o excedente é somado à gorjeta.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Conta',
+            'tip_percent' => 'Gorjeta',
+            'people' => 'Número de pessoas',
+        ],
+        'labels' => [
+            'per_person' => 'Cada pessoa paga',
+            'tip' => 'Gorjeta',
+            'bill' => 'Conta',
+            'total' => 'Total com gorjeta',
+            'people' => 'Pessoas',
+            'tip_per_person' => 'Gorjeta por pessoa',
+            'bill_required' => 'Informe o valor da conta',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Calculadora de CR',
+        'title' => 'Calculadora de CR - Coeficiente de Rendimento por Créditos',
+        'description' => 'Calcule seu coeficiente de rendimento a partir de notas em letras na escala de 4,0, ou uma média ponderada de notas numéricas em qualquer escala.',
+        'faq' => [
+            [
+                'question' => 'Como se calcula o CR?',
+                'answer' => 'Multiplique os pontos de cada nota pelos créditos da disciplina, some os resultados e divida pelo total de créditos.',
+            ],
+            [
+                'question' => 'Quantos pontos vale cada letra?',
+                'answer' => 'A vale 4, B vale 3, C vale 2, D vale 1 e F vale 0. Um mais soma 0,3 e um menos subtrai 0,3, mas A+ também conta como 4.',
+            ],
+            [
+                'question' => 'Posso usar para notas de 0 a 10, 20 ou 100?',
+                'answer' => 'Sim. Escolha notas numéricas e informe todas as notas na mesma escala. O resultado também fica nessa escala.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Disciplina',
+            'credits' => 'Créditos',
+            'grade' => 'Nota',
+            'add' => 'Adicionar disciplina',
+            'remove' => 'Remover disciplina',
+            'gpa' => 'CR',
+            'average' => 'Média',
+            'total_credits' => 'Total de créditos',
+            'empty' => 'Escolha uma nota para pelo menos uma disciplina.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Timer Online',
+        'title' => 'Timer Online, Cronômetro e Pomodoro - Grátis com Som',
+        'description' => 'Um timer regressivo com som, um cronômetro com voltas e um timer Pomodoro para trabalho focado, tudo em uma só página.',
+        'faq' => [
+            [
+                'question' => 'O timer continua funcionando em outra aba?',
+                'answer' => 'Sim. Ele continua contando e toca o alarme enquanto você usa outras abas, e o tempo restante aparece no título da aba. Não feche a aba nem deixe o computador entrar em repouso.',
+            ],
+            [
+                'question' => 'Por que não ouço nenhum som?',
+                'answer' => 'Verifique se o Som está ativado, se a aba não está silenciada e se o volume está alto. No celular, desative também o modo silencioso.',
+            ],
+            [
+                'question' => 'O que é a técnica Pomodoro?',
+                'answer' => 'Você trabalha por 25 minutos e descansa por 5. Após quatro sessões, faz uma pausa mais longa de 15 minutos.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Horas',
+            'minutes' => 'Minutos',
+            'seconds' => 'Segundos',
+            'minutes_short' => 'min',
+            'start' => 'Iniciar',
+            'pause' => 'Pausar',
+            'lap' => 'Volta',
+            'skip' => 'Pular',
+            'finished' => 'O tempo acabou!',
+            'focus' => 'Foco',
+            'short_break' => 'Pausa curta',
+            'long_break' => 'Pausa longa',
+            'sessions' => 'Sessões concluídas',
+            'lap_time' => 'Tempo da volta',
+            'total_time' => 'Tempo total',
+        ],
+    ],
 ];

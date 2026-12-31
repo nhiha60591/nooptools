@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Àwọn ẹ̀ka',
 
+    'encode_all' => 'Yí àwọn àmì ohùn àti àmì àkànṣe pẹ̀lú padà sí koodu',
+
+    'remove_empty' => 'Yọ àwọn ìlà òfìfo kúrò',
+
+    'sort_order' => 'Ìtò',
+
+    'number_sort' => 'Tò àwọn nọ́ńbà ní ìbámu pẹ̀lú iye wọn',
+
+    'site_name' => 'Orúkọ ojú-òpó wẹ́ẹ̀bù',
+
+    'remove_winner' => 'Yọ olùborí kúrò lẹ́yìn ìyípo kọ̀ọ̀kan',
+
+    'from_zone' => 'Láti àgbègbè àkókò',
+
+    'to_zone' => 'Sí àgbègbè àkókò',
+
+    'wage_region' => 'Agbègbè owó oṣù tó kéré jùlọ',
+
+    'round_up' => 'Yí ìpín kọ̀ọ̀kan sókè',
+
+    'grade_type' => 'Àwọn máàkì',
+
+    'sound' => 'Ohùn',
+
     'choices' => [
         'ai' => 'AI (fọ́tò)',
         'solid' => 'Ẹ̀yìn àwọ̀ kan (àmì-ìdámọ̀)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Àwọn ìpínrọ̀',
         'sentences' => 'Àwọn gbólóhùn',
         'words' => 'Àwọn ọ̀rọ̀',
+        'a_to_z' => 'A sí Z',
+        'z_to_a' => 'Z sí A',
+        'shortest' => 'Èyí tó kúrú jù lọ ní àkọ́kọ́',
+        'longest' => 'Èyí tó gùn jù lọ ní àkọ́kọ́',
+        'shuffle' => 'Dàpọ̀',
+        'my_time_zone' => 'Àgbègbè àkókò mi',
+        'add_vat' => 'Fi VAT kún owó',
+        'remove_vat' => 'Yọ VAT kúrò lára owó',
+        'gross_to_net' => 'Gross → Net',
+        'net_to_gross' => 'Net → Gross',
+        'region_1' => 'Agbègbè I (fún àpẹẹrẹ, àárín Hanoi, Ho Chi Minh City)',
+        'region_2' => 'Agbègbè II',
+        'region_3' => 'Agbègbè III',
+        'region_4' => 'Agbègbè IV',
+        'letter_grades' => 'Àwọn lẹ́tà (ìwọ̀n 4.0)',
+        'number_grades' => 'Àwọn nọ́ńbà (ìwọ̀n èyíkéyìí)',
+        'countdown' => 'Ìkà-sílẹ̀',
+        'stopwatch' => 'Aago ìṣírò àkókò',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

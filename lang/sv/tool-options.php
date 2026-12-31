@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kategorier',
 
+    'encode_all' => 'Koda även accenttecken och symboler',
+
+    'remove_empty' => 'Ta bort tomma rader',
+
+    'sort_order' => 'Ordning',
+
+    'number_sort' => 'Sortera tal efter värde',
+
+    'site_name' => 'Webbplatsens namn',
+
+    'remove_winner' => 'Ta bort vinnaren efter varje snurr',
+
+    'from_zone' => 'Från tidszon',
+
+    'to_zone' => 'Till tidszon',
+
+    'wage_region' => 'Region för minimilön',
+
+    'round_up' => 'Avrunda varje andel uppåt',
+
+    'grade_type' => 'Betyg',
+
+    'sound' => 'Ljud',
+
     'choices' => [
         'ai' => 'AI (foton)',
         'solid' => 'Enfärgad bakgrund (logotyper)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Stycken',
         'sentences' => 'Meningar',
         'words' => 'Ord',
+        'a_to_z' => 'A till Ö',
+        'z_to_a' => 'Ö till A',
+        'shortest' => 'Kortaste först',
+        'longest' => 'Längsta först',
+        'shuffle' => 'Blanda',
+        'my_time_zone' => 'Min tidszon',
+        'add_vat' => 'Lägg till moms på ett pris',
+        'remove_vat' => 'Ta bort moms från ett pris',
+        'gross_to_net' => 'Brutto → Netto',
+        'net_to_gross' => 'Netto → Brutto',
+        'region_1' => 'Region I (t.ex. centrala Hanoi, Ho Chi Minh-staden)',
+        'region_2' => 'Region II',
+        'region_3' => 'Region III',
+        'region_4' => 'Region IV',
+        'letter_grades' => 'Bokstäver (skala 4,0)',
+        'number_grades' => 'Siffror (valfri skala)',
+        'countdown' => 'Nedräkning',
+        'stopwatch' => 'Stoppur',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Kalkulatory na co dzień',
-        'description' => 'Oblicz procenty, rabaty, dokładny wiek i wskaźnik BMI.',
+        'name' => 'Narzędzia na co dzień',
+        'description' => 'Oblicz procenty, wiek, BMI, oceny i napiwki oraz zmierz czas czegokolwiek za pomocą odliczania lub stopera.',
     ],
 ];

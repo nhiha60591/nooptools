@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Mga pang-araw-araw na calculator',
-        'description' => 'Kalkulahin ang porsyento, diskwento, eksaktong edad, at body mass index.',
+        'name' => 'Mga pang-araw-araw na tool',
+        'description' => 'Magkalkula ng porsyento, edad, BMI, grado at tip, at magbilang ng oras ng kahit ano gamit ang countdown o stopwatch.',
     ],
 ];

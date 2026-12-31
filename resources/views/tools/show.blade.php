@@ -104,8 +104,8 @@
             @include('tools.partials.calculator')
         @elseif ($tool->isCurrencyConverter())
             @include('tools.partials.currency')
-        @elseif ($tool->isMusic())
-            @include('tools.partials.music')
+        @elseif ($tool->hasOwnView())
+            @include('tools.partials.own-view')
         @else
         <div
             style="--stagger: 2"

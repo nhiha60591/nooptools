@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Bu desen çok uzun sürüyor. Örneğin iç içe tekrarları kaldırarak basitleştirin.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML, CSS ve JavaScript Küçültücü',
+        'title' => 'HTML, CSS ve JS Küçültücü - Kodu Online Küçültün',
+        'description' => 'HTML, CSS veya JavaScript kodundaki yorumları ve fazla boşlukları kaldırarak sayfaların daha hızlı yüklenmesini sağlayın. Kod tarayıcınızda işlenir.',
+        'faq' => [
+            [
+                'question' => 'Küçültme kodumun çalışma şeklini değiştirir mi?',
+                'answer' => 'Hayır. Bu araç yalnızca tarayıcıların yok saydığı yorumları ve boşlukları kaldırır. Değişkenleri yeniden adlandırmaz ve kodunuzu yeniden yazmaz.',
+            ],
+            [
+                'question' => 'Küçültülmüş kodu tekrar okunabilir hale getirebilir miyim?',
+                'answer' => 'Evet, satır sonlarını ve girintiyi yeniden eklemek için Kod Düzenleyici\'yi kullanın. Yorumlar kalıcı olarak silinir, bu yüzden orijinal dosyanızı saklayın.',
+            ],
+            [
+                'question' => 'JavaScript sonucu neden diğer küçültücülerden daha büyük?',
+                'answer' => 'Terser gibi derleme araçları değişken adlarını da kısaltır ve ifadeleri yeniden yazar. Bu daha fazla tasarruf sağlar ancak adlara dayanan kodu bozabilir.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Bu JavaScript kodunda söz dizimi hatası var',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML Biçimlendirici',
+        'title' => 'YAML Biçimlendirici ve Doğrulayıcı - Girintiyi Online Düzeltin',
+        'description' => 'YAML\'ı tutarlı girintiyle biçimlendirin, hatalara karşı kontrol edin ve anahtarlarını sıralayın. Yorumlar, tırnaklar ve sayılar yazdığınız gibi kalır.',
+        'faq' => [
+            [
+                'question' => 'Yorumlarım korunuyor mu?',
+                'answer' => 'Evet. Yorumlar ait oldukları anahtarın veya değerin yanında kalır. Boş satırlar kaldırılır.',
+            ],
+            [
+                'question' => 'Biçimlendirme değerlerimi değiştirir mi?',
+                'answer' => 'Hayır. 1.10, yes ve 0o14 gibi değerler yazdığınız şekilde geri yazılır, tırnak içindeki metinler de tırnaklı kalır.',
+            ],
+            [
+                'question' => 'YAML neden sekme karakterini kabul etmez?',
+                'answer' => 'YAML standardı girinti için yalnızca boşluğa izin verir. Her sekmeyi boşluklarla değiştirin, ardından yeniden biçimlendirin.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Geçersiz YAML',
+            'comments_removed' => 'Bu dosyada yorumlar korunamadı',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron İfadesi Açıklayıcı',
+        'title' => 'Cron İfadesi Açıklayıcı - Anlamı ve Sonraki Çalışma Zamanları',
+        'description' => 'Bir cron zamanlamasını yapıştırın; her alanın ne anlama geldiğini ve saat diliminizde bir sonraki çalışma zamanlarını görün.',
+        'faq' => [
+            [
+                'question' => 'Beş alan ne anlama geliyor?',
+                'answer' => 'Soldan sağa: dakika, saat, ayın günü, ay ve haftanın günü. Yıldız işareti her değer anlamına gelir.',
+            ],
+            [
+                'question' => '*/15 ne anlama gelir?',
+                'answer' => 'En düşük değerden başlayarak her 15 birimde bir. Dakika alanında saatin 0, 15, 30 ve 45. dakikaları anlamına gelir.',
+            ],
+            [
+                'question' => 'İşim neden beklemediğim günlerde çalışıyor?',
+                'answer' => 'Hem ayın gününü hem de haftanın gününü belirtirseniz, cron yalnızca ikisi birden eşleştiğinde değil, herhangi biri eşleştiğinde çalışır.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Dakika',
+            'hour' => 'Saat',
+            'day' => 'Ayın günü',
+            'month' => 'Ay',
+            'weekday' => 'Haftanın günü',
+            'every_minute' => 'her dakika',
+            'every_hour' => 'her saat',
+            'every_day' => 'her gün',
+            'every_month' => 'her ay',
+            'every_weekday' => 'haftanın her günü',
+            'either_day' => 'Ayın günü veya haftanın günü eşleştiğinde çalışır.',
+            'next_runs' => 'Sonraki çalışmalar',
+            'never' => 'Bu zamanlama hiç çalışmaz, çünkü böyle bir tarih yoktur.',
+            'five_fields' => 'Bir cron zamanlaması 5 alan gerektirir: ":line"',
+            'seconds_field' => 'Bu, saniye alanı olan bir zamanlamaya benziyor. İlk alanı kaldırın ve 5 alan kullanın: ":line"',
+            'invalid_field' => ':field: ":value" geçerli değil',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML Varlık Kodlayıcı ve Çözücü',
+        'title' => 'HTML Varlık Kodlayıcı ve Çözücü - Çevrimiçi HTML Escape',
+        'description' => '<, > ve & gibi karakterleri metin olarak görünmeleri için HTML varlıklarına dönüştürün veya varlıkları tekrar normal karakterlere çevirin.',
+        'faq' => [
+            [
+                'question' => 'HTML\'i ne zaman kodlamam gerekir?',
+                'answer' => 'Bir sayfada kodun veya özel karakterlerin metin olarak görünmesini istediğinizde. Kodlama yapılmazsa tarayıcı <b> ifadesini göstermek yerine etiket olarak okur.',
+            ],
+            [
+                'question' => 'Hangi karakterler her zaman kodlanır?',
+                'answer' => 'HTML\'de anlamı olan beş karakter: &, <, >, " ve \'. Aksanlı harfleri, simgeleri ve emojileri de kodlamak için seçeneği açın.',
+            ],
+            [
+                'question' => 'Kodlama kullanıcı girdisini güvenli yapar mı?',
+                'answer' => 'Etiketler arasındaki metin ve tırnak içindeki öznitelikler için güvenlidir. Script, stil veya bağlantıların içinde yeterli değildir; orada kullandığınız çerçevenin kendi kaçış yöntemini kullanın.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Yinelenen Satırları Sil',
+        'title' => 'Yinelenen Satırları Çevrimiçi Sil - Listeyi Temizle',
+        'description' => 'Listedeki tekrar eden satırları silin ve her birinin ilkini özgün sırayla koruyun. E-postalar, anahtar kelimeler ve günlükler için kullanışlıdır.',
+        'faq' => [
+            [
+                'question' => 'Bir satırın hangi kopyası korunur?',
+                'answer' => 'İlki. Kalan satırlar aynı sırada kalır.',
+            ],
+            [
+                'question' => 'Aynı görünen iki satır neden birlikte korunuyor?',
+                'answer' => 'Büyük harf veya boşluk bakımından farklı olabilirler. Aynı sayılmaları için Büyük/küçük harfi yok say ve Satırları kırp seçeneklerini açın.',
+            ],
+            [
+                'question' => 'Boyut sınırı var mı?',
+                'answer' => 'Sabit bir sınır yok. Her şey tarayıcınızda çalıştığı için yüz binlerce satırlık listeler çoğu bilgisayarda sorunsuz çalışır.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Satırları Sırala',
+        'title' => 'Satırları Çevrimiçi Alfabetik Sırala - A\'dan Z\'ye, Uzunluk, Rastgele',
+        'description' => 'Bir listeyi alfabetik sıraya koyun, ters çevirin, satır uzunluğuna göre sıralayın veya rastgele karıştırın.',
+        'faq' => [
+            [
+                'question' => 'Sayılar nasıl sıralanır?',
+                'answer' => 'Sayıları değerine göre sırala açıkken "item 2", "item 10" öncesine gelir. Rakam rakam karşılaştırmak için kapatın.',
+            ],
+            [
+                'question' => 'Aksanlı harfler nasıl sıralanır?',
+                'answer' => 'Siteyi görüntülediğiniz dilin alfabesine göre sıralanır; böylece é veya ñ gibi harfler ana dili konuşan bir okuyucunun beklediği yere gelir.',
+            ],
+            [
+                'question' => 'Bir listeyi birden fazla kez karıştırabilir miyim?',
+                'answer' => 'Evet. Başka bir sıra seçip tekrar Karıştır\'a basın ya da metni düzenleyin; yeni bir rastgele sıra elde edersiniz.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Süslü Yazı Oluşturucu',
+        'title' => 'Süslü Yazı Oluşturucu - Kopyala Yapıştır Yazı Tipleri',
+        'description' => 'Düz metni kalın, italik, el yazısı, gotik ve diğer stillere dönüştürüp sosyal medya biyografilerinde, gönderilerde ve sohbetlerde kullanın.',
+        'faq' => [
+            [
+                'question' => 'Bunlar gerçek yazı tipleri mi?',
+                'answer' => 'Hayır. Bunlar biçimlendirilmiş harflere benzeyen özel Unicode karakterleridir, bu yüzden nereye yapıştırırsanız yapıştırın görünümlerini korurlar.',
+            ],
+            [
+                'question' => 'Neden boş kutular görüyorum?',
+                'answer' => 'Cihazınızda veya uygulamanızda bu karakterleri içeren bir yazı tipi yok. Başka bir stil deneyin; kalın ve italik en çok yerde çalışır.',
+            ],
+            [
+                'question' => 'Dezavantajları var mı?',
+                'answer' => 'Ekran okuyucular bu harfleri atlayabilir veya tek tek okuyabilir, arama da bunları her zaman bulamaz. Bunları süs için kullanın, önemli bilgiler için kullanmayın.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Kalın',
+            'italic' => 'İtalik',
+            'bold_italic' => 'Kalın italik',
+            'sans_bold' => 'Modern kalın',
+            'sans_italic' => 'Modern italik',
+            'script' => 'El yazısı',
+            'bold_script' => 'Kalın el yazısı',
+            'gothic' => 'Gotik',
+            'double_struck' => 'Çift çizgili',
+            'monospace' => 'Daktilo',
+            'circled' => 'Daireler',
+            'squared' => 'Kareler',
+            'wide' => 'Geniş',
+            'strikethrough' => 'Üstü çizili',
+            'underline' => 'Altı çizili',
+            'upside_down' => 'Ters çevrilmiş',
+            'copy' => 'Kopyala',
+            'copied' => 'Kopyalandı!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon Oluşturucu',
+        'title' => 'Favicon Oluşturucu - Görselden favicon.ico ve Uygulama Simgeleri Oluştur',
+        'description' => 'Bir logoyu veya fotoğrafı favicon.ico dosyasına ve bir web sitesinin ihtiyaç duyduğu tüm simge boyutlarına dönüştürün, eklemek için gereken HTML koduyla birlikte.',
+        'faq' => [
+            [
+                'question' => 'İndirilen pakette neler var?',
+                'answer' => 'favicon.ico (16, 32 ve 48 piksel), 16 ile 512 piksel arasında PNG simgeler, bir Apple touch icon, bir web manifest dosyası ve HTML kodunu içeren bir ZIP.',
+            ],
+            [
+                'question' => 'Hangi görselle başlamalıyım?',
+                'answer' => 'En az 512 × 512 piksel boyutunda, basit şekilli kare bir görsel. Küçük ayrıntılar ve uzun yazılar 16 pikselde kaybolur.',
+            ],
+            [
+                'question' => 'Eski favicon\'um neden hâlâ görünüyor?',
+                'answer' => 'Tarayıcılar favicon\'ları uzun süre saklar. Yenisini görmek için sayfayı gizli pencerede açın veya önbelleği temizleyin.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Bu dosya görsel olarak okunamadı',
+            'small_image' => 'Bu görsel yalnızca :size piksel. Büyük simgeler bulanık görünebilir, mümkünse en az 512 × 512 kullanın.',
+            'html_heading' => 'Bunu <head> içine ekleyin',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Çark Çevirici',
+        'title' => 'Çark Çevirici - Rastgele İsim Seçmek İçin Çarkı Çevir',
+        'description' => 'İsimleri veya seçenekleri ekleyin, çarkı çevirin ve rastgele birini seçmesine izin verin. Çekilişler, sınıflar, oyunlar ve kararlar için.',
+        'faq' => [
+            [
+                'question' => 'Çark adil mi?',
+                'answer' => 'Evet. Her çevirmede her seçeneğin şansı eşittir. Kazanan, çark dönmeye başlamadan önce tarayıcınızın güvenli rastgele sayı üretecisi tarafından seçilir.',
+            ],
+            [
+                'question' => 'Bir seçeneğin şansını artırabilir miyim?',
+                'answer' => 'Evet. Onu birden fazla satıra ekleyin, her satır kendi diliminini alır.',
+            ],
+            [
+                'question' => 'Birden fazla farklı kazananı nasıl seçerim?',
+                'answer' => '"Her çevirmeden sonra kazananı çıkar" seçeneğini açın, böylece kimse iki kez kazanamaz.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Seçenek :number',
+            'entries' => 'Girişler (her satıra bir tane)',
+            'spin' => 'Çevir',
+            'winner' => 'Kazanan',
+            'history' => 'Önceki sonuçlar',
+            'need_two' => 'Çevirmek için en az iki giriş ekleyin.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Saat Dilimi Dönüştürücü',
+        'title' => 'Saat Dilimi Dönüştürücü - Dünyanın Dört Bir Yanındaki Saatleri Karşılaştırın',
+        'description' => 'Bir tarih ve saati başka bir saat dilimine dönüştürün, büyük şehirlerde saatin kaç olduğunu görün. Yaz saati uygulaması dahildir.',
+        'faq' => [
+            [
+                'question' => 'Yaz saati uygulaması hesaba katılıyor mu?',
+                'answer' => 'Evet. Dönüştürücü, bugünün değil, seçtiğiniz tarihte her şehirde geçerli olan kuralları kullanır.',
+            ],
+            [
+                'question' => 'UTC nedir?',
+                'answer' => 'Eş Güdümlü Evrensel Zaman; tüm saat dilimlerinin ölçüldüğü standarttır. UTC+7, UTC\'den 7 saat ileridir.',
+            ],
+            [
+                'question' => 'Şehrim listede yok. Ne seçmeliyim?',
+                'answer' => 'Aynı saat diliminde bulunan bir şehri seçin. Çoğu ülke için başkent veya en büyük şehir iyi bir seçimdir.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Tarih',
+            'time' => 'Saat',
+        ],
+        'labels' => [
+            'difference' => 'Saat farkı',
+            'ahead' => '`:city` :hours ileride',
+            'behind' => '`:city` :hours geride',
+            'same_time' => 'Aynı saat',
+            'skipped' => 'Bu anda saatler ileri alınıyor, bu nedenle bu saat ilk saat diliminde mevcut değil. Bir sonraki geçerli saat kullanıldı.',
+            'date_required' => 'Bir tarih ve saat girin',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'KDV Hesaplayıcı',
+        'title' => 'KDV Hesaplayıcı - KDV Ekleyin veya Çıkarın (KDV ve GST)',
+        'description' => 'Bir fiyata KDV ekleyin ya da KDV dahil bir fiyattaki net tutarı ve vergiyi bulun. GST ve satış vergisi dahil her oranla çalışır.',
+        'faq' => [
+            [
+                'question' => 'Bir fiyattan KDV\'yi nasıl çıkarırım?',
+                'answer' => 'Fiyatı 1 artı oran değerine bölün. %20 KDV ile 120 ÷ 1,20 = 100 olur, yani KDV 20\'dir.',
+            ],
+            [
+                'question' => 'Neden toplamdan doğrudan %20 çıkaramıyorum?',
+                'answer' => 'Çünkü KDV, toplamın değil net fiyatın %20\'sidir. 120\'nin %20\'si 24\'tür, ancak içindeki KDV yalnızca 20\'dir.',
+            ],
+            [
+                'question' => 'Hangi oranı kullanmalıyım?',
+                'answer' => 'Oranlar ülkeye ve ürüne göre değişir. Güncel oranı vergi dairenizden kontrol edin.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Fiyat',
+            'vat_rate' => 'KDV oranı',
+        ],
+        'labels' => [
+            'net' => 'KDV hariç fiyat',
+            'vat' => 'KDV',
+            'gross' => 'KDV dahil fiyat',
+            'price_required' => 'Bir fiyat girin',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnam Maaş Hesaplayıcı',
+        'title' => 'Vietnam Brütten Nete Maaş Hesaplama 2027',
+        'description' => 'Vietnam\'daki bir maaşı brütten nete ya da netten brüte çevirin; 2027 sigorta oranları, aile indirimleri ve gelir vergisi dahildir.',
+        'faq' => [
+            [
+                'question' => 'Vietnam\'da net maaş nasıl hesaplanır?',
+                'answer' => 'Net maaş, brüt maaştan zorunlu sigorta (%10,5) ve gelir vergisi düşüldükten sonra kalan tutardır. Vergi, sigorta ve aile indirimleri düşüldükten sonra kalan tutar üzerinden alınır.',
+            ],
+            [
+                'question' => 'Aile indirimleri nelerdir?',
+                'answer' => 'Kendiniz için ayda 15,5 milyon VND, kayıtlı her bakmakla yükümlü olunan kişi için 6,2 milyon VND.',
+            ],
+            [
+                'question' => 'Sigorta maaşı nedir?',
+                'answer' => 'Şirketinizin sosyal sigorta için bildirdiği maaştır. Brüt maaşınızdan düşükse bu tutarı girin. Maaşın tamamını kullanmak için 0 bırakın.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Aylık maaş (VND)',
+            'dependents' => 'Bakmakla yükümlü olunan kişi sayısı',
+            'insurance_salary' => 'Sigorta maaşı (VND, 0 = maaşın tamamı)',
+        ],
+        'labels' => [
+            'gross' => 'Brüt maaş',
+            'net' => 'Net maaş',
+            'insurance' => 'Sigorta',
+            'social' => 'Sosyal sigorta',
+            'health' => 'Sağlık sigortası',
+            'unemployment' => 'İşsizlik sigortası',
+            'income' => 'Vergi öncesi gelir',
+            'personal_deduction' => 'Kişisel indirim',
+            'dependents_deduction' => 'Bakmakla yükümlü olunan kişi indirimi',
+            'taxable' => 'Vergiye tabi gelir',
+            'tax' => 'Gelir vergisi',
+            'note' => '3 ay veya daha uzun iş sözleşmesi olan vergi mükellefi yerleşikler için, 1 Ocak 2027\'den itibaren geçerli kurallara göre yapılan bir tahmindir. Vergiden muaf ödenekler dahil değildir.',
+            'salary_required' => 'Bir maaş girin',
+            'salary_too_high' => 'Bu maaş hesaplanamayacak kadar yüksek',
+            'insurance_too_high' => 'Sigorta maaşı bu maaş için çok yüksek',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Bahşiş Hesaplama',
+        'title' => 'Bahşiş Hesaplama - Hesabı Bahşişle Bölüşün',
+        'description' => 'Hesaptaki bahşişi ve hesabı bölüştüğünüzde kişi başına düşen tutarı hesaplayın.',
+        'faq' => [
+            [
+                'question' => 'Ne kadar bahşiş vermeliyim?',
+                'answer' => 'Ülkeye göre değişir. ABD\'de restoranlarda %15 ile %20 arası olağandır; birçok başka ülkede ise servis ücrete dahildir ya da küçük bir tutar yeterlidir.',
+            ],
+            [
+                'question' => 'Bahşişi vergiden önceki mi sonraki tutar üzerinden vermeliyim?',
+                'answer' => 'İkisi de olur. Vergiden önceki tutar geleneksel tercihtir ve biraz daha düşük bahşiş çıkarır.',
+            ],
+            [
+                'question' => 'Yukarı yuvarlama ne işe yarar?',
+                'answer' => 'Her pay bir sonraki tam tutara yükseltilir ve aradaki fark bahşişe eklenir.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Hesap',
+            'tip_percent' => 'Bahşiş',
+            'people' => 'Kişi sayısı',
+        ],
+        'labels' => [
+            'per_person' => 'Kişi başı ödeme',
+            'tip' => 'Bahşiş',
+            'bill' => 'Hesap',
+            'total' => 'Bahşişli toplam',
+            'people' => 'Kişi sayısı',
+            'tip_per_person' => 'Kişi başı bahşiş',
+            'bill_required' => 'Hesap tutarını girin',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'GPA Hesaplama',
+        'title' => 'GPA Hesaplama - Kredilere Göre Not Ortalaması',
+        'description' => 'Harf notlarından 4.0 üzerinden not ortalamanızı veya sayısal notların herhangi bir ölçekte ağırlıklı ortalamasını hesaplayın.',
+        'faq' => [
+            [
+                'question' => 'GPA nasıl hesaplanır?',
+                'answer' => 'Her notun puanını dersin kredisiyle çarpın, sonuçları toplayın ve toplam krediye bölün.',
+            ],
+            [
+                'question' => 'Her harf notu kaç puandır?',
+                'answer' => 'A 4, B 3, C 2, D 1 ve F 0 puandır. Artı 0,3 ekler, eksi 0,3 düşer; ancak A+ da 4 sayılır.',
+            ],
+            [
+                'question' => '10, 20 veya 100 üzerinden notlar için kullanabilir miyim?',
+                'answer' => 'Evet. Sayısal notları seçin ve tüm notları aynı ölçekte girin. Sonuç da bu ölçekte olur.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Ders',
+            'credits' => 'Kredi',
+            'grade' => 'Not',
+            'add' => 'Ders ekle',
+            'remove' => 'Dersi kaldır',
+            'gpa' => 'GPA',
+            'average' => 'Ortalama',
+            'total_credits' => 'Toplam kredi',
+            'empty' => 'En az bir ders için not seçin.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online Zamanlayıcı',
+        'title' => 'Online Zamanlayıcı, Kronometre ve Pomodoro - Sesli ve Ücretsiz',
+        'description' => 'Sesli geri sayım zamanlayıcısı, tur zamanlı kronometre ve odaklanarak çalışmak için Pomodoro zamanlayıcısı, hepsi tek sayfada.',
+        'faq' => [
+            [
+                'question' => 'Zamanlayıcı başka bir sekmede çalışmaya devam eder mi?',
+                'answer' => 'Evet. Başka sekmeleri kullanırken de saymaya devam eder ve çalar, kalan süre sekme başlığında görünür. Sekmeyi kapatmayın ve bilgisayarın uykuya geçmesine izin vermeyin.',
+            ],
+            [
+                'question' => 'Neden ses duymuyorum?',
+                'answer' => 'Sesin açık olduğunu, sekmenin sessize alınmadığını ve ses seviyesinin yüksek olduğunu kontrol edin. Telefonda ayrıca sessiz modu kapatın.',
+            ],
+            [
+                'question' => 'Pomodoro tekniği nedir?',
+                'answer' => '25 dakika çalışır, 5 dakika dinlenirsiniz. Dört oturumdan sonra 15 dakikalık daha uzun bir mola verirsiniz.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Saat',
+            'minutes' => 'Dakika',
+            'seconds' => 'Saniye',
+            'minutes_short' => 'dk',
+            'start' => 'Başlat',
+            'pause' => 'Duraklat',
+            'lap' => 'Tur',
+            'skip' => 'Atla',
+            'finished' => 'Süre doldu!',
+            'focus' => 'Odaklanma',
+            'short_break' => 'Kısa mola',
+            'long_break' => 'Uzun mola',
+            'sessions' => 'Tamamlanan oturumlar',
+            'lap_time' => 'Tur süresi',
+            'total_time' => 'Toplam süre',
+        ],
+    ],
 ];

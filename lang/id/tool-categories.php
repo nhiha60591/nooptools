@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Kalkulator sehari-hari',
-        'description' => 'Hitung persentase, diskon, usia tepat, dan indeks massa tubuh (IMT).',
+        'name' => 'Alat sehari-hari',
+        'description' => 'Hitung persentase, usia, BMI, nilai, dan tip, serta ukur waktu apa pun dengan hitung mundur atau stopwatch.',
     ],
 ];

@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Mfumo huu unachukua muda mrefu sana. Urahisishe, kwa mfano kwa kuondoa marudio yaliyoundwa ndani ya mengine.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Kipunguza Ukubwa wa HTML, CSS & JavaScript',
+        'title' => 'Kipunguza Ukubwa wa HTML, CSS & JS - Punguza Msimbo Mtandaoni',
+        'description' => 'Ondoa maoni na nafasi zisizo za lazima kutoka kwa HTML, CSS au JavaScript ili kurasa zipakie haraka. Msimbo huchakatwa kwenye kivinjari chako.',
+        'faq' => [
+            [
+                'question' => 'Je, kupunguza ukubwa kunabadilisha jinsi msimbo wangu unavyofanya kazi?',
+                'answer' => 'Hapana. Zana hii huondoa tu maoni na nafasi tupu ambazo vivinjari huzipuuza. Haibadilishi majina ya vigeu wala kuandika upya msimbo wako.',
+            ],
+            [
+                'question' => 'Je, naweza kurudisha msimbo uliopunguzwa kuwa msimbo unaosomeka?',
+                'answer' => 'Ndiyo, tumia Code Beautifier kuongeza mistari mipya na nafasi za ukingoni tena. Maoni yameondoka moja kwa moja, kwa hiyo hifadhi faili yako asili.',
+            ],
+            [
+                'question' => 'Kwa nini matokeo ya JavaScript ni makubwa kuliko ya vipunguzaji vingine?',
+                'answer' => 'Zana za ujenzi kama Terser pia hufupisha majina ya vigeu na kuandika upya semi. Hilo huokoa zaidi, lakini linaweza kuharibu msimbo unaotegemea majina.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'JavaScript hii ina hitilafu ya sintaksia',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Kipangilia YAML',
+        'title' => 'Kipangilia na Kikagua YAML - Rekebisha Nafasi za Ukingoni Mtandaoni',
+        'description' => 'Panga YAML kwa nafasi za ukingoni zinazofanana, ikague kwa makosa na upange funguo zake. Maoni, nukuu na nambari hubaki kama ulivyoandika.',
+        'faq' => [
+            [
+                'question' => 'Je, maoni yangu yanahifadhiwa?',
+                'answer' => 'Ndiyo. Maoni hubaki karibu na ufunguo au thamani yanakohusika. Mistari tupu huondolewa.',
+            ],
+            [
+                'question' => 'Je, kupanga kunabadilisha thamani zangu?',
+                'answer' => 'Hapana. Thamani kama 1.10, yes na 0o14 huandikwa kama ulivyoziandika, na maandishi yaliyo kwenye nukuu hubaki hivyo.',
+            ],
+            [
+                'question' => 'Kwa nini YAML haikubali tab?',
+                'answer' => 'Kiwango cha YAML huruhusu nafasi tu kwa ajili ya uingizaji. Badilisha kila tab kwa nafasi, kisha panga tena.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML si sahihi',
+            'comments_removed' => 'Maoni hayakuweza kuhifadhiwa katika faili hii',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Kieleza Semi za Cron',
+        'title' => 'Kieleza Semi za Cron - Maana na Nyakati za Utekelezaji Zijazo',
+        'description' => 'Bandika ratiba ya cron uone maana ya kila sehemu na nyakati zijazo itakapotekelezwa kwenye saa za eneo lako.',
+        'faq' => [
+            [
+                'question' => 'Sehemu tano zina maana gani?',
+                'answer' => 'Kutoka kushoto kwenda kulia: dakika, saa, siku ya mwezi, mwezi na siku ya wiki. Nyota humaanisha kila thamani.',
+            ],
+            [
+                'question' => '*/15 inamaanisha nini?',
+                'answer' => 'Kila vipimo 15, kuanzia thamani ya chini kabisa. Kwenye sehemu ya dakika inamaanisha dakika 0, 15, 30 na 45 baada ya saa.',
+            ],
+            [
+                'question' => 'Kwa nini kazi yangu inaendeshwa siku nisizotarajia?',
+                'answer' => 'Ukiweka siku ya mwezi na siku ya wiki zote mbili, cron huendesha pale mojawapo inapolingana, si tu pale zote mbili zinapolingana.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Dakika',
+            'hour' => 'Saa',
+            'day' => 'Siku ya mwezi',
+            'month' => 'Mwezi',
+            'weekday' => 'Siku ya wiki',
+            'every_minute' => 'kila dakika',
+            'every_hour' => 'kila saa',
+            'every_day' => 'kila siku',
+            'every_month' => 'kila mwezi',
+            'every_weekday' => 'kila siku ya wiki',
+            'either_day' => 'Hutekelezwa pale siku ya mwezi au siku ya wiki inapolingana.',
+            'next_runs' => 'Utekelezaji unaofuata',
+            'never' => 'Ratiba hii haitekelezwi kamwe, kwa sababu tarehe hiyo haipo.',
+            'five_fields' => 'Ratiba ya cron inahitaji sehemu 5: ":line"',
+            'seconds_field' => 'Hii inaonekana kama ratiba yenye sehemu ya sekunde. Ondoa sehemu ya kwanza na utumie sehemu 5: ":line"',
+            'invalid_field' => 'Sehemu ya :field: ":value" si sahihi',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Kisimbaji na Kisimbuaji cha HTML Entity',
+        'title' => 'Kisimbaji na Kisimbuaji cha HTML Entity - Escape HTML Mtandaoni',
+        'description' => 'Badilisha herufi kama <, > na & kuwa HTML entities ili zionekane kama maandishi, au rudisha entities kuwa herufi za kawaida.',
+        'faq' => [
+            [
+                'question' => 'Ni lini ninahitaji kusimba HTML?',
+                'answer' => 'Unapotaka ukurasa uonyeshe msimbo au herufi maalum kama maandishi. Bila kusimba, kivinjari husoma <b> kama tagi badala ya kuionyesha.',
+            ],
+            [
+                'question' => 'Ni herufi zipi husimbwa kila wakati?',
+                'answer' => 'Tano zenye maana katika HTML: &, <, >, " na \'. Washa chaguo la kusimba pia herufi zenye alama, alama maalum na emoji.',
+            ],
+            [
+                'question' => 'Je, kusimba kunafanya data ya mtumiaji kuwa salama?',
+                'answer' => 'Ni salama kwa maandishi kati ya tagi na ndani ya sifa zilizo kwenye nukuu. Haitoshi ndani ya skripti, mitindo au viungo, kwa hiyo tumia escaping ya framework yako huko.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Ondoa Mistari Iliyorudiwa',
+        'title' => 'Ondoa Mistari Iliyorudiwa Mtandaoni - Safisha Orodha',
+        'description' => 'Futa mistari iliyorudiwa kwenye orodha na uweke wa kwanza wa kila mmoja, kwa mpangilio wa awali. Inafaa kwa barua pepe, maneno muhimu na kumbukumbu za log.',
+        'faq' => [
+            [
+                'question' => 'Ni nakala ipi ya mstari huwekwa?',
+                'answer' => 'Ya kwanza. Mistari iliyobaki hubaki katika mpangilio uleule.',
+            ],
+            [
+                'question' => 'Kwa nini mistari miwili inayoonekana sawa yote imewekwa?',
+                'answer' => 'Huenda inatofautiana kwa herufi kubwa au nafasi. Washa Puuza herufi kubwa/ndogo na Punguza nafasi za mistari ili izingatiwe kuwa sawa.',
+            ],
+            [
+                'question' => 'Je, kuna kikomo cha ukubwa?',
+                'answer' => 'Hakuna kikomo maalum. Orodha zenye mamia ya maelfu ya mistari hufanya kazi kwenye kompyuta nyingi, kwa sababu kila kitu hufanyika kwenye kivinjari chako.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Panga Mistari',
+        'title' => 'Panga Mistari kwa Alfabeti Mtandaoni - A hadi Z, Urefu, Nasibu',
+        'description' => 'Panga orodha kwa alfabeti, igeuze kinyume, ipange kwa urefu wa mstari au ichanganye kwa nasibu.',
+        'faq' => [
+            [
+                'question' => 'Namba hupangwaje?',
+                'answer' => 'Ukiwasha Panga namba kwa thamani, "item 2" huja kabla ya "item 10". Izime ili kulinganisha tarakimu moja moja.',
+            ],
+            [
+                'question' => 'Herufi zenye alama hupangwaje?',
+                'answer' => 'Kwa alfabeti ya lugha unayotumia tovuti hii, hivyo herufi kama é au ñ huwekwa mahali msomaji mzawa anapotarajia.',
+            ],
+            [
+                'question' => 'Je, naweza kuchanganya orodha zaidi ya mara moja?',
+                'answer' => 'Ndiyo. Chagua mpangilio mwingine kisha Changanya tena, au hariri maandishi, ili kupata mpangilio mpya wa nasibu.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Kitengeneza Maandishi ya Mapambo',
+        'title' => 'Kitengeneza Maandishi ya Mapambo - Nakili na Bandika Fonti',
+        'description' => 'Geuza maandishi ya kawaida kuwa mazito, yenye mlalo, ya maandishi ya mkono, ya gothic na mitindo mingine ya kunakili kwenye wasifu wa mitandao ya kijamii, machapisho na gumzo.',
+        'faq' => [
+            [
+                'question' => 'Je, hizi ni fonti halisi?',
+                'answer' => 'Hapana. Ni herufi maalum za Unicode zinazofanana na herufi zenye mtindo, hivyo huhifadhi mwonekano wake popote unapozibandika.',
+            ],
+            [
+                'question' => 'Kwa nini naona visanduku tupu?',
+                'answer' => 'Kifaa au programu haina fonti yenye herufi hizo. Jaribu mtindo mwingine, kwani mzito na wenye mlalo hufanya kazi katika maeneo mengi zaidi.',
+            ],
+            [
+                'question' => 'Je, kuna hasara zozote?',
+                'answer' => 'Visoma skrini vinaweza kuruka herufi hizi au kuzisoma moja baada ya nyingine, na utafutaji haupati maandishi haya kila wakati. Zitumie kwa mapambo, si kwa taarifa muhimu.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Herufi nzito',
+            'italic' => 'Herufi mlalo',
+            'bold_italic' => 'Herufi nzito mlalo',
+            'sans_bold' => 'Nzito ya kisasa',
+            'sans_italic' => 'Mlalo wa kisasa',
+            'script' => 'Maandishi ya mkono',
+            'bold_script' => 'Maandishi ya mkono mazito',
+            'gothic' => 'Gothic',
+            'double_struck' => 'Mstari maradufu',
+            'monospace' => 'Taipureta',
+            'circled' => 'Duara',
+            'squared' => 'Miraba',
+            'wide' => 'Pana',
+            'strikethrough' => 'Mstari katikati',
+            'underline' => 'Mstari chini',
+            'upside_down' => 'Juu chini',
+            'copy' => 'Nakili',
+            'copied' => 'Imenakiliwa!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Kitengeneza Favicon',
+        'title' => 'Kitengeneza Favicon - Tengeneza favicon.ico na Aikoni za Programu kutoka kwa Picha',
+        'description' => 'Geuza nembo au picha kuwa favicon.ico na saizi zote za aikoni ambazo tovuti inahitaji, pamoja na HTML ya kuziweka.',
+        'faq' => [
+            [
+                'question' => 'Kifurushi kina nini?',
+                'answer' => 'ZIP yenye favicon.ico (pikseli 16, 32 na 48), aikoni za PNG kuanzia pikseli 16 hadi 512, aikoni ya Apple touch, web manifest na msimbo wa HTML.',
+            ],
+            [
+                'question' => 'Nianze na picha ya aina gani?',
+                'answer' => 'Picha ya mraba ya angalau pikseli 512 × 512 yenye umbo rahisi. Maelezo madogo na maandishi marefu hupotea kwenye pikseli 16.',
+            ],
+            [
+                'question' => 'Kwa nini favicon yangu ya zamani bado inaonekana?',
+                'answer' => 'Vivinjari huhifadhi favicon kwa muda mrefu. Fungua ukurasa kwenye dirisha la faragha au futa akiba (cache) ili kuona mpya.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Faili hii haikuweza kusomwa kama picha',
+            'small_image' => 'Picha hii ina pikseli :size tu. Aikoni kubwa zaidi zinaweza kuonekana zimefifia, kwa hiyo tumia angalau 512 × 512 ikiwezekana.',
+            'html_heading' => 'Weka hii ndani ya <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Gurudumu la Bahati',
+        'title' => 'Gurudumu la Bahati - Zungusha Gurudumu Kuchagua Jina Kwa Nasibu',
+        'description' => 'Ongeza majina au chaguo, zungusha gurudumu na uliache lichague moja kwa nasibu. Kwa zawadi, madarasa, michezo na maamuzi.',
+        'faq' => [
+            [
+                'question' => 'Je, gurudumu ni la haki?',
+                'answer' => 'Ndiyo. Kila chaguo lina nafasi sawa kwenye kila mzunguko. Mshindi huchaguliwa na kitengeneza nasibu salama cha kivinjari chako kabla gurudumu halijaanza kuzunguka.',
+            ],
+            [
+                'question' => 'Je, naweza kumpa chaguo moja nafasi nzuri zaidi?',
+                'answer' => 'Ndiyo. Liongeze kwenye mstari zaidi ya mmoja, na kila mstari hupata kipande chake.',
+            ],
+            [
+                'question' => 'Nitachaguaje washindi kadhaa tofauti?',
+                'answer' => 'Washa Mshindi aondolewe baada ya kila mzunguko, ili hakuna anayeweza kushinda mara mbili.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Chaguo :number',
+            'entries' => 'Washiriki (mmoja kwa kila mstari)',
+            'spin' => 'Zungusha',
+            'winner' => 'Mshindi ni',
+            'history' => 'Matokeo ya awali',
+            'need_two' => 'Ongeza angalau washiriki wawili ili kuzungusha.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Kibadilishaji cha Saa za Kanda',
+        'title' => 'Kibadilishaji cha Saa za Kanda - Linganisha Saa Duniani Kote',
+        'description' => 'Badilisha tarehe na saa hadi kanda nyingine ya saa na uone saa ni ngapi katika miji mikuu. Saa za majira ya joto zimejumuishwa.',
+        'faq' => [
+            [
+                'question' => 'Je, saa za majira ya joto (daylight saving) zinazingatiwa?',
+                'answer' => 'Ndiyo. Kibadilishaji hutumia kanuni zinazotumika katika kila jiji katika tarehe uliyochagua, si za leo.',
+            ],
+            [
+                'question' => 'UTC ni nini?',
+                'answer' => 'Coordinated Universal Time, kiwango ambacho kanda zote za saa hupimwa kutoka kwake. UTC+7 ni saa 7 mbele yake.',
+            ],
+            [
+                'question' => 'Jiji langu halimo kwenye orodha. Nichague lipi?',
+                'answer' => 'Chagua jiji lililo katika kanda hiyo hiyo ya saa. Kwa nchi nyingi, mji mkuu au jiji kubwa zaidi linafaa.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Tarehe',
+            'time' => 'Saa',
+        ],
+        'labels' => [
+            'difference' => 'Tofauti ya saa',
+            'ahead' => ':city iko mbele kwa :hours',
+            'behind' => ':city iko nyuma kwa :hours',
+            'same_time' => 'Saa sawa',
+            'skipped' => 'Saa zinasogezwa mbele wakati huu, kwa hiyo saa hii haipo katika kanda ya kwanza ya saa. Saa halali inayofuata imetumika.',
+            'date_required' => 'Weka tarehe na saa',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Kikokotoo cha VAT',
+        'title' => 'Kikokotoo cha VAT - Ongeza au Ondoa VAT na GST',
+        'description' => 'Ongeza VAT kwenye bei, au pata bei halisi na kodi katika bei ambayo tayari inajumuisha VAT. Inafanya kazi na kiwango chochote, ikiwemo GST na kodi ya mauzo.',
+        'faq' => [
+            [
+                'question' => 'Nitaondoaje VAT kwenye bei?',
+                'answer' => 'Gawanya bei kwa 1 ongeza kiwango. Kwa VAT ya 20%, 120 ÷ 1.20 = 100, kwa hiyo VAT ni 20.',
+            ],
+            [
+                'question' => 'Kwa nini siwezi kutoa tu 20% kutoka jumla?',
+                'answer' => 'Kwa sababu VAT ni 20% ya bei halisi, si ya jumla. 20% ya 120 ni 24, lakini VAT iliyomo ni 20 tu.',
+            ],
+            [
+                'question' => 'Nitumie kiwango gani?',
+                'answer' => 'Viwango hutegemea nchi na bidhaa. Angalia kiwango cha sasa kwa mamlaka yako ya kodi.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Bei',
+            'vat_rate' => 'Kiwango cha VAT',
+        ],
+        'labels' => [
+            'net' => 'Bei bila VAT',
+            'vat' => 'VAT',
+            'gross' => 'Bei pamoja na VAT',
+            'price_required' => 'Weka bei',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Kikokotoo cha Mshahara wa Vietnam',
+        'title' => 'Kikokotoo cha Mshahara Ghafi hadi Halisi Vietnam 2027',
+        'description' => 'Badilisha mshahara wa Vietnam kutoka ghafi hadi halisi au halisi hadi ghafi, kwa viwango vya bima vya 2027, makato ya familia na kodi ya mapato ya kibinafsi.',
+        'faq' => [
+            [
+                'question' => 'Mshahara halisi unakokotolewaje nchini Vietnam?',
+                'answer' => 'Mshahara halisi ni mshahara ghafi ukitoa bima ya lazima (10.5%) na kodi ya mapato ya kibinafsi. Kodi hutozwa kwenye kiasi kinachobaki baada ya bima na makato ya familia.',
+            ],
+            [
+                'question' => 'Makato ya familia ni yapi?',
+                'answer' => 'VND milioni 15.5 kwa mwezi kwa ajili yako mwenyewe na VND milioni 6.2 kwa kila mtegemezi aliyesajiliwa.',
+            ],
+            [
+                'question' => 'Mshahara wa bima ni nini?',
+                'answer' => 'Mshahara ambao kampuni yako huutangaza kwa bima ya jamii. Ikiwa ni chini ya mshahara wako ghafi, uingize. Acha 0 ili kutumia mshahara kamili.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Mshahara wa kila mwezi (VND)',
+            'dependents' => 'Idadi ya wategemezi',
+            'insurance_salary' => 'Mshahara wa bima (VND, 0 = mshahara kamili)',
+        ],
+        'labels' => [
+            'gross' => 'Mshahara ghafi',
+            'net' => 'Mshahara halisi',
+            'insurance' => 'Bima',
+            'social' => 'Bima ya jamii',
+            'health' => 'Bima ya afya',
+            'unemployment' => 'Bima ya ukosefu wa ajira',
+            'income' => 'Mapato kabla ya kodi',
+            'personal_deduction' => 'Kato la kibinafsi',
+            'dependents_deduction' => 'Kato la wategemezi',
+            'taxable' => 'Mapato yanayotozwa kodi',
+            'tax' => 'Kodi ya mapato ya kibinafsi',
+            'note' => 'Makadirio kwa wakazi wa kodi wenye mkataba wa kazi wa miezi 3 au zaidi, kwa kutumia kanuni zinazotumika kuanzia 1 Januari 2027. Posho zisizotozwa kodi hazijajumuishwa.',
+            'salary_required' => 'Weka mshahara',
+            'salary_too_high' => 'Mshahara huu ni mkubwa mno kukokotoa',
+            'insurance_too_high' => 'Mshahara wa bima ni mkubwa mno kwa mshahara huu',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Kikokotoo cha Bakshishi',
+        'title' => 'Kikokotoo cha Bakshishi - Gawanya Bili pamoja na Bakshishi',
+        'description' => 'Kokotoa bakshishi ya bili na kiasi anacholipa kila mtu mnapogawana.',
+        'faq' => [
+            [
+                'question' => 'Nitoe bakshishi kiasi gani?',
+                'answer' => 'Inategemea nchi. Nchini Marekani 15% hadi 20% ni kawaida kwenye migahawa, ilhali katika nchi nyingi nyingine huduma hujumuishwa au kiasi kidogo kinatosha.',
+            ],
+            [
+                'question' => 'Nitoe bakshishi kwa kiasi cha kabla au baada ya kodi?',
+                'answer' => 'Yoyote ni sawa. Kiasi cha kabla ya kodi ndicho chaguo la kawaida na hutoa bakshishi ndogo kidogo.',
+            ],
+            [
+                'question' => 'Kuzungusha juu hufanya nini?',
+                'answer' => 'Kila sehemu hupanda hadi kiasi kizima kinachofuata, na ziada huongezwa kwenye bakshishi.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Bili',
+            'tip_percent' => 'Bakshishi',
+            'people' => 'Idadi ya watu',
+        ],
+        'labels' => [
+            'per_person' => 'Kila mtu analipa',
+            'tip' => 'Bakshishi',
+            'bill' => 'Bili',
+            'total' => 'Jumla pamoja na bakshishi',
+            'people' => 'Watu',
+            'tip_per_person' => 'Bakshishi kwa kila mtu',
+            'bill_required' => 'Weka kiasi cha bili',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Kikokotoo cha GPA',
+        'title' => 'Kikokotoo cha GPA - Wastani wa Alama kwa Vipimo vya Masomo',
+        'description' => 'Kokotoa wastani wa alama zako kutoka kwa alama za herufi kwenye kipimo cha 4.0, au wastani wa uzito wa alama za namba kwenye kipimo chochote.',
+        'faq' => [
+            [
+                'question' => 'GPA huhesabiwaje?',
+                'answer' => 'Zidisha pointi za kila alama kwa vipimo vya somo (credits), jumlisha matokeo kisha ugawanye kwa jumla ya vipimo.',
+            ],
+            [
+                'question' => 'Kila herufi ina pointi ngapi?',
+                'answer' => 'A ni 4, B ni 3, C ni 2, D ni 1 na F ni 0. Alama ya plus huongeza 0.3 na minus hupunguza 0.3, lakini A+ pia huhesabiwa kama 4.',
+            ],
+            [
+                'question' => 'Je, naweza kuitumia kwa alama za 10, 20 au 100?',
+                'answer' => 'Ndiyo. Chagua alama za namba na uweke kila alama kwenye kipimo kilekile. Matokeo pia yatakuwa kwenye kipimo hicho.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Somo',
+            'credits' => 'Vipimo (credits)',
+            'grade' => 'Alama',
+            'add' => 'Ongeza somo',
+            'remove' => 'Ondoa somo',
+            'gpa' => 'GPA',
+            'average' => 'Wastani',
+            'total_credits' => 'Jumla ya vipimo',
+            'empty' => 'Chagua alama kwa angalau somo moja.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Kipima Muda Mtandaoni',
+        'title' => 'Kipima Muda Mtandaoni, Saa ya Kupima Muda na Pomodoro - Bila Malipo na Sauti',
+        'description' => 'Kipima muda cha kuhesabu kinyume chenye sauti, saa ya kupima muda yenye raundi na kipima muda cha Pomodoro kwa kazi yenye umakini, vyote katika ukurasa mmoja.',
+        'faq' => [
+            [
+                'question' => 'Je, kipima muda huendelea kufanya kazi katika kichupo kingine?',
+                'answer' => 'Ndiyo. Huendelea kuhesabu na bado hulia unapotumia vichupo vingine, na muda uliobaki huonekana kwenye kichwa cha kichupo. Usifunge kichupo wala usiruhusu kompyuta ilale.',
+            ],
+            [
+                'question' => 'Kwa nini sisikii sauti?',
+                'answer' => 'Hakikisha Sauti imewashwa, kichupo hakijazimwa sauti na sauti imepandishwa. Kwenye simu, zima pia hali ya kimya.',
+            ],
+            [
+                'question' => 'Mbinu ya Pomodoro ni nini?',
+                'answer' => 'Unafanya kazi kwa dakika 25, kisha unapumzika dakika 5. Baada ya vipindi vinne unapumzika kwa muda mrefu zaidi wa dakika 15.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Saa',
+            'minutes' => 'Dakika',
+            'seconds' => 'Sekunde',
+            'minutes_short' => 'dak',
+            'start' => 'Anza',
+            'pause' => 'Sitisha',
+            'lap' => 'Raundi',
+            'skip' => 'Ruka',
+            'finished' => 'Muda umekwisha!',
+            'focus' => 'Umakini',
+            'short_break' => 'Mapumziko mafupi',
+            'long_break' => 'Mapumziko marefu',
+            'sessions' => 'Vipindi vilivyokamilika',
+            'lap_time' => 'Muda wa mzunguko',
+            'total_time' => 'Jumla ya muda',
+        ],
+    ],
 ];

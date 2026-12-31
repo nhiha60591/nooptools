@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Tento vzor trvá příliš dlouho. Zjednodušte ho, například odstraněním vnořených opakování.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Minifikátor HTML, CSS a JavaScriptu',
+        'title' => 'Minifikátor HTML, CSS a JS – zmenšete kód online',
+        'description' => 'Odstraňte z HTML, CSS nebo JavaScriptu komentáře a zbytečné mezery, aby se stránky načítaly rychleji. Kód se zpracovává ve vašem prohlížeči.',
+        'faq' => [
+            [
+                'question' => 'Změní minifikace fungování mého kódu?',
+                'answer' => 'Ne. Tento nástroj odstraňuje pouze komentáře a bílé znaky, které prohlížeče ignorují. Nepřejmenovává proměnné ani nepřepisuje váš kód.',
+            ],
+            [
+                'question' => 'Můžu minifikovaný kód převést zpět na čitelný?',
+                'answer' => 'Ano, použijte Code Beautifier, který znovu přidá zalomení řádků a odsazení. Komentáře jsou ale nenávratně pryč, proto si ponechte původní soubor.',
+            ],
+            [
+                'question' => 'Proč je výsledek JavaScriptu větší než u jiných minifikátorů?',
+                'answer' => 'Build nástroje jako Terser navíc zkracují názvy proměnných a přepisují výrazy. Ušetří tak víc, ale může to rozbít kód, který se na názvy spoléhá.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Tento JavaScript obsahuje syntaktickou chybu',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Formátovač YAML',
+        'title' => 'Formátovač a validátor YAML – oprava odsazení online',
+        'description' => 'Naformátujte YAML s jednotným odsazením, zkontrolujte chyby a seřaďte klíče. Komentáře, uvozovky i čísla zůstanou tak, jak jste je napsali.',
+        'faq' => [
+            [
+                'question' => 'Zachovají se moje komentáře?',
+                'answer' => 'Ano. Komentáře zůstanou u klíče nebo hodnoty, ke kterým patří. Prázdné řádky se odstraní.',
+            ],
+            [
+                'question' => 'Změní formátování moje hodnoty?',
+                'answer' => 'Ne. Hodnoty jako 1.10, yes a 0o14 se zapíšou přesně tak, jak byly zadány, a text v uvozovkách v uvozovkách zůstane.',
+            ],
+            [
+                'question' => 'Proč YAML nepřijímá tabulátory?',
+                'answer' => 'Standard YAML povoluje pro odsazení pouze mezery. Nahraďte každý tabulátor mezerami a naformátujte znovu.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Neplatný YAML',
+            'comments_removed' => 'V tomto souboru nebylo možné komentáře zachovat',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Vysvětlení výrazů cron',
+        'title' => 'Vysvětlení výrazu cron – význam a další spuštění',
+        'description' => 'Vložte plán cron a zobrazí se, co jednotlivá pole znamenají a kdy se úloha příště spustí ve vašem časovém pásmu.',
+        'faq' => [
+            [
+                'question' => 'Co znamená pět polí?',
+                'answer' => 'Zleva doprava: minuta, hodina, den v měsíci, měsíc a den v týdnu. Hvězdička znamená každou hodnotu.',
+            ],
+            [
+                'question' => 'Co znamená */15?',
+                'answer' => 'Každých 15 jednotek od nejnižší hodnoty. V poli minut to znamená v 0., 15., 30. a 45. minutě každé hodiny.',
+            ],
+            [
+                'question' => 'Proč se moje úloha spouští ve dnech, které jsem nečekal(a)?',
+                'answer' => 'Pokud nastavíte den v měsíci i den v týdnu, cron se spustí, když platí kterýkoli z nich, ne jen když platí oba.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minuta',
+            'hour' => 'Hodina',
+            'day' => 'Den v měsíci',
+            'month' => 'Měsíc',
+            'weekday' => 'Den v týdnu',
+            'every_minute' => 'každou minutu',
+            'every_hour' => 'každou hodinu',
+            'every_day' => 'každý den',
+            'every_month' => 'každý měsíc',
+            'every_weekday' => 'každý den v týdnu',
+            'either_day' => 'Spustí se, když sedí buď den v měsíci, nebo den v týdnu.',
+            'next_runs' => 'Další spuštění',
+            'never' => 'Tento plán se nikdy nespustí, protože takové datum neexistuje.',
+            'five_fields' => 'Plán cronu potřebuje 5 polí: ":line"',
+            'seconds_field' => 'Vypadá to jako plán s polem pro sekundy. Odstraňte první pole a použijte 5 polí: ":line"',
+            'invalid_field' => 'Pole :field: ":value" není platné',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Kodér a dekodér HTML entit',
+        'title' => 'Kodér a dekodér HTML entit – escapování HTML online',
+        'description' => 'Převeďte znaky jako <, > a & na HTML entity, aby se zobrazily jako text, nebo entity převeďte zpět na běžné znaky.',
+        'faq' => [
+            [
+                'question' => 'Kdy potřebuji kódovat HTML?',
+                'answer' => 'Když chcete, aby stránka zobrazila kód nebo speciální znaky jako text. Bez kódování prohlížeč bere <b> jako značku a nezobrazí ji.',
+            ],
+            [
+                'question' => 'Které znaky se kódují vždy?',
+                'answer' => 'Těch pět, které mají v HTML zvláštní význam: &, <, >, " a \'. Zapněte volbu, která kóduje i diakritiku, symboly a emoji.',
+            ],
+            [
+                'question' => 'Je uživatelský vstup po zakódování bezpečný?',
+                'answer' => 'Pro text mezi značkami a v atributech v uvozovkách ano. Uvnitř skriptů, stylů nebo odkazů to nestačí, tam použijte escapování svého frameworku.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Odstranění duplicitních řádků',
+        'title' => 'Odstranění duplicitních řádků online – vyčištění seznamu',
+        'description' => 'Smažte opakující se řádky ze seznamu a ponechte vždy první výskyt v původním pořadí. Hodí se pro e-maily, klíčová slova a logy.',
+        'faq' => [
+            [
+                'question' => 'Která kopie řádku se ponechá?',
+                'answer' => 'První. Ostatní řádky zůstanou ve stejném pořadí.',
+            ],
+            [
+                'question' => 'Proč se ponechají dva řádky, které vypadají stejně?',
+                'answer' => 'Mohou se lišit velikostí písmen nebo mezerami. Zapněte Ignorovat velikost písmen a Oříznout řádky, aby se brály jako stejné.',
+            ],
+            [
+                'question' => 'Existuje omezení velikosti?',
+                'answer' => 'Pevný limit neexistuje. Seznamy se stovkami tisíc řádků fungují na většině počítačů, protože vše běží ve vašem prohlížeči.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Řazení řádků',
+        'title' => 'Řazení řádků podle abecedy online – A–Z, délka, náhodně',
+        'description' => 'Seřaďte seznam podle abecedy, obraťte ho, seřaďte podle délky řádku nebo ho náhodně zamíchejte.',
+        'faq' => [
+            [
+                'question' => 'Jak se řadí čísla?',
+                'answer' => 'Když je zapnuto Řadit čísla podle hodnoty, "item 2" je před "item 10". Vypnutím se porovnává číslici po číslici.',
+            ],
+            [
+                'question' => 'Jak se řadí písmena s diakritikou?',
+                'answer' => 'Podle abecedy jazyka, ve kterém si web prohlížíte, takže písmena jako é nebo ñ jsou tam, kde je rodilý čtenář očekává.',
+            ],
+            [
+                'question' => 'Mohu seznam míchat opakovaně?',
+                'answer' => 'Ano. Zvolte jiné řazení a pak znovu Zamíchat, nebo upravte text, a získáte nové náhodné pořadí.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Generátor ozdobného textu',
+        'title' => 'Generátor ozdobného textu – písma ke zkopírování',
+        'description' => 'Změňte obyčejný text na tučný, kurzívu, psací, gotický a další styly a vložte je do bia na sociálních sítích, příspěvků a chatů.',
+        'faq' => [
+            [
+                'question' => 'Jsou to skutečná písma?',
+                'answer' => 'Ne. Jsou to speciální znaky Unicode, které vypadají jako stylizovaná písmena, takže si vzhled zachovají kamkoli je vložíte.',
+            ],
+            [
+                'question' => 'Proč vidím prázdné čtverečky?',
+                'answer' => 'Zařízení nebo aplikace nemá písmo s těmito znaky. Zkuste jiný styl, tučný a kurzíva fungují na nejvíce místech.',
+            ],
+            [
+                'question' => 'Má to nějaké nevýhody?',
+                'answer' => 'Čtečky obrazovky tato písmena mohou přeskakovat nebo číst po jednom a vyhledávání je ne vždy najde. Používejte je jen jako ozdobu, ne pro důležité informace.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Tučné',
+            'italic' => 'Kurzíva',
+            'bold_italic' => 'Tučná kurzíva',
+            'sans_bold' => 'Moderní tučné',
+            'sans_italic' => 'Moderní kurzíva',
+            'script' => 'Psací písmo',
+            'bold_script' => 'Tučné psací písmo',
+            'gothic' => 'Gotika',
+            'double_struck' => 'Dvojitě přeškrtnuté',
+            'monospace' => 'Psací stroj',
+            'circled' => 'Kolečka',
+            'squared' => 'Čtverečky',
+            'wide' => 'Široké',
+            'strikethrough' => 'Přeškrtnuté',
+            'underline' => 'Podtržené',
+            'upside_down' => 'Vzhůru nohama',
+            'copy' => 'Kopírovat',
+            'copied' => 'Zkopírováno!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Generátor favicon',
+        'title' => 'Generátor favicon - vytvořte favicon.ico a ikony aplikací z obrázku',
+        'description' => 'Změňte logo nebo fotku na favicon.ico a všechny velikosti ikon, které web potřebuje, včetně HTML kódu pro jejich přidání.',
+        'faq' => [
+            [
+                'question' => 'Co obsahuje stažený soubor?',
+                'answer' => 'Archiv ZIP se souborem favicon.ico (16, 32 a 48 pixelů), ikonami PNG od 16 do 512 pixelů, ikonou Apple touch, webovým manifestem a HTML kódem.',
+            ],
+            [
+                'question' => 'Z jakého obrázku mám vyjít?',
+                'answer' => 'Ze čtvercového obrázku o velikosti alespoň 512 × 512 pixelů s jednoduchým tvarem. Drobné detaily a dlouhý text se při 16 pixelech ztratí.',
+            ],
+            [
+                'question' => 'Proč se pořád zobrazuje moje stará favicon?',
+                'answer' => 'Prohlížeče si favicony uchovávají velmi dlouho. Otevřete stránku v anonymním okně nebo vymažte mezipaměť, abyste viděli novou.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Tento soubor nelze načíst jako obrázek',
+            'small_image' => 'Tento obrázek má jen :size pixelů. Větší ikony mohou být rozmazané, proto pokud možno použijte alespoň 512 × 512.',
+            'html_heading' => 'Přidejte do <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Kolo štěstí',
+        'title' => 'Kolo štěstí - roztočte kolo a vyberte náhodné jméno',
+        'description' => 'Přidejte jména nebo možnosti, roztočte kolo a nechte ho vybrat jednu náhodně. Pro soutěže, třídy, hry i rozhodování.',
+        'faq' => [
+            [
+                'question' => 'Je kolo spravedlivé?',
+                'answer' => 'Ano. Každá položka má při každém roztočení stejnou šanci. Výherce vybere bezpečný generátor náhodných čísel ve vašem prohlížeči ještě předtím, než se kolo začne točit.',
+            ],
+            [
+                'question' => 'Mohu dát jedné položce větší šanci?',
+                'answer' => 'Ano. Přidejte ji na více řádků a každý řádek dostane vlastní výseč.',
+            ],
+            [
+                'question' => 'Jak vybrat několik různých výherců?',
+                'answer' => 'Zapněte možnost Odstranit vítěze po každém zatočení, aby nikdo nemohl vyhrát dvakrát.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Možnost :number',
+            'entries' => 'Položky (jedna na řádek)',
+            'spin' => 'Zatočit',
+            'winner' => 'Vítězem je',
+            'history' => 'Předchozí výsledky',
+            'need_two' => 'Pro zatočení přidejte alespoň dvě položky.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Převodník časových pásem',
+        'title' => 'Převodník časových pásem – porovnejte čas po celém světě',
+        'description' => 'Převeďte datum a čas do jiného časového pásma a zjistěte, kolik je hodin ve velkých městech. Včetně letního času.',
+        'faq' => [
+            [
+                'question' => 'Počítá se s letním časem?',
+                'answer' => 'Ano. Převodník používá pravidla platná v jednotlivých městech k vybranému datu, ne k dnešnímu.',
+            ],
+            [
+                'question' => 'Co je UTC?',
+                'answer' => 'Koordinovaný světový čas, standard, od kterého se odvozují všechna časová pásma. UTC+7 předbíhá UTC o 7 hodin.',
+            ],
+            [
+                'question' => 'Moje město v seznamu není. Co mám vybrat?',
+                'answer' => 'Vyberte město ve stejném časovém pásmu. U většiny zemí se hodí hlavní město nebo největší město.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Datum',
+            'time' => 'Čas',
+        ],
+        'labels' => [
+            'difference' => 'Časový rozdíl',
+            'ahead' => ':city předbíhá o :hours',
+            'behind' => ':city zaostává o :hours',
+            'same_time' => 'Stejný čas',
+            'skipped' => 'V tuto chvíli se hodiny posouvají dopředu, takže tento čas v prvním časovém pásmu neexistuje. Byl použit nejbližší následující platný čas.',
+            'date_required' => 'Zadejte datum a čas',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Kalkulačka DPH',
+        'title' => 'Kalkulačka DPH – přidání nebo odečtení DPH',
+        'description' => 'Přičtěte DPH k ceně, nebo zjistěte cenu bez daně a výši daně v ceně, která DPH již obsahuje. Funguje s libovolnou sazbou, včetně GST a daně z prodeje.',
+        'faq' => [
+            [
+                'question' => 'Jak odečtu DPH od ceny?',
+                'answer' => 'Vydělte cenu číslem 1 plus sazba. Při DPH 20 % platí 120 ÷ 1,20 = 100, takže DPH je 20.',
+            ],
+            [
+                'question' => 'Proč nemohu od celkové částky prostě odečíst 20 %?',
+                'answer' => 'Protože DPH je 20 % z ceny bez daně, ne z celkové částky. 20 % ze 120 je 24, ale DPH v ní je jen 20.',
+            ],
+            [
+                'question' => 'Jakou sazbu mám použít?',
+                'answer' => 'Sazby závisejí na zemi a na produktu. Aktuální sazbu si ověřte u své daňové správy.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena',
+            'vat_rate' => 'Sazba DPH',
+        ],
+        'labels' => [
+            'net' => 'Cena bez DPH',
+            'vat' => 'DPH',
+            'gross' => 'Cena s DPH',
+            'price_required' => 'Zadejte cenu',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Kalkulačka mzdy ve Vietnamu',
+        'title' => 'Kalkulačka hrubé a čisté mzdy ve Vietnamu 2027',
+        'description' => 'Převeďte vietnamskou mzdu z hrubé na čistou nebo z čisté na hrubou, s pojistnými sazbami pro rok 2027, odpočty na rodinu a daní z příjmů fyzických osob.',
+        'faq' => [
+            [
+                'question' => 'Jak se ve Vietnamu počítá čistá mzda?',
+                'answer' => 'Čistá mzda je hrubá mzda mínus povinné pojištění (10,5 %) a daň z příjmů fyzických osob. Daň se počítá z částky, která zbude po odečtení pojištění a rodinných odpočtů.',
+            ],
+            [
+                'question' => 'Jaké jsou rodinné odpočty?',
+                'answer' => '15,5 milionu VND měsíčně na sebe a 6,2 milionu VND na každou registrovanou vyživovanou osobu.',
+            ],
+            [
+                'question' => 'Co je pojistný základ (mzda pro pojištění)?',
+                'answer' => 'Mzda, kterou vaše firma vykazuje pro sociální pojištění. Pokud je nižší než vaše hrubá mzda, zadejte ji. Pro použití celé mzdy nechte 0.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Měsíční mzda (VND)',
+            'dependents' => 'Počet vyživovaných osob',
+            'insurance_salary' => 'Mzda pro pojištění (VND, 0 = celá mzda)',
+        ],
+        'labels' => [
+            'gross' => 'Hrubá mzda',
+            'net' => 'Čistá mzda',
+            'insurance' => 'Pojištění',
+            'social' => 'Sociální pojištění',
+            'health' => 'Zdravotní pojištění',
+            'unemployment' => 'Pojištění v nezaměstnanosti',
+            'income' => 'Příjem před zdaněním',
+            'personal_deduction' => 'Odpočet na poplatníka',
+            'dependents_deduction' => 'Odpočet na vyživované osoby',
+            'taxable' => 'Zdanitelný příjem',
+            'tax' => 'Daň z příjmů fyzických osob',
+            'note' => 'Odhad pro daňové rezidenty s pracovní smlouvou na 3 měsíce a déle podle pravidel platných od 1. ledna 2027. Nezahrnuje osvobozené příspěvky.',
+            'salary_required' => 'Zadejte mzdu',
+            'salary_too_high' => 'Tuto mzdu nelze vypočítat, je příliš vysoká',
+            'insurance_too_high' => 'Mzda pro pojištění je pro tuto mzdu příliš vysoká',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Kalkulačka spropitného',
+        'title' => 'Kalkulačka spropitného – rozdělení účtu se spropitným',
+        'description' => 'Spočítejte spropitné z účtu a kolik zaplatí každý, když se účet rozdělí.',
+        'faq' => [
+            [
+                'question' => 'Kolik dát spropitné?',
+                'answer' => 'Záleží na zemi. V USA je v restauracích obvyklých 15 až 20 %, zatímco v mnoha jiných zemích je obsluha v ceně nebo stačí malá částka.',
+            ],
+            [
+                'question' => 'Dávat spropitné z částky před daní, nebo po zdanění?',
+                'answer' => 'Obojí je v pořádku. Částka před daní je tradiční volba a vychází o něco nižší spropitné.',
+            ],
+            [
+                'question' => 'Co dělá zaokrouhlení nahoru?',
+                'answer' => 'Každý podíl se zvýší na nejbližší celou částku a rozdíl se přičte ke spropitnému.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Účet',
+            'tip_percent' => 'Spropitné',
+            'people' => 'Počet lidí',
+        ],
+        'labels' => [
+            'per_person' => 'Každý zaplatí',
+            'tip' => 'Spropitné',
+            'bill' => 'Účet',
+            'total' => 'Celkem s spropitným',
+            'people' => 'Počet osob',
+            'tip_per_person' => 'Spropitné na osobu',
+            'bill_required' => 'Zadejte částku účtu',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Kalkulačka GPA',
+        'title' => 'Kalkulačka GPA – průměr známek podle kreditů',
+        'description' => 'Vypočítejte si průměr známek (GPA) z písmenných známek na škále 4.0 nebo vážený průměr číselných známek na libovolné stupnici.',
+        'faq' => [
+            [
+                'question' => 'Jak se počítá GPA?',
+                'answer' => 'Body za každou známku vynásobte počtem kreditů předmětu, výsledky sečtěte a vydělte celkovým počtem kreditů.',
+            ],
+            [
+                'question' => 'Kolik bodů má které písmeno?',
+                'answer' => 'A má 4 body, B 3, C 2, D 1 a F 0. Plus přidává 0,3 a mínus ubírá 0,3, ale A+ se také počítá jako 4.',
+            ],
+            [
+                'question' => 'Dá se použít i pro známky z 10, 20 nebo 100?',
+                'answer' => 'Ano. Vyberte číselné známky a zadejte všechny na stejné stupnici. Výsledek bude také na této stupnici.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Předmět',
+            'credits' => 'Kredity',
+            'grade' => 'Známka',
+            'add' => 'Přidat předmět',
+            'remove' => 'Odebrat předmět',
+            'gpa' => 'GPA',
+            'average' => 'Průměr',
+            'total_credits' => 'Celkem kreditů',
+            'empty' => 'Vyberte známku alespoň u jednoho předmětu.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online časovač',
+        'title' => 'Online časovač, stopky a pomodoro – zdarma se zvukem',
+        'description' => 'Odpočítávací časovač se zvukem, stopky s mezičasy a pomodoro časovač pro soustředěnou práci, vše na jedné stránce.',
+        'faq' => [
+            [
+                'question' => 'Běží časovač dál i na jiné záložce?',
+                'answer' => 'Ano. Odpočítává dál a zazvoní i při práci na jiných záložkách a zbývající čas se zobrazuje v názvu záložky. Nezavírejte záložku a nenechte počítač přejít do režimu spánku.',
+            ],
+            [
+                'question' => 'Proč neslyším zvuk?',
+                'answer' => 'Zkontrolujte, zda je zapnutý zvuk, záložka není ztlumená a hlasitost je nahlas. V telefonu vypněte také tichý režim.',
+            ],
+            [
+                'question' => 'Co je technika pomodoro?',
+                'answer' => 'Pracujete 25 minut a pak 5 minut odpočíváte. Po čtyřech cyklech následuje delší přestávka 15 minut.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Hodiny',
+            'minutes' => 'Minuty',
+            'seconds' => 'Sekundy',
+            'minutes_short' => 'min',
+            'start' => 'Start',
+            'pause' => 'Pozastavit',
+            'lap' => 'Mezičas',
+            'skip' => 'Přeskočit',
+            'finished' => 'Čas vypršel!',
+            'focus' => 'Soustředění',
+            'short_break' => 'Krátká přestávka',
+            'long_break' => 'Dlouhá přestávka',
+            'sessions' => 'Dokončené sezení',
+            'lap_time' => 'Čas kola',
+            'total_time' => 'Celkový čas',
+        ],
+    ],
 ];

@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Categorii',
 
+    'encode_all' => 'Codifică și diacriticele și simbolurile',
+
+    'remove_empty' => 'Elimină liniile goale',
+
+    'sort_order' => 'Ordine',
+
+    'number_sort' => 'Sortează numerele după valoare',
+
+    'site_name' => 'Numele site-ului',
+
+    'remove_winner' => 'Elimină câștigătorul după fiecare rotire',
+
+    'from_zone' => 'Din fusul orar',
+
+    'to_zone' => 'În fusul orar',
+
+    'wage_region' => 'Regiunea salariului minim',
+
+    'round_up' => 'Rotunjește în sus fiecare parte',
+
+    'grade_type' => 'Note',
+
+    'sound' => 'Sunet',
+
     'choices' => [
         'ai' => 'AI (fotografii)',
         'solid' => 'Fundal uniform (logo-uri)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Paragrafe',
         'sentences' => 'Propoziții',
         'words' => 'Cuvinte',
+        'a_to_z' => 'De la A la Z',
+        'z_to_a' => 'De la Z la A',
+        'shortest' => 'Cele mai scurte primele',
+        'longest' => 'Cele mai lungi primele',
+        'shuffle' => 'Amestecă',
+        'my_time_zone' => 'Fusul meu orar',
+        'add_vat' => 'Adaugă TVA la un preț',
+        'remove_vat' => 'Elimină TVA dintr-un preț',
+        'gross_to_net' => 'Brut → Net',
+        'net_to_gross' => 'Net → Brut',
+        'region_1' => 'Regiunea I (de ex. centrul Hanoiului, Ho Și Min)',
+        'region_2' => 'Regiunea II',
+        'region_3' => 'Regiunea III',
+        'region_4' => 'Regiunea IV',
+        'letter_grades' => 'Litere (scară 4.0)',
+        'number_grades' => 'Numere (orice scară)',
+        'countdown' => 'Numărătoare inversă',
+        'stopwatch' => 'Cronometru',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

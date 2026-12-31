@@ -42,6 +42,8 @@
                     <div class="relative">
                         @if (($field['type'] ?? 'number') === 'date')
                             <input id="field-{{ $key }}" type="date" x-model="values.{{ $key }}" min="1000-01-01" max="9999-12-31" class="{{ $controlClasses }} py-2.5 text-lg font-semibold" />
+                        @elseif (($field['type'] ?? 'number') === 'time')
+                            <input id="field-{{ $key }}" type="time" x-model="values.{{ $key }}" class="{{ $controlClasses }} py-2.5 text-lg font-semibold" />
                         @else
                         <input
                             id="field-{{ $key }}"

@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Pola ini memakan waktu terlalu lama. Sederhanakan, misalnya dengan menghapus pengulangan bersarang.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Minifier HTML, CSS & JavaScript',
+        'title' => 'Minifier HTML, CSS & JS - Perkecil Ukuran Kode Online',
+        'description' => 'Hapus komentar dan spasi berlebih dari HTML, CSS, atau JavaScript agar halaman dimuat lebih cepat. Kode diproses di browser Anda.',
+        'faq' => [
+            [
+                'question' => 'Apakah minify mengubah cara kerja kode saya?',
+                'answer' => 'Tidak. Alat ini hanya menghapus komentar dan spasi kosong yang diabaikan browser. Alat ini tidak mengganti nama variabel atau menulis ulang kode Anda.',
+            ],
+            [
+                'question' => 'Bisakah kode hasil minify dikembalikan menjadi kode yang mudah dibaca?',
+                'answer' => 'Bisa, gunakan Code Beautifier untuk menambahkan kembali baris baru dan indentasi. Komentar hilang selamanya, jadi simpan file asli Anda.',
+            ],
+            [
+                'question' => 'Mengapa hasil JavaScript lebih besar dibandingkan minifier lain?',
+                'answer' => 'Alat build seperti Terser juga memperpendek nama variabel dan menulis ulang ekspresi. Cara ini menghemat lebih banyak ruang, tetapi bisa merusak kode yang bergantung pada nama.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'JavaScript ini memiliki kesalahan sintaks',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Pemformat YAML',
+        'title' => 'Pemformat & Validator YAML - Perbaiki Indentasi Online',
+        'description' => 'Format YAML dengan indentasi yang konsisten, periksa kesalahannya, dan urutkan kuncinya. Komentar, tanda kutip, dan angka tetap seperti yang Anda tulis.',
+        'faq' => [
+            [
+                'question' => 'Apakah komentar saya tetap ada?',
+                'answer' => 'Ya. Komentar tetap berada di samping kunci atau nilai yang bersangkutan. Baris kosong akan dihapus.',
+            ],
+            [
+                'question' => 'Apakah pemformatan mengubah nilai saya?',
+                'answer' => 'Tidak. Nilai seperti 1.10, yes, dan 0o14 ditulis kembali persis seperti yang diketik, dan teks yang diberi tanda kutip tetap memakai tanda kutip.',
+            ],
+            [
+                'question' => 'Mengapa YAML tidak menerima tab?',
+                'answer' => 'Standar YAML hanya mengizinkan spasi untuk indentasi. Ganti setiap tab dengan spasi, lalu format lagi.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML tidak valid',
+            'comments_removed' => 'Komentar tidak dapat dipertahankan di file ini',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Penjelas Ekspresi Cron',
+        'title' => 'Penjelas Ekspresi Cron - Arti & Waktu Eksekusi Berikutnya',
+        'description' => 'Tempel jadwal cron untuk melihat arti setiap kolom dan waktu eksekusi berikutnya di zona waktu Anda.',
+        'faq' => [
+            [
+                'question' => 'Apa arti kelima kolom tersebut?',
+                'answer' => 'Dari kiri ke kanan: menit, jam, tanggal, bulan, dan hari dalam seminggu. Tanda bintang berarti setiap nilai.',
+            ],
+            [
+                'question' => 'Apa arti */15?',
+                'answer' => 'Setiap 15 unit, mulai dari nilai terendah. Pada kolom menit, artinya pada menit ke-0, 15, 30, dan 45 setiap jam.',
+            ],
+            [
+                'question' => 'Mengapa tugas saya berjalan di hari yang tidak saya duga?',
+                'answer' => 'Jika Anda mengatur tanggal dan hari dalam seminggu sekaligus, cron berjalan saat salah satunya cocok, bukan hanya saat keduanya cocok.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Menit',
+            'hour' => 'Jam',
+            'day' => 'Tanggal',
+            'month' => 'Bulan',
+            'weekday' => 'Hari dalam seminggu',
+            'every_minute' => 'setiap menit',
+            'every_hour' => 'setiap jam',
+            'every_day' => 'setiap hari',
+            'every_month' => 'setiap bulan',
+            'every_weekday' => 'setiap hari dalam seminggu',
+            'either_day' => 'Dijalankan saat tanggal dalam bulan atau hari dalam minggu cocok.',
+            'next_runs' => 'Jadwal berikutnya',
+            'never' => 'Jadwal ini tidak pernah dijalankan karena tanggalnya tidak ada.',
+            'five_fields' => 'Jadwal cron membutuhkan 5 kolom: ":line"',
+            'seconds_field' => 'Ini tampak seperti jadwal dengan kolom detik. Hapus kolom pertama dan gunakan 5 kolom: ":line"',
+            'invalid_field' => ':field: ":value" tidak valid',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Encoder & Decoder HTML Entity',
+        'title' => 'Encoder & Decoder HTML Entity - Escape HTML Online',
+        'description' => 'Ubah karakter seperti <, > dan & menjadi HTML entity agar tampil sebagai teks, atau ubah entity kembali menjadi karakter biasa.',
+        'faq' => [
+            [
+                'question' => 'Kapan saya perlu meng-encode HTML?',
+                'answer' => 'Saat Anda ingin halaman menampilkan kode atau karakter khusus sebagai teks. Tanpa encoding, browser akan membaca <b> sebagai tag, bukan menampilkannya.',
+            ],
+            [
+                'question' => 'Karakter apa saja yang selalu di-encode?',
+                'answer' => 'Lima karakter yang memiliki arti dalam HTML: &, <, >, " dan \'. Aktifkan opsi untuk juga meng-encode huruf beraksen, simbol, dan emoji.',
+            ],
+            [
+                'question' => 'Apakah encoding membuat input pengguna aman?',
+                'answer' => 'Aman untuk teks di antara tag dan dalam atribut yang diberi tanda kutip. Tidak cukup di dalam script, style, atau tautan, jadi gunakan escaping bawaan framework Anda di sana.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Hapus Baris Duplikat',
+        'title' => 'Hapus Baris Duplikat Online - Bersihkan Daftar',
+        'description' => 'Hapus baris yang berulang dari sebuah daftar dan pertahankan yang pertama, dengan urutan asli. Berguna untuk email, kata kunci, dan log.',
+        'faq' => [
+            [
+                'question' => 'Salinan baris mana yang dipertahankan?',
+                'answer' => 'Yang pertama. Baris lainnya tetap dalam urutan yang sama.',
+            ],
+            [
+                'question' => 'Mengapa dua baris yang tampak sama keduanya tetap ada?',
+                'answer' => 'Mungkin keduanya berbeda huruf besar atau spasinya. Aktifkan Abaikan huruf besar/kecil dan Pangkas baris agar dianggap sama.',
+            ],
+            [
+                'question' => 'Apakah ada batas ukuran?',
+                'answer' => 'Tidak ada batas tetap. Daftar dengan ratusan ribu baris dapat berjalan di sebagian besar komputer, karena semuanya diproses di browser Anda.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Urutkan Baris',
+        'title' => 'Urutkan Baris Sesuai Abjad Online - A ke Z, Panjang, Acak',
+        'description' => 'Urutkan daftar sesuai abjad, balik urutannya, urutkan berdasarkan panjang baris, atau acak.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana angka diurutkan?',
+                'answer' => 'Dengan Urutkan angka berdasarkan nilai aktif, "item 2" muncul sebelum "item 10". Matikan untuk membandingkan digit demi digit.',
+            ],
+            [
+                'question' => 'Bagaimana huruf beraksen diurutkan?',
+                'answer' => 'Berdasarkan abjad bahasa yang Anda gunakan untuk melihat situs ini, sehingga huruf seperti é atau ñ berada di tempat yang diharapkan pembaca asli.',
+            ],
+            [
+                'question' => 'Bisakah saya mengacak daftar lebih dari sekali?',
+                'answer' => 'Bisa. Pilih urutan lain lalu Acak lagi, atau edit teksnya, untuk mendapatkan urutan acak yang baru.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Generator Teks Unik',
+        'title' => 'Generator Teks Unik - Font Salin & Tempel',
+        'description' => 'Ubah teks biasa menjadi gaya tebal, miring, tulisan tangan, gotik, dan lainnya untuk disalin ke bio media sosial, postingan, dan obrolan.',
+        'faq' => [
+            [
+                'question' => 'Apakah ini font sungguhan?',
+                'answer' => 'Bukan. Ini adalah karakter Unicode khusus yang tampak seperti huruf bergaya, sehingga tampilannya tetap sama di mana pun Anda menempelkannya.',
+            ],
+            [
+                'question' => 'Mengapa saya melihat kotak kosong?',
+                'answer' => 'Perangkat atau aplikasi tidak memiliki font untuk karakter tersebut. Coba gaya lain, karena tebal dan miring bisa digunakan di paling banyak tempat.',
+            ],
+            [
+                'question' => 'Apakah ada kekurangannya?',
+                'answer' => 'Pembaca layar mungkin melewati huruf-huruf ini atau membacanya satu per satu, dan pencarian tidak selalu menemukannya. Gunakan untuk dekorasi, bukan untuk informasi penting.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Tebal',
+            'italic' => 'Miring',
+            'bold_italic' => 'Tebal miring',
+            'sans_bold' => 'Tebal modern',
+            'sans_italic' => 'Miring modern',
+            'script' => 'Tulisan tangan',
+            'bold_script' => 'Tulisan tangan tebal',
+            'gothic' => 'Gotik',
+            'double_struck' => 'Garis ganda',
+            'monospace' => 'Mesin tik',
+            'circled' => 'Lingkaran',
+            'squared' => 'Kotak',
+            'wide' => 'Lebar',
+            'strikethrough' => 'Coret',
+            'underline' => 'Garis bawah',
+            'upside_down' => 'Terbalik',
+            'copy' => 'Salin',
+            'copied' => 'Tersalin!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Generator Favicon',
+        'title' => 'Generator Favicon - Buat favicon.ico & Ikon Aplikasi dari Gambar',
+        'description' => 'Ubah logo atau foto menjadi favicon.ico dan semua ukuran ikon yang dibutuhkan situs web, lengkap dengan kode HTML untuk memasangnya.',
+        'faq' => [
+            [
+                'question' => 'Apa saja isi unduhannya?',
+                'answer' => 'File ZIP berisi favicon.ico (16, 32, dan 48 piksel), ikon PNG dari 16 hingga 512 piksel, Apple touch icon, web manifest, dan kode HTML.',
+            ],
+            [
+                'question' => 'Gambar apa yang sebaiknya saya gunakan?',
+                'answer' => 'Gambar persegi berukuran minimal 512 × 512 piksel dengan bentuk yang sederhana. Detail kecil dan teks panjang akan hilang pada ukuran 16 piksel.',
+            ],
+            [
+                'question' => 'Mengapa favicon lama saya masih muncul?',
+                'answer' => 'Browser menyimpan favicon dalam waktu lama. Buka halaman di jendela pribadi atau hapus cache untuk melihat favicon yang baru.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'File ini tidak dapat dibaca sebagai gambar',
+            'small_image' => 'Gambar ini hanya berukuran :size piksel. Ikon yang lebih besar mungkin terlihat buram, jadi gunakan minimal 512 × 512 jika bisa.',
+            'html_heading' => 'Tambahkan ini di dalam <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Roda Putar',
+        'title' => 'Roda Putar - Putar Roda untuk Memilih Nama Secara Acak',
+        'description' => 'Tambahkan nama atau pilihan, putar roda, dan biarkan roda memilih satu secara acak. Cocok untuk giveaway, kelas, permainan, dan pengambilan keputusan.',
+        'faq' => [
+            [
+                'question' => 'Apakah roda ini adil?',
+                'answer' => 'Ya. Setiap entri memiliki peluang yang sama pada setiap putaran. Pemenang dipilih oleh pembangkit angka acak aman di browser Anda sebelum roda mulai berputar.',
+            ],
+            [
+                'question' => 'Bisakah saya memberi satu entri peluang lebih besar?',
+                'answer' => 'Bisa. Tambahkan entri itu di lebih dari satu baris, dan setiap baris mendapat potongannya sendiri.',
+            ],
+            [
+                'question' => 'Bagaimana cara memilih beberapa pemenang yang berbeda?',
+                'answer' => 'Aktifkan Hapus pemenang setelah setiap putaran, sehingga tidak ada yang bisa menang dua kali.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opsi :number',
+            'entries' => 'Entri (satu per baris)',
+            'spin' => 'Putar',
+            'winner' => 'Pemenangnya adalah',
+            'history' => 'Hasil sebelumnya',
+            'need_two' => 'Tambahkan setidaknya dua entri untuk memutar.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Konverter Zona Waktu',
+        'title' => 'Konverter Zona Waktu - Bandingkan Waktu di Seluruh Dunia',
+        'description' => 'Konversikan tanggal dan jam ke zona waktu lain dan lihat pukul berapa sekarang di kota-kota besar. Sudah termasuk waktu musim panas (DST).',
+        'faq' => [
+            [
+                'question' => 'Apakah waktu musim panas (DST) diperhitungkan?',
+                'answer' => 'Ya. Konverter ini memakai aturan yang berlaku di setiap kota pada tanggal yang Anda pilih, bukan aturan hari ini.',
+            ],
+            [
+                'question' => 'Apa itu UTC?',
+                'answer' => 'Coordinated Universal Time (Waktu Universal Terkoordinasi), standar acuan untuk semua zona waktu. UTC+7 berarti 7 jam lebih cepat dari UTC.',
+            ],
+            [
+                'question' => 'Kota saya tidak ada dalam daftar. Apa yang harus saya pilih?',
+                'answer' => 'Pilih kota yang berada di zona waktu yang sama. Untuk sebagian besar negara, ibu kota atau kota terbesarnya biasanya cocok.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Tanggal',
+            'time' => 'Jam',
+        ],
+        'labels' => [
+            'difference' => 'Selisih waktu',
+            'ahead' => ':city lebih cepat :hours',
+            'behind' => ':city lebih lambat :hours',
+            'same_time' => 'Waktu yang sama',
+            'skipped' => 'Jam dimajukan pada saat ini, sehingga waktu tersebut tidak ada di zona waktu pertama. Waktu valid berikutnya yang digunakan.',
+            'date_required' => 'Masukkan tanggal dan jam',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Kalkulator PPN',
+        'title' => 'Kalkulator PPN - Tambah atau Hapus PPN & GST',
+        'description' => 'Tambahkan PPN ke harga, atau cari harga bersih dan pajak dari harga yang sudah termasuk PPN. Bisa dipakai untuk tarif apa pun, termasuk GST dan pajak penjualan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menghitung harga tanpa PPN?',
+                'answer' => 'Bagi harga dengan 1 ditambah tarifnya. Dengan PPN 20%, 120 ÷ 1,20 = 100, jadi PPN-nya 20.',
+            ],
+            [
+                'question' => 'Mengapa tidak bisa langsung mengurangi total dengan 20%?',
+                'answer' => 'Karena PPN adalah 20% dari harga bersih, bukan dari total. 20% dari 120 adalah 24, padahal PPN di dalamnya hanya 20.',
+            ],
+            [
+                'question' => 'Tarif mana yang harus saya gunakan?',
+                'answer' => 'Tarif berbeda-beda tergantung negara dan produknya. Periksa tarif terbaru di otoritas pajak Anda.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga',
+            'vat_rate' => 'Tarif PPN',
+        ],
+        'labels' => [
+            'net' => 'Harga tanpa PPN',
+            'vat' => 'PPN',
+            'gross' => 'Harga dengan PPN',
+            'price_required' => 'Masukkan harga',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Kalkulator Gaji Vietnam',
+        'title' => 'Kalkulator Gaji Bruto ke Neto Vietnam 2027',
+        'description' => 'Konversikan gaji Vietnam dari bruto ke neto atau neto ke bruto, lengkap dengan tarif asuransi 2027, pengurangan keluarga, dan pajak penghasilan pribadi.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menghitung gaji neto di Vietnam?',
+                'answer' => 'Gaji neto adalah gaji bruto dikurangi asuransi wajib (10,5%) dan pajak penghasilan pribadi. Pajak dikenakan atas sisa penghasilan setelah dikurangi asuransi dan pengurangan keluarga.',
+            ],
+            [
+                'question' => 'Apa saja pengurangan keluarga?',
+                'answer' => '15,5 juta VND per bulan untuk diri sendiri dan 6,2 juta VND untuk setiap tanggungan yang terdaftar.',
+            ],
+            [
+                'question' => 'Apa itu gaji asuransi?',
+                'answer' => 'Gaji yang dilaporkan perusahaan Anda untuk jaminan sosial. Jika lebih rendah dari gaji bruto, masukkan nilainya. Isi 0 untuk menggunakan seluruh gaji.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Gaji bulanan (VND)',
+            'dependents' => 'Jumlah tanggungan',
+            'insurance_salary' => 'Gaji asuransi (VND, 0 = seluruh gaji)',
+        ],
+        'labels' => [
+            'gross' => 'Gaji bruto',
+            'net' => 'Gaji neto',
+            'insurance' => 'Asuransi',
+            'social' => 'Jaminan sosial',
+            'health' => 'Asuransi kesehatan',
+            'unemployment' => 'Asuransi pengangguran',
+            'income' => 'Penghasilan sebelum pajak',
+            'personal_deduction' => 'Pengurangan pribadi',
+            'dependents_deduction' => 'Pengurangan tanggungan',
+            'taxable' => 'Penghasilan kena pajak',
+            'tax' => 'Pajak penghasilan pribadi',
+            'note' => 'Perkiraan untuk wajib pajak residen dengan kontrak kerja 3 bulan atau lebih, menggunakan aturan yang berlaku mulai 1 Januari 2027. Tunjangan bebas pajak tidak termasuk.',
+            'salary_required' => 'Masukkan gaji',
+            'salary_too_high' => 'Gaji ini terlalu tinggi untuk dihitung',
+            'insurance_too_high' => 'Gaji asuransi terlalu tinggi untuk gaji ini',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Kalkulator Tip',
+        'title' => 'Kalkulator Tip - Bagi Tagihan dengan Tip',
+        'description' => 'Hitung tip dari tagihan dan berapa yang harus dibayar setiap orang saat tagihan dibagi.',
+        'faq' => [
+            [
+                'question' => 'Berapa tip yang sebaiknya saya berikan?',
+                'answer' => 'Tergantung negaranya. Di Amerika Serikat, 15% hingga 20% lazim di restoran, sedangkan di banyak negara lain biaya layanan sudah termasuk atau tip kecil sudah cukup.',
+            ],
+            [
+                'question' => 'Apakah tip dihitung dari jumlah sebelum atau sesudah pajak?',
+                'answer' => 'Keduanya boleh. Jumlah sebelum pajak adalah pilihan tradisional dan menghasilkan tip yang sedikit lebih rendah.',
+            ],
+            [
+                'question' => 'Apa fungsi pembulatan ke atas?',
+                'answer' => 'Setiap bagian dibulatkan ke atas hingga jumlah bulat berikutnya, dan selisihnya ditambahkan ke tip.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Tagihan',
+            'tip_percent' => 'Tip',
+            'people' => 'Jumlah orang',
+        ],
+        'labels' => [
+            'per_person' => 'Setiap orang membayar',
+            'tip' => 'Tip',
+            'bill' => 'Tagihan',
+            'total' => 'Total dengan tip',
+            'people' => 'Jumlah orang',
+            'tip_per_person' => 'Tip per orang',
+            'bill_required' => 'Masukkan jumlah tagihan',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Kalkulator IPK',
+        'title' => 'Kalkulator IPK - Indeks Prestasi Kumulatif Berdasarkan SKS',
+        'description' => 'Hitung indeks prestasi Anda dari nilai huruf pada skala 4,0, atau rata-rata tertimbang dari nilai angka pada skala apa pun.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara menghitung IPK?',
+                'answer' => 'Kalikan poin setiap nilai dengan SKS mata kuliahnya, jumlahkan hasilnya, lalu bagi dengan total SKS.',
+            ],
+            [
+                'question' => 'Berapa poin untuk setiap nilai huruf?',
+                'answer' => 'A bernilai 4, B bernilai 3, C bernilai 2, D bernilai 1, dan F bernilai 0. Tanda plus menambah 0,3 dan tanda minus mengurangi 0,3, tetapi A+ tetap dihitung 4.',
+            ],
+            [
+                'question' => 'Bisakah dipakai untuk nilai skala 10, 20, atau 100?',
+                'answer' => 'Bisa. Pilih nilai angka dan masukkan semua nilai dengan skala yang sama. Hasilnya juga memakai skala tersebut.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Mata kuliah',
+            'credits' => 'SKS',
+            'grade' => 'Nilai',
+            'add' => 'Tambah mata kuliah',
+            'remove' => 'Hapus mata kuliah',
+            'gpa' => 'IPK',
+            'average' => 'Rata-rata',
+            'total_credits' => 'Total SKS',
+            'empty' => 'Pilih nilai untuk setidaknya satu mata kuliah.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Timer Online',
+        'title' => 'Timer Online, Stopwatch & Pomodoro - Gratis dengan Suara',
+        'description' => 'Timer hitung mundur dengan suara, stopwatch dengan waktu putaran, dan timer Pomodoro untuk fokus bekerja, semuanya dalam satu halaman.',
+        'faq' => [
+            [
+                'question' => 'Apakah timer tetap berjalan di tab lain?',
+                'answer' => 'Ya. Timer terus menghitung dan tetap berbunyi saat Anda membuka tab lain, dan sisa waktu tampil di judul tab. Jangan tutup tab atau biarkan komputer masuk mode tidur.',
+            ],
+            [
+                'question' => 'Mengapa tidak ada suara?',
+                'answer' => 'Pastikan Suara aktif, tab tidak dibisukan, dan volume cukup keras. Di ponsel, matikan juga mode senyap.',
+            ],
+            [
+                'question' => 'Apa itu teknik Pomodoro?',
+                'answer' => 'Anda bekerja selama 25 menit, lalu istirahat 5 menit. Setelah empat sesi, Anda istirahat lebih lama selama 15 menit.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Jam',
+            'minutes' => 'Menit',
+            'seconds' => 'Detik',
+            'minutes_short' => 'mnt',
+            'start' => 'Mulai',
+            'pause' => 'Jeda',
+            'lap' => 'Putaran',
+            'skip' => 'Lewati',
+            'finished' => 'Waktu habis!',
+            'focus' => 'Fokus',
+            'short_break' => 'Istirahat singkat',
+            'long_break' => 'Istirahat panjang',
+            'sessions' => 'Sesi selesai',
+            'lap_time' => 'Waktu putaran',
+            'total_time' => 'Total waktu',
+        ],
+    ],
 ];

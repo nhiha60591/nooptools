@@ -1,11 +1,12 @@
 {{--
-    Music layout (config/tools.php "layout" => "music"): the options bar over the
-    tool's own view, tools/partials/music/{slug}, which uses the "tool" object that
-    the module's createTool() returns (resources/js/site.js toolMusic).
+    Music and widget layouts (config/tools.php "layout" => "music" or "widget"): the
+    options bar over the tool's own view, tools/partials/{layout}/{slug}, which uses the
+    "tool" object that the module's createTool() returns (resources/js/site.js toolOwnView).
 --}}
 @php
-    $music = [
+    $ownView = [
         'slug' => $tool->slug,
+        'locale' => $locale,
         'options' => $tool->defaultOptions(),
         'labels' => $tool->labels(),
     ];
@@ -14,7 +15,7 @@
 <div
     style="--stagger: 2"
     class="overflow-hidden rounded-2xl border border-zinc-200/80 bg-white shadow-xl motion-safe:animate-fade-up shadow-zinc-900/[0.04] dark:border-zinc-800 dark:bg-zinc-900 dark:shadow-black/20"
-    x-data="toolMusic({{ \Illuminate\Support\Js::from($music) }})"
+    x-data="toolOwnView({{ \Illuminate\Support\Js::from($ownView) }})"
     data-tool="{{ $tool->slug }}"
 >
     @include('tools.partials.options-bar')
@@ -25,7 +26,7 @@
 
         <template x-if="tool">
             <div>
-                @include("tools.partials.music.{$tool->slug}", ['labels' => $tool->labels()])
+                @include("tools.partials.{$tool->layout}.{$tool->slug}", ['labels' => $tool->labels()])
             </div>
         </template>
     </div>

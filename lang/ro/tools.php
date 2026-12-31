@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Acest tipar durează prea mult. Simplifică-l, de exemplu eliminând repetițiile imbricate.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Minificator HTML, CSS și JavaScript',
+        'title' => 'Minificator HTML, CSS și JS - Micșorează codul online',
+        'description' => 'Elimină comentariile și spațiile în plus din HTML, CSS sau JavaScript pentru ca paginile să se încarce mai repede. Codul este procesat în browser.',
+        'faq' => [
+            [
+                'question' => 'Minificarea schimbă modul în care funcționează codul meu?',
+                'answer' => 'Nu. Acest instrument elimină doar comentariile și spațiile pe care browserele le ignoră. Nu redenumește variabile și nu rescrie codul.',
+            ],
+            [
+                'question' => 'Pot transforma codul minificat înapoi în cod lizibil?',
+                'answer' => 'Da, folosește Code Beautifier pentru a adăuga din nou întreruperi de rând și indentare. Comentariile se pierd definitiv, deci păstrează fișierul original.',
+            ],
+            [
+                'question' => 'De ce rezultatul JavaScript este mai mare decât la alte minificatoare?',
+                'answer' => 'Instrumente de build precum Terser scurtează și numele variabilelor și rescriu expresiile. Se economisește mai mult, dar poate strica codul care depinde de nume.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Acest cod JavaScript are o eroare de sintaxă',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Formatator YAML',
+        'title' => 'Formatator și validator YAML - Corectează indentarea online',
+        'description' => 'Formatează YAML cu indentare consecventă, verifică-l pentru erori și sortează-i cheile. Comentariile, ghilimelele și numerele rămân așa cum le-ai scris.',
+        'faq' => [
+            [
+                'question' => 'Comentariile mele sunt păstrate?',
+                'answer' => 'Da. Comentariile rămân lângă cheia sau valoarea căreia îi aparțin. Rândurile goale sunt eliminate.',
+            ],
+            [
+                'question' => 'Formatarea îmi schimbă valorile?',
+                'answer' => 'Nu. Valori precum 1.10, yes și 0o14 sunt scrise înapoi exact cum au fost introduse, iar textul între ghilimele rămâne între ghilimele.',
+            ],
+            [
+                'question' => 'De ce nu acceptă YAML tabulatori?',
+                'answer' => 'Standardul YAML permite doar spații pentru indentare. Înlocuiește fiecare tabulator cu spații, apoi formatează din nou.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML invalid',
+            'comments_removed' => 'Comentariile nu au putut fi păstrate în acest fișier',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Explicator expresii cron',
+        'title' => 'Explicator expresii cron - Semnificație și următoarele rulări',
+        'description' => 'Lipește un program cron ca să vezi ce înseamnă fiecare câmp și când va rula următoarele dăți în fusul tău orar.',
+        'faq' => [
+            [
+                'question' => 'Ce înseamnă cele cinci câmpuri?',
+                'answer' => 'De la stânga la dreapta: minut, oră, ziua lunii, luna și ziua săptămânii. Un asterisc înseamnă fiecare valoare.',
+            ],
+            [
+                'question' => 'Ce înseamnă */15?',
+                'answer' => 'La fiecare 15 unități, începând de la cea mai mică valoare. În câmpul minut înseamnă la minutele 0, 15, 30 și 45 ale orei.',
+            ],
+            [
+                'question' => 'De ce rulează jobul meu în zile la care nu mă așteptam?',
+                'answer' => 'Dacă setezi atât ziua lunii, cât și ziua săptămânii, cron rulează când se potrivește oricare dintre ele, nu doar când se potrivesc amândouă.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minut',
+            'hour' => 'Oră',
+            'day' => 'Ziua lunii',
+            'month' => 'Lună',
+            'weekday' => 'Ziua săptămânii',
+            'every_minute' => 'în fiecare minut',
+            'every_hour' => 'în fiecare oră',
+            'every_day' => 'în fiecare zi',
+            'every_month' => 'în fiecare lună',
+            'every_weekday' => 'în fiecare zi a săptămânii',
+            'either_day' => 'Se execută când se potrivește fie ziua din lună, fie ziua din săptămână.',
+            'next_runs' => 'Următoarele execuții',
+            'never' => 'Acest program nu rulează niciodată, deoarece data nu există.',
+            'five_fields' => 'Un program cron necesită 5 câmpuri: ":line"',
+            'seconds_field' => 'Pare un program cu câmp pentru secunde. Elimină primul câmp și folosește 5 câmpuri: ":line"',
+            'invalid_field' => ':field: „:value” nu este valid',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Codificator și decodificator de entități HTML',
+        'title' => 'Codificator și decodificator de entități HTML - Escape HTML online',
+        'description' => 'Transformă caractere precum <, > și & în entități HTML pentru a fi afișate ca text, sau transformă entitățile înapoi în caractere normale.',
+        'faq' => [
+            [
+                'question' => 'Când trebuie să codific HTML?',
+                'answer' => 'Când vrei ca o pagină să afișeze cod sau caractere speciale ca text. Fără codificare, browserul citește <b> ca pe o etichetă în loc să îl afișeze.',
+            ],
+            [
+                'question' => 'Care caractere sunt codificate întotdeauna?',
+                'answer' => 'Cele cinci care au un înțeles în HTML: &, <, >, " și \'. Activează opțiunea pentru a codifica și diacriticele, simbolurile și emoji-urile.',
+            ],
+            [
+                'question' => 'Codificarea face sigure datele introduse de utilizatori?',
+                'answer' => 'Este sigură pentru textul dintre etichete și pentru atributele între ghilimele. Nu este suficientă în scripturi, stiluri sau linkuri, așa că folosește acolo mecanismul de escape al framework-ului tău.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Elimină liniile duplicate',
+        'title' => 'Elimină liniile duplicate online - Curăță o listă',
+        'description' => 'Șterge liniile repetate dintr-o listă și păstrează prima apariție a fiecăreia, în ordinea inițială. Util pentru e-mailuri, cuvinte cheie și jurnale.',
+        'faq' => [
+            [
+                'question' => 'Care exemplar al unei linii este păstrat?',
+                'answer' => 'Primul. Celelalte linii rămân în aceeași ordine.',
+            ],
+            [
+                'question' => 'De ce sunt păstrate ambele linii care arată la fel?',
+                'answer' => 'Pot diferi prin majuscule sau spații. Activează Ignoră majusculele și Taie spațiile din linii pentru a le trata ca identice.',
+            ],
+            [
+                'question' => 'Există o limită de dimensiune?',
+                'answer' => 'Nu există o limită fixă. Listele cu sute de mii de linii funcționează pe majoritatea calculatoarelor, deoarece totul rulează în browser.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sortează liniile',
+        'title' => 'Sortează liniile alfabetic online - A-Z, lungime, aleatoriu',
+        'description' => 'Pune o listă în ordine alfabetică, inverseaz-o, sorteaz-o după lungimea liniei sau amestec-o aleatoriu.',
+        'faq' => [
+            [
+                'question' => 'Cum sunt sortate numerele?',
+                'answer' => 'Cu opțiunea Sortează numerele după valoare activată, „item 2” apare înaintea lui „item 10”. Dezactivează-o pentru a compara cifră cu cifră.',
+            ],
+            [
+                'question' => 'Cum sunt sortate literele cu diacritice?',
+                'answer' => 'După alfabetul limbii în care vezi acest site, astfel încât litere precum é sau ñ ajung unde se așteaptă un cititor nativ.',
+            ],
+            [
+                'question' => 'Pot amesteca o listă de mai multe ori?',
+                'answer' => 'Da. Alege altă ordine și apoi apasă din nou Amestecă, sau modifică textul, pentru a obține o nouă ordine aleatorie.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Generator de text fantezist',
+        'title' => 'Generator de text fantezist - Fonturi de copiat și lipit',
+        'description' => 'Transformă textul simplu în stiluri aldin, cursiv, script, gotic și altele, pe care le poți copia în biografii, postări și conversații de pe rețelele sociale.',
+        'faq' => [
+            [
+                'question' => 'Sunt fonturi reale?',
+                'answer' => 'Nu. Sunt caractere Unicode speciale care arată ca litere stilizate, așa că își păstrează aspectul oriunde le lipești.',
+            ],
+            [
+                'question' => 'De ce văd pătrățele goale?',
+                'answer' => 'Dispozitivul sau aplicația nu are un font cu acele caractere. Încearcă alt stil, deoarece aldin și cursiv funcționează în cele mai multe locuri.',
+            ],
+            [
+                'question' => 'Există dezavantaje?',
+                'answer' => 'Cititoarele de ecran pot sări peste aceste litere sau le pot citi una câte una, iar căutarea nu le găsește întotdeauna. Folosește-le pentru decor, nu pentru informații importante.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Aldin',
+            'italic' => 'Cursiv',
+            'bold_italic' => 'Aldin cursiv',
+            'sans_bold' => 'Aldin modern',
+            'sans_italic' => 'Cursiv modern',
+            'script' => 'Scris de mână',
+            'bold_script' => 'Scris de mână aldin',
+            'gothic' => 'Gotic',
+            'double_struck' => 'Linie dublă',
+            'monospace' => 'Mașină de scris',
+            'circled' => 'Cercuri',
+            'squared' => 'Pătrate',
+            'wide' => 'Lat',
+            'strikethrough' => 'Text tăiat',
+            'underline' => 'Subliniat',
+            'upside_down' => 'Cu susul în jos',
+            'copy' => 'Copiază',
+            'copied' => 'Copiat!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Generator de favicon',
+        'title' => 'Generator de favicon - Creează favicon.ico și pictograme de aplicație dintr-o imagine',
+        'description' => 'Transformă un logo sau o fotografie într-un favicon.ico și în toate dimensiunile de pictograme de care are nevoie un site, împreună cu codul HTML pentru a le adăuga.',
+        'faq' => [
+            [
+                'question' => 'Ce conține arhiva descărcată?',
+                'answer' => 'O arhivă ZIP cu favicon.ico (16, 32 și 48 de pixeli), pictograme PNG de la 16 la 512 de pixeli, o pictogramă Apple touch, un web manifest și codul HTML.',
+            ],
+            [
+                'question' => 'De la ce imagine ar trebui să pornesc?',
+                'answer' => 'De la o imagine pătrată de cel puțin 512 × 512 pixeli, cu o formă simplă. Detaliile mici și textul lung dispar la 16 pixeli.',
+            ],
+            [
+                'question' => 'De ce se afișează în continuare vechiul meu favicon?',
+                'answer' => 'Browserele păstrează faviconurile mult timp. Deschide pagina într-o fereastră privată sau golește memoria cache pentru a-l vedea pe cel nou.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Acest fișier nu a putut fi citit ca imagine',
+            'small_image' => 'Această imagine are doar :size pixeli. Pictogramele mai mari pot arăta neclar, așa că folosește cel puțin 512 × 512 dacă poți.',
+            'html_heading' => 'Adaugă acest cod în <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Roata norocului',
+        'title' => 'Roata norocului - Învârte roata și alege un nume la întâmplare',
+        'description' => 'Adaugă nume sau opțiuni, învârte roata și las-o să aleagă una la întâmplare. Pentru tombole, clasă, jocuri și decizii.',
+        'faq' => [
+            [
+                'question' => 'Este roata corectă?',
+                'answer' => 'Da. Fiecare intrare are aceleași șanse la fiecare rotire. Câștigătorul este ales de generatorul aleatoriu securizat al browserului tău înainte ca roata să înceapă să se învârtă.',
+            ],
+            [
+                'question' => 'Pot da unei intrări șanse mai mari?',
+                'answer' => 'Da. Adaug-o pe mai multe rânduri, iar fiecare rând primește propria felie.',
+            ],
+            [
+                'question' => 'Cum aleg mai mulți câștigători diferiți?',
+                'answer' => 'Activează opțiunea Elimină câștigătorul după fiecare rotire, astfel încât nimeni să nu poată câștiga de două ori.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opțiunea :number',
+            'entries' => 'Intrări (câte una pe linie)',
+            'spin' => 'Rotește',
+            'winner' => 'Câștigătorul este',
+            'history' => 'Rezultate anterioare',
+            'need_two' => 'Adaugă cel puțin două intrări pentru a roti.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Convertor de fus orar',
+        'title' => 'Convertor de fus orar - Compară ora în diferite locuri din lume',
+        'description' => 'Convertește o dată și o oră într-un alt fus orar și vezi cât este ceasul în marile orașe. Include ora de vară.',
+        'faq' => [
+            [
+                'question' => 'Se ține cont de ora de vară?',
+                'answer' => 'Da. Convertorul folosește regulile care se aplică în fiecare oraș la data aleasă de tine, nu cele de azi.',
+            ],
+            [
+                'question' => 'Ce este UTC?',
+                'answer' => 'Timpul universal coordonat, standardul față de care sunt măsurate toate fusurile orare. UTC+7 înseamnă cu 7 ore înaintea lui.',
+            ],
+            [
+                'question' => 'Orașul meu nu este în listă. Ce aleg?',
+                'answer' => 'Alege un oraș din același fus orar. Pentru majoritatea țărilor, capitala sau cel mai mare oraș este o alegere potrivită.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Data',
+            'time' => 'Ora',
+        ],
+        'labels' => [
+            'difference' => 'Diferența de timp',
+            'ahead' => 'În :city este cu :hours mai devreme',
+            'behind' => 'În :city este cu :hours mai devreme',
+            'same_time' => 'Aceeași oră',
+            'skipped' => 'În acest moment ceasurile se mută înainte, deci această oră nu există în primul fus orar. A fost folosită următoarea oră validă.',
+            'date_required' => 'Introdu o dată și o oră',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Calculator TVA',
+        'title' => 'Calculator TVA - Adaugă sau scoate TVA și GST',
+        'description' => 'Adaugă TVA la un preț sau află prețul fără TVA și taxa dintr-un preț care o include deja. Funcționează cu orice cotă, inclusiv GST și taxa pe vânzări.',
+        'faq' => [
+            [
+                'question' => 'Cum scot TVA dintr-un preț?',
+                'answer' => 'Împarte prețul la 1 plus cota. Cu TVA de 20%, 120 ÷ 1,20 = 100, deci TVA-ul este 20.',
+            ],
+            [
+                'question' => 'De ce nu pot scădea pur și simplu 20% din total?',
+                'answer' => 'Pentru că TVA-ul reprezintă 20% din prețul fără TVA, nu din total. 20% din 120 este 24, dar TVA-ul inclus este de doar 20.',
+            ],
+            [
+                'question' => 'Ce cotă ar trebui să folosesc?',
+                'answer' => 'Cotele depind de țară și de produs. Verifică cota actuală la autoritatea fiscală.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preț',
+            'vat_rate' => 'Cota TVA',
+        ],
+        'labels' => [
+            'net' => 'Preț fără TVA',
+            'vat' => 'TVA',
+            'gross' => 'Preț cu TVA',
+            'price_required' => 'Introdu un preț',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Calculator salariu Vietnam',
+        'title' => 'Calculator salariu brut-net Vietnam 2027',
+        'description' => 'Convertește un salariu vietnamez din brut în net sau din net în brut, cu cotele de asigurări din 2027, deducerile familiale și impozitul pe venit.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează salariul net în Vietnam?',
+                'answer' => 'Salariul net este salariul brut minus asigurările obligatorii (10,5%) și impozitul pe venit. Impozitul se aplică la suma rămasă după asigurări și deducerile familiale.',
+            ],
+            [
+                'question' => 'Care sunt deducerile familiale?',
+                'answer' => '15,5 milioane VND pe lună pentru dumneavoastră și 6,2 milioane VND pentru fiecare persoană în întreținere înregistrată.',
+            ],
+            [
+                'question' => 'Ce este salariul de asigurare?',
+                'answer' => 'Salariul pe care compania îl declară pentru asigurările sociale. Dacă este mai mic decât salariul brut, introdu-l. Lasă 0 pentru a folosi salariul întreg.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Salariu lunar (VND)',
+            'dependents' => 'Număr de persoane în întreținere',
+            'insurance_salary' => 'Salariu de asigurare (VND, 0 = salariu întreg)',
+        ],
+        'labels' => [
+            'gross' => 'Salariu brut',
+            'net' => 'Salariu net',
+            'insurance' => 'Asigurări',
+            'social' => 'Asigurări sociale',
+            'health' => 'Asigurare de sănătate',
+            'unemployment' => 'Asigurare de șomaj',
+            'income' => 'Venit înainte de impozitare',
+            'personal_deduction' => 'Deducere personală',
+            'dependents_deduction' => 'Deducere pentru persoane în întreținere',
+            'taxable' => 'Venit impozabil',
+            'tax' => 'Impozit pe venit',
+            'note' => 'Estimare pentru rezidenți fiscali cu contract de muncă de 3 luni sau mai mult, conform regulilor aplicabile de la 1 ianuarie 2027. Indemnizațiile scutite de impozit nu sunt incluse.',
+            'salary_required' => 'Introdu un salariu',
+            'salary_too_high' => 'Acest salariu este prea mare pentru a fi calculat',
+            'insurance_too_high' => 'Salariul de asigurare este prea mare pentru acest salariu',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Calculator de bacșiș',
+        'title' => 'Calculator de bacșiș - Împarte nota de plată cu bacșiș',
+        'description' => 'Calculează bacșișul pentru o notă de plată și cât plătește fiecare persoană când o împărțiți.',
+        'faq' => [
+            [
+                'question' => 'Cât bacșiș ar trebui să las?',
+                'answer' => 'Depinde de țară. În Statele Unite, 15%–20% este uzual în restaurante, în timp ce în multe alte țări serviciul este inclus sau este suficientă o sumă mică.',
+            ],
+            [
+                'question' => 'Să dau bacșiș la suma dinainte sau de după taxe?',
+                'answer' => 'Oricare variantă este în regulă. Suma dinainte de taxe este alegerea tradițională și dă un bacșiș puțin mai mic.',
+            ],
+            [
+                'question' => 'Ce face rotunjirea în sus?',
+                'answer' => 'Fiecare parte se rotunjește la următoarea sumă întreagă, iar diferența se adaugă la bacșiș.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Nota de plată',
+            'tip_percent' => 'Bacșiș',
+            'people' => 'Număr de persoane',
+        ],
+        'labels' => [
+            'per_person' => 'Fiecare persoană plătește',
+            'tip' => 'Bacșiș',
+            'bill' => 'Notă de plată',
+            'total' => 'Total cu bacșiș',
+            'people' => 'Persoane',
+            'tip_per_person' => 'Bacșiș per persoană',
+            'bill_required' => 'Introdu suma notei de plată',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Calculator medie (GPA)',
+        'title' => 'Calculator GPA - Media ponderată în funcție de credite',
+        'description' => 'Calculează media din note cu litere pe scala 4.0 sau media ponderată a notelor numerice pe orice scală.',
+        'faq' => [
+            [
+                'question' => 'Cum se calculează GPA?',
+                'answer' => 'Înmulțește punctele fiecărei note cu creditele cursului, adună rezultatele și împarte la totalul de credite.',
+            ],
+            [
+                'question' => 'Câte puncte valorează fiecare literă?',
+                'answer' => 'A are 4, B are 3, C are 2, D are 1 și F are 0. Plusul adaugă 0,3, iar minusul scade 0,3, dar și A+ se numără tot ca 4.',
+            ],
+            [
+                'question' => 'Îl pot folosi pentru note din 10, 20 sau 100?',
+                'answer' => 'Da. Alege note numerice și introdu toate notele pe aceeași scală. Rezultatul va fi tot pe acea scală.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Curs',
+            'credits' => 'Credite',
+            'grade' => 'Notă',
+            'add' => 'Adaugă curs',
+            'remove' => 'Șterge cursul',
+            'gpa' => 'GPA',
+            'average' => 'Medie',
+            'total_credits' => 'Total credite',
+            'empty' => 'Alege o notă pentru cel puțin un curs.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Cronometru online',
+        'title' => 'Temporizator online, cronometru și Pomodoro - gratuit, cu sunet',
+        'description' => 'Un temporizator cu numărătoare inversă și sunet, un cronometru cu ture și un temporizator Pomodoro pentru concentrare, toate pe o singură pagină.',
+        'faq' => [
+            [
+                'question' => 'Temporizatorul continuă să meargă într-o altă filă?',
+                'answer' => 'Da. Continuă să numere și sună chiar dacă folosești alte file, iar timpul rămas apare în titlul filei. Nu închide fila și nu lăsa computerul să intre în repaus.',
+            ],
+            [
+                'question' => 'De ce nu aud niciun sunet?',
+                'answer' => 'Verifică dacă Sunetul este activat, fila nu este dezactivată (mute) și volumul este ridicat. Pe telefon, dezactivează și modul silențios.',
+            ],
+            [
+                'question' => 'Ce este tehnica Pomodoro?',
+                'answer' => 'Lucrezi 25 de minute, apoi te odihnești 5. După patru sesiuni faci o pauză mai lungă, de 15 minute.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Ore',
+            'minutes' => 'Minute',
+            'seconds' => 'Secunde',
+            'minutes_short' => 'min',
+            'start' => 'Start',
+            'pause' => 'Pauză',
+            'lap' => 'Tură',
+            'skip' => 'Sari peste',
+            'finished' => 'Timpul a expirat!',
+            'focus' => 'Concentrare',
+            'short_break' => 'Pauză scurtă',
+            'long_break' => 'Pauză lungă',
+            'sessions' => 'Sesiuni finalizate',
+            'lap_time' => 'Timp tur',
+            'total_time' => 'Timp total',
+        ],
+    ],
 ];

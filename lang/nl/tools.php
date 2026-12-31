@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Dit patroon duurt te lang. Vereenvoudig het, bijvoorbeeld door geneste herhalingen te verwijderen.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML-, CSS- en JavaScript-minifier',
+        'title' => 'HTML, CSS & JS minifier - Code online kleiner maken',
+        'description' => 'Verwijder opmerkingen en overbodige spaties uit HTML, CSS of JavaScript, zodat pagina\'s sneller laden. De code wordt in je browser verwerkt.',
+        'faq' => [
+            [
+                'question' => 'Verandert minificeren de werking van mijn code?',
+                'answer' => 'Nee. Deze tool verwijdert alleen opmerkingen en witruimte die browsers negeren. Variabelen worden niet hernoemd en je code wordt niet herschreven.',
+            ],
+            [
+                'question' => 'Kan ik geminificeerde code weer leesbaar maken?',
+                'answer' => 'Ja, gebruik de Code Beautifier om weer regeleinden en inspringing toe te voegen. Opmerkingen zijn definitief verdwenen, dus bewaar je originele bestand.',
+            ],
+            [
+                'question' => 'Waarom is het JavaScript-resultaat groter dan bij andere minifiers?',
+                'answer' => 'Buildtools zoals Terser verkorten ook variabelenamen en herschrijven expressies. Dat bespaart meer, maar kan code breken die van namen afhankelijk is.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Dit JavaScript bevat een syntaxisfout',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML-formatter',
+        'title' => 'YAML-formatter & validator - Inspringing online herstellen',
+        'description' => 'Formatteer YAML met consistente inspringing, controleer op fouten en sorteer de sleutels. Opmerkingen, aanhalingstekens en getallen blijven zoals je ze schreef.',
+        'faq' => [
+            [
+                'question' => 'Blijven mijn opmerkingen behouden?',
+                'answer' => 'Ja. Opmerkingen blijven staan bij de sleutel of waarde waar ze bij horen. Lege regels worden verwijderd.',
+            ],
+            [
+                'question' => 'Verandert formatteren mijn waarden?',
+                'answer' => 'Nee. Waarden zoals 1.10, yes en 0o14 worden precies zo teruggeschreven als je ze typte, en tekst tussen aanhalingstekens blijft zo staan.',
+            ],
+            [
+                'question' => 'Waarom accepteert YAML geen tabs?',
+                'answer' => 'De YAML-standaard staat alleen spaties toe voor inspringing. Vervang elke tab door spaties en formatteer opnieuw.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ongeldige YAML',
+            'comments_removed' => 'Opmerkingen konden in dit bestand niet behouden blijven',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Uitleg van cron-expressies',
+        'title' => 'Uitleg van cron-expressies - Betekenis & volgende uitvoertijden',
+        'description' => 'Plak een cron-schema om te zien wat elk veld betekent en wanneer het de volgende keren wordt uitgevoerd in jouw tijdzone.',
+        'faq' => [
+            [
+                'question' => 'Wat betekenen de vijf velden?',
+                'answer' => 'Van links naar rechts: minuut, uur, dag van de maand, maand en dag van de week. Een sterretje betekent elke waarde.',
+            ],
+            [
+                'question' => 'Wat betekent */15?',
+                'answer' => 'Elke 15 eenheden, beginnend bij de laagste waarde. In het minutenveld betekent het op 0, 15, 30 en 45 minuten na het hele uur.',
+            ],
+            [
+                'question' => 'Waarom draait mijn taak op dagen die ik niet verwachtte?',
+                'answer' => 'Als je zowel de dag van de maand als de dag van de week instelt, draait cron wanneer een van beide overeenkomt, niet alleen wanneer beide overeenkomen.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minuut',
+            'hour' => 'Uur',
+            'day' => 'Dag van de maand',
+            'month' => 'Maand',
+            'weekday' => 'Dag van de week',
+            'every_minute' => 'elke minuut',
+            'every_hour' => 'elk uur',
+            'every_day' => 'elke dag',
+            'every_month' => 'elke maand',
+            'every_weekday' => 'elke dag van de week',
+            'either_day' => 'Wordt uitgevoerd wanneer de dag van de maand of de dag van de week overeenkomt.',
+            'next_runs' => 'Volgende uitvoeringen',
+            'never' => 'Dit schema wordt nooit uitgevoerd, omdat de datum niet bestaat.',
+            'five_fields' => 'Een cron-schema heeft 5 velden nodig: ":line"',
+            'seconds_field' => 'Dit lijkt op een schema met een secondenveld. Verwijder het eerste veld en gebruik 5 velden: ":line"',
+            'invalid_field' => 'In :field is ":value" niet geldig',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML-entiteiten encoder en decoder',
+        'title' => 'HTML-entiteiten encoder en decoder - HTML online escapen',
+        'description' => 'Zet tekens zoals <, > en & om naar HTML-entiteiten zodat ze als tekst worden weergegeven, of zet entiteiten terug naar gewone tekens.',
+        'faq' => [
+            [
+                'question' => 'Wanneer moet ik HTML coderen?',
+                'answer' => 'Wanneer je op een pagina code of speciale tekens als tekst wilt tonen. Zonder coderen leest de browser <b> als een tag in plaats van het te tonen.',
+            ],
+            [
+                'question' => 'Welke tekens worden altijd gecodeerd?',
+                'answer' => 'De vijf tekens die in HTML een betekenis hebben: &, <, >, " en \'. Schakel de optie in om ook accenten, symbolen en emoji te coderen.',
+            ],
+            [
+                'question' => 'Maakt coderen gebruikersinvoer veilig?',
+                'answer' => 'Het is veilig voor tekst tussen tags en in attributen tussen aanhalingstekens. Binnen scripts, stijlen of links is het niet genoeg, gebruik daar de eigen escaping van je framework.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Dubbele regels verwijderen',
+        'title' => 'Dubbele regels online verwijderen - lijst opschonen',
+        'description' => 'Verwijder herhaalde regels uit een lijst en behoud de eerste van elk, in de oorspronkelijke volgorde. Handig voor e-mailadressen, zoekwoorden en logs.',
+        'faq' => [
+            [
+                'question' => 'Welke kopie van een regel blijft behouden?',
+                'answer' => 'De eerste. De overige regels blijven in dezelfde volgorde staan.',
+            ],
+            [
+                'question' => 'Waarom blijven twee regels die er hetzelfde uitzien allebei staan?',
+                'answer' => 'Ze kunnen verschillen in hoofdletters of spaties. Schakel Hoofdletters negeren en Regels trimmen in om ze als gelijk te behandelen.',
+            ],
+            [
+                'question' => 'Is er een groottelimiet?',
+                'answer' => 'Er is geen vaste limiet. Lijsten met honderdduizenden regels werken op de meeste computers, omdat alles in je browser draait.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Regels sorteren',
+        'title' => 'Regels online alfabetisch sorteren - A tot Z, lengte, willekeurig',
+        'description' => 'Zet een lijst op alfabetische volgorde, draai hem om, sorteer op regellengte of schud hem willekeurig door elkaar.',
+        'faq' => [
+            [
+                'question' => 'Hoe worden getallen gesorteerd?',
+                'answer' => 'Met Getallen op waarde sorteren ingeschakeld komt "item 2" vóór "item 10". Schakel het uit om cijfer voor cijfer te vergelijken.',
+            ],
+            [
+                'question' => 'Hoe worden letters met accenten gesorteerd?',
+                'answer' => 'Volgens het alfabet van de taal waarin je deze site bekijkt, zodat letters zoals é of ñ staan waar een moedertaalspreker ze verwacht.',
+            ],
+            [
+                'question' => 'Kan ik een lijst meer dan eens schudden?',
+                'answer' => 'Ja. Kies een andere volgorde en daarna weer Schudden, of bewerk de tekst, om een nieuwe willekeurige volgorde te krijgen.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Fancy tekst generator',
+        'title' => 'Fancy tekst generator - lettertypen kopiëren en plakken',
+        'description' => 'Zet gewone tekst om in vet, cursief, schrijfschrift, gotisch en andere stijlen om te kopiëren naar bio\'s, berichten en chats op social media.',
+        'faq' => [
+            [
+                'question' => 'Zijn dit echte lettertypen?',
+                'answer' => 'Nee. Het zijn speciale Unicode-tekens die eruitzien als opgemaakte letters, dus ze behouden hun uiterlijk overal waar je ze plakt.',
+            ],
+            [
+                'question' => 'Waarom zie ik lege vakjes?',
+                'answer' => 'Het apparaat of de app heeft geen lettertype met die tekens. Probeer een andere stijl, want vet en cursief werken op de meeste plekken.',
+            ],
+            [
+                'question' => 'Zijn er nadelen?',
+                'answer' => 'Schermlezers slaan deze letters soms over of lezen ze één voor één voor, en zoeken vindt ze niet altijd. Gebruik ze voor decoratie, niet voor belangrijke informatie.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Vet',
+            'italic' => 'Cursief',
+            'bold_italic' => 'Vet cursief',
+            'sans_bold' => 'Modern vet',
+            'sans_italic' => 'Modern cursief',
+            'script' => 'Schrijfschrift',
+            'bold_script' => 'Vet schrijfschrift',
+            'gothic' => 'Gotisch',
+            'double_struck' => 'Dubbele streep',
+            'monospace' => 'Typemachine',
+            'circled' => 'Cirkels',
+            'squared' => 'Vierkanten',
+            'wide' => 'Breed',
+            'strikethrough' => 'Doorgestreept',
+            'underline' => 'Onderstreept',
+            'upside_down' => 'Ondersteboven',
+            'copy' => 'Kopiëren',
+            'copied' => 'Gekopieerd!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon-generator',
+        'title' => 'Favicon-generator - Maak favicon.ico en app-iconen van een afbeelding',
+        'description' => 'Maak van een logo of foto een favicon.ico en alle iconformaten die een website nodig heeft, inclusief de HTML om ze toe te voegen.',
+        'faq' => [
+            [
+                'question' => 'Wat zit er in de download?',
+                'answer' => 'Een ZIP-bestand met favicon.ico (16, 32 en 48 pixels), PNG-iconen van 16 tot 512 pixels, een Apple touch-icoon, een webmanifest en de HTML-code.',
+            ],
+            [
+                'question' => 'Met welke afbeelding moet ik beginnen?',
+                'answer' => 'Een vierkante afbeelding van minimaal 512 × 512 pixels met een eenvoudige vorm. Kleine details en lange tekst zijn bij 16 pixels niet meer te zien.',
+            ],
+            [
+                'question' => 'Waarom zie ik nog steeds mijn oude favicon?',
+                'answer' => 'Browsers bewaren favicons heel lang. Open de pagina in een privévenster of wis de cache om de nieuwe te zien.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Dit bestand kon niet als afbeelding worden gelezen',
+            'small_image' => 'Deze afbeelding is slechts :size pixels. De grotere iconen kunnen er wazig uitzien, gebruik dus bij voorkeur minimaal 512 × 512.',
+            'html_heading' => 'Voeg dit toe binnen <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Rad van fortuin',
+        'title' => 'Rad van fortuin - Draai aan het rad en kies een willekeurige naam',
+        'description' => 'Voeg namen of keuzes toe, draai aan het rad en laat er willekeurig één kiezen. Voor weggeefacties, de klas, spelletjes en beslissingen.',
+        'faq' => [
+            [
+                'question' => 'Is het rad eerlijk?',
+                'answer' => 'Ja. Elke invoer heeft bij elke draai evenveel kans. De winnaar wordt door de veilige willekeurige generator van je browser gekozen voordat het rad begint te draaien.',
+            ],
+            [
+                'question' => 'Kan ik één invoer meer kans geven?',
+                'answer' => 'Ja. Voeg de invoer op meer dan één regel toe, dan krijgt elke regel een eigen vak.',
+            ],
+            [
+                'question' => 'Hoe kies ik meerdere verschillende winnaars?',
+                'answer' => 'Schakel Verwijder de winnaar na elke draai in, zodat niemand twee keer kan winnen.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Optie :number',
+            'entries' => 'Deelnemers (één per regel)',
+            'spin' => 'Draaien',
+            'winner' => 'De winnaar is',
+            'history' => 'Eerdere resultaten',
+            'need_two' => 'Voeg minstens twee items toe om te draaien.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Tijdzoneconverter',
+        'title' => 'Tijdzoneconverter - Vergelijk tijden over de hele wereld',
+        'description' => 'Reken een datum en tijd om naar een andere tijdzone en bekijk hoe laat het is in grote steden. Zomertijd wordt meegerekend.',
+        'faq' => [
+            [
+                'question' => 'Wordt er rekening gehouden met zomertijd?',
+                'answer' => 'Ja. De converter gebruikt de regels die in elke stad gelden op de gekozen datum, niet die van vandaag.',
+            ],
+            [
+                'question' => 'Wat is UTC?',
+                'answer' => 'Coordinated Universal Time (gecoördineerde wereldtijd), de standaard waarvan alle tijdzones worden afgeleid. UTC+7 loopt 7 uur voor op UTC.',
+            ],
+            [
+                'question' => 'Mijn stad staat niet in de lijst. Wat moet ik kiezen?',
+                'answer' => 'Kies een stad in dezelfde tijdzone. Voor de meeste landen is de hoofdstad of de grootste stad een goede keuze.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Datum',
+            'time' => 'Tijd',
+        ],
+        'labels' => [
+            'difference' => 'Tijdsverschil',
+            'ahead' => ':city loopt :hours voor',
+            'behind' => ':city loopt :hours achter',
+            'same_time' => 'Dezelfde tijd',
+            'skipped' => 'Op dit moment gaan de klokken vooruit, dus deze tijd bestaat niet in de eerste tijdzone. De eerstvolgende geldige tijd is gebruikt.',
+            'date_required' => 'Voer een datum en een tijd in',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'btw-calculator',
+        'title' => 'btw-calculator - btw erbij of eraf rekenen (ook GST)',
+        'description' => 'Reken btw bij een prijs op, of bereken de nettoprijs en de belasting in een prijs inclusief btw. Werkt met elk tarief, ook GST en sales tax.',
+        'faq' => [
+            [
+                'question' => 'Hoe haal ik btw van een prijs af?',
+                'answer' => 'Deel de prijs door 1 plus het percentage. Bij 20% btw geldt: 120 ÷ 1,20 = 100, dus de btw is 20.',
+            ],
+            [
+                'question' => 'Waarom kan ik niet gewoon 20% van het totaal aftrekken?',
+                'answer' => 'Omdat de btw 20% van de nettoprijs is, niet van het totaal. 20% van 120 is 24, maar de btw erin is slechts 20.',
+            ],
+            [
+                'question' => 'Welk tarief moet ik gebruiken?',
+                'answer' => 'Tarieven verschillen per land en per product. Controleer het actuele tarief bij de belastingdienst.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Prijs',
+            'vat_rate' => 'Btw-tarief',
+        ],
+        'labels' => [
+            'net' => 'Prijs exclusief btw',
+            'vat' => 'Btw',
+            'gross' => 'Prijs inclusief btw',
+            'price_required' => 'Voer een prijs in',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnam-salarisberekening',
+        'title' => 'Vietnam bruto-netto salarisrekenmachine 2027',
+        'description' => 'Reken een Vietnamees salaris om van bruto naar netto of van netto naar bruto, met de verzekeringspercentages van 2027, gezinsaftrek en inkomstenbelasting.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt het nettosalaris in Vietnam berekend?',
+                'answer' => 'Het nettosalaris is het brutosalaris min de verplichte verzekeringen (10,5%) en de inkomstenbelasting. De belasting wordt berekend over wat overblijft na aftrek van verzekeringen en gezinsaftrek.',
+            ],
+            [
+                'question' => 'Wat zijn de gezinsaftrekposten?',
+                'answer' => '15,5 miljoen VND per maand voor uzelf en 6,2 miljoen VND voor elke geregistreerde persoon ten laste.',
+            ],
+            [
+                'question' => 'Wat is het verzekeringssalaris?',
+                'answer' => 'Het salaris dat uw werkgever opgeeft voor de sociale verzekering. Als dit lager is dan uw brutosalaris, vult u het hier in. Laat 0 staan om het volledige salaris te gebruiken.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Maandsalaris (VND)',
+            'dependents' => 'Aantal personen ten laste',
+            'insurance_salary' => 'Verzekeringssalaris (VND, 0 = volledig salaris)',
+        ],
+        'labels' => [
+            'gross' => 'Brutosalaris',
+            'net' => 'Nettosalaris',
+            'insurance' => 'Verzekeringen',
+            'social' => 'Sociale verzekering',
+            'health' => 'Zorgverzekering',
+            'unemployment' => 'Werkloosheidsverzekering',
+            'income' => 'Inkomen vóór belasting',
+            'personal_deduction' => 'Persoonlijke aftrek',
+            'dependents_deduction' => 'Aftrek voor personen ten laste',
+            'taxable' => 'Belastbaar inkomen',
+            'tax' => 'Inkomstenbelasting',
+            'note' => 'Schatting voor belastingresidenten met een arbeidscontract van 3 maanden of langer, volgens de regels die gelden vanaf 1 januari 2027. Belastingvrije toelagen zijn niet inbegrepen.',
+            'salary_required' => 'Voer een salaris in',
+            'salary_too_high' => 'Dit salaris is te hoog om te berekenen',
+            'insurance_too_high' => 'Het verzekeringssalaris is te hoog voor dit salaris',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Fooiencalculator',
+        'title' => 'Fooiencalculator - Splits de rekening inclusief fooi',
+        'description' => 'Bereken de fooi over een rekening en hoeveel iedereen betaalt als u de rekening splitst.',
+        'faq' => [
+            [
+                'question' => 'Hoeveel fooi moet ik geven?',
+                'answer' => 'Dat hangt af van het land. In de Verenigde Staten is 15% tot 20% gebruikelijk in restaurants, terwijl in veel andere landen de bediening is inbegrepen of een klein bedrag genoeg is.',
+            ],
+            [
+                'question' => 'Moet ik fooi geven over het bedrag vóór of na belasting?',
+                'answer' => 'Beide is prima. Het bedrag vóór belasting is de traditionele keuze en geeft een iets lagere fooi.',
+            ],
+            [
+                'question' => 'Wat doet afronden naar boven?',
+                'answer' => 'Elk deel wordt naar boven afgerond op het volgende hele bedrag en het extra bedrag wordt bij de fooi opgeteld.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Rekening',
+            'tip_percent' => 'Fooi',
+            'people' => 'Aantal personen',
+        ],
+        'labels' => [
+            'per_person' => 'Iedereen betaalt',
+            'tip' => 'Fooi',
+            'bill' => 'Rekening',
+            'total' => 'Totaal met fooi',
+            'people' => 'Personen',
+            'tip_per_person' => 'Fooi per persoon',
+            'bill_required' => 'Voer het rekeningbedrag in',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'GPA-calculator',
+        'title' => 'GPA-calculator - Gemiddeld cijfer (GPA) op basis van studiepunten',
+        'description' => 'Bereken je GPA (grade point average) uit lettercijfers op de 4,0-schaal, of een gewogen gemiddelde van cijfers op elke schaal.',
+        'faq' => [
+            [
+                'question' => 'Hoe wordt een GPA berekend?',
+                'answer' => 'Vermenigvuldig de punten van elk cijfer met de studiepunten van het vak, tel de uitkomsten op en deel door het totaal aantal studiepunten.',
+            ],
+            [
+                'question' => 'Hoeveel punten is elke letter waard?',
+                'answer' => 'A is 4, B is 3, C is 2, D is 1 en F is 0. Een plus telt er 0,3 bij op en een min trekt er 0,3 af, maar A+ telt ook als 4.',
+            ],
+            [
+                'question' => 'Kan ik het gebruiken voor cijfers op 10, 20 of 100?',
+                'answer' => 'Ja. Kies cijfers en voer elk cijfer in op dezelfde schaal. Het resultaat staat dan ook op die schaal.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Vak',
+            'credits' => 'Studiepunten',
+            'grade' => 'Cijfer',
+            'add' => 'Vak toevoegen',
+            'remove' => 'Vak verwijderen',
+            'gpa' => 'GPA',
+            'average' => 'Gemiddelde',
+            'total_credits' => 'Totaal aantal studiepunten',
+            'empty' => 'Kies een cijfer voor minstens één vak.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online timer',
+        'title' => 'Online timer, stopwatch en pomodoro - gratis met geluid',
+        'description' => 'Een afteltimer met geluid, een stopwatch met rondetijden en een pomodoro-timer voor geconcentreerd werken, allemaal op één pagina.',
+        'faq' => [
+            [
+                'question' => 'Blijft de timer doorlopen in een ander tabblad?',
+                'answer' => 'Ja. Hij blijft tellen en gaat nog steeds af terwijl je andere tabbladen gebruikt, en de resterende tijd staat in de titel van het tabblad. Sluit het tabblad niet en laat de computer niet in slaapstand gaan.',
+            ],
+            [
+                'question' => 'Waarom hoor ik geen geluid?',
+                'answer' => 'Controleer of Geluid aan staat, het tabblad niet is gedempt en het volume hoog genoeg staat. Zet op een telefoon ook de stille modus uit.',
+            ],
+            [
+                'question' => 'Wat is de pomodoro-techniek?',
+                'answer' => 'Je werkt 25 minuten en rust dan 5 minuten. Na vier sessies neem je een langere pauze van 15 minuten.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Uren',
+            'minutes' => 'Minuten',
+            'seconds' => 'Seconden',
+            'minutes_short' => 'min',
+            'start' => 'Start',
+            'pause' => 'Pauze',
+            'lap' => 'Ronde',
+            'skip' => 'Overslaan',
+            'finished' => 'De tijd is om!',
+            'focus' => 'Focus',
+            'short_break' => 'Korte pauze',
+            'long_break' => 'Lange pauze',
+            'sessions' => 'Voltooide sessies',
+            'lap_time' => 'Rondetijd',
+            'total_time' => 'Totale tijd',
+        ],
+    ],
 ];

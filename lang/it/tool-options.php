@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Categorie',
 
+    'encode_all' => 'Codifica anche accenti e simboli',
+
+    'remove_empty' => 'Rimuovi le righe vuote',
+
+    'sort_order' => 'Ordine',
+
+    'number_sort' => 'Ordina i numeri per valore',
+
+    'site_name' => 'Nome del sito',
+
+    'remove_winner' => 'Rimuovi il vincitore dopo ogni giro',
+
+    'from_zone' => 'Dal fuso orario',
+
+    'to_zone' => 'Al fuso orario',
+
+    'wage_region' => 'Regione del salario minimo',
+
+    'round_up' => 'Arrotonda per eccesso ogni quota',
+
+    'grade_type' => 'Voti',
+
+    'sound' => 'Suono',
+
     'choices' => [
         'ai' => 'IA (foto)',
         'solid' => 'Sfondo pieno (loghi)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Paragrafi',
         'sentences' => 'Frasi',
         'words' => 'Parole',
+        'a_to_z' => 'Dalla A alla Z',
+        'z_to_a' => 'Dalla Z alla A',
+        'shortest' => 'Prima i più corti',
+        'longest' => 'Prima i più lunghi',
+        'shuffle' => 'Mescola',
+        'my_time_zone' => 'Il mio fuso orario',
+        'add_vat' => 'Aggiungi l\'IVA a un prezzo',
+        'remove_vat' => 'Scorpora l\'IVA da un prezzo',
+        'gross_to_net' => 'Lordo → Netto',
+        'net_to_gross' => 'Netto → Lordo',
+        'region_1' => 'Regione I (es. centro di Hanoi, Ho Chi Minh City)',
+        'region_2' => 'Regione II',
+        'region_3' => 'Regione III',
+        'region_4' => 'Regione IV',
+        'letter_grades' => 'Lettere (scala 4.0)',
+        'number_grades' => 'Numeri (qualsiasi scala)',
+        'countdown' => 'Conto alla rovescia',
+        'stopwatch' => 'Cronometro',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

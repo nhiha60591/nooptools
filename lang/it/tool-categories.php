@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Calcolatori di uso quotidiano',
-        'description' => 'Calcola percentuali, sconti, età esatta e indice di massa corporea.',
+        'name' => 'Strumenti di uso quotidiano',
+        'description' => 'Calcola percentuali, età, BMI, voti e mance, e cronometra qualsiasi cosa con un conto alla rovescia o un cronometro.',
     ],
 ];

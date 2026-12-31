@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Ez a minta túl sokáig tart. Egyszerűsítsd, például távolítsd el az egymásba ágyazott ismétléseket.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML, CSS és JavaScript minifier',
+        'title' => 'HTML, CSS és JS minifier – Kisebb kód online',
+        'description' => 'Távolítsa el a megjegyzéseket és a felesleges szóközöket a HTML, CSS vagy JavaScript kódból, hogy az oldalak gyorsabban töltsenek be. A kódot a program a böngészőben dolgozza fel.',
+        'faq' => [
+            [
+                'question' => 'A minifikálás megváltoztatja a kódom működését?',
+                'answer' => 'Nem. Ez az eszköz csak a megjegyzéseket és a szóközöket távolítja el, amelyeket a böngészők figyelmen kívül hagynak. Nem nevezi át a változókat, és nem írja át a kódot.',
+            ],
+            [
+                'question' => 'Vissza tudom alakítani a minifikált kódot olvashatóvá?',
+                'answer' => 'Igen, használja a Code Beautifier eszközt, amely újra sortöréseket és behúzást ad hozzá. A megjegyzések viszont végleg elvesznek, ezért őrizze meg az eredeti fájlt.',
+            ],
+            [
+                'question' => 'Miért nagyobb a JavaScript eredménye, mint más minifierekénél?',
+                'answer' => 'Az olyan build eszközök, mint a Terser, a változóneveket is lerövidítik, és átírják a kifejezéseket. Ez nagyobb helyet takarít meg, de tönkreteheti a nevekre támaszkodó kódot.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Ez a JavaScript szintaktikai hibát tartalmaz',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML formázó',
+        'title' => 'YAML formázó és validátor – Behúzás javítása online',
+        'description' => 'Formázza a YAML-t egységes behúzással, ellenőrizze a hibákat, és rendezze a kulcsait. A megjegyzések, idézőjelek és számok úgy maradnak, ahogy írta őket.',
+        'faq' => [
+            [
+                'question' => 'Megmaradnak a megjegyzéseim?',
+                'answer' => 'Igen. A megjegyzések a hozzájuk tartozó kulcs vagy érték mellett maradnak. Az üres sorok törlődnek.',
+            ],
+            [
+                'question' => 'Megváltoztatja a formázás az értékeimet?',
+                'answer' => 'Nem. Az olyan értékek, mint az 1.10, a yes és a 0o14, pontosan úgy kerülnek vissza, ahogy beírta őket, az idézőjeles szöveg pedig idézőjeles marad.',
+            ],
+            [
+                'question' => 'Miért nem fogad el a YAML tabulátort?',
+                'answer' => 'A YAML szabvány csak szóközt enged meg a behúzáshoz. Cserélje le a tabulátorokat szóközökre, majd formázza újra.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Érvénytelen YAML',
+            'comments_removed' => 'A megjegyzéseket nem sikerült megőrizni ebben a fájlban',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron kifejezés magyarázó',
+        'title' => 'Cron kifejezés magyarázó – Jelentés és következő futások',
+        'description' => 'Illesszen be egy cron ütemezést, és megtudhatja, mit jelent az egyes mező, valamint mikor fut le legközelebb az Ön időzónájában.',
+        'faq' => [
+            [
+                'question' => 'Mit jelent az öt mező?',
+                'answer' => 'Balról jobbra: perc, óra, a hónap napja, hónap és a hét napja. A csillag minden értéket jelent.',
+            ],
+            [
+                'question' => 'Mit jelent a */15?',
+                'answer' => 'Minden 15. egységet, a legkisebb értéktől kezdve. A perc mezőben ez az óra 0., 15., 30. és 45. percét jelenti.',
+            ],
+            [
+                'question' => 'Miért fut le a feladatom váratlan napokon?',
+                'answer' => 'Ha a hónap napját és a hét napját is megadja, a cron akkor fut, ha bármelyik egyezik, nem csak akkor, ha mindkettő.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Perc',
+            'hour' => 'Óra',
+            'day' => 'A hónap napja',
+            'month' => 'Hónap',
+            'weekday' => 'A hét napja',
+            'every_minute' => 'every minute',
+            'every_hour' => 'every hour',
+            'every_day' => 'every day',
+            'every_month' => 'every month',
+            'every_weekday' => 'every day of the week',
+            'either_day' => 'Akkor fut, ha a hónap napja vagy a hét napja egyezik.',
+            'next_runs' => 'Következő futások',
+            'never' => 'Ez az ütemezés soha nem fut le, mert a dátum nem létezik.',
+            'five_fields' => 'A cron ütemezéshez 5 mező kell: ":line"',
+            'seconds_field' => 'Ez egy másodperc mezős ütemezésnek tűnik. Távolítsa el az első mezőt, és 5 mezőt használjon: ":line"',
+            'invalid_field' => ':field: a(z) ":value" érték érvénytelen',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML entitás kódoló és dekódoló',
+        'title' => 'HTML entitás kódoló és dekódoló - HTML escape online',
+        'description' => 'Alakítsa a <, > és & karaktereket HTML entitásokká, hogy szövegként jelenjenek meg, vagy alakítsa vissza az entitásokat normál karakterekké.',
+        'faq' => [
+            [
+                'question' => 'Mikor kell HTML-t kódolni?',
+                'answer' => 'Ha azt szeretné, hogy az oldal kódot vagy speciális karaktereket szövegként jelenítsen meg. Kódolás nélkül a böngésző a <b> karaktersort címkeként értelmezi, és nem jeleníti meg.',
+            ],
+            [
+                'question' => 'Mely karaktereket kódolja mindig?',
+                'answer' => 'Az öt karaktert, amelynek jelentése van a HTML-ben: &, <, >, " és \'. Kapcsolja be a beállítást, hogy az ékezetes betűket, szimbólumokat és emojikat is kódolja.',
+            ],
+            [
+                'question' => 'Biztonságossá teszi a kódolás a felhasználói bevitelt?',
+                'answer' => 'Címkék közötti szövegnél és idézőjeles attribútumoknál biztonságos. Szkriptekben, stílusokban és hivatkozásokban nem elég, ott használja a keretrendszere saját escape-elését.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Ismétlődő sorok eltávolítása',
+        'title' => 'Ismétlődő sorok eltávolítása online - Lista tisztítása',
+        'description' => 'Törölje a lista ismétlődő sorait, és az eredeti sorrendben mindegyikből az elsőt tartsa meg. Hasznos e-mail-címekhez, kulcsszavakhoz és naplókhoz.',
+        'faq' => [
+            [
+                'question' => 'A sor melyik példánya marad meg?',
+                'answer' => 'Az első. A többi sor sorrendje nem változik.',
+            ],
+            [
+                'question' => 'Miért marad meg mindkettő, ha két sor egyformának látszik?',
+                'answer' => 'Eltérhetnek a kis- és nagybetűkben vagy a szóközökben. Kapcsolja be a Kis- és nagybetű figyelmen kívül hagyása és a Sorok szóköz-vágása opciót, hogy egyformának számítsanak.',
+            ],
+            [
+                'question' => 'Van méretkorlát?',
+                'answer' => 'Nincs rögzített korlát. A több százezer soros listák is működnek a legtöbb számítógépen, mert minden a böngészőben fut.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sorok rendezése',
+        'title' => 'Sorok rendezése ABC sorrendbe online - A-Z, hossz, véletlen',
+        'description' => 'Rendezze a listát ábécésorrendbe, fordítsa meg, rendezze sorhossz szerint, vagy keverje össze véletlenszerűen.',
+        'faq' => [
+            [
+                'question' => 'Hogyan rendezi a számokat?',
+                'answer' => 'Ha be van kapcsolva a Számok rendezése érték szerint, a "item 2" az "item 10" előtt áll. Kapcsolja ki, ha számjegyenként szeretné összehasonlítani.',
+            ],
+            [
+                'question' => 'Hogyan rendezi az ékezetes betűket?',
+                'answer' => 'Annak a nyelvnek az ábécéje szerint, amelyen az oldalt nézi, így az olyan betűk, mint az é vagy az ñ, ott állnak, ahol az anyanyelvi olvasó várja.',
+            ],
+            [
+                'question' => 'Összekeverhetek egy listát többször is?',
+                'answer' => 'Igen. Válasszon másik sorrendet, majd keverje újra, vagy szerkessze a szöveget, és új véletlen sorrendet kap.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Különleges szöveg generátor',
+        'title' => 'Különleges szöveg generátor - Másolható betűtípusok',
+        'description' => 'Alakítsa a sima szöveget félkövér, dőlt, kézírásos, gót és más stílusúvá, hogy bemásolhassa közösségi oldalak bemutatkozásába, bejegyzésekbe és csevegésekbe.',
+        'faq' => [
+            [
+                'question' => 'Ezek valódi betűtípusok?',
+                'answer' => 'Nem. Különleges Unicode karakterek, amelyek formázott betűknek látszanak, ezért bárhová másolja őket, megőrzik a kinézetüket.',
+            ],
+            [
+                'question' => 'Miért látok üres négyzeteket?',
+                'answer' => 'Az eszközön vagy az alkalmazásban nincs olyan betűtípus, amely tartalmazná ezeket a karaktereket. Próbáljon ki másik stílust, mert a félkövér és a dőlt működik a legtöbb helyen.',
+            ],
+            [
+                'question' => 'Vannak hátrányai?',
+                'answer' => 'A képernyőolvasók kihagyhatják ezeket a betűket, vagy egyenként olvashatják fel őket, és a keresés sem mindig találja meg őket. Díszítésre használd, ne fontos információkhoz.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Félkövér',
+            'italic' => 'Dőlt',
+            'bold_italic' => 'Félkövér dőlt',
+            'sans_bold' => 'Modern félkövér',
+            'sans_italic' => 'Modern dőlt',
+            'script' => 'Kézírásos',
+            'bold_script' => 'Félkövér kézírásos',
+            'gothic' => 'Gót',
+            'double_struck' => 'Dupla vonalú',
+            'monospace' => 'Írógép',
+            'circled' => 'Körök',
+            'squared' => 'Négyzetek',
+            'wide' => 'Széles',
+            'strikethrough' => 'Áthúzott',
+            'underline' => 'Aláhúzott',
+            'upside_down' => 'Fejjel lefelé',
+            'copy' => 'Másolás',
+            'copied' => 'Másolva!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon generátor',
+        'title' => 'Favicon generátor - favicon.ico és alkalmazásikonok készítése képből',
+        'description' => 'Alakíts egy logót vagy fényképet favicon.ico fájllá és minden, a weboldalakhoz szükséges ikonmérettel, hozzá a beillesztendő HTML-kóddal.',
+        'faq' => [
+            [
+                'question' => 'Mi van a letölthető csomagban?',
+                'answer' => 'Egy ZIP fájl a favicon.ico fájllal (16, 32 és 48 pixel), 16 és 512 pixel közötti PNG ikonokkal, egy Apple touch ikonnal, egy webes manifesttel és a HTML-kóddal.',
+            ],
+            [
+                'question' => 'Milyen képből induljak ki?',
+                'answer' => 'Legalább 512 × 512 pixeles, négyzet alakú, egyszerű formájú képből. A apró részletek és a hosszú szövegek 16 pixelen eltűnnek.',
+            ],
+            [
+                'question' => 'Miért jelenik meg még mindig a régi faviconom?',
+                'answer' => 'A böngészők sokáig tárolják a faviconokat. Nyisd meg az oldalt privát ablakban, vagy töröld a gyorsítótárat, hogy lásd az újat.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Ez a fájl nem olvasható be képként',
+            'small_image' => 'Ez a kép mindössze :size pixel. A nagyobb ikonok elmosódottak lehetnek, ezért ha tudsz, használj legalább 512 × 512 pixeleset.',
+            'html_heading' => 'Told be ezt a <head> elembe',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Szerencsekerék',
+        'title' => 'Szerencsekerék - Pörgesd meg a kereket, és válassz véletlenszerű nevet',
+        'description' => 'Adj meg neveket vagy lehetőségeket, pörgesd meg a kereket, és hagyd, hogy véletlenszerűen válasszon egyet. Nyereményjátékokhoz, osztályteremhez, játékokhoz és döntésekhez.',
+        'faq' => [
+            [
+                'question' => 'Igazságos a kerék?',
+                'answer' => 'Igen. Minden tételnek ugyanannyi az esélye minden pörgetésnél. A nyertest a böngésződ biztonságos véletlenszám-generátora választja ki, még mielőtt a kerék forogni kezdene.',
+            ],
+            [
+                'question' => 'Adhatok egy tételnek nagyobb esélyt?',
+                'answer' => 'Igen. Add hozzá több sorban, és minden sor külön cikkelyt kap.',
+            ],
+            [
+                'question' => 'Hogyan választhatok ki több különböző nyertest?',
+                'answer' => 'Kapcsold be a „Nyertes eltávolítása minden pörgetés után” opciót, így senki sem nyerhet kétszer.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opció :number',
+            'entries' => 'Tételek (soronként egy)',
+            'spin' => 'Pörgetés',
+            'winner' => 'A nyertes:',
+            'history' => 'Korábbi eredmények',
+            'need_two' => 'Adj meg legalább két tételt a pörgetéshez.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Időzóna-átváltó',
+        'title' => 'Időzóna-átváltó – Hasonlítsd össze az időpontokat a világ minden tájáról',
+        'description' => 'Váltsd át a dátumot és az időpontot másik időzónába, és nézd meg, hány óra van a nagyobb városokban. A nyári időszámítással együtt.',
+        'faq' => [
+            [
+                'question' => 'Figyelembe veszi a nyári időszámítást?',
+                'answer' => 'Igen. Az átváltó az egyes városokban a kiválasztott napon érvényes szabályokat használja, nem a maiakat.',
+            ],
+            [
+                'question' => 'Mi az az UTC?',
+                'answer' => 'Egyezményes koordinált világidő, az az alapszabvány, amelyhez az összes időzónát viszonyítják. Az UTC+7 7 órával előrébb jár nála.',
+            ],
+            [
+                'question' => 'A városom nincs a listában. Mit válasszak?',
+                'answer' => 'Válassz egy várost ugyanabban az időzónában. A legtöbb országnál a főváros vagy a legnagyobb város jó választás.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Dátum',
+            'time' => 'Idő',
+        ],
+        'labels' => [
+            'difference' => 'Időeltolódás',
+            'ahead' => ':city :hours órával előrébb jár',
+            'behind' => '(:city) :hours órával le van maradva',
+            'same_time' => 'Azonos idő',
+            'skipped' => 'Ebben a pillanatban előreállítják az órákat, ezért ez az időpont nem létezik az első időzónában. A következő érvényes időpontot használtuk.',
+            'date_required' => 'Add meg a dátumot és az időpontot',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'ÁFA-kalkulátor',
+        'title' => 'ÁFA-kalkulátor – ÁFA hozzáadása és levonása',
+        'description' => 'Adj ÁFÁ-t egy árhoz, vagy számold ki a nettó árat és az adót egy már ÁFÁ-t tartalmazó árból. Bármilyen kulccsal működik, a GST-vel és az általános forgalmi adóval is.',
+        'faq' => [
+            [
+                'question' => 'Hogyan vonhatom le az ÁFÁ-t egy árból?',
+                'answer' => 'Oszd el az árat 1 plusz az adókulccsal. 20% ÁFA esetén 120 ÷ 1,20 = 100, vagyis az ÁFA 20.',
+            ],
+            [
+                'question' => 'Miért nem vonhatok le egyszerűen 20%-ot a végösszegből?',
+                'answer' => 'Mert az ÁFA a nettó ár 20%-a, nem a végösszegé. 120 20%-a 24, de a benne lévő ÁFA csak 20.',
+            ],
+            [
+                'question' => 'Melyik kulcsot használjam?',
+                'answer' => 'A kulcsok országonként és termékenként eltérnek. Az aktuális kulcsot ellenőrizd az adóhatóságnál.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Ár',
+            'vat_rate' => 'ÁFA-kulcs',
+        ],
+        'labels' => [
+            'net' => 'Nettó ár',
+            'vat' => 'ÁFA',
+            'gross' => 'Bruttó ár',
+            'price_required' => 'Add meg egy árat',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnami fizetéskalkulátor',
+        'title' => 'Vietnami bruttó-nettó fizetés kalkulátor 2027',
+        'description' => 'Számítsd át a vietnami fizetést bruttóból nettóba vagy nettóból bruttóba a 2027-es biztosítási kulcsokkal, családi kedvezményekkel és a személyi jövedelemadóval.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítják ki a nettó fizetést Vietnamban?',
+                'answer' => 'A nettó fizetés a bruttó fizetés mínusz a kötelező biztosítási járulékok (10,5%) és a személyi jövedelemadó. Az adót a biztosítási járulékok és a családi kedvezmények levonása után megmaradó összeg után kell fizetni.',
+            ],
+            [
+                'question' => 'Mik a családi kedvezmények?',
+                'answer' => 'Havonta 15,5 millió VND saját magad után, és 6,2 millió VND minden bejelentett eltartott után.',
+            ],
+            [
+                'question' => 'Mi a biztosítási bér?',
+                'answer' => 'Az a bér, amelyet a céged a társadalombiztosításhoz bejelent. Ha alacsonyabb a bruttó fizetésednél, add meg. A teljes fizetés használatához hagyd 0-n.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Havi fizetés (VND)',
+            'dependents' => 'Eltartottak száma',
+            'insurance_salary' => 'Biztosítási bér (VND, 0 = teljes fizetés)',
+        ],
+        'labels' => [
+            'gross' => 'Bruttó fizetés',
+            'net' => 'Nettó fizetés',
+            'insurance' => 'Biztosítás',
+            'social' => 'Társadalombiztosítás',
+            'health' => 'Egészségbiztosítás',
+            'unemployment' => 'Munkanélküliségi biztosítás',
+            'income' => 'Adózás előtti jövedelem',
+            'personal_deduction' => 'Személyi kedvezmény',
+            'dependents_deduction' => 'Eltartotti kedvezmény',
+            'taxable' => 'Adóköteles jövedelem',
+            'tax' => 'Személyi jövedelemadó',
+            'note' => 'Becslés adóügyi illetőségű személyekre, legalább 3 hónapos munkaszerződéssel, a 2027. január 1-jétől érvényes szabályok szerint. Az adómentes juttatásokat nem tartalmazza.',
+            'salary_required' => 'Add meg a fizetést',
+            'salary_too_high' => 'Ez a fizetés túl magas a számításhoz',
+            'insurance_too_high' => 'A biztosítási bér túl magas ehhez a fizetéshez',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Borravaló kalkulátor',
+        'title' => 'Borravaló kalkulátor – számlaosztás borravalóval',
+        'description' => 'Számold ki a számla borravalóját, és hogy mennyit fizet fejenként mindenki, ha elosztjátok.',
+        'faq' => [
+            [
+                'question' => 'Mennyi borravalót érdemes adni?',
+                'answer' => 'Országonként eltérő. Az Egyesült Államokban az éttermekben 15–20% a szokásos, sok más országban viszont a szervizdíj már benne van az árban, vagy elég egy kisebb összeg.',
+            ],
+            [
+                'question' => 'Az adózás előtti vagy utáni összeg után adjak borravalót?',
+                'answer' => 'Mindkettő rendben van. Az adózás előtti összeg a hagyományos választás, és kicsit alacsonyabb borravalót eredményez.',
+            ],
+            [
+                'question' => 'Mit csinál a felfelé kerekítés?',
+                'answer' => 'Minden részlet a következő egész összegre emelkedik, a különbözet pedig a borravalóhoz adódik.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Számla',
+            'tip_percent' => 'Borravaló',
+            'people' => 'Személyek száma',
+        ],
+        'labels' => [
+            'per_person' => 'Mindenki fizet',
+            'tip' => 'Borravaló',
+            'bill' => 'Számla',
+            'total' => 'Végösszeg borravalóval',
+            'people' => 'Személyek száma',
+            'tip_per_person' => 'Borravaló személyenként',
+            'bill_required' => 'Add meg a számla összegét',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Átlagkalkulátor (GPA)',
+        'title' => 'GPA kalkulátor - Tanulmányi átlag kreditek alapján',
+        'description' => 'Számítsd ki a tanulmányi átlagodat a 4.0-s skálán megadott betűjegyekből, vagy tetszőleges skálán megadott számjegyek súlyozott átlagát.',
+        'faq' => [
+            [
+                'question' => 'Hogyan számítják ki a GPA-t?',
+                'answer' => 'Szorozd meg az egyes jegyek pontjait a tárgy kreditjeivel, add össze az eredményeket, majd osszd el az összes kredittel.',
+            ],
+            [
+                'question' => 'Hány pontot ér egy-egy betűjegy?',
+                'answer' => 'Az A 4, a B 3, a C 2, a D 1, az F pedig 0 pontot ér. A plusz 0,3-at hozzáad, a mínusz 0,3-at levon, de az A+ is 4-nek számít.',
+            ],
+            [
+                'question' => 'Használhatom 10-es, 20-as vagy 100-as skálán értelmezett jegyekhez?',
+                'answer' => 'Igen. Válaszd a számjegyeket, és minden jegyet ugyanazon a skálán adj meg. Az eredmény is ezen a skálán lesz.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Tárgy',
+            'credits' => 'Kredit',
+            'grade' => 'Jegy',
+            'add' => 'Tárgy hozzáadása',
+            'remove' => 'Tárgy eltávolítása',
+            'gpa' => 'GPA',
+            'average' => 'Átlag',
+            'total_credits' => 'Összes kredit',
+            'empty' => 'Válassz jegyet legalább egy tárgyhoz.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online időzítő',
+        'title' => 'Online időzítő, stopper és Pomodoro - ingyenes, hanggal',
+        'description' => 'Visszaszámláló hanggal, stopper köridőkkel és Pomodoro időzítő a fókuszált munkához, egyetlen oldalon.',
+        'faq' => [
+            [
+                'question' => 'Fut az időzítő, ha másik lapra váltok?',
+                'answer' => 'Igen. Tovább számol, és csörög is, miközben más lapokat használsz, a hátralévő idő pedig a lap címében látszik. Ne zárd be a lapot, és ne hagyd elaludni a számítógépet.',
+            ],
+            [
+                'question' => 'Miért nem hallok hangot?',
+                'answer' => 'Ellenőrizd, hogy a Hang be van-e kapcsolva, a lap nincs-e némítva, és fel van-e hangosítva. Telefonon a néma módot is kapcsold ki.',
+            ],
+            [
+                'question' => 'Mi az a Pomodoro-technika?',
+                'answer' => '25 percig dolgozol, majd 5 percet pihensz. Négy munkamenet után hosszabb, 15 perces szünetet tartasz.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Óra',
+            'minutes' => 'Perc',
+            'seconds' => 'Másodperc',
+            'minutes_short' => 'perc',
+            'start' => 'Indítás',
+            'pause' => 'Szünet',
+            'lap' => 'Kör',
+            'skip' => 'Kihagyás',
+            'finished' => 'Lejárt az idő!',
+            'focus' => 'Fókusz',
+            'short_break' => 'Rövid szünet',
+            'long_break' => 'Hosszú szünet',
+            'sessions' => 'Befejezett munkamenetek',
+            'lap_time' => 'Köridő',
+            'total_time' => 'Teljes idő',
+        ],
+    ],
 ];

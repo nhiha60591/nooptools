@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Makundi',
 
+    'encode_all' => 'Simba pia herufi zenye alama na ishara maalum',
+
+    'remove_empty' => 'Ondoa mistari tupu',
+
+    'sort_order' => 'Mpangilio',
+
+    'number_sort' => 'Panga nambari kulingana na thamani',
+
+    'site_name' => 'Jina la tovuti',
+
+    'remove_winner' => 'Mwondoe mshindi baada ya kila mzunguko',
+
+    'from_zone' => 'Kutoka saa za eneo',
+
+    'to_zone' => 'Kwenda saa za eneo',
+
+    'wage_region' => 'Eneo la mshahara wa chini',
+
+    'round_up' => 'Kadiria juu kila mgawo',
+
+    'grade_type' => 'Alama',
+
+    'sound' => 'Sauti',
+
     'choices' => [
         'ai' => 'AI (picha za kamera)',
         'solid' => 'Mandharinyuma ya rangi moja (nembo)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Aya',
         'sentences' => 'Sentensi',
         'words' => 'Maneno',
+        'a_to_z' => 'A hadi Z',
+        'z_to_a' => 'Z hadi A',
+        'shortest' => 'Fupi zaidi kwanza',
+        'longest' => 'Ndefu zaidi kwanza',
+        'shuffle' => 'Changanya',
+        'my_time_zone' => 'Saa za eneo langu',
+        'add_vat' => 'Ongeza VAT kwenye bei',
+        'remove_vat' => 'Ondoa VAT kwenye bei',
+        'gross_to_net' => 'Jumla → Halisi',
+        'net_to_gross' => 'Halisi → Jumla',
+        'region_1' => 'Eneo la I (mfano: katikati ya Hanoi, Ho Chi Minh City)',
+        'region_2' => 'Eneo la II',
+        'region_3' => 'Eneo la III',
+        'region_4' => 'Eneo la IV',
+        'letter_grades' => 'Herufi (kiwango cha 4.0)',
+        'number_grades' => 'Nambari (kiwango chochote)',
+        'countdown' => 'Kuhesabu kurudi nyuma',
+        'stopwatch' => 'Saa ya kupima muda',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

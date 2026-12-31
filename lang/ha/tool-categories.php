@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Na\'urorin lissafi na yau da kullum',
-        'description' => 'Lissafa kashi cikin ɗari, rangwame, ainihin shekaru da ma\'aunin nauyin jiki (BMI).',
+        'name' => 'Kayan aikin yau da kullum',
+        'description' => 'Ƙididdige kashi-kashi (percentages), shekaru, BMI, maki da ladan hidima (tips), sannan ka auna lokacin komai da agogon ƙirge baya ko na stopwatch.',
     ],
 ];

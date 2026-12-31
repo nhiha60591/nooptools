@@ -12,7 +12,7 @@ use Illuminate\Support\Facades\View;
  * @phpstan-type ToolExample array{input: string, output: string}
  * @phpstan-type CalculatorExampleLine array{label: string, value: int|float|null, unit: 'money'|'percent'|'count', suffix?: string, tone?: 'positive'|'negative', kind?: 'total'|'fee'|'cost'|'result'}
  * @phpstan-type CalculatorExample array{values: array<string, int|float>, options: array<string, string|int|float|bool>, summary: list<CalculatorExampleLine>, rows: list<CalculatorExampleLine>}
- * @phpstan-type ToolField array{type?: 'number'|'date', default: int|float|string, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent'|'count', when?: array<string, list<string>>}
+ * @phpstan-type ToolField array{type?: 'number'|'date'|'time', default: int|float|string, min?: int|float, max?: int|float, step?: int|float, unit?: 'money'|'percent'|'count', when?: array<string, list<string>>}
  */
 final readonly class Tool
 {
@@ -45,12 +45,12 @@ final readonly class Tool
      * or "form" (the options marked "form" are shown as a form in the input pane instead of the options bar).
      * "layout" is "workspace" (input and output panes), "calculator" (number fields and a result panel),
      * "currency" (the currency converter's amount, currency pickers and result) or "music" (the tool's own
-     * view in tools/partials/music, e.g. a piano keyboard).
+     * view in tools/partials/music, e.g. a piano keyboard) or "widget" (the same, in tools/partials/widget).
      * "processing" is "browser" (the default) or "server" when the input is uploaded for processing.
      * "crop" shows a crop box over the picked image, kept in the crop_x, crop_y, width and height options.
      * "affiliate" is the key in config/affiliates.php of a product recommended on the tool's page.
      *
-     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency'|'music', fields?: array<string, ToolField>, processing?: 'browser'|'server', affiliate?: string, crop?: bool}  $definition
+     * @param  array{category: string, options?: array<string, ToolOption>, sample?: string|null, input?: bool|'image'|'form', swappable?: bool, preview?: string|null, example?: ToolExample|CalculatorExample|null, layout?: 'workspace'|'calculator'|'currency'|'music'|'widget', fields?: array<string, ToolField>, processing?: 'browser'|'server', affiliate?: string, crop?: bool}  $definition
      */
     public static function fromConfig(string $slug, array $definition): self
     {
@@ -147,9 +147,12 @@ final readonly class Tool
         return $this->affiliate === null ? null : config("affiliates.{$this->affiliate}");
     }
 
-    public function isMusic(): bool
+    /**
+     * Whether the tool has its own view, tools/partials/{layout}/{slug}, instead of a shared layout.
+     */
+    public function hasOwnView(): bool
     {
-        return $this->layout === 'music';
+        return in_array($this->layout, ['music', 'widget'], true);
     }
 
     /**
@@ -162,7 +165,7 @@ final readonly class Tool
 
     /**
      * Default value of every calculator field, keyed by field name.
-     * A date field may default to "today", which the browser fills in.
+     * A date field may default to "today" and a time field to "now", which the browser fills in.
      *
      * @return array<string, int|float|string>
      */

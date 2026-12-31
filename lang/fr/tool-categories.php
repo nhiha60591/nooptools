@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Calculatrices du quotidien',
-        'description' => 'Calculez des pourcentages, des remises, des âges exacts et l\'indice de masse corporelle (IMC).',
+        'name' => 'Outils du quotidien',
+        'description' => 'Calculez des pourcentages, des âges, l\'IMC, des moyennes de notes et des pourboires, et chronométrez tout avec un compte à rebours ou un chronomètre.',
     ],
 ];

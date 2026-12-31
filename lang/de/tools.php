@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Dieses Muster dauert zu lange. Vereinfache es, zum Beispiel indem du verschachtelte Wiederholungen entfernst.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML-, CSS- & JavaScript-Minifier',
+        'title' => 'HTML, CSS & JS minimieren - Code online verkleinern',
+        'description' => 'Entferne Kommentare und überflüssige Leerzeichen aus HTML, CSS oder JavaScript, damit Seiten schneller laden. Der Code wird in deinem Browser verarbeitet.',
+        'faq' => [
+            [
+                'question' => 'Verändert das Minimieren die Funktion meines Codes?',
+                'answer' => 'Nein. Dieses Tool entfernt nur Kommentare und Leerraum, die Browser ohnehin ignorieren. Variablen werden nicht umbenannt und dein Code wird nicht umgeschrieben.',
+            ],
+            [
+                'question' => 'Kann ich minimierten Code wieder lesbar machen?',
+                'answer' => 'Ja, mit dem Code Beautifier fügst du Zeilenumbrüche und Einrückungen wieder hinzu. Kommentare sind jedoch endgültig weg, bewahre also deine Originaldatei auf.',
+            ],
+            [
+                'question' => 'Warum ist das JavaScript-Ergebnis größer als bei anderen Minifiern?',
+                'answer' => 'Build-Tools wie Terser kürzen auch Variablennamen und schreiben Ausdrücke um. Das spart mehr Platz, kann aber Code beschädigen, der auf Namen angewiesen ist.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Dieses JavaScript enthält einen Syntaxfehler',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML-Formatierer',
+        'title' => 'YAML-Formatierer & Validator - Einrückung online korrigieren',
+        'description' => 'Formatiere YAML mit einheitlicher Einrückung, prüfe es auf Fehler und sortiere die Schlüssel. Kommentare, Anführungszeichen und Zahlen bleiben so, wie du sie geschrieben hast.',
+        'faq' => [
+            [
+                'question' => 'Bleiben meine Kommentare erhalten?',
+                'answer' => 'Ja. Kommentare bleiben beim zugehörigen Schlüssel oder Wert stehen. Leerzeilen werden entfernt.',
+            ],
+            [
+                'question' => 'Verändert die Formatierung meine Werte?',
+                'answer' => 'Nein. Werte wie 1.10, yes und 0o14 werden genau so zurückgeschrieben, wie du sie eingegeben hast, und Text in Anführungszeichen bleibt in Anführungszeichen.',
+            ],
+            [
+                'question' => 'Warum akzeptiert YAML keine Tabs?',
+                'answer' => 'Der YAML-Standard erlaubt für die Einrückung nur Leerzeichen. Ersetze jeden Tab durch Leerzeichen und formatiere dann erneut.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ungültiges YAML',
+            'comments_removed' => 'Kommentare konnten in dieser Datei nicht beibehalten werden',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron-Ausdruck-Erklärer',
+        'title' => 'Cron-Ausdruck erklärt - Bedeutung & nächste Ausführungszeiten',
+        'description' => 'Füge einen Cron-Zeitplan ein, um zu sehen, was jedes Feld bedeutet und wann er als Nächstes in deiner Zeitzone ausgeführt wird.',
+        'faq' => [
+            [
+                'question' => 'Was bedeuten die fünf Felder?',
+                'answer' => 'Von links nach rechts: Minute, Stunde, Tag des Monats, Monat und Wochentag. Ein Sternchen steht für jeden Wert.',
+            ],
+            [
+                'question' => 'Was bedeutet */15?',
+                'answer' => 'Alle 15 Einheiten, beginnend beim niedrigsten Wert. Im Minutenfeld bedeutet es: zur Minute 0, 15, 30 und 45 jeder Stunde.',
+            ],
+            [
+                'question' => 'Warum läuft mein Job an unerwarteten Tagen?',
+                'answer' => 'Wenn du sowohl den Tag des Monats als auch den Wochentag festlegst, läuft Cron, sobald eines von beiden zutrifft, nicht nur, wenn beide zutreffen.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minute',
+            'hour' => 'Stunde',
+            'day' => 'Tag des Monats',
+            'month' => 'Monat',
+            'weekday' => 'Wochentag',
+            'every_minute' => 'jede Minute',
+            'every_hour' => 'jede Stunde',
+            'every_day' => 'jeden Tag',
+            'every_month' => 'jeden Monat',
+            'every_weekday' => 'jeden Wochentag',
+            'either_day' => 'Wird ausgeführt, wenn entweder der Tag des Monats oder der Wochentag passt.',
+            'next_runs' => 'Nächste Ausführungen',
+            'never' => 'Dieser Zeitplan wird nie ausgeführt, weil das Datum nicht existiert.',
+            'five_fields' => 'Ein Cron-Zeitplan braucht 5 Felder: ":line"',
+            'seconds_field' => 'Das sieht nach einem Zeitplan mit Sekundenfeld aus. Entfernen Sie das erste Feld und verwenden Sie 5 Felder: ":line"',
+            'invalid_field' => ':field: ":value" ist ungültig',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML-Entity-Encoder & -Decoder',
+        'title' => 'HTML-Entity-Encoder & -Decoder - HTML online escapen',
+        'description' => 'Wandeln Sie Zeichen wie <, > und & in HTML-Entities um, damit sie als Text angezeigt werden, oder wandeln Sie Entities zurück in normale Zeichen.',
+        'faq' => [
+            [
+                'question' => 'Wann muss ich HTML kodieren?',
+                'answer' => 'Wenn eine Seite Code oder Sonderzeichen als Text anzeigen soll. Ohne Kodierung liest der Browser <b> als Tag, statt es anzuzeigen.',
+            ],
+            [
+                'question' => 'Welche Zeichen werden immer kodiert?',
+                'answer' => 'Die fünf Zeichen mit besonderer Bedeutung in HTML: &, <, >, " und \'. Aktivieren Sie die Option, um auch Akzente, Symbole und Emojis zu kodieren.',
+            ],
+            [
+                'question' => 'Macht die Kodierung Benutzereingaben sicher?',
+                'answer' => 'Für Text zwischen Tags und in Attributen in Anführungszeichen ist sie sicher. In Skripten, Styles oder Links reicht sie nicht aus; nutzen Sie dort das Escaping Ihres Frameworks.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Doppelte Zeilen entfernen',
+        'title' => 'Doppelte Zeilen online entfernen - Liste bereinigen',
+        'description' => 'Löschen Sie wiederholte Zeilen aus einer Liste und behalten Sie jeweils die erste, in der ursprünglichen Reihenfolge. Praktisch für E-Mails, Keywords und Logs.',
+        'faq' => [
+            [
+                'question' => 'Welche Kopie einer Zeile bleibt erhalten?',
+                'answer' => 'Die erste. Die übrigen Zeilen behalten ihre Reihenfolge.',
+            ],
+            [
+                'question' => 'Warum bleiben zwei gleich aussehende Zeilen beide erhalten?',
+                'answer' => 'Sie unterscheiden sich vielleicht in Groß- und Kleinschreibung oder in Leerzeichen. Aktivieren Sie „Groß-/Kleinschreibung ignorieren“ und „Zeilen trimmen“, um sie als gleich zu behandeln.',
+            ],
+            [
+                'question' => 'Gibt es eine Größenbeschränkung?',
+                'answer' => 'Es gibt keine feste Grenze. Listen mit Hunderttausenden Zeilen funktionieren auf den meisten Computern, da alles in Ihrem Browser läuft.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Zeilen sortieren',
+        'title' => 'Zeilen online alphabetisch sortieren - A bis Z, Länge, zufällig',
+        'description' => 'Bringen Sie eine Liste in alphabetische Reihenfolge, kehren Sie sie um, sortieren Sie nach Zeilenlänge oder mischen Sie sie zufällig.',
+        'faq' => [
+            [
+                'question' => 'Wie werden Zahlen sortiert?',
+                'answer' => 'Ist „Zahlen nach Wert sortieren“ aktiv, steht „item 2“ vor „item 10“. Deaktivieren Sie die Option, um Ziffer für Ziffer zu vergleichen.',
+            ],
+            [
+                'question' => 'Wie werden Buchstaben mit Akzenten sortiert?',
+                'answer' => 'Nach dem Alphabet der Sprache, in der Sie diese Website nutzen, sodass Buchstaben wie é oder ñ dort stehen, wo Muttersprachler sie erwarten.',
+            ],
+            [
+                'question' => 'Kann ich eine Liste mehrmals mischen?',
+                'answer' => 'Ja. Wählen Sie eine andere Sortierung und dann erneut „Mischen“, oder bearbeiten Sie den Text, um eine neue zufällige Reihenfolge zu erhalten.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Fancy-Text-Generator',
+        'title' => 'Fancy-Text-Generator - Schriftarten zum Kopieren & Einfügen',
+        'description' => 'Verwandeln Sie normalen Text in fette, kursive, Schreibschrift-, gotische und andere Stile zum Kopieren in Social-Media-Bios, Beiträge und Chats.',
+        'faq' => [
+            [
+                'question' => 'Sind das echte Schriftarten?',
+                'answer' => 'Nein. Es sind spezielle Unicode-Zeichen, die wie formatierte Buchstaben aussehen und ihr Aussehen deshalb überall behalten, wo Sie sie einfügen.',
+            ],
+            [
+                'question' => 'Warum sehe ich leere Kästchen?',
+                'answer' => 'Das Gerät oder die App hat keine Schriftart mit diesen Zeichen. Probieren Sie einen anderen Stil, denn Fett und Kursiv funktionieren an den meisten Stellen.',
+            ],
+            [
+                'question' => 'Gibt es Nachteile?',
+                'answer' => 'Screenreader überspringen diese Buchstaben manchmal oder lesen sie einzeln vor, und die Suche findet sie nicht immer. Verwende sie zur Dekoration, nicht für wichtige Informationen.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Fett',
+            'italic' => 'Kursiv',
+            'bold_italic' => 'Fett kursiv',
+            'sans_bold' => 'Modern fett',
+            'sans_italic' => 'Modern kursiv',
+            'script' => 'Schreibschrift',
+            'bold_script' => 'Schreibschrift fett',
+            'gothic' => 'Fraktur',
+            'double_struck' => 'Doppelstrich',
+            'monospace' => 'Schreibmaschine',
+            'circled' => 'Kreise',
+            'squared' => 'Quadrate',
+            'wide' => 'Breit',
+            'strikethrough' => 'Durchgestrichen',
+            'underline' => 'Unterstrichen',
+            'upside_down' => 'Auf dem Kopf',
+            'copy' => 'Kopieren',
+            'copied' => 'Kopiert!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon-Generator',
+        'title' => 'Favicon-Generator - favicon.ico & App-Icons aus einem Bild erstellen',
+        'description' => 'Verwandle ein Logo oder Foto in eine favicon.ico und alle Icon-Größen, die eine Website braucht, inklusive HTML zum Einbinden.',
+        'faq' => [
+            [
+                'question' => 'Was ist im Download enthalten?',
+                'answer' => 'Eine ZIP-Datei mit favicon.ico (16, 32 und 48 Pixel), PNG-Icons von 16 bis 512 Pixel, einem Apple-Touch-Icon, einem Web-Manifest und dem HTML-Code.',
+            ],
+            [
+                'question' => 'Mit welchem Bild sollte ich anfangen?',
+                'answer' => 'Mit einem quadratischen Bild von mindestens 512 × 512 Pixeln und einer einfachen Form. Kleine Details und langer Text gehen bei 16 Pixeln verloren.',
+            ],
+            [
+                'question' => 'Warum wird mein altes Favicon noch angezeigt?',
+                'answer' => 'Browser speichern Favicons sehr lange. Öffne die Seite in einem privaten Fenster oder leere den Cache, um das neue zu sehen.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Diese Datei konnte nicht als Bild gelesen werden',
+            'small_image' => 'Dieses Bild hat nur :size Pixel. Die größeren Icons wirken möglicherweise unscharf, nutze also wenn möglich mindestens 512 × 512.',
+            'html_heading' => 'Füge dies im <head> ein',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Glücksrad',
+        'title' => 'Glücksrad - Drehen und zufälligen Namen auslosen',
+        'description' => 'Füge Namen oder Optionen hinzu, drehe das Rad und lass zufällig einen Eintrag auswählen. Für Verlosungen, Unterricht, Spiele und Entscheidungen.',
+        'faq' => [
+            [
+                'question' => 'Ist das Rad fair?',
+                'answer' => 'Ja. Jeder Eintrag hat bei jedem Dreh die gleiche Chance. Der Gewinner wird vom sicheren Zufallsgenerator deines Browsers bestimmt, bevor sich das Rad zu drehen beginnt.',
+            ],
+            [
+                'question' => 'Kann ich einem Eintrag eine bessere Chance geben?',
+                'answer' => 'Ja. Füge ihn in mehr als einer Zeile hinzu, dann erhält jede Zeile ein eigenes Segment.',
+            ],
+            [
+                'question' => 'Wie wähle ich mehrere verschiedene Gewinner aus?',
+                'answer' => 'Aktivieren Sie „Gewinner nach jeder Drehung entfernen“, damit niemand zweimal gewinnen kann.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Option :number',
+            'entries' => 'Einträge (einer pro Zeile)',
+            'spin' => 'Drehen',
+            'winner' => 'Der Gewinner ist',
+            'history' => 'Bisherige Ergebnisse',
+            'need_two' => 'Fügen Sie mindestens zwei Einträge hinzu, um zu drehen.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Zeitzonenrechner',
+        'title' => 'Zeitzonenrechner – Uhrzeiten weltweit vergleichen',
+        'description' => 'Rechnen Sie Datum und Uhrzeit in eine andere Zeitzone um und sehen Sie, wie spät es in wichtigen Städten ist. Die Sommerzeit wird berücksichtigt.',
+        'faq' => [
+            [
+                'question' => 'Wird die Sommerzeit berücksichtigt?',
+                'answer' => 'Ja. Der Rechner verwendet die Regeln, die in der jeweiligen Stadt an dem von Ihnen gewählten Datum gelten, nicht die von heute.',
+            ],
+            [
+                'question' => 'Was ist UTC?',
+                'answer' => 'Koordinierte Weltzeit, der Standard, von dem aus alle Zeitzonen gemessen werden. UTC+7 ist 7 Stunden vor UTC.',
+            ],
+            [
+                'question' => 'Meine Stadt steht nicht in der Liste. Was soll ich wählen?',
+                'answer' => 'Wählen Sie eine Stadt in derselben Zeitzone. Bei den meisten Ländern passt die Hauptstadt oder die größte Stadt gut.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Datum',
+            'time' => 'Uhrzeit',
+        ],
+        'labels' => [
+            'difference' => 'Zeitunterschied',
+            'ahead' => ':city ist :hours voraus',
+            'behind' => ':city ist :hours zurück',
+            'same_time' => 'Gleiche Uhrzeit',
+            'skipped' => 'In diesem Moment werden die Uhren vorgestellt, daher existiert diese Uhrzeit in der ersten Zeitzone nicht. Es wurde die nächste gültige Uhrzeit verwendet.',
+            'date_required' => 'Geben Sie ein Datum und eine Uhrzeit ein',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Mehrwertsteuerrechner',
+        'title' => 'Mehrwertsteuerrechner – MwSt. und GST hinzufügen oder herausrechnen',
+        'description' => 'Schlagen Sie MwSt. auf einen Preis auf oder ermitteln Sie Nettopreis und Steuer aus einem Preis, der sie bereits enthält. Funktioniert mit jedem Steuersatz, auch für GST und Sales Tax.',
+        'faq' => [
+            [
+                'question' => 'Wie rechne ich die MwSt. aus einem Preis heraus?',
+                'answer' => 'Teilen Sie den Preis durch 1 plus Steuersatz. Bei 20 % MwSt. gilt: 120 ÷ 1,20 = 100, die MwSt. beträgt also 20.',
+            ],
+            [
+                'question' => 'Warum kann ich nicht einfach 20 % vom Gesamtbetrag abziehen?',
+                'answer' => 'Weil die MwSt. 20 % des Nettopreises ausmacht, nicht des Gesamtbetrags. 20 % von 120 sind 24, aber die enthaltene MwSt. beträgt nur 20.',
+            ],
+            [
+                'question' => 'Welchen Steuersatz sollte ich verwenden?',
+                'answer' => 'Die Steuersätze hängen vom Land und vom Produkt ab. Den aktuellen Satz erfahren Sie bei Ihrer Steuerbehörde.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Preis',
+            'vat_rate' => 'MwSt.-Satz',
+        ],
+        'labels' => [
+            'net' => 'Preis ohne MwSt.',
+            'vat' => 'MwSt.',
+            'gross' => 'Preis mit MwSt.',
+            'price_required' => 'Geben Sie einen Preis ein',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnam-Gehaltsrechner',
+        'title' => 'Vietnam Brutto-Netto-Rechner 2027',
+        'description' => 'Rechne ein vietnamesisches Gehalt von brutto in netto oder von netto in brutto um – mit den Versicherungssätzen 2027, Familienfreibeträgen und der Einkommensteuer.',
+        'faq' => [
+            [
+                'question' => 'Wie wird das Nettogehalt in Vietnam berechnet?',
+                'answer' => 'Das Nettogehalt ist das Bruttogehalt abzüglich der Pflichtversicherungen (10,5 %) und der Einkommensteuer. Die Steuer wird auf den Betrag erhoben, der nach Abzug der Versicherungsbeiträge und der Familienfreibeträge übrig bleibt.',
+            ],
+            [
+                'question' => 'Wie hoch sind die Familienfreibeträge?',
+                'answer' => '15,5 Millionen VND pro Monat für dich selbst und 6,2 Millionen VND für jede angemeldete unterhaltsberechtigte Person.',
+            ],
+            [
+                'question' => 'Was ist das Versicherungsgehalt?',
+                'answer' => 'Das Gehalt, das dein Arbeitgeber für die Sozialversicherung meldet. Liegt es unter deinem Bruttogehalt, gib es hier ein. Lass 0 stehen, um das volle Gehalt zu verwenden.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Monatsgehalt (VND)',
+            'dependents' => 'Anzahl der Unterhaltsberechtigten',
+            'insurance_salary' => 'Versicherungsgehalt (VND, 0 = volles Gehalt)',
+        ],
+        'labels' => [
+            'gross' => 'Bruttogehalt',
+            'net' => 'Nettogehalt',
+            'insurance' => 'Versicherung',
+            'social' => 'Sozialversicherung',
+            'health' => 'Krankenversicherung',
+            'unemployment' => 'Arbeitslosenversicherung',
+            'income' => 'Einkommen vor Steuern',
+            'personal_deduction' => 'Persönlicher Freibetrag',
+            'dependents_deduction' => 'Freibetrag für Unterhaltsberechtigte',
+            'taxable' => 'Steuerpflichtiges Einkommen',
+            'tax' => 'Einkommensteuer',
+            'note' => 'Schätzung für steuerlich Ansässige mit einem Arbeitsvertrag von mindestens 3 Monaten, nach den ab dem 1. Januar 2027 geltenden Regeln. Steuerfreie Zulagen sind nicht enthalten.',
+            'salary_required' => 'Gib ein Gehalt ein',
+            'salary_too_high' => 'Dieses Gehalt ist zu hoch für die Berechnung',
+            'insurance_too_high' => 'Das Versicherungsgehalt ist für dieses Gehalt zu hoch',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Trinkgeldrechner',
+        'title' => 'Trinkgeldrechner – Rechnung mit Trinkgeld teilen',
+        'description' => 'Berechne das Trinkgeld auf eine Rechnung und wie viel jede Person zahlt, wenn ihr die Rechnung teilt.',
+        'faq' => [
+            [
+                'question' => 'Wie viel Trinkgeld sollte ich geben?',
+                'answer' => 'Das hängt vom Land ab. In den USA sind in Restaurants 15 % bis 20 % üblich, während in vielen anderen Ländern der Service inbegriffen ist oder ein kleiner Betrag genügt.',
+            ],
+            [
+                'question' => 'Soll ich das Trinkgeld auf den Betrag vor oder nach Steuern geben?',
+                'answer' => 'Beides ist in Ordnung. Der Betrag vor Steuern ist die traditionelle Wahl und ergibt ein etwas niedrigeres Trinkgeld.',
+            ],
+            [
+                'question' => 'Was bewirkt das Aufrunden?',
+                'answer' => 'Jeder Anteil wird auf den nächsten ganzen Betrag aufgerundet, und der Aufschlag wird zum Trinkgeld addiert.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Rechnung',
+            'tip_percent' => 'Trinkgeld',
+            'people' => 'Anzahl der Personen',
+        ],
+        'labels' => [
+            'per_person' => 'Jede Person zahlt',
+            'tip' => 'Trinkgeld',
+            'bill' => 'Rechnungsbetrag',
+            'total' => 'Gesamtbetrag mit Trinkgeld',
+            'people' => 'Personen',
+            'tip_per_person' => 'Trinkgeld pro Person',
+            'bill_required' => 'Gib den Rechnungsbetrag ein',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Notendurchschnitt-Rechner',
+        'title' => 'Notendurchschnitt-Rechner (GPA) - Durchschnitt nach Credits',
+        'description' => 'Berechne deinen Notendurchschnitt aus Buchstabennoten auf der 4,0-Skala oder einen gewichteten Durchschnitt von Zahlennoten auf einer beliebigen Skala.',
+        'faq' => [
+            [
+                'question' => 'Wie wird der GPA berechnet?',
+                'answer' => 'Multipliziere die Punkte jeder Note mit den Credits des Kurses, addiere die Ergebnisse und teile sie durch die Gesamtzahl der Credits.',
+            ],
+            [
+                'question' => 'Wie viele Punkte ist jeder Buchstabe wert?',
+                'answer' => 'A ist 4, B ist 3, C ist 2, D ist 1 und F ist 0. Ein Plus addiert 0,3 und ein Minus zieht 0,3 ab, aber A+ zählt ebenfalls als 4.',
+            ],
+            [
+                'question' => 'Kann ich ihn für Noten von 10, 20 oder 100 verwenden?',
+                'answer' => 'Ja. Wähle Zahlennoten und gib alle Noten auf derselben Skala ein. Das Ergebnis liegt dann ebenfalls auf dieser Skala.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Kurs',
+            'credits' => 'Credits',
+            'grade' => 'Note',
+            'add' => 'Kurs hinzufügen',
+            'remove' => 'Kurs entfernen',
+            'gpa' => 'GPA',
+            'average' => 'Durchschnitt',
+            'total_credits' => 'Credits gesamt',
+            'empty' => 'Wähle für mindestens einen Kurs eine Note aus.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online-Timer',
+        'title' => 'Online-Timer, Stoppuhr & Pomodoro - Kostenlos mit Ton',
+        'description' => 'Ein Countdown-Timer mit Ton, eine Stoppuhr mit Rundenzeiten und ein Pomodoro-Timer für konzentriertes Arbeiten, alles auf einer Seite.',
+        'faq' => [
+            [
+                'question' => 'Läuft der Timer in einem anderen Tab weiter?',
+                'answer' => 'Ja. Er zählt weiter und klingelt auch, während du andere Tabs nutzt, und die Restzeit steht im Tab-Titel. Schließe den Tab nicht und lass den Computer nicht in den Ruhezustand gehen.',
+            ],
+            [
+                'question' => 'Warum höre ich keinen Ton?',
+                'answer' => 'Prüfe, ob der Ton eingeschaltet ist, der Tab nicht stummgeschaltet ist und die Lautstärke aufgedreht ist. Schalte auf dem Smartphone außerdem den Lautlos-Modus aus.',
+            ],
+            [
+                'question' => 'Was ist die Pomodoro-Technik?',
+                'answer' => 'Du arbeitest 25 Minuten und machst dann 5 Minuten Pause. Nach vier Durchgängen folgt eine längere Pause von 15 Minuten.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Stunden',
+            'minutes' => 'Minuten',
+            'seconds' => 'Sekunden',
+            'minutes_short' => 'Min.',
+            'start' => 'Start',
+            'pause' => 'Pause',
+            'lap' => 'Runde',
+            'skip' => 'Überspringen',
+            'finished' => 'Die Zeit ist abgelaufen!',
+            'focus' => 'Fokus',
+            'short_break' => 'Kurze Pause',
+            'long_break' => 'Lange Pause',
+            'sessions' => 'Abgeschlossene Sitzungen',
+            'lap_time' => 'Rundenzeit',
+            'total_time' => 'Gesamtzeit',
+        ],
+    ],
 ];

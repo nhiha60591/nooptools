@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Categorieën',
 
+    'encode_all' => 'Ook accenten en symbolen coderen',
+
+    'remove_empty' => 'Lege regels verwijderen',
+
+    'sort_order' => 'Volgorde',
+
+    'number_sort' => 'Getallen op waarde sorteren',
+
+    'site_name' => 'Sitenaam',
+
+    'remove_winner' => 'De winnaar na elke draai verwijderen',
+
+    'from_zone' => 'Van tijdzone',
+
+    'to_zone' => 'Naar tijdzone',
+
+    'wage_region' => 'Regio minimumloon',
+
+    'round_up' => 'Elk aandeel naar boven afronden',
+
+    'grade_type' => 'Cijfers',
+
+    'sound' => 'Geluid',
+
     'choices' => [
         'ai' => 'AI (foto’s)',
         'solid' => 'Effen achtergrond (logo’s)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Alinea\'s',
         'sentences' => 'Zinnen',
         'words' => 'Woorden',
+        'a_to_z' => 'A tot Z',
+        'z_to_a' => 'Z tot A',
+        'shortest' => 'Kortste eerst',
+        'longest' => 'Langste eerst',
+        'shuffle' => 'Willekeurig',
+        'my_time_zone' => 'Mijn tijdzone',
+        'add_vat' => 'Btw toevoegen aan een prijs',
+        'remove_vat' => 'Btw van een prijs aftrekken',
+        'gross_to_net' => 'Bruto → Netto',
+        'net_to_gross' => 'Netto → Bruto',
+        'region_1' => 'Regio I (bijv. centrum van Hanoi, Ho Chi Minhstad)',
+        'region_2' => 'Regio II',
+        'region_3' => 'Regio III',
+        'region_4' => 'Regio IV',
+        'letter_grades' => 'Letters (schaal van 4,0)',
+        'number_grades' => 'Cijfers (elke schaal)',
+        'countdown' => 'Afteltimer',
+        'stopwatch' => 'Stopwatch',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

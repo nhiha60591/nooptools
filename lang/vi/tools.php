@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Mẫu này mất quá nhiều thời gian. Hãy đơn giản hóa nó, ví dụ bằng cách loại bỏ các vòng lặp lồng nhau.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Công cụ nén HTML, CSS & JavaScript',
+        'title' => 'Nén HTML, CSS & JS - Làm gọn mã trực tuyến',
+        'description' => 'Xóa chú thích và khoảng trắng thừa trong HTML, CSS hoặc JavaScript để trang tải nhanh hơn. Mã được xử lý ngay trong trình duyệt của bạn.',
+        'faq' => [
+            [
+                'question' => 'Nén mã có làm thay đổi cách mã hoạt động không?',
+                'answer' => 'Không. Công cụ này chỉ xóa chú thích và khoảng trắng mà trình duyệt bỏ qua. Công cụ không đổi tên biến hay viết lại mã của bạn.',
+            ],
+            [
+                'question' => 'Tôi có thể chuyển mã đã nén về dạng dễ đọc không?',
+                'answer' => 'Có, hãy dùng Code Beautifier để thêm lại dấu xuống dòng và thụt lề. Chú thích đã bị xóa vĩnh viễn, vì vậy hãy giữ lại tệp gốc.',
+            ],
+            [
+                'question' => 'Tại sao kết quả JavaScript lớn hơn so với các công cụ nén khác?',
+                'answer' => 'Các công cụ build như Terser còn rút gọn tên biến và viết lại biểu thức. Cách này tiết kiệm dung lượng hơn, nhưng có thể làm hỏng mã phụ thuộc vào tên.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'JavaScript này có lỗi cú pháp',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Công cụ định dạng YAML',
+        'title' => 'Định dạng & kiểm tra YAML - Sửa thụt lề trực tuyến',
+        'description' => 'Định dạng YAML với thụt lề nhất quán, kiểm tra lỗi và sắp xếp các khóa. Chú thích, dấu ngoặc kép và số được giữ nguyên như bạn viết.',
+        'faq' => [
+            [
+                'question' => 'Chú thích có được giữ lại không?',
+                'answer' => 'Có. Chú thích vẫn nằm cạnh khóa hoặc giá trị mà chúng thuộc về. Các dòng trống sẽ bị xóa.',
+            ],
+            [
+                'question' => 'Định dạng có làm thay đổi giá trị của tôi không?',
+                'answer' => 'Không. Các giá trị như 1.10, yes và 0o14 được ghi lại đúng như bạn nhập, và văn bản trong dấu ngoặc kép vẫn giữ dấu ngoặc kép.',
+            ],
+            [
+                'question' => 'Tại sao YAML không chấp nhận tab?',
+                'answer' => 'Chuẩn YAML chỉ cho phép dùng dấu cách để thụt lề. Hãy thay mỗi tab bằng dấu cách, rồi định dạng lại.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML không hợp lệ',
+            'comments_removed' => 'Không thể giữ lại chú thích trong tệp này',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Giải thích biểu thức Cron',
+        'title' => 'Giải thích biểu thức Cron - Ý nghĩa & thời gian chạy tiếp theo',
+        'description' => 'Dán lịch cron để xem ý nghĩa của từng trường và những lần chạy tiếp theo theo múi giờ của bạn.',
+        'faq' => [
+            [
+                'question' => 'Năm trường có ý nghĩa gì?',
+                'answer' => 'Từ trái sang phải: phút, giờ, ngày trong tháng, tháng và thứ trong tuần. Dấu sao nghĩa là mọi giá trị.',
+            ],
+            [
+                'question' => '*/15 nghĩa là gì?',
+                'answer' => 'Cứ mỗi 15 đơn vị, bắt đầu từ giá trị thấp nhất. Trong trường phút, nghĩa là vào phút 0, 15, 30 và 45 của mỗi giờ.',
+            ],
+            [
+                'question' => 'Tại sao tác vụ của tôi chạy vào những ngày tôi không ngờ tới?',
+                'answer' => 'Nếu bạn đặt cả ngày trong tháng và thứ trong tuần, cron sẽ chạy khi một trong hai khớp, chứ không chỉ khi cả hai cùng khớp.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Phút',
+            'hour' => 'Giờ',
+            'day' => 'Ngày trong tháng',
+            'month' => 'Tháng',
+            'weekday' => 'Thứ trong tuần',
+            'every_minute' => 'mỗi phút',
+            'every_hour' => 'mỗi giờ',
+            'every_day' => 'mỗi ngày',
+            'every_month' => 'mỗi tháng',
+            'every_weekday' => 'mỗi ngày trong tuần',
+            'either_day' => 'Chạy khi ngày trong tháng hoặc thứ trong tuần khớp.',
+            'next_runs' => 'Các lần chạy tiếp theo',
+            'never' => 'Lịch này sẽ không bao giờ chạy, vì ngày đó không tồn tại.',
+            'five_fields' => 'Lịch cron cần có 5 trường: ":line"',
+            'seconds_field' => 'Có vẻ đây là lịch có trường giây. Hãy xóa trường đầu tiên và dùng 5 trường: ":line"',
+            'invalid_field' => ':field: ":value" không hợp lệ',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Mã hóa & giải mã HTML Entity',
+        'title' => 'Mã hóa & giải mã HTML Entity - Escape HTML online',
+        'description' => 'Chuyển các ký tự như <, > và & thành HTML entity để hiển thị dưới dạng văn bản, hoặc chuyển entity trở lại ký tự thông thường.',
+        'faq' => [
+            [
+                'question' => 'Khi nào tôi cần mã hóa HTML?',
+                'answer' => 'Khi bạn muốn trang hiển thị mã hoặc ký tự đặc biệt dưới dạng văn bản. Nếu không mã hóa, trình duyệt sẽ đọc <b> như một thẻ thay vì hiển thị nó.',
+            ],
+            [
+                'question' => 'Những ký tự nào luôn được mã hóa?',
+                'answer' => 'Năm ký tự có ý nghĩa trong HTML: &, <, >, " và \'. Hãy bật tùy chọn để mã hóa cả chữ có dấu, ký hiệu và emoji.',
+            ],
+            [
+                'question' => 'Mã hóa có giúp dữ liệu người dùng nhập vào an toàn không?',
+                'answer' => 'An toàn với văn bản giữa các thẻ và trong thuộc tính có dấu ngoặc kép. Nhưng chưa đủ bên trong script, style hoặc liên kết, nên hãy dùng cơ chế escape riêng của framework ở những chỗ đó.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Xóa dòng trùng lặp',
+        'title' => 'Xóa dòng trùng lặp online - Làm sạch danh sách',
+        'description' => 'Xóa các dòng lặp lại trong danh sách và chỉ giữ lần xuất hiện đầu tiên, theo đúng thứ tự ban đầu. Hữu ích cho email, từ khóa và log.',
+        'faq' => [
+            [
+                'question' => 'Bản sao nào của một dòng được giữ lại?',
+                'answer' => 'Bản đầu tiên. Các dòng còn lại giữ nguyên thứ tự.',
+            ],
+            [
+                'question' => 'Tại sao hai dòng trông giống nhau mà vẫn được giữ cả hai?',
+                'answer' => 'Chúng có thể khác nhau về chữ hoa hoặc khoảng trắng. Hãy bật Bỏ qua chữ hoa/thường và Cắt khoảng trắng để coi chúng là một.',
+            ],
+            [
+                'question' => 'Có giới hạn dung lượng không?',
+                'answer' => 'Không có giới hạn cố định. Danh sách hàng trăm nghìn dòng vẫn chạy được trên hầu hết máy tính, vì mọi thứ chạy ngay trong trình duyệt của bạn.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sắp xếp dòng',
+        'title' => 'Sắp xếp dòng theo thứ tự bảng chữ cái online - A đến Z, độ dài, ngẫu nhiên',
+        'description' => 'Sắp xếp danh sách theo thứ tự bảng chữ cái, đảo ngược, sắp xếp theo độ dài dòng hoặc xáo trộn ngẫu nhiên.',
+        'faq' => [
+            [
+                'question' => 'Các số được sắp xếp như thế nào?',
+                'answer' => 'Khi bật Sắp xếp số theo giá trị, "item 2" đứng trước "item 10". Hãy tắt đi để so sánh từng chữ số.',
+            ],
+            [
+                'question' => 'Chữ có dấu được sắp xếp như thế nào?',
+                'answer' => 'Theo bảng chữ cái của ngôn ngữ bạn đang dùng để xem trang này, nên các chữ như é hoặc ñ nằm đúng vị trí người bản ngữ mong đợi.',
+            ],
+            [
+                'question' => 'Tôi có thể xáo trộn danh sách nhiều lần không?',
+                'answer' => 'Có. Hãy chọn thứ tự khác rồi bấm Xáo trộn lại, hoặc sửa văn bản, để có thứ tự ngẫu nhiên mới.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Tạo chữ nghệ thuật',
+        'title' => 'Tạo chữ nghệ thuật - Sao chép & dán phông chữ',
+        'description' => 'Biến văn bản thường thành kiểu chữ đậm, nghiêng, thư pháp, gothic và nhiều kiểu khác để sao chép vào tiểu sử mạng xã hội, bài đăng và tin nhắn.',
+        'faq' => [
+            [
+                'question' => 'Đây có phải phông chữ thật không?',
+                'answer' => 'Không. Đó là các ký tự Unicode đặc biệt trông giống chữ có kiểu dáng, nên chúng giữ nguyên diện mạo ở bất cứ nơi nào bạn dán.',
+            ],
+            [
+                'question' => 'Tại sao tôi thấy các ô vuông trống?',
+                'answer' => 'Thiết bị hoặc ứng dụng không có phông chữ chứa các ký tự đó. Hãy thử kiểu khác, vì chữ đậm và nghiêng hoạt động ở nhiều nơi nhất.',
+            ],
+            [
+                'question' => 'Có nhược điểm nào không?',
+                'answer' => 'Trình đọc màn hình có thể bỏ qua các ký tự này hoặc đọc từng chữ một, và tính năng tìm kiếm không phải lúc nào cũng tìm thấy chúng. Hãy dùng để trang trí, không dùng cho thông tin quan trọng.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'In đậm',
+            'italic' => 'In nghiêng',
+            'bold_italic' => 'In đậm nghiêng',
+            'sans_bold' => 'Đậm hiện đại',
+            'sans_italic' => 'Nghiêng hiện đại',
+            'script' => 'Chữ viết tay',
+            'bold_script' => 'Chữ viết tay đậm',
+            'gothic' => 'Chữ Gothic',
+            'double_struck' => 'Nét đôi',
+            'monospace' => 'Máy đánh chữ',
+            'circled' => 'Chữ trong vòng tròn',
+            'squared' => 'Chữ trong ô vuông',
+            'wide' => 'Chữ rộng',
+            'strikethrough' => 'Gạch ngang chữ',
+            'underline' => 'Gạch chân',
+            'upside_down' => 'Lộn ngược',
+            'copy' => 'Sao chép',
+            'copied' => 'Đã sao chép!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Trình tạo Favicon',
+        'title' => 'Trình tạo Favicon - Tạo favicon.ico và biểu tượng ứng dụng từ ảnh',
+        'description' => 'Biến logo hoặc ảnh thành favicon.ico và mọi kích thước biểu tượng mà website cần, kèm mã HTML để thêm vào.',
+        'faq' => [
+            [
+                'question' => 'Tệp tải về gồm những gì?',
+                'answer' => 'Một tệp ZIP chứa favicon.ico (16, 32 và 48 pixel), biểu tượng PNG từ 16 đến 512 pixel, biểu tượng Apple touch, tệp web manifest và mã HTML.',
+            ],
+            [
+                'question' => 'Nên bắt đầu với ảnh như thế nào?',
+                'answer' => 'Một ảnh vuông tối thiểu 512 × 512 pixel với hình dạng đơn giản. Chi tiết nhỏ và chữ dài sẽ biến mất ở kích thước 16 pixel.',
+            ],
+            [
+                'question' => 'Tại sao favicon cũ của tôi vẫn hiển thị?',
+                'answer' => 'Trình duyệt lưu favicon trong thời gian dài. Hãy mở trang trong cửa sổ ẩn danh hoặc xóa bộ nhớ đệm để xem favicon mới.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Không thể đọc tệp này như một hình ảnh',
+            'small_image' => 'Ảnh này chỉ có :size pixel. Các biểu tượng lớn hơn có thể bị mờ, vì vậy hãy dùng ảnh tối thiểu 512 × 512 nếu có thể.',
+            'html_heading' => 'Thêm đoạn này vào bên trong <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Vòng quay may mắn',
+        'title' => 'Vòng quay may mắn - Quay vòng quay để chọn tên ngẫu nhiên',
+        'description' => 'Thêm tên hoặc các lựa chọn, quay vòng quay và để nó chọn ngẫu nhiên một mục. Dùng cho tặng quà, lớp học, trò chơi và đưa ra quyết định.',
+        'faq' => [
+            [
+                'question' => 'Vòng quay có công bằng không?',
+                'answer' => 'Có. Mỗi mục có cơ hội như nhau ở mỗi lượt quay. Người thắng được chọn bằng bộ tạo số ngẫu nhiên an toàn của trình duyệt trước khi vòng quay bắt đầu xoay.',
+            ],
+            [
+                'question' => 'Tôi có thể cho một mục cơ hội cao hơn không?',
+                'answer' => 'Có. Hãy thêm mục đó trên nhiều dòng, mỗi dòng sẽ có một phần riêng trên vòng quay.',
+            ],
+            [
+                'question' => 'Làm sao để chọn nhiều người thắng khác nhau?',
+                'answer' => 'Bật tùy chọn Xóa người thắng sau mỗi lần quay để không ai có thể thắng hai lần.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Lựa chọn :number',
+            'entries' => 'Các mục (mỗi dòng một mục)',
+            'spin' => 'Quay',
+            'winner' => 'Người thắng là',
+            'history' => 'Kết quả trước đó',
+            'need_two' => 'Thêm ít nhất hai mục để quay.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Chuyển đổi múi giờ',
+        'title' => 'Chuyển đổi múi giờ - So sánh giờ trên khắp thế giới',
+        'description' => 'Chuyển đổi ngày giờ sang múi giờ khác và xem hiện tại là mấy giờ ở các thành phố lớn. Có tính cả giờ mùa hè (DST).',
+        'faq' => [
+            [
+                'question' => 'Có tính giờ mùa hè không?',
+                'answer' => 'Có. Công cụ dùng quy tắc áp dụng tại từng thành phố vào ngày bạn chọn, chứ không phải ngày hôm nay.',
+            ],
+            [
+                'question' => 'UTC là gì?',
+                'answer' => 'Giờ phối hợp quốc tế, chuẩn dùng để tính tất cả các múi giờ. UTC+7 nhanh hơn UTC 7 giờ.',
+            ],
+            [
+                'question' => 'Thành phố của tôi không có trong danh sách. Tôi nên chọn gì?',
+                'answer' => 'Hãy chọn một thành phố cùng múi giờ. Với hầu hết các quốc gia, thủ đô hoặc thành phố lớn nhất là lựa chọn phù hợp.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Ngày',
+            'time' => 'Giờ',
+        ],
+        'labels' => [
+            'difference' => 'Chênh lệch giờ',
+            'ahead' => ':city nhanh hơn :hours',
+            'behind' => ':city chậm hơn :hours',
+            'same_time' => 'Cùng giờ',
+            'skipped' => 'Đồng hồ được chỉnh tiến lên vào thời điểm này nên giờ đó không tồn tại ở múi giờ đầu tiên. Công cụ đã dùng thời điểm hợp lệ kế tiếp.',
+            'date_required' => 'Nhập ngày và giờ',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Tính thuế VAT',
+        'title' => 'Tính thuế VAT - Cộng hoặc tách VAT & GST',
+        'description' => 'Cộng VAT vào giá, hoặc tìm giá chưa thuế và số thuế trong một mức giá đã bao gồm thuế. Dùng được với mọi thuế suất, kể cả GST và thuế bán hàng.',
+        'faq' => [
+            [
+                'question' => 'Làm thế nào để tách VAT khỏi giá?',
+                'answer' => 'Chia giá cho 1 cộng với thuế suất. Với VAT 20%, 120 ÷ 1,20 = 100, vậy VAT là 20.',
+            ],
+            [
+                'question' => 'Sao không thể trừ thẳng 20% từ tổng số tiền?',
+                'answer' => 'Vì VAT là 20% của giá chưa thuế, không phải của tổng tiền. 20% của 120 là 24, nhưng VAT thực tế trong đó chỉ là 20.',
+            ],
+            [
+                'question' => 'Tôi nên dùng thuế suất nào?',
+                'answer' => 'Thuế suất phụ thuộc vào quốc gia và sản phẩm. Hãy kiểm tra thuế suất hiện hành với cơ quan thuế của bạn.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Giá',
+            'vat_rate' => 'Thuế suất VAT',
+        ],
+        'labels' => [
+            'net' => 'Giá chưa VAT',
+            'vat' => 'VAT',
+            'gross' => 'Giá đã gồm VAT',
+            'price_required' => 'Nhập giá',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Tính lương tại Việt Nam',
+        'title' => 'Công cụ tính lương Gross sang Net Việt Nam 2027',
+        'description' => 'Chuyển đổi lương Việt Nam từ Gross sang Net hoặc từ Net sang Gross, theo mức bảo hiểm năm 2027, giảm trừ gia cảnh và thuế thu nhập cá nhân.',
+        'faq' => [
+            [
+                'question' => 'Lương Net ở Việt Nam được tính như thế nào?',
+                'answer' => 'Lương Net là lương Gross trừ đi các khoản bảo hiểm bắt buộc (10,5%) và thuế thu nhập cá nhân. Thuế được tính trên phần thu nhập còn lại sau khi trừ bảo hiểm và các khoản giảm trừ gia cảnh.',
+            ],
+            [
+                'question' => 'Các khoản giảm trừ gia cảnh là gì?',
+                'answer' => '15,5 triệu đồng mỗi tháng cho bản thân và 6,2 triệu đồng cho mỗi người phụ thuộc đã đăng ký.',
+            ],
+            [
+                'question' => 'Lương đóng bảo hiểm là gì?',
+                'answer' => 'Mức lương mà công ty khai báo để đóng bảo hiểm xã hội. Nếu thấp hơn lương Gross, hãy nhập mức đó. Để 0 để dùng toàn bộ mức lương.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Lương hàng tháng (VND)',
+            'dependents' => 'Số người phụ thuộc',
+            'insurance_salary' => 'Lương đóng bảo hiểm (VND, 0 = toàn bộ lương)',
+        ],
+        'labels' => [
+            'gross' => 'Lương Gross',
+            'net' => 'Lương Net',
+            'insurance' => 'Bảo hiểm',
+            'social' => 'Bảo hiểm xã hội',
+            'health' => 'Bảo hiểm y tế',
+            'unemployment' => 'Bảo hiểm thất nghiệp',
+            'income' => 'Thu nhập trước thuế',
+            'personal_deduction' => 'Giảm trừ bản thân',
+            'dependents_deduction' => 'Giảm trừ người phụ thuộc',
+            'taxable' => 'Thu nhập tính thuế',
+            'tax' => 'Thuế thu nhập cá nhân',
+            'note' => 'Ước tính cho cá nhân cư trú có hợp đồng lao động từ 3 tháng trở lên, theo quy định áp dụng từ ngày 1 tháng 1 năm 2027. Chưa bao gồm các khoản phụ cấp miễn thuế.',
+            'salary_required' => 'Nhập mức lương',
+            'salary_too_high' => 'Mức lương này quá cao để tính toán',
+            'insurance_too_high' => 'Lương đóng bảo hiểm quá cao so với mức lương này',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Công cụ tính tiền tip',
+        'title' => 'Công cụ tính tiền tip - Chia hóa đơn kèm tiền tip',
+        'description' => 'Tính tiền tip trên hóa đơn và số tiền mỗi người phải trả khi chia đều.',
+        'faq' => [
+            [
+                'question' => 'Nên tip bao nhiêu?',
+                'answer' => 'Tùy từng quốc gia. Ở Hoa Kỳ, mức 15% đến 20% là phổ biến tại nhà hàng, còn ở nhiều nước khác đã bao gồm phí phục vụ hoặc chỉ cần tip một khoản nhỏ.',
+            ],
+            [
+                'question' => 'Nên tip trên số tiền trước hay sau thuế?',
+                'answer' => 'Cách nào cũng được. Số tiền trước thuế là lựa chọn truyền thống và cho mức tip thấp hơn một chút.',
+            ],
+            [
+                'question' => 'Làm tròn lên có tác dụng gì?',
+                'answer' => 'Phần của mỗi người được làm tròn lên số nguyên tiếp theo, và phần chênh lệch được cộng vào tiền tip.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Hóa đơn',
+            'tip_percent' => 'Tiền tip',
+            'people' => 'Số người',
+        ],
+        'labels' => [
+            'per_person' => 'Mỗi người trả',
+            'tip' => 'Tiền tip',
+            'bill' => 'Hóa đơn',
+            'total' => 'Tổng cộng gồm tiền tip',
+            'people' => 'Số người',
+            'tip_per_person' => 'Tiền tip mỗi người',
+            'bill_required' => 'Nhập số tiền hóa đơn',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Máy tính GPA',
+        'title' => 'Máy tính GPA - Điểm trung bình theo tín chỉ',
+        'description' => 'Tính điểm trung bình từ điểm chữ theo thang điểm 4.0, hoặc điểm trung bình có trọng số từ điểm số theo bất kỳ thang điểm nào.',
+        'faq' => [
+            [
+                'question' => 'GPA được tính như thế nào?',
+                'answer' => 'Nhân điểm của mỗi môn với số tín chỉ của môn đó, cộng các kết quả lại rồi chia cho tổng số tín chỉ.',
+            ],
+            [
+                'question' => 'Mỗi điểm chữ tương ứng bao nhiêu điểm?',
+                'answer' => 'A là 4, B là 3, C là 2, D là 1 và F là 0. Dấu cộng thêm 0,3 và dấu trừ bớt 0,3, nhưng A+ vẫn tính là 4.',
+            ],
+            [
+                'question' => 'Tôi có thể dùng cho điểm thang 10, 20 hoặc 100 không?',
+                'answer' => 'Có. Hãy chọn điểm số và nhập tất cả điểm theo cùng một thang điểm. Kết quả cũng sẽ theo thang điểm đó.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Môn học',
+            'credits' => 'Tín chỉ',
+            'grade' => 'Điểm',
+            'add' => 'Thêm môn học',
+            'remove' => 'Xóa môn học',
+            'gpa' => 'GPA',
+            'average' => 'Điểm trung bình',
+            'total_credits' => 'Tổng số tín chỉ',
+            'empty' => 'Hãy chọn điểm cho ít nhất một môn học.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Hẹn giờ online',
+        'title' => 'Hẹn giờ online, bấm giờ và Pomodoro - Miễn phí, có âm thanh',
+        'description' => 'Đồng hồ đếm ngược có âm thanh, đồng hồ bấm giờ có ghi vòng và hẹn giờ Pomodoro giúp làm việc tập trung, tất cả trong một trang.',
+        'faq' => [
+            [
+                'question' => 'Hẹn giờ có tiếp tục chạy khi tôi chuyển sang tab khác không?',
+                'answer' => 'Có. Đồng hồ vẫn tiếp tục đếm và vẫn đổ chuông khi bạn dùng các tab khác, thời gian còn lại hiển thị trên tiêu đề tab. Đừng đóng tab hoặc để máy tính chuyển sang chế độ ngủ.',
+            ],
+            [
+                'question' => 'Tại sao tôi không nghe thấy âm thanh?',
+                'answer' => 'Hãy kiểm tra xem Âm thanh đã bật chưa, tab có bị tắt tiếng không và âm lượng đã đủ lớn chưa. Trên điện thoại, hãy tắt cả chế độ im lặng.',
+            ],
+            [
+                'question' => 'Kỹ thuật Pomodoro là gì?',
+                'answer' => 'Bạn làm việc 25 phút rồi nghỉ 5 phút. Sau bốn phiên, bạn nghỉ dài hơn là 15 phút.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Giờ',
+            'minutes' => 'Phút',
+            'seconds' => 'Giây',
+            'minutes_short' => 'phút',
+            'start' => 'Bắt đầu',
+            'pause' => 'Tạm dừng',
+            'lap' => 'Vòng',
+            'skip' => 'Bỏ qua',
+            'finished' => 'Hết giờ!',
+            'focus' => 'Tập trung',
+            'short_break' => 'Nghỉ ngắn',
+            'long_break' => 'Nghỉ dài',
+            'sessions' => 'Số phiên đã hoàn thành',
+            'lap_time' => 'Thời gian vòng',
+            'total_time' => 'Tổng thời gian',
+        ],
+    ],
 ];

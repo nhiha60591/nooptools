@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Vardagsräknare',
-        'description' => 'Räkna ut procent, rabatter, exakt ålder och BMI (body mass index).',
+        'name' => 'Vardagsverktyg',
+        'description' => 'Räkna ut procent, ålder, BMI, betyg och dricks, och tidta vad som helst med en nedräkning eller ett stoppur.',
     ],
 ];

@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Mga kategorya',
 
+    'encode_all' => 'I-encode rin ang mga accent at simbolo',
+
+    'remove_empty' => 'Alisin ang mga walang lamang linya',
+
+    'sort_order' => 'Pagkakasunod-sunod',
+
+    'number_sort' => 'I-sort ang mga numero ayon sa halaga',
+
+    'site_name' => 'Pangalan ng site',
+
+    'remove_winner' => 'Alisin ang nanalo pagkatapos ng bawat ikot',
+
+    'from_zone' => 'Mula sa time zone',
+
+    'to_zone' => 'Patungo sa time zone',
+
+    'wage_region' => 'Rehiyon ng minimum na sahod',
+
+    'round_up' => 'I-round up ang bawat bahagi',
+
+    'grade_type' => 'Mga grado',
+
+    'sound' => 'Tunog',
+
     'choices' => [
         'ai' => 'AI (mga litrato)',
         'solid' => 'Solidong background (mga logo)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Mga talata',
         'sentences' => 'Mga pangungusap',
         'words' => 'Mga salita',
+        'a_to_z' => 'A hanggang Z',
+        'z_to_a' => 'Z hanggang A',
+        'shortest' => 'Pinakamaikli muna',
+        'longest' => 'Pinakamahaba muna',
+        'shuffle' => 'I-shuffle',
+        'my_time_zone' => 'Aking time zone',
+        'add_vat' => 'Magdagdag ng VAT sa presyo',
+        'remove_vat' => 'Alisin ang VAT sa presyo',
+        'gross_to_net' => 'Gross → Net',
+        'net_to_gross' => 'Net → Gross',
+        'region_1' => 'Rehiyon I (hal. sentro ng Hanoi, Ho Chi Minh City)',
+        'region_2' => 'Rehiyon II',
+        'region_3' => 'Rehiyon III',
+        'region_4' => 'Rehiyon IV',
+        'letter_grades' => 'Mga letra (4.0 scale)',
+        'number_grades' => 'Mga numero (kahit anong scale)',
+        'countdown' => 'Countdown',
+        'stopwatch' => 'Stopwatch',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

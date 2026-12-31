@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Günlük hesaplayıcılar',
-        'description' => 'Yüzdeleri, indirimleri, tam yaşı ve vücut kitle indeksini hesaplayın.',
+        'name' => 'Günlük araçlar',
+        'description' => 'Yüzde, yaş, BMI (vücut kitle indeksi), not ve bahşiş hesaplayın; geri sayım sayacı veya kronometre ile her şeyi zamanlayın.',
     ],
 ];

@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Corak ini mengambil masa terlalu lama. Ringkaskannya, contohnya dengan membuang ulangan bersarang.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Pengecil HTML, CSS & JavaScript',
+        'title' => 'Pengecil HTML, CSS & JS - Kecilkan Kod Dalam Talian',
+        'description' => 'Buang komen dan ruang berlebihan daripada HTML, CSS atau JavaScript supaya halaman dimuatkan lebih pantas. Kod diproses dalam pelayar anda.',
+        'faq' => [
+            [
+                'question' => 'Adakah pengecilan (minify) mengubah cara kod saya berfungsi?',
+                'answer' => 'Tidak. Alat ini hanya membuang komen dan ruang kosong yang diabaikan oleh pelayar. Ia tidak menamakan semula pemboleh ubah atau menulis semula kod anda.',
+            ],
+            [
+                'question' => 'Bolehkah saya menukar kod yang telah dikecilkan kepada kod yang mudah dibaca?',
+                'answer' => 'Boleh, gunakan Code Beautifier untuk menambah semula pemisah baris dan inden. Komen telah hilang selama-lamanya, jadi simpan fail asal anda.',
+            ],
+            [
+                'question' => 'Mengapa hasil JavaScript lebih besar berbanding pengecil lain?',
+                'answer' => 'Alat binaan seperti Terser juga memendekkan nama pemboleh ubah dan menulis semula ungkapan. Ini menjimatkan lebih banyak ruang, tetapi boleh merosakkan kod yang bergantung pada nama.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'JavaScript ini mempunyai ralat sintaks',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Pemformat YAML',
+        'title' => 'Pemformat & Pengesah YAML - Betulkan Inden Dalam Talian',
+        'description' => 'Format YAML dengan inden yang konsisten, semak ralatnya dan isih kuncinya. Komen, petikan dan nombor kekal seperti yang anda tulis.',
+        'faq' => [
+            [
+                'question' => 'Adakah komen saya dikekalkan?',
+                'answer' => 'Ya. Komen kekal bersebelahan kunci atau nilai yang dimilikinya. Baris kosong akan dibuang.',
+            ],
+            [
+                'question' => 'Adakah pemformatan mengubah nilai saya?',
+                'answer' => 'Tidak. Nilai seperti 1.10, yes dan 0o14 ditulis semula tepat seperti yang ditaip, dan teks bertanda petikan kekal bertanda petikan.',
+            ],
+            [
+                'question' => 'Mengapa YAML tidak menerima tab?',
+                'answer' => 'Piawaian YAML hanya membenarkan ruang untuk inden. Gantikan setiap tab dengan ruang, kemudian format semula.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML tidak sah',
+            'comments_removed' => 'Komen tidak dapat dikekalkan dalam fail ini',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Penerang Ungkapan Cron',
+        'title' => 'Penerang Ungkapan Cron - Maksud & Masa Larian Seterusnya',
+        'description' => 'Tampal jadual cron untuk melihat maksud setiap medan dan masa seterusnya ia akan dijalankan dalam zon waktu anda.',
+        'faq' => [
+            [
+                'question' => 'Apakah maksud lima medan itu?',
+                'answer' => 'Dari kiri ke kanan: minit, jam, hari dalam bulan, bulan dan hari dalam minggu. Asterisk bermaksud setiap nilai.',
+            ],
+            [
+                'question' => 'Apakah maksud */15?',
+                'answer' => 'Setiap 15 unit, bermula dari nilai terendah. Dalam medan minit, ia bermaksud pada minit ke-0, 15, 30 dan 45 selepas jam.',
+            ],
+            [
+                'question' => 'Mengapa tugas saya dijalankan pada hari yang tidak dijangka?',
+                'answer' => 'Jika anda menetapkan kedua-dua hari dalam bulan dan hari dalam minggu, cron akan berjalan apabila salah satu padan, bukan hanya apabila kedua-duanya padan.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minit',
+            'hour' => 'Jam',
+            'day' => 'Hari dalam bulan',
+            'month' => 'Bulan',
+            'weekday' => 'Hari dalam minggu',
+            'every_minute' => 'setiap minit',
+            'every_hour' => 'setiap jam',
+            'every_day' => 'setiap hari',
+            'every_month' => 'setiap bulan',
+            'every_weekday' => 'setiap hari dalam minggu',
+            'either_day' => 'Dijalankan apabila sama ada hari dalam bulan atau hari dalam minggu sepadan.',
+            'next_runs' => 'Larian seterusnya',
+            'never' => 'Jadual ini tidak pernah dijalankan kerana tarikh tersebut tidak wujud.',
+            'five_fields' => 'Jadual cron memerlukan 5 medan: ":line"',
+            'seconds_field' => 'Ini kelihatan seperti jadual dengan medan saat. Buang medan pertama dan gunakan 5 medan: ":line"',
+            'invalid_field' => ':field: ":value" tidak sah',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Pengekod & Penyahkod Entiti HTML',
+        'title' => 'Pengekod & Penyahkod Entiti HTML - Escape HTML Dalam Talian',
+        'description' => 'Tukarkan aksara seperti <, > dan & kepada entiti HTML supaya dipaparkan sebagai teks, atau tukarkan entiti kembali kepada aksara biasa.',
+        'faq' => [
+            [
+                'question' => 'Bilakah saya perlu mengekod HTML?',
+                'answer' => 'Apabila anda mahu halaman memaparkan kod atau aksara khas sebagai teks. Tanpa pengekodan, pelayar akan membaca <b> sebagai teg dan bukannya memaparkannya.',
+            ],
+            [
+                'question' => 'Aksara manakah yang sentiasa dikodkan?',
+                'answer' => 'Lima aksara yang mempunyai makna dalam HTML: &, <, >, " dan \'. Hidupkan pilihan untuk turut mengekod aksara beraksen, simbol dan emoji.',
+            ],
+            [
+                'question' => 'Adakah pengekodan menjadikan input pengguna selamat?',
+                'answer' => 'Ia selamat untuk teks di antara teg dan dalam atribut yang diapit tanda petikan. Ia tidak mencukupi di dalam skrip, gaya atau pautan, jadi gunakan escaping milik framework anda di situ.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Buang Baris Pendua',
+        'title' => 'Buang Baris Pendua Dalam Talian - Kemas Senarai',
+        'description' => 'Padam baris berulang daripada senarai dan kekalkan yang pertama bagi setiap satu, mengikut susunan asal. Berguna untuk e-mel, kata kunci dan log.',
+        'faq' => [
+            [
+                'question' => 'Salinan baris yang mana dikekalkan?',
+                'answer' => 'Yang pertama. Baris selebihnya kekal dalam susunan yang sama.',
+            ],
+            [
+                'question' => 'Mengapa dua baris yang nampak sama kedua-duanya dikekalkan?',
+                'answer' => 'Mungkin ada perbezaan huruf besar atau ruang. Hidupkan Abaikan huruf besar/kecil dan Pangkas baris untuk menganggapnya sama.',
+            ],
+            [
+                'question' => 'Adakah terdapat had saiz?',
+                'answer' => 'Tiada had tetap. Senarai dengan ratusan ribu baris berfungsi pada kebanyakan komputer, kerana semuanya dijalankan dalam pelayar anda.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Isih Baris',
+        'title' => 'Isih Baris Mengikut Abjad Dalam Talian - A hingga Z, Panjang, Rawak',
+        'description' => 'Susun senarai mengikut abjad, terbalikkan, isih mengikut panjang baris atau kocok secara rawak.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah nombor diisih?',
+                'answer' => 'Dengan Isih nombor mengikut nilai dihidupkan, "item 2" muncul sebelum "item 10". Matikan untuk membandingkan digit demi digit.',
+            ],
+            [
+                'question' => 'Bagaimanakah huruf beraksen diisih?',
+                'answer' => 'Mengikut abjad bahasa yang anda gunakan untuk melihat laman ini, jadi huruf seperti é atau ñ diletakkan di tempat yang dijangka oleh penutur asli.',
+            ],
+            [
+                'question' => 'Bolehkah saya mengocok senarai lebih daripada sekali?',
+                'answer' => 'Boleh. Pilih susunan lain kemudian Kocok lagi, atau sunting teks, untuk mendapatkan susunan rawak baharu.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Penjana Teks Menarik',
+        'title' => 'Penjana Teks Menarik - Fon Salin & Tampal',
+        'description' => 'Tukarkan teks biasa kepada gaya tebal, condong, skrip, gotik dan lain-lain untuk disalin ke bio media sosial, hantaran dan sembang.',
+        'faq' => [
+            [
+                'question' => 'Adakah ini fon sebenar?',
+                'answer' => 'Bukan. Ia ialah aksara Unicode khas yang kelihatan seperti huruf bergaya, jadi rupanya kekal walau di mana anda menampalnya.',
+            ],
+            [
+                'question' => 'Mengapa saya nampak kotak kosong?',
+                'answer' => 'Peranti atau aplikasi tidak mempunyai fon untuk aksara tersebut. Cuba gaya lain, kerana tebal dan condong berfungsi di paling banyak tempat.',
+            ],
+            [
+                'question' => 'Adakah terdapat sebarang kelemahan?',
+                'answer' => 'Pembaca skrin mungkin melangkau huruf-huruf ini atau membacanya satu demi satu, dan carian tidak selalu menemuinya. Gunakannya untuk perhiasan, bukan untuk maklumat penting.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Tebal',
+            'italic' => 'Condong',
+            'bold_italic' => 'Tebal condong',
+            'sans_bold' => 'Tebal moden',
+            'sans_italic' => 'Condong moden',
+            'script' => 'Skrip',
+            'bold_script' => 'Skrip tebal',
+            'gothic' => 'Gothic',
+            'double_struck' => 'Garis berganda',
+            'monospace' => 'Mesin taip',
+            'circled' => 'Bulatan',
+            'squared' => 'Petak',
+            'wide' => 'Lebar',
+            'strikethrough' => 'Garis lorek',
+            'underline' => 'Garis bawah',
+            'upside_down' => 'Terbalik',
+            'copy' => 'Salin',
+            'copied' => 'Disalin!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Penjana Favicon',
+        'title' => 'Penjana Favicon - Cipta favicon.ico & Ikon Aplikasi daripada Imej',
+        'description' => 'Tukarkan logo atau foto menjadi favicon.ico dan semua saiz ikon yang diperlukan oleh laman web, lengkap dengan HTML untuk menambahnya.',
+        'faq' => [
+            [
+                'question' => 'Apakah kandungan muat turun?',
+                'answer' => 'ZIP yang mengandungi favicon.ico (16, 32 dan 48 piksel), ikon PNG dari 16 hingga 512 piksel, ikon Apple touch, manifes web dan kod HTML.',
+            ],
+            [
+                'question' => 'Imej apakah yang patut saya gunakan?',
+                'answer' => 'Imej segi empat sama sekurang-kurangnya 512 × 512 piksel dengan bentuk yang ringkas. Butiran kecil dan teks panjang akan hilang pada 16 piksel.',
+            ],
+            [
+                'question' => 'Mengapa favicon lama saya masih dipaparkan?',
+                'answer' => 'Pelayar menyimpan favicon untuk tempoh yang lama. Buka halaman dalam tetingkap peribadi atau kosongkan cache untuk melihat yang baharu.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Fail ini tidak dapat dibaca sebagai imej',
+            'small_image' => 'Imej ini hanya :size piksel. Ikon yang lebih besar mungkin kelihatan kabur, jadi gunakan sekurang-kurangnya 512 × 512 jika boleh.',
+            'html_heading' => 'Tambahkan ini di dalam <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Roda Putar',
+        'title' => 'Roda Putar - Putar Roda untuk Memilih Nama Secara Rawak',
+        'description' => 'Tambah nama atau pilihan, putar roda dan biarkan ia memilih satu secara rawak. Untuk hadiah cabutan, bilik darjah, permainan dan membuat keputusan.',
+        'faq' => [
+            [
+                'question' => 'Adakah roda ini adil?',
+                'answer' => 'Ya. Setiap entri mempunyai peluang yang sama pada setiap putaran. Pemenang dipilih oleh penjana rawak selamat pelayar anda sebelum roda mula berputar.',
+            ],
+            [
+                'question' => 'Bolehkah saya beri satu entri peluang yang lebih baik?',
+                'answer' => 'Boleh. Tambahkannya pada lebih daripada satu baris, dan setiap baris mendapat kepingannya sendiri.',
+            ],
+            [
+                'question' => 'Bagaimanakah cara memilih beberapa pemenang yang berbeza?',
+                'answer' => 'Hidupkan Buang pemenang selepas setiap putaran, supaya tiada sesiapa boleh menang dua kali.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Pilihan :number',
+            'entries' => 'Entri (satu setiap baris)',
+            'spin' => 'Putar',
+            'winner' => 'Pemenangnya ialah',
+            'history' => 'Keputusan sebelumnya',
+            'need_two' => 'Tambah sekurang-kurangnya dua entri untuk memutar.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Penukar Zon Waktu',
+        'title' => 'Penukar Zon Waktu - Bandingkan Waktu di Seluruh Dunia',
+        'description' => 'Tukar tarikh dan waktu ke zon waktu lain dan lihat pukul berapa di bandar-bandar utama. Waktu jimat siang disertakan.',
+        'faq' => [
+            [
+                'question' => 'Adakah waktu jimat siang diambil kira?',
+                'answer' => 'Ya. Penukar ini menggunakan peraturan yang berlaku di setiap bandar pada tarikh yang anda pilih, bukan peraturan hari ini.',
+            ],
+            [
+                'question' => 'Apakah UTC?',
+                'answer' => 'Waktu Universal Berkoordinat, iaitu piawaian yang menjadi asas pengukuran semua zon waktu. UTC+7 ialah 7 jam lebih awal daripadanya.',
+            ],
+            [
+                'question' => 'Bandar saya tiada dalam senarai. Apa yang perlu saya pilih?',
+                'answer' => 'Pilih bandar dalam zon waktu yang sama. Bagi kebanyakan negara, ibu negara atau bandar terbesar ialah padanan yang baik.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Tarikh',
+            'time' => 'Waktu',
+        ],
+        'labels' => [
+            'difference' => 'Perbezaan waktu',
+            'ahead' => ':city lebih awal :hours',
+            'behind' => ':city lebih lewat :hours',
+            'same_time' => 'Waktu yang sama',
+            'skipped' => 'Jam dimajukan pada ketika ini, jadi waktu ini tidak wujud dalam zon waktu pertama. Waktu sah yang seterusnya digunakan.',
+            'date_required' => 'Masukkan tarikh dan waktu',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Kalkulator VAT',
+        'title' => 'Kalkulator VAT - Tambah atau Buang VAT & GST',
+        'description' => 'Tambah VAT pada harga, atau cari harga bersih dan cukai dalam harga yang sudah termasuk VAT. Berfungsi dengan sebarang kadar, termasuk GST dan cukai jualan.',
+        'faq' => [
+            [
+                'question' => 'Bagaimana cara membuang VAT daripada harga?',
+                'answer' => 'Bahagikan harga dengan 1 campur kadar. Dengan VAT 20%, 120 ÷ 1.20 = 100, jadi VAT ialah 20.',
+            ],
+            [
+                'question' => 'Mengapa saya tidak boleh tolak 20% daripada jumlah keseluruhan?',
+                'answer' => 'Kerana VAT ialah 20% daripada harga bersih, bukan daripada jumlah keseluruhan. 20% daripada 120 ialah 24, tetapi VAT di dalamnya hanyalah 20.',
+            ],
+            [
+                'question' => 'Kadar mana yang perlu saya gunakan?',
+                'answer' => 'Kadar bergantung pada negara dan produk. Semak kadar semasa dengan pihak berkuasa cukai anda.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Harga',
+            'vat_rate' => 'Kadar VAT',
+        ],
+        'labels' => [
+            'net' => 'Harga tanpa VAT',
+            'vat' => 'VAT',
+            'gross' => 'Harga dengan VAT',
+            'price_required' => 'Masukkan harga',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Kalkulator Gaji Vietnam',
+        'title' => 'Kalkulator Gaji Kasar ke Bersih Vietnam 2027',
+        'description' => 'Tukar gaji Vietnam daripada gaji kasar kepada gaji bersih atau sebaliknya, dengan kadar insurans 2027, potongan keluarga dan cukai pendapatan peribadi.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah gaji bersih dikira di Vietnam?',
+                'answer' => 'Gaji bersih ialah gaji kasar tolak insurans wajib (10.5%) dan cukai pendapatan peribadi. Cukai dikenakan ke atas baki selepas insurans dan potongan keluarga.',
+            ],
+            [
+                'question' => 'Apakah potongan keluarga?',
+                'answer' => '15.5 juta VND sebulan untuk diri sendiri dan 6.2 juta VND bagi setiap tanggungan yang didaftarkan.',
+            ],
+            [
+                'question' => 'Apakah gaji insurans?',
+                'answer' => 'Gaji yang diisytiharkan oleh syarikat anda untuk insurans sosial. Jika lebih rendah daripada gaji kasar anda, masukkannya. Biarkan 0 untuk menggunakan gaji penuh.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Gaji bulanan (VND)',
+            'dependents' => 'Bilangan tanggungan',
+            'insurance_salary' => 'Gaji insurans (VND, 0 = gaji penuh)',
+        ],
+        'labels' => [
+            'gross' => 'Gaji kasar',
+            'net' => 'Gaji bersih',
+            'insurance' => 'Insurans',
+            'social' => 'Insurans sosial',
+            'health' => 'Insurans kesihatan',
+            'unemployment' => 'Insurans pengangguran',
+            'income' => 'Pendapatan sebelum cukai',
+            'personal_deduction' => 'Potongan peribadi',
+            'dependents_deduction' => 'Potongan tanggungan',
+            'taxable' => 'Pendapatan boleh dicukai',
+            'tax' => 'Cukai pendapatan peribadi',
+            'note' => 'Anggaran untuk pemastautin cukai dengan kontrak buruh 3 bulan atau lebih, menggunakan peraturan yang terpakai mulai 1 Januari 2027. Elaun bebas cukai tidak termasuk.',
+            'salary_required' => 'Masukkan gaji',
+            'salary_too_high' => 'Gaji ini terlalu tinggi untuk dikira',
+            'insurance_too_high' => 'Gaji insurans terlalu tinggi untuk gaji ini',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Kalkulator Tip',
+        'title' => 'Kalkulator Tip - Bahagi Bil dengan Tip',
+        'description' => 'Kira tip pada bil dan jumlah yang perlu dibayar oleh setiap orang apabila bil dibahagi.',
+        'faq' => [
+            [
+                'question' => 'Berapakah tip yang patut saya beri?',
+                'answer' => 'Ia bergantung pada negara. Di Amerika Syarikat, 15% hingga 20% lazim di restoran, manakala di banyak negara lain caj perkhidmatan sudah termasuk atau jumlah kecil sudah memadai.',
+            ],
+            [
+                'question' => 'Patutkah saya memberi tip atas jumlah sebelum atau selepas cukai?',
+                'answer' => 'Kedua-duanya boleh. Jumlah sebelum cukai ialah pilihan tradisional dan memberikan tip yang sedikit lebih rendah.',
+            ],
+            [
+                'question' => 'Apakah fungsi pembundaran ke atas?',
+                'answer' => 'Setiap bahagian dinaikkan kepada jumlah bulat seterusnya, dan lebihannya ditambah pada tip.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Bil',
+            'tip_percent' => 'Tip',
+            'people' => 'Bilangan orang',
+        ],
+        'labels' => [
+            'per_person' => 'Setiap orang membayar',
+            'tip' => 'Tip',
+            'bill' => 'Bil',
+            'total' => 'Jumlah termasuk tip',
+            'people' => 'Bilangan orang',
+            'tip_per_person' => 'Tip setiap orang',
+            'bill_required' => 'Masukkan jumlah bil',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Kalkulator GPA',
+        'title' => 'Kalkulator GPA - Purata Nilai Gred mengikut Kredit',
+        'description' => 'Kira purata nilai gred anda daripada gred huruf pada skala 4.0, atau purata berpemberat bagi gred nombor pada mana-mana skala.',
+        'faq' => [
+            [
+                'question' => 'Bagaimanakah GPA dikira?',
+                'answer' => 'Darabkan mata setiap gred dengan kredit kursus, tambahkan hasilnya dan bahagikan dengan jumlah kredit.',
+            ],
+            [
+                'question' => 'Berapakah mata bagi setiap huruf?',
+                'answer' => 'A ialah 4, B ialah 3, C ialah 2, D ialah 1 dan F ialah 0. Tanda tambah menambah 0.3 dan tanda tolak menolak 0.3, tetapi A+ juga dikira sebagai 4.',
+            ],
+            [
+                'question' => 'Bolehkah saya menggunakannya untuk gred daripada 10, 20 atau 100?',
+                'answer' => 'Boleh. Pilih gred nombor dan masukkan setiap gred pada skala yang sama. Keputusannya juga mengikut skala tersebut.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Kursus',
+            'credits' => 'Kredit',
+            'grade' => 'Gred',
+            'add' => 'Tambah kursus',
+            'remove' => 'Alih keluar kursus',
+            'gpa' => 'GPA',
+            'average' => 'Purata',
+            'total_credits' => 'Jumlah kredit',
+            'empty' => 'Pilih gred untuk sekurang-kurangnya satu kursus.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Pemasa Dalam Talian',
+        'title' => 'Pemasa Dalam Talian, Jam Randik & Pomodoro - Percuma dengan Bunyi',
+        'description' => 'Pemasa undur dengan bunyi, jam randik dengan catatan pusingan dan pemasa Pomodoro untuk kerja yang fokus, semuanya dalam satu halaman.',
+        'faq' => [
+            [
+                'question' => 'Adakah pemasa terus berjalan di tab lain?',
+                'answer' => 'Ya. Ia terus mengira dan masih berbunyi semasa anda menggunakan tab lain, dan baki masa dipaparkan pada tajuk tab. Jangan tutup tab atau biarkan komputer tidur.',
+            ],
+            [
+                'question' => 'Mengapa saya tidak mendengar bunyi?',
+                'answer' => 'Pastikan Bunyi dihidupkan, tab tidak dibisukan dan volum dikuatkan. Pada telefon, matikan juga mod senyap.',
+            ],
+            [
+                'question' => 'Apakah teknik Pomodoro?',
+                'answer' => 'Anda bekerja selama 25 minit, kemudian berehat selama 5 minit. Selepas empat sesi, anda mengambil rehat yang lebih panjang selama 15 minit.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Jam',
+            'minutes' => 'Minit',
+            'seconds' => 'Saat',
+            'minutes_short' => 'min',
+            'start' => 'Mula',
+            'pause' => 'Jeda',
+            'lap' => 'Pusingan',
+            'skip' => 'Langkau',
+            'finished' => 'Masa sudah tamat!',
+            'focus' => 'Fokus',
+            'short_break' => 'Rehat singkat',
+            'long_break' => 'Rehat panjang',
+            'sessions' => 'Sesi selesai',
+            'lap_time' => 'Masa pusingan',
+            'total_time' => 'Jumlah masa',
+        ],
+    ],
 ];

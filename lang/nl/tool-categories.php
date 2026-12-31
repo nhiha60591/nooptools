@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Dagelijkse rekenhulpen',
-        'description' => 'Bereken percentages, kortingen, exacte leeftijden en de body mass index (BMI).',
+        'name' => 'Dagelijkse tools',
+        'description' => 'Bereken percentages, leeftijden, BMI, cijfers en fooien, en tijd alles met een afteltimer of stopwatch.',
     ],
 ];

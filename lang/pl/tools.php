@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Ten wzorzec trwa zbyt długo. Uprość go, na przykład usuwając zagnieżdżone powtórzenia.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Minifikator HTML, CSS i JavaScript',
+        'title' => 'Minifikator HTML, CSS i JS - zmniejsz kod online',
+        'description' => 'Usuń komentarze i zbędne spacje z kodu HTML, CSS lub JavaScript, aby strony ładowały się szybciej. Kod jest przetwarzany w Twojej przeglądarce.',
+        'faq' => [
+            [
+                'question' => 'Czy minifikacja zmienia działanie mojego kodu?',
+                'answer' => 'Nie. To narzędzie usuwa tylko komentarze i białe znaki, które przeglądarki ignorują. Nie zmienia nazw zmiennych ani nie przepisuje kodu.',
+            ],
+            [
+                'question' => 'Czy mogę zamienić zminifikowany kod z powrotem w czytelny?',
+                'answer' => 'Tak, użyj narzędzia Code Beautifier, aby ponownie dodać podziały wierszy i wcięcia. Komentarze znikają bezpowrotnie, więc zachowaj oryginalny plik.',
+            ],
+            [
+                'question' => 'Dlaczego wynik dla JavaScript jest większy niż w innych minifikatorach?',
+                'answer' => 'Narzędzia build, takie jak Terser, skracają też nazwy zmiennych i przepisują wyrażenia. Daje to większą oszczędność, ale może zepsuć kod, który polega na nazwach.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Ten kod JavaScript zawiera błąd składni',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Formatator YAML',
+        'title' => 'Formatator i walidator YAML - popraw wcięcia online',
+        'description' => 'Sformatuj YAML ze spójnymi wcięciami, sprawdź go pod kątem błędów i posortuj klucze. Komentarze, cudzysłowy i liczby pozostają takie, jak je zapisano.',
+        'faq' => [
+            [
+                'question' => 'Czy komentarze zostaną zachowane?',
+                'answer' => 'Tak. Komentarze pozostają obok klucza lub wartości, do których należą. Puste wiersze są usuwane.',
+            ],
+            [
+                'question' => 'Czy formatowanie zmienia moje wartości?',
+                'answer' => 'Nie. Wartości takie jak 1.10, yes i 0o14 są zapisywane dokładnie tak, jak je wpisano, a tekst w cudzysłowie pozostaje w cudzysłowie.',
+            ],
+            [
+                'question' => 'Dlaczego YAML nie akceptuje tabulatorów?',
+                'answer' => 'Standard YAML dopuszcza w wcięciach tylko spacje. Zamień każdy tabulator na spacje i sformatuj ponownie.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Nieprawidłowy YAML',
+            'comments_removed' => 'Nie udało się zachować komentarzy w tym pliku',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Wyjaśnienie wyrażeń cron',
+        'title' => 'Wyjaśnienie wyrażeń cron - znaczenie i kolejne uruchomienia',
+        'description' => 'Wklej harmonogram cron, aby zobaczyć znaczenie każdego pola oraz kolejne terminy uruchomienia w Twojej strefie czasowej.',
+        'faq' => [
+            [
+                'question' => 'Co oznacza pięć pól?',
+                'answer' => 'Od lewej do prawej: minuta, godzina, dzień miesiąca, miesiąc i dzień tygodnia. Gwiazdka oznacza każdą wartość.',
+            ],
+            [
+                'question' => 'Co oznacza */15?',
+                'answer' => 'Co 15 jednostek, zaczynając od najniższej wartości. W polu minut oznacza to 0, 15, 30 i 45 minut po pełnej godzinie.',
+            ],
+            [
+                'question' => 'Dlaczego moje zadanie uruchamia się w nieoczekiwane dni?',
+                'answer' => 'Jeśli ustawisz zarówno dzień miesiąca, jak i dzień tygodnia, cron uruchamia zadanie, gdy pasuje którekolwiek z nich, a nie tylko wtedy, gdy pasują oba.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minuta',
+            'hour' => 'Godzina',
+            'day' => 'Dzień miesiąca',
+            'month' => 'Miesiąc',
+            'weekday' => 'Dzień tygodnia',
+            'every_minute' => 'co minutę',
+            'every_hour' => 'co godzinę',
+            'every_day' => 'codziennie',
+            'every_month' => 'co miesiąc',
+            'every_weekday' => 'każdego dnia tygodnia',
+            'either_day' => 'Uruchamia się, gdy pasuje dzień miesiąca lub dzień tygodnia.',
+            'next_runs' => 'Następne uruchomienia',
+            'never' => 'Ten harmonogram nigdy się nie uruchomi, ponieważ taka data nie istnieje.',
+            'five_fields' => 'Harmonogram cron wymaga 5 pól: ":line"',
+            'seconds_field' => 'To wygląda na harmonogram z polem sekund. Usuń pierwsze pole i użyj 5 pól: ":line"',
+            'invalid_field' => 'Pole :field: ":value" jest nieprawidłowe',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Koder i dekoder encji HTML',
+        'title' => 'Koder i dekoder encji HTML - zamiana znaków HTML online',
+        'description' => 'Zamień znaki takie jak <, > i & na encje HTML, aby wyświetlały się jako tekst, albo zamień encje z powrotem na zwykłe znaki.',
+        'faq' => [
+            [
+                'question' => 'Kiedy trzeba kodować HTML?',
+                'answer' => 'Gdy chcesz, aby strona pokazywała kod lub znaki specjalne jako tekst. Bez kodowania przeglądarka odczyta <b> jako znacznik zamiast go wyświetlić.',
+            ],
+            [
+                'question' => 'Które znaki są kodowane zawsze?',
+                'answer' => 'Pięć znaków, które mają znaczenie w HTML: &, <, >, " i \'. Włącz opcję, aby kodować także znaki diakrytyczne, symbole i emoji.',
+            ],
+            [
+                'question' => 'Czy kodowanie zabezpiecza dane wpisane przez użytkownika?',
+                'answer' => 'Jest bezpieczne dla tekstu między znacznikami i w atrybutach w cudzysłowie. W skryptach, stylach i linkach to za mało, więc użyj tam mechanizmu escapowania swojego frameworka.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Usuwanie duplikatów wierszy',
+        'title' => 'Usuwanie duplikatów wierszy online - czyszczenie listy',
+        'description' => 'Usuń powtarzające się wiersze z listy i zostaw pierwszy z każdych, w oryginalnej kolejności. Przydatne przy adresach e-mail, słowach kluczowych i logach.',
+        'faq' => [
+            [
+                'question' => 'Który egzemplarz wiersza zostaje?',
+                'answer' => 'Pierwszy. Pozostałe wiersze zachowują tę samą kolejność.',
+            ],
+            [
+                'question' => 'Dlaczego dwa wiersze, które wyglądają tak samo, zostają oba?',
+                'answer' => 'Mogą się różnić wielkością liter lub spacjami. Włącz opcje Ignoruj wielkość liter i Przytnij wiersze, aby uznać je za takie same.',
+            ],
+            [
+                'question' => 'Czy jest limit rozmiaru?',
+                'answer' => 'Nie ma stałego limitu. Listy z setkami tysięcy wierszy działają na większości komputerów, bo wszystko odbywa się w Twojej przeglądarce.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sortowanie wierszy',
+        'title' => 'Sortowanie wierszy alfabetycznie online - A-Z, długość, losowo',
+        'description' => 'Ułóż listę w kolejności alfabetycznej, odwróć ją, posortuj według długości wiersza albo wymieszaj losowo.',
+        'faq' => [
+            [
+                'question' => 'Jak sortowane są liczby?',
+                'answer' => 'Gdy włączona jest opcja Sortuj liczby według wartości, „item 2” będzie przed „item 10”. Wyłącz ją, aby porównywać cyfra po cyfrze.',
+            ],
+            [
+                'question' => 'Jak sortowane są litery z akcentami?',
+                'answer' => 'Według alfabetu języka, w którym przeglądasz tę stronę, więc litery takie jak é czy ñ trafiają tam, gdzie spodziewa się ich rodzimy czytelnik.',
+            ],
+            [
+                'question' => 'Czy mogę mieszać listę więcej niż raz?',
+                'answer' => 'Tak. Wybierz inną kolejność, a potem znów Wymieszaj, albo edytuj tekst, aby uzyskać nową losową kolejność.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Generator ozdobnego tekstu',
+        'title' => 'Generator ozdobnego tekstu - czcionki do skopiowania i wklejenia',
+        'description' => 'Zamień zwykły tekst na pogrubiony, pochylony, kaligraficzny, gotycki i inne style do skopiowania do bio w mediach społecznościowych, postów i czatów.',
+        'faq' => [
+            [
+                'question' => 'Czy to prawdziwe czcionki?',
+                'answer' => 'Nie. To specjalne znaki Unicode, które wyglądają jak ozdobne litery, więc zachowują wygląd wszędzie, gdzie je wkleisz.',
+            ],
+            [
+                'question' => 'Dlaczego widzę puste kwadraty?',
+                'answer' => 'Urządzenie lub aplikacja nie ma czcionki z tymi znakami. Spróbuj innego stylu, bo pogrubienie i pochylenie działają w największej liczbie miejsc.',
+            ],
+            [
+                'question' => 'Czy są jakieś wady?',
+                'answer' => 'Czytniki ekranu mogą pomijać te litery lub czytać je pojedynczo, a wyszukiwarka nie zawsze je znajduje. Używaj ich do ozdoby, a nie do ważnych informacji.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Pogrubienie',
+            'italic' => 'Kursywa',
+            'bold_italic' => 'Pogrubiona kursywa',
+            'sans_bold' => 'Nowoczesne pogrubione',
+            'sans_italic' => 'Nowoczesna kursywa',
+            'script' => 'Pismo odręczne',
+            'bold_script' => 'Pogrubione pismo odręczne',
+            'gothic' => 'Gotyk',
+            'double_struck' => 'Podwójna kreska',
+            'monospace' => 'Maszynopis',
+            'circled' => 'Kółka',
+            'squared' => 'Kwadraty',
+            'wide' => 'Szeroki',
+            'strikethrough' => 'Przekreślenie',
+            'underline' => 'Podkreślenie',
+            'upside_down' => 'Do góry nogami',
+            'copy' => 'Kopiuj',
+            'copied' => 'Skopiowano!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Generator favicon',
+        'title' => 'Generator favicon - utwórz favicon.ico i ikony aplikacji z obrazu',
+        'description' => 'Zamień logo lub zdjęcie w plik favicon.ico i wszystkie rozmiary ikon potrzebne stronie, razem z kodem HTML do ich dodania.',
+        'faq' => [
+            [
+                'question' => 'Co zawiera pobrany plik?',
+                'answer' => 'Archiwum ZIP z plikiem favicon.ico (16, 32 i 48 pikseli), ikonami PNG od 16 do 512 pikseli, ikoną Apple touch, plikiem manifestu i kodem HTML.',
+            ],
+            [
+                'question' => 'Od jakiego obrazu zacząć?',
+                'answer' => 'Od kwadratowego obrazu o wymiarach co najmniej 512 × 512 pikseli i prostym kształcie. Drobne szczegóły i długi tekst znikają przy 16 pikselach.',
+            ],
+            [
+                'question' => 'Dlaczego nadal widzę starą favicon?',
+                'answer' => 'Przeglądarki przechowują favicony bardzo długo. Otwórz stronę w oknie prywatnym lub wyczyść pamięć podręczną, aby zobaczyć nową.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Nie udało się odczytać tego pliku jako obrazu',
+            'small_image' => 'Ten obraz ma tylko :size pikseli. Większe ikony mogą być rozmyte, dlatego jeśli to możliwe, użyj obrazu co najmniej 512 × 512.',
+            'html_heading' => 'Dodaj to wewnątrz <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Koło losujące',
+        'title' => 'Koło losujące - zakręć kołem i wylosuj imię',
+        'description' => 'Dodaj imiona lub opcje, zakręć kołem i pozwól mu wylosować jedną z nich. Do konkursów, zajęć w klasie, gier i podejmowania decyzji.',
+        'faq' => [
+            [
+                'question' => 'Czy koło jest uczciwe?',
+                'answer' => 'Tak. Każdy wpis ma takie same szanse w każdym losowaniu. Zwycięzca jest wybierany przez bezpieczny generator liczb losowych w przeglądarce, zanim koło zacznie się obracać.',
+            ],
+            [
+                'question' => 'Czy mogę zwiększyć szanse jednego wpisu?',
+                'answer' => 'Tak. Dodaj go w więcej niż jednej linii, a każda linia dostanie własny wycinek koła.',
+            ],
+            [
+                'question' => 'Jak wylosować kilku różnych zwycięzców?',
+                'answer' => 'Włącz opcję „Usuwaj zwycięzcę po każdym losowaniu”, aby nikt nie mógł wygrać dwa razy.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opcja :number',
+            'entries' => 'Pozycje (jedna w wierszu)',
+            'spin' => 'Zakręć',
+            'winner' => 'Zwycięzca to',
+            'history' => 'Poprzednie wyniki',
+            'need_two' => 'Dodaj co najmniej dwie pozycje, aby zakręcić kołem.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Konwerter stref czasowych',
+        'title' => 'Konwerter stref czasowych – porównaj czas na całym świecie',
+        'description' => 'Przelicz datę i godzinę na inną strefę czasową i sprawdź, która godzina jest w największych miastach. Uwzględnia czas letni.',
+        'faq' => [
+            [
+                'question' => 'Czy uwzględniany jest czas letni?',
+                'answer' => 'Tak. Konwerter stosuje zasady obowiązujące w danym mieście w wybranym dniu, a nie dzisiaj.',
+            ],
+            [
+                'question' => 'Co to jest UTC?',
+                'answer' => 'Uniwersalny czas koordynowany – standard, względem którego wyznacza się wszystkie strefy czasowe. UTC+7 oznacza 7 godzin do przodu względem niego.',
+            ],
+            [
+                'question' => 'Nie ma mojego miasta na liście. Co wybrać?',
+                'answer' => 'Wybierz miasto z tej samej strefy czasowej. W przypadku większości krajów dobrym wyborem jest stolica lub największe miasto.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Data',
+            'time' => 'Godzina',
+        ],
+        'labels' => [
+            'difference' => 'Różnica czasu',
+            'ahead' => 'W mieście :city jest o :hours później',
+            'behind' => 'W mieście :city jest o :hours wcześniej',
+            'same_time' => 'Ta sama godzina',
+            'skipped' => 'W tym momencie zegary są przesuwane do przodu, więc taka godzina nie istnieje w pierwszej strefie czasowej. Użyto najbliższej następnej prawidłowej godziny.',
+            'date_required' => 'Podaj datę i godzinę',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Kalkulator VAT',
+        'title' => 'Kalkulator VAT – dodaj lub odejmij VAT i GST',
+        'description' => 'Dodaj VAT do ceny albo oblicz cenę netto i podatek z ceny, która już zawiera VAT. Działa z dowolną stawką, także GST i podatkiem od sprzedaży.',
+        'faq' => [
+            [
+                'question' => 'Jak odjąć VAT od ceny?',
+                'answer' => 'Podziel cenę przez 1 plus stawka. Przy 20% VAT: 120 ÷ 1,20 = 100, więc VAT wynosi 20.',
+            ],
+            [
+                'question' => 'Dlaczego nie mogę po prostu odjąć 20% od sumy?',
+                'answer' => 'Ponieważ VAT to 20% ceny netto, a nie sumy brutto. 20% ze 120 to 24, ale VAT w tej kwocie wynosi tylko 20.',
+            ],
+            [
+                'question' => 'Jakiej stawki użyć?',
+                'answer' => 'Stawki zależą od kraju i rodzaju produktu. Aktualną stawkę sprawdź w urzędzie skarbowym.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Cena',
+            'vat_rate' => 'Stawka VAT',
+        ],
+        'labels' => [
+            'net' => 'Cena bez VAT (netto)',
+            'vat' => 'VAT',
+            'gross' => 'Cena z VAT (brutto)',
+            'price_required' => 'Podaj cenę',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Kalkulator wynagrodzeń w Wietnamie',
+        'title' => 'Kalkulator wynagrodzenia brutto netto Wietnam 2027',
+        'description' => 'Przelicz wietnamskie wynagrodzenie z brutto na netto lub z netto na brutto, uwzględniając stawki składek na 2027 rok, ulgi rodzinne i podatek dochodowy od osób fizycznych.',
+        'faq' => [
+            [
+                'question' => 'Jak oblicza się wynagrodzenie netto w Wietnamie?',
+                'answer' => 'Wynagrodzenie netto to wynagrodzenie brutto pomniejszone o obowiązkowe składki ubezpieczeniowe (10,5%) i podatek dochodowy od osób fizycznych. Podatek nalicza się od kwoty pozostałej po odliczeniu składek i ulg rodzinnych.',
+            ],
+            [
+                'question' => 'Jakie są ulgi rodzinne?',
+                'answer' => '15,5 mln VND miesięcznie na siebie i 6,2 mln VND na każdą zarejestrowaną osobę na utrzymaniu.',
+            ],
+            [
+                'question' => 'Czym jest podstawa składek ubezpieczeniowych?',
+                'answer' => 'Wynagrodzenie, które firma zgłasza do ubezpieczenia społecznego. Jeśli jest niższe niż Twoje wynagrodzenie brutto, wpisz je tutaj. Pozostaw 0, aby użyć pełnego wynagrodzenia.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Miesięczne wynagrodzenie (VND)',
+            'dependents' => 'Liczba osób na utrzymaniu',
+            'insurance_salary' => 'Podstawa składek (VND, 0 = pełne wynagrodzenie)',
+        ],
+        'labels' => [
+            'gross' => 'Wynagrodzenie brutto',
+            'net' => 'Wynagrodzenie netto',
+            'insurance' => 'Składki ubezpieczeniowe',
+            'social' => 'Ubezpieczenie społeczne',
+            'health' => 'Ubezpieczenie zdrowotne',
+            'unemployment' => 'Ubezpieczenie od bezrobocia',
+            'income' => 'Dochód przed opodatkowaniem',
+            'personal_deduction' => 'Ulga osobista',
+            'dependents_deduction' => 'Ulga na osoby na utrzymaniu',
+            'taxable' => 'Dochód do opodatkowania',
+            'tax' => 'Podatek dochodowy od osób fizycznych',
+            'note' => 'Szacunkowe obliczenie dla rezydentów podatkowych z umową o pracę na 3 miesiące lub dłużej, według przepisów obowiązujących od 1 stycznia 2027 r. Nie uwzględnia dodatków zwolnionych z podatku.',
+            'salary_required' => 'Wpisz wynagrodzenie',
+            'salary_too_high' => 'To wynagrodzenie jest zbyt wysokie, aby je obliczyć',
+            'insurance_too_high' => 'Podstawa składek jest zbyt wysoka dla tego wynagrodzenia',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Kalkulator napiwku',
+        'title' => 'Kalkulator napiwku – podziel rachunek z napiwkiem',
+        'description' => 'Oblicz napiwek od rachunku i sprawdź, ile płaci każda osoba przy podziale.',
+        'faq' => [
+            [
+                'question' => 'Ile powinienem dać napiwku?',
+                'answer' => 'To zależy od kraju. W Stanach Zjednoczonych w restauracjach zwykle jest to 15–20%, a w wielu innych krajach obsługa jest wliczona w cenę lub wystarczy niewielka kwota.',
+            ],
+            [
+                'question' => 'Czy napiwek liczyć od kwoty przed podatkiem, czy po podatku?',
+                'answer' => 'Można tak i tak. Tradycyjnie liczy się od kwoty przed podatkiem, co daje nieco niższy napiwek.',
+            ],
+            [
+                'question' => 'Do czego służy zaokrąglanie w górę?',
+                'answer' => 'Każda część jest zaokrąglana w górę do następnej pełnej kwoty, a różnica trafia do napiwku.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Rachunek',
+            'tip_percent' => 'Napiwek',
+            'people' => 'Liczba osób',
+        ],
+        'labels' => [
+            'per_person' => 'Każda osoba płaci',
+            'tip' => 'Napiwek',
+            'bill' => 'Rachunek',
+            'total' => 'Razem z napiwkiem',
+            'people' => 'Liczba osób',
+            'tip_per_person' => 'Napiwek na osobę',
+            'bill_required' => 'Wpisz kwotę rachunku',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Kalkulator GPA',
+        'title' => 'Kalkulator GPA - średnia ocen według punktów ECTS i wag',
+        'description' => 'Oblicz swoją średnią ocen na podstawie ocen literowych w skali 4.0 lub średnią ważoną ocen liczbowych w dowolnej skali.',
+        'faq' => [
+            [
+                'question' => 'Jak oblicza się GPA?',
+                'answer' => 'Pomnóż punkty za każdą ocenę przez liczbę punktów kredytowych przedmiotu, zsumuj wyniki i podziel przez łączną liczbę punktów kredytowych.',
+            ],
+            [
+                'question' => 'Ile punktów jest warta każda litera?',
+                'answer' => 'A to 4, B to 3, C to 2, D to 1, a F to 0. Plus dodaje 0,3, a minus odejmuje 0,3, ale A+ również liczy się jako 4.',
+            ],
+            [
+                'question' => 'Czy mogę go użyć do ocen w skali 10, 20 lub 100?',
+                'answer' => 'Tak. Wybierz oceny liczbowe i wpisz wszystkie oceny w tej samej skali. Wynik też będzie w tej skali.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Przedmiot',
+            'credits' => 'Punkty kredytowe',
+            'grade' => 'Ocena',
+            'add' => 'Dodaj przedmiot',
+            'remove' => 'Usuń przedmiot',
+            'gpa' => 'GPA',
+            'average' => 'Średnia',
+            'total_credits' => 'Suma punktów kredytowych',
+            'empty' => 'Wybierz ocenę z co najmniej jednego przedmiotu.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Minutnik online',
+        'title' => 'Minutnik online, stoper i Pomodoro - bezpłatnie z dźwiękiem',
+        'description' => 'Minutnik z odliczaniem i dźwiękiem, stoper z czasami okrążeń oraz timer Pomodoro do skupionej pracy - wszystko na jednej stronie.',
+        'faq' => [
+            [
+                'question' => 'Czy minutnik działa, gdy jestem na innej karcie?',
+                'answer' => 'Tak. Nadal odlicza i dzwoni, gdy korzystasz z innych kkart, a pozostały czas widać w tytule karty. Nie zamykaj karty i nie usypiaj komputera.',
+            ],
+            [
+                'question' => 'Dlaczego nie słyszę dźwięku?',
+                'answer' => 'Sprawdź, czy dźwięk jest włączony, karta nie jest wyciszona, a głośność podniesiona. Na telefonie wyłącz też tryb cichy.',
+            ],
+            [
+                'question' => 'Czym jest technika Pomodoro?',
+                'answer' => 'Pracujesz przez 25 minut, potem odpoczywasz 5. Po czterech sesjach robisz dłuższą, 15-minutową przerwę.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Godziny',
+            'minutes' => 'Minuty',
+            'seconds' => 'Sekundy',
+            'minutes_short' => 'min',
+            'start' => 'Start',
+            'pause' => 'Pauza',
+            'lap' => 'Okrążenie',
+            'skip' => 'Pomiń',
+            'finished' => 'Czas minął!',
+            'focus' => 'Skupienie',
+            'short_break' => 'Krótka przerwa',
+            'long_break' => 'Długa przerwa',
+            'sessions' => 'Ukończone sesje',
+            'lap_time' => 'Czas okrążenia',
+            'total_time' => 'Całkowity czas',
+        ],
+    ],
 ];

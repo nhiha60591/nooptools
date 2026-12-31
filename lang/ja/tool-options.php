@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => '判定区分',
 
+    'encode_all' => 'アクセント付き文字や記号もエンコードする',
+
+    'remove_empty' => '空行を削除',
+
+    'sort_order' => '並び順',
+
+    'number_sort' => '数値の大きさで並べ替える',
+
+    'site_name' => 'サイト名',
+
+    'remove_winner' => 'スピンのたびに当選者を除外する',
+
+    'from_zone' => '変換元のタイムゾーン',
+
+    'to_zone' => '変換先のタイムゾーン',
+
+    'wage_region' => '最低賃金の地域',
+
+    'round_up' => '各取り分を切り上げる',
+
+    'grade_type' => '成績',
+
+    'sound' => 'サウンド',
+
     'choices' => [
         'ai' => 'AI(写真)',
         'solid' => '単色背景(ロゴ)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => '段落',
         'sentences' => '文',
         'words' => '単語',
+        'a_to_z' => 'A→Z',
+        'z_to_a' => 'Z→A',
+        'shortest' => '短い順',
+        'longest' => '長い順',
+        'shuffle' => 'シャッフル',
+        'my_time_zone' => '現在のタイムゾーン',
+        'add_vat' => '価格に消費税(VAT)を加算',
+        'remove_vat' => '価格から消費税(VAT)を除外',
+        'gross_to_net' => '総支給額 → 手取り',
+        'net_to_gross' => '手取り → 総支給額',
+        'region_1' => '第1地域(例:ハノイ中心部、ホーチミン市)',
+        'region_2' => '第2地域',
+        'region_3' => '第3地域',
+        'region_4' => '第4地域',
+        'letter_grades' => '文字(4.0スケール)',
+        'number_grades' => '数値(任意のスケール)',
+        'countdown' => 'カウントダウン',
+        'stopwatch' => 'ストップウォッチ',
+        'pomodoro' => 'ポモドーロ',
     ],
 ];

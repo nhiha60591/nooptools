@@ -328,12 +328,14 @@ function toolCropper() {
     };
 }
 
-/** Field defaults with "today" replaced by the visitor's local date. */
+/** Field defaults with "today" and "now" replaced by the visitor's local date and time. */
 function resolveDefaults(fields) {
     const now = new Date();
     const today = [now.getFullYear(), String(now.getMonth() + 1).padStart(2, '0'), String(now.getDate()).padStart(2, '0')].join('-');
+    const time = [now.getHours(), now.getMinutes()].map((part) => String(part).padStart(2, '0')).join(':');
+    const current = { today, now: time };
 
-    return Object.fromEntries(Object.entries(fields).map(([key, value]) => [key, value === 'today' ? today : value]));
+    return Object.fromEntries(Object.entries(fields).map(([key, value]) => [key, current[value] ?? value]));
 }
 
 /**
@@ -557,11 +559,11 @@ function toolCurrency(config) {
 }
 
 /**
- * Music layout: the module exports createTool({ options, t }), whose result is
- * the state and actions that tools/partials/music/{slug} uses as "tool".
+ * Music and widget layouts: the module exports createTool({ options, t, locale }), whose
+ * result is the state and actions that tools/partials/{layout}/{slug} uses as "tool".
  * optionsChanged() on it is called when an option changes (optional).
  */
-function toolMusic(config) {
+function toolOwnView(config) {
     return {
         options: { ...config.options },
         tool: null,
@@ -571,7 +573,7 @@ function toolMusic(config) {
             try {
                 const module = await toolModules[`./tools/${config.slug}.js`]();
 
-                this.tool = module.createTool({ options: this.options, t: translator(config.labels) });
+                this.tool = module.createTool({ options: this.options, t: translator(config.labels), locale: config.locale });
                 this.$watch('options', () => this.tool.optionsChanged?.());
             } catch (exception) {
                 this.error = exception instanceof Error ? exception.message : String(exception);
@@ -739,7 +741,7 @@ document.addEventListener('alpine:init', () => {
     window.Alpine.data('toolCropper', toolCropper);
     window.Alpine.data('toolCalculator', toolCalculator);
     window.Alpine.data('toolCurrency', toolCurrency);
-    window.Alpine.data('toolMusic', toolMusic);
+    window.Alpine.data('toolOwnView', toolOwnView);
     window.Alpine.data('toolSearch', toolSearch);
     window.Alpine.data('toolPalette', toolPalette);
     window.Alpine.data('cookieConsent', cookieConsent);

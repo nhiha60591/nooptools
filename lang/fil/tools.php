@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Masyadong matagal ang pattern na ito. Pasimplehin ito, halimbawa sa pag-alis ng mga nested repeat.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML, CSS & JavaScript Minifier',
+        'title' => 'HTML, CSS & JS Minifier - Paliitin ang Code Online',
+        'description' => 'Alisin ang mga komento at sobrang espasyo sa HTML, CSS o JavaScript para mas mabilis mag-load ang mga page. Pinoproseso ang code sa iyong browser.',
+        'faq' => [
+            [
+                'question' => 'Binabago ba ng pag-minify ang paggana ng code ko?',
+                'answer' => 'Hindi. Inaalis lang ng tool na ito ang mga komento at whitespace na binabalewala ng mga browser. Hindi nito pinapalitan ang pangalan ng mga variable o isinusulat muli ang code mo.',
+            ],
+            [
+                'question' => 'Maibabalik ko ba sa nababasang code ang minified na code?',
+                'answer' => 'Oo, gamitin ang Code Beautifier para maibalik ang mga line break at indentation. Permanente nang nawala ang mga komento, kaya itago ang orihinal mong file.',
+            ],
+            [
+                'question' => 'Bakit mas malaki ang resulta ng JavaScript kaysa sa ibang minifier?',
+                'answer' => 'Pinapaikli rin ng mga build tool tulad ng Terser ang mga pangalan ng variable at isinusulat muli ang mga expression. Mas malaki ang natitipid dito, pero maaari nitong masira ang code na umaasa sa mga pangalan.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'May syntax error ang JavaScript na ito',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML Formatter',
+        'title' => 'YAML Formatter & Validator - Ayusin ang Indentation Online',
+        'description' => 'I-format ang YAML nang may pare-parehong indentation, suriin ito para sa mga error at ayusin ang mga key. Mananatili ang mga komento, quote at numero ayon sa pagkakasulat mo.',
+        'faq' => [
+            [
+                'question' => 'Pinapanatili ba ang mga komento ko?',
+                'answer' => 'Oo. Nananatili ang mga komento sa tabi ng key o value na kinabibilangan nila. Aalisin ang mga blangkong linya.',
+            ],
+            [
+                'question' => 'Binabago ba ng pag-format ang mga value ko?',
+                'answer' => 'Hindi. Ang mga value tulad ng 1.10, yes at 0o14 ay isinusulat muli nang eksakto sa pagkaka-type, at mananatiling may quote ang may quote.',
+            ],
+            [
+                'question' => 'Bakit hindi tumatanggap ng tab ang YAML?',
+                'answer' => 'Spaces lang ang pinapayagan ng pamantayan ng YAML para sa indentation. Palitan ng mga space ang bawat tab, saka mag-format ulit.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Di-wastong YAML',
+            'comments_removed' => 'Hindi mapanatili ang mga komento sa file na ito',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron Expression Explainer',
+        'title' => 'Cron Expression Explainer - Kahulugan at Susunod na Takbo',
+        'description' => 'I-paste ang cron schedule para makita ang kahulugan ng bawat field at ang susunod na mga oras ng pagtakbo nito sa time zone mo.',
+        'faq' => [
+            [
+                'question' => 'Ano ang ibig sabihin ng limang field?',
+                'answer' => 'Mula kaliwa pakanan: minuto, oras, araw ng buwan, buwan at araw ng linggo. Ang asterisk ay nangangahulugang bawat value.',
+            ],
+            [
+                'question' => 'Ano ang ibig sabihin ng */15?',
+                'answer' => 'Bawat 15 yunit, simula sa pinakamababang value. Sa field ng minuto, ibig sabihin nito ay sa minutong 0, 15, 30 at 45 ng bawat oras.',
+            ],
+            [
+                'question' => 'Bakit tumatakbo ang job ko sa mga araw na hindi ko inaasahan?',
+                'answer' => 'Kapag itinakda mo ang parehong araw ng buwan at araw ng linggo, tatakbo ang cron kapag tumugma ang alinman sa dalawa, hindi lang kapag tumugma ang pareho.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minuto',
+            'hour' => 'Oras',
+            'day' => 'Araw ng buwan',
+            'month' => 'Buwan',
+            'weekday' => 'Araw ng linggo',
+            'every_minute' => 'bawat minuto',
+            'every_hour' => 'bawat oras',
+            'every_day' => 'araw-araw',
+            'every_month' => 'bawat buwan',
+            'every_weekday' => 'bawat araw ng linggo',
+            'either_day' => 'Tatakbo kapag tumugma ang araw ng buwan o ang araw ng linggo.',
+            'next_runs' => 'Mga susunod na takbo',
+            'never' => 'Hindi kailanman tatakbo ang iskedyul na ito, dahil hindi umiiral ang petsa.',
+            'five_fields' => 'Kailangan ng cron schedule ng 5 field: ":line"',
+            'seconds_field' => 'Mukhang iskedyul ito na may seconds field. Alisin ang unang field at gumamit ng 5 field: ":line"',
+            'invalid_field' => ':field: hindi wasto ang ":value"',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML Entity Encoder at Decoder',
+        'title' => 'HTML Entity Encoder at Decoder - I-escape ang HTML Online',
+        'description' => 'Gawing HTML entity ang mga karakter tulad ng <, > at & para lumabas ang mga ito bilang teksto, o ibalik ang mga entity sa karaniwang karakter.',
+        'faq' => [
+            [
+                'question' => 'Kailan ko kailangang i-encode ang HTML?',
+                'answer' => 'Kapag gusto mong ipakita ng page ang code o mga espesyal na karakter bilang teksto. Kung walang encoding, babasahin ng browser ang <b> bilang tag sa halip na ipakita ito.',
+            ],
+            [
+                'question' => 'Anong mga karakter ang laging ine-encode?',
+                'answer' => 'Ang limang may kahulugan sa HTML: &, <, >, " at \'. I-on ang opsyon para ma-encode rin ang mga accent, simbolo at emoji.',
+            ],
+            [
+                'question' => 'Ligtas na ba ang user input kapag na-encode?',
+                'answer' => 'Ligtas ito para sa teksto sa pagitan ng mga tag at sa mga attribute na may panipi. Hindi ito sapat sa loob ng mga script, style o link, kaya gamitin doon ang sariling escaping ng framework mo.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Alisin ang mga Duplicate na Linya',
+        'title' => 'Alisin ang mga Duplicate na Linya Online - Linisin ang Listahan',
+        'description' => 'Burahin ang mga paulit-ulit na linya sa listahan at panatilihin ang una sa bawat isa, ayon sa orihinal na pagkakasunod-sunod. Kapaki-pakinabang para sa mga email, keyword at log.',
+        'faq' => [
+            [
+                'question' => 'Aling kopya ng linya ang pinapanatili?',
+                'answer' => 'Ang una. Mananatili sa parehong pagkakasunod-sunod ang natitirang mga linya.',
+            ],
+            [
+                'question' => 'Bakit pinanatili ang dalawang linyang magkamukha?',
+                'answer' => 'Maaaring magkaiba sila sa malalaking titik o sa mga espasyo. I-on ang Ignore case at Trim lines para ituring silang pareho.',
+            ],
+            [
+                'question' => 'May limitasyon ba sa laki?',
+                'answer' => 'Walang takdang limitasyon. Gumagana sa karamihan ng computer ang mga listahang may daan-daang libong linya, dahil lahat ay tumatakbo sa browser mo.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Ayusin ang mga Linya',
+        'title' => 'Ayusin ang mga Linya ayon sa Alpabeto Online - A hanggang Z, Haba, Random',
+        'description' => 'Ilagay sa alpabetikong ayos ang listahan, baligtarin ito, ayusin ayon sa haba ng linya o i-shuffle nang random.',
+        'faq' => [
+            [
+                'question' => 'Paano inaayos ang mga numero?',
+                'answer' => 'Kapag naka-on ang Sort numbers by value, mauuna ang "item 2" bago ang "item 10". I-off ito para ihambing digit por digit.',
+            ],
+            [
+                'question' => 'Paano inaayos ang mga letrang may accent?',
+                'answer' => 'Ayon sa alpabeto ng wikang gamit mo sa site na ito, kaya ang mga letrang tulad ng é o ñ ay napupunta kung saan inaasahan ng isang katutubong mambabasa.',
+            ],
+            [
+                'question' => 'Maaari ko bang i-shuffle ang listahan nang higit sa isang beses?',
+                'answer' => 'Oo. Pumili ng ibang ayos at i-Shuffle muli, o i-edit ang teksto, para makakuha ng bagong random na ayos.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Fancy Text Generator',
+        'title' => 'Fancy Text Generator - Kopyahin at I-paste na mga Font',
+        'description' => 'Gawing bold, italic, script, gothic at iba pang istilo ang payak na teksto para kopyahin sa mga bio, post at chat sa social media.',
+        'faq' => [
+            [
+                'question' => 'Totoong mga font ba ang mga ito?',
+                'answer' => 'Hindi. Mga espesyal na Unicode character ang mga ito na mukhang may istilong letra, kaya nananatili ang itsura nila saanman i-paste.',
+            ],
+            [
+                'question' => 'Bakit may nakikita akong mga walang lamang kahon?',
+                'answer' => 'Walang font ang device o app na may mga karakter na iyon. Subukan ang ibang istilo, dahil ang bold at italic ang gumagana sa pinakamaraming lugar.',
+            ],
+            [
+                'question' => 'May mga disbentaha ba?',
+                'answer' => 'Maaaring laktawan ng mga screen reader ang mga letrang ito o basahin nang isa-isa, at hindi laging nahahanap ang mga ito sa paghahanap. Gamitin ang mga ito para sa palamuti, hindi para sa mahahalagang impormasyon.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Bold',
+            'italic' => 'Italic',
+            'bold_italic' => 'Bold italic',
+            'sans_bold' => 'Modernong bold',
+            'sans_italic' => 'Modernong italic',
+            'script' => 'Script',
+            'bold_script' => 'Bold script',
+            'gothic' => 'Gothic',
+            'double_struck' => 'Double-struck',
+            'monospace' => 'Typewriter',
+            'circled' => 'Mga bilog',
+            'squared' => 'Mga parisukat',
+            'wide' => 'Malapad',
+            'strikethrough' => 'Strikethrough',
+            'underline' => 'Underline',
+            'upside_down' => 'Baligtad',
+            'copy' => 'Kopyahin',
+            'copied' => 'Nakopya!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon Generator',
+        'title' => 'Favicon Generator - Gumawa ng favicon.ico at App Icon mula sa Larawan',
+        'description' => 'Gawing favicon.ico ang logo o larawan, kasama ang bawat laki ng icon na kailangan ng website, at ang HTML para idagdag ang mga ito.',
+        'faq' => [
+            [
+                'question' => 'Ano ang laman ng download?',
+                'answer' => 'Isang ZIP na may favicon.ico (16, 32 at 48 pixel), mga PNG icon mula 16 hanggang 512 pixel, isang Apple touch icon, isang web manifest at ang HTML code.',
+            ],
+            [
+                'question' => 'Anong larawan ang dapat kong gamitin sa simula?',
+                'answer' => 'Isang parisukat na larawan na hindi bababa sa 512 × 512 pixel at may simpleng hugis. Nawawala ang maliliit na detalye at mahahabang teksto sa 16 pixel.',
+            ],
+            [
+                'question' => 'Bakit luma pa rin ang lumalabas na favicon ko?',
+                'answer' => 'Matagal itinatago ng mga browser ang mga favicon. Buksan ang page sa private window o i-clear ang cache para makita ang bago.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Hindi mabasa ang file na ito bilang larawan',
+            'small_image' => ':size pixel lang ang larawang ito. Maaaring malabo ang mas malalaking icon, kaya gumamit ng hindi bababa sa 512 × 512 kung maaari.',
+            'html_heading' => 'Idagdag ito sa loob ng <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Wheel Spinner',
+        'title' => 'Wheel Spinner - Paikutin ang Gulong para Pumili ng Random na Pangalan',
+        'description' => 'Magdagdag ng mga pangalan o pagpipilian, paikutin ang gulong at hayaang pumili ito ng isa nang random. Para sa giveaway, klase, laro at mga desisyon.',
+        'faq' => [
+            [
+                'question' => 'Patas ba ang gulong?',
+                'answer' => 'Oo. Pareho ang tsansa ng bawat entry sa bawat ikot. Ang panalo ay pinipili ng secure na random generator ng iyong browser bago pa umikot ang gulong.',
+            ],
+            [
+                'question' => 'Puwede ko bang bigyan ng mas malaking tsansa ang isang entry?',
+                'answer' => 'Oo. Idagdag ito sa higit sa isang linya, at magkakaroon ng sariling hiwa ang bawat linya.',
+            ],
+            [
+                'question' => 'Paano ako pipili ng ilang magkakaibang mananalo?',
+                'answer' => 'I-on ang Alisin ang nanalo pagkatapos ng bawat ikot, para walang makapanalo nang dalawang beses.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Opsyon :number',
+            'entries' => 'Mga entry (isa bawat linya)',
+            'spin' => 'Paikutin',
+            'winner' => 'Ang nanalo ay si',
+            'history' => 'Mga nakaraang resulta',
+            'need_two' => 'Magdagdag ng kahit dalawang entry para makapag-ikot.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Time Zone Converter',
+        'title' => 'Time Zone Converter - Ihambing ang Oras sa Buong Mundo',
+        'description' => 'I-convert ang petsa at oras sa ibang time zone at tingnan kung anong oras na sa mga pangunahing lungsod. Kasama ang daylight saving time.',
+        'faq' => [
+            [
+                'question' => 'Isinasaalang-alang ba ang daylight saving time?',
+                'answer' => 'Oo. Ginagamit ng converter ang mga patakarang umiiral sa bawat lungsod sa petsang pinili mo, hindi ang sa ngayon.',
+            ],
+            [
+                'question' => 'Ano ang UTC?',
+                'answer' => 'Ang Coordinated Universal Time, ang pamantayang pinagbabatayan ng lahat ng time zone. Ang UTC+7 ay 7 oras na mas maaga rito.',
+            ],
+            [
+                'question' => 'Wala sa listahan ang lungsod ko. Ano ang dapat kong piliin?',
+                'answer' => 'Pumili ng lungsod na nasa parehong time zone. Sa karamihan ng bansa, magandang pagpilian ang kabisera o ang pinakamalaking lungsod.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Petsa',
+            'time' => 'Oras',
+        ],
+        'labels' => [
+            'difference' => 'Pagkakaiba ng oras',
+            'ahead' => 'Ang :city ay :hours na mas maaga',
+            'behind' => 'Ang :city ay :hours na mas huli',
+            'same_time' => 'Parehong oras',
+            'skipped' => 'Umuusad pasulong ang mga orasan sa sandaling ito, kaya walang ganitong oras sa unang time zone. Ginamit ang susunod na wastong oras.',
+            'date_required' => 'Maglagay ng petsa at oras',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'VAT Calculator',
+        'title' => 'VAT Calculator - Magdagdag o Mag-alis ng VAT at GST',
+        'description' => 'Magdagdag ng VAT sa presyo, o hanapin ang net na presyo at ang buwis sa presyong kasama na ito. Gumagana sa anumang rate, kasama ang GST at sales tax.',
+        'faq' => [
+            [
+                'question' => 'Paano ako mag-aalis ng VAT sa presyo?',
+                'answer' => 'Hatiin ang presyo sa 1 dagdag ang rate. Kung 20% ang VAT, 120 ÷ 1.20 = 100, kaya ang VAT ay 20.',
+            ],
+            [
+                'question' => 'Bakit hindi ko na lang bawasan ng 20% ang kabuuan?',
+                'answer' => 'Dahil ang VAT ay 20% ng net na presyo, hindi ng kabuuan. Ang 20% ng 120 ay 24, pero ang VAT na nasa loob nito ay 20 lang.',
+            ],
+            [
+                'question' => 'Anong rate ang dapat kong gamitin?',
+                'answer' => 'Depende ang mga rate sa bansa at sa produkto. Alamin ang kasalukuyang rate sa awtoridad sa buwis.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Presyo',
+            'vat_rate' => 'Rate ng VAT',
+        ],
+        'labels' => [
+            'net' => 'Presyo na walang VAT',
+            'vat' => 'VAT',
+            'gross' => 'Presyo na may VAT',
+            'price_required' => 'Maglagay ng presyo',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnam Salary Calculator',
+        'title' => 'Calculator ng Gross to Net na Sahod sa Vietnam 2027',
+        'description' => 'I-convert ang sahod sa Vietnam mula gross patungong net o net patungong gross, kasama ang mga rate ng insurance para sa 2027, mga family deduction at personal income tax.',
+        'faq' => [
+            [
+                'question' => 'Paano kinukwenta ang net na sahod sa Vietnam?',
+                'answer' => 'Ang net na sahod ay ang gross na sahod bawas ang compulsory insurance (10.5%) at personal income tax. Ang buwis ay kinukuwenta sa natitira matapos ang insurance at mga family deduction.',
+            ],
+            [
+                'question' => 'Ano ang mga family deduction?',
+                'answer' => '15.5 milyong VND bawat buwan para sa sarili at 6.2 milyong VND para sa bawat nakarehistrong dependent.',
+            ],
+            [
+                'question' => 'Ano ang insurance salary?',
+                'answer' => 'Ang sahod na idinedeklara ng kumpanya mo para sa social insurance. Kung mas mababa ito kaysa sa gross na sahod mo, ilagay ito. Iwanang 0 para gamitin ang buong sahod.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Buwanang sahod (VND)',
+            'dependents' => 'Bilang ng mga dependent',
+            'insurance_salary' => 'Insurance salary (VND, 0 = buong sahod)',
+        ],
+        'labels' => [
+            'gross' => 'Gross na sahod',
+            'net' => 'Net na sahod',
+            'insurance' => 'Insurance',
+            'social' => 'Social insurance',
+            'health' => 'Health insurance',
+            'unemployment' => 'Unemployment insurance',
+            'income' => 'Kita bago ang buwis',
+            'personal_deduction' => 'Personal na deduction',
+            'dependents_deduction' => 'Deduction para sa dependent',
+            'taxable' => 'Kitang papatawan ng buwis',
+            'tax' => 'Personal income tax',
+            'note' => 'Pagtataya ito para sa mga tax resident na may labor contract na 3 buwan o higit pa, gamit ang mga patakarang ipapatupad mula 1 Enero 2027. Hindi kasama ang mga allowance na walang buwis.',
+            'salary_required' => 'Maglagay ng sahod',
+            'salary_too_high' => 'Masyadong mataas ang sahod na ito para makalkula',
+            'insurance_too_high' => 'Masyadong mataas ang insurance salary para sa sahod na ito',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Tip Calculator',
+        'title' => 'Tip Calculator - Hatiin ang Bill kasama ang Tip',
+        'description' => 'Alamin ang tip sa isang bill at kung magkano ang babayaran ng bawat tao kapag hinati ito.',
+        'faq' => [
+            [
+                'question' => 'Magkano ang dapat kong i-tip?',
+                'answer' => 'Depende ito sa bansa. Sa United States, karaniwan ang 15% hanggang 20% sa mga restaurant, habang sa maraming ibang bansa ay kasama na ang service o sapat na ang maliit na halaga.',
+            ],
+            [
+                'question' => 'Dapat ba akong mag-tip batay sa halaga bago o pagkatapos ng buwis?',
+                'answer' => 'Puwede ang alinman. Ang halaga bago ang buwis ang tradisyonal na pagpipilian at bahagyang mas mababa ang tip.',
+            ],
+            [
+                'question' => 'Ano ang ginagawa ng rounding up?',
+                'answer' => 'Itinataas ang bawat bahagi sa susunod na buong halaga, at idinadagdag sa tip ang sobra.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Bill',
+            'tip_percent' => 'Tip',
+            'people' => 'Bilang ng tao',
+        ],
+        'labels' => [
+            'per_person' => 'Babayaran ng bawat tao',
+            'tip' => 'Tip',
+            'bill' => 'Bill',
+            'total' => 'Kabuuan kasama ang tip',
+            'people' => 'Bilang ng tao',
+            'tip_per_person' => 'Tip bawat tao',
+            'bill_required' => 'Ilagay ang halaga ng bill',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'GPA Calculator',
+        'title' => 'GPA Calculator - Grade Point Average ayon sa Credits',
+        'description' => 'Kalkulahin ang iyong grade point average mula sa letter grades sa 4.0 na scale, o ang weighted average ng mga numerong grado sa kahit anong scale.',
+        'faq' => [
+            [
+                'question' => 'Paano kinakalkula ang GPA?',
+                'answer' => 'I-multiply ang puntos ng bawat grado sa credits ng kurso, idagdag ang mga resulta at hatiin sa kabuuang credits.',
+            ],
+            [
+                'question' => 'Ilang puntos ang halaga ng bawat letra?',
+                'answer' => 'Ang A ay 4, B ay 3, C ay 2, D ay 1 at F ay 0. Ang plus ay nagdaragdag ng 0.3 at ang minus ay nagbabawas ng 0.3, pero ang A+ ay itinuturing ding 4.',
+            ],
+            [
+                'question' => 'Magagamit ko ba ito para sa mga grado na sa 10, 20 o 100?',
+                'answer' => 'Oo. Piliin ang numerong grado at ilagay ang bawat grado sa parehong scale. Ang resulta ay nasa scale ding iyon.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Kurso',
+            'credits' => 'Credits',
+            'grade' => 'Grado',
+            'add' => 'Magdagdag ng kurso',
+            'remove' => 'Alisin ang kurso',
+            'gpa' => 'GPA',
+            'average' => 'Average',
+            'total_credits' => 'Kabuuang credits',
+            'empty' => 'Pumili ng grado para sa kahit isang kurso.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Online Timer',
+        'title' => 'Online Timer, Stopwatch at Pomodoro - Libre na may Tunog',
+        'description' => 'Isang countdown timer na may tunog, stopwatch na may lap times at Pomodoro timer para sa nakatutok na trabaho, lahat sa isang page.',
+        'faq' => [
+            [
+                'question' => 'Patuloy bang tumatakbo ang timer sa ibang tab?',
+                'answer' => 'Oo. Patuloy itong nagbibilang at tumutunog pa rin habang gumagamit ka ng ibang tab, at makikita ang natitirang oras sa pamagat ng tab. Huwag isara ang tab o hayaang mag-sleep ang computer.',
+            ],
+            [
+                'question' => 'Bakit wala akong naririnig na tunog?',
+                'answer' => 'Tiyaking naka-on ang Sound, hindi naka-mute ang tab at malakas ang volume. Sa telepono, patayin din ang silent mode.',
+            ],
+            [
+                'question' => 'Ano ang Pomodoro technique?',
+                'answer' => 'Magtatrabaho ka nang 25 minuto, saka magpapahinga nang 5. Pagkatapos ng apat na session, magpapahinga ka nang mas mahaba, 15 minuto.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Oras',
+            'minutes' => 'Minuto',
+            'seconds' => 'Segundo',
+            'minutes_short' => 'min',
+            'start' => 'Simulan',
+            'pause' => 'I-pause',
+            'lap' => 'Lap',
+            'skip' => 'Laktawan',
+            'finished' => 'Tapos na ang oras!',
+            'focus' => 'Focus',
+            'short_break' => 'Maikling pahinga',
+            'long_break' => 'Mahabang pahinga',
+            'sessions' => 'Natapos na session',
+            'lap_time' => 'Oras ng lap',
+            'total_time' => 'Kabuuang oras',
+        ],
+    ],
 ];

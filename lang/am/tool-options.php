@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'ምድቦች',
 
+    'encode_all' => 'ዘዬዎችን (accents) እና ምልክቶችንም ኮድ አድርግ',
+
+    'remove_empty' => 'ባዶ መስመሮችን አስወግድ',
+
+    'sort_order' => 'ቅደም ተከተል',
+
+    'number_sort' => 'ቁጥሮችን በዋጋቸው ደርድር',
+
+    'site_name' => 'የጣቢያ ስም',
+
+    'remove_winner' => 'ከእያንዳንዱ ዙር በኋላ አሸናፊውን አስወግድ',
+
+    'from_zone' => 'ከሰዓት ሰቅ',
+
+    'to_zone' => 'ወደ ሰዓት ሰቅ',
+
+    'wage_region' => 'የዝቅተኛ ደመወዝ ክልል',
+
+    'round_up' => 'እያንዳንዱን ድርሻ ወደ ላይ አጠጋጋ',
+
+    'grade_type' => 'ውጤቶች',
+
+    'sound' => 'ድምፅ',
+
     'choices' => [
         'ai' => 'AI (ፎቶዎች)',
         'solid' => 'አንድ ወጥ ጀርባ (ሎጎዎች)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'አንቀጾች',
         'sentences' => 'ዓረፍተ ነገሮች',
         'words' => 'ቃላት',
+        'a_to_z' => 'ከ A እስከ Z',
+        'z_to_a' => 'ከ Z እስከ A',
+        'shortest' => 'አጭሩ መጀመሪያ',
+        'longest' => 'ረጅሙ መጀመሪያ',
+        'shuffle' => 'ቀላቅል',
+        'my_time_zone' => 'የእኔ ሰዓት ሰቅ',
+        'add_vat' => 'በዋጋ ላይ ቫት ጨምር',
+        'remove_vat' => 'ከዋጋ ቫት አስወግድ',
+        'gross_to_net' => 'ጠቅላላ → የተጣራ',
+        'net_to_gross' => 'የተጣራ → ጠቅላላ',
+        'region_1' => 'ክልል I (ለምሳሌ መካከለኛው ሃኖይ፣ ሆ ቺ ሚን ከተማ)',
+        'region_2' => 'ክልል II',
+        'region_3' => 'ክልል III',
+        'region_4' => 'ክልል IV',
+        'letter_grades' => 'ፊደላት (4.0 ስኬል)',
+        'number_grades' => 'ቁጥሮች (ማንኛውም ስኬል)',
+        'countdown' => 'ቆጠራ ወደ ኋላ',
+        'stopwatch' => 'ስቶፕ ዋች',
+        'pomodoro' => 'ፖሞዶሮ',
     ],
 ];

@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Kalkulator harian',
-        'description' => 'Kira peratusan, diskaun, umur tepat dan indeks jisim badan (BMI).',
+        'name' => 'Alat harian',
+        'description' => 'Kira peratusan, umur, BMI, gred dan tip, serta catat masa apa sahaja dengan kiraan detik atau jam randik.',
     ],
 ];

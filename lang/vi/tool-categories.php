@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Máy tính tiện ích hằng ngày',
-        'description' => 'Tính phần trăm, giảm giá, tuổi chính xác và chỉ số khối cơ thể (BMI).',
+        'name' => 'Công cụ tiện ích hằng ngày',
+        'description' => 'Tính phần trăm, tuổi, BMI, điểm số và tiền tip, đồng thời bấm giờ mọi thứ bằng đồng hồ đếm ngược hoặc đồng hồ bấm giờ.',
     ],
 ];

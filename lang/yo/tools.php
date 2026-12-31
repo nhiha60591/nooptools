@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Àpẹẹrẹ yìí gba àkókò jù. Ṣe é ní ṣókí, fún àpẹẹrẹ nípa yíyọ àwọn ìtúnṣe tí ó wà nínú ara wọn kúrò.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Olùdínkù HTML, CSS & JavaScript',
+        'title' => 'Olùdínkù HTML, CSS & JS - Dín Koodu Kù Lórí Ayélujára',
+        'description' => 'Yọ àwọn àkíyèsí àti àlàfo tó pọ̀ jù kúrò nínú HTML, CSS tàbí JavaScript kí àwọn ojú-ewé lè yára ṣí. A ń ṣe koodu náà nínú aṣàwákiri rẹ.',
+        'faq' => [
+            [
+                'question' => 'Ṣé dídín koodu kù máa ń yí bí koodu mi ṣe ń ṣiṣẹ́ padà?',
+                'answer' => 'Rárá. Irinṣẹ́ yìí kàn ń yọ àwọn àkíyèsí àti àlàfo tí àwọn aṣàwákiri kì í náání kúrò ni. Kì í yí orúkọ àwọn àyípadà padà tàbí kó tún koodu rẹ kọ.',
+            ],
+            [
+                'question' => 'Ṣé mo lè yí koodu tí a ti dín kù padà sí koodu tó rọrùn láti kà?',
+                'answer' => 'Bẹ́ẹ̀ ni, lo Code Beautifier láti tún fi àwọn ìlà tuntun àti ìfàsẹ́yìn kún un. Àwọn àkíyèsí ti lọ fún dáadáa, nítorí náà pa fáìlì àtilẹ̀wá rẹ mọ́.',
+            ],
+            [
+                'question' => 'Kí ló dé tí èsì JavaScript fi tóbi ju ti àwọn olùdínkù mìíràn lọ?',
+                'answer' => 'Àwọn irinṣẹ́ ìkọ́lé bíi Terser tún máa ń dín orúkọ àwọn àyípadà kù, wọ́n sì ń tún àwọn ọ̀rọ̀ kọ. Ìyẹn ń fi àyè pamọ́ jù, ṣùgbọ́n ó lè ba koodu tó gbẹ́kẹ̀lé orúkọ jẹ́.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'JavaScript yìí ní àṣìṣe ìlànà ìkọ',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Olùṣàtúnṣe YAML',
+        'title' => 'Olùṣàtúnṣe & Olùfìdí YAML Múlẹ̀ - Ṣe Ìfàsẹ́yìn Ní Ayélujára',
+        'description' => 'Ṣe YAML ní ìfàsẹ́yìn tó dọ́gba, ṣàyẹ̀wò rẹ̀ fún àṣìṣe, kí o sì tọ́ àwọn kọ́kọ́rọ́ rẹ̀ lẹ́sẹẹsẹ. Àwọn àkíyèsí, àwọn àmì ìfòyemọ̀ àti àwọn nọ́mbà wà bí o ṣe kọ wọ́n.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a máa pa àwọn àkíyèsí mi mọ́?',
+                'answer' => 'Bẹ́ẹ̀ ni. Àwọn àkíyèsí máa ń dúró sí ẹ̀gbẹ́ kọ́kọ́rọ́ tàbí iye tí wọ́n jẹ mọ́. A máa yọ àwọn ìlà òfo kúrò.',
+            ],
+            [
+                'question' => 'Ṣé ṣíṣe àtúnṣe máa ń yí àwọn iye mi padà?',
+                'answer' => 'Rárá. Àwọn iye bíi 1.10, yes àti 0o14 ni a máa kọ padà gẹ́gẹ́ bí o ṣe tẹ̀ wọ́n, ọ̀rọ̀ tó wà nínú àmì ìfòyemọ̀ sì máa wà bẹ́ẹ̀.',
+            ],
+            [
+                'question' => 'Kí ló dé tí YAML kò fi gba tab?',
+                'answer' => 'Ìlànà YAML gba àlàfo nìkan láyè fún ìfàsẹ́yìn. Fi àlàfo rọ́pò tab kọ̀ọ̀kan, lẹ́yìn náà tún ṣe àtúnṣe.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML tí kò tọ́',
+            'comments_removed' => 'A kò lè pa àwọn àkíyèsí mọ́ nínú fáìlì yìí',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Olùṣàlàyé Cron Expression',
+        'title' => 'Olùṣàlàyé Cron Expression - Ìtumọ̀ & Àkókò Ìṣiṣẹ́ Tó Kàn',
+        'description' => 'Lẹ̀ àkókò cron kan mọ́ ibí láti rí ohun tí ààyè kọ̀ọ̀kan túmọ̀ sí àti àwọn àkókò tó kàn tí yóò ṣiṣẹ́ ní agbègbè àkókò rẹ.',
+        'faq' => [
+            [
+                'question' => 'Kí ni ààyè márùn-ún náà túmọ̀ sí?',
+                'answer' => 'Láti òsì sí ọ̀tún: ìṣẹ́jú, wákàtí, ọjọ́ oṣù, oṣù àti ọjọ́ ọ̀sẹ̀. Àmì ìràwọ̀ túmọ̀ sí gbogbo iye.',
+            ],
+            [
+                'question' => 'Kí ni */15 túmọ̀ sí?',
+                'answer' => 'Ní gbogbo ẹyọ 15, bẹ̀rẹ̀ láti iye tó kéré jù. Nínú ààyè ìṣẹ́jú, ó túmọ̀ sí ní ìṣẹ́jú 0, 15, 30 àti 45 lẹ́yìn wákàtí.',
+            ],
+            [
+                'question' => 'Kí ló dé tí iṣẹ́ mi fi ń ṣiṣẹ́ ní àwọn ọjọ́ tí n kò retí?',
+                'answer' => 'Tí o bá ṣètò ọjọ́ oṣù àti ọjọ́ ọ̀sẹ̀ méjèèjì, cron á ṣiṣẹ́ nígbà tí ọ̀kan nínú wọn bá bá a mu, kì í ṣe nígbà tí méjèèjì bá mu nìkan.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Ìṣẹ́jú',
+            'hour' => 'Wákàtí',
+            'day' => 'Ọjọ́ oṣù',
+            'month' => 'Oṣù',
+            'weekday' => 'Ọjọ́ ọ̀sẹ̀',
+            'every_minute' => 'ní ìṣẹ́jú kọ̀ọ̀kan',
+            'every_hour' => 'ní wákàtí kọ̀ọ̀kan',
+            'every_day' => 'lójoojúmọ́',
+            'every_month' => 'ní oṣù kọ̀ọ̀kan',
+            'every_weekday' => 'ní ọjọ́ ọ̀sẹ̀ kọ̀ọ̀kan',
+            'either_day' => 'Ó máa ṣiṣẹ́ nígbà tí ọjọ́ oṣù tàbí ọjọ́ ọ̀sẹ̀ bá báramu.',
+            'next_runs' => 'Àwọn ìṣiṣẹ́ tó kàn',
+            'never' => 'Àkókò yìí kì í ṣiṣẹ́ láéláé, nítorí ọjọ́ náà kò sí.',
+            'five_fields' => 'Àkókò cron nílò àwọn pápá 5: ":line"',
+            'seconds_field' => 'Èyí dàbí àkókò tí ó ní pápá ìṣẹ́jú-àáyá. Yọ pápá àkọ́kọ́ kúrò kí o sì lo àwọn pápá 5: ":line"',
+            'invalid_field' => '„:field": ":value" kò tọ́',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Olùfi-koodu àti Olùtú-koodu HTML Entity',
+        'title' => 'Olùfi-koodu àti Olùtú-koodu HTML Entity - Ṣe HTML Escape lórí Ayélujára',
+        'description' => 'Yí àwọn àmì bíi <, > àti & padà sí HTML entities kí wọ́n lè hàn bí ọ̀rọ̀, tàbí yí entities padà sí àwọn àmì déédé.',
+        'faq' => [
+            [
+                'question' => 'Ìgbà wo ni mo nílò láti fi koodu sí HTML?',
+                'answer' => 'Nígbà tí o bá fẹ́ kí ojú-ìwé fi koodu tàbí àwọn àmì pàtàkì hàn bí ọ̀rọ̀. Láìsí ìfi-koodu, aṣàwákiri á kà <b> bí tag dípò kí ó fi hàn.',
+            ],
+            [
+                'question' => 'Àwọn àmì wo ni a máa ń fi koodu sí nígbà gbogbo?',
+                'answer' => 'Àwọn márùn-ún tí wọ́n ní ìtumọ̀ nínú HTML: &, <, >, " àti \'. Tan àṣàyàn náà láti fi koodu sí àwọn àmì ohùn, àwọn àmì àti emoji pẹ̀lú.',
+            ],
+            [
+                'question' => 'Ṣé ìfi-koodu máa ń mú ohun tí olùlò bá kọ ní ààbò?',
+                'answer' => 'Ó ní ààbò fún ọ̀rọ̀ láàrín àwọn tag àti nínú àwọn attribute tí a fi àmì ọ̀rọ̀ sí. Kò tó nínú àwọn script, style tàbí ọ̀nà-àsopọ̀, nítorí náà lo escaping tí framework rẹ ní níbẹ̀.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Yọ Àwọn Ìlà Tí Ó Ṣe Déédé Kúrò',
+        'title' => 'Yọ Àwọn Ìlà Tí Ó Ṣe Déédé Kúrò lórí Ayélujára - Fọ Àtòjọ Mọ́',
+        'description' => 'Pa àwọn ìlà tí ó tún ara wọn ṣe nínú àtòjọ rẹ́ kí o sì pa èyí àkọ́kọ́ mọ́, ní ìtòlẹ́sẹẹsẹ àtẹ̀yìnwá. Ó wúlò fún imeeli, àwọn koko-ọ̀rọ̀ àti àwọn log.',
+        'faq' => [
+            [
+                'question' => 'Ẹ̀dà ìlà wo ni a máa ń pamọ́?',
+                'answer' => 'Èyí àkọ́kọ́. Àwọn ìlà yòókù wà ní ìtòlẹ́sẹẹsẹ kan náà.',
+            ],
+            [
+                'question' => 'Kí ló dé tí a fi pa ìlà méjì tí wọ́n jọra mọ́?',
+                'answer' => 'Wọ́n lè yàtọ̀ ní àwọn lẹ́tà ńlá tàbí àwọn àyè òfo. Tan Ignore case àti Trim lines láti kà wọ́n sí ọ̀kan náà.',
+            ],
+            [
+                'question' => 'Ǹjẹ́ ìdíwọ̀n ìtóbi wà?',
+                'answer' => 'Kò sí ìdíwọ̀n kan pàtó. Àwọn àtòjọ tó ní ọ̀kẹ́ ìlà púpọ̀ ń ṣiṣẹ́ lórí ọ̀pọ̀ kọ̀ǹpútà, nítorí pé gbogbo rẹ̀ ń ṣiṣẹ́ nínú aṣàwákiri rẹ.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Tò Àwọn Ìlà',
+        'title' => 'Tò Àwọn Ìlà ní Ìtòlẹ́sẹẹsẹ Álífábẹ́ẹ̀tì lórí Ayélujára - A sí Z, Gígùn, Aláìtò',
+        'description' => 'Tò àtòjọ ní ìtòlẹ́sẹẹsẹ álífábẹ́ẹ̀tì, yí i padà sẹ́yìn, tò ó ní ìbámu pẹ̀lú gígùn ìlà tàbí dà á rú láìtò.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń tò àwọn nọ́ńbà?',
+                'answer' => 'Pẹ̀lú Sort numbers by value tí a tan, "item 2" máa wà ṣáájú "item 10". Pa á láti fi ìdá-nọ́ńbà wé ara wọn ọ̀kọ̀ọ̀kan.',
+            ],
+            [
+                'question' => 'Báwo ni a ṣe ń tò àwọn lẹ́tà tó ní àmì ohùn?',
+                'answer' => 'Ní ìbámu pẹ̀lú álífábẹ́ẹ̀tì èdè tí o fi ń wo ojú-òpó yìí, nítorí náà àwọn lẹ́tà bíi é tàbí ñ máa wà níbi tí òǹkàwé abínibí ń retí.',
+            ],
+            [
+                'question' => 'Ṣé mo lè da àtòjọ rú ju ẹ̀ẹ̀kan lọ?',
+                'answer' => 'Bẹ́ẹ̀ni. Yan ìtòlẹ́sẹẹsẹ mìíràn lẹ́yìn náà Shuffle lẹ́ẹ̀kan sí i, tàbí ṣe àtúnṣe ọ̀rọ̀ náà, láti rí ìtòlẹ́sẹẹsẹ aláìtò tuntun.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Olùṣẹ̀dá Ọ̀rọ̀ Oníṣọ̀ọ̀ṣọ́',
+        'title' => 'Olùṣẹ̀dá Ọ̀rọ̀ Oníṣọ̀ọ̀ṣọ́ - Daakọ àti Lẹ̀ Àwọn Fọ́ǹtì',
+        'description' => 'Yí ọ̀rọ̀ lásán padà sí bold, italic, script, gothic àti àwọn àwòrán mìíràn láti daakọ sínú bio ìkànnì àjọlò, àwọn àtẹ̀jáde àti ìwírí.',
+        'faq' => [
+            [
+                'question' => 'Ṣé fọ́ǹtì gidi ni àwọn wọ̀nyí?',
+                'answer' => 'Rárá. Àwọn àmì Unicode pàtàkì ni wọ́n tí ó dàbí lẹ́tà oníṣọ̀ọ̀ṣọ́, nítorí náà wọ́n máa ń ṣe àwòrán kan náà níbikíbi tí o bá lẹ̀ wọ́n sí.',
+            ],
+            [
+                'question' => 'Kí ló dé tí mo fi ń rí àwọn àpótí òfo?',
+                'answer' => 'Ẹ̀rọ tàbí app náà kò ní fọ́ǹtì tó ní àwọn àmì wọ̀nyẹn. Gbìyànjú àwòrán mìíràn, nítorí bold àti italic ń ṣiṣẹ́ ní ọ̀pọ̀ ibi.',
+            ],
+            [
+                'question' => 'Ṣé àwọn àbùkù kankan wà?',
+                'answer' => 'Àwọn akàwé ojú-ìwé (screen reader) lè fo àwọn lẹ́tà wọ̀nyí tàbí kí wọ́n kà wọ́n ní ọ̀kọ̀ọ̀kan, àti pé ìwádìí kì í rí wọn nígbà gbogbo. Lò wọ́n fún ọ̀ṣọ́, kì í ṣe fún àlàyé pàtàkì.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Dídúró',
+            'italic' => 'Tẹ̀',
+            'bold_italic' => 'Dídúró àti tẹ̀',
+            'sans_bold' => 'Dídúró òde òní',
+            'sans_italic' => 'Tẹ̀ òde òní',
+            'script' => 'Ọwọ́ kíkọ',
+            'bold_script' => 'Ọwọ́ kíkọ dídúró',
+            'gothic' => 'Gọ́tíìkì',
+            'double_struck' => 'Ìlà méjì',
+            'monospace' => 'Ẹ̀rọ àtẹ̀jáde',
+            'circled' => 'Àwọn àyíká',
+            'squared' => 'Àwọn onígun mẹ́rin',
+            'wide' => 'Fífẹ̀',
+            'strikethrough' => 'Ìlà àárín ọ̀rọ̀',
+            'underline' => 'Ìlà ìsàlẹ̀',
+            'upside_down' => 'Ní àpọ̀ sódò',
+            'copy' => 'Ṣe ẹ̀dà',
+            'copied' => 'A ti ṣe ẹ̀dà!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Olùṣẹ̀dá Favicon',
+        'title' => 'Olùṣẹ̀dá Favicon - Ṣe favicon.ico àti àwọn àmì ohun-èlò láti inú àwòrán',
+        'description' => 'Sọ àmì ilé-iṣẹ́ tàbí fọ́tò di favicon.ico àti gbogbo ìwọ̀n àmì tí ojú-òpó wẹ́ẹ̀bù nílò, pẹ̀lú HTML láti fi wọ́n kún.',
+        'faq' => [
+            [
+                'question' => 'Kí ló wà nínú ohun tí a gbà jáde?',
+                'answer' => 'ZIP kan tó ní favicon.ico (16, 32 àti 48 pixel), àwọn àmì PNG láti 16 dé 512 pixel, àmì Apple touch, web manifest àti kóòdù HTML.',
+            ],
+            [
+                'question' => 'Àwòrán wo ni kí n bẹ̀rẹ̀ pẹ̀lú?',
+                'answer' => 'Àwòrán onígun mẹ́rin tó dọ́gba tí kò dín ní 512 × 512 pixel pẹ̀lú ìrísí tó rọrùn. Àwọn ohun kéékèèké àti ọ̀rọ̀ gígùn máa ń pòórá ní 16 pixel.',
+            ],
+            [
+                'question' => 'Kí ló dé tí favicon àtijọ́ mi fi ń hàn síbẹ̀?',
+                'answer' => 'Àwọn aṣàwárí máa ń tọ́jú favicon fún ìgbà pípẹ́. Ṣí ojú-ìwé náà nínú fèrèsé àdáni tàbí pa cache rẹ́ láti rí tuntun.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'A kò lè ka fáìlì yìí gẹ́gẹ́ bí àwòrán',
+            'small_image' => 'Àwòrán yìí jẹ́ :size pixel péré. Àwọn àmì tó tóbi lè dà bí ẹni pé wọ́n ṣókùnkùn, nítorí náà lo 512 × 512 tó bá ṣeé ṣe.',
+            'html_heading' => 'Fi èyí kún inú <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Olùyí Kẹ̀kẹ́',
+        'title' => 'Olùyí Kẹ̀kẹ́ - Yí kẹ̀kẹ́ láti yan orúkọ lásán',
+        'description' => 'Fi àwọn orúkọ tàbí àṣàyàn kún un, yí kẹ̀kẹ́ náà kí ó yan ọ̀kan lásán. Fún ẹ̀bùn pínpín, yàrá ẹ̀kọ́, eré àti ìpinnu.',
+        'faq' => [
+            [
+                'question' => 'Ṣé kẹ̀kẹ́ náà tọ́?',
+                'answer' => 'Bẹ́ẹ̀ ni. Gbogbo àkọsílẹ̀ ní àǹfààní kan náà ní ìyíká kọ̀ọ̀kan. Olùdá nǹkan láìròtẹ́lẹ̀ aláìléwu aṣàwárí rẹ ló máa yan olùborí kí kẹ̀kẹ́ náà tó bẹ̀rẹ̀ sí yí.',
+            ],
+            [
+                'question' => 'Ṣé mo lè fún àkọsílẹ̀ kan ní àǹfààní tó ga jù?',
+                'answer' => 'Bẹ́ẹ̀ ni. Fi kún un ní ju ìlà kan lọ, ìlà kọ̀ọ̀kan yóò sì ní ègé tirẹ̀.',
+            ],
+            [
+                'question' => 'Báwo ni mo ṣe lè yan olùborí púpọ̀ tí wọ́n yàtọ̀ síra?',
+                'answer' => 'Mú "Yọ olùborí kúrò lẹ́yìn ìyípo kọ̀ọ̀kan" ṣiṣẹ́, kí ẹnikẹ́ni má bàa borí lẹ́ẹ̀mejì.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Àṣàyàn :number',
+            'entries' => 'Àwọn àkọsílẹ̀ (ọ̀kan ní ìlà kọ̀ọ̀kan)',
+            'spin' => 'Yí',
+            'winner' => 'Olùborí ni',
+            'history' => 'Àwọn àbájáde tẹ́lẹ̀',
+            'need_two' => 'Fi àkọsílẹ̀ méjì kún un ó kéré jù kí o tó yí.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Olùyípadà Àkókò Agbègbè',
+        'title' => 'Olùyípadà Àkókò Agbègbè - Fi Àkókò Káàkiri Àgbáyé Wéra',
+        'description' => 'Yí ọjọ́ àti àkókò padà sí agbègbè àkókò mìíràn kí o sì wo àkókò ní àwọn ìlú ńlá. A ti fi àkókò ìfipamọ́ ìmọ́lẹ̀ ọ̀sán kún un.',
+        'faq' => [
+            [
+                'question' => 'Ṣé a ṣe àkíyèsí àkókò ìfipamọ́ ìmọ́lẹ̀ ọ̀sán?',
+                'answer' => 'Bẹ́ẹ̀ ni. Olùyípadà náà ń lo àwọn òfin tó wà ní ìlú kọ̀ọ̀kan ní ọjọ́ tí o yàn, kì í ṣe ti òní.',
+            ],
+            [
+                'question' => 'Kí ni UTC?',
+                'answer' => 'Coordinated Universal Time, ìlànà tí a fi ń wọn gbogbo agbègbè àkókò. UTC+7 jẹ́ wákàtí 7 ṣáájú rẹ̀.',
+            ],
+            [
+                'question' => 'Ìlú mi kò sí nínú àtòjọ náà. Kí ni kí n yàn?',
+                'answer' => 'Yan ìlú kan tó wà ní agbègbè àkókò kan náà. Fún ọ̀pọ̀lọpọ̀ orílẹ̀-èdè, olú-ìlú tàbí ìlú tó tóbi jù jẹ́ àṣàyàn tó dára.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Ọjọ́',
+            'time' => 'Àkókò',
+        ],
+        'labels' => [
+            'difference' => 'Ìyàtọ̀ àkókò',
+            'ahead' => 'Àkókò :city ti lọ síwájú ní wákàtí :hours',
+            'behind' => 'Àkókò :city ti kéré sí i ní wákàtí :hours',
+            'same_time' => 'Àkókò kan náà',
+            'skipped' => 'Aago máa ń lọ síwájú ní àkókò yìí, nítorí náà àkókò yìí kò sí ní agbègbè àkókò àkọ́kọ́. A lo àkókò tó tẹ̀lé e tó wúlò.',
+            'date_required' => 'Tẹ ọjọ́ àti àkókò sii',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Olùṣírò VAT',
+        'title' => 'Olùṣírò VAT - Fi VAT & GST kún un tàbí yọ ọ́ kúrò',
+        'description' => 'Fi VAT kún owó, tàbí wá owó àìsí owó-orí àti owó-orí nínú owó tó ti ní in tẹ́lẹ̀. Ó ṣiṣẹ́ pẹ̀lú ìpín èyíkéyìí, pẹ̀lú GST àti owó-orí títà.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni mo ṣe lè yọ VAT kúrò nínú owó?',
+                'answer' => 'Pín owó náà pẹ̀lú 1 àti ìpín náà. Pẹ̀lú VAT 20%, 120 ÷ 1.20 = 100, nítorí náà VAT jẹ́ 20.',
+            ],
+            [
+                'question' => 'Kí ló dé tí n kò fi lè yọ 20% kúrò nínú àpapọ̀ kàn?',
+                'answer' => 'Nítorí VAT jẹ́ 20% owó àìsí owó-orí, kì í ṣe ti àpapọ̀. 20% ti 120 jẹ́ 24, ṣùgbọ́n VAT tó wà nínú rẹ̀ jẹ́ 20 péré.',
+            ],
+            [
+                'question' => 'Ìpín wo ni kí n lò?',
+                'answer' => 'Ìpín yàtọ̀ gẹ́gẹ́ bí orílẹ̀-èdè àti ọjà. Ṣàyẹ̀wò ìpín tó wà lọ́wọ́lọ́wọ́ lọ́dọ̀ àwọn aláṣẹ owó-orí rẹ.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Owó',
+            'vat_rate' => 'Ìpín VAT',
+        ],
+        'labels' => [
+            'net' => 'Owó láìsí VAT',
+            'vat' => 'VAT',
+            'gross' => 'Owó pẹ̀lú VAT',
+            'price_required' => 'Tẹ owó sii',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Olùṣírò Owó Oṣù Vietnam',
+        'title' => 'Ẹ̀rọ Ìṣirò Owó Oṣù Gross sí Net ti Vietnam 2027',
+        'description' => 'Yí owó oṣù ọmọ Vietnam padà láti gross sí net tàbí net sí gross, pẹ̀lú ìwọ̀n owó ìdánilójú (insurance) ti 2027, ìdínkù ẹbí àti owó-orí owó oṣù ẹni.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣírò owó oṣù net ní Vietnam?',
+                'answer' => 'Owó oṣù net ni owó oṣù gross dín owó ìdánilójú àìgbọdọ̀máṣe (10.5%) àti owó-orí owó oṣù ẹni. A ń gba owó-orí lórí ohun tó kù lẹ́yìn ìdánilójú àti ìdínkù ẹbí.',
+            ],
+            [
+                'question' => 'Kí ni àwọn ìdínkù ẹbí?',
+                'answer' => 'Mílíọ̀nù 15.5 VND lóṣooṣù fún ara rẹ àti mílíọ̀nù 6.2 VND fún olúkúlùkù ẹni tó gbẹ́kẹ̀lé ọ tí a forúkọ sílẹ̀.',
+            ],
+            [
+                'question' => 'Kí ni owó oṣù ìdánilójú (insurance salary)?',
+                'answer' => 'Owó oṣù tí ilé-iṣẹ́ rẹ kéde fún ìdánilójú ìjọba (social insurance). Tó bá kéré ju owó oṣù gross rẹ lọ, kọ ọ́ sí i. Fi 0 sílẹ̀ láti lo gbogbo owó oṣù.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Owó oṣù oṣooṣù (VND)',
+            'dependents' => 'Iye àwọn tó gbẹ́kẹ̀lé ọ',
+            'insurance_salary' => 'Owó oṣù ìdánilójú (VND, 0 = gbogbo owó oṣù)',
+        ],
+        'labels' => [
+            'gross' => 'Owó oṣù gross',
+            'net' => 'Owó oṣù net',
+            'insurance' => 'Ìdánilójú (Insurance)',
+            'social' => 'Ìdánilójú ìjọba (Social insurance)',
+            'health' => 'Ìdánilójú ìlera (Health insurance)',
+            'unemployment' => 'Ìdánilójú àìríṣẹ́ (Unemployment insurance)',
+            'income' => 'Owó tí ń wọlé kí a tó yọ owó-orí',
+            'personal_deduction' => 'Ìdínkù ti ara ẹni',
+            'dependents_deduction' => 'Ìdínkù fún àwọn tó gbẹ́kẹ̀lé ọ',
+            'taxable' => 'Owó tí a lè san owó-orí lé lórí',
+            'tax' => 'Owó-orí owó oṣù ẹni',
+            'note' => 'Àròpọ̀ fún àwọn olùgbé tó ń san owó-orí tí wọ́n ní àdéhùn iṣẹ́ oṣù mẹ́ta tàbí jù bẹ́ẹ̀ lọ, ní lílo àwọn òfin tó bẹ̀rẹ̀ láti 1 January 2027. A kò fi àwọn owó ìrànwọ́ tí kò ní owó-orí kún un.',
+            'salary_required' => 'Tẹ owó oṣù sí i',
+            'salary_too_high' => 'Owó oṣù yìí ga jù láti ṣírò',
+            'insurance_too_high' => 'Owó oṣù ìdánilójú ga jù fún owó oṣù yìí',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò Tip',
+        'title' => 'Ẹ̀rọ Ìṣirò Tip - Pín Owó Oúnjẹ pẹ̀lú Tip',
+        'description' => 'Ṣírò tip lórí owó oúnjẹ àti iye tí ẹnìkọ̀ọ̀kan yóò san nígbà tí ẹ bá pín in.',
+        'faq' => [
+            [
+                'question' => 'Tip mélòó ni ó yẹ kí n fi?',
+                'answer' => 'Ó dá lórí orílẹ̀-èdè. Ní United States, 15% sí 20% ló wọ́pọ̀ ní ilé oúnjẹ, nígbà tí ní ọ̀pọ̀ orílẹ̀-èdè mìíràn, owó iṣẹ́ ìsìn ti wà nínú rẹ̀ tàbí owó díẹ̀ ti tó.',
+            ],
+            [
+                'question' => 'Ṣé kí n fi tip sórí owó ṣáájú owó-orí tàbí lẹ́yìn rẹ̀?',
+                'answer' => 'Èyíkéyìí dára. Owó ṣáájú owó-orí ni àṣà àtijọ́, ó sì ń fún ni ní tip tó kéré díẹ̀.',
+            ],
+            [
+                'question' => 'Kí ni yíyí sókè (rounding up) ń ṣe?',
+                'answer' => 'Ìpín ẹnìkọ̀ọ̀kan á lọ sókè sí iye odidi tó kàn, a ó sì fi àfikún náà kún tip.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Owó oúnjẹ',
+            'tip_percent' => 'Tip',
+            'people' => 'Iye ènìyàn',
+        ],
+        'labels' => [
+            'per_person' => 'Ẹnìkọ̀ọ̀kan á san',
+            'tip' => 'Tip',
+            'bill' => 'Owó ìdíyelé',
+            'total' => 'Àpapọ̀ pẹ̀lú ẹ̀bùn owó',
+            'people' => 'Àwọn èèyàn',
+            'tip_per_person' => 'Ẹ̀bùn owó fún ẹnìkọ̀ọ̀kan',
+            'bill_required' => 'Tẹ iye owó ìdíyelé sí i',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Ẹ̀rọ Ìṣirò GPA',
+        'title' => 'Ẹ̀rọ Ìṣirò GPA - Ìpíndọ́gba Máàkì Nípasẹ̀ Kírẹ́díìtì',
+        'description' => 'Ṣe ìṣirò ìpíndọ́gba máàkì rẹ láti inú àwọn lẹ́tà máàkì lórí ìwọ̀n 4.0, tàbí ìpíndọ́gba oníwọ̀n àwọn máàkì oní-nọ́ńbà lórí ìwọ̀n èyíkéyìí.',
+        'faq' => [
+            [
+                'question' => 'Báwo ni a ṣe ń ṣe ìṣirò GPA?',
+                'answer' => 'Ṣe ìsọdipúpọ̀ ojú-ìwé máàkì ẹyọ kọ̀ọ̀kan pẹ̀lú kírẹ́díìtì ìdánilẹ́kọ̀ọ́, ṣe àròpọ̀ àwọn èsì, lẹ́yìn náà pín wọn pẹ̀lú àpapọ̀ kírẹ́díìtì.',
+            ],
+            [
+                'question' => 'Ojú-ìwé mélòó ni lẹ́tà kọ̀ọ̀kan jẹ́ ní iye?',
+                'answer' => 'A jẹ́ 4, B jẹ́ 3, C jẹ́ 2, D jẹ́ 1, F sì jẹ́ 0. Àmì àfikún (+) ń fi 0.3 kún un, àmì àyọkúrò (-) sì ń yọ 0.3 kúrò, ṣùgbọ́n A+ náà ni a kà sí 4.',
+            ],
+            [
+                'question' => 'Ṣé mo lè lò ó fún máàkì tí ó jẹ́ lórí 10, 20 tàbí 100?',
+                'answer' => 'Bẹ́ẹ̀ ni. Yan máàkì oní-nọ́ńbà kí o sì tẹ gbogbo máàkì sórí ìwọ̀n kan náà. Èsì náà yóò wà lórí ìwọ̀n yẹn pẹ̀lú.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Ìdánilẹ́kọ̀ọ́',
+            'credits' => 'Kírẹ́díìtì',
+            'grade' => 'Máàkì',
+            'add' => 'Fi ìdánilẹ́kọ̀ọ́ kún un',
+            'remove' => 'Yọ ìdánilẹ́kọ̀ọ́ kúrò',
+            'gpa' => 'GPA',
+            'average' => 'Ìpíndọ́gba',
+            'total_credits' => 'Àpapọ̀ kírẹ́díìtì',
+            'empty' => 'Yan máàkì fún ó kéré tán ìdánilẹ́kọ̀ọ́ kan.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Aago Orí Ayélujára',
+        'title' => 'Aago Orí Ayélujára, Aago Ìṣiré àti Pomodoro - Ọ̀fẹ́ pẹ̀lú Ohùn',
+        'description' => 'Aago ìkà sẹ́yìn pẹ̀lú ohùn, aago ìṣiré pẹ̀lú àkókò ìyípo àti aago Pomodoro fún iṣẹ́ pẹ̀lú ìfọkànsí, gbogbo rẹ̀ lórí ojú-ìwé kan.',
+        'faq' => [
+            [
+                'question' => 'Ṣé aago náà ń tẹ̀síwájú láti ṣiṣẹ́ nínú táàbù mìíràn?',
+                'answer' => 'Bẹ́ẹ̀ ni. Ó ń kà lọ, ó sì ń dún nígbà tí o bá ń lo àwọn táàbù mìíràn, àkókò tí ó kù sì ń hàn nínú àkọlé táàbù. Má ṣe pa táàbù náà tàbí jẹ́ kí kọ̀ǹpútà sùn.',
+            ],
+            [
+                'question' => 'Kí ló dé tí n kò fi gbọ́ ohùn?',
+                'answer' => 'Ṣàyẹ̀wò pé Ohùn wà ní títàn, a kò pa táàbù náà lẹ́nu mọ́, àti pé ohùn ga. Lórí fóònù, pa ipò ìdákẹ́jẹ́ẹ́ pẹ̀lú.',
+            ],
+            [
+                'question' => 'Kí ni ọ̀nà Pomodoro?',
+                'answer' => 'O ń ṣiṣẹ́ fún ìṣẹ́jú 25, lẹ́yìn náà o sinmi fún 5. Lẹ́yìn ìgbà mẹ́rin, o máa sinmi pẹ́ fún ìṣẹ́jú 15.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Wákàtí',
+            'minutes' => 'Ìṣẹ́jú',
+            'seconds' => 'Ìṣẹ́jú-àyá',
+            'minutes_short' => 'ìṣẹ́jú',
+            'start' => 'Bẹ̀rẹ̀',
+            'pause' => 'Dúró',
+            'lap' => 'Ìyípo',
+            'skip' => 'Fò ó',
+            'finished' => 'Àkókò ti parí!',
+            'focus' => 'Ìfọkànsí',
+            'short_break' => 'Ìsinmi kúkúrú',
+            'long_break' => 'Ìsinmi gígùn',
+            'sessions' => 'Àwọn ìgbà tí a ti parí',
+            'lap_time' => 'Àkókò ìyípo',
+            'total_time' => 'Àpapọ̀ àkókò',
+        ],
+    ],
 ];

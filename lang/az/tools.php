@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Bu nümunə çox uzun çəkir. Onu sadələşdirin, məsələn, iç-içə təkrarları silin.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML, CSS və JavaScript Minifikatoru',
+        'title' => 'HTML, CSS və JS Minifikatoru - Kodu onlayn kiçildin',
+        'description' => 'HTML, CSS və ya JavaScript kodundan şərhləri və artıq boşluqları silin ki, səhifələr daha sürətli yüklənsin. Kod brauzerinizdə emal olunur.',
+        'faq' => [
+            [
+                'question' => 'Minifikasiya kodumun işləməsini dəyişirmi?',
+                'answer' => 'Xeyr. Bu alət yalnız brauzerlərin nəzərə almadığı şərhləri və boşluqları silir. Dəyişən adlarını dəyişmir və kodunuzu yenidən yazmır.',
+            ],
+            [
+                'question' => 'Minifikasiya olunmuş kodu yenidən oxunaqlı hala gətirmək olar?',
+                'answer' => 'Bəli, sətir keçidlərini və girintiləri yenidən əlavə etmək üçün Kod Gözəlləşdiricisindən istifadə edin. Şərhlər birdəfəlik silinir, ona görə orijinal faylı saxlayın.',
+            ],
+            [
+                'question' => 'JavaScript nəticəsi niyə digər minifikatorlardakından böyükdür?',
+                'answer' => 'Terser kimi build alətləri dəyişən adlarını da qısaldır və ifadələri yenidən yazır. Bu daha çox yer qazandırır, amma adlara əsaslanan kodu pozabilər.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Bu JavaScript kodunda sintaksis xətası var',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML Formatlayıcısı',
+        'title' => 'YAML Formatlayıcısı və Yoxlayıcısı - Girintiləri onlayn düzəldin',
+        'description' => 'YAML-ı vahid girintilərlə formatlayın, xətaları yoxlayın və açarlarını çeşidləyin. Şərhlər, dırnaqlar və rəqəmlər yazdığınız kimi qalır.',
+        'faq' => [
+            [
+                'question' => 'Şərhlərim saxlanılır?',
+                'answer' => 'Bəli. Şərhlər aid olduğu açarın və ya dəyərin yanında qalır. Boş sətirlər silinir.',
+            ],
+            [
+                'question' => 'Formatlama dəyərlərimi dəyişirmi?',
+                'answer' => 'Xeyr. 1.10, yes və 0o14 kimi dəyərlər olduğu kimi yazılır, dırnaqlı mətn isə dırnaqlı qalır.',
+            ],
+            [
+                'question' => 'YAML niyə tab qəbul etmir?',
+                'answer' => 'YAML standartı girinti üçün yalnız boşluğa icazə verir. Hər tabı boşluqlarla əvəz edin, sonra yenidən formatlayın.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Yanlış YAML',
+            'comments_removed' => 'Bu faylda şərhləri saxlamaq mümkün olmadı',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron ifadəsi izahedicisi',
+        'title' => 'Cron ifadəsi izahedicisi - Mənası və növbəti icra vaxtları',
+        'description' => 'Cron cədvəlini yapışdırın, hər sahənin nə demək olduğunu və saat qurşağınızda növbəti icra vaxtlarını görün.',
+        'faq' => [
+            [
+                'question' => 'Beş sahə nə deməkdir?',
+                'answer' => 'Soldan sağa: dəqiqə, saat, ayın günü, ay və həftənin günü. Ulduz işarəsi hər dəyər deməkdir.',
+            ],
+            [
+                'question' => '*/15 nə deməkdir?',
+                'answer' => 'Ən aşağı dəyərdən başlayaraq hər 15 vahiddən bir. Dəqiqə sahəsində bu, saatın 0, 15, 30 və 45-ci dəqiqələri deməkdir.',
+            ],
+            [
+                'question' => 'Tapşırığım niyə gözləmədiyim günlərdə işləyir?',
+                'answer' => 'Həm ayın gününü, həm də həftənin gününü təyin etsəniz, cron yalnız hər ikisi uyğun gələndə deyil, onlardan biri uyğun gələndə işləyir.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Dəqiqə',
+            'hour' => 'Saat',
+            'day' => 'Ayın günü',
+            'month' => 'Ay',
+            'weekday' => 'Həftənin günü',
+            'every_minute' => 'hər dəqiqə',
+            'every_hour' => 'hər saat',
+            'every_day' => 'hər gün',
+            'every_month' => 'hər ay',
+            'every_weekday' => 'həftənin hər günü',
+            'either_day' => 'Ayın günü və ya həftənin günü uyğun gələndə işləyir.',
+            'next_runs' => 'Növbəti icralar',
+            'never' => 'Bu cədvəl heç vaxt işləmir, çünki belə tarix mövcud deyil.',
+            'five_fields' => 'Cron cədvəli 5 sahədən ibarət olmalıdır: ":line"',
+            'seconds_field' => 'Bu, saniyə sahəsi olan cədvələ oxşayır. İlk sahəni silin və 5 sahədən istifadə edin: ":line"',
+            'invalid_field' => 'Sahə :field: ":value" yanlışdır',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML Entity Kodlayıcı və Dekoder',
+        'title' => 'HTML Entity Kodlayıcı və Dekoder - HTML-i onlayn escape edin',
+        'description' => '<, > və & kimi simvolları HTML entity-lərinə çevirin ki, mətn kimi göstərilsin, yaxud entity-ləri yenidən adi simvollara çevirin.',
+        'faq' => [
+            [
+                'question' => 'HTML-i nə vaxt kodlamaq lazımdır?',
+                'answer' => 'Səhifənin kodu və ya xüsusi simvolları mətn kimi göstərməsini istəyəndə. Kodlaşdırma olmasa, brauzer <b> ifadəsini göstərmək əvəzinə teq kimi oxuyur.',
+            ],
+            [
+                'question' => 'Hansı simvollar həmişə kodlanır?',
+                'answer' => 'HTML-də mənası olan beş simvol: &, <, >, " və \'. Durğu işarələrini, simvolları və emojiləri də kodlamaq üçün seçimi aktiv edin.',
+            ],
+            [
+                'question' => 'Kodlaşdırma istifadəçi daxiletməsini təhlükəsiz edirmi?',
+                'answer' => 'Teqlər arasındakı mətn və dırnaqlı atributlar üçün təhlükəsizdir. Skriptlər, üslublar və ya keçidlər daxilində kifayət deyil, orada framework-ün öz escape mexanizmindən istifadə edin.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Təkrarlanan sətirləri sil',
+        'title' => 'Təkrarlanan sətirləri onlayn sil - siyahını təmizlə',
+        'description' => 'Siyahıdan təkrarlanan sətirləri silin, hər birinin birincisini ilkin sırada saxlayın. E-poçtlar, açar sözlər və loglar üçün faydalıdır.',
+        'faq' => [
+            [
+                'question' => 'Sətrin hansı nüsxəsi saxlanılır?',
+                'answer' => 'Birincisi. Qalan sətirlər eyni sırada qalır.',
+            ],
+            [
+                'question' => 'Niyə eyni görünən iki sətir də saxlanılır?',
+                'answer' => 'Onlar böyük hərflərlə və ya boşluqlarla fərqlənə bilər. Eyni saymaq üçün Registri nəzərə alma və Sətirləri kəs seçimlərini aktiv edin.',
+            ],
+            [
+                'question' => 'Ölçü limiti varmı?',
+                'answer' => 'Sabit limit yoxdur. Yüz minlərlə sətirdən ibarət siyahılar əksər kompüterlərdə işləyir, çünki hər şey brauzerinizdə icra olunur.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sətirləri sırala',
+        'title' => 'Sətirləri əlifba sırası ilə onlayn sırala - A-dan Z-yə, uzunluq, təsadüfi',
+        'description' => 'Siyahını əlifba sırasına salın, tərsinə çevirin, sətir uzunluğuna görə sıralayın və ya təsadüfi qarışdırın.',
+        'faq' => [
+            [
+                'question' => 'Rəqəmlər necə sıralanır?',
+                'answer' => 'Rəqəmləri dəyərinə görə sırala aktiv olanda "item 2" "item 10"-dan əvvəl gəlir. Rəqəm-rəqəm müqayisə üçün onu söndürün.',
+            ],
+            [
+                'question' => 'Aksentli hərflər necə sıralanır?',
+                'answer' => 'Saytı hansı dildə görürsünüzsə, həmin dilin əlifbasına görə, beləliklə é və ya ñ kimi hərflər doğma oxucunun gözlədiyi yerə düşür.',
+            ],
+            [
+                'question' => 'Siyahını bir neçə dəfə qarışdıra bilərəmmi?',
+                'answer' => 'Bəli. Başqa sıra seçin, sonra yenidən Qarışdır düyməsini basın və ya mətni redaktə edin, yeni təsadüfi sıra alacaqsınız.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Fancy mətn generatoru',
+        'title' => 'Fancy mətn generatoru - kopyala-yapışdır şriftlər',
+        'description' => 'Sadə mətni qalın, kursiv, əl yazısı, qotik və digər üslublara çevirin, sosial şəbəkə bioqrafiyalarına, paylaşımlara və çatlara kopyalayın.',
+        'faq' => [
+            [
+                'question' => 'Bunlar real şriftlərdir?',
+                'answer' => 'Xeyr. Bunlar üslublu hərflərə bənzəyən xüsusi Unicode simvollarıdır, ona görə harada yapışdırsanız görünüşünü saxlayırlar.',
+            ],
+            [
+                'question' => 'Niyə boş qutular görürəm?',
+                'answer' => 'Cihazda və ya tətbiqdə bu simvolları olan şrift yoxdur. Başqa üslub sınayın, qalın və kursiv ən çox yerdə işləyir.',
+            ],
+            [
+                'question' => 'Hər hansı çatışmazlıqları var?',
+                'answer' => 'Ekran oxuyucuları bu hərfləri keçə və ya birbir oxuya bilər, axtarış da onları həmişə tapmır. Onlardan bəzək üçün istifadə edin, vacib məlumat üçün yox.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Qalın',
+            'italic' => 'Maili',
+            'bold_italic' => 'Qalın maili',
+            'sans_bold' => 'Müasir qalın',
+            'sans_italic' => 'Müasir maili',
+            'script' => 'Əlyazma',
+            'bold_script' => 'Qalın əlyazma',
+            'gothic' => 'Qotik',
+            'double_struck' => 'İkiqat xətli',
+            'monospace' => 'Yazı maşını',
+            'circled' => 'Dairələr',
+            'squared' => 'Kvadratlar',
+            'wide' => 'Geniş',
+            'strikethrough' => 'Üstündən xətt çəkilmiş',
+            'underline' => 'Altından xətt çəkilmiş',
+            'upside_down' => 'Tərsinə çevrilmiş',
+            'copy' => 'Kopyala',
+            'copied' => 'Kopyalandı!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon Generatoru',
+        'title' => 'Favicon Generatoru - Şəkildən favicon.ico və tətbiq ikonları yaradın',
+        'description' => 'Loqonu və ya şəkli favicon.ico faylına və vebsaytın ehtiyac duyduğu bütün ikon ölçülərinə çevirin, onları əlavə etmək üçün HTML kodu ilə birlikdə.',
+        'faq' => [
+            [
+                'question' => 'Yükləmədə nələr var?',
+                'answer' => 'favicon.ico (16, 32 və 48 piksel), 16-dan 512 pikselə qədər PNG ikonlar, Apple touch icon, veb manifest və HTML kodu olan ZIP arxiv.',
+            ],
+            [
+                'question' => 'Hansı şəkildən başlamalıyam?',
+                'answer' => 'Sadə formalı, ən azı 512 × 512 piksel ölçülü kvadrat şəkildən. Xırda detallar və uzun mətn 16 pikseldə itir.',
+            ],
+            [
+                'question' => 'Niyə köhnə faviconum hələ də görünür?',
+                'answer' => 'Brauzerlər faviconları uzun müddət saxlayır. Yenisini görmək üçün səhifəni gizli pəncərədə açın və ya keşi təmizləyin.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Bu fayl şəkil kimi oxuna bilmədi',
+            'small_image' => 'Bu şəkil cəmi :size pikseldir. Daha böyük ikonlar bulanıq görünə bilər, ona görə mümkünsə ən azı 512 × 512 istifadə edin.',
+            'html_heading' => 'Bunu <head> daxilinə əlavə edin',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Çarx Fırladan',
+        'title' => 'Çarx Fırladan - Təsadüfi ad seçmək üçün çarxı fırladın',
+        'description' => 'Ad və ya seçimlər əlavə edin, çarxı fırladın və təsadüfi birini seçsin. Hədiyyə oyunları, sinif otaqları, oyunlar və qərarlar üçün.',
+        'faq' => [
+            [
+                'question' => 'Çarx ədalətlidir?',
+                'answer' => 'Bəli. Hər fırlatmada bütün variantların şansı eynidir. Qalib çarx dönməyə başlamazdan əvvəl brauzerinizin təhlükəsiz təsadüfi ədəd generatoru ilə seçilir.',
+            ],
+            [
+                'question' => 'Bir variantın şansını artıra bilərəm?',
+                'answer' => 'Bəli. Onu bir neçə sətirdə əlavə edin, hər sətir öz dilimini alır.',
+            ],
+            [
+                'question' => 'Bir neçə fərqli qalibi necə seçim?',
+                'answer' => '"Hər fırlatmadan sonra qalibi sil" seçimini aktiv edin ki, heç kim iki dəfə qalib gələ bilməsin.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Seçim :number',
+            'entries' => 'Siyahı (hər sətirdə bir)',
+            'spin' => 'Fırlat',
+            'winner' => 'Qalib',
+            'history' => 'Əvvəlki nəticələr',
+            'need_two' => 'Fırlatmaq üçün ən azı iki seçim əlavə edin.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Saat qurşağı çeviricisi',
+        'title' => 'Saat qurşağı çeviricisi - Dünyanın müxtəlif yerlərində vaxtı müqayisə edin',
+        'description' => 'Tarix və saatı başqa saat qurşağına çevirin və əsas şəhərlərdə saatın neçə olduğunu görün. Yay vaxtı nəzərə alınır.',
+        'faq' => [
+            [
+                'question' => 'Yay vaxtı nəzərə alınırmı?',
+                'answer' => 'Bəli. Çevirici hər şəhərdə bugünkü deyil, sizin seçdiyiniz tarixdə qüvvədə olan qaydalardan istifadə edir.',
+            ],
+            [
+                'question' => 'UTC nədir?',
+                'answer' => 'Bütün saat qurşaqlarının hesablandığı standart olan Koordinasiya edilmiş Universal Vaxtdır. UTC+7 ondan 7 saat irəlidədir.',
+            ],
+            [
+                'question' => 'Mənim şəhərim siyahıda yoxdur. Nəyi seçməliyəm?',
+                'answer' => 'Eyni saat qurşağındakı şəhəri seçin. Əksər ölkələr üçün paytaxt və ya ən böyük şəhər uyğun gəlir.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Tarix',
+            'time' => 'Saat',
+        ],
+        'labels' => [
+            'difference' => 'Vaxt fərqi',
+            'ahead' => ':city :hours irəlidədir',
+            'behind' => ':city :hours geridədir',
+            'same_time' => 'Eyni vaxt',
+            'skipped' => 'Bu anda saatlar irəli çəkilir, buna görə birinci saat qurşağında bu vaxt mövcud deyil. Növbəti mövcud vaxtdan istifadə olundu.',
+            'date_required' => 'Tarix və saat daxil edin',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'ƏDV kalkulyatoru',
+        'title' => 'ƏDV kalkulyatoru - ƏDV və GST əlavə edin və ya çıxın',
+        'description' => 'Qiymətə ƏDV əlavə edin, yaxud ƏDV daxil olan qiymətdə xalis qiyməti və vergini tapın. İstənilən faizlə, o cümlədən GST və satış vergisi ilə işləyir.',
+        'faq' => [
+            [
+                'question' => 'Qiymətdən ƏDV-ni necə çıxmaq olar?',
+                'answer' => 'Qiyməti 1 üstəgəl faizə bölün. 20% ƏDV ilə 120 ÷ 1,20 = 100, deməli ƏDV 20-dir.',
+            ],
+            [
+                'question' => 'Niyə ümumi məbləğdən sadəcə 20% çıxa bilmərəm?',
+                'answer' => 'Çünki ƏDV ümumi məbləğin yox, xalis qiymətin 20%-idir. 120-nin 20%-i 24-dür, amma onun içindəki ƏDV cəmi 20-dir.',
+            ],
+            [
+                'question' => 'Hansı dərəcədən istifadə etməliyəm?',
+                'answer' => 'Dərəcələr ölkədən və məhsuldan asılıdır. Cari dərəcəni vergi orqanından yoxlayın.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Qiymət',
+            'vat_rate' => 'ƏDV dərəcəsi',
+        ],
+        'labels' => [
+            'net' => 'ƏDV-siz qiymət',
+            'vat' => 'ƏDV',
+            'gross' => 'ƏDV-li qiymət',
+            'price_required' => 'Qiymət daxil edin',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vyetnam maaş kalkulyatoru',
+        'title' => 'Vyetnam Gross-dan Net-ə Maaş Kalkulyatoru 2027',
+        'description' => 'Vyetnam maaşını gross-dan net-ə və ya net-dən gross-a çevirin: 2027-ci il sığorta dərəcələri, ailə çıxılmaları və fiziki şəxslərin gəlir vergisi nəzərə alınır.',
+        'faq' => [
+            [
+                'question' => 'Vyetnamda net maaş necə hesablanır?',
+                'answer' => 'Net maaş gross maaşdan məcburi sığorta (10,5%) və fiziki şəxslərin gəlir vergisi çıxılmaqla hesablanır. Vergi sığorta və ailə çıxılmalarından sonra qalan məbləğdən tutulur.',
+            ],
+            [
+                'question' => 'Ailə çıxılmaları nədir?',
+                'answer' => 'Özünüz üçün ayda 15,5 milyon VND, qeydiyyatdan keçmiş hər asılı şəxs üçün isə 6,2 milyon VND.',
+            ],
+            [
+                'question' => 'Sığorta maaşı nədir?',
+                'answer' => 'Şirkətinizin sosial sığorta üçün bəyan etdiyi maaş. Əgər gross maaşınızdan azdırsa, onu daxil edin. Tam maaşdan istifadə etmək üçün 0 buraxın.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Aylıq maaş (VND)',
+            'dependents' => 'Asılı şəxslərin sayı',
+            'insurance_salary' => 'Sığorta maaşı (VND, 0 = tam maaş)',
+        ],
+        'labels' => [
+            'gross' => 'Gross maaş',
+            'net' => 'Net maaş',
+            'insurance' => 'Sığorta',
+            'social' => 'Sosial sığorta',
+            'health' => 'Tibbi sığorta',
+            'unemployment' => 'İşsizlik sığortası',
+            'income' => 'Vergidən əvvəl gəlir',
+            'personal_deduction' => 'Şəxsi çıxılma',
+            'dependents_deduction' => 'Asılı şəxslər üzrə çıxılma',
+            'taxable' => 'Vergiyə cəlb olunan gəlir',
+            'tax' => 'Fiziki şəxslərin gəlir vergisi',
+            'note' => 'Əmək müqaviləsi 3 ay və daha uzun olan vergi rezidentləri üçün 1 yanvar 2027-dən etibarən tətbiq olunan qaydalara əsasən təxmini hesablamadır. Vergidən azad müavinətlər daxil deyil.',
+            'salary_required' => 'Maaşı daxil edin',
+            'salary_too_high' => 'Bu maaş hesablamaq üçün çox yüksəkdir',
+            'insurance_too_high' => 'Sığorta maaşı bu maaş üçün çox yüksəkdir',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Çay pulu kalkulyatoru',
+        'title' => 'Çay pulu kalkulyatoru - Hesabı çay pulu ilə bölün',
+        'description' => 'Hesab üzrə çay pulunu və hesabı bölərkən hər kəsin ödəyəcəyi məbləği hesablayın.',
+        'faq' => [
+            [
+                'question' => 'Nə qədər çay pulu verməliyəm?',
+                'answer' => 'Ölkədən asılıdır. ABŞ-da restoranlarda 15%-dən 20%-dək adətdir, bir çox başqa ölkədə isə xidmət haqqı daxildir və ya kiçik məbləğ kifayətdir.',
+            ],
+            [
+                'question' => 'Çay pulunu vergidən əvvəlki, yoxsa sonrakı məbləğdən verməliyəm?',
+                'answer' => 'İkisi də olar. Vergidən əvvəlki məbləğ ənənəvi seçimdir və bir qədər az çay pulu verir.',
+            ],
+            [
+                'question' => 'Yuxarı yuvarlaqlaşdırma nə edir?',
+                'answer' => 'Hər pay növbəti tam məbləğə qədər artırılır və fərq çay puluna əlavə olunur.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Hesab',
+            'tip_percent' => 'Çay pulu',
+            'people' => 'İnsanların sayı',
+        ],
+        'labels' => [
+            'per_person' => 'Hər nəfər ödəyir',
+            'tip' => 'Çay pulu',
+            'bill' => 'Hesab',
+            'total' => 'Bahşişlə birlikdə cəmi',
+            'people' => 'İnsan sayı',
+            'tip_per_person' => 'Hər nəfər üçün bahşiş',
+            'bill_required' => 'Hesabın məbləğini daxil edin',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'GPA Kalkulyatoru',
+        'title' => 'GPA Kalkulyatoru - Kreditlərə görə orta bal',
+        'description' => '4.0 şkalası üzrə hərf qiymətlərindən orta balınızı və ya istənilən şkalada rəqəm qiymətlərinin çəkili ortasını hesablayın.',
+        'faq' => [
+            [
+                'question' => 'GPA necə hesablanır?',
+                'answer' => 'Hər qiymətin balını dərsin kreditinə vurun, nəticələri toplayın və ümumi kreditlərə bölün.',
+            ],
+            [
+                'question' => 'Hər hərf neçə bal edir?',
+                'answer' => 'A 4, B 3, C 2, D 1 və F 0 baldır. Plyus 0,3 əlavə edir, minus isə 0,3 azaldır, lakin A+ da 4 sayılır.',
+            ],
+            [
+                'question' => '10, 20 və ya 100 ballıq qiymətlər üçün istifadə edə bilərəmmi?',
+                'answer' => 'Bəli. Rəqəm qiymətlərini seçin və bütün qiymətləri eyni şkalada daxil edin. Nəticə də həmin şkalada olacaq.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Kurs',
+            'credits' => 'Kreditlər',
+            'grade' => 'Qiymət',
+            'add' => 'Kurs əlavə et',
+            'remove' => 'Kursu sil',
+            'gpa' => 'GPA',
+            'average' => 'Orta',
+            'total_credits' => 'Ümumi kreditlər',
+            'empty' => 'Ən azı bir kurs üçün qiymət seçin.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Onlayn taymer',
+        'title' => 'Onlayn taymer, saniyəölçən və Pomodoro - səslə, pulsuz',
+        'description' => 'Səsli geri sayım taymeri, dövrə vaxtları olan saniyəölçən və diqqətli iş üçün Pomodoro taymeri, hamısı bir səhifədə.',
+        'faq' => [
+            [
+                'question' => 'Taymer başqa sekmədə də işləyir?',
+                'answer' => 'Bəli. Başqa sekmələrdən istifadə edərkən də saymağa davam edir və zəng çalır, qalan vaxt isə sekmənin başlığında görünür. Sekməni bağlamayın və kompüterin yuxuya getməsinə icazə verməyin.',
+            ],
+            [
+                'question' => 'Niyə səs eşitmirəm?',
+                'answer' => 'Səsin açıq olduğunu, sekmənin səssizə alınmadığını və səs səviyyəsinin yüksək olduğunu yoxlayın. Telefonda səssiz rejimi də söndürün.',
+            ],
+            [
+                'question' => 'Pomodoro texnikası nədir?',
+                'answer' => '25 dəqiqə işləyir, sonra 5 dəqiqə dincəlirsiniz. Dörd sessiyadan sonra 15 dəqiqəlik daha uzun fasilə verirsiniz.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Saat',
+            'minutes' => 'Dəqiqə',
+            'seconds' => 'Saniyə',
+            'minutes_short' => 'dəq',
+            'start' => 'Başla',
+            'pause' => 'Fasilə',
+            'lap' => 'Dövrə',
+            'skip' => 'Keç',
+            'finished' => 'Vaxt bitdi!',
+            'focus' => 'Fokus',
+            'short_break' => 'Qısa fasilə',
+            'long_break' => 'Uzun fasilə',
+            'sessions' => 'Tamamlanmış sessiyalar',
+            'lap_time' => 'Dövrə vaxtı',
+            'total_time' => 'Ümumi vaxt',
+        ],
+    ],
 ];

@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Alltagsrechner',
-        'description' => 'Berechne Prozente, Rabatte, das genaue Alter und den Body-Mass-Index.',
+        'name' => 'Alltagstools',
+        'description' => 'Berechne Prozente, Alter, BMI, Noten und Trinkgeld und miss die Zeit für alles mit Countdown oder Stoppuhr.',
     ],
 ];

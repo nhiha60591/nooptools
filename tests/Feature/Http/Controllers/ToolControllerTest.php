@@ -218,7 +218,7 @@ it('converts to the configured currency when the locale has no local one other t
 it('shows a music tool as its own view under the options instead of text panes', function (string $slug, string $control) {
     $this->get("/en/{$slug}")
         ->assertOk()
-        ->assertSee('toolMusic(', escape: false)
+        ->assertSee('toolOwnView(', escape: false)
         ->assertSee($control)
         ->assertDontSee('toolWorkspace(', escape: false)
         ->assertDontSee('x-model="output"', escape: false);
@@ -229,6 +229,34 @@ it('shows a music tool as its own view under the options instead of text panes',
     'note trainer' => ['piano-note-trainer', 'Best streak'],
     'metronome' => ['metronome', 'Tap tempo'],
 ]);
+
+it('shows a widget tool as its own view, with the page locale for its numbers', function (string $slug, string $control) {
+    $this->get("/de/{$slug}")
+        ->assertOk()
+        ->assertSee('toolOwnView(', escape: false)
+        ->assertSee('\u0022locale\u0022:\u0022de\u0022', escape: false)
+        ->assertSee($control, escape: false)
+        ->assertDontSee('toolWorkspace(', escape: false)
+        ->assertDontSee('x-model="output"', escape: false);
+})->with([
+    'wheel spinner' => ['wheel-spinner', 'x-on:click="tool.spin()"'],
+    'GPA calculator' => ['gpa-calculator', 'x-model="course.letter"'],
+    'timer' => ['online-timer', 'role="timer"'],
+]);
+
+it('shows a time field of a calculator as a time picker, with "now" left for the browser to fill in', function () {
+    $this->get('/en/time-zone-converter')
+        ->assertOk()
+        ->assertSee('type="time" x-model="values.time"', escape: false)
+        ->assertSee('\u0022time\u0022:\u0022now\u0022', escape: false)
+        ->assertSee('<option value="Asia/Ho_Chi_Minh">', escape: false);
+});
+
+it('only offers time zones that exist', function () {
+    $zones = array_diff(config('tools.tools.time-zone-converter.options.to_zone.choices'), ['my_time_zone']);
+
+    expect(array_values(array_diff($zones, DateTimeZone::listIdentifiers())))->toBe([]);
+});
 
 it('recommends the piano course in a banner and a text link that open in a new tab', function (string $slug) {
     $response = $this->get("/en/{$slug}")

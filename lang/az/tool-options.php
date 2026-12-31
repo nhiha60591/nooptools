@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kateqoriyalar',
 
+    'encode_all' => 'Aksentləri və simvolları da kodlaşdır',
+
+    'remove_empty' => 'Boş sətirləri sil',
+
+    'sort_order' => 'Sıralama',
+
+    'number_sort' => 'Rəqəmləri qiymətinə görə sırala',
+
+    'site_name' => 'Saytın adı',
+
+    'remove_winner' => 'Hər fırlanmadan sonra qalibi sil',
+
+    'from_zone' => 'Hansı saat qurşağından',
+
+    'to_zone' => 'Hansı saat qurşağına',
+
+    'wage_region' => 'Minimum əmək haqqı regionu',
+
+    'round_up' => 'Hər payı yuxarı yuvarlaqlaşdır',
+
+    'grade_type' => 'Qiymətlər',
+
+    'sound' => 'Səs',
+
     'choices' => [
         'ai' => 'Süni intellekt (fotolar)',
         'solid' => 'Birrəngli fon (loqolar)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Abzaslar',
         'sentences' => 'Cümlələr',
         'words' => 'Sözlər',
+        'a_to_z' => 'A-dan Z-yə',
+        'z_to_a' => 'Z-dən A-ya',
+        'shortest' => 'Əvvəlcə ən qısa',
+        'longest' => 'Əvvəlcə ən uzun',
+        'shuffle' => 'Qarışdır',
+        'my_time_zone' => 'Mənim saat qurşağım',
+        'add_vat' => 'Qiymətə ƏDV əlavə et',
+        'remove_vat' => 'Qiymətdən ƏDV-ni çıxar',
+        'gross_to_net' => 'Brutto → Netto',
+        'net_to_gross' => 'Netto → Brutto',
+        'region_1' => 'I region (məs., Hanoyun mərkəzi, Ho Şi Min şəhəri)',
+        'region_2' => 'II region',
+        'region_3' => 'III region',
+        'region_4' => 'IV region',
+        'letter_grades' => 'Hərflər (4.0 şkalası)',
+        'number_grades' => 'Rəqəmlər (istənilən şkala)',
+        'countdown' => 'Geri sayım',
+        'stopwatch' => 'Xronometr',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

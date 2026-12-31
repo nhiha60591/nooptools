@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Gündəlik kalkulyatorlar',
-        'description' => 'Faizləri, endirimləri, dəqiq yaşı və bədən kütlə indeksini hesablayın.',
+        'name' => 'Gündəlik alətlər',
+        'description' => 'Faiz, yaş, BMI, qiymət və çay pulunu hesablayın, istənilən işi geri sayım və ya xronometrlə vaxtlayın.',
     ],
 ];

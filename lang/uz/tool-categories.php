@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Kundalik kalkulyatorlar',
-        'description' => 'Foizlar, chegirmalar, aniq yosh va tana vazni indeksini hisoblang.',
+        'name' => 'Kundalik vositalar',
+        'description' => 'Foizlar, yosh, BMI, baholar va choy haqini hisoblang, istalgan narsani teskari sanoq yoki sekundomer bilan vaqtlang.',
     ],
 ];

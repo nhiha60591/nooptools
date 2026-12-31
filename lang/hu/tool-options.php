@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kategóriák',
 
+    'encode_all' => 'Ékezetek és szimbólumok kódolása is',
+
+    'remove_empty' => 'Üres sorok eltávolítása',
+
+    'sort_order' => 'Sorrend',
+
+    'number_sort' => 'Számok rendezése érték szerint',
+
+    'site_name' => 'Webhely neve',
+
+    'remove_winner' => 'A nyertes eltávolítása minden pörgetés után',
+
+    'from_zone' => 'Időzónából',
+
+    'to_zone' => 'Időzónába',
+
+    'wage_region' => 'Minimálbér-régió',
+
+    'round_up' => 'Minden részesedés felfelé kerekítése',
+
+    'grade_type' => 'Osztályzatok',
+
+    'sound' => 'Hang',
+
     'choices' => [
         'ai' => 'AI (fotók)',
         'solid' => 'Egyszínű háttér (logók)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Bekezdések',
         'sentences' => 'Mondatok',
         'words' => 'Szavak',
+        'a_to_z' => 'A-tól Z-ig',
+        'z_to_a' => 'Z-től A-ig',
+        'shortest' => 'Legrövidebb elöl',
+        'longest' => 'Leghosszabb elöl',
+        'shuffle' => 'Összekeverés',
+        'my_time_zone' => 'Saját időzónám',
+        'add_vat' => 'ÁFA hozzáadása egy árhoz',
+        'remove_vat' => 'ÁFA levonása egy árból',
+        'gross_to_net' => 'Bruttó → Nettó',
+        'net_to_gross' => 'Nettó → Bruttó',
+        'region_1' => 'I. régió (pl. Hanoi központja, Ho Si Minh-város)',
+        'region_2' => 'II. régió',
+        'region_3' => 'III. régió',
+        'region_4' => 'IV. régió',
+        'letter_grades' => 'Betűjegyek (4,0-s skála)',
+        'number_grades' => 'Számjegyek (tetszőleges skála)',
+        'countdown' => 'Visszaszámlálás',
+        'stopwatch' => 'Stopper',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => '分类标准',
 
+    'encode_all' => '同时编码重音字符和符号',
+
+    'remove_empty' => '删除空行',
+
+    'sort_order' => '排序',
+
+    'number_sort' => '按数值排序数字',
+
+    'site_name' => '网站名称',
+
+    'remove_winner' => '每次转动后移除中奖者',
+
+    'from_zone' => '源时区',
+
+    'to_zone' => '目标时区',
+
+    'wage_region' => '最低工资地区',
+
+    'round_up' => '每份向上取整',
+
+    'grade_type' => '成绩',
+
+    'sound' => '声音',
+
     'choices' => [
         'ai' => 'AI（照片）',
         'solid' => '纯色背景（Logo）',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => '段落',
         'sentences' => '句子',
         'words' => '单词',
+        'a_to_z' => 'A 到 Z',
+        'z_to_a' => 'Z 到 A',
+        'shortest' => '最短优先',
+        'longest' => '最长优先',
+        'shuffle' => '随机打乱',
+        'my_time_zone' => '我的时区',
+        'add_vat' => '给价格加上增值税',
+        'remove_vat' => '从价格中去除增值税',
+        'gross_to_net' => '税前 → 税后',
+        'net_to_gross' => '税后 → 税前',
+        'region_1' => '第一地区(如河内市中心、胡志明市)',
+        'region_2' => '第二地区',
+        'region_3' => '第三地区',
+        'region_4' => '第四地区',
+        'letter_grades' => '字母等级(4.0 分制)',
+        'number_grades' => '数字分数(任意分制)',
+        'countdown' => '倒计时',
+        'stopwatch' => '秒表',
+        'pomodoro' => '番茄钟',
     ],
 ];

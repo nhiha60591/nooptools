@@ -25,7 +25,8 @@
 | A field with "when" only shows while those options have those values.
 | A field's "unit" is "money" (the default), "percent" or "count" (a plain
 | number such as a term in years). A field of type "date" is a date picker
-| whose default is "YYYY-MM-DD" or "today".
+| whose default is "YYYY-MM-DD" or "today"; one of type "time" is a time
+| picker whose default is "HH:MM" or "now".
 |
 | "example" is an optional worked example (input and expected output) that
 | those views place with <x-tool-example :tool="$tool" />.
@@ -38,7 +39,9 @@
 |
 | "layout" => "music" shows the tool's own view, tools/partials/music/{slug}
 | (e.g. a piano keyboard), under its options; its module exports
-| createTool({ options, t }) with the state and actions of that view.
+| createTool({ options, t, locale }) with the state and actions of that view.
+| "layout" => "widget" is the same for other interactive tools, with the view
+| in tools/partials/widget/{slug}.
 |
 | "preview" => "rendered" is an output pane the module draws itself with
 | renderPreview(); the plain-text output is still used by Copy and Download.
@@ -1466,6 +1469,198 @@ return [
             'options' => [
                 'beats' => ['type' => 'number', 'min' => 1, 'max' => 12, 'default' => 4],
                 'subdivision' => ['type' => 'select', 'choices' => ['quarter_notes', 'eighth_notes', 'triplets', 'sixteenth_notes'], 'default' => 'quarter_notes'],
+            ],
+        ],
+
+        'code-minifier' => [
+            'category' => 'formatters',
+            'options' => [
+                'language' => ['type' => 'select', 'choices' => ['html', 'css', 'javascript'], 'default' => 'html'],
+            ],
+            'sample' => "<!doctype html>\n<html>\n  <head>\n    <title>Demo</title>\n    <style>\n      /* Page */\n      body { margin: 0; color: #333; }\n    </style>\n  </head>\n  <body>\n    <!-- Greeting -->\n    <h1>Hello</h1>\n    <p>Minify <b>me</b>, please.</p>\n    <script>\n      // Say hi\n      function hi(name) {\n        return 'Hi ' + name;\n      }\n    </script>\n  </body>\n</html>",
+            'example' => [
+                'input' => "<ul>\n  <!-- Menu -->\n  <li><a href=\"/\">Home</a></li>\n  <li><a href=\"/about\">About</a></li>\n</ul>",
+                'output' => '<ul><li><a href="/">Home</a></li><li><a href="/about">About</a></li></ul>',
+            ],
+        ],
+
+        'yaml-formatter' => [
+            'category' => 'formatters',
+            'options' => [
+                'indent' => ['type' => 'select', 'choices' => ['2', '4'], 'default' => '2'],
+                'sort_keys' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => "# Web service\nservices:\n    web:\n        image:   nginx:1.10\n        ports: [ \"80:80\",   \"443:443\" ]   # HTTP and HTTPS\n        environment:\n        - DEBUG=false\n        -   TZ=UTC\nversion:    \"3.9\"",
+            'example' => [
+                'input' => "app:\n    name:   Demo\n    ports:\n    - 80\n    -   443   # HTTPS",
+                'output' => "app:\n  name: Demo\n  ports:\n    - 80\n    - 443 # HTTPS",
+            ],
+        ],
+
+        'cron-explainer' => [
+            'category' => 'formatters',
+            'sample' => '*/15 9-17 * * 1-5',
+        ],
+
+        'html-entities' => [
+            'category' => 'encoders',
+            'swappable' => true,
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['encode', 'decode'], 'default' => 'encode'],
+                'encode_all' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => '<p class="note">Fish & chips – "£9.50"</p>',
+            'example' => [
+                'input' => '<a href="/?a=1&b=2">Tom & Jerry</a>',
+                'output' => '&lt;a href=&quot;/?a=1&amp;b=2&quot;&gt;Tom &amp; Jerry&lt;/a&gt;',
+            ],
+        ],
+
+        'remove-duplicate-lines' => [
+            'category' => 'text',
+            'options' => [
+                'ignore_case' => ['type' => 'toggle', 'default' => false],
+                'trim_lines' => ['type' => 'toggle', 'default' => true],
+                'remove_empty' => ['type' => 'toggle', 'default' => false],
+            ],
+            'sample' => "anna@example.com\nben@example.com\nanna@example.com\ncarla@example.com\nBen@example.com",
+            'example' => [
+                'input' => "apple\nbanana\napple\ncherry\nbanana",
+                'output' => "apple\nbanana\ncherry",
+            ],
+        ],
+
+        'sort-lines' => [
+            'category' => 'text',
+            'options' => [
+                'sort_order' => ['type' => 'select', 'choices' => ['a_to_z', 'z_to_a', 'shortest', 'longest', 'shuffle'], 'default' => 'a_to_z'],
+                'number_sort' => ['type' => 'toggle', 'default' => true],
+                'ignore_case' => ['type' => 'toggle', 'default' => true],
+                'remove_empty' => ['type' => 'toggle', 'default' => true],
+            ],
+            'sample' => "file10.txt\nfile2.txt\nFile1.txt\nnotes.txt\nbudget.xlsx",
+            'example' => [
+                'input' => "item 10\nitem 2\nItem 1",
+                'output' => "Item 1\nitem 2\nitem 10",
+            ],
+        ],
+
+        'fancy-text-generator' => [
+            'category' => 'text',
+            'preview' => 'rendered',
+            'sample' => 'Hello World 123',
+        ],
+
+        'favicon-generator' => [
+            'category' => 'images',
+            'input' => 'image',
+            'preview' => 'rendered',
+            'options' => [
+                'site_name' => ['type' => 'text', 'default' => ''],
+                'transparent' => ['type' => 'toggle', 'default' => true],
+                'background' => ['type' => 'color', 'default' => '#ffffff'],
+            ],
+            'sample' => null,
+        ],
+
+        'wheel-spinner' => [
+            'category' => 'fun',
+            'layout' => 'widget',
+            'options' => [
+                'remove_winner' => ['type' => 'toggle', 'default' => false],
+            ],
+        ],
+
+        'time-zone-converter' => [
+            'category' => 'units',
+            'layout' => 'calculator',
+            'fields' => [
+                'date' => ['type' => 'date', 'default' => 'today'],
+                'time' => ['type' => 'time', 'default' => 'now'],
+            ],
+            'options' => [
+                'from_zone' => ['type' => 'select', 'choices' => [
+                    'my_time_zone', 'Pacific/Honolulu', 'America/Anchorage', 'America/Los_Angeles', 'America/Denver', 'America/Phoenix',
+                    'America/Chicago', 'America/Mexico_City', 'America/New_York', 'America/Toronto', 'America/Bogota', 'America/Lima',
+                    'America/Halifax', 'America/Santiago', 'America/St_Johns', 'America/Sao_Paulo', 'America/Argentina/Buenos_Aires', 'UTC',
+                    'Europe/London', 'Europe/Lisbon', 'Africa/Lagos', 'Europe/Paris', 'Europe/Berlin', 'Europe/Madrid',
+                    'Europe/Rome', 'Europe/Warsaw', 'Africa/Johannesburg', 'Africa/Cairo', 'Europe/Athens', 'Europe/Kyiv',
+                    'Asia/Jerusalem', 'Europe/Istanbul', 'Europe/Moscow', 'Asia/Riyadh', 'Africa/Nairobi', 'Asia/Tehran',
+                    'Asia/Dubai', 'Asia/Baku', 'Asia/Kabul', 'Asia/Karachi', 'Asia/Tashkent', 'Asia/Kolkata',
+                    'Asia/Colombo', 'Asia/Kathmandu', 'Asia/Dhaka', 'Asia/Yangon', 'Asia/Bangkok', 'Asia/Ho_Chi_Minh',
+                    'Asia/Jakarta', 'Asia/Shanghai', 'Asia/Hong_Kong', 'Asia/Singapore', 'Asia/Kuala_Lumpur', 'Asia/Manila',
+                    'Asia/Taipei', 'Australia/Perth', 'Asia/Tokyo', 'Asia/Seoul', 'Australia/Adelaide', 'Australia/Brisbane',
+                    'Australia/Sydney', 'Pacific/Auckland',
+                ], 'default' => 'my_time_zone'],
+                'to_zone' => ['type' => 'select', 'choices' => [
+                    'my_time_zone', 'Pacific/Honolulu', 'America/Anchorage', 'America/Los_Angeles', 'America/Denver', 'America/Phoenix',
+                    'America/Chicago', 'America/Mexico_City', 'America/New_York', 'America/Toronto', 'America/Bogota', 'America/Lima',
+                    'America/Halifax', 'America/Santiago', 'America/St_Johns', 'America/Sao_Paulo', 'America/Argentina/Buenos_Aires', 'UTC',
+                    'Europe/London', 'Europe/Lisbon', 'Africa/Lagos', 'Europe/Paris', 'Europe/Berlin', 'Europe/Madrid',
+                    'Europe/Rome', 'Europe/Warsaw', 'Africa/Johannesburg', 'Africa/Cairo', 'Europe/Athens', 'Europe/Kyiv',
+                    'Asia/Jerusalem', 'Europe/Istanbul', 'Europe/Moscow', 'Asia/Riyadh', 'Africa/Nairobi', 'Asia/Tehran',
+                    'Asia/Dubai', 'Asia/Baku', 'Asia/Kabul', 'Asia/Karachi', 'Asia/Tashkent', 'Asia/Kolkata',
+                    'Asia/Colombo', 'Asia/Kathmandu', 'Asia/Dhaka', 'Asia/Yangon', 'Asia/Bangkok', 'Asia/Ho_Chi_Minh',
+                    'Asia/Jakarta', 'Asia/Shanghai', 'Asia/Hong_Kong', 'Asia/Singapore', 'Asia/Kuala_Lumpur', 'Asia/Manila',
+                    'Asia/Taipei', 'Australia/Perth', 'Asia/Tokyo', 'Asia/Seoul', 'Australia/Adelaide', 'Australia/Brisbane',
+                    'Australia/Sydney', 'Pacific/Auckland',
+                ], 'default' => 'America/New_York'],
+            ],
+        ],
+
+        'vat-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'price' => ['default' => 100, 'unit' => 'money'],
+                'vat_rate' => ['default' => 20, 'max' => 1000, 'unit' => 'percent'],
+            ],
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['add_vat', 'remove_vat'], 'default' => 'add_vat'],
+            ],
+        ],
+
+        'vietnam-salary-calculator' => [
+            'category' => 'finance',
+            'layout' => 'calculator',
+            'fields' => [
+                'salary' => ['default' => 25000000, 'step' => 1, 'unit' => 'count'],
+                'dependents' => ['default' => 0, 'max' => 20, 'step' => 1, 'unit' => 'count'],
+                'insurance_salary' => ['default' => 0, 'step' => 1, 'unit' => 'count'],
+            ],
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['gross_to_net', 'net_to_gross'], 'default' => 'gross_to_net'],
+                'wage_region' => ['type' => 'select', 'choices' => ['region_1', 'region_2', 'region_3', 'region_4'], 'default' => 'region_1'],
+            ],
+        ],
+
+        'tip-calculator' => [
+            'category' => 'everyday',
+            'layout' => 'calculator',
+            'fields' => [
+                'bill' => ['default' => 80, 'unit' => 'money'],
+                'tip_percent' => ['default' => 15, 'max' => 100, 'unit' => 'percent'],
+                'people' => ['default' => 4, 'min' => 1, 'max' => 1000, 'step' => 1, 'unit' => 'count'],
+            ],
+            'options' => [
+                'round_up' => ['type' => 'toggle', 'default' => false],
+            ],
+        ],
+
+        'gpa-calculator' => [
+            'category' => 'everyday',
+            'layout' => 'widget',
+            'options' => [
+                'grade_type' => ['type' => 'select', 'choices' => ['letter_grades', 'number_grades'], 'default' => 'letter_grades'],
+            ],
+        ],
+
+        'online-timer' => [
+            'category' => 'everyday',
+            'layout' => 'widget',
+            'options' => [
+                'mode' => ['type' => 'select', 'choices' => ['countdown', 'stopwatch', 'pomodoro'], 'default' => 'countdown'],
+                'sound' => ['type' => 'toggle', 'default' => true],
             ],
         ],
     ],

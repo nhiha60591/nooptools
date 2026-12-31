@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kategori',
 
+    'encode_all' => 'Enkode juga aksen dan simbol',
+
+    'remove_empty' => 'Hapus baris kosong',
+
+    'sort_order' => 'Urutan',
+
+    'number_sort' => 'Urutkan angka berdasarkan nilainya',
+
+    'site_name' => 'Nama situs',
+
+    'remove_winner' => 'Hapus pemenang setelah setiap putaran',
+
+    'from_zone' => 'Dari zona waktu',
+
+    'to_zone' => 'Ke zona waktu',
+
+    'wage_region' => 'Wilayah upah minimum',
+
+    'round_up' => 'Bulatkan ke atas setiap bagian',
+
+    'grade_type' => 'Nilai',
+
+    'sound' => 'Suara',
+
     'choices' => [
         'ai' => 'AI (foto)',
         'solid' => 'Latar belakang solid (logo)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Paragraf',
         'sentences' => 'Kalimat',
         'words' => 'Kata',
+        'a_to_z' => 'A ke Z',
+        'z_to_a' => 'Z ke A',
+        'shortest' => 'Terpendek dulu',
+        'longest' => 'Terpanjang dulu',
+        'shuffle' => 'Acak',
+        'my_time_zone' => 'Zona waktu saya',
+        'add_vat' => 'Tambahkan PPN ke harga',
+        'remove_vat' => 'Hapus PPN dari harga',
+        'gross_to_net' => 'Bruto → Neto',
+        'net_to_gross' => 'Neto → Bruto',
+        'region_1' => 'Wilayah I (mis. pusat Hanoi, Kota Ho Chi Minh)',
+        'region_2' => 'Wilayah II',
+        'region_3' => 'Wilayah III',
+        'region_4' => 'Wilayah IV',
+        'letter_grades' => 'Huruf (skala 4,0)',
+        'number_grades' => 'Angka (skala apa pun)',
+        'countdown' => 'Hitung mundur',
+        'stopwatch' => 'Stopwatch',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

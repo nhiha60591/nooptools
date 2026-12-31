@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Calculadoras de uso diario',
-        'description' => 'Calcula porcentajes, descuentos, edades exactas e índice de masa corporal.',
+        'name' => 'Herramientas del día a día',
+        'description' => 'Calcula porcentajes, edades, IMC, notas y propinas, y cronometra lo que quieras con una cuenta atrás o un cronómetro.',
     ],
 ];

@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Phân loại',
 
+    'encode_all' => 'Mã hóa cả dấu và ký hiệu',
+
+    'remove_empty' => 'Xóa các dòng trống',
+
+    'sort_order' => 'Thứ tự',
+
+    'number_sort' => 'Sắp xếp số theo giá trị',
+
+    'site_name' => 'Tên trang web',
+
+    'remove_winner' => 'Xóa người thắng sau mỗi lần quay',
+
+    'from_zone' => 'Từ múi giờ',
+
+    'to_zone' => 'Sang múi giờ',
+
+    'wage_region' => 'Vùng lương tối thiểu',
+
+    'round_up' => 'Làm tròn lên từng phần chia',
+
+    'grade_type' => 'Điểm',
+
+    'sound' => 'Âm thanh',
+
     'choices' => [
         'ai' => 'AI (ảnh chụp)',
         'solid' => 'Nền một màu (logo)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Đoạn văn',
         'sentences' => 'Câu',
         'words' => 'Từ',
+        'a_to_z' => 'A đến Z',
+        'z_to_a' => 'Z đến A',
+        'shortest' => 'Ngắn nhất trước',
+        'longest' => 'Dài nhất trước',
+        'shuffle' => 'Xáo trộn',
+        'my_time_zone' => 'Múi giờ của tôi',
+        'add_vat' => 'Cộng thuế VAT vào giá',
+        'remove_vat' => 'Tách thuế VAT khỏi giá',
+        'gross_to_net' => 'Gross → Net',
+        'net_to_gross' => 'Net → Gross',
+        'region_1' => 'Vùng I (ví dụ: trung tâm Hà Nội, TP. Hồ Chí Minh)',
+        'region_2' => 'Vùng II',
+        'region_3' => 'Vùng III',
+        'region_4' => 'Vùng IV',
+        'letter_grades' => 'Điểm chữ (thang điểm 4.0)',
+        'number_grades' => 'Điểm số (mọi thang điểm)',
+        'countdown' => 'Đếm ngược',
+        'stopwatch' => 'Đồng hồ bấm giờ',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

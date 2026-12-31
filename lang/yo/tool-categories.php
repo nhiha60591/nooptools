@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Àwọn ẹ̀rọ ìṣírò ojoojúmọ́',
-        'description' => 'Ṣírò ìdá ọgọ́rùn-ún, ẹ̀dínwó owó, ọjọ́-orí gangan àti ìwọ̀n ìsanra ara (BMI).',
+        'name' => 'Àwọn irinṣẹ́ ojoojúmọ́',
+        'description' => 'Ṣe ìṣirò ìdá ọgọ́rùn-ún, ọjọ́-orí, BMI, máàkì àti owó ẹ̀bùn (tip), kí o sì wọn àkókò ohunkóhun pẹ̀lú ìkà-sẹ́yìn (countdown) tàbí stopwatch.',
     ],
 ];

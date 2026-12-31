@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Calculatoare de zi cu zi',
-        'description' => 'Calculează procente, reduceri, vârsta exactă și indicele de masă corporală.',
+        'name' => 'Instrumente de zi cu zi',
+        'description' => 'Calculează procente, vârste, IMC, note și bacșișuri și cronometrează orice cu ajutorul unui timer cu numărătoare inversă sau al unui cronometru.',
     ],
 ];

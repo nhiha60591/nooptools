@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Kategorie',
 
+    'encode_all' => 'Kódovat také diakritiku a symboly',
+
+    'remove_empty' => 'Odstranit prázdné řádky',
+
+    'sort_order' => 'Řazení',
+
+    'number_sort' => 'Řadit čísla podle hodnoty',
+
+    'site_name' => 'Název webu',
+
+    'remove_winner' => 'Po každém zatočení odstranit vítěze',
+
+    'from_zone' => 'Z časového pásma',
+
+    'to_zone' => 'Do časového pásma',
+
+    'wage_region' => 'Region minimální mzdy',
+
+    'round_up' => 'Zaokrouhlit každý podíl nahoru',
+
+    'grade_type' => 'Známky',
+
+    'sound' => 'Zvuk',
+
     'choices' => [
         'ai' => 'AI (fotografie)',
         'solid' => 'Jednobarevné pozadí (loga)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Odstavce',
         'sentences' => 'Věty',
         'words' => 'Slova',
+        'a_to_z' => 'A–Z',
+        'z_to_a' => 'Z–A',
+        'shortest' => 'Nejkratší první',
+        'longest' => 'Nejdelší první',
+        'shuffle' => 'Zamíchat',
+        'my_time_zone' => 'Moje časové pásmo',
+        'add_vat' => 'Přidat DPH k ceně',
+        'remove_vat' => 'Odebrat DPH z ceny',
+        'gross_to_net' => 'Hrubá → Čistá',
+        'net_to_gross' => 'Čistá → Hrubá',
+        'region_1' => 'Region I (např. centrum Hanoje, Ho Či Minovo Město)',
+        'region_2' => 'Region II',
+        'region_3' => 'Region III',
+        'region_4' => 'Region IV',
+        'letter_grades' => 'Písmena (stupnice 4.0)',
+        'number_grades' => 'Čísla (libovolná stupnice)',
+        'countdown' => 'Odpočet',
+        'stopwatch' => 'Stopky',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

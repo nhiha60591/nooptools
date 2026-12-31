@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Mindennapi számológépek',
-        'description' => 'Számolj ki százalékot, kedvezményt, pontos életkort és testtömegindexet.',
+        'name' => 'Mindennapi eszközök',
+        'description' => 'Számolj ki százalékokat, életkort, BMI-t, osztályzatokat és borravalót, és mérj időt bármihez visszaszámlálóval vagy stopperrel.',
     ],
 ];

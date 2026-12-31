@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Toifalar',
 
+    'encode_all' => 'Aksentlar va belgilarni ham kodlash',
+
+    'remove_empty' => 'Bo\'sh qatorlarni olib tashlash',
+
+    'sort_order' => 'Tartib',
+
+    'number_sort' => 'Raqamlarni qiymati bo\'yicha saralash',
+
+    'site_name' => 'Sayt nomi',
+
+    'remove_winner' => 'Har bir aylantirishdan keyin g\'olibni olib tashlash',
+
+    'from_zone' => 'Qaysi vaqt mintaqasidan',
+
+    'to_zone' => 'Qaysi vaqt mintaqasiga',
+
+    'wage_region' => 'Eng kam ish haqi hududi',
+
+    'round_up' => 'Har bir ulushni yuqoriga yaxlitlash',
+
+    'grade_type' => 'Baholar',
+
+    'sound' => 'Tovush',
+
     'choices' => [
         'ai' => 'Sun’iy intellekt (fotosuratlar)',
         'solid' => 'Bir rangli fon (logotiplar)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Abzaslar',
         'sentences' => 'Gaplar',
         'words' => 'So‘zlar',
+        'a_to_z' => 'A dan Z gacha',
+        'z_to_a' => 'Z dan A gacha',
+        'shortest' => 'Avval eng qisqasi',
+        'longest' => 'Avval eng uzuni',
+        'shuffle' => 'Aralashtirish',
+        'my_time_zone' => 'Mening vaqt mintaqam',
+        'add_vat' => 'Narxga QQS qo\'shish',
+        'remove_vat' => 'Narxdan QQSni ayirish',
+        'gross_to_net' => 'Brutto → Netto',
+        'net_to_gross' => 'Netto → Brutto',
+        'region_1' => 'I hudud (masalan, Xanoy markazi, Xo Chi Min shahri)',
+        'region_2' => 'II hudud',
+        'region_3' => 'III hudud',
+        'region_4' => 'IV hudud',
+        'letter_grades' => 'Harflar (4.0 shkala)',
+        'number_grades' => 'Raqamlar (istalgan shkala)',
+        'countdown' => 'Teskari sanoq',
+        'stopwatch' => 'Sekundomer',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

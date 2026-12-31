@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Vikokotoo vya kila siku',
-        'description' => 'Kokotoa asilimia, punguzo, umri kamili na kiwango cha uzito wa mwili (BMI).',
+        'name' => 'Zana za kila siku',
+        'description' => 'Kokotoa asilimia, umri, BMI, alama na bakshishi, na pima muda wa chochote kwa kipima muda cha kuhesabu kinyume au saa ya kupimia muda.',
     ],
 ];

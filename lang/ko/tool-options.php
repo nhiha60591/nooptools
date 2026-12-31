@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => '분류 기준',
 
+    'encode_all' => '악센트 문자와 기호도 인코딩',
+
+    'remove_empty' => '빈 줄 제거',
+
+    'sort_order' => '정렬 순서',
+
+    'number_sort' => '숫자를 값 기준으로 정렬',
+
+    'site_name' => '사이트 이름',
+
+    'remove_winner' => '회전할 때마다 당첨자 제거',
+
+    'from_zone' => '원래 시간대',
+
+    'to_zone' => '변환할 시간대',
+
+    'wage_region' => '최저임금 지역',
+
+    'round_up' => '각 분배금 올림',
+
+    'grade_type' => '성적',
+
+    'sound' => '소리',
+
     'choices' => [
         'ai' => 'AI (사진)',
         'solid' => '단색 배경 (로고)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => '문단',
         'sentences' => '문장',
         'words' => '단어',
+        'a_to_z' => 'A부터 Z',
+        'z_to_a' => 'Z부터 A',
+        'shortest' => '짧은 순',
+        'longest' => '긴 순',
+        'shuffle' => '무작위 섞기',
+        'my_time_zone' => '내 시간대',
+        'add_vat' => '가격에 부가가치세 추가',
+        'remove_vat' => '가격에서 부가가치세 제외',
+        'gross_to_net' => '세전 → 세후',
+        'net_to_gross' => '세후 → 세전',
+        'region_1' => '1지역 (예: 하노이 중심부, 호치민시)',
+        'region_2' => '2지역',
+        'region_3' => '3지역',
+        'region_4' => '4지역',
+        'letter_grades' => '문자 등급 (4.0 만점)',
+        'number_grades' => '숫자 점수 (모든 만점 기준)',
+        'countdown' => '카운트다운',
+        'stopwatch' => '스톱워치',
+        'pomodoro' => '뽀모도로',
     ],
 ];

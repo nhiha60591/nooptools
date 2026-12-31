@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Každodenní kalkulačky',
-        'description' => 'Spočítejte procenta, slevy, přesný věk a index tělesné hmotnosti (BMI).',
+        'name' => 'Nástroje pro každý den',
+        'description' => 'Spočítejte procenta, věk, BMI, známky a spropitné a změřte čas čehokoli pomocí odpočtu nebo stopek.',
     ],
 ];

@@ -57,7 +57,7 @@ return [
     ],
 
     'everyday' => [
-        'name' => 'Calculadoras do dia a dia',
-        'description' => 'Calcule porcentagens, descontos, idade exata e índice de massa corporal (IMC).',
+        'name' => 'Ferramentas do dia a dia',
+        'description' => 'Calcule porcentagens, idades, IMC, notas e gorjetas, e cronometre qualquer coisa com uma contagem regressiva ou um cronômetro.',
     ],
 ];

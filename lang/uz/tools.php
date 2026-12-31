@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Bu andoza juda uzoq ishlayapti. Uni soddalashtiring, masalan, ichma-ich takrorlashlarni olib tashlang.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML, CSS va JavaScript minifikatori',
+        'title' => 'HTML, CSS va JS minifikatori - kodni onlayn kichraytirish',
+        'description' => 'HTML, CSS yoki JavaScript koddagi izohlar va ortiqcha bo\'shliqlarni olib tashlang, shunda sahifalar tezroq yuklanadi. Kod brauzeringizda qayta ishlanadi.',
+        'faq' => [
+            [
+                'question' => 'Minifikatsiya kodimning ishlashini o\'zgartiradimi?',
+                'answer' => 'Yo\'q. Bu vosita faqat brauzerlar e\'tiborsiz qoldiradigan izohlar va bo\'shliqlarni olib tashlaydi. U o\'zgaruvchilar nomini almashtirmaydi va kodingizni qayta yozmaydi.',
+            ],
+            [
+                'question' => 'Minifikatsiya qilingan kodni qayta o\'qiladigan holatga keltirish mumkinmi?',
+                'answer' => 'Ha, qator uzilishlari va chekinishlarni qayta qo\'shish uchun Code Beautifier\'dan foydalaning. Izohlar butunlay yo\'qoladi, shuning uchun asl faylingizni saqlab qo\'ying.',
+            ],
+            [
+                'question' => 'Nega JavaScript natijasi boshqa minifikatorlarnikidan kattaroq?',
+                'answer' => 'Terser kabi build vositalari o\'zgaruvchi nomlarini ham qisqartiradi va ifodalarni qayta yozadi. Bu ko\'proq joy tejaydi, lekin nomlarga tayanadigan kodni buzishi mumkin.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Bu JavaScript\'da sintaksis xatosi bor',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML formatlagich',
+        'title' => 'YAML formatlagich va validator - chekinishni onlayn tuzatish',
+        'description' => 'YAML\'ni bir xil chekinish bilan formatlang, xatolarini tekshiring va kalitlarini saralang. Izohlar, qo\'shtirnoqlar va raqamlar siz yozganingizdek qoladi.',
+        'faq' => [
+            [
+                'question' => 'Izohlarim saqlanadimi?',
+                'answer' => 'Ha. Izohlar o\'zi tegishli bo\'lgan kalit yoki qiymat yonida qoladi. Bo\'sh qatorlar olib tashlanadi.',
+            ],
+            [
+                'question' => 'Formatlash qiymatlarimni o\'zgartiradimi?',
+                'answer' => 'Yo\'q. 1.10, yes va 0o14 kabi qiymatlar aynan siz yozgandek qaytariladi, qo\'shtirnoqdagi matn esa qo\'shtirnoqda qoladi.',
+            ],
+            [
+                'question' => 'Nega YAML tabulyatsiyani qabul qilmaydi?',
+                'answer' => 'YAML standarti chekinish uchun faqat bo\'shliqlarga ruxsat beradi. Har bir tabni bo\'shliqlar bilan almashtiring va qayta formatlang.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML noto\'g\'ri',
+            'comments_removed' => 'Bu faylda izohlarni saqlab bo\'lmadi',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron ifodasi tushuntirgichi',
+        'title' => 'Cron ifodasi tushuntirgichi - ma\'nosi va keyingi ishga tushish vaqtlari',
+        'description' => 'Cron jadvalini joylashtiring, har bir maydon nimani anglatishini va u keyingi safar vaqt mintaqangizda qachon ishlashini ko\'ring.',
+        'faq' => [
+            [
+                'question' => 'Besh maydon nimani anglatadi?',
+                'answer' => 'Chapdan o\'ngga: daqiqa, soat, oyning kuni, oy va haftaning kuni. Yulduzcha har bir qiymatni bildiradi.',
+            ],
+            [
+                'question' => '*/15 nimani anglatadi?',
+                'answer' => 'Eng kichik qiymatdan boshlab har 15 birlikda. Daqiqa maydonida bu soatning 0, 15, 30 va 45-daqiqalarida degani.',
+            ],
+            [
+                'question' => 'Nega vazifam kutmagan kunlarimda ishlaydi?',
+                'answer' => 'Agar oyning kuni va haftaning kunini ikkalasini ham belgilasangiz, cron ulardan biri mos kelganda ishlaydi, faqat ikkalasi mos kelganda emas.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Daqiqa',
+            'hour' => 'Soat',
+            'day' => 'Oyning kuni',
+            'month' => 'Oy',
+            'weekday' => 'Haftaning kuni',
+            'every_minute' => 'har daqiqada',
+            'every_hour' => 'har soatda',
+            'every_day' => 'har kuni',
+            'every_month' => 'har oyda',
+            'every_weekday' => 'haftaning har kuni',
+            'either_day' => 'Oyning kuni yoki haftaning kuni mos kelganda ishga tushadi.',
+            'next_runs' => 'Keyingi ishga tushishlar',
+            'never' => 'Bu jadval hech qachon ishga tushmaydi, chunki bunday sana mavjud emas.',
+            'five_fields' => 'Cron jadvali 5 ta maydonni talab qiladi: ":line"',
+            'seconds_field' => 'Bu soniyalar maydoni bor jadvalga o‘xshaydi. Birinchi maydonni olib tashlang va 5 ta maydondan foydalaning: ":line"',
+            'invalid_field' => '`:field`: ":value" noto‘g‘ri',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML entity kodlovchi va dekodlovchi',
+        'title' => 'HTML entity kodlovchi va dekodlovchi - HTMLni onlayn escape qilish',
+        'description' => '<, > va & kabi belgilarni matn sifatida ko‘rinishi uchun HTML entitylarga aylantiring yoki entitylarni oddiy belgilarga qaytaring.',
+        'faq' => [
+            [
+                'question' => 'HTMLni qachon kodlash kerak?',
+                'answer' => 'Sahifada kod yoki maxsus belgilarni matn sifatida ko‘rsatmoqchi bo‘lganingizda. Kodlamasangiz, brauzer <b> ni ko‘rsatmasdan, uni teg sifatida o‘qiydi.',
+            ],
+            [
+                'question' => 'Qaysi belgilar doim kodlanadi?',
+                'answer' => 'HTMLda ma’noga ega beshtasi: &, <, >, " va \'. Aksent belgilari, simvollar va emojilarni ham kodlash uchun parametrni yoqing.',
+            ],
+            [
+                'question' => 'Kodlash foydalanuvchi kiritgan matnni xavfsiz qiladimi?',
+                'answer' => 'Teglar orasidagi matn va qo‘shtirnoqdagi atributlar uchun xavfsiz. Skriptlar, uslublar yoki havolalar ichida yetarli emas, u yerda freymvorkingizning o‘z escape vositasidan foydalaning.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Takroriy qatorlarni olib tashlash',
+        'title' => 'Takroriy qatorlarni onlayn olib tashlash - ro‘yxatni tozalash',
+        'description' => 'Ro‘yxatdagi takrorlangan qatorlarni o‘chirib, har birining birinchisini asl tartibda qoldiring. Email, kalit so‘zlar va loglar uchun qulay.',
+        'faq' => [
+            [
+                'question' => 'Qatorning qaysi nusxasi qoladi?',
+                'answer' => 'Birinchisi. Qolgan qatorlar avvalgi tartibda qoladi.',
+            ],
+            [
+                'question' => 'Nega bir xil ko‘rinadigan ikki qator ham qoldi?',
+                'answer' => 'Ular bosh harflar yoki bo‘shliqlar bilan farq qilishi mumkin. Ularni bir xil deb hisoblash uchun “Registrni hisobga olmaslik” va “Qatorlarni qirqish” parametrlarini yoqing.',
+            ],
+            [
+                'question' => 'Hajm chegarasi bormi?',
+                'answer' => 'Qat’iy chegara yo‘q. Yuz minglab qatorli ro‘yxatlar ko‘p kompyuterlarda ishlaydi, chunki hammasi brauzeringizda bajariladi.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Qatorlarni saralash',
+        'title' => 'Qatorlarni onlayn alfavit bo‘yicha saralash - A dan Z gacha, uzunlik, tasodifiy',
+        'description' => 'Ro‘yxatni alifbo tartibiga keltiring, teskarisiga aylantiring, qator uzunligi bo‘yicha saralang yoki tasodifiy aralashtiring.',
+        'faq' => [
+            [
+                'question' => 'Raqamlar qanday saralanadi?',
+                'answer' => '“Raqamlarni qiymati bo‘yicha saralash” yoqilganda “item 2” “item 10” dan oldin keladi. Raqamma-raqam solishtirish uchun uni o‘chiring.',
+            ],
+            [
+                'question' => 'Aksentli harflar qanday saralanadi?',
+                'answer' => 'Saytni ko‘rayotgan tilingiz alifbosi bo‘yicha, shuning uchun é yoki ñ kabi harflar o‘qувchi kutgan joyga tushadi.',
+            ],
+            [
+                'question' => 'Ro‘yxatni bir necha marta aralashtirsa bo‘ladimi?',
+                'answer' => 'Ha. Boshqa tartibni tanlang va yana “Aralashtirish” ni bosing yoki yangi tasodifiy tartib olish uchun matnni tahrirlang.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Chiroyli matn generatori',
+        'title' => 'Chiroyli matn generatori - nusxalab qo‘yiladigan shriftlar',
+        'description' => 'Oddiy matnni qalin, kursiv, qo‘lyozma, gotik va boshqa uslublarga aylantiring va ijtimoiy tarmoq bio, post va chatlarga nusxalang.',
+        'faq' => [
+            [
+                'question' => 'Bular haqiqiy shriftlarmi?',
+                'answer' => 'Yo‘q. Bular uslubli harflarga o‘xshaydigan maxsus Unicode belgilari, shuning uchun qayerga qo‘ysangiz ham ko‘rinishini saqlaydi.',
+            ],
+            [
+                'question' => 'Nega bo‘sh kataklar ko‘rinyapti?',
+                'answer' => 'Qurilma yoki ilovada bu belgilar uchun shrift yo‘q. Boshqa uslubni sinab ko‘ring, qalin va kursiv eng ko‘p joyda ishlaydi.',
+            ],
+            [
+                'question' => 'Kamchiliklari bormi?',
+                'answer' => 'Ekrandan o\'qish dasturlari bu harflarni o\'tkazib yuborishi yoki birma-bir o\'qishi mumkin, qidiruv ham ularni har doim ham topavermaydi. Ulardan bezak uchun foydalaning, muhim ma\'lumot uchun emas.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Qalin',
+            'italic' => 'Kursiv',
+            'bold_italic' => 'Qalin kursiv',
+            'sans_bold' => 'Zamonaviy qalin',
+            'sans_italic' => 'Zamonaviy kursiv',
+            'script' => 'Qo\'lyozma',
+            'bold_script' => 'Qalin qo\'lyozma',
+            'gothic' => 'Gotik',
+            'double_struck' => 'Ikki chiziqli',
+            'monospace' => 'Yozuv mashinkasi',
+            'circled' => 'Doiralar',
+            'squared' => 'Kvadratlar',
+            'wide' => 'Keng',
+            'strikethrough' => 'Chizilgan',
+            'underline' => 'Tagi chizilgan',
+            'upside_down' => 'Teskari',
+            'copy' => 'Nusxalash',
+            'copied' => 'Nusxalandi!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon generatori',
+        'title' => 'Favicon generatori - Rasmdan favicon.ico va ilova ikonkalarini yarating',
+        'description' => 'Logotip yoki rasmni favicon.ico fayliga va veb-sayt uchun kerak bo\'lgan barcha o\'lchamdagi ikonkalarga aylantiring, ularni qo\'shish uchun HTML kodi bilan.',
+        'faq' => [
+            [
+                'question' => 'Yuklab olinadigan faylda nima bor?',
+                'answer' => 'favicon.ico (16, 32 va 48 piksel), 16 dan 512 pikselgacha PNG ikonkalar, Apple touch icon, veb-manifest va HTML kodi bor ZIP arxiv.',
+            ],
+            [
+                'question' => 'Qanday rasmdan boshlashim kerak?',
+                'answer' => 'Kamida 512 × 512 piksel o\'lchamli, oddiy shakldagi kvadrat rasm. Mayda detallar va uzun matn 16 pikselda ko\'rinmay qoladi.',
+            ],
+            [
+                'question' => 'Nega eski faviconim hali ham ko\'rinyapti?',
+                'answer' => 'Brauzerlar faviconlarni uzoq vaqt saqlaydi. Yangisini ko\'rish uchun sahifani maxfiy oynada oching yoki keshni tozalang.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Bu faylni rasm sifatida o\'qib bo\'lmadi',
+            'small_image' => 'Bu rasm atigi :size piksel. Kattaroq ikonkalar xira ko\'rinishi mumkin, imkon bo\'lsa kamida 512 × 512 dan foydalaning.',
+            'html_heading' => 'Buni <head> ichiga qo\'shing',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Omad g\'ildiragi',
+        'title' => 'Omad g\'ildiragi - g\'ildirakni aylantirib tasodifiy ism tanlang',
+        'description' => 'Ismlar yoki variantlarni qo\'shing, g\'ildirakni aylantiring va u tasodifiy birini tanlasin. Sovg\'a o\'yinlari, sinflar, o\'yinlar va qaror qabul qilish uchun.',
+        'faq' => [
+            [
+                'question' => 'G\'ildirak adolatlimi?',
+                'answer' => 'Ha. Har bir aylantirishda har bir variantning imkoniyati teng. G\'olib g\'ildirak aylana boshlashidan oldin brauzeringizning xavfsiz tasodifiy generatori orqali tanlanadi.',
+            ],
+            [
+                'question' => 'Bir variantning imkoniyatini oshirsam bo\'ladimi?',
+                'answer' => 'Ha. Uni bir nechta qatorga qo\'shing, har bir qator o\'z ulushini oladi.',
+            ],
+            [
+                'question' => 'Bir nechta turli g\'olibni qanday tanlayman?',
+                'answer' => '“Har bir aylanishdan keyin g‘olibni o‘chirish” funksiyasini yoqing, shunda hech kim ikki marta yutib ololmaydi.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Variant :number',
+            'entries' => 'Ishtirokchilar (har qatorda bittadan)',
+            'spin' => 'Aylantirish',
+            'winner' => 'G‘olib:',
+            'history' => 'Oldingi natijalar',
+            'need_two' => 'Aylantirish uchun kamida ikkita variant qo‘shing.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Vaqt mintaqasi konvertori',
+        'title' => 'Vaqt mintaqasi konvertori - dunyo bo‘ylab vaqtlarni solishtiring',
+        'description' => 'Sana va vaqtni boshqa vaqt mintaqasiga o‘tkazing va yirik shaharlarda soat necha ekanini ko‘ring. Yozgi vaqtga o‘tish hisobga olinadi.',
+        'faq' => [
+            [
+                'question' => 'Yozgi vaqtga o‘tish hisobga olinadimi?',
+                'answer' => 'Ha. Konvertor har bir shahar uchun bugungi emas, siz tanlagan sanada amal qiladigan qoidalardan foydalanadi.',
+            ],
+            [
+                'question' => 'UTC nima?',
+                'answer' => 'Muvofiqlashtirilgan universal vaqt — barcha vaqt mintaqalari hisoblanadigan standart. UTC+7 undan 7 soat oldinda degani.',
+            ],
+            [
+                'question' => 'Mening shahrim ro‘yxatda yo‘q. Nimani tanlashim kerak?',
+                'answer' => 'Xuddi shu vaqt mintaqasidagi shaharni tanlang. Ko‘pchilik davlatlar uchun poytaxt yoki eng katta shahar mos keladi.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Sana',
+            'time' => 'Vaqt',
+        ],
+        'labels' => [
+            'difference' => 'Vaqt farqi',
+            'ahead' => ':city :hours oldinda',
+            'behind' => ':city :hours orqada',
+            'same_time' => 'Bir xil vaqt',
+            'skipped' => 'Shu paytda soatlar oldinga suriladi, shuning uchun bu vaqt birinchi vaqt mintaqasida mavjud emas. Keyingi mavjud vaqt ishlatildi.',
+            'date_required' => 'Sana va vaqtni kiriting',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'QQS kalkulyatori',
+        'title' => 'QQS kalkulyatori - QQS va GST qo‘shish yoki ayirish',
+        'description' => 'Narxga QQS qo‘shing yoki QQS kiritilgan narxdan sof narx va soliqni toping. Istalgan stavka bilan ishlaydi, jumladan GST va savdo solig‘i.',
+        'faq' => [
+            [
+                'question' => 'Narxdan QQSni qanday ayiraman?',
+                'answer' => 'Narxni 1 plyus stavkaga bo‘ling. QQS 20% bo‘lganda 120 ÷ 1,20 = 100, demak QQS 20 ga teng.',
+            ],
+            [
+                'question' => 'Nega umumiy summadan shunchaki 20% ni ayirib bo‘lmaydi?',
+                'answer' => 'Chunki QQS umumiy summaning emas, sof narxning 20% ini tashkil qiladi. 120 ning 20% i 24, lekin undagi QQS atigi 20.',
+            ],
+            [
+                'question' => 'Qaysi stavkadan foydalanishim kerak?',
+                'answer' => 'Stavkalar davlat va mahsulotga qarab farq qiladi. Joriy stavkani soliq organingizdan tekshiring.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Narx',
+            'vat_rate' => 'QQS stavkasi',
+        ],
+        'labels' => [
+            'net' => 'QQSsiz narx',
+            'vat' => 'QQS',
+            'gross' => 'QQS bilan narx',
+            'price_required' => 'Narxni kiriting',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vetnam maosh kalkulyatori',
+        'title' => 'Vyetnamda brutto maoshdan netto maoshni hisoblash kalkulyatori 2027',
+        'description' => 'Vyetnam maoshini brutto\'dan netto\'ga yoki netto\'dan brutto\'ga aylantiring: 2027-yil sug\'urta stavkalari, oilaviy chegirmalar va jismoniy shaxslardan olinadigan daromad solig\'i hisobga olinadi.',
+        'faq' => [
+            [
+                'question' => 'Vyetnamda netto maosh qanday hisoblanadi?',
+                'answer' => 'Netto maosh – brutto maoshdan majburiy sug\'urta (10,5%) va jismoniy shaxslardan olinadigan daromad solig\'i ayirilgan summa. Soliq sug\'urta va oilaviy chegirmalardan keyin qolgan summadan olinadi.',
+            ],
+            [
+                'question' => 'Oilaviy chegirmalar qanday?',
+                'answer' => 'O\'zingiz uchun oyiga 15,5 million VND va ro\'yxatdan o\'tgan har bir boquvchisiz uchun 6,2 million VND.',
+            ],
+            [
+                'question' => 'Sug\'urta maoshi nima?',
+                'answer' => 'Kompaniyangiz ijtimoiy sug\'urta uchun deklaratsiya qiladigan maosh. Agar u brutto maoshingizdan kam bo\'lsa, shuni kiriting. To\'liq maoshdan foydalanish uchun 0 qoldiring.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Oylik maosh (VND)',
+            'dependents' => 'Boquvchisizlar soni',
+            'insurance_salary' => 'Sug\'urta maoshi (VND, 0 = to\'liq maosh)',
+        ],
+        'labels' => [
+            'gross' => 'Brutto maosh',
+            'net' => 'Netto maosh',
+            'insurance' => 'Sug\'urta',
+            'social' => 'Ijtimoiy sug\'urta',
+            'health' => 'Tibbiy sug\'urta',
+            'unemployment' => 'Ishsizlik sug\'urtasi',
+            'income' => 'Soliqqacha daromad',
+            'personal_deduction' => 'Shaxsiy chegirma',
+            'dependents_deduction' => 'Boquvchisizlar uchun chegirma',
+            'taxable' => 'Soliqqa tortiladigan daromad',
+            'tax' => 'Jismoniy shaxslardan olinadigan daromad solig\'i',
+            'note' => 'Mehnat shartnomasi 3 oy yoki undan ortiq muddatga tuzilgan soliq rezidentlari uchun taxminiy hisob-kitob; 2027-yil 1-yanvardan amal qiladigan qoidalar asosida. Soliqdan ozod qilingan nafaqalar hisobga olinmagan.',
+            'salary_required' => 'Maoshni kiriting',
+            'salary_too_high' => 'Bu maoshni hisoblash uchun juda yuqori',
+            'insurance_too_high' => 'Sug\'urta maoshi bu maosh uchun juda yuqori',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Choychaqa kalkulyatori',
+        'title' => 'Choychaqa kalkulyatori – hisobni choychaqa bilan bo\'lish',
+        'description' => 'Hisobdagi choychaqani va bo\'lishganda har bir kishi qancha to\'lashini hisoblang.',
+        'faq' => [
+            [
+                'question' => 'Qancha choychaqa qoldirish kerak?',
+                'answer' => 'Bu davlatga bog\'liq. AQShda restoranlarda odatda 15% dan 20% gacha qoldiriladi, boshqa ko\'plab davlatlarda xizmat haqi hisobga kiritilgan yoki ozgina summa yetarli.',
+            ],
+            [
+                'question' => 'Choychaqani soliqqacha bo\'lgan summadanmi yoki soliqdan keyingimi hisoblash kerak?',
+                'answer' => 'Ikkalasi ham bo\'laveradi. Soliqqacha bo\'lgan summa an\'anaviy tanlov bo\'lib, choychaqa biroz kamroq chiqadi.',
+            ],
+            [
+                'question' => 'Yuqoriga yaxlitlash nima qiladi?',
+                'answer' => 'Har bir ulush keyingi butun summagacha oshiriladi, ortiqcha qismi choychaqaga qo\'shiladi.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Hisob',
+            'tip_percent' => 'Choychaqa',
+            'people' => 'Odamlar soni',
+        ],
+        'labels' => [
+            'per_person' => 'Har bir kishi to\'laydi',
+            'tip' => 'Choychaqa',
+            'bill' => 'Hisob',
+            'total' => 'Choychaqa bilan jami',
+            'people' => 'Odamlar soni',
+            'tip_per_person' => 'Har bir kishiga choychaqa',
+            'bill_required' => 'Hisob summasini kiriting',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'GPA kalkulyatori',
+        'title' => 'GPA kalkulyatori - kreditlar bo\'yicha o\'rtacha ball',
+        'description' => 'Harfli baholardan 4.0 shkalasida yoki istalgan shkaladagi raqamli baholarning o\'rtacha vaznli qiymatidan o\'rtacha ballingizni hisoblang.',
+        'faq' => [
+            [
+                'question' => 'GPA qanday hisoblanadi?',
+                'answer' => 'Har bir bahoning ballini fanning kreditiga ko\'paytiring, natijalarni qo\'shing va umumiy kreditlarga bo\'ling.',
+            ],
+            [
+                'question' => 'Har bir harf necha ball?',
+                'answer' => 'A - 4, B - 3, C - 2, D - 1, F - 0 ball. Plyus 0,3 qo\'shadi, minus 0,3 ayiradi, lekin A+ ham 4 ball hisoblanadi.',
+            ],
+            [
+                'question' => '10, 20 yoki 100 ballik baholar uchun ishlatsam bo\'ladimi?',
+                'answer' => 'Ha. Raqamli baholarni tanlang va barcha baholarni bir xil shkalada kiriting. Natija ham shu shkalada chiqadi.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Fan',
+            'credits' => 'Kreditlar',
+            'grade' => 'Baho',
+            'add' => 'Fan qo\'shish',
+            'remove' => 'Fanni o\'chirish',
+            'gpa' => 'GPA',
+            'average' => 'O\'rtacha',
+            'total_credits' => 'Jami kreditlar',
+            'empty' => 'Kamida bitta fan uchun baho tanlang.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Onlayn taymer',
+        'title' => 'Onlayn taymer, sekundomer va Pomodoro - ovozli, bepul',
+        'description' => 'Ovozli teskari sanash taymeri, aylanish vaqtlari bilan sekundomer va diqqatni jamlab ishlash uchun Pomodoro taymeri - barchasi bitta sahifada.',
+        'faq' => [
+            [
+                'question' => 'Boshqa varaqda taymer ishlashda davom etadimi?',
+                'answer' => 'Ha. Boshqa varaqlardan foydalanayotganingizda ham u sanashda davom etadi va ovoz chiqaradi, qolgan vaqt esa varaq sarlavhasida ko\'rinib turadi. Varaqni yopmang va kompyuterni uyqu rejimiga o\'tkazmang.',
+            ],
+            [
+                'question' => 'Nega ovoz eshitilmayapti?',
+                'answer' => 'Ovoz yoqilganini, varaq ovozsiz qilinmaganini va tovush balandligi yetarli ekanini tekshiring. Telefonda ovozsiz rejimni ham o\'chiring.',
+            ],
+            [
+                'question' => 'Pomodoro texnikasi nima?',
+                'answer' => '25 daqiqa ishlaysiz, keyin 5 daqiqa dam olasiz. To\'rt seansdan keyin 15 daqiqalik uzunroq tanaffus qilasiz.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Soat',
+            'minutes' => 'Daqiqa',
+            'seconds' => 'Soniya',
+            'minutes_short' => 'daq',
+            'start' => 'Boshlash',
+            'pause' => 'To\'xtatib turish',
+            'lap' => 'Aylanish',
+            'skip' => 'O\'tkazib yuborish',
+            'finished' => 'Vaqt tugadi!',
+            'focus' => 'Diqqat',
+            'short_break' => 'Qisqa tanaffus',
+            'long_break' => 'Uzun tanaffus',
+            'sessions' => 'Bajarilgan seanslar',
+            'lap_time' => 'Davra vaqti',
+            'total_time' => 'Umumiy vaqt',
+        ],
+    ],
 ];

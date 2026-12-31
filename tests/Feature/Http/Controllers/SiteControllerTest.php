@@ -45,26 +45,26 @@ describe('category', function () {
         $this->get('/en/encoders')
             ->assertOk()
             ->assertSee(url('/en/base64'))
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'image-to-base64', 'base64-to-image', 'binary-to-text', 'encrypt-decrypt', 'url-encoder', 'jwt-decoder', 'json-multiline-string']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['base64', 'image-to-base64', 'base64-to-image', 'binary-to-text', 'encrypt-decrypt', 'url-encoder', 'jwt-decoder', 'json-multiline-string', 'html-entities']);
     });
 
     it('groups the unit converters in their own category', function () {
         $this->get('/en/units')
             ->assertOk()
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['rem-to-px', 'timestamp-converter', 'inches-to-pixels', 'length-converter', 'weight-converter', 'volume-converter', 'area-converter', 'time-converter', 'temperature-converter', 'speed-converter', 'data-storage-converter', 'currency-converter']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['rem-to-px', 'timestamp-converter', 'inches-to-pixels', 'length-converter', 'weight-converter', 'volume-converter', 'area-converter', 'time-converter', 'temperature-converter', 'speed-converter', 'data-storage-converter', 'currency-converter', 'time-zone-converter']);
     });
 
     it('groups the finance calculators in their own category', function () {
         $this->get('/en/finance')
             ->assertOk()
             ->assertSee('Finance calculators')
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['loan-calculator', 'mortgage-calculator', 'compound-interest-calculator', 'savings-goal-calculator', 'roi-calculator']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['loan-calculator', 'mortgage-calculator', 'compound-interest-calculator', 'savings-goal-calculator', 'roi-calculator', 'vat-calculator', 'vietnam-salary-calculator']);
     });
 
     it('groups the image tools in their own category', function () {
         $this->get('/en/images')
             ->assertOk()
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator', 'image-cropper']);
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['background-remover', 'image-compressor', 'image-resizer', 'image-converter', 'image-rotator', 'image-cropper', 'favicon-generator']);
     });
 
     it('groups the music tools in their own category', function () {
@@ -74,11 +74,11 @@ describe('category', function () {
             ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['virtual-piano', 'piano-chord-finder', 'piano-scale-finder', 'piano-note-trainer', 'metronome']);
     });
 
-    it('groups the everyday calculators in their own category', function () {
+    it('groups the everyday tools in their own category', function () {
         $this->get('/en/everyday')
             ->assertOk()
-            ->assertSee('Everyday calculators')
-            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['percentage-calculator', 'age-calculator', 'bmi-calculator']);
+            ->assertSee('Everyday tools')
+            ->assertViewHas('tools', fn (Collection $tools): bool => $tools->keys()->all() === ['percentage-calculator', 'age-calculator', 'bmi-calculator', 'tip-calculator', 'gpa-calculator', 'online-timer']);
     });
 
     it('returns 404 for an unknown category', function () {

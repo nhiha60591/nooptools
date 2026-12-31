@@ -46,7 +46,7 @@ return [
         'description' => 'Learn the piano: play online, find chords and scales, practice reading notes and keep time.',
     ],
     'everyday' => [
-        'name' => 'Everyday calculators',
-        'description' => 'Work out percentages, discounts, exact ages and body mass index.',
+        'name' => 'Everyday tools',
+        'description' => 'Work out percentages, ages, BMI, grades and tips, and time anything with a countdown or stopwatch.',
     ],
 ];

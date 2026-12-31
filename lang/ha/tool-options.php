@@ -239,6 +239,30 @@ return [
 
     'bmi_standard' => 'Rukuni',
 
+    'encode_all' => 'Hakanan a sanya lafazin lafuzza masu alamomi da alamomin musamman cikin rufaffen tsari',
+
+    'remove_empty' => 'Cire layuka marasa komai',
+
+    'sort_order' => 'Tsari',
+
+    'number_sort' => 'Jera lambobi bisa darajarsu',
+
+    'site_name' => 'Sunan shafi',
+
+    'remove_winner' => 'Cire wanda ya ci nasara bayan kowane juyawa',
+
+    'from_zone' => 'Daga lokacin yankin',
+
+    'to_zone' => 'Zuwa lokacin yankin',
+
+    'wage_region' => 'Yankin mafi ƙarancin albashi',
+
+    'round_up' => 'Ƙara adadin kowane rabo zuwa lamba cikakkiya',
+
+    'grade_type' => 'Maki',
+
+    'sound' => 'Sauti',
+
     'choices' => [
         'ai' => 'AI (hotuna)',
         'solid' => 'Bango mai launi ɗaya (tambura)',
@@ -548,5 +572,24 @@ return [
         'paragraphs' => 'Sakin layi',
         'sentences' => 'Jimloli',
         'words' => 'Kalmomi',
+        'a_to_z' => 'Daga A zuwa Z',
+        'z_to_a' => 'Daga Z zuwa A',
+        'shortest' => 'Mafi gajarta tukuna',
+        'longest' => 'Mafi tsayi tukuna',
+        'shuffle' => 'Gauraya',
+        'my_time_zone' => 'Yankin lokacina',
+        'add_vat' => 'Ƙara VAT a farashi',
+        'remove_vat' => 'Cire VAT daga farashi',
+        'gross_to_net' => 'Jimla → Tsaftataccen albashi',
+        'net_to_gross' => 'Tsaftataccen albashi → Jimla',
+        'region_1' => 'Yanki na I (misali tsakiyar Hanoi, Ho Chi Minh City)',
+        'region_2' => 'Yanki na II',
+        'region_3' => 'Yanki na III',
+        'region_4' => 'Yanki na IV',
+        'letter_grades' => 'Haruffa (ma\'aunin 4.0)',
+        'number_grades' => 'Lambobi (kowane ma\'auni)',
+        'countdown' => 'Ƙirgen ja da baya',
+        'stopwatch' => 'Agogon ƙidayar lokaci',
+        'pomodoro' => 'Pomodoro',
     ],
 ];

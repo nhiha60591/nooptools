@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Wannan pattern yana ɗaukar lokaci mai tsawo. Sauƙaƙa shi, misali ta cire maimaitawa a cikin juna.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'Na\'urar Rage Girman HTML, CSS & JavaScript',
+        'title' => 'Na\'urar Rage Girman HTML, CSS & JS - Rage Girman Code a Intanet',
+        'description' => 'Cire bayanan sharhi da karin sarari daga HTML, CSS ko JavaScript domin shafuka su buɗe da sauri. Ana sarrafa code ɗin a cikin browser ɗinka.',
+        'faq' => [
+            [
+                'question' => 'Shin rage girman code yana canza yadda code ɗina yake aiki?',
+                'answer' => 'A\'a. Wannan kayan aiki yana cire sharhi da sarari kawai waɗanda browser ba sa kula da su. Ba ya canza sunayen variable ko sake rubuta code ɗinka.',
+            ],
+            [
+                'question' => 'Zan iya mayar da code da aka rage girmansa zuwa mai sauƙin karantawa?',
+                'answer' => 'Eh, yi amfani da Code Beautifier don sake ƙara layuka da shigar rubutu. Sharhi ya ɓace ke nan har abada, don haka ka riƙe ainihin fayil ɗinka.',
+            ],
+            [
+                'question' => 'Me ya sa sakamakon JavaScript ya fi girma fiye da na sauran na\'urorin rage girma?',
+                'answer' => 'Kayan gini kamar Terser suna rage sunayen variable kuma suna sake rubuta expression. Hakan yana rage girma fiye da haka, amma yana iya lalata code da ya dogara da sunaye.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Wannan JavaScript yana da kuskuren syntax',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'Na\'urar Tsara YAML',
+        'title' => 'Na\'urar Tsara & Tantance YAML - Gyara Shigar Rubutu a Intanet',
+        'description' => 'Tsara YAML da shigar rubutu iri ɗaya, duba shi don kurakurai kuma jera maɓallansa. Sharhi, alamar zance da lambobi suna kasancewa yadda ka rubuta su.',
+        'faq' => [
+            [
+                'question' => 'Shin ana riƙe sharhina?',
+                'answer' => 'Eh. Sharhi yana kasancewa kusa da maɓalli ko darajar da yake na ta. Ana cire layuka marasa komai.',
+            ],
+            [
+                'question' => 'Shin tsarawa yana canza darajojina?',
+                'answer' => 'A\'a. Darajoji kamar 1.10, yes da 0o14 ana mayar da su yadda aka rubuta su daidai, kuma rubutu mai alamar zance yana kasancewa da ita.',
+            ],
+            [
+                'question' => 'Me ya sa YAML ba ya karɓar tab?',
+                'answer' => 'Ƙa\'idar YAML tana ba da izinin sarari kawai don shigar rubutu. Maye gurbin kowane tab da sarari, sannan ka sake tsarawa.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'YAML mara inganci',
+            'comments_removed' => 'Ba a iya riƙe sharhi a wannan fayil ɗin ba',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Mai Bayanin Cron Expression',
+        'title' => 'Mai Bayanin Cron Expression - Ma\'ana & Lokutan Gudu na Gaba',
+        'description' => 'Manna jadawalin cron don ganin ma\'anar kowane fili da lokutan gaba da zai gudana a yankin lokacinka.',
+        'faq' => [
+            [
+                'question' => 'Menene ma\'anar filaye biyar ɗin?',
+                'answer' => 'Daga hagu zuwa dama: minti, awa, ranar wata, wata da ranar mako. Alamar asterisk tana nufin kowace daraja.',
+            ],
+            [
+                'question' => 'Menene ma\'anar */15?',
+                'answer' => 'Duk bayan raka\'a 15, daga mafi ƙarancin daraja. A filin minti yana nufin a minti 0, 15, 30 da 45 bayan cikar awa.',
+            ],
+            [
+                'question' => 'Me ya sa aikina yake gudana a ranakun da ban zata ba?',
+                'answer' => 'Idan ka saita ranar wata da ranar mako duka, cron yana gudana idan ɗayansu ya dace, ba sai duka biyun sun dace ba.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minti',
+            'hour' => 'Awa',
+            'day' => 'Ranar wata',
+            'month' => 'Wata',
+            'weekday' => 'Ranar mako',
+            'every_minute' => 'kowane minti',
+            'every_hour' => 'kowace awa',
+            'every_day' => 'kowace rana',
+            'every_month' => 'kowane wata',
+            'every_weekday' => 'kowace ranar mako',
+            'either_day' => 'Yana gudana idan ko ranar wata ko ranar mako ta yi daidai.',
+            'next_runs' => 'Gudanarwa na gaba',
+            'never' => 'Wannan jadawali ba ya gudana ko sau ɗaya, saboda ranar ba ta wanzu.',
+            'five_fields' => 'Jadawalin cron yana buƙatar filaye 5: ":line"',
+            'seconds_field' => 'Wannan yana kama da jadawali mai filin daƙiƙa. Cire filin farko kuma yi amfani da filaye 5: ":line"',
+            'invalid_field' => 'Filin :field: ":value" bai inganta ba',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'Mai Rubuta da Warware HTML Entity',
+        'title' => 'Mai Rubuta da Warware HTML Entity - Escape HTML a Kan Layi',
+        'description' => 'Mayar da haruffa kamar <, > da & zuwa HTML entities domin su bayyana a matsayin rubutu, ko mayar da entities zuwa haruffa na yau da kullum.',
+        'faq' => [
+            [
+                'question' => 'Yaushe nake buƙatar rubuta HTML a matsayin entities?',
+                'answer' => 'Idan kana so shafi ya nuna lamba ko haruffa na musamman a matsayin rubutu. Idan ba a yi encoding ba, burauza za ta karanta <b> a matsayin tag maimakon ta nuna shi.',
+            ],
+            [
+                'question' => 'Waɗanne haruffa ake yi wa encoding kullum?',
+                'answer' => 'Guda biyar masu ma\'ana a HTML: &, <, >, " da \'. Kunna zaɓin domin a yi wa alamomin lafazi, alamomi da emoji encoding ma.',
+            ],
+            [
+                'question' => 'Shin encoding yana sa abin da mai amfani ya shigar ya zama lafiya?',
+                'answer' => 'Yana da aminci ga rubutu tsakanin tags da cikin attributes masu alamar zance. Bai isa a cikin scripts, styles ko links ba, don haka yi amfani da escaping na framework ɗinka a can.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Cire Layukan da Suka Maimaita',
+        'title' => 'Cire Layukan da Suka Maimaita a Kan Layi - Tsabtace Jerin Abubuwa',
+        'description' => 'Share layukan da aka maimaita daga jeri kuma ka riƙe na farko na kowanne, bisa tsarin asali. Yana da amfani ga imel, keywords da logs.',
+        'faq' => [
+            [
+                'question' => 'Wane kwafin layi ake riƙewa?',
+                'answer' => 'Na farko. Sauran layukan suna kasancewa a tsarinsu iri ɗaya.',
+            ],
+            [
+                'question' => 'Me ya sa layuka biyu da suke kama da juna aka riƙe su duka?',
+                'answer' => 'Wataƙila sun bambanta a manyan haruffa ko sarari. Kunna Ignore case da Trim lines domin a ɗauke su iri ɗaya.',
+            ],
+            [
+                'question' => 'Akwai iyaka ta girma?',
+                'answer' => 'Babu iyaka ta musamman. Jerin da ke da layuka ɗaruruwan dubbai yana aiki a mafi yawan kwamfutoci, domin komai yana gudana a burauzarka.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Tsara Layuka',
+        'title' => 'Tsara Layuka bisa Haruffa a Kan Layi - A zuwa Z, Tsayi, Bazuwar',
+        'description' => 'Tsara jeri bisa haruffa, juya shi baya, tsara shi bisa tsayin layi ko gauraya shi ba tare da tsari ba.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake tsara lambobi?',
+                'answer' => 'Idan Sort numbers by value yana kunne, "item 2" yana gaban "item 10". Kashe shi domin a kwatanta lamba bayan lamba.',
+            ],
+            [
+                'question' => 'Yaya ake tsara haruffa masu alamar lafazi?',
+                'answer' => 'Bisa haruffan harshen da kake kallon shafin da shi, don haka haruffa kamar é ko ñ su tafi inda mai karatu na asali yake tsammani.',
+            ],
+            [
+                'question' => 'Zan iya gauraya jeri fiye da sau ɗaya?',
+                'answer' => 'Eh. Zaɓi wani tsari sannan ka sake danna Shuffle, ko ka gyara rubutun, domin samun sabon tsari na bazata.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Mai Ƙirƙirar Rubutu Mai Ado',
+        'title' => 'Mai Ƙirƙirar Rubutu Mai Ado - Kwafa da Liƙa Fonts',
+        'description' => 'Mayar da rubutu na yau da kullum zuwa salo mai kauri, karkace, rubutun hannu, gothic da sauransu domin kwafa zuwa bio na shafukan sada zumunta, posts da hira.',
+        'faq' => [
+            [
+                'question' => 'Shin waɗannan fonts ne na gaske?',
+                'answer' => 'A\'a. Haruffan Unicode na musamman ne masu kama da haruffa masu salo, don haka suna riƙe kamanninsu duk inda ka liƙa su.',
+            ],
+            [
+                'question' => 'Me ya sa nake ganin akwatuna marasa komai?',
+                'answer' => 'Na\'urar ko manhajar ba ta da font mai waɗannan haruffa. Gwada wani salo, domin mai kauri da karkace suna aiki a wurare mafi yawa.',
+            ],
+            [
+                'question' => 'Shin akwai wasu illoli?',
+                'answer' => 'Masu karanta allo (screen readers) na iya tsallake waɗannan haruffa ko su karanta su ɗaya bayan ɗaya, kuma bincike ba ya samunsu a koyaushe. Yi amfani da su don ado, ba don muhimman bayanai ba.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Kauri',
+            'italic' => 'Rubutu a karkace',
+            'bold_italic' => 'Kauri a karkace',
+            'sans_bold' => 'Kauri na zamani',
+            'sans_italic' => 'Karkace na zamani',
+            'script' => 'Rubutun hannu',
+            'bold_script' => 'Rubutun hannu mai kauri',
+            'gothic' => 'Gothic',
+            'double_struck' => 'Layi biyu',
+            'monospace' => 'Na\'urar rubutu',
+            'circled' => 'Da\'ira',
+            'squared' => 'Murabba\'i',
+            'wide' => 'Fadi',
+            'strikethrough' => 'Zane ta tsakiya',
+            'underline' => 'Zane a ƙasa',
+            'upside_down' => 'A juye',
+            'copy' => 'Kwafa',
+            'copied' => 'An kwafa!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Mai Ƙirƙirar Favicon',
+        'title' => 'Mai Ƙirƙirar Favicon - Yi favicon.ico da Alamomin App daga Hoto',
+        'description' => 'Mayar da tambari ko hoto zuwa favicon.ico da duk girman alamar da gidan yanar gizo ke buƙata, tare da HTML don ƙara su.',
+        'faq' => [
+            [
+                'question' => 'Me ke cikin abin da ake saukarwa?',
+                'answer' => 'ZIP mai ɗauke da favicon.ico (pixel 16, 32 da 48), alamomin PNG daga pixel 16 zuwa 512, alamar Apple touch, web manifest da lambar HTML.',
+            ],
+            [
+                'question' => 'Wane hoto ya kamata in fara da shi?',
+                'answer' => 'Hoto mai murabba\'i na akalla pixel 512 × 512 mai siffa mai sauƙi. Ƙananan bayanai da dogon rubutu suna ɓacewa a pixel 16.',
+            ],
+            [
+                'question' => 'Me yasa tsohon favicon na yana nan yana fitowa?',
+                'answer' => 'Masu bincike suna ajiye favicon na dogon lokaci. Buɗe shafin a taga ta sirri ko share cache don ganin sabon.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Ba a iya karanta wannan fayil a matsayin hoto ba',
+            'small_image' => 'Wannan hoton pixel :size ne kawai. Manyan alamomin na iya yin duhu, don haka yi amfani da akalla 512 × 512 idan za ka iya.',
+            'html_heading' => 'Ƙara wannan a cikin <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Mai Juya Ƙafa',
+        'title' => 'Mai Juya Ƙafa - Juya Ƙafar don Zaɓar Suna ba da Tsari',
+        'description' => 'Ƙara sunaye ko zaɓuɓɓuka, juya ƙafar ta zaɓi ɗaya ba da tsari ba. Don kyaututtuka, azuzuwa, wasanni da yanke shawara.',
+        'faq' => [
+            [
+                'question' => 'Shin ƙafar tana da adalci?',
+                'answer' => 'Eh. Kowane shigarwa yana da dama iri ɗaya a kowane juyawa. Na\'urar zaɓe bbazuwar mai tsaro ta burauzarka ce ke zaɓar wanda ya yi nasara kafin ƙafar ta fara juyawa.',
+            ],
+            [
+                'question' => 'Zan iya ba wa shigarwa ɗaya dama mafi kyau?',
+                'answer' => 'Eh. Ƙara shi a layi fiye da ɗaya, kuma kowane layi yana samun nasa yanki.',
+            ],
+            [
+                'question' => 'Yaya zan zaɓi masu nasara daban-daban da yawa?',
+                'answer' => 'Kunna Cire wanda ya ci nasara bayan kowane juyawa, domin kada kowa ya ci sau biyu.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Zaɓi na :number',
+            'entries' => 'Shigarwa (ɗaya a kowane layi)',
+            'spin' => 'Juya',
+            'winner' => 'Wanda ya ci nasara shi ne',
+            'history' => 'Sakamakon baya',
+            'need_two' => 'Ƙara shigarwa biyu aƙalla don juyawa.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Mai Canza Yankin Lokaci',
+        'title' => 'Mai Canza Yankin Lokaci - Kwatanta Lokuta a Faɗin Duniya',
+        'description' => 'Canza kwanan wata da lokaci zuwa wani yankin lokaci ka ga karfe nawa ne a manyan birane. An haɗa da lokacin daylight saving.',
+        'faq' => [
+            [
+                'question' => 'Shin ana la\'akari da daylight saving time?',
+                'answer' => 'Eh. Mai canza lokacin yana amfani da ƙa\'idojin da suke aiki a kowane birni a ranar da ka zaɓa, ba na yau ba.',
+            ],
+            [
+                'question' => 'Menene UTC?',
+                'answer' => 'Coordinated Universal Time, ma\'aunin da ake auna dukkan yankunan lokaci daga gare shi. UTC+7 yana gaba da shi da awanni 7.',
+            ],
+            [
+                'question' => 'Birnina baya cikin jerin. Me zan zaɓa?',
+                'answer' => 'Zaɓi birni a yankin lokaci ɗaya. Ga yawancin ƙasashe, babban birni ko birni mafi girma ya dace.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Kwanan wata',
+            'time' => 'Lokaci',
+        ],
+        'labels' => [
+            'difference' => 'Bambancin lokaci',
+            'ahead' => 'Lokacin :city yana gaba da awanni :hours',
+            'behind' => 'Lokacin :city yana baya da awanni :hours',
+            'same_time' => 'Lokaci ɗaya',
+            'skipped' => 'Agogo yana tafiya gaba a wannan lokaci, don haka wannan lokacin babu shi a yankin lokaci na farko. An yi amfani da lokaci mai inganci na gaba.',
+            'date_required' => 'Shigar da kwanan wata da lokaci',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Mai Lissafin VAT',
+        'title' => 'Mai Lissafin VAT - Ƙara ko Cire VAT & GST',
+        'description' => 'Ƙara VAT a kan farashi, ko ka nemo farashi ba tare da haraji ba da harajin da ke cikin farashin da ya riga ya haɗa shi. Yana aiki da kowane kaso, har da GST da harajin siyarwa.',
+        'faq' => [
+            [
+                'question' => 'Yaya zan cire VAT daga farashi?',
+                'answer' => 'Raba farashin da 1 tare da kaso. Da VAT 20%, 120 ÷ 1.20 = 100, don haka VAT ɗin shi ne 20.',
+            ],
+            [
+                'question' => 'Me yasa ba zan iya cire 20% daga jimillar kawai ba?',
+                'answer' => 'Domin VAT ɗin kashi 20% ne na farashin da babu haraji, ba na jimillar ba. 20% na 120 shi ne 24, amma VAT ɗin da ke ciki 20 ne kawai.',
+            ],
+            [
+                'question' => 'Wane kaso zan yi amfani da shi?',
+                'answer' => 'Kason ya danganta da ƙasa da kuma kayan. Duba kason yanzu a hukumar harajin ƙasarka.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Farashi',
+            'vat_rate' => 'Kason VAT',
+        ],
+        'labels' => [
+            'net' => 'Farashi ba tare da VAT ba',
+            'vat' => 'VAT',
+            'gross' => 'Farashi tare da VAT',
+            'price_required' => 'Shigar da farashi',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Mai Lissafin Albashi na Vietnam',
+        'title' => 'Na\'urar Lissafin Albashin Vietnam daga Gross zuwa Net 2027',
+        'description' => 'Mayar da albashin Vietnam daga gross zuwa net ko daga net zuwa gross, tare da kuɗin inshora na 2027, rangwamen iyali da harajin kuɗin shiga na mutum.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin albashin net a Vietnam?',
+                'answer' => 'Albashin net shi ne albashin gross ba tare da inshora na wajibi (10.5%) da harajin kuɗin shiga na mutum ba. Ana cire haraji ne daga abin da ya rage bayan inshora da rangwamen iyali.',
+            ],
+            [
+                'question' => 'Menene rangwamen iyali?',
+                'answer' => 'Miliyan 15.5 na VND a wata don kanka da miliyan 6.2 na VND ga kowane wanda ka yi wa rajista a matsayin wanda kake ɗauka nauyinsa.',
+            ],
+            [
+                'question' => 'Menene albashin inshora?',
+                'answer' => 'Albashin da kamfaninka ya bayyana don inshorar zamantakewa. Idan bai kai albashin gross ɗinka ba, shigar da shi. Ka bar 0 don amfani da cikakken albashi.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Albashin wata-wata (VND)',
+            'dependents' => 'Adadin waɗanda kake ɗaukar nauyi',
+            'insurance_salary' => 'Albashin inshora (VND, 0 = cikakken albashi)',
+        ],
+        'labels' => [
+            'gross' => 'Albashin gross',
+            'net' => 'Albashin net',
+            'insurance' => 'Inshora',
+            'social' => 'Inshorar zamantakewa',
+            'health' => 'Inshorar lafiya',
+            'unemployment' => 'Inshorar rashin aikin yi',
+            'income' => 'Kuɗin shiga kafin haraji',
+            'personal_deduction' => 'Rangwamen kai',
+            'dependents_deduction' => 'Rangwamen waɗanda ake ɗaukar nauyi',
+            'taxable' => 'Kuɗin shiga mai haraji',
+            'tax' => 'Harajin kuɗin shiga na mutum',
+            'note' => 'Ƙiyasi ne ga mazaunan da ake biyan haraji masu kwangilar aiki ta wata 3 ko fiye, bisa ƙa\'idojin da za su fara aiki daga 1 ga Janairu 2027. Ba a haɗa alawus ɗin da ba a biyan haraji a kai ba.',
+            'salary_required' => 'Shigar da albashi',
+            'salary_too_high' => 'Wannan albashin ya yi yawa da ba za a iya lissafawa ba',
+            'insurance_too_high' => 'Albashin inshora ya yi yawa ga wannan albashin',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Na\'urar Lissafin Kyauta',
+        'title' => 'Na\'urar Lissafin Kyauta - Raba Kuɗin Abinci da Kyauta',
+        'description' => 'Lissafa kyautar da za a ba a kan kuɗin abinci da kuma nawa kowane mutum zai biya idan an raba shi.',
+        'faq' => [
+            [
+                'question' => 'Nawa ya kamata in bayar a matsayin kyauta?',
+                'answer' => 'Ya danganta da ƙasa. A Amurka 15% zuwa 20% ya zama ruwan dare a gidajen abinci, yayin da a ƙasashe da yawa an riga an haɗa kuɗin hidima ko kuma ɗan kaɗan ya isa.',
+            ],
+            [
+                'question' => 'Shin in ba da kyauta a kan kuɗin kafin haraji ko bayan haraji?',
+                'answer' => 'Duka biyun babu laifi. Kuɗin kafin haraji shi ne zaɓin gargajiya, kuma yana ba da kyauta ƙasa kaɗan.',
+            ],
+            [
+                'question' => 'Me ƙara zuwa lamba cikakkiya yake yi?',
+                'answer' => 'Kowane kaso yana ƙaruwa zuwa cikakken adadi na gaba, kuma ana ƙara abin da ya wuce a kan kyautar.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Kuɗin abinci',
+            'tip_percent' => 'Kyauta',
+            'people' => 'Adadin mutane',
+        ],
+        'labels' => [
+            'per_person' => 'Kowane mutum zai biya',
+            'tip' => 'Kyauta',
+            'bill' => 'Kuɗin lissafi',
+            'total' => 'Jimilla da tip',
+            'people' => 'Mutane',
+            'tip_per_person' => 'Tip ga kowane mutum',
+            'bill_required' => 'Shigar da adadin kuɗin lissafin',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Na\'urar Lissafin GPA',
+        'title' => 'Na\'urar Lissafin GPA - Matsakaicin Maki bisa Credits',
+        'description' => 'Lissafa matsakaicin makinka daga maki na haruffa a ma\'aunin 4.0, ko matsakaicin maki na lambobi a kowane ma\'auni.',
+        'faq' => [
+            [
+                'question' => 'Yaya ake lissafin GPA?',
+                'answer' => 'A ninka makin kowane maki da credits na darasin, a haɗa sakamakon sannan a raba da jimillar credits.',
+            ],
+            [
+                'question' => 'Maki nawa kowane harafi yake da shi?',
+                'answer' => 'A shi ne 4, B shi ne 3, C shi ne 2, D shi ne 1, F kuma shi ne 0. Alamar ƙari tana ƙara 0.3, alamar ragi kuma tana rage 0.3, amma A+ shi ma ana lissafa shi a matsayin 4.',
+            ],
+            [
+                'question' => 'Zan iya amfani da shi don maki na cikin 10, 20 ko 100?',
+                'answer' => 'Eh. Zaɓi maki na lambobi sannan ka shigar da kowane maki a ma\'auni ɗaya. Sakamakon ma yana kan wannan ma\'aunin.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Darasi',
+            'credits' => 'Credits',
+            'grade' => 'Maki',
+            'add' => 'Ƙara darasi',
+            'remove' => 'Cire darasi',
+            'gpa' => 'GPA',
+            'average' => 'Matsakaici',
+            'total_credits' => 'Jimillar credits',
+            'empty' => 'Zaɓi maki na aƙalla darasi ɗaya.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Na\'urar Ƙidayar Lokaci ta Intanet',
+        'title' => 'Na\'urar Ƙidayar Lokaci, Agogon Gudu da Pomodoro ta Intanet - Kyauta da Sauti',
+        'description' => 'Na\'urar ƙidayar lokaci mai sauti, agogon gudu mai lokutan zagaye da na\'urar Pomodoro don aiki cikin natsuwa, duk a shafi ɗaya.',
+        'faq' => [
+            [
+                'question' => 'Shin na\'urar ƙidayar lokaci tana ci gaba da aiki a wani shafi daban?',
+                'answer' => 'Eh. Tana ci gaba da ƙidaya kuma tana yin ƙara yayin da kake amfani da wasu shafuka, ana kuma nuna lokacin da ya rage a taken shafin. Kada ka rufe shafin ko ka bar kwamfutar ta yi barci.',
+            ],
+            [
+                'question' => 'Me ya sa ba na jin sauti?',
+                'answer' => 'Duba cewa Sauti yana kunne, shafin ba a rufe sautinsa ba, kuma ƙarar sauti ta isa. A waya, kashe yanayin shiru ma.',
+            ],
+            [
+                'question' => 'Menene dabarar Pomodoro?',
+                'answer' => 'Kana aiki na minti 25, sai ka huta na minti 5. Bayan zaman aiki huɗu sai ka ɗauki hutu mai tsayi na minti 15.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Awanni',
+            'minutes' => 'Mintuna',
+            'seconds' => 'Daƙiƙa',
+            'minutes_short' => 'min',
+            'start' => 'Fara',
+            'pause' => 'Dakata',
+            'lap' => 'Zagaye',
+            'skip' => 'Tsallake',
+            'finished' => 'Lokaci ya cika!',
+            'focus' => 'Mai da hankali',
+            'short_break' => 'Gajeren hutu',
+            'long_break' => 'Doguwar hutu',
+            'sessions' => 'Zaman da aka kammala',
+            'lap_time' => 'Lokacin zagaye',
+            'total_time' => 'Jimillar lokaci',
+        ],
+    ],
 ];

@@ -125,18 +125,18 @@ export function playSequence(groups, seconds, onStep) {
     step();
 }
 
-/** A short metronome click at an exact time of the audio clock. */
-export function click(at, frequency, volume) {
+/** A short metronome click, or a longer beep, at an exact time of the audio clock. */
+export function click(at, frequency, volume, seconds = 0.05) {
     const context = audioContext();
     const oscillator = context.createOscillator();
     const gain = context.createGain();
 
     oscillator.frequency.value = frequency;
     gain.gain.setValueAtTime(volume, at);
-    gain.gain.exponentialRampToValueAtTime(0.0001, at + 0.05);
+    gain.gain.exponentialRampToValueAtTime(0.0001, at + seconds);
     oscillator.connect(gain).connect(master);
     oscillator.start(at);
-    oscillator.stop(at + 0.05);
+    oscillator.stop(at + seconds);
 }
 
 /**

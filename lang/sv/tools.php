@@ -2510,4 +2510,448 @@ return [
             'too_slow' => 'Det här mönstret tar för lång tid. Förenkla det, till exempel genom att ta bort nästlade upprepningar.',
         ],
     ],
+
+    'code-minifier' => [
+        'name' => 'HTML-, CSS- och JavaScript-minifierare',
+        'title' => 'HTML-, CSS- och JS-minifierare – gör koden mindre online',
+        'description' => 'Ta bort kommentarer och onödiga mellanslag från HTML, CSS eller JavaScript så att sidor laddas snabbare. Koden bearbetas i din webbläsare.',
+        'faq' => [
+            [
+                'question' => 'Ändrar minifiering hur min kod fungerar?',
+                'answer' => 'Nej. Verktyget tar bara bort kommentarer och blanksteg som webbläsare ignorerar. Det byter inte namn på variabler och skriver inte om din kod.',
+            ],
+            [
+                'question' => 'Kan jag göra minifierad kod läsbar igen?',
+                'answer' => 'Ja, använd Code Beautifier för att lägga till radbrytningar och indrag igen. Kommentarer är borta för gott, så spara originalfilen.',
+            ],
+            [
+                'question' => 'Varför blir JavaScript-resultatet större än med andra minifierare?',
+                'answer' => 'Byggverktyg som Terser förkortar även variabelnamn och skriver om uttryck. Det sparar mer, men kan förstöra kod som är beroende av namn.',
+            ],
+        ],
+        'labels' => [
+            'invalid_javascript' => 'Det här JavaScriptet har ett syntaxfel',
+        ],
+    ],
+
+    'yaml-formatter' => [
+        'name' => 'YAML-formaterare',
+        'title' => 'YAML-formaterare och validerare – åtgärda indrag online',
+        'description' => 'Formatera YAML med enhetliga indrag, kontrollera om det finns fel och sortera nycklarna. Kommentarer, citattecken och siffror förblir som du skrev dem.',
+        'faq' => [
+            [
+                'question' => 'Behålls mina kommentarer?',
+                'answer' => 'Ja. Kommentarer stannar vid nyckeln eller värdet de hör till. Tomma rader tas bort.',
+            ],
+            [
+                'question' => 'Ändrar formateringen mina värden?',
+                'answer' => 'Nej. Värden som 1.10, yes och 0o14 skrivs tillbaka exakt som du skrev dem, och citerad text förblir citerad.',
+            ],
+            [
+                'question' => 'Varför accepterar inte YAML tabbar?',
+                'answer' => 'YAML-standarden tillåter bara mellanslag för indrag. Ersätt varje tabb med mellanslag och formatera sedan igen.',
+            ],
+        ],
+        'labels' => [
+            'invalid' => 'Ogiltig YAML',
+            'comments_removed' => 'Kommentarerna kunde inte behållas i den här filen',
+        ],
+    ],
+
+    'cron-explainer' => [
+        'name' => 'Cron-uttryckstolkare',
+        'title' => 'Cron-uttryckstolkare – betydelse och nästa körtider',
+        'description' => 'Klistra in ett cron-schema för att se vad varje fält betyder och när det körs nästa gång i din tidszon.',
+        'faq' => [
+            [
+                'question' => 'Vad betyder de fem fälten?',
+                'answer' => 'Från vänster till höger: minut, timme, dag i månaden, månad och veckodag. En asterisk betyder alla värden.',
+            ],
+            [
+                'question' => 'Vad betyder */15?',
+                'answer' => 'Var 15:e enhet, med start från det lägsta värdet. I minutfältet betyder det 0, 15, 30 och 45 minuter över hel timme.',
+            ],
+            [
+                'question' => 'Varför körs mitt jobb på dagar jag inte väntade mig?',
+                'answer' => 'Om du anger både dag i månaden och veckodag körs cron när någon av dem stämmer, inte bara när båda gör det.',
+            ],
+        ],
+        'labels' => [
+            'minute' => 'Minut',
+            'hour' => 'Timme',
+            'day' => 'Dag i månaden',
+            'month' => 'Månad',
+            'weekday' => 'Veckodag',
+            'every_minute' => 'varje minut',
+            'every_hour' => 'varje timme',
+            'every_day' => 'varje dag',
+            'every_month' => 'varje månad',
+            'every_weekday' => 'varje veckodag',
+            'either_day' => 'Körs när antingen dagen i månaden eller veckodagen stämmer.',
+            'next_runs' => 'Nästa körningar',
+            'never' => 'Det här schemat körs aldrig, eftersom datumet inte finns.',
+            'five_fields' => 'Ett cron-schema kräver 5 fält: ":line"',
+            'seconds_field' => 'Det här ser ut som ett schema med ett sekundfält. Ta bort det första fältet och använd 5 fält: ":line"',
+            'invalid_field' => ':field: ":value" är inte giltigt',
+        ],
+    ],
+
+    'html-entities' => [
+        'name' => 'HTML-entitetskodare och avkodare',
+        'title' => 'HTML-entitetskodare och avkodare - Escapa HTML online',
+        'description' => 'Gör om tecken som <, > och & till HTML-entiteter så att de visas som text, eller gör om entiteter till vanliga tecken igen.',
+        'faq' => [
+            [
+                'question' => 'När behöver jag koda HTML?',
+                'answer' => 'När du vill att en sida ska visa kod eller specialtecken som text. Utan kodning tolkar webbläsaren <b> som en tagg i stället för att visa den.',
+            ],
+            [
+                'question' => 'Vilka tecken kodas alltid?',
+                'answer' => 'De fem som har en betydelse i HTML: &, <, >, " och \'. Aktivera alternativet för att även koda accenter, symboler och emojis.',
+            ],
+            [
+                'question' => 'Gör kodning användarinmatning säker?',
+                'answer' => 'Det är säkert för text mellan taggar och i attribut med citattecken. Det räcker inte i skript, stilar eller länkar, så använd ramverkets egen escapning där.',
+            ],
+        ],
+    ],
+
+    'remove-duplicate-lines' => [
+        'name' => 'Ta bort dubbletter av rader',
+        'title' => 'Ta bort dubbletter av rader online - Rensa en lista',
+        'description' => 'Ta bort upprepade rader från en lista och behåll den första av varje, i ursprunglig ordning. Praktiskt för e-postadresser, nyckelord och loggar.',
+        'faq' => [
+            [
+                'question' => 'Vilken kopia av en rad behålls?',
+                'answer' => 'Den första. De återstående raderna behåller samma ordning.',
+            ],
+            [
+                'question' => 'Varför behålls två rader som ser likadana ut?',
+                'answer' => 'De kan skilja sig åt i versaler eller mellanslag. Aktivera Ignorera skiftläge och Trimma rader för att behandla dem som lika.',
+            ],
+            [
+                'question' => 'Finns det en storleksgräns?',
+                'answer' => 'Det finns ingen fast gräns. Listor med hundratusentals rader fungerar på de flesta datorer, eftersom allt körs i webbläsaren.',
+            ],
+        ],
+    ],
+
+    'sort-lines' => [
+        'name' => 'Sortera rader',
+        'title' => 'Sortera rader alfabetiskt online - A till Ö, längd, slumpmässigt',
+        'description' => 'Sätt en lista i alfabetisk ordning, vänd på den, sortera den efter radlängd eller blanda den slumpmässigt.',
+        'faq' => [
+            [
+                'question' => 'Hur sorteras siffror?',
+                'answer' => 'Med Sortera tal efter värde aktiverat kommer "item 2" före "item 10". Stäng av det för att jämföra siffra för siffra.',
+            ],
+            [
+                'question' => 'Hur sorteras bokstäver med accenter?',
+                'answer' => 'Enligt alfabetet för det språk du använder på webbplatsen, så bokstäver som é eller ñ hamnar där en modersmålstalare förväntar sig dem.',
+            ],
+            [
+                'question' => 'Kan jag blanda en lista mer än en gång?',
+                'answer' => 'Ja. Välj en annan ordning och sedan Blanda igen, eller redigera texten, för att få en ny slumpmässig ordning.',
+            ],
+        ],
+    ],
+
+    'fancy-text-generator' => [
+        'name' => 'Snygg text-generator',
+        'title' => 'Snygg text-generator - Kopiera och klistra in typsnitt',
+        'description' => 'Gör om vanlig text till fetstil, kursiv, skrivstil, gotisk och andra stilar som du kan kopiera till bios, inlägg och chattar i sociala medier.',
+        'faq' => [
+            [
+                'question' => 'Är det här riktiga typsnitt?',
+                'answer' => 'Nej. Det är särskilda Unicode-tecken som ser ut som formaterade bokstäver, så de behåller sitt utseende var du än klistrar in dem.',
+            ],
+            [
+                'question' => 'Varför ser jag tomma rutor?',
+                'answer' => 'Enheten eller appen saknar typsnitt med de tecknen. Prova en annan stil, eftersom fetstil och kursiv fungerar på flest ställen.',
+            ],
+            [
+                'question' => 'Finns det några nackdelar?',
+                'answer' => 'Skärmläsare kan hoppa över de här tecknen eller läsa upp dem ett i taget, och sökning hittar dem inte alltid. Använd dem till dekoration, inte till viktig information.',
+            ],
+        ],
+        'labels' => [
+            'bold' => 'Fet',
+            'italic' => 'Kursiv',
+            'bold_italic' => 'Fet kursiv',
+            'sans_bold' => 'Modern fet',
+            'sans_italic' => 'Modern kursiv',
+            'script' => 'Skrivstil',
+            'bold_script' => 'Fet skrivstil',
+            'gothic' => 'Gotisk',
+            'double_struck' => 'Dubbelstruken',
+            'monospace' => 'Skrivmaskin',
+            'circled' => 'Cirklar',
+            'squared' => 'Rutor',
+            'wide' => 'Bred',
+            'strikethrough' => 'Genomstruken',
+            'underline' => 'Understruken',
+            'upside_down' => 'Upp och ner',
+            'copy' => 'Kopiera',
+            'copied' => 'Kopierat!',
+        ],
+    ],
+
+    'favicon-generator' => [
+        'name' => 'Favicon-generator',
+        'title' => 'Favicon-generator – skapa favicon.ico och appikoner från en bild',
+        'description' => 'Gör om en logotyp eller ett foto till en favicon.ico och alla ikonstorlekar som en webbplats behöver, med HTML-koden för att lägga till dem.',
+        'faq' => [
+            [
+                'question' => 'Vad ingår i nedladdningen?',
+                'answer' => 'En ZIP-fil med favicon.ico (16, 32 och 48 pixlar), PNG-ikoner från 16 till 512 pixlar, en Apple touch-ikon, en webbmanifestfil och HTML-koden.',
+            ],
+            [
+                'question' => 'Vilken bild ska jag utgå från?',
+                'answer' => 'En kvadratisk bild på minst 512 × 512 pixlar med en enkel form. Små detaljer och lång text försvinner vid 16 pixlar.',
+            ],
+            [
+                'question' => 'Varför visas min gamla favicon fortfarande?',
+                'answer' => 'Webbläsare sparar favicons länge. Öppna sidan i ett privat fönster eller töm cachen för att se den nya.',
+            ],
+        ],
+        'labels' => [
+            'unsupported' => 'Filen kunde inte läsas som en bild',
+            'small_image' => 'Den här bilden är bara :size pixlar. De större ikonerna kan bli suddiga, så använd helst minst 512 × 512.',
+            'html_heading' => 'Lägg till detta i <head>',
+        ],
+    ],
+
+    'wheel-spinner' => [
+        'name' => 'Lyckohjul',
+        'title' => 'Lyckohjul – snurra hjulet och slumpa fram ett namn',
+        'description' => 'Lägg till namn eller alternativ, snurra hjulet och låt det slumpa fram ett. Perfekt för tävlingar, klassrum, spel och beslut.',
+        'faq' => [
+            [
+                'question' => 'Är hjulet rättvist?',
+                'answer' => 'Ja. Varje alternativ har samma chans vid varje snurr. Vinnaren väljs av webbläsarens säkra slumpgenerator innan hjulet börjar snurra.',
+            ],
+            [
+                'question' => 'Kan jag ge ett alternativ större chans?',
+                'answer' => 'Ja. Lägg till det på flera rader, så får varje rad sin egen del av hjulet.',
+            ],
+            [
+                'question' => 'Hur väljer jag flera olika vinnare?',
+                'answer' => 'Aktivera Ta bort vinnaren efter varje snurr så att ingen kan vinna två gånger.',
+            ],
+        ],
+        'labels' => [
+            'entry' => 'Alternativ :number',
+            'entries' => 'Deltagare (en per rad)',
+            'spin' => 'Snurra',
+            'winner' => 'Vinnaren är',
+            'history' => 'Tidigare resultat',
+            'need_two' => 'Lägg till minst två alternativ för att snurra.',
+        ],
+    ],
+
+    'time-zone-converter' => [
+        'name' => 'Tidszonsomvandlare',
+        'title' => 'Tidszonsomvandlare – jämför tider runt om i världen',
+        'description' => 'Konvertera datum och tid till en annan tidszon och se vad klockan är i större städer. Sommartid ingår.',
+        'faq' => [
+            [
+                'question' => 'Tas det hänsyn till sommartid?',
+                'answer' => 'Ja. Omvandlaren använder de regler som gäller i respektive stad på det datum du väljer, inte dagens regler.',
+            ],
+            [
+                'question' => 'Vad är UTC?',
+                'answer' => 'Koordinerad universell tid, standarden som alla tidszoner utgår från. UTC+7 ligger 7 timmar före.',
+            ],
+            [
+                'question' => 'Min stad finns inte i listan. Vad ska jag välja?',
+                'answer' => 'Välj en stad i samma tidszon. För de flesta länder är huvudstaden eller den största staden ett bra val.',
+            ],
+        ],
+        'fields' => [
+            'date' => 'Datum',
+            'time' => 'Tid',
+        ],
+        'labels' => [
+            'difference' => 'Tidsskillnad',
+            'ahead' => ':city ligger :hours före',
+            'behind' => ':city ligger :hours efter',
+            'same_time' => 'Samma tid',
+            'skipped' => 'Klockan ställs fram vid denna tidpunkt, så den här tiden finns inte i den första tidszonen. Nästa giltiga tid användes.',
+            'date_required' => 'Ange datum och tid',
+        ],
+    ],
+
+    'vat-calculator' => [
+        'name' => 'Momskalkylator',
+        'title' => 'Momskalkylator – lägg till eller ta bort moms',
+        'description' => 'Lägg till moms på ett pris, eller räkna ut nettopriset och momsen i ett pris som redan inkluderar moms. Fungerar med alla momssatser, även GST och sales tax.',
+        'faq' => [
+            [
+                'question' => 'Hur tar jag bort moms från ett pris?',
+                'answer' => 'Dela priset med 1 plus momssatsen. Med 20 % moms blir 120 ÷ 1,20 = 100, så momsen är 20.',
+            ],
+            [
+                'question' => 'Varför kan jag inte bara dra bort 20 % från totalen?',
+                'answer' => 'Eftersom momsen är 20 % av nettopriset, inte av totalen. 20 % av 120 är 24, men momsen i priset är bara 20.',
+            ],
+            [
+                'question' => 'Vilken momssats ska jag använda?',
+                'answer' => 'Momssatserna beror på land och produkt. Kontrollera aktuell sats hos skattemyndigheten.',
+            ],
+        ],
+        'fields' => [
+            'price' => 'Pris',
+            'vat_rate' => 'Momssats',
+        ],
+        'labels' => [
+            'net' => 'Pris utan moms',
+            'vat' => 'Moms',
+            'gross' => 'Pris med moms',
+            'price_required' => 'Ange ett pris',
+        ],
+    ],
+
+    'vietnam-salary-calculator' => [
+        'name' => 'Vietnam lönekalkylator',
+        'title' => 'Vietnam: räkna om brutto till nettolön 2027',
+        'description' => 'Räkna om en vietnamesisk lön från brutto till netto eller från netto till brutto, med 2027 års försäkringsavgifter, familjeavdrag och inkomstskatt.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas nettolönen i Vietnam?',
+                'answer' => 'Nettolönen är bruttolönen minus obligatoriska försäkringar (10,5 %) och inkomstskatt. Skatten tas ut på det som återstår efter försäkringar och familjeavdrag.',
+            ],
+            [
+                'question' => 'Vilka är familjeavdragen?',
+                'answer' => '15,5 miljoner VND i månaden för dig själv och 6,2 miljoner VND för varje registrerad anhörig.',
+            ],
+            [
+                'question' => 'Vad är försäkringslön?',
+                'answer' => 'Den lön som ditt företag deklarerar för socialförsäkringen. Om den är lägre än din bruttolön anger du den. Lämna 0 för att använda hela lönen.',
+            ],
+        ],
+        'fields' => [
+            'salary' => 'Månadslön (VND)',
+            'dependents' => 'Antal anhöriga',
+            'insurance_salary' => 'Försäkringslön (VND, 0 = hela lönen)',
+        ],
+        'labels' => [
+            'gross' => 'Bruttolön',
+            'net' => 'Nettolön',
+            'insurance' => 'Försäkring',
+            'social' => 'Socialförsäkring',
+            'health' => 'Sjukförsäkring',
+            'unemployment' => 'Arbetslöshetsförsäkring',
+            'income' => 'Inkomst före skatt',
+            'personal_deduction' => 'Personligt avdrag',
+            'dependents_deduction' => 'Avdrag för anhöriga',
+            'taxable' => 'Beskattningsbar inkomst',
+            'tax' => 'Inkomstskatt',
+            'note' => 'Uppskattning för skatterättsligt bosatta med ett anställningsavtal på 3 månader eller mer, enligt reglerna som gäller från och med den 1 januari 2027. Skattefria tillägg ingår inte.',
+            'salary_required' => 'Ange en lön',
+            'salary_too_high' => 'Lönen är för hög för att kunna beräknas',
+            'insurance_too_high' => 'Försäkringslönen är för hög för den här lönen',
+        ],
+    ],
+
+    'tip-calculator' => [
+        'name' => 'Dricksräknare',
+        'title' => 'Dricksräknare – dela notan med dricks',
+        'description' => 'Räkna ut drickset på notan och hur mycket var och en betalar när ni delar på den.',
+        'faq' => [
+            [
+                'question' => 'Hur mycket dricks ska jag ge?',
+                'answer' => 'Det beror på landet. I USA är 15 % till 20 % vanligt på restauranger, medan service i många andra länder ingår eller en liten summa räcker.',
+            ],
+            [
+                'question' => 'Ska jag ge dricks på beloppet före eller efter moms?',
+                'answer' => 'Båda går bra. Beloppet före moms är det traditionella valet och ger lite lägre dricks.',
+            ],
+            [
+                'question' => 'Vad gör avrundning uppåt?',
+                'answer' => 'Varje andel avrundas uppåt till nästa hela belopp, och mellanskillnaden läggs till drickset.',
+            ],
+        ],
+        'fields' => [
+            'bill' => 'Nota',
+            'tip_percent' => 'Dricks',
+            'people' => 'Antal personer',
+        ],
+        'labels' => [
+            'per_person' => 'Var och en betalar',
+            'tip' => 'Dricks',
+            'bill' => 'Notan',
+            'total' => 'Totalt med dricks',
+            'people' => 'Antal personer',
+            'tip_per_person' => 'Dricks per person',
+            'bill_required' => 'Ange notans belopp',
+        ],
+    ],
+
+    'gpa-calculator' => [
+        'name' => 'Snittbetygsräknare (GPA)',
+        'title' => 'GPA-kalkylator - betygsmedelvärde efter poäng',
+        'description' => 'Beräkna ditt betygsmedelvärde från bokstavsbetyg på 4,0-skalan, eller ett viktat medelvärde av sifferbetyg på valfri skala.',
+        'faq' => [
+            [
+                'question' => 'Hur beräknas GPA?',
+                'answer' => 'Multiplicera poängen för varje betyg med kursens poäng, addera resultaten och dela med de totala poängen.',
+            ],
+            [
+                'question' => 'Hur många poäng är varje bokstav värd?',
+                'answer' => 'A är 4, B är 3, C är 2, D är 1 och F är 0. Ett plus lägger till 0,3 och ett minus drar av 0,3, men A+ räknas också som 4.',
+            ],
+            [
+                'question' => 'Kan jag använda den för betyg av 10, 20 eller 100?',
+                'answer' => 'Ja. Välj sifferbetyg och ange alla betyg på samma skala. Resultatet hamnar också på den skalan.',
+            ],
+        ],
+        'labels' => [
+            'course' => 'Kurs',
+            'credits' => 'Poäng',
+            'grade' => 'Betyg',
+            'add' => 'Lägg till kurs',
+            'remove' => 'Ta bort kurs',
+            'gpa' => 'GPA',
+            'average' => 'Medelvärde',
+            'total_credits' => 'Totala poäng',
+            'empty' => 'Välj ett betyg för minst en kurs.',
+        ],
+    ],
+
+    'online-timer' => [
+        'name' => 'Onlinetimer',
+        'title' => 'Onlinetimer, stoppur och pomodoro - gratis med ljud',
+        'description' => 'En nedräkningstimer med ljud, ett stoppur med varvtider och en pomodorotimer för fokuserat arbete, allt på en sida.',
+        'faq' => [
+            [
+                'question' => 'Fortsätter timern att gå i en annan flik?',
+                'answer' => 'Ja. Den fortsätter räkna och ringer även när du använder andra flikar, och återstående tid visas i fliktiteln. Stäng inte fliken och låt inte datorn gå i viloläge.',
+            ],
+            [
+                'question' => 'Varför hör jag inget ljud?',
+                'answer' => 'Kontrollera att Ljud är på, att fliken inte är ljudlös och att volymen är uppskruvad. På mobilen bör du även stänga av tyst läge.',
+            ],
+            [
+                'question' => 'Vad är pomodorotekniken?',
+                'answer' => 'Du arbetar i 25 minuter och vilar sedan i 5. Efter fyra pass tar du en längre paus på 15 minuter.',
+            ],
+        ],
+        'labels' => [
+            'hours' => 'Timmar',
+            'minutes' => 'Minuter',
+            'seconds' => 'Sekunder',
+            'minutes_short' => 'min',
+            'start' => 'Starta',
+            'pause' => 'Pausa',
+            'lap' => 'Varv',
+            'skip' => 'Hoppa över',
+            'finished' => 'Tiden är ute!',
+            'focus' => 'Fokus',
+            'short_break' => 'Kort paus',
+            'long_break' => 'Lång paus',
+            'sessions' => 'Genomförda sessioner',
+            'lap_time' => 'Varvtid',
+            'total_time' => 'Total tid',
+        ],
+    ],
 ];
