@@ -2,6 +2,7 @@
 
 {{-- Text link to the piano course in config/affiliates.php; opens in a new tab. --}}
 <div {{ $attributes }}>
+    <p class="mb-1 text-xs text-zinc-500 dark:text-zinc-400">{{ __('Affiliate link: we may earn a commission if you buy.') }}</p>
     <a
         href="{{ $affiliate['url'] }}"
         target="_blank"
@@ -12,5 +13,4 @@
         <flux:icon.arrow-top-right-on-square variant="micro" aria-hidden="true" />
         <span class="sr-only">{{ __('(opens in a new tab)') }}</span>
     </a>
-    <p class="mt-1 text-xs text-zinc-500 dark:text-zinc-400">{{ __('Affiliate link: we may earn a commission if you buy.') }}</p>
 </div>

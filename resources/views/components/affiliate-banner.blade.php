@@ -2,6 +2,7 @@
 
 {{-- Banner for the piano course in config/affiliates.php. The whole banner is one link that opens in a new tab. --}}
 <aside {{ $attributes }}>
+    <p class="mb-2 text-xs text-zinc-500 dark:text-zinc-400">{{ __('Affiliate link: we may earn a commission if you buy.') }}</p>
     <a
         href="{{ $affiliate['url'] }}"
         target="_blank"
@@ -21,5 +22,4 @@
             <span class="sr-only">{{ __('(opens in a new tab)') }}</span>
         </span>
     </a>
-    <p class="mt-2 text-xs text-zinc-500 dark:text-zinc-400">{{ __('Affiliate link: we may earn a commission if you buy.') }}</p>
 </aside>

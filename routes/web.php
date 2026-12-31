@@ -3,6 +3,7 @@
 use App\Http\Controllers\BackgroundRemovalController;
 use App\Http\Controllers\ExchangeRateController;
 use App\Http\Controllers\PageController;
+use App\Http\Controllers\PianoCourseController;
 use App\Http\Controllers\SiteController;
 use App\Http\Controllers\ToolController;
 use App\Http\Middleware\SetLocale;
@@ -40,6 +41,11 @@ Route::prefix('{locale}')
         Route::get('contact', [PageController::class, 'contact'])->name('site.contact');
         Route::get('privacy', [PageController::class, 'privacy'])->name('site.privacy');
         Route::get('terms', [PageController::class, 'terms'])->name('site.terms');
+
+        /* Landing page for paid ads, in English only. */
+        Route::get('learn-piano', PianoCourseController::class)
+            ->whereIn('locale', ['en'])
+            ->name('site.piano-course');
 
         Route::get('{category}', [SiteController::class, 'category'])
             ->whereIn('category', $registry->categories()->keys()->all())

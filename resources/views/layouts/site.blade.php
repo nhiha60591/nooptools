@@ -3,6 +3,7 @@
     'description',
     'alternates' => [],
     'jsonLd' => [],
+    'focused' => false, // Landing pages: a header without menus, search and login.
 ])
 
 @php
@@ -77,9 +78,10 @@
             <div class="mx-auto flex h-16 max-w-7xl items-center gap-3 px-4 sm:px-6 lg:px-8">
                 <a href="{{ route('site.home') }}" class="group flex shrink-0 items-center gap-2.5 rounded-lg focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-accent">
                     <x-app-logo-icon class="size-8 transition duration-300 ease-out-expo group-hover:scale-105 group-hover:-rotate-6 group-hover:shadow-indigo-500/40" />
-                    <span class="text-[15px] font-semibold tracking-tight max-sm:hidden">{{ config('app.name') }}</span>
+                    <span @class(['text-[15px] font-semibold tracking-tight', 'max-sm:hidden' => ! $focused])>{{ config('app.name') }}</span>
                 </a>
 
+                @unless ($focused)
                 <flux:dropdown position="bottom" align="start" class="ms-2 max-md:hidden">
                     <flux:button variant="ghost" size="sm" icon:trailing="chevron-down">{{ __('Categories') }}</flux:button>
 
@@ -109,8 +111,10 @@
                         <kbd class="ms-auto hidden rounded-md border border-zinc-200 bg-white px-1.5 font-sans text-[11px] font-medium text-zinc-400 md:inline-block dark:border-zinc-700 dark:bg-zinc-800" x-text="/Mac|iPhone|iPad/.test(navigator.platform) ? '⌘K' : 'Ctrl K'">⌘K</kbd>
                     </button>
                 </div>
+                @endunless
 
-                <div class="flex items-center gap-1">
+                <div class="ms-auto flex items-center gap-1">
+                    @unless ($focused)
                     <flux:dropdown position="bottom" align="end">
                         <flux:button variant="ghost" size="sm" icon="language" icon:trailing="chevron-down" :aria-label="__('Language')" data-test="language-switcher">
                             <span class="max-lg:hidden">{{ $locales[$currentLocale]['name'] }}</span>
@@ -129,6 +133,7 @@
                             @endforeach
                         </flux:navmenu>
                     </flux:dropdown>
+                    @endunless
 
                     <flux:tooltip :content="__('Toggle dark mode')" position="bottom">
                         <flux:button variant="ghost" size="sm" square x-data x-on:click="$flux.dark = ! $flux.dark" :aria-label="__('Toggle dark mode')">
@@ -137,11 +142,13 @@
                         </flux:button>
                     </flux:tooltip>
 
+                    @unless ($focused)
                     @auth
                         <flux:button variant="primary" size="sm" :href="route('dashboard')" class="ms-1 max-sm:hidden">{{ __('Dashboard') }}</flux:button>
                     @else
                         <flux:button variant="primary" size="sm" :href="route('login')" class="ms-1 max-sm:hidden">{{ __('Log in') }}</flux:button>
                     @endauth
+                    @endunless
                 </div>
             </div>
         </header>
